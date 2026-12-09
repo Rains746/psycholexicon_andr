@@ -513,15 +513,8 @@
               <span class="text-xs font-bold uppercase tracking-wider text-amber-300">Sprint Lock Requirements</span>
               <span id="gate-status-pill" class="text-xs font-semibold px-2 py-0.5 rounded-md bg-rose-500/15 text-rose-300 border border-rose-500/40">Locked</span>
             </div>
-            <div id="browser-gate-controls" class="space-y-2">
-              <label class="tap-label flex items-center gap-2.5 text-sm text-slate-200 cursor-pointer select-none">
-                <input id="chk-dnd-ready" type="checkbox" class="w-5 h-5 rounded accent-olive shrink-0" />
-                <span><strong>Do Not Disturb (DND)</strong> is ON on my phone</span>
-              </label>
-              <label class="tap-label flex items-center gap-2.5 text-sm text-slate-200 cursor-pointer select-none">
-                <input id="chk-pin-ready" type="checkbox" class="w-5 h-5 rounded accent-olive shrink-0" />
-                <span>This app is <strong>Pinned</strong> in Recents</span>
-              </label>
+            <div id="browser-gate-controls" class="p-2.5 rounded-lg bg-slate-950/60 border border-rose-500/30 text-xs text-rose-200">
+              <strong>Android App Required:</strong> Open this in the Psycholexicon Android APK so the system can verify real <strong>Do Not Disturb</strong> and <strong>App Pinning</strong> before starting.
             </div>
             <div id="native-gate-controls" class="hidden space-y-2">
               <div class="flex items-center justify-between gap-2 p-2.5 rounded-lg bg-slate-950/60 border border-slate-800">
@@ -1149,12 +1142,16 @@
         if (hasNativeBridge) {
           try {
             const st = JSON.parse(window.AndroidFocusBridge.getStatusJson());
-            $('native-dnd-status').textContent = st.dndOn ? 'Do Not Disturb: ON' : 'Do Not Disturb: OFF';
+            $('native-dnd-status').textContent = st.dndOn ? 'Do Not Disturb: ON' : (st.dndPermission === false ? 'DND Permission Needed' : 'Do Not Disturb: OFF');
             $('native-pin-status').textContent = st.pinned ? 'App Pinning: PINNED' : 'App Pinning: NOT PINNED';
+            $('btn-native-dnd').textContent = st.dndOn ? 'DND Active ✓' : (st.dndPermission === false ? 'Grant DND Access' : 'Turn On DND');
+            $('btn-native-dnd').disabled = Boolean(st.dndOn);
+            $('btn-native-pin').textContent = st.pinned ? 'Pinned ✓' : 'Pin App Now';
+            $('btn-native-pin').disabled = Boolean(st.pinned);
             return Boolean(st.dndOn && st.pinned);
           } catch (e) { return false; }
         }
-        return $('chk-dnd-ready').checked && $('chk-pin-ready').checked;
+        return false;
       }
 
       function renderTierUI() {
@@ -1378,6 +1375,12 @@
       if (hasNativeBridge) {
         $('browser-gate-controls').classList.add('hidden');
         $('native-gate-controls').classList.remove('hidden');
+        window.refreshNativeFocusStatus = () => {
+          if (!state.active && state.tier === 'pro' && store.isPro) updateStartGateUI();
+        };
+        window.onNativeBackPressed = () => {
+          if (state.active && state.tier === 'pro') $('btn-sprint-lock').click();
+        };
         $('btn-native-dnd').addEventListener('click', () => {
           window.AndroidFocusBridge.enableDnd();
           setTimeout(updateStartGateUI, 350);
@@ -1406,8 +1409,6 @@
         }, 1000);
       }
 
-      $('chk-dnd-ready').addEventListener('change', updateStartGateUI);
-      $('chk-pin-ready').addEventListener('change', updateStartGateUI);
 
       document.querySelectorAll('.dur-btn').forEach(btn => {
         btn.addEventListener('click', () => {
@@ -1935,8 +1936,6 @@
         } else {
           saveCurrentSettings();
         }
-        $('chk-dnd-ready').checked = false;
-        $('chk-pin-ready').checked = false;
         renderTierUI();
         showView('summary');
       }
