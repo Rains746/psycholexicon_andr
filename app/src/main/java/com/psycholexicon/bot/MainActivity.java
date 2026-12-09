@@ -83,6 +83,17 @@ public class MainActivity extends AppCompatActivity {
         public void setSprintLocked(boolean locked) {
             sprintLocked = locked;
         }
+
+        @SuppressLint("HardwareIds")
+        @JavascriptInterface
+        public String getDeviceId() {
+            try {
+                String id = Settings.Secure.getString(getContentResolver(), Settings.Secure.ANDROID_ID);
+                return id != null ? id : "";
+            } catch (Exception ignored) {
+                return "";
+            }
+        }
     }
 
     @SuppressLint("SetJavaScriptEnabled")

@@ -432,7 +432,7 @@
       <!-- Main Game Setup Card (shown in Free Mode OR when Pro is unlocked) -->
       <div id="game-setup-card" class="glass-card rounded-2xl p-5 sm:p-6 shadow-xl">
         <div class="flex items-center justify-between gap-2 mb-4">
-          <h2 id="setup-heading" class="text-xl sm:text-2xl font-bold text-white">Free Game</h2>
+          <div><h2 id="setup-heading" class="text-xl sm:text-2xl font-bold text-white">Free Game</h2><p id="setup-tier-note" class="text-xs text-slate-400 mt-0.5">Free Trial: 50 questions • Subscription: 10,500 questions</p></div>
           <div class="flex items-center gap-2">
             <span id="pro-plan-pill" class="hidden px-2.5 py-1 rounded-lg bg-olive-600/20 border border-olive-500/30 text-olive-300 font-semibold text-xs">1 Month</span>
             <button id="btn-view-agreement" type="button" class="hidden px-2.5 py-1.5 rounded-lg bg-slate-900 border border-slate-700 text-slate-300 font-semibold text-xs">
@@ -607,7 +607,7 @@
           </div>
           <div class="text-xs text-slate-400">
             <div class="font-semibold text-slate-200" id="sprint-progress-text">Q1 • 0 pts</div>
-            <div id="sprint-streak-text">Streak: 0</div>
+            <div id="sprint-streak-text">🔥 Streak: 0</div>
           </div>
         </div>
         <div class="flex items-center gap-2">
@@ -699,12 +699,19 @@
           </div>
         </div>
 
-        <div class="flex flex-wrap justify-center gap-3">
-          <button id="btn-another-sprint" type="button" class="px-5 py-3 rounded-xl bg-olive-600 text-white font-bold text-sm">
-            Start Another
+        <p class="text-xs text-slate-400 mb-3">Choose an option to proceed:</p>
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
+          <button id="btn-summary-save" type="button" class="px-4 py-3 rounded-xl bg-slate-900 border border-olive-500 text-olive-300 font-bold text-sm">
+            Save Game
           </button>
-          <button id="btn-summary-home" type="button" class="px-5 py-3 rounded-xl bg-slate-800 text-slate-200 font-semibold text-sm">
-            Back to Setup
+          <button id="btn-summary-new" type="button" class="px-4 py-3 rounded-xl bg-olive-600 text-white font-bold text-sm">
+            New Game
+          </button>
+          <button id="btn-summary-continue" type="button" class="px-4 py-3 rounded-xl bg-emerald-600/25 border border-emerald-500/40 text-emerald-200 font-bold text-sm">
+            Continue
+          </button>
+          <button id="btn-summary-home" type="button" class="px-4 py-3 rounded-xl bg-slate-800 text-slate-200 font-semibold text-sm">
+            Back
           </button>
         </div>
       </div>
@@ -803,6 +810,18 @@
         explanation: r[5],
         hints: r[6] || []
       }));
+      const FREE_TRIAL_LIMIT = 50;
+      const FREE_ITEMS = (() => {
+        const picked = [];
+        const usedIds = new Set();
+        for (let pass = 0; pass < 3 && picked.length < FREE_TRIAL_LIMIT; pass++) {
+          for (let c = 0; c < CATS.length && picked.length < FREE_TRIAL_LIMIT; c++) {
+            const match = ITEMS.find(q => q.catIdx === c && !usedIds.has(q.id));
+            if (match) { usedIds.add(match.id); picked.push(match); }
+          }
+        }
+        return picked;
+      })();
 
       const STORAGE_KEY = 'psycholexicon_focus_v2';
       function loadStore() {
@@ -829,6 +848,8 @@
           agreementAccepted: false,
           agreementName: '',
           agreementDate: '',
+          deviceId: '',
+          keyDevices: {},
           savedGame: null,
           saved: { durationMins: 10, mode: 'mcq', category: 'ALL', difficulty: 'ALL' }
         };
@@ -1104,6 +1125,57 @@
       // FREE vs PRO TIER & ACTIVATION
       // ========================
       const hasNativeBridge = typeof window.AndroidFocusBridge !== 'undefined';
+      const MAX_KEY_DEVICES = 2;
+      const KEY_REGISTRY_URL = '';
+
+      function getDeviceId() {
+        if (hasNativeBridge && typeof window.AndroidFocusBridge.getDeviceId === 'function') {
+          try {
+            const nativeId = window.AndroidFocusBridge.getDeviceId();
+            if (nativeId) {
+              if (store.deviceId !== nativeId) { store.deviceId = nativeId; saveStore(store); }
+              return nativeId;
+            }
+          } catch (e) {}
+        }
+        if (!store.deviceId) {
+          store.deviceId = 'dev-' + Math.random().toString(36).slice(2, 10) + '-' + Date.now().toString(36);
+          saveStore(store);
+        }
+        return store.deviceId;
+      }
+
+      async function registerKeyDevice(key, deviceId) {
+        if (!store.keyDevices || typeof store.keyDevices !== 'object') store.keyDevices = {};
+        const localList = Array.isArray(store.keyDevices[key]) ? store.keyDevices[key] : [];
+        if (!localList.includes(deviceId) && localList.length >= MAX_KEY_DEVICES) {
+          return { ok: false, reason: `Device limit reached: one key cannot be shared on more than ${MAX_KEY_DEVICES} devices.` };
+        }
+        if (KEY_REGISTRY_URL) {
+          try {
+            const res = await fetch(`${KEY_REGISTRY_URL.replace(/\/$/, '')}/keys/${encodeURIComponent(key)}.json`);
+            const remote = res.ok ? await res.json() : null;
+            const devices = Array.isArray(remote && remote.devices) ? remote.devices : [];
+            if (!devices.includes(deviceId) && devices.length >= MAX_KEY_DEVICES) {
+              return { ok: false, reason: `Device limit reached: this key is already active on ${MAX_KEY_DEVICES} devices.` };
+            }
+            if (!devices.includes(deviceId)) {
+              devices.push(deviceId);
+              await fetch(`${KEY_REGISTRY_URL.replace(/\/$/, '')}/keys/${encodeURIComponent(key)}.json`, {
+                method: 'PUT',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ devices, updatedAt: Date.now() })
+              });
+            }
+          } catch (e) {}
+        }
+        if (!localList.includes(deviceId)) {
+          localList.push(deviceId);
+          store.keyDevices[key] = localList.slice(0, MAX_KEY_DEVICES);
+          saveStore(store);
+        }
+        return { ok: true };
+      }
 
       function computeKeySig(code4) {
         const s = `${code4}:PSYCH_MOD_2026_KEY`;
@@ -1173,25 +1245,28 @@
 
         if (isProTab) {
           $('setup-heading').textContent = 'Subscription';
+          $('setup-tier-note').textContent = `Full Bank: ${ITEMS.length.toLocaleString()} questions • Max 2 devices per key`;
           $('pro-plan-pill').textContent = PLAN_LABELS[store.proPlan || '1m'] || '1 Month';
           $('pro-plan-pill').classList.remove('hidden');
           $('btn-view-agreement').classList.remove('hidden');
           $('duration-section').classList.remove('hidden');
           $('mode-section').classList.remove('hidden');
           $('pro-focus-section').classList.remove('hidden');
-          if (store.savedGame) {
-            $('pro-saved-banner').classList.remove('hidden');
-            $('saved-meta-text').textContent = `${store.savedGame.category === 'ALL' ? 'Mixed' : store.savedGame.category} • ${formatTime(store.savedGame.timeLeftSec)} left`;
-          } else {
-            $('pro-saved-banner').classList.add('hidden');
-          }
         } else {
           $('setup-heading').textContent = 'Free Game';
+          $('setup-tier-note').textContent = `Free Trial: ${FREE_ITEMS.length} questions • Subscribe for all ${ITEMS.length.toLocaleString()}`;
           $('pro-plan-pill').classList.add('hidden');
           $('btn-view-agreement').classList.add('hidden');
           $('duration-section').classList.add('hidden');
           $('mode-section').classList.add('hidden');
           $('pro-focus-section').classList.add('hidden');
+        }
+        const savedTier = store.savedGame ? (store.savedGame.tier || 'pro') : null;
+        if (store.savedGame && savedTier === state.tier) {
+          $('pro-saved-banner').classList.remove('hidden');
+          const timeInfo = store.savedGame.durationMins > 0 ? `${formatTime(store.savedGame.timeLeftSec)} left` : `${store.savedGame.solved || 0} solved`;
+          $('saved-meta-text').textContent = `${store.savedGame.category === 'ALL' ? 'Mixed' : store.savedGame.category} • ${timeInfo}`;
+        } else {
           $('pro-saved-banner').classList.add('hidden');
         }
         updateStartGateUI();
@@ -1345,9 +1420,17 @@
         setTimeout(() => { $('btn-copy-agreement').textContent = 'Copy Receipt'; }, 1800);
       });
 
-      $('btn-activate-pro').addEventListener('click', () => {
+      $('btn-activate-pro').addEventListener('click', async () => {
         const val = $('pro-key-input').value.trim().toUpperCase();
         if (isValidProKey(val, state.selectedPlan)) {
+          const deviceId = getDeviceId();
+          const reg = await registerKeyDevice(val, deviceId);
+          if (!reg.ok) {
+            $('pro-key-error').textContent = reg.reason;
+            $('pro-key-error').classList.remove('hidden');
+            playTone('bad');
+            return;
+          }
           const days = PLAN_DAYS[state.selectedPlan] || 30;
           const expMs = Date.now() + days * 86400000;
           store.isPro = true;
@@ -1540,6 +1623,7 @@
       }
 
       function buildOrderedPool(mistakeDrill) {
+        const sourceItems = state.tier === 'free' ? FREE_ITEMS : ITEMS;
         if (!Array.isArray(store.seenIds)) store.seenIds = [];
         const seenSet = new Set(store.seenIds);
         const prioritizeUnseen = arr => {
@@ -1549,8 +1633,8 @@
         };
         if (mistakeDrill) {
           const mIds = new Set(store.mistakes.map(m => m.id));
-          const mItems = ITEMS.filter(q => mIds.has(q.id));
-          return mItems.length ? shuffle(mItems) : prioritizeUnseen(ITEMS);
+          const mItems = sourceItems.filter(q => mIds.has(q.id));
+          return mItems.length ? shuffle(mItems) : prioritizeUnseen(sourceItems);
         }
         const orderedPool = [];
         const used = new Set();
@@ -1559,15 +1643,11 @@
             if (!used.has(q.id)) { used.add(q.id); orderedPool.push(q); }
           });
         };
-        pushTier(ITEMS.filter(q => (state.category === 'ALL' || q.category === state.category) && (state.difficulty === 'ALL' || q.difficulty === state.difficulty)));
-        if (state.category !== 'ALL') pushTier(ITEMS.filter(q => q.category === state.category));
-        if (state.difficulty !== 'ALL') pushTier(ITEMS.filter(q => q.difficulty === state.difficulty));
-        pushTier(ITEMS);
-        if (state.tier === 'free') {
-          const ctOnly = orderedPool.filter(q => q.id.includes('-CT') || q.id.startsWith('UGC-UNIT-'));
-          return (ctOnly.length >= 50 ? ctOnly : orderedPool).slice(0, 50);
-        }
-        return orderedPool;
+        pushTier(sourceItems.filter(q => (state.category === 'ALL' || q.category === state.category) && (state.difficulty === 'ALL' || q.difficulty === state.difficulty)));
+        if (state.category !== 'ALL') pushTier(sourceItems.filter(q => q.category === state.category));
+        if (state.difficulty !== 'ALL') pushTier(sourceItems.filter(q => q.difficulty === state.difficulty));
+        pushTier(sourceItems);
+        return state.tier === 'free' ? orderedPool.slice(0, FREE_TRIAL_LIMIT) : orderedPool;
       }
 
       function saveProGameAndExit() {
@@ -1686,7 +1766,7 @@
       function updateSprintHUD() {
         $('sprint-timer-badge').textContent = formatTime(state.timeLeftSec);
         $('sprint-progress-text').textContent = `Q${state.solved + (state.answeredThisQ ? 0 : 1)} • ${state.score} pts`;
-        $('sprint-streak-text').textContent = `Streak: ${state.streak}`;
+        $('sprint-streak-text').textContent = `🔥 Streak: ${state.streak}`;
         const pct = state.durationMins > 0 ? Math.max(0, (state.timeLeftSec / state.totalSprintSec) * 100) : 100;
         $('sprint-time-bar').style.width = `${pct}%`;
       }
@@ -1904,7 +1984,11 @@
         $('sum-score').textContent = state.score;
         $('summary-subheading').textContent = state.durationMins > 0
           ? `Completed ${state.durationMins}-minute session (${state.correct}/${state.solved} correct).`
-          : `Completed ${state.solved} practice questions.`;
+          : (state.tier === 'free'
+              ? `Completed ${state.solved}/${FREE_TRIAL_LIMIT} Free Trial questions (${state.correct} correct).`
+              : `Completed ${state.solved} practice questions (${state.correct} correct).`);
+        const saveBtn = $('btn-summary-save');
+        if (saveBtn) { saveBtn.textContent = 'Save Game'; saveBtn.disabled = false; }
 
         const missedWrap = $('summary-missed-wrap');
         const missedList = $('summary-missed-list');
@@ -1975,8 +2059,51 @@
         saveStore(store);
         renderTierUI();
       });
-      $('btn-another-sprint').addEventListener('click', () => { showView('setup'); renderTierUI(); });
-      $('btn-summary-home').addEventListener('click', () => { showView('landing'); renderTierUI(); });
+      $('btn-summary-save').addEventListener('click', () => {
+        store.savedGame = {
+          tier: state.tier,
+          durationMins: state.durationMins,
+          mode: state.mode,
+          category: state.category,
+          difficulty: state.difficulty,
+          timeLeftSec: state.durationMins > 0 ? (state.timeLeftSec > 0 ? state.timeLeftSec : state.totalSprintSec) : 0,
+          totalSprintSec: state.totalSprintSec,
+          elapsedSec: state.elapsedSec,
+          solved: state.solved,
+          correct: state.correct,
+          streak: state.streak,
+          bestStreak: state.bestStreak,
+          score: state.score
+        };
+        saveStore(store);
+        $('btn-summary-save').textContent = 'Saved ✓';
+        $('btn-summary-save').disabled = true;
+        playTone('good');
+      });
+      $('btn-summary-new').addEventListener('click', () => {
+        ensureAudioReady();
+        store.savedGame = null;
+        saveStore(store);
+        startSprint(false, null);
+      });
+      $('btn-summary-continue').addEventListener('click', () => {
+        ensureAudioReady();
+        startSprint(state.mistakeDrill, {
+          durationMins: state.durationMins,
+          mode: state.mode,
+          category: state.category,
+          difficulty: state.difficulty,
+          totalSprintSec: state.totalSprintSec,
+          timeLeftSec: state.durationMins > 0 ? (state.timeLeftSec > 0 ? state.timeLeftSec : state.totalSprintSec) : 0,
+          elapsedSec: state.elapsedSec,
+          solved: state.solved,
+          correct: state.correct,
+          streak: state.streak,
+          bestStreak: state.bestStreak,
+          score: state.score
+        });
+      });
+      $('btn-summary-home').addEventListener('click', () => { renderTierUI(); showView('setup'); });
       $('btn-stats-nav').addEventListener('click', () => { renderStatsView(); showView('stats'); });
       $('btn-stats-nav-mobile').addEventListener('click', () => { closeMobileMenu(); renderStatsView(); showView('stats'); });
       $('btn-stats-back').addEventListener('click', () => showView('landing'));
