@@ -401,7 +401,7 @@
         </div>
         <h2 class="text-xl font-bold text-white">Buy Subscription</h2>
         <p class="text-sm text-slate-300">
-          Choose a plan to unlock <strong>Lock Mode</strong> (DND &amp; App Pinning lock), timed sprints, and <strong>Save &amp; Resume Game</strong>. Contact the moderator after payment to receive your key.
+          <strong>Manual Payment Only:</strong> Choose a plan below, pay the owner manually, and enter the personal key issued exclusively by the owner to unlock <strong>Lock Mode</strong>, timed sprints, and <strong>Save &amp; Resume Game</strong>.
         </p>
         <div>
           <label class="block text-xs font-semibold uppercase tracking-wider text-slate-400 mb-2">Select Plan</label>
@@ -421,7 +421,7 @@
           </div>
         </div>
         <div class="space-y-2.5">
-          <input id="pro-key-input" type="text" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="Enter key (e.g. PRO-XXXX-XXXX)" class="rounded-xl bg-slate-950 border border-slate-700 text-white px-4 py-3 text-sm" />
+          <input id="pro-key-input" type="text" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="Enter owner-issued key (e.g. PRO-1MXX-XXXX)" class="rounded-xl bg-slate-950 border border-slate-700 text-white px-4 py-3 text-sm" />
           <p id="pro-key-error" class="hidden text-xs text-rose-300 font-medium"></p>
           <button id="btn-activate-pro" type="button" class="w-full px-5 rounded-xl neon-rgb-btn text-white transition flex items-center justify-center gap-2">
             <span>Activate Subscription</span>
@@ -831,6 +831,7 @@
           isPro: false,
           proKey: '',
           proPlan: '1m',
+          proExpiresTs: 0,
           proExpiresAt: '',
           agreementAccepted: false,
           agreementName: '',
@@ -1126,11 +1127,21 @@
         return out;
       }
 
-      function isValidProKey(key) {
+      function isValidProKey(key, selectedPlan) {
         const cleaned = key.trim().toUpperCase();
         const m = /^(PRO|IDGR)-([A-Z0-9]{4})-([A-Z0-9]{4})$/.exec(cleaned);
         if (!m) return false;
-        return m[3] === computeKeySig(m[2]);
+        if (m[3] !== computeKeySig(m[2])) return false;
+        const prefix = m[2].slice(0, 2);
+        if ((prefix === '1M' || prefix === '3M' || prefix === '1Y') && selectedPlan) {
+          return prefix === selectedPlan.toUpperCase();
+        }
+        return true;
+      }
+      if (store.isPro && store.proExpiresTs && Date.now() > store.proExpiresTs) {
+        store.isPro = false;
+        store.agreementAccepted = false;
+        saveStore(store);
       }
 
       function isPreSprintGateReady() {
@@ -1339,12 +1350,14 @@
 
       $('btn-activate-pro').addEventListener('click', () => {
         const val = $('pro-key-input').value.trim().toUpperCase();
-        if (isValidProKey(val)) {
+        if (isValidProKey(val, state.selectedPlan)) {
           const days = PLAN_DAYS[state.selectedPlan] || 30;
+          const expMs = Date.now() + days * 86400000;
           store.isPro = true;
           store.proKey = val;
           store.proPlan = state.selectedPlan;
-          store.proExpiresAt = new Date(Date.now() + days * 86400000).toLocaleDateString(undefined, { year: 'numeric', month: 'short', day: 'numeric' });
+          store.proExpiresTs = expMs;
+          store.proExpiresAt = new Date(expMs).toLocaleDateString(undefined, { year: 'numeric', month: 'short', day: 'numeric' });
           saveStore(store);
           $('pro-key-error').classList.add('hidden');
           playTone('done');
@@ -1356,7 +1369,7 @@
             showView('setup');
           }
         } else {
-          $('pro-key-error').textContent = 'Invalid key format. Contact moderator after payment for a valid PRO-XXXX-XXXX or IDgr-XXXX-XXXX key.';
+          $('pro-key-error').textContent = 'Invalid or mismatched key. Only keys issued by the owner after manual payment for this plan are valid.';
           $('pro-key-error').classList.remove('hidden');
           playTone('bad');
         }
