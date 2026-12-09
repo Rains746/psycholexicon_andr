@@ -401,13 +401,30 @@
         </div>
         <h2 class="text-xl font-bold text-white">Buy Subscription</h2>
         <p class="text-sm text-slate-300">
-          Subscribe to unlock <strong>Lock Mode</strong> (DND &amp; App Pinning lock), timed sprints, and <strong>Save &amp; Resume Game</strong>. Contact the moderator after payment to receive your subscription key.
+          Choose a plan to unlock <strong>Lock Mode</strong> (DND &amp; App Pinning lock), timed sprints, and <strong>Save &amp; Resume Game</strong>. Contact the moderator after payment to receive your key.
         </p>
+        <div>
+          <label class="block text-xs font-semibold uppercase tracking-wider text-slate-400 mb-2">Select Plan</label>
+          <div id="plan-grid" class="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+            <button type="button" data-plan="1m" class="plan-btn p-3 rounded-xl border text-left bg-olive-600/20 border-olive-500 text-white">
+              <div class="text-sm font-bold">1 Month</div>
+              <div class="text-xs text-slate-300 mt-0.5">30 Days Access</div>
+            </button>
+            <button type="button" data-plan="3m" class="plan-btn p-3 rounded-xl border text-left bg-slate-900/90 border-slate-800 text-slate-300">
+              <div class="text-sm font-bold">3 Months</div>
+              <div class="text-xs text-slate-400 mt-0.5">90 Days Access</div>
+            </button>
+            <button type="button" data-plan="1y" class="plan-btn p-3 rounded-xl border text-left bg-slate-900/90 border-slate-800 text-slate-300">
+              <div class="text-sm font-bold">1 Year</div>
+              <div class="text-xs text-slate-400 mt-0.5">365 Days Access</div>
+            </button>
+          </div>
+        </div>
         <div class="space-y-2.5">
           <input id="pro-key-input" type="text" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="Enter key (e.g. PRO-XXXX-XXXX)" class="rounded-xl bg-slate-950 border border-slate-700 text-white px-4 py-3 text-sm" />
           <p id="pro-key-error" class="hidden text-xs text-rose-300 font-medium"></p>
-          <button id="btn-activate-pro" type="button" class="w-full py-3 px-4 rounded-xl bg-gradient-to-r text-white font-bold text-sm shadow-lg">
-            Activate Subscription
+          <button id="btn-activate-pro" type="button" class="w-full px-5 rounded-xl neon-rgb-btn text-white transition flex items-center justify-center gap-2">
+            <span>Activate Subscription</span>
           </button>
         </div>
       </div>
@@ -417,6 +434,7 @@
         <div class="flex items-center justify-between gap-2 mb-4">
           <h2 id="setup-heading" class="text-xl sm:text-2xl font-bold text-white">Free Game</h2>
           <div class="flex items-center gap-2">
+            <span id="pro-plan-pill" class="hidden px-2.5 py-1 rounded-lg bg-olive-600/20 border border-olive-500/30 text-olive-300 font-semibold text-xs">1 Month</span>
             <button id="btn-view-agreement" type="button" class="hidden px-2.5 py-1.5 rounded-lg bg-slate-900 border border-slate-700 text-slate-300 font-semibold text-xs">
               Agreement
             </button>
@@ -812,6 +830,8 @@
           seenIds: [],
           isPro: false,
           proKey: '',
+          proPlan: '1m',
+          proExpiresAt: '',
           agreementAccepted: false,
           agreementName: '',
           agreementDate: '',
@@ -826,6 +846,7 @@
 
       const state = {
         tier: 'free', // 'free' | 'pro'
+        selectedPlan: '1m',
         durationMins: 10,
         mode: 'mcq',
         category: 'ALL',
@@ -1144,6 +1165,8 @@
 
         if (isProTab) {
           $('setup-heading').textContent = 'Subscription';
+          $('pro-plan-pill').textContent = PLAN_LABELS[store.proPlan || '1m'] || '1 Month';
+          $('pro-plan-pill').classList.remove('hidden');
           $('btn-view-agreement').classList.remove('hidden');
           $('duration-section').classList.remove('hidden');
           $('mode-section').classList.remove('hidden');
@@ -1156,6 +1179,7 @@
           }
         } else {
           $('setup-heading').textContent = 'Free Game';
+          $('pro-plan-pill').classList.add('hidden');
           $('btn-view-agreement').classList.add('hidden');
           $('duration-section').classList.add('hidden');
           $('mode-section').classList.add('hidden');
@@ -1198,14 +1222,37 @@
       showView('landing');
         showView('setup');
       });
+      const PLAN_LABELS = { '1m': '1 Month', '3m': '3 Months', '1y': '1 Year' };
+      const PLAN_DAYS = { '1m': 30, '3m': 90, '1y': 365 };
+
+      function syncPlanButtons() {
+        document.querySelectorAll('.plan-btn').forEach(b => {
+          const active = b.dataset.plan === state.selectedPlan;
+          b.className = active
+            ? 'plan-btn p-3 rounded-xl border text-left bg-olive-600/20 border-olive-500 text-white'
+            : 'plan-btn p-3 rounded-xl border text-left bg-slate-900/90 border-slate-800 text-slate-300';
+        });
+        $('btn-activate-pro').innerHTML = `<span>Activate Subscription (${PLAN_LABELS[state.selectedPlan]})</span>`;
+      }
+      document.querySelectorAll('.plan-btn').forEach(b => {
+        b.addEventListener('click', () => {
+          state.selectedPlan = b.dataset.plan;
+          syncPlanButtons();
+          playTone('tap');
+        });
+      });
+      syncPlanButtons();
+
       function renderAgreementView() {
-        $('agreement-key-badge').textContent = store.proKey ? `Key: ${store.proKey}` : 'Plan Activated';
+        const planLabel = PLAN_LABELS[store.proPlan || state.selectedPlan || '1m'] || '1 Month';
+        $('agreement-key-badge').textContent = store.proKey ? `${planLabel} • ${store.proKey}` : `${planLabel} Plan`;
         $('agreement-error').classList.add('hidden');
         if (store.agreementAccepted) {
           $('agreement-status-badge').textContent = 'Signed';
           $('agreement-status-badge').className = 'px-2.5 py-1 rounded-full text-xs font-semibold bg-emerald-500/15 text-emerald-300 border border-emerald-500/30';
           $('agreement-signed-banner').classList.remove('hidden');
-          $('agreement-signed-meta').textContent = `Signed by ${store.agreementName || 'Subscriber'} on ${store.agreementDate || 'file'}`;
+          const expTxt = store.proExpiresAt ? ` • Valid until ${store.proExpiresAt}` : '';
+          $('agreement-signed-meta').textContent = `${planLabel} Plan • Signed by ${store.agreementName || 'Subscriber'} on ${store.agreementDate || 'file'}${expTxt}`;
           $('agreement-form-fields').classList.add('hidden');
           $('btn-accept-agreement').innerHTML = '<span>Continue to Subscription</span>';
           $('btn-copy-agreement').classList.remove('hidden');
@@ -1274,7 +1321,8 @@
       });
 
       $('btn-copy-agreement').addEventListener('click', () => {
-        const txt = `Psycholexicon Subscription Agreement\nSubscriber: ${store.agreementName || 'Subscriber'}\nDate: ${store.agreementDate || ''}\nKey: ${store.proKey || 'Active'}\nStatus: Accepted & Active`;
+        const planLabel = PLAN_LABELS[store.proPlan || '1m'] || '1 Month';
+        const txt = `Psycholexicon Subscription Agreement\nPlan: ${planLabel}\nSubscriber: ${store.agreementName || 'Subscriber'}\nDate: ${store.agreementDate || ''}\nValid Until: ${store.proExpiresAt || 'Active'}\nKey: ${store.proKey || 'Active'}\nStatus: Accepted & Active`;
         if (navigator.clipboard && navigator.clipboard.writeText) {
           navigator.clipboard.writeText(txt).catch(() => {});
         } else {
@@ -1292,8 +1340,11 @@
       $('btn-activate-pro').addEventListener('click', () => {
         const val = $('pro-key-input').value.trim().toUpperCase();
         if (isValidProKey(val)) {
+          const days = PLAN_DAYS[state.selectedPlan] || 30;
           store.isPro = true;
           store.proKey = val;
+          store.proPlan = state.selectedPlan;
+          store.proExpiresAt = new Date(Date.now() + days * 86400000).toLocaleDateString(undefined, { year: 'numeric', month: 'short', day: 'numeric' });
           saveStore(store);
           $('pro-key-error').classList.add('hidden');
           playTone('done');
