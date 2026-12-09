@@ -17,6 +17,7 @@
       background-color: #070807;
       color: #f4f5f0;
       min-height: 100vh;
+      min-height: 100dvh;
       max-width: 100%;
       overflow-x: hidden;
       display: flex;
@@ -93,6 +94,7 @@
     .max-w-3xl { max-width: 48rem; }
     .max-w-sm { max-width: 24rem; }
     .mx-auto { margin-left: auto; margin-right: auto; }
+    .my-auto { margin-top: auto; margin-bottom: auto; }
     .flex { display: flex; }
     .inline-flex { display: inline-flex; }
     .grid { display: grid; }
@@ -262,6 +264,8 @@
     .shadow-xl { box-shadow: 0 20px 25px -5px rgba(0,0,0,0.5); }
     .opacity-60 { opacity: 0.6; }
     .overflow-hidden { overflow: hidden; }
+    .overflow-y-auto { overflow-y: auto; }
+    .max-h-56 { max-height: 14rem; }
     .sticky { position: sticky; }
     .relative { position: relative; }
     .fixed { position: fixed; }
@@ -377,8 +381,8 @@
     </section>
 
     <!-- VIEW 1B: SETUP (Shown only after choosing Free Game or Buy Subscription) -->
-    <section id="view-setup" class="hidden space-y-4">
-      <div class="flex items-center justify-between gap-2">
+    <section id="view-setup" class="hidden flex-1 flex flex-col">
+      <div class="flex items-center justify-between gap-2 shrink-0">
         <button id="btn-back-landing" type="button" class="px-3.5 py-2 rounded-xl bg-slate-900 border border-slate-800 text-slate-200 text-sm font-semibold">
           ← Back
         </button>
@@ -386,6 +390,8 @@
           Music: On
         </button>
       </div>
+      <div class="flex-1 flex flex-col">
+      <div class="my-auto w-full py-5">
 
       <!-- Pro Activation Gate (shown when Pro tab selected & not yet unlocked) -->
       <div id="pro-unlock-card" class="hidden glass-card rounded-2xl p-5 sm:p-6 space-y-4">
@@ -410,9 +416,14 @@
       <div id="game-setup-card" class="glass-card rounded-2xl p-5 sm:p-6 shadow-xl">
         <div class="flex items-center justify-between gap-2 mb-4">
           <h2 id="setup-heading" class="text-xl sm:text-2xl font-bold text-white">Free Game</h2>
-          <button id="btn-drill-mistakes-home" type="button" class="px-3 py-1.5 rounded-lg bg-amber-500/15 border border-amber-500/30 text-amber-300 font-semibold text-xs hidden">
-            Drill Mistakes (<span id="home-mistake-count">0</span>)
-          </button>
+          <div class="flex items-center gap-2">
+            <button id="btn-view-agreement" type="button" class="hidden px-2.5 py-1.5 rounded-lg bg-slate-900 border border-slate-700 text-slate-300 font-semibold text-xs">
+              Agreement
+            </button>
+            <button id="btn-drill-mistakes-home" type="button" class="px-3 py-1.5 rounded-lg bg-amber-500/15 border border-amber-500/30 text-amber-300 font-semibold text-xs hidden">
+              Drill Mistakes (<span id="home-mistake-count">0</span>)
+            </button>
+          </div>
         </div>
 
         <!-- Saved Game Resume Banner (Pro Only) -->
@@ -516,6 +527,64 @@
           <span>Start</span>
         </button>
       </div>
+      </div>
+      </div>
+    </section>
+
+    <!-- VIEW 1C: SUBSCRIPTION AGREEMENT -->
+    <section id="view-agreement" class="hidden flex-1 flex flex-col">
+      <div class="flex items-center justify-between gap-2 shrink-0">
+        <button id="btn-agreement-back" type="button" class="px-3.5 py-2 rounded-xl bg-slate-900 border border-slate-800 text-slate-200 text-sm font-semibold">
+          ← Back
+        </button>
+        <button id="btn-agreement-music" type="button" class="px-3 py-2 rounded-xl bg-slate-900 border border-slate-800 text-slate-300 text-xs font-medium">
+          Music: On
+        </button>
+      </div>
+      <div class="flex-1 flex flex-col">
+        <div class="my-auto w-full py-5">
+          <div class="glass-card rounded-2xl p-5 sm:p-6 space-y-4 shadow-xl">
+            <div class="flex items-center justify-between gap-2">
+              <span id="agreement-status-badge" class="px-2.5 py-1 rounded-full text-xs font-semibold bg-amber-500/15 text-amber-300 border border-amber-500/30">Action Required</span>
+              <span id="agreement-key-badge" class="text-xs text-slate-400">Plan Activated</span>
+            </div>
+            <div>
+              <h2 class="text-xl sm:text-2xl font-bold text-white">Subscription Agreement</h2>
+              <p class="text-xs sm:text-sm text-slate-400 mt-0.5">Review and accept your plan terms to unlock Subscription mode.</p>
+            </div>
+            <div class="max-h-56 overflow-y-auto rounded-xl bg-slate-950/60 border border-slate-800 p-3.5 space-y-2.5 text-xs sm:text-sm text-slate-300 leading-relaxed">
+              <p><strong>1. Plan Access:</strong> Your active subscription unlocks Timed &amp; Endless Sprints, Active Recall mode, Focus Lock (DND &amp; App Pinning), and Save &amp; Resume.</p>
+              <p><strong>2. Personal License:</strong> This subscription key is licensed for single-user personal study only and may not be shared, resold, or transferred.</p>
+              <p><strong>3. Focus Lock Commitment:</strong> Once a timed sprint begins in Subscription mode, exit is locked until the timer reaches <code>00:00</code> (or after 5 minutes via Save &amp; Exit).</p>
+              <p><strong>4. Local Data &amp; Privacy:</strong> Your scores, mistake bank, saved sessions, and signed agreement record are stored locally on your device.</p>
+              <p><strong>5. Educational Purpose:</strong> Psycholexicon is an independent psychology practice tool and does not guarantee specific exam scores or outcomes.</p>
+            </div>
+            <div id="agreement-signed-banner" class="hidden p-3.5 rounded-xl bg-emerald-500/15 border border-emerald-500/40 text-xs sm:text-sm text-emerald-100 space-y-1">
+              <div class="font-bold text-emerald-300">Agreement Signed &amp; Active</div>
+              <div id="agreement-signed-meta"></div>
+            </div>
+            <div id="agreement-form-fields" class="space-y-3">
+              <div>
+                <label for="agreement-name-input" class="block text-xs font-semibold uppercase tracking-wider text-slate-400 mb-1.5">Subscriber Full Name</label>
+                <input id="agreement-name-input" type="text" autocomplete="name" placeholder="Enter your full name to sign" class="rounded-xl bg-slate-950 border border-slate-700 text-white px-4 py-3 text-sm" />
+              </div>
+              <label class="tap-label flex items-center gap-2.5 text-xs sm:text-sm text-slate-200 cursor-pointer select-none">
+                <input id="chk-agreement-accept" type="checkbox" class="w-5 h-5 rounded accent-olive shrink-0" />
+                <span>I accept the <strong>Subscription Agreement</strong> and Focus Lock terms.</span>
+              </label>
+              <p id="agreement-error" class="hidden text-xs text-rose-300 font-medium"></p>
+            </div>
+            <div class="flex flex-col sm:flex-row gap-2.5">
+              <button id="btn-accept-agreement" type="button" class="flex-1 px-5 rounded-xl neon-rgb-btn text-white transition flex items-center justify-center gap-2">
+                <span>Accept &amp; Continue</span>
+              </button>
+              <button id="btn-copy-agreement" type="button" class="hidden px-4 py-3 rounded-xl bg-slate-900 border border-slate-700 text-slate-200 text-sm font-semibold">
+                Copy Receipt
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
     </section>
 
     <!-- VIEW 2: ACTIVE SESSION -->
@@ -591,7 +660,8 @@
     </section>
 
     <!-- VIEW 3: SUMMARY -->
-    <section id="view-summary" class="hidden space-y-5">
+    <section id="view-summary" class="hidden flex-1 flex flex-col">
+      <div class="my-auto w-full space-y-5">
       <div class="glass-card rounded-2xl p-6 text-center">
         <div class="w-14 h-14 mx-auto mb-3 rounded-2xl bg-emerald-500/15 border border-emerald-500/30 flex items-center justify-center text-2xl">
           
@@ -632,14 +702,17 @@
         <h3 class="text-sm font-bold uppercase tracking-wider text-amber-300 mb-3">Missed Terms to Review</h3>
         <div id="summary-missed-list" class="space-y-3"></div>
       </div>
+      </div>
     </section>
 
     <!-- VIEW 4: STATS & MISTAKE BANK -->
-    <section id="view-stats" class="hidden space-y-5">
-      <div class="flex items-center justify-between">
+    <section id="view-stats" class="hidden flex-1 flex flex-col">
+      <div class="flex items-center justify-between shrink-0">
         <h2 class="text-xl font-bold text-white">Your Progress &amp; Mistake Bank</h2>
         <button id="btn-stats-back" type="button" class="px-3 py-1.5 rounded-lg bg-slate-800 text-slate-200 text-xs font-semibold">← Back</button>
       </div>
+      <div class="flex-1 flex flex-col">
+      <div class="my-auto w-full space-y-5 py-5">
 
       <div class="grid grid-cols-3 gap-3">
         <div class="glass-card rounded-xl p-4 text-center">
@@ -671,6 +744,8 @@
         <div id="stats-mistake-list" class="space-y-2.5 text-sm text-slate-300">
           <p class="text-slate-500 text-xs">No mistakes saved yet.</p>
         </div>
+      </div>
+      </div>
       </div>
     </section>
 
@@ -726,6 +801,7 @@
             const p = JSON.parse(s);
             if (!Array.isArray(p.seenIds)) p.seenIds = [];
             if (!Array.isArray(p.mistakes)) p.mistakes = [];
+            if (typeof p.agreementAccepted !== 'boolean') p.agreementAccepted = false;
             return p;
           }
         } catch (e) {}
@@ -735,6 +811,10 @@
           mistakes: [],
           seenIds: [],
           isPro: false,
+          proKey: '',
+          agreementAccepted: false,
+          agreementName: '',
+          agreementDate: '',
           savedGame: null,
           saved: { durationMins: 10, mode: 'mcq', category: 'ALL', difficulty: 'ALL' }
         };
@@ -939,6 +1019,7 @@
       const views = {
         landing: $('view-landing'),
         setup: $('view-setup'),
+        agreement: $('view-agreement'),
         sprint: $('view-sprint'),
         summary: $('view-summary'),
         stats: $('view-stats')
@@ -1063,6 +1144,7 @@
 
         if (isProTab) {
           $('setup-heading').textContent = 'Subscription';
+          $('btn-view-agreement').classList.remove('hidden');
           $('duration-section').classList.remove('hidden');
           $('mode-section').classList.remove('hidden');
           $('pro-focus-section').classList.remove('hidden');
@@ -1074,6 +1156,7 @@
           }
         } else {
           $('setup-heading').textContent = 'Free Game';
+          $('btn-view-agreement').classList.add('hidden');
           $('duration-section').classList.add('hidden');
           $('mode-section').classList.add('hidden');
           $('pro-focus-section').classList.add('hidden');
@@ -1115,24 +1198,112 @@
       showView('landing');
         showView('setup');
       });
+      function renderAgreementView() {
+        $('agreement-key-badge').textContent = store.proKey ? `Key: ${store.proKey}` : 'Plan Activated';
+        $('agreement-error').classList.add('hidden');
+        if (store.agreementAccepted) {
+          $('agreement-status-badge').textContent = 'Signed';
+          $('agreement-status-badge').className = 'px-2.5 py-1 rounded-full text-xs font-semibold bg-emerald-500/15 text-emerald-300 border border-emerald-500/30';
+          $('agreement-signed-banner').classList.remove('hidden');
+          $('agreement-signed-meta').textContent = `Signed by ${store.agreementName || 'Subscriber'} on ${store.agreementDate || 'file'}`;
+          $('agreement-form-fields').classList.add('hidden');
+          $('btn-accept-agreement').innerHTML = '<span>Continue to Subscription</span>';
+          $('btn-copy-agreement').classList.remove('hidden');
+        } else {
+          $('agreement-status-badge').textContent = 'Action Required';
+          $('agreement-status-badge').className = 'px-2.5 py-1 rounded-full text-xs font-semibold bg-amber-500/15 text-amber-300 border border-amber-500/30';
+          $('agreement-signed-banner').classList.add('hidden');
+          $('agreement-form-fields').classList.remove('hidden');
+          $('btn-accept-agreement').innerHTML = '<span>Accept &amp; Continue</span>';
+          $('btn-copy-agreement').classList.add('hidden');
+        }
+      }
+
       $('tab-pro-tier').addEventListener('click', () => {
         state.tier = 'pro';
         renderTierUI();
-        showView('setup');
+        if (store.isPro && !store.agreementAccepted) {
+          renderAgreementView();
+          showView('agreement');
+        } else {
+          showView('setup');
+        }
       });
       $('btn-back-landing').addEventListener('click', () => showView('landing'));
       $('btn-landing-stats').addEventListener('click', () => { renderStatsView(); showView('stats'); });
       $('btn-landing-music').addEventListener('click', toggleMusic);
       $('btn-setup-music').addEventListener('click', toggleMusic);
+      $('btn-agreement-music').addEventListener('click', toggleMusic);
+      $('btn-agreement-back').addEventListener('click', () => {
+        if (store.agreementAccepted) {
+          renderTierUI();
+          showView('setup');
+        } else {
+          showView('landing');
+        }
+      });
+      $('btn-view-agreement').addEventListener('click', () => {
+        renderAgreementView();
+        showView('agreement');
+      });
+
+      $('btn-accept-agreement').addEventListener('click', () => {
+        if (store.agreementAccepted) {
+          renderTierUI();
+          showView('setup');
+          return;
+        }
+        const name = $('agreement-name-input').value.trim();
+        const checked = $('chk-agreement-accept').checked;
+        if (!name || !checked) {
+          $('agreement-error').textContent = !name
+            ? 'Please enter your full name to sign the agreement.'
+            : 'Please check the box to accept the Subscription Agreement.';
+          $('agreement-error').classList.remove('hidden');
+          playTone('bad');
+          return;
+        }
+        store.agreementAccepted = true;
+        store.agreementName = name;
+        store.agreementDate = new Date().toLocaleDateString(undefined, { year: 'numeric', month: 'short', day: 'numeric' });
+        saveStore(store);
+        $('agreement-error').classList.add('hidden');
+        playTone('done');
+        renderTierUI();
+        showView('setup');
+      });
+
+      $('btn-copy-agreement').addEventListener('click', () => {
+        const txt = `Psycholexicon Subscription Agreement\nSubscriber: ${store.agreementName || 'Subscriber'}\nDate: ${store.agreementDate || ''}\nKey: ${store.proKey || 'Active'}\nStatus: Accepted & Active`;
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(txt).catch(() => {});
+        } else {
+          const ta = document.createElement('textarea');
+          ta.value = txt;
+          document.body.appendChild(ta);
+          ta.select();
+          try { document.execCommand('copy'); } catch (e) {}
+          document.body.removeChild(ta);
+        }
+        $('btn-copy-agreement').textContent = 'Copied!';
+        setTimeout(() => { $('btn-copy-agreement').textContent = 'Copy Receipt'; }, 1800);
+      });
 
       $('btn-activate-pro').addEventListener('click', () => {
-        const val = $('pro-key-input').value;
+        const val = $('pro-key-input').value.trim().toUpperCase();
         if (isValidProKey(val)) {
           store.isPro = true;
+          store.proKey = val;
           saveStore(store);
           $('pro-key-error').classList.add('hidden');
           playTone('done');
-          renderTierUI();
+          if (!store.agreementAccepted) {
+            renderAgreementView();
+            showView('agreement');
+          } else {
+            renderTierUI();
+            showView('setup');
+          }
         } else {
           $('pro-key-error').textContent = 'Invalid key format. Contact moderator after payment for a valid PRO-XXXX-XXXX or IDgr-XXXX-XXXX key.';
           $('pro-key-error').classList.remove('hidden');
@@ -1209,6 +1380,7 @@
         $('btn-sprint-music').textContent = state.musicOn ? 'Music: On' : 'Music: Off';
         $('btn-landing-music').textContent = `Music: ${state.musicOn ? 'On' : 'Off'}`;
         $('btn-setup-music').textContent = `Music: ${state.musicOn ? 'On' : 'Off'}`;
+        $('btn-agreement-music').textContent = `Music: ${state.musicOn ? 'On' : 'Off'}`;
         if (state.musicOn && state.active) startBgMusic();
         else stopBgMusic();
       }
