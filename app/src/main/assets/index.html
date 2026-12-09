@@ -421,7 +421,7 @@
           </div>
         </div>
         <div class="space-y-2.5">
-          <input id="pro-key-input" type="text" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="Enter owner-issued key (e.g. PRO-1MXX-XXXX)" class="rounded-xl bg-slate-950 border border-slate-700 text-white px-4 py-3 text-sm" />
+          <input id="pro-key-input" type="text" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="Enter key (PRO / IDP / SQI-XXXX-XXXX)" class="rounded-xl bg-slate-950 border border-slate-700 text-white px-4 py-3 text-sm" />
           <p id="pro-key-error" class="hidden text-xs text-rose-300 font-medium"></p>
           <button id="btn-activate-pro" type="button" class="w-full px-5 rounded-xl neon-rgb-btn text-white transition flex items-center justify-center gap-2">
             <span>Activate Subscription</span>
@@ -1129,12 +1129,12 @@
 
       function isValidProKey(key, selectedPlan) {
         const cleaned = key.trim().toUpperCase();
-        const m = /^(PRO|IDGR)-([A-Z0-9]{4})-([A-Z0-9]{4})$/.exec(cleaned);
+        const m = /^(PRO|IDP|SQI)-([A-Z0-9]{4})-([A-Z0-9]{4})$/.exec(cleaned);
         if (!m) return false;
         if (m[3] !== computeKeySig(m[2])) return false;
-        const prefix = m[2].slice(0, 2);
-        if ((prefix === '1M' || prefix === '3M' || prefix === '1Y') && selectedPlan) {
-          return prefix === selectedPlan.toUpperCase();
+        const planByPrefix = { PRO: '1m', IDP: '3m', SQI: '1y' };
+        if (selectedPlan) {
+          return planByPrefix[m[1]] === selectedPlan;
         }
         return true;
       }
@@ -1369,7 +1369,7 @@
             showView('setup');
           }
         } else {
-          $('pro-key-error').textContent = 'Invalid or mismatched key. Only keys issued by the owner after manual payment for this plan are valid.';
+          $('pro-key-error').textContent = 'Invalid or mismatched key. Use PRO-XXXX-XXXX for 1 Month, IDP-XXXX-XXXX for 3 Months, or SQI-XXXX-XXXX for 1 Year.';
           $('pro-key-error').classList.remove('hidden');
           playTone('bad');
         }
