@@ -825,6 +825,9 @@
           <button id="btn-study-music" type="button" class="p-2 rounded-lg bg-slate-800/80 text-slate-300 text-xs">
             Music
           </button>
+          <button id="btn-study-save" type="button" class="px-2.5 py-1.5 rounded-lg bg-olive-600/20 border border-olive-500 text-olive-300 text-xs font-semibold">
+            Save
+          </button>
           <button id="btn-study-start-quiz" type="button" class="px-3 py-1.5 rounded-lg bg-olive-600 text-white text-xs font-bold">
             Start Quiz →
           </button>
@@ -1528,7 +1531,7 @@
 
         if (isProTab) {
           $('setup-heading').textContent = 'Subscription';
-          $('setup-tier-note').textContent = `Full Bank: ${ITEMS.length.toLocaleString()} questions • Max 2 devices per key`;
+          $('setup-tier-note').textContent = `All Plans (1M / 3M / 1Y): ${ITEMS.length.toLocaleString()} Qs • Reading + Quiz • Save & Resume`;
           $('pro-plan-pill').textContent = PLAN_LABELS[store.proPlan || '1m'] || '1 Month';
           $('pro-plan-pill').classList.remove('hidden');
           $('btn-view-agreement').classList.remove('hidden');
@@ -1548,8 +1551,11 @@
         const savedTier = store.savedGame ? (store.savedGame.tier || 'pro') : null;
         if (store.savedGame && savedTier === state.tier) {
           $('pro-saved-banner').classList.remove('hidden');
-          const timeInfo = store.savedGame.durationMins > 0 ? `${formatTime(store.savedGame.timeLeftSec)} left` : `${store.savedGame.solved || 0} solved`;
-          $('saved-meta-text').textContent = `${store.savedGame.category === 'ALL' ? 'Mixed' : store.savedGame.category} • ${timeInfo}`;
+          const catTxt = store.savedGame.category === 'ALL' ? 'Mixed' : store.savedGame.category;
+          const timeInfo = store.savedGame.phase === 'study'
+            ? `Reading ${formatTime(store.savedGame.timeLeftSec)} left (p. ${(store.savedGame.studyTermsPage || 0) + 1}) → ${store.savedGame.studyQuizMins || 5}m Quiz`
+            : (store.savedGame.durationMins > 0 ? `${formatTime(store.savedGame.timeLeftSec)} left` : `${store.savedGame.solved || 0} solved`);
+          $('saved-meta-text').textContent = `${catTxt} • ${timeInfo}`;
         } else {
           $('pro-saved-banner').classList.add('hidden');
         }
@@ -1812,6 +1818,15 @@
         transitionStudyToQuiz();
       });
       $('btn-study-music').addEventListener('click', toggleMusic);
+      $('btn-study-save').addEventListener('click', () => {
+        if (!state.active || !state.inStudyPhase || state.tier !== 'pro') return;
+        $('modal-icon').textContent = '';
+        $('modal-title').textContent = 'Save Reading Progress?';
+        $('modal-body').textContent = 'Save your reading timer & page so you can resume and advance to the quiz later.';
+        $('btn-modal-save-exit').classList.remove('hidden');
+        $('btn-modal-abort').classList.add('hidden');
+        $('lock-modal').classList.remove('hidden');
+      });
 
       // Audio Toggles (Desktop + Mobile + Sprint)
       function toggleSound() {
@@ -2184,7 +2199,7 @@
         `).join('');
       }
 
-      function startStudySession() {
+      function startStudySession(resumeData = null) {
         if (state.tier === 'pro' && !isPreSprintGateReady()) {
           $('gate-deny-msg').classList.remove('hidden');
           playTone('bad');
@@ -2192,13 +2207,36 @@
           return;
         }
         clearTimers();
-        state.category = catSelect.value;
-        state.difficulty = diffSelect.value;
+        if (resumeData && resumeData.phase === 'study') {
+          state.studyReadMins = resumeData.studyReadMins || 5;
+          state.studyQuizMins = resumeData.studyQuizMins || 5;
+          state.category = resumeData.category || 'ALL';
+          state.difficulty = resumeData.difficulty || 'ALL';
+          state.totalSprintSec = resumeData.totalSprintSec || (state.studyReadMins * 60);
+          state.timeLeftSec = resumeData.timeLeftSec > 0 ? resumeData.timeLeftSec : state.totalSprintSec;
+          state.studyTermsPage = resumeData.studyTermsPage || 0;
+          const byId = new Map(ITEMS.map(q => [q.id, q]));
+          const restored = Array.isArray(resumeData.studyTermIds) ? resumeData.studyTermIds.map(id => byId.get(id)).filter(Boolean) : [];
+          if (restored.length) {
+            state.studyTermsPool = restored;
+          } else {
+            const catFiltered = ITEMS.filter(q => (state.category === 'ALL' || q.category === state.category) && (state.difficulty === 'ALL' || q.difficulty === state.difficulty));
+            state.studyTermsPool = shuffle(catFiltered.length >= 6 ? catFiltered : ITEMS.filter(q => state.category === 'ALL' || q.category === state.category));
+          }
+          store.savedGame = null;
+          saveStore(store);
+        } else {
+          state.category = catSelect.value;
+          state.difficulty = diffSelect.value;
+          state.totalSprintSec = state.studyReadMins * 60;
+          state.timeLeftSec = state.totalSprintSec;
+          const catFiltered = ITEMS.filter(q => (state.category === 'ALL' || q.category === state.category) && (state.difficulty === 'ALL' || q.difficulty === state.difficulty));
+          state.studyTermsPool = shuffle(catFiltered.length >= 6 ? catFiltered : ITEMS.filter(q => state.category === 'ALL' || q.category === state.category));
+          state.studyTermsPage = 0;
+        }
         state.inStudyPhase = true;
         state.active = true;
         state.pausedForDistraction = false;
-        state.totalSprintSec = state.studyReadMins * 60;
-        state.timeLeftSec = state.totalSprintSec;
 
         const guide = getStudyGuideForCategory(state.category);
         $('study-cat-badge').textContent = state.category === 'ALL' ? 'All 20 Categories (UGC NET)' : state.category;
@@ -2207,10 +2245,6 @@
         $('study-unit-sub').textContent = state.category === 'ALL' ? 'Full UGC NET & UG Daily Focus' : `${state.category} Focus`;
         $('study-focus-list').innerHTML = guide.points.map(p => `<li class="flex items-start gap-2"><span class="text-olive-300 font-bold">•</span><span>${escapeHtml(p)}</span></li>`).join('');
         $('study-daily-tip').textContent = guide.tip;
-
-        const catFiltered = ITEMS.filter(q => (state.category === 'ALL' || q.category === state.category) && (state.difficulty === 'ALL' || q.difficulty === state.difficulty));
-        state.studyTermsPool = shuffle(catFiltered.length >= 6 ? catFiltered : ITEMS.filter(q => state.category === 'ALL' || q.category === state.category));
-        state.studyTermsPage = 0;
         renderStudyTermsPage();
 
         if (state.tier === 'pro' && hasNativeBridge) {
@@ -2247,20 +2281,41 @@
 
       function saveProGameAndExit() {
         if (state.tier !== 'pro') return;
-        store.savedGame = {
-          durationMins: state.durationMins,
-          mode: state.mode,
-          category: state.category,
-          difficulty: state.difficulty,
-          timeLeftSec: state.timeLeftSec,
-          totalSprintSec: state.totalSprintSec,
-          elapsedSec: state.elapsedSec,
-          solved: state.solved,
-          correct: state.correct,
-          streak: state.streak,
-          bestStreak: state.bestStreak,
-          score: state.score
-        };
+        if (state.inStudyPhase) {
+          store.savedGame = {
+            phase: 'study',
+            tier: state.tier,
+            mode: 'study',
+            studyReadMins: state.studyReadMins,
+            studyQuizMins: state.studyQuizMins,
+            category: state.category,
+            difficulty: state.difficulty,
+            timeLeftSec: state.timeLeftSec,
+            totalSprintSec: state.totalSprintSec,
+            studyTermsPage: state.studyTermsPage,
+            studyTermIds: (state.studyTermsPool || []).map(q => q.id)
+          };
+          state.inStudyPhase = false;
+        } else {
+          store.savedGame = {
+            phase: 'quiz',
+            tier: state.tier,
+            durationMins: state.durationMins,
+            mode: state.mode,
+            studyReadMins: state.studyReadMins,
+            studyQuizMins: state.studyQuizMins,
+            category: state.category,
+            difficulty: state.difficulty,
+            timeLeftSec: state.timeLeftSec,
+            totalSprintSec: state.totalSprintSec,
+            elapsedSec: state.elapsedSec,
+            solved: state.solved,
+            correct: state.correct,
+            streak: state.streak,
+            bestStreak: state.bestStreak,
+            score: state.score
+          };
+        }
         saveStore(store);
         state.active = false;
         clearTimers();
@@ -2651,7 +2706,12 @@
       });
       $('btn-resume-saved').addEventListener('click', () => {
         ensureAudioReady();
-        if (store.savedGame) startSprint(false, store.savedGame);
+        if (!store.savedGame) return;
+        if (store.savedGame.phase === 'study') {
+          startStudySession(store.savedGame);
+        } else {
+          startSprint(false, store.savedGame);
+        }
       });
       $('btn-discard-saved').addEventListener('click', () => {
         store.savedGame = null;
