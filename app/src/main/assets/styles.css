@@ -880,3 +880,217 @@
   color: #293D35 !important;
   border: 1px solid #A8B5AC !important;
 }
+
+    .brand-logo-badge {
+      width: 64px !important;
+      height: 64px !important;
+      min-width: 64px !important;
+      min-height: 64px !important;
+      border-radius: 16px !important;
+      background: #DCE8DF !important;
+      border: 1px solid #A8B5AC !important;
+      display: flex !important;
+      align-items: center !important;
+      justify-content: center !important;
+      margin: 0 auto 0.75rem auto !important;
+      padding: 0 !important;
+      box-shadow: 0 2px 8px rgba(41, 61, 53, 0.08) !important;
+    }
+    .dark-theme .brand-logo-badge {
+      background: rgba(220, 232, 223, 0.14) !important;
+      border-color: rgba(168, 181, 172, 0.35) !important;
+    }
+    .arc-help-btn {
+      width: 28px !important;
+      height: 28px !important;
+      min-width: 28px !important;
+      min-height: 28px !important;
+      max-width: 28px !important;
+      max-height: 28px !important;
+      padding: 0 !important;
+      border-radius: 9999px !important;
+      border: 1.5px solid #A8B5AC !important;
+      background: transparent !important;
+      color: #54796A !important;
+      font-size: 0.8rem !important;
+      font-weight: 700 !important;
+      display: inline-flex !important;
+      align-items: center !important;
+      justify-content: center !important;
+      flex-shrink: 0 !important;
+      line-height: 1 !important;
+    }
+    .arc-stars-pill {
+      display: inline-flex !important;
+      align-items: center !important;
+      gap: 0.25rem !important;
+      padding: 0.25rem 0.6rem !important;
+      border-radius: 9999px !important;
+      background: #DCE8DF !important;
+      border: 1px solid #A8B5AC !important;
+      color: #293D35 !important;
+      font-size: 0.72rem !important;
+      font-weight: 700 !important;
+      white-space: nowrap !important;
+    }
+    .dark-theme .arc-stars-pill {
+      background: rgba(220, 232, 223, 0.15) !important;
+      border-color: rgba(168, 181, 172, 0.3) !important;
+      color: #F5F3EE !important;
+    }
+    .hub-feature-card {
+      background: #DCE8DF !important;
+      border: 1px solid #A8B5AC !important;
+      border-radius: 16px !important;
+      padding: 1rem 1.05rem !important;
+      display: flex !important;
+      flex-direction: column !important;
+      gap: 0.45rem !important;
+    }
+    .dark-theme .hub-feature-card {
+      background: #22322B !important;
+      border-color: rgba(168, 181, 172, 0.28) !important;
+    }
+    .hub-primary-btn {
+      width: 100% !important;
+      margin-top: 0.35rem !important;
+      padding: 0.65rem 1rem !important;
+      border-radius: 12px !important;
+      background: #54796A !important;
+      color: #FFFFFF !important;
+      font-weight: 700 !important;
+      font-size: 0.875rem !important;
+      border: none !important;
+      text-align: center !important;
+      display: flex !important;
+      align-items: center !important;
+      justify-content: center !important;
+    }
+    .session-pill-bar {
+      display: flex !important;
+      align-items: center !important;
+      justify-content: space-between !important;
+      gap: 0.35rem !important;
+      background: #DCE8DF !important;
+      border: 1px solid #A8B5AC !important;
+      border-radius: 9999px !important;
+      padding: 0.3rem 0.5rem 0.3rem 0.85rem !important;
+    }
+    .dark-theme .session-pill-bar {
+      background: #22322B !important;
+      border-color: rgba(168, 181, 172, 0.28) !important;
+    }
+    .dur-pill-btn {
+      min-height: 30px !important;
+      min-width: 36px !important;
+      padding: 0.25rem 0.6rem !important;
+      border-radius: 9999px !important;
+      border: none !important;
+      background: transparent !important;
+      color: #293D35 !important;
+      font-size: 0.78rem !important;
+      font-weight: 600 !important;
+    }
+    .dur-pill-btn.active {
+      background: #54796A !important;
+      color: #FFFFFF !important;
+      font-weight: 700 !important;
+    }
+    .dark-theme .dur-pill-btn {
+      color: #DCE8DF !important;
+    }
+    .dark-theme .dur-pill-btn.active {
+      background: #54796A !important;
+      color: #FFFFFF !important;
+    }
+    .settings-screen {
+      position: fixed !important;
+      inset: 0 !important;
+      z-index: 50 !important;
+      background: #F5F3EE !important;
+      overflow-y: auto !important;
+      display: flex !important;
+      flex-direction: column !important;
+      padding: 1rem 1.25rem 2rem 1.25rem !important;
+    }
+    .dark-theme .settings-screen {
+      background: #1A2621 !important;
+    }
+    .settings-screen.hidden {
+      display: none !important;
+    }
+    .settings-row {
+      display: flex !important;
+      align-items: center !important;
+      justify-content: space-between !important;
+      gap: 0.75rem !important;
+      padding: 1rem 0 !important;
+      border-bottom: 1px solid rgba(168, 181, 172, 0.55) !important;
+    }
+    .dark-theme .settings-row {
+      border-bottom-color: rgba(168, 181, 172, 0.22) !important;
+    }
+    .seg-pill-group {
+      display: inline-flex !important;
+      align-items: center !important;
+      background: #DCE8DF !important;
+      border: 1px solid #A8B5AC !important;
+      border-radius: 9999px !important;
+      padding: 2px !important;
+      gap: 2px !important;
+    }
+    .dark-theme .seg-pill-group {
+      background: #22322B !important;
+      border-color: rgba(168, 181, 172, 0.3) !important;
+    }
+    .seg-pill-opt {
+      min-height: 28px !important;
+      min-width: auto !important;
+      padding: 0.25rem 0.7rem !important;
+      border-radius: 9999px !important;
+      border: none !important;
+      background: transparent !important;
+      color: #293D35 !important;
+      font-size: 0.75rem !important;
+      font-weight: 600 !important;
+    }
+    .seg-pill-opt.active {
+      background: #FFFFFF !important;
+      color: #293D35 !important;
+      font-weight: 700 !important;
+      box-shadow: 0 1px 3px rgba(41, 61, 53, 0.14) !important;
+    }
+    .dark-theme .seg-pill-opt {
+      color: #DCE8DF !important;
+    }
+    .dark-theme .seg-pill-opt.active {
+      background: #54796A !important;
+      color: #FFFFFF !important;
+    }
+    .sage-switch {
+      width: 48px !important;
+      height: 28px !important;
+      min-width: 48px !important;
+      min-height: 28px !important;
+      padding: 2px !important;
+      border-radius: 9999px !important;
+      border: 1px solid #A8B5AC !important;
+      background: #DCE8DF !important;
+      display: inline-flex !important;
+      align-items: center !important;
+      justify-content: flex-start !important;
+      transition: background 0.18s ease !important;
+    }
+    .sage-switch.on {
+      background: #54796A !important;
+      border-color: #54796A !important;
+      justify-content: flex-end !important;
+    }
+    .sage-switch-knob {
+      width: 22px !important;
+      height: 22px !important;
+      border-radius: 9999px !important;
+      background: #FFFFFF !important;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2) !important;
+      display: block !important;
+    }
