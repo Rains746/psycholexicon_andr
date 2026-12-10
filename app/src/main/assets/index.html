@@ -532,6 +532,70 @@
     }
     .pl-lesson-body tbody tr:nth-child(even) { background: rgba(148, 168, 152, 0.06); }
 
+
+    /* Fix mid-word button breaks & maximize mobile reading width */
+    button {
+      word-break: normal !important;
+      overflow-wrap: normal !important;
+      hyphens: none !important;
+    }
+    #tab-free-tier, #tab-pro-tier {
+      padding-left: 0.65rem !important;
+      padding-right: 0.65rem !important;
+      font-size: 0.92rem !important;
+      line-height: 1.25 !important;
+      white-space: normal !important;
+    }
+    #pl-m-box {
+      padding: 0.35rem !important;
+    }
+    #pl-m-card {
+      max-height: 96dvh !important;
+      border-radius: 0.85rem !important;
+    }
+    #pl-m-scroll {
+      padding: 0.75rem !important;
+    }
+    #pl-output-box {
+      padding: 0.85rem !important;
+      font-size: 0.98rem !important;
+      line-height: 1.68 !important;
+    }
+    .pl-concept-card {
+      background: rgba(25, 31, 28, 0.9);
+      border: 1px solid rgba(148, 168, 152, 0.24);
+      border-left: 3px solid #7EC876;
+      border-radius: 0.6rem;
+      padding: 0.75rem 0.85rem;
+      margin-bottom: 0.7rem;
+    }
+    .pl-concept-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+      margin-bottom: 0.35rem;
+    }
+    .pl-concept-term {
+      color: #9EE696;
+      font-weight: 700;
+      font-size: 1rem;
+    }
+    .pl-concept-cat {
+      color: #7AD1C2;
+      font-size: 0.72rem;
+      font-weight: 600;
+      background: rgba(122, 209, 194, 0.12);
+      padding: 0.15rem 0.5rem;
+      border-radius: 9999px;
+    }
+    .pl-concept-def {
+      color: #E4ECE6;
+      font-size: 0.94rem;
+      line-height: 1.6;
+    }
+
   </style>
 </head>
 <body>
@@ -2797,9 +2861,10 @@
           if (mode === 'schedule') {
             return `## ${trackName} — ${unit} (Offline Study Schedule)\n\n| Block | Duration | Focus Activity |\n| :--- | :--- | :--- |\n| Block 1 | ${plReadMins} Min | Core Concepts & Definitions Review |\n| Block 2 | 5 Min | Timed MCQ Sprint (${sample[0].category}) |\n| Block 3 | 5 Min | Mistake Bank & Active Recall |`;
           }
-          let md = `## ${trackName} — ${unit} (Offline Q-Bank Synthesis)\n\n> Generated locally from Psycholexicon's 10,500-item knowledge base (zero API needed).\n\n| Term | Core Definition | Category |\n| :--- | :--- | :--- |\n`;
-          sample.forEach(q => {
-            md += `| **${q.answer.replace(/\|/g, '/')}** | ${q.definition.replace(/\|/g, '/')} | ${q.category} |\n`;
+          let md = `## ${trackName} — ${unit}\n\n> Synthesized locally from Psycholexicon's 10,500-item knowledge base (offline ready).\n\n`;
+          sample.forEach((q, idx) => {
+            md += `### ${idx + 1}. ${q.answer}\n**Category:** ${q.category} • **Level:** ${q.difficulty}\n\n${q.definition}\n\n`;
+            if (q.explanation) md += `- **Exam Note:** ${q.explanation}\n\n`;
           });
           return md;
         }

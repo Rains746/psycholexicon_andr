@@ -516,3 +516,65 @@
       color: #D4DFD7;
     }
     .pl-lesson-body tbody tr:nth-child(even) { background: rgba(148, 168, 152, 0.06); }
+/* Fix mid-word button breaks & maximize mobile reading width */
+    button {
+      word-break: normal !important;
+      overflow-wrap: normal !important;
+      hyphens: none !important;
+    }
+    #tab-free-tier, #tab-pro-tier {
+      padding-left: 0.65rem !important;
+      padding-right: 0.65rem !important;
+      font-size: 0.92rem !important;
+      line-height: 1.25 !important;
+      white-space: normal !important;
+    }
+    #pl-m-box {
+      padding: 0.35rem !important;
+    }
+    #pl-m-card {
+      max-height: 96dvh !important;
+      border-radius: 0.85rem !important;
+    }
+    #pl-m-scroll {
+      padding: 0.75rem !important;
+    }
+    #pl-output-box {
+      padding: 0.85rem !important;
+      font-size: 0.98rem !important;
+      line-height: 1.68 !important;
+    }
+    .pl-concept-card {
+      background: rgba(25, 31, 28, 0.9);
+      border: 1px solid rgba(148, 168, 152, 0.24);
+      border-left: 3px solid #7EC876;
+      border-radius: 0.6rem;
+      padding: 0.75rem 0.85rem;
+      margin-bottom: 0.7rem;
+    }
+    .pl-concept-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+      margin-bottom: 0.35rem;
+    }
+    .pl-concept-term {
+      color: #9EE696;
+      font-weight: 700;
+      font-size: 1rem;
+    }
+    .pl-concept-cat {
+      color: #7AD1C2;
+      font-size: 0.72rem;
+      font-weight: 600;
+      background: rgba(122, 209, 194, 0.12);
+      padding: 0.15rem 0.5rem;
+      border-radius: 9999px;
+    }
+    .pl-concept-def {
+      color: #E4ECE6;
+      font-size: 0.94rem;
+      line-height: 1.6;
+    }
