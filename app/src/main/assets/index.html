@@ -2868,24 +2868,58 @@
   playCinematicIntro();
 })();
 </script>
+
+
 <style>
 #pl-m-btn{display:none!important}
-button{max-width:100%!important;box-sizing:border-box!important;white-space:normal!important;word-break:normal!important;overflow-wrap:break-word!important;line-height:1.25!important}#pl-m-x,#pl-sk{white-space:nowrap!important}
+button{max-width:100%!important;box-sizing:border-box!important;white-space:normal!important;word-break:normal!important;overflow-wrap:break-word!important;line-height:1.25!important}
+#pl-m-x,#pl-sk{white-space:nowrap!important}
 #pl-m-box{position:fixed;inset:0;z-index:2147483640;background:#050706;color:#eef5f0;display:none;flex-direction:column;font-family:sans-serif}
 #pl-m-box.open{display:flex}
-#pl-m-top{display:flex;align-items:center;justify-content:space-between;padding:14px 16px;border-bottom:1px solid #99f63b33;background:#0a110c;gap:12px}
+#pl-m-top{display:flex;align-items:center;justify-content:space-between;padding:12px 16px;border-bottom:1px solid #99f63b33;background:#0a110c;gap:10px}
 #pl-m-x{background:#18221b;color:#fff;border:1px solid #99f63b55;border-radius:10px;padding:8px 16px;font-weight:700;flex-shrink:0}
-#pl-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:12px;border-bottom:1px solid #99f63b22;background:#080d09}
-.pl-q{background:#111d14;color:#b5ff5c;border:1px solid #99f63b44;border-radius:10px;padding:10px 8px;font-size:12px;font-weight:700;text-align:center;white-space:normal!important;line-height:1.25}
-#pl-m-log{flex:1;overflow-y:auto;padding:16px;display:flex;flex-direction:column;gap:12px;line-height:1.6;font-size:14px}
-.pl-msg{padding:13px 15px;border-radius:14px;white-space:pre-wrap}
-.pl-ai{background:#0e1711;border:1px solid #99f63b33}
+#pl-ctrl{padding:10px 12px;background:#080d09;border-bottom:1px solid #99f63b22;display:flex;flex-direction:column;gap:8px}
+#pl-tabs{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.pl-tab{background:#101912;color:#a5b8ac;border:1px solid #99f63b33;border-radius:10px;padding:9px;font-weight:800;font-size:13px}
+.pl-tab.act{background:#1c3321;color:#b5ff5c;border-color:#99f63b}
+#pl-unit{width:100%;background:#111914;color:#eef5f0;border:1px solid #99f63b44;border-radius:10px;padding:10px;font-size:13px;font-weight:600}
+#pl-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.pl-q{background:#111d14;color:#b5ff5c;border:1px solid #99f63b44;border-radius:10px;padding:9px 8px;font-size:12px;font-weight:700;text-align:center}
+#pl-m-log{flex:1;overflow-y:auto;padding:16px;display:flex;flex-direction:column;gap:12px;line-height:1.62;font-size:14px}
+.pl-msg{padding:14px 15px;border-radius:14px;white-space:pre-wrap}
+.pl-lsn{background:#0e1711;border:1px solid #99f63b33}
 .pl-u{background:#18281d;border:1px solid #99f63b66;align-self:flex-end}
 #pl-m-bar{display:flex;gap:8px;padding:10px;border-top:1px solid #99f63b33;background:#0a110c}
 #pl-m-in{flex:1;min-width:0;background:#111914;color:#fff;border:1px solid #99f63b44;border-radius:10px;padding:10px;font-size:14px}
 #pl-m-go{background:#99f63b;color:#050706;border:none;border-radius:10px;padding:0 18px;font-weight:800;flex-shrink:0}
 </style>
-<script>(function(){var K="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-",SYS="You are an Advanced UGC NET & JRF Psychology Examination Engine inside Psycholexicon Subscription Sprint. Never call yourself AI Mentor. Deliver crisp, high-yield academic psychology lessons (A. Concept Introduction, B. Academic Explanation, C. Key Psychologists, D. Theory Comparisons, E. Research Evidence, F. Exam Traps & Revision Notes) followed by 5 UGC NET-level MCQs when requested. Cover all 10 official UGC NET Psychology units, daily study schedules, and research/statistics.",hist=[{role:"system",content:SYS}],box=document.getElementById("pl-m-box"),log=document.getElementById("pl-m-log"),inp=document.getElementById("pl-m-in");function add(t,c){var d=document.createElement("div");d.className="pl-msg "+c;d.textContent=t;log.appendChild(d);log.scrollTop=log.scrollHeight;return d}async function ask(q){if(!q)return;add(q,"pl-u");hist.push({role:"user",content:q});var w=add("Loading UGC NET module...","pl-ai");try{var r=await fetch("https://api.groq.com/openai/v1/chat/completions",{method:"POST",headers:{"Content-Type":"application/json","Authorization":"Bearer "+K},body:JSON.stringify({model:"llama-3.3-70b-versatile",messages:hist.slice(-10),temperature:0.35})}),j=await r.json(),ans=(j.choices&&j.choices[0]&&j.choices[0].message.content)||("Error: "+JSON.stringify(j));w.textContent=ans;hist.push({role:"assistant",content:ans})}catch(e){w.textContent="Network error: "+e.message}}document.getElementById("pl-m-x").onclick=function(){box.classList.remove("open")};document.getElementById("pl-m-go").onclick=function(){var v=inp.value.trim();inp.value="";ask(v)};inp.onkeydown=function(e){if(e.key==="Enter"){var v=inp.value.trim();inp.value="";ask(v)}};document.querySelectorAll(".pl-q").forEach(function(b){b.onclick=function(){ask(b.dataset.c)}});document.addEventListener("click",function(e){var txt=(e.target&&e.target.textContent)||"";if(/Study \+ Quiz|5m Read|10m Read|15m Read/.test(txt)){box.classList.add("open");if(hist.length===1)ask("Create a focused today's UGC NET Psychology learning schedule + quick 5-minute Unit 5 concept sprint.")}})})();</script>
+<div id="pl-m-box">
+  <div id="pl-m-top">
+    <div><strong style="color:#b5ff5c;font-size:15px">Premium Syllabus &amp; Sprint</strong><div style="font-size:11px;color:#8fa196">Deep Unit Lessons &bull; Timed Reading + Quiz</div></div>
+    <button id="pl-m-x" type="button">Close</button>
+  </div>
+  <div id="pl-ctrl">
+    <div id="pl-tabs">
+      <button class="pl-tab act" id="pl-t-ugc" type="button">UGC NET / JRF</button>
+      <button class="pl-tab" id="pl-t-cuet" type="button">CUET-PG Psych</button>
+    </div>
+    <select id="pl-unit"></select>
+    <div id="pl-grid">
+      <button class="pl-q" data-m="lesson">Full Unit Deep Lesson</button>
+      <button class="pl-q" data-m="s5">5m Read + 5m Quiz</button>
+      <button class="pl-q" data-m="s10">10m Read + 5m Quiz</button>
+      <button class="pl-q" data-m="s15">15m Mastery + Quiz</button>
+      <button class="pl-q" data-m="comp">Theory Comparisons</button>
+      <button class="pl-q" data-m="plan">Daily Study Schedule</button>
+    </div>
+  </div>
+  <div id="pl-m-log"><div class="pl-msg pl-lsn">Select <strong>UGC NET / JRF</strong> or <strong>CUET-PG Psych</strong>, pick any syllabus unit above, and launch a full academic lesson or timed 5m / 10m / 15m Read + Quiz sprint.</div></div>
+  <div id="pl-m-bar"><input id="pl-m-in" placeholder="Ask any topic, theorist, stats formula, or quiz..."/><button id="pl-m-go" type="button">Study</button></div>
+</div>
+document.getElementById("pl-m-go").onclick=function(){var v=inp.value.trim();inp.value="";run((exam==="ugc"?"[UGC NET] ":"[CUET-PG] ")+sel.value+": "+v)};
+inp.onkeydown=function(e){if(e.key==="Enter"){var v=inp.value.trim();inp.value="";run((exam==="ugc"?"[UGC NET] ":"[CUET-PG] ")+sel.value+": "+v)}};
+document.addEventListener("click",function(e){var txt=(e.target&&e.target.textContent)||"";if(/Study \+ Quiz|5m Read|10m Read|15m Read|Premium|1 Year|3 Months|1 Month/.test(txt)&&!/ACTIVATE|Buy/.test(txt)){box.classList.add("open")}});
+})();</script>
 
 </body>
 
