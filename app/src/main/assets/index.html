@@ -2870,6 +2870,8 @@
 </script>
 
 
+
+
 <style>
 #pl-m-btn{display:none!important}
 button{max-width:100%!important;box-sizing:border-box!important;white-space:normal!important;word-break:normal!important;overflow-wrap:break-word!important;line-height:1.25!important}
@@ -2916,7 +2918,7 @@ button{max-width:100%!important;box-sizing:border-box!important;white-space:norm
   <div id="pl-m-log"><div class="pl-msg pl-lsn">Select <strong>UGC NET / JRF</strong> or <strong>CUET-PG Psych</strong>, pick any syllabus unit above, and launch a full academic lesson or timed 5m / 10m / 15m Read + Quiz sprint.</div></div>
   <div id="pl-m-bar"><input id="pl-m-in" placeholder="Ask any topic, theorist, stats formula, or quiz..."/><button id="pl-m-go" type="button">Study</button></div>
 </div>
-document.getElementById("pl-m-go").onclick=function(){var v=inp.value.trim();inp.value="";run((exam==="ugc"?"[UGC NET] ":"[CUET-PG] ")+sel.value+": "+v)};
+<script>(function(){var box=document.getElementById("pl-m-box"),log=document.getElementById("pl-m-log"),inp=document.getElementById("pl-m-in"),sel=document.getElementById("pl-unit");document.getElementById("pl-m-go").onclick=function(){var v=inp.value.trim();inp.value="";run((exam==="ugc"?"[UGC NET] ":"[CUET-PG] ")+sel.value+": "+v)};
 inp.onkeydown=function(e){if(e.key==="Enter"){var v=inp.value.trim();inp.value="";run((exam==="ugc"?"[UGC NET] ":"[CUET-PG] ")+sel.value+": "+v)}};
 document.addEventListener("click",function(e){var txt=(e.target&&e.target.textContent)||"";if(/Study \+ Quiz|5m Read|10m Read|15m Read|Premium|1 Year|3 Months|1 Month/.test(txt)&&!/ACTIVATE|Buy/.test(txt)){box.classList.add("open")}});
 })();</script>
