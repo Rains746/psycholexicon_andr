@@ -1,0 +1,1405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Etymology Hunt — Psycholexicon Arcade</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-deep: #141D19;
+      --bg-outer-start: #23352D;
+      --bg-outer-mid: #101814;
+      --bg-outer-end: #0A0E0C;
+      --card-surface: #1D2A24;
+      --card-elevated: #24352E;
+      --sage-accent: #3D5A4C;
+      --sage-hover: #496B5B;
+      --sage-bright: #5B826E;
+      --sage-pill: #2B3F36;
+      --border-subtle: rgba(143, 168, 155, 0.16);
+      --border-strong: rgba(143, 168, 155, 0.30);
+      --text-primary: #E8F0EC;
+      --text-secondary: #8FA89B;
+      --gold-star: #F3C64F;
+      --gold-surface: rgba(243, 198, 79, 0.14);
+      --gold-border: rgba(243, 198, 79, 0.55);
+      --trap-surface: rgba(244, 63, 94, 0.14);
+      --trap-border: rgba(251, 113, 133, 0.55);
+      --trap-text: #FDA4AF;
+      --overlay-bg: rgba(20, 29, 25, 0.96);
+      --shell-border: #2A3831;
+      --shell-shadow: rgba(0, 0, 0, 0.68);
+    }
+
+    html.light-theme {
+      --bg-deep: #F4F7F5;
+      --bg-outer-start: #E2ECE6;
+      --bg-outer-mid: #D3E0D9;
+      --bg-outer-end: #C5D4CC;
+      --card-surface: #FFFFFF;
+      --card-elevated: #EDF3EF;
+      --sage-accent: #2F5243;
+      --sage-hover: #244034;
+      --sage-bright: #3B6854;
+      --sage-pill: #DCE8E1;
+      --border-subtle: #D1DFD7;
+      --border-strong: #B4C8BD;
+      --text-primary: #141D19;
+      --text-secondary: #485F53;
+      --gold-star: #B8860B;
+      --gold-surface: rgba(184, 134, 11, 0.10);
+      --gold-border: rgba(184, 134, 11, 0.55);
+      --trap-surface: rgba(225, 29, 72, 0.08);
+      --trap-border: rgba(225, 29, 72, 0.45);
+      --trap-text: #BE123C;
+      --overlay-bg: rgba(244, 247, 245, 0.97);
+      --shell-border: #C2D3CA;
+      --shell-shadow: rgba(20, 29, 25, 0.16);
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+      user-select: none;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background: radial-gradient(circle at 50% 12%, var(--bg-outer-start) 0%, var(--bg-outer-mid) 72%, var(--bg-outer-end) 100%);
+      color: var(--text-primary);
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      min-height: 100dvh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      overflow: hidden;
+      transition: background 0.25s ease, color 0.25s ease;
+    }
+
+    .serif-brand {
+      font-family: 'Playfair Display', Georgia, serif;
+    }
+
+    /* Mobile-First Android WebView Container */
+    .app-shell {
+      width: 100%;
+      max-width: 440px;
+      height: 100dvh;
+      background-color: var(--bg-deep);
+      display: flex;
+      flex-direction: column;
+      position: relative;
+      overflow: hidden;
+      box-shadow: 0 25px 70px var(--shell-shadow), 0 0 0 1px var(--border-subtle);
+      transition: background-color 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+    }
+
+    @media (min-width: 480px) {
+      .app-shell {
+        height: 850px;
+        max-height: 94dvh;
+        border-radius: 36px;
+        border: 3px solid var(--shell-border);
+      }
+    }
+
+    /* Theme Semantic Utilities */
+    .bg-deep { background-color: var(--bg-deep); }
+    .bg-card { background-color: var(--card-surface); }
+    .bg-elevated { background-color: var(--card-elevated); }
+    .bg-sage { background-color: var(--sage-accent); }
+    .bg-sage:hover { background-color: var(--sage-hover); }
+    .bg-sage-pill { background-color: var(--sage-pill); }
+    .bg-overlay { background-color: var(--overlay-bg); }
+    .text-main { color: var(--text-primary); }
+    .text-muted { color: var(--text-secondary); }
+    .text-gold { color: var(--gold-star); }
+    .border-subtle { border-color: var(--border-subtle); }
+    .border-strong { border-color: var(--border-strong); }
+    .border-gold { border-color: var(--gold-border); }
+
+    /* Psycholexicon Light / Dark Segmented Pill Toggle */
+    .theme-pill-group {
+      display: inline-flex;
+      background-color: var(--card-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: 999px;
+      padding: 2px;
+      gap: 2px;
+    }
+    .theme-pill-btn {
+      font-size: 10px;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: 999px;
+      color: var(--text-secondary);
+      transition: all 0.2s ease;
+      line-height: 1.2;
+    }
+    .theme-pill-btn.active {
+      background-color: var(--sage-accent);
+      color: #FFFFFF;
+    }
+
+    /* Animations */
+    @keyframes scrollShimmer {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(243, 198, 79, 0.25); }
+      50% { box-shadow: 0 0 14px 2px rgba(243, 198, 79, 0.42); }
+    }
+
+    @keyframes slotSnap {
+      0% { transform: scale(0.86); }
+      60% { transform: scale(1.06); }
+      100% { transform: scale(1); }
+    }
+
+    @keyframes cognateReject {
+      0%, 100% { transform: translateX(0); }
+      20% { transform: translateX(-7px); }
+      40% { transform: translateX(7px); }
+      60% { transform: translateX(-5px); }
+      80% { transform: translateX(5px); }
+    }
+
+    @keyframes shakeScreen {
+      0%, 100% { transform: translate(0, 0); }
+      20% { transform: translate(-5px, 2px); }
+      40% { transform: translate(5px, -2px); }
+      60% { transform: translate(-4px, -2px); }
+      80% { transform: translate(4px, 2px); }
+    }
+
+    .scroll-wildcard-tile {
+      background: linear-gradient(135deg, var(--gold-surface) 0%, var(--card-surface) 100%);
+      border-color: var(--gold-border) !important;
+      animation: scrollShimmer 2.4s ease-in-out infinite;
+    }
+
+    .cognate-reject-anim {
+      animation: cognateReject 0.4s ease-in-out;
+      background-color: var(--trap-surface) !important;
+      border-color: var(--trap-border) !important;
+    }
+
+    .slot-filled-anim {
+      animation: slotSnap 0.26s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+
+    .shake-active {
+      animation: shakeScreen 0.32s ease-in-out;
+    }
+
+    .blitz-aura {
+      box-shadow: inset 0 0 32px var(--gold-surface);
+    }
+
+    .custom-scroll::-webkit-scrollbar {
+      width: 4px;
+    }
+    .custom-scroll::-webkit-scrollbar-track {
+      background: transparent;
+    }
+    .custom-scroll::-webkit-scrollbar-thumb {
+      background: var(--sage-accent);
+      border-radius: 999px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="app-shell" id="appShell">
+    <!-- TOP HEADER: Psycholexicon Navigation, Light/Dark Switcher & Star Points -->
+    <header class="px-3.5 pt-3.5 pb-2.5 flex items-center justify-between border-b border-subtle bg-deep shrink-0 z-20 gap-1.5">
+      <button id="backBtn" class="flex items-center gap-1 text-xs sm:text-sm font-medium text-muted hover:opacity-80 active:scale-95 transition py-1 px-1 rounded-lg shrink-0" title="Levels 1–120 & Root Codex">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M10.5 19.5L3 12m0 0l7.5-7.5M3 12h18" />
+        </svg>
+        <span>Back</span>
+      </button>
+
+      <h1 class="text-[15px] font-bold tracking-tight text-main truncate">Etymology Hunt</h1>
+
+      <div class="flex items-center gap-1.5 shrink-0">
+        <!-- Segmented Light / Dark Pill Switcher -->
+        <div class="theme-pill-group" role="group" aria-label="Theme Switcher">
+          <button id="lightThemeBtn" class="theme-pill-btn" title="Light Mode">Light</button>
+          <button id="darkThemeBtn" class="theme-pill-btn active" title="Dark Mode">Dark</button>
+        </div>
+
+        <div class="flex items-center gap-1 bg-card border border-subtle px-2 py-1 rounded-full">
+          <span class="text-gold text-[11px]">★</span>
+          <span id="scoreDisplay" class="text-[11px] font-bold text-gold tabular-nums">27 pts</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- SUB-HEADER: Level Progress, Synaptic Mastery Meter, Hearts & SFX -->
+    <div class="px-4 py-2 bg-deep border-b border-subtle shrink-0 space-y-2">
+      <div class="flex items-center justify-between text-xs">
+        <div class="flex items-center gap-2">
+          <span id="levelLabel" class="font-semibold text-main">Level 1 • Root Alchemy</span>
+          <span id="progressPill" class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-sage text-white tabular-nums">80%</span>
+        </div>
+
+        <div class="flex items-center gap-2.5">
+          <!-- 3 Synaptic Integrity Hearts -->
+          <div id="heartsContainer" class="flex items-center gap-0.5 text-xs" title="Synaptic Integrity">
+            <span>💚</span><span>💚</span><span>💚</span>
+          </div>
+          <!-- SFX Toggle -->
+          <button id="sfxToggleBtn" class="px-2 py-0.5 rounded-full bg-card border border-subtle text-[10px] font-bold text-muted hover:text-main transition flex items-center gap-1" title="Toggle Sound Effects">
+            <span id="sfxIcon">🔊</span>
+            <span>SFX</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Synaptic Mastery Meter & Countdown Timer Row -->
+      <div class="flex items-center justify-between gap-2">
+        <div class="flex-1 bg-card border border-subtle rounded-full px-2.5 py-1 flex items-center justify-between gap-2">
+          <span class="text-[10px] font-bold text-gold shrink-0">📜 Mastery Meter</span>
+          <div class="flex-1 h-1.5 bg-elevated rounded-full overflow-hidden">
+            <div id="masteryMeterFill" class="h-full rounded-full transition-all duration-300" style="width: 33%; background-color: var(--gold-star);"></div>
+          </div>
+          <span id="masteryMeterCount" class="text-[10px] font-bold text-main tabular-nums">1/3</span>
+        </div>
+
+        <div id="timerPill" class="bg-card border border-subtle rounded-full px-2.5 py-1 text-[11px] font-bold text-main tabular-nums shrink-0 flex items-center gap-1">
+          <span>⏱</span>
+          <span id="timerText">35s</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- CLINICAL DEFINITION PROMPT CARD -->
+    <section class="px-3.5 pt-2.5 pb-1.5 shrink-0">
+      <div class="bg-card border border-subtle rounded-2xl p-3 shadow-sm relative overflow-hidden">
+        <div class="flex items-center justify-between gap-2 mb-1">
+          <span class="text-[10px] font-extrabold uppercase tracking-wider text-gold">
+            🎯 UGC NET / CUET-PG CLINICAL DEFINITION
+          </span>
+          <button id="openCodexQuickBtn" class="text-[10px] font-semibold text-muted hover:text-main bg-elevated px-2 py-0.5 rounded-full border border-subtle transition">
+            🌳 Root Codex
+          </button>
+        </div>
+        <p id="promptDefinition" class="text-[13px] sm:text-sm font-bold text-main leading-snug">
+          Inability to recognize familiar faces despite intact vision
+        </p>
+        <div class="mt-1.5 pt-1.5 border-t border-subtle flex items-center justify-between text-[11px]">
+          <span class="text-muted">Target Term: <strong id="maskedTargetHint" class="text-main tracking-wider font-mono">P _ _ S _ _ A _ _ O _ I A</strong></span>
+          <span id="comboPill" class="text-gold font-bold">Forge 3 Roots</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ROOT ALCHEMY CAULDRON SLOTS -->
+    <section class="px-3.5 py-1.5 shrink-0">
+      <div class="bg-card border border-strong rounded-2xl p-2.5 shadow-inner">
+        <div class="flex items-center justify-between mb-1.5">
+          <span class="text-[10px] font-bold uppercase tracking-wider text-muted">⚗️ Morpheme Cauldron (Tap Roots in Sequence)</span>
+          <button id="clearSlotsBtn" class="text-[10px] font-semibold text-muted hover:text-main px-2 py-0.5 rounded bg-elevated border border-subtle transition">
+            Reset Slots
+          </button>
+        </div>
+        <div id="forgingSlotsContainer" class="flex items-center justify-center gap-1.5 min-h-[54px]">
+          <!-- Forging Slots populated dynamically -->
+        </div>
+      </div>
+    </section>
+
+    <!-- MORPHEME GRID ARENA / ETYMOLOGY BLITZ OVERLAY -->
+    <main id="arenaMain" class="flex-1 px-3.5 pt-1.5 pb-3 flex flex-col justify-between relative overflow-hidden">
+      <!-- Feedback Banner -->
+      <div id="feedbackBanner" class="hidden absolute top-2 left-1/2 -translate-x-1/2 w-[92%] px-3 py-2 rounded-xl text-xs font-bold text-center shadow-lg border backdrop-blur-md z-30 transition-all"></div>
+
+      <!-- Standard Morpheme Grid -->
+      <div id="morphemeArena" class="flex-1 flex flex-col justify-between">
+        <div class="flex items-center justify-between text-[10px] text-muted px-1 mb-1">
+          <span>Tap Greek/Latin morphemes • Beware False Cognates!</span>
+          <button id="summonScrollBtn" class="text-gold font-bold hover:underline">
+            +📜 Lexicon Scroll
+          </button>
+        </div>
+
+        <div id="morphemeGrid" class="grid grid-cols-2 gap-2.5 my-auto">
+          <!-- Evenly spaced, non-overlapping Greek/Latin morpheme tiles -->
+        </div>
+
+        <!-- Bottom Action Bar -->
+        <div class="pt-2 flex items-center gap-2">
+          <button id="hintBtn" class="flex-1 py-2.5 rounded-xl bg-card hover:bg-elevated border border-subtle text-xs font-semibold text-muted hover:text-main transition flex items-center justify-center gap-1.5">
+            <span>💡</span>
+            <span>Root Hint (-5 pts)</span>
+          </button>
+          <button id="codexFooterBtn" class="flex-1 py-2.5 rounded-xl bg-sage border border-subtle text-xs font-bold text-white transition flex items-center justify-center gap-1.5 shadow-sm">
+            <span>🌳</span>
+            <span>Root Tree Codex</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- ETYMOLOGY BLITZ BONUS OVERLAY (12-Second Rapid Root-Pair Matcher) -->
+      <div id="blitzArena" class="hidden absolute inset-0 bg-overlay backdrop-blur-md z-20 flex flex-col p-3.5 blitz-aura">
+        <div class="bg-card border border-gold rounded-2xl p-2.5 text-center mb-2.5 shadow-sm">
+          <div class="flex items-center justify-between text-xs font-extrabold text-gold">
+            <span>⚡ ETYMOLOGY BLITZ! (2× PTS)</span>
+            <span id="blitzTimerText" class="bg-elevated px-2.5 py-0.5 rounded-full tabular-nums border border-subtle">12.0s</span>
+          </div>
+          <p class="text-[11px] text-main mt-0.5 font-medium">
+            Tap all <strong>TRUE</strong> Greek/Latin Root = Meaning pairs! Skip false cognates!
+          </p>
+        </div>
+
+        <!-- Spaced 2-Column Rapid Pair Grid (Zero overlapping) -->
+        <div id="blitzPairsGrid" class="flex-1 grid grid-cols-2 gap-2.5 content-center">
+          <!-- Populated dynamically with wide spacing -->
+        </div>
+
+        <div class="mt-2.5 text-center text-[11px] font-semibold text-muted">
+          Each valid pair awards <span class="text-gold font-bold">+10 pts</span> • Complete board for fresh wave!
+        </div>
+      </div>
+    </main>
+
+    <!-- MODAL 1: ETYMOLOGY BREAKDOWN CARD (Shown after forging a term) -->
+    <div id="breakdownModal" class="hidden absolute inset-0 bg-overlay backdrop-blur-md z-40 flex flex-col justify-center p-5">
+      <div class="bg-card border border-gold rounded-3xl p-5 shadow-xl space-y-3.5">
+        <div class="flex items-center justify-between">
+          <span class="text-[10px] font-extrabold uppercase tracking-wider px-2.5 py-1 rounded-full bg-sage text-white">
+            ✓ Term Forged
+          </span>
+          <span id="forgedPointsBadge" class="text-xs font-extrabold text-gold">+20 pts</span>
+        </div>
+
+        <div class="text-center py-1">
+          <div class="text-2xl mb-1">⚗️✨</div>
+          <h2 id="forgedTermTitle" class="serif-brand text-2xl font-bold text-main tracking-wide">PROSOPAGNOSIA</h2>
+          <p id="forgedPhonetic" class="text-xs text-muted mt-0.5">/ˌprɒs.ə.pæɡˈnoʊ.ʒə/ • Greek Origin</p>
+        </div>
+
+        <!-- Morpheme Equation Pill Row -->
+        <div id="forgedEquationRow" class="flex flex-wrap items-center justify-center gap-1.5 bg-elevated p-3 rounded-2xl border border-subtle">
+          <!-- Populated dynamically -->
+        </div>
+
+        <!-- High-Yield UGC NET / CUET-PG Clinical Note -->
+        <div class="bg-elevated border border-subtle rounded-2xl p-3 space-y-1">
+          <div class="text-[10px] font-bold uppercase tracking-wider text-gold">★ UGC NET / CUET-PG Exam Takeaway</div>
+          <p id="forgedClinicalNote" class="text-xs text-main leading-relaxed">
+            Associated with bilateral or right-hemisphere lesions of the Fusiform Face Area (FFA) in the inferior temporal cortex.
+          </p>
+        </div>
+
+        <button id="nextTermBtn" class="w-full py-3.5 rounded-xl bg-sage active:scale-[0.99] text-white font-bold text-sm shadow-md transition">
+          Forge Next Term →
+        </button>
+      </div>
+    </div>
+
+    <!-- MODAL 2: LEVELS 1–50 & ROOT TREE CODEX DRAWER -->
+    <div id="codexModal" class="hidden absolute inset-0 bg-overlay backdrop-blur-md z-50 flex flex-col p-5">
+      <div class="flex items-center justify-between pb-3 border-b border-subtle">
+        <div>
+          <h3 class="text-base font-bold text-main">Root Tree Codex & Levels</h3>
+          <p class="text-[11px] text-muted">Psycholexicon Etymology Hunt • Levels 1–120</p>
+        </div>
+        <button id="closeCodexBtn" class="w-8 h-8 rounded-full bg-card border border-subtle text-main flex items-center justify-center">✕</button>
+      </div>
+
+      <!-- Tabs: Root Tree vs Level Select -->
+      <div class="grid grid-cols-2 gap-1.5 bg-card p-1 rounded-xl my-3 border border-subtle">
+        <button id="tabRootsBtn" class="py-1.5 rounded-lg bg-sage text-xs font-bold text-white">🌳 Root Tree</button>
+        <button id="tabLevelsBtn" class="py-1.5 rounded-lg text-xs font-semibold text-muted">🎯 Levels 1–120</button>
+      </div>
+
+      <div id="codexContent" class="flex-1 overflow-y-auto custom-scroll space-y-2.5 pr-1">
+        <!-- Populated dynamically -->
+      </div>
+
+      <button id="resumeFromCodexBtn" class="mt-3 w-full py-3 rounded-xl bg-sage text-white font-bold text-xs shadow-sm">
+        Back to Root Cauldron
+      </button>
+    </div>
+
+    <!-- MODAL 3: SYNAPTIC OVERLOAD / RETRY MODAL -->
+    <div id="gameOverModal" class="hidden absolute inset-0 bg-overlay backdrop-blur-md z-50 flex flex-col items-center justify-center p-6 text-center">
+      <div class="w-16 h-16 rounded-2xl bg-card border border-strong flex items-center justify-center text-3xl mb-3 shadow-sm">
+        📜
+      </div>
+      <h3 class="serif-brand text-2xl font-bold text-main">Cognate Overload!</h3>
+      <p class="text-xs text-muted mt-1.5 max-w-[290px] leading-relaxed">
+        False cognates or time depletion exhausted your synaptic hearts. Review the Greek & Latin morphemes and forge again!
+      </p>
+      <button id="retryRoundBtn" class="mt-5 w-full py-3.5 rounded-xl bg-sage text-white font-bold text-sm shadow-md">
+        Restore Hearts & Retry
+      </button>
+    </div>
+  </div>
+
+  <script>
+    /**
+     * ETYMOLOGY HUNT — PSYCHOLEXICON ARCADE
+     * Academic, mobile-first Root Alchemy game for UGC NET / JRF & CUET-PG Psychology.
+     * Features Golden Lexicon Scrolls, False Cognate Traps, Etymology Blitz, and Dark/Light themes.
+     */
+
+    // =========================================================================
+    // 1. HIGH-YIELD UGC NET / CUET-PG ETYMOLOGY DATASET (10 CLINICAL TERMS)
+    // =========================================================================
+    const TERMS_DB = [
+      {
+        id: 'prosopagnosia',
+        term: 'PROSOPAGNOSIA',
+        phonetic: '/ˌprɒs.ə.pæɡˈnoʊ.ʒə/ • Greek Origin',
+        definition: 'Inability to recognize familiar faces despite intact vision',
+        parts: [
+          { label: 'PROSOPON', meaning: 'Face', role: 'Root 1' },
+          { label: 'A-', meaning: 'Without', role: 'Prefix' },
+          { label: 'GNOSIS', meaning: 'Knowledge', role: 'Root 2' }
+        ],
+        distractors: [
+          { label: 'SOMN-', meaning: 'Sleep', trapPair: 'SOMN- (Sleep) vs SOMA- (Body)' },
+          { label: 'PRAXIS', meaning: 'Action', trapPair: null }
+        ],
+        clinicalNote: 'Caused by lesions to the Fusiform Face Area (FFA) in the right or bilateral inferior temporal cortex. Classic UGC NET Paper 2 neuropsychology item.'
+      },
+      {
+        id: 'anhedonia',
+        term: 'ANHEDONIA',
+        phonetic: '/ˌæn.hɪˈdoʊ.ni.ə/ • Greek Origin',
+        definition: 'Loss of ability to experience pleasure from normally enjoyable acts',
+        parts: [
+          { label: 'AN-', meaning: 'Without / Lack', role: 'Prefix' },
+          { label: 'HEDONE', meaning: 'Pleasure', role: 'Root' },
+          { label: '-IA', meaning: 'Condition', role: 'Suffix' }
+        ],
+        distractors: [
+          { label: 'ALLO-', meaning: 'Other / Different', trapPair: 'ALLO- (Other) vs ORTHO- (Straight/Correct)' },
+          { label: 'THYMOS', meaning: 'Mood / Thymus', trapPair: null }
+        ],
+        clinicalNote: 'Core negative symptom of Schizophrenia and cardinal diagnostic criterion for Major Depressive Disorder (mesolimbic dopamine pathway).'
+      },
+      {
+        id: 'agoraphobia',
+        term: 'AGORAPHOBIA',
+        phonetic: '/ˌæɡ.ər.əˈfoʊ.bi.ə/ • Greek Origin',
+        definition: 'Pathological dread of open or inescapable public spaces',
+        parts: [
+          { label: 'AGORA', meaning: 'Marketplace', role: 'Root' },
+          { label: 'PHOBIA', meaning: 'Morbid Dread', role: 'Suffix' }
+        ],
+        distractors: [
+          { label: 'ACRO-', meaning: 'High / Summit', trapPair: 'ACRO- (Heights) vs AGORA- (Open Spaces)' },
+          { label: 'MANIA', meaning: 'Frenzy', trapPair: null },
+          { label: 'ALGIA', meaning: 'Pain', trapPair: null }
+        ],
+        clinicalNote: 'DSM-5 classifies Agoraphobia separately from Panic Disorder; characterized by fear of places where escape might be difficult or help unavailable.'
+      },
+      {
+        id: 'apraxia',
+        term: 'APRAXIA',
+        phonetic: '/əˈpræk.si.ə/ • Greek Origin',
+        definition: 'Difficulty executing purposeful learned movements despite intact motor strength',
+        parts: [
+          { label: 'A-', meaning: 'Without', role: 'Prefix' },
+          { label: 'PRAXIS', meaning: 'Purposeful Action', role: 'Root' },
+          { label: '-IA', meaning: 'Disorder', role: 'Suffix' }
+        ],
+        distractors: [
+          { label: 'MYO-', meaning: 'Muscle', trapPair: 'MYO- (Muscle) vs MYEL- (Marrow / Myelin Sheath)' },
+          { label: 'PHREN', meaning: 'Mind', trapPair: null }
+        ],
+        clinicalNote: 'Follows left parietal or frontal lobe damage; patient comprehends the command and has intact muscle strength, yet cannot execute the gesture.'
+      },
+      {
+        id: 'hyperalgesia',
+        term: 'HYPERALGESIA',
+        phonetic: '/ˌhaɪ.pər.ælˈdʒiː.zi.ə/ • Greek Origin',
+        definition: 'Abnormally heightened sensitivity to painful stimuli',
+        parts: [
+          { label: 'HYPER-', meaning: 'Excessive', role: 'Prefix' },
+          { label: 'ALGESIS', meaning: 'Sense of Pain', role: 'Root' },
+          { label: '-IA', meaning: 'State', role: 'Suffix' }
+        ],
+        distractors: [
+          { label: 'HYPO-', meaning: 'Under / Deficient', trapPair: 'HYPO- (Deficient) vs HYPER- (Excessive)' },
+          { label: 'SOMA-', meaning: 'Body', trapPair: null }
+        ],
+        clinicalNote: 'Driven by peripheral sensitization of nociceptors and central sensitization in the dorsal horn of the spinal cord (Melzack & Wall Gate Control context).'
+      },
+      {
+        id: 'schizophrenia',
+        term: 'SCHIZOPHRENIA',
+        phonetic: '/ˌskɪt.səˈfriː.ni.ə/ • Greek Origin',
+        definition: 'Fragmentation of thought, affect, and reality testing ("split mind")',
+        parts: [
+          { label: 'SCHIZO-', meaning: 'Split / Cleave', role: 'Prefix' },
+          { label: 'PHREN', meaning: 'Mind / Diaphragm', role: 'Root' },
+          { label: '-IA', meaning: 'Condition', role: 'Suffix' }
+        ],
+        distractors: [
+          { label: 'CYCLO-', meaning: 'Circle / Cycle', trapPair: 'CYCLO- (Cyclic Mood) vs SCHIZO- (Split Function)' },
+          { label: 'SOMN-', meaning: 'Sleep', trapPair: null }
+        ],
+        clinicalNote: 'Coined by Eugen Bleuler (1911) to replace Kraepelin’s "Dementia Praecox", emphasizing the splitting of psychic functions (Bleuler’s 4 A’s).'
+      },
+      {
+        id: 'anterograde',
+        term: 'ANTEROGRADE AMNESIA',
+        phonetic: '/ˌæn.tə.roʊˈɡreɪd æmˈniː.ʒə/ • Latin & Greek',
+        definition: 'Inability to form new declarative memories following brain trauma',
+        parts: [
+          { label: 'ANTERO-', meaning: 'Forward in Time', role: 'Prefix' },
+          { label: 'GRADI', meaning: 'To Step / Go', role: 'Root 1' },
+          { label: 'A-MNESIS', meaning: 'Without Memory', role: 'Root 2' }
+        ],
+        distractors: [
+          { label: 'RETRO-', meaning: 'Backward', trapPair: 'RETRO- (Past Memories) vs ANTERO- (New Memories)' },
+          { label: 'CHRONO-', meaning: 'Time', trapPair: null }
+        ],
+        clinicalNote: 'Classic case of Henry Molaison (H.M.) after bilateral medial temporal lobectomy (hippocampus removal); procedural motor memory remained intact.'
+      },
+      {
+        id: 'paranoia',
+        term: 'PARANOIA',
+        phonetic: '/ˌpær.əˈnɔɪ.ə/ • Greek Origin',
+        definition: 'Persecutory delusion system with preserved cognitive organization',
+        parts: [
+          { label: 'PARA-', meaning: 'Beside / Amiss', role: 'Prefix' },
+          { label: 'NOUS', meaning: 'Mind / Intellect', role: 'Root' }
+        ],
+        distractors: [
+          { label: 'PERI-', meaning: 'Around / Enclosing', trapPair: 'PERI- (Around) vs PARA- (Beside / Distorted)' },
+          { label: 'GNOSIS', meaning: 'Knowledge', trapPair: null },
+          { label: 'SOMA-', meaning: 'Body', trapPair: null }
+        ],
+        clinicalNote: 'From Greek "paranoos" (distracted or deranged mind). Tested in UGC NET alongside Delusional Disorder and Freudian projection defense mechanisms.'
+      },
+      {
+        id: 'nomothetic',
+        term: 'NOMOTHETIC',
+        phonetic: '/ˌnɒm.əˈθɛt.ɪk/ • Greek Origin',
+        definition: 'Study of universal psychological laws across large populations',
+        parts: [
+          { label: 'NOMOS', meaning: 'Law / Custom', role: 'Root 1' },
+          { label: 'THETIKOS', meaning: 'Establishing / Placing', role: 'Root 2' }
+        ],
+        distractors: [
+          { label: 'IDIO-', meaning: 'One’s Own / Private', trapPair: 'IDIO- (Individual) vs NOMO- (Universal Law)' },
+          { label: 'ORTHO-', meaning: 'Straight / Correct', trapPair: null },
+          { label: 'META-', meaning: 'Beyond / Self-Referential', trapPair: null }
+        ],
+        clinicalNote: 'Introduced by Wilhelm Windelband and popularized in Personality Psychology by Gordon Allport to contrast group-level laws with individual traits.'
+      },
+      {
+        id: 'idiographic',
+        term: 'IDIOGRAPHIC',
+        phonetic: '/ˌɪd.i.oʊˈɡræf.ɪk/ • Greek Origin',
+        definition: 'Intensive study of unique individual personality structure',
+        parts: [
+          { label: 'IDIOS', meaning: 'One’s Own / Distinct', role: 'Root 1' },
+          { label: 'GRAPHEIN', meaning: 'To Write / Describe', role: 'Root 2' }
+        ],
+        distractors: [
+          { label: 'IDEO-', meaning: 'Idea / Mental Image', trapPair: 'IDEO- (Idea) vs IDIO- (Unique / Personal)' },
+          { label: 'NOMOS', meaning: 'Universal Law', trapPair: null },
+          { label: 'MYEL-', meaning: 'Marrow / Sheath', trapPair: null }
+        ],
+        clinicalNote: 'Gordon Allport’s idiographic approach uses case studies, personal documents, and morphogenic traits rather than normative population averages.'
+      }
+    ];
+
+    // Root Tree Codex entries
+    const ROOT_CODEX = [
+      { root: 'PHREN (Greek)', meaning: 'Mind, Intellect, Diaphragm', terms: ['Schizophrenia', 'Phrenology', 'Hebephrenia', 'Oligophrenia'] },
+      { root: 'GNOSIS (Greek)', meaning: 'Knowledge, Recognition', terms: ['Prosopagnosia', 'Agnosia', 'Anosognosia', 'Astereognosis'] },
+      { root: 'ALGESIS / ALGIA (Greek)', meaning: 'Pain, Sensation of Pain', terms: ['Hyperalgesia', 'Analgesia', 'Neuralgia', 'Psychalgia'] },
+      { root: 'HEDONE (Greek)', meaning: 'Pleasure, Delight', terms: ['Anhedonia', 'Hedonism', 'Hedonic Calculus'] },
+      { root: 'PRAXIS (Greek)', meaning: 'Purposeful Action, Doing', terms: ['Apraxia', 'Dyspraxia', 'Echopraxia'] },
+      { root: 'SOMN- vs SOMA- (False Cognate)', meaning: 'Somn = Sleep (Latin) | Soma = Body (Greek)', terms: ['Somnambulism, Insomnia vs Psychosomatic, Somatoform'] },
+      { root: 'ORTHO- vs ALLO- (False Cognate)', meaning: 'Ortho = Straight/Correct | Allo = Other/Different', terms: ['Orthopsychiatry vs Alloplastic Adaptation, Allodynia'] },
+      { root: 'MYO- vs MYEL- (False Cognate)', meaning: 'Myo = Muscle | Myel = Marrow / Myelin Sheath', terms: ['Myoclonus, Electromyography vs Myelination, Demyelinating'] },
+      { root: 'NOMOS vs IDIOS (Research Methods)', meaning: 'Nomos = Law (Population) | Idios = Individual (Unique)', terms: ['Nomothetic Approach vs Idiographic Approach (Allport)'] }
+    ];
+
+    // Etymology Blitz Root-Pair Pool
+    const BLITZ_PAIRS_POOL = [
+      { text: 'PHREN = Mind', valid: true },
+      { text: 'THYMOS = Mood', valid: true },
+      { text: 'ALGESIA = Pain', valid: true },
+      { text: 'GNOSIS = Knowledge', valid: true },
+      { text: 'PRAXIS = Action', valid: true },
+      { text: 'HEDONE = Pleasure', valid: true },
+      { text: 'SOMN = Sleep', valid: true },
+      { text: 'SOMA = Body', valid: true },
+      { text: 'NOMOS = Law', valid: true },
+      { text: 'IDIOS = Individual', valid: true },
+      { text: 'SOMN = Body ✕', valid: false },
+      { text: 'MYO = Sheath ✕', valid: false },
+      { text: 'ALLO = Straight ✕', valid: false },
+      { text: 'RETRO = Forward ✕', valid: false },
+      { text: 'HYPO = Excess ✕', valid: false },
+      { text: 'IDEO = Individual ✕', valid: false }
+    ];
+
+    // =========================================================================
+    // 2. THEME CONTROLLER (AUTOMATIC SYSTEM PREFERENCE + MANUAL PILL TOGGLE)
+    // =========================================================================
+    const themeState = { isLight: false };
+
+    function applyTheme(mode) {
+      themeState.isLight = mode === 'light';
+      document.documentElement.classList.toggle('light-theme', themeState.isLight);
+
+      const lightBtn = document.getElementById('lightThemeBtn');
+      const darkBtn = document.getElementById('darkThemeBtn');
+      if (lightBtn && darkBtn) {
+        lightBtn.classList.toggle('active', themeState.isLight);
+        darkBtn.classList.toggle('active', !themeState.isLight);
+      }
+    }
+
+    function initTheme() {
+      const urlP = new URLSearchParams(window.location.search); const savedTh = urlP.get('theme') || (function(){try{return localStorage.getItem('pl_theme_v1')}catch(e){return ''}})(); const prefersLight = savedTh ? (savedTh === 'light') : (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches);
+      applyTheme(prefersLight ? 'light' : 'dark');
+
+      if (window.matchMedia) {
+        window.matchMedia('(prefers-color-scheme: light)').addEventListener('change', (e) => {
+          applyTheme(e.matches ? 'light' : 'dark');
+        });
+      }
+    }
+
+    // =========================================================================
+    // 3. OFFLINE WEB AUDIO API SOUND SYNTHESIZER
+    // =========================================================================
+    class LexiconAudio {
+      constructor() {
+        this.enabled = true;
+        this.ctx = null;
+      }
+
+      init() {
+        if (!this.ctx) {
+          const AudioCtx = window.AudioContext || window.webkitAudioContext;
+          if (AudioCtx) this.ctx = new AudioCtx();
+        }
+        if (this.ctx && this.ctx.state === 'suspended') {
+          this.ctx.resume();
+        }
+      }
+
+      playTileClick() {
+        if (!this.enabled) return;
+        try {
+          this.init();
+          const t = this.ctx.currentTime;
+          const osc = this.ctx.createOscillator();
+          const g = this.ctx.createGain();
+          osc.type = 'triangle';
+          osc.frequency.setValueAtTime(440, t);
+          osc.frequency.exponentialRampToValueAtTime(700, t + 0.11);
+          g.gain.setValueAtTime(0.11, t);
+          g.gain.exponentialRampToValueAtTime(0.001, t + 0.12);
+          osc.connect(g);
+          g.connect(this.ctx.destination);
+          osc.start(t);
+          osc.stop(t + 0.12);
+        } catch (e) {}
+      }
+
+      playForgeChime() {
+        if (!this.enabled) return;
+        try {
+          this.init();
+          const notes = [523.25, 659.25, 783.99, 1046.5];
+          notes.forEach((f, i) => {
+            const t = this.ctx.currentTime + i * 0.065;
+            const osc = this.ctx.createOscillator();
+            const g = this.ctx.createGain();
+            osc.type = 'sine';
+            osc.frequency.setValueAtTime(f, t);
+            g.gain.setValueAtTime(0.13, t);
+            g.gain.exponentialRampToValueAtTime(0.001, t + 0.25);
+            osc.connect(g);
+            g.connect(this.ctx.destination);
+            osc.start(t);
+            osc.stop(t + 0.25);
+          });
+        } catch (e) {}
+      }
+
+      playScrollActivate() {
+        if (!this.enabled) return;
+        try {
+          this.init();
+          const notes = [587.33, 739.99, 880, 1174.66];
+          notes.forEach((f, i) => {
+            const t = this.ctx.currentTime + i * 0.055;
+            const osc = this.ctx.createOscillator();
+            const g = this.ctx.createGain();
+            osc.type = 'triangle';
+            osc.frequency.setValueAtTime(f, t);
+            g.gain.setValueAtTime(0.12, t);
+            g.gain.exponentialRampToValueAtTime(0.001, t + 0.22);
+            osc.connect(g);
+            g.connect(this.ctx.destination);
+            osc.start(t);
+            osc.stop(t + 0.22);
+          });
+        } catch (e) {}
+      }
+
+      playCognateWarning() {
+        if (!this.enabled) return;
+        try {
+          this.init();
+          const t = this.ctx.currentTime;
+          const osc = this.ctx.createOscillator();
+          const g = this.ctx.createGain();
+          osc.type = 'sawtooth';
+          osc.frequency.setValueAtTime(185, t);
+          osc.frequency.linearRampToValueAtTime(115, t + 0.26);
+          g.gain.setValueAtTime(0.13, t);
+          g.gain.exponentialRampToValueAtTime(0.001, t + 0.28);
+          osc.connect(g);
+          g.connect(this.ctx.destination);
+          osc.start(t);
+          osc.stop(t + 0.28);
+        } catch (e) {}
+      }
+    }
+
+    const audio = new LexiconAudio();
+
+    // =========================================================================
+    // 4. GAME STATE
+    // =========================================================================
+    const state = {
+      level: 1,
+      score: 27, // Matches Psycholexicon mockup ★ 27 pts
+      lives: 3,
+      termIndex: 0,
+      filledSlots: [],
+      poolTiles: [],
+      masteryMeter: 1, // 3 steps fills Synaptic Mastery Meter -> triggers Etymology Blitz
+      timeLeft: 35,
+      freezeTimer: 0,
+      timerInterval: null,
+      pendingBlitz: false,
+      blitzActive: false,
+      blitzTimeLeft: 12.0,
+      blitzInterval: null,
+      blitzBoardItems: []
+    };
+
+    // =========================================================================
+    // 5. INITIALIZE & RENDER TERM ROUND
+    // =========================================================================
+    function loadTerm(index) {
+      state.termIndex = index % TERMS_DB.length;
+      const data = TERMS_DB[state.termIndex];
+      state.filledSlots = new Array(data.parts.length).fill(null);
+      state.timeLeft = 35;
+      state.freezeTimer = 0;
+
+      // Build morpheme pool: correct parts + distractors + 1 Golden Lexicon Scroll Wildcard
+      const rawPool = [];
+      data.parts.forEach((p, idx) => {
+        rawPool.push({
+          uid: `part_${idx}_${Math.random()}`,
+          kind: 'morpheme',
+          label: p.label,
+          meaning: p.meaning,
+          trapPair: null,
+          used: false
+        });
+      });
+
+      data.distractors.forEach((d, idx) => {
+        rawPool.push({
+          uid: `dist_${idx}_${Math.random()}`,
+          kind: 'morpheme',
+          label: d.label,
+          meaning: d.meaning,
+          trapPair: d.trapPair,
+          used: false
+        });
+      });
+
+      // Add Golden Lexicon Scroll Wildcard
+      rawPool.push({
+        uid: `scroll_${Math.random()}`,
+        kind: 'lexicon_scroll',
+        label: 'LEXICON SCROLL',
+        meaning: 'Auto-Fill + 4s Freeze',
+        used: false
+      });
+
+      // Shuffle pool cleanly
+      for (let i = rawPool.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [rawPool[i], rawPool[j]] = [rawPool[j], rawPool[i]];
+      }
+      state.poolTiles = rawPool;
+
+      updateHeaderUI();
+      renderPromptCard();
+      renderForgingSlots();
+      renderMorphemeGrid();
+      startRoundTimer();
+    }
+
+    function updateHeaderUI() {
+      document.getElementById('scoreDisplay').textContent = `${state.score} pts`;
+      const pct = Math.min(100, 60 + ((state.level - 1) % 5) * 10 + Math.round((state.termIndex / TERMS_DB.length) * 20));
+      document.getElementById('levelLabel').textContent = `Level ${state.level} • Root Alchemy`;
+      document.getElementById('progressPill').textContent = `${pct}%`;
+
+      // 3 Synaptic Hearts
+      const heartsEl = document.getElementById('heartsContainer');
+      let hStr = '';
+      for (let i = 0; i < 3; i++) {
+        hStr += i < state.lives ? '<span>💚</span>' : '<span class="opacity-30">🖤</span>';
+      }
+      heartsEl.innerHTML = hStr;
+
+      // Synaptic Mastery Meter
+      const meterPct = Math.min(100, (state.masteryMeter / 3) * 100);
+      document.getElementById('masteryMeterFill').style.width = `${meterPct}%`;
+      document.getElementById('masteryMeterCount').textContent = `${state.masteryMeter}/3`;
+
+      // Round Timer
+      const timerPill = document.getElementById('timerPill');
+      const timerText = document.getElementById('timerText');
+      if (state.freezeTimer > 0) {
+        timerPill.classList.add('border-gold', 'text-gold');
+        timerText.textContent = `❄️ ${state.freezeTimer}s`;
+      } else {
+        timerPill.classList.remove('border-gold', 'text-gold');
+        timerText.textContent = `${state.timeLeft}s`;
+      }
+    }
+
+    function renderPromptCard() {
+      const data = TERMS_DB[state.termIndex];
+      document.getElementById('promptDefinition').textContent = data.definition;
+
+      const chars = data.term.split('');
+      const masked = chars
+        .map((ch, i) => {
+          if (ch === ' ') return '  ';
+          if (i === 0 || i === chars.length - 1 || i % 3 === 0) return ch;
+          return '_';
+        })
+        .join(' ');
+      document.getElementById('maskedTargetHint').textContent = masked;
+      document.getElementById('comboPill').textContent = `Forge ${data.parts.length} Roots`;
+    }
+
+    function renderForgingSlots() {
+      const data = TERMS_DB[state.termIndex];
+      const container = document.getElementById('forgingSlotsContainer');
+      container.innerHTML = '';
+
+      data.parts.forEach((part, idx) => {
+        if (idx > 0) {
+          const plus = document.createElement('span');
+          plus.className = 'text-muted font-bold text-xs';
+          plus.textContent = '+';
+          container.appendChild(plus);
+        }
+
+        const filled = state.filledSlots[idx];
+        const slot = document.createElement('div');
+
+        if (filled) {
+          slot.className = 'flex-1 min-w-0 bg-sage border border-gold rounded-xl px-2 py-1.5 text-center shadow-sm slot-filled-anim';
+          slot.innerHTML = `
+            <div class="text-[11px] font-extrabold text-white truncate">${filled.label}</div>
+            <div class="text-[9.5px] font-medium text-amber-200 truncate">${filled.meaning}</div>
+          `;
+        } else {
+          slot.className = 'flex-1 min-w-0 bg-elevated border border-dashed border-strong rounded-xl px-2 py-1.5 text-center';
+          slot.innerHTML = `
+            <div class="text-[10px] font-bold text-muted uppercase">[ ${part.role} ]</div>
+            <div class="text-[9px] text-muted opacity-75">Tap root</div>
+          `;
+        }
+        container.appendChild(slot);
+      });
+    }
+
+    function renderMorphemeGrid() {
+      const grid = document.getElementById('morphemeGrid');
+      grid.innerHTML = '';
+
+      state.poolTiles.forEach((tile) => {
+        const btn = document.createElement('button');
+        btn.dataset.uid = tile.uid;
+
+        if (tile.kind === 'lexicon_scroll') {
+          btn.className = `scroll-wildcard-tile relative rounded-2xl p-2.5 border-2 text-left transition active:scale-95 flex items-center gap-2.5 ${
+            tile.used ? 'opacity-25 pointer-events-none' : ''
+          }`;
+          btn.innerHTML = `
+            <span class="text-xl shrink-0">📜</span>
+            <div class="min-w-0">
+              <div class="text-[11px] font-extrabold text-gold tracking-tight truncate">LEXICON SCROLL</div>
+              <div class="text-[10px] text-main truncate">Auto-Fill + Freeze (+15)</div>
+            </div>
+          `;
+          btn.addEventListener('click', () => triggerGoldenLexiconScroll(tile));
+        } else {
+          btn.className = `relative rounded-2xl p-2.5 bg-card hover:bg-elevated border border-subtle text-left transition active:scale-95 flex items-center justify-between gap-2 shadow-sm ${
+            tile.used ? 'opacity-25 pointer-events-none scale-95' : ''
+          }`;
+
+          btn.innerHTML = `
+            <div class="min-w-0">
+              <div class="text-xs font-extrabold text-main tracking-wide truncate">${tile.label}</div>
+              <div class="text-[10.5px] font-medium text-muted truncate">(${tile.meaning})</div>
+            </div>
+            <span class="w-2 h-2 rounded-full bg-sage shrink-0"></span>
+          `;
+          btn.addEventListener('click', () => handleMorphemeTap(tile, btn));
+        }
+
+        grid.appendChild(btn);
+      });
+    }
+
+    // =========================================================================
+    // 6. MORPHEME FORGING, FALSE COGNATE TRAPS & GOLDEN LEXICON SCROLL
+    // =========================================================================
+    function handleMorphemeTap(tile, btnEl) {
+      if (tile.used || state.blitzActive) return;
+
+      const data = TERMS_DB[state.termIndex];
+      const nextEmptyIdx = state.filledSlots.findIndex(s => s === null);
+      if (nextEmptyIdx === -1) return;
+
+      const expectedPart = data.parts[nextEmptyIdx];
+
+      if (tile.label === expectedPart.label) {
+        audio.playTileClick();
+        tile.used = true;
+        state.filledSlots[nextEmptyIdx] = expectedPart;
+        renderForgingSlots();
+        renderMorphemeGrid();
+        checkTermComplete();
+      } else if (tile.trapPair) {
+        // FALSE COGNATE TRAP!
+        audio.playCognateWarning();
+        btnEl.classList.remove('cognate-reject-anim');
+        void btnEl.offsetWidth;
+        btnEl.classList.add('cognate-reject-anim');
+        triggerScreenShake();
+        state.lives = Math.max(0, state.lives - 1);
+        updateHeaderUI();
+        showBanner(`⚠️ False Cognate Trap! ${tile.trapPair} (-1 Heart)`, 'error');
+        setTimeout(() => {
+          tile.used = true;
+          renderMorphemeGrid();
+          if (state.lives <= 0) {
+            openGameOver();
+          }
+        }, 420);
+      } else {
+        // Out-of-sequence or non-target root
+        audio.playCognateWarning();
+        btnEl.classList.remove('cognate-reject-anim');
+        void btnEl.offsetWidth;
+        btnEl.classList.add('cognate-reject-anim');
+        triggerScreenShake();
+        showBanner(`Out of sequence! Check the [${expectedPart.role}] meaning needed next.`, 'warn');
+      }
+    }
+
+    function triggerGoldenLexiconScroll(tile) {
+      if (tile.used || state.blitzActive) return;
+      audio.playScrollActivate();
+      tile.used = true;
+
+      const data = TERMS_DB[state.termIndex];
+      const nextEmptyIdx = state.filledSlots.findIndex(s => s === null);
+
+      // Auto-fill next missing Greek/Latin morpheme slot
+      if (nextEmptyIdx !== -1) {
+        const partToFill = data.parts[nextEmptyIdx];
+        state.filledSlots[nextEmptyIdx] = partToFill;
+        const matchingPoolTile = state.poolTiles.find(t => t.kind === 'morpheme' && t.label === partToFill.label);
+        if (matchingPoolTile) matchingPoolTile.used = true;
+      }
+
+      // Grant +15 Bonus pts, 4s Timer Freeze, and increment Synaptic Mastery Meter
+      state.score += 15;
+      state.freezeTimer = 4;
+      state.masteryMeter = Math.min(3, state.masteryMeter + 1);
+
+      updateHeaderUI();
+      renderForgingSlots();
+      renderMorphemeGrid();
+
+      if (state.masteryMeter >= 3) {
+        showBanner('📜 SYNAPTIC MASTERY FULL! Launching 12s ETYMOLOGY BLITZ!', 'gold');
+        setTimeout(() => {
+          if (!checkTermComplete()) {
+            startEtymologyBlitz();
+          } else {
+            state.pendingBlitz = true;
+          }
+        }, 650);
+      } else {
+        showBanner('📜 Golden Lexicon Scroll! Auto-filled root + 4s Freeze +15 pts!', 'gold');
+        checkTermComplete();
+      }
+    }
+
+    function checkTermComplete() {
+      const allFilled = state.filledSlots.every(s => s !== null);
+      if (!allFilled) return false;
+
+      clearInterval(state.timerInterval);
+      audio.playForgeChime();
+
+      const data = TERMS_DB[state.termIndex];
+      const bonus = 20;
+      state.score += bonus;
+      try { if (window.parent && window.parent !== window) window.parent.postMessage({ type: 'pl_arcade_progress', gameId: 'etymology', level: state.level, scoreDelta: bonus }, '*'); } catch (e) {}
+      state.masteryMeter = Math.min(3, state.masteryMeter + 1);
+      if (state.masteryMeter >= 3) {
+        state.pendingBlitz = true;
+      }
+      updateHeaderUI();
+
+      // Populate UGC NET / CUET-PG Etymology Breakdown Modal
+      document.getElementById('forgedPointsBadge').textContent = `+${bonus} pts`;
+      document.getElementById('forgedTermTitle').textContent = data.term;
+      document.getElementById('forgedPhonetic').textContent = data.phonetic;
+      document.getElementById('forgedClinicalNote').textContent = data.clinicalNote;
+
+      const eqRow = document.getElementById('forgedEquationRow');
+      eqRow.innerHTML = '';
+      data.parts.forEach((p, idx) => {
+        if (idx > 0) {
+          const plus = document.createElement('span');
+          plus.className = 'text-muted font-bold text-xs';
+          plus.textContent = '+';
+          eqRow.appendChild(plus);
+        }
+        const chip = document.createElement('div');
+        chip.className = 'bg-card border border-subtle rounded-xl px-2.5 py-1 text-center shadow-sm';
+        chip.innerHTML = `
+          <div class="text-[11px] font-extrabold text-gold">${p.label}</div>
+          <div class="text-[10px] text-main">${p.meaning}</div>
+        `;
+        eqRow.appendChild(chip);
+      });
+
+      setTimeout(() => {
+        document.getElementById('breakdownModal').classList.remove('hidden');
+      }, 340);
+
+      return true;
+    }
+
+    // =========================================================================
+    // 7. ROUND COUNTDOWN TIMER
+    // =========================================================================
+    function startRoundTimer() {
+      clearInterval(state.timerInterval);
+      state.timerInterval = setInterval(() => {
+        if (state.blitzActive) return;
+        if (!document.getElementById('breakdownModal').classList.contains('hidden')) return;
+        if (!document.getElementById('codexModal').classList.contains('hidden')) return;
+        if (!document.getElementById('gameOverModal').classList.contains('hidden')) return;
+
+        if (state.freezeTimer > 0) {
+          state.freezeTimer--;
+          updateHeaderUI();
+          return;
+        }
+
+        state.timeLeft--;
+        updateHeaderUI();
+
+        if (state.timeLeft <= 0) {
+          clearInterval(state.timerInterval);
+          state.lives = Math.max(0, state.lives - 1);
+          updateHeaderUI();
+          if (state.lives <= 0) {
+            openGameOver();
+          } else {
+            showBanner('⏱ Time expired on that term! -1 Heart. Reloading...', 'error');
+            setTimeout(() => loadTerm(state.termIndex), 900);
+          }
+        }
+      }, 1000);
+    }
+
+    // =========================================================================
+    // 8. ETYMOLOGY BLITZ BONUS ROUND (12-SECOND SPACED ROOT-PAIR MATCHER)
+    // =========================================================================
+    function startEtymologyBlitz() {
+      state.blitzActive = true;
+      state.blitzTimeLeft = 12.0;
+      state.masteryMeter = 0;
+      updateHeaderUI();
+
+      document.getElementById('blitzArena').classList.remove('hidden');
+      populateBlitzBoard();
+
+      clearInterval(state.blitzInterval);
+      state.blitzInterval = setInterval(() => {
+        state.blitzTimeLeft = Math.max(0, +(state.blitzTimeLeft - 0.1).toFixed(1));
+        document.getElementById('blitzTimerText').textContent = `${state.blitzTimeLeft.toFixed(1)}s`;
+        if (state.blitzTimeLeft <= 0) {
+          stopEtymologyBlitz();
+        }
+      }, 100);
+    }
+
+    function populateBlitzBoard() {
+      const grid = document.getElementById('blitzPairsGrid');
+      grid.innerHTML = '';
+
+      // Select 4 valid pairs + 2 false cognate distractors, shuffled into 6 spacious cards
+      const valids = BLITZ_PAIRS_POOL.filter(p => p.valid).sort(() => Math.random() - 0.5).slice(0, 4);
+      const falses = BLITZ_PAIRS_POOL.filter(p => !p.valid).sort(() => Math.random() - 0.5).slice(0, 2);
+      const wave = [...valids, ...falses].sort(() => Math.random() - 0.5);
+
+      let remainingValid = valids.length;
+
+      wave.forEach((pair) => {
+        const card = document.createElement('button');
+        card.className = 'py-3.5 px-2.5 rounded-2xl bg-card hover:bg-elevated border border-subtle text-xs font-extrabold text-main shadow-sm transition active:scale-95 flex items-center justify-center text-center';
+        card.textContent = pair.text;
+
+        card.addEventListener('click', () => {
+          if (card.dataset.done) return;
+          card.dataset.done = '1';
+
+          if (pair.valid) {
+            audio.playScrollActivate();
+            state.score += 10; // 2x Blitz points
+            updateHeaderUI();
+            card.className = 'py-3.5 px-2.5 rounded-2xl bg-sage border border-gold text-xs font-extrabold text-white shadow-sm opacity-75 pointer-events-none';
+            card.textContent = `✓ ${pair.text}`;
+            remainingValid--;
+            if (remainingValid <= 0) {
+              setTimeout(() => populateBlitzBoard(), 260);
+            }
+          } else {
+            audio.playCognateWarning();
+            triggerScreenShake();
+            card.className = 'py-3.5 px-2.5 rounded-2xl border text-xs font-extrabold opacity-70 pointer-events-none';
+            card.style.backgroundColor = 'var(--trap-surface)';
+            card.style.borderColor = 'var(--trap-border)';
+            card.style.color = 'var(--trap-text)';
+          }
+        });
+
+        grid.appendChild(card);
+      });
+    }
+
+    function stopEtymologyBlitz() {
+      state.blitzActive = false;
+      clearInterval(state.blitzInterval);
+      document.getElementById('blitzArena').classList.add('hidden');
+      updateHeaderUI();
+      showBanner('⚡ Etymology Blitz Complete! Back to Root Cauldron!', 'gold');
+    }
+
+    // =========================================================================
+    // 9. HELPERS, MODALS & CODEX DRAWER
+    // =========================================================================
+    function showBanner(msg, type = 'info') {
+      const el = document.getElementById('feedbackBanner');
+      el.textContent = msg;
+      el.className = 'absolute top-2 left-1/2 -translate-x-1/2 w-[92%] px-3 py-2 rounded-xl text-xs font-bold text-center shadow-lg border backdrop-blur-md z-30 transition-all';
+      el.style.backgroundColor = 'var(--card-surface)';
+      el.style.borderColor = 'var(--border-strong)';
+      el.style.color = 'var(--text-primary)';
+
+      if (type === 'gold') {
+        el.style.borderColor = 'var(--gold-border)';
+        el.style.color = 'var(--gold-star)';
+      } else if (type === 'error') {
+        el.style.borderColor = 'var(--trap-border)';
+        el.style.color = 'var(--trap-text)';
+      } else if (type === 'warn') {
+        el.style.borderColor = 'var(--gold-border)';
+        el.style.color = 'var(--text-primary)';
+      }
+
+      clearTimeout(el._t);
+      el._t = setTimeout(() => el.classList.add('hidden'), 2300);
+    }
+
+    function triggerScreenShake() {
+      const shell = document.getElementById('appShell');
+      shell.classList.remove('shake-active');
+      void shell.offsetWidth;
+      shell.classList.add('shake-active');
+    }
+
+    function openGameOver() {
+      clearInterval(state.timerInterval);
+      document.getElementById('gameOverModal').classList.remove('hidden');
+    }
+
+    function renderCodexContent(tab = 'roots') {
+      const box = document.getElementById('codexContent');
+      box.innerHTML = '';
+
+      if (tab === 'roots') {
+        ROOT_CODEX.forEach(item => {
+          const card = document.createElement('div');
+          card.className = 'bg-card border border-subtle rounded-2xl p-3 space-y-1.5 shadow-sm';
+          card.innerHTML = `
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-extrabold text-gold">${item.root}</span>
+              <span class="text-[10px] px-2 py-0.5 rounded-full bg-sage text-white">Codex</span>
+            </div>
+            <div class="text-[11px] font-semibold text-main">Meaning: ${item.meaning}</div>
+            <div class="text-[10.5px] text-muted">Derivatives: ${item.terms.join(' • ')}</div>
+          `;
+          box.appendChild(card);
+        });
+      } else {
+        const grid = document.createElement('div');
+        grid.className = 'grid grid-cols-5 gap-2';
+        for (let lvl = 1; lvl <= 120; lvl++) {
+          const btn = document.createElement('button');
+          const active = lvl === state.level;
+          btn.className = `py-2.5 rounded-xl text-xs font-bold border transition ${
+            active
+              ? 'bg-sage border-gold text-white'
+              : 'bg-card border-subtle text-muted hover:text-main'
+          }`;
+          btn.textContent = lvl;
+          btn.addEventListener('click', () => {
+            state.level = lvl;
+            document.getElementById('codexModal').classList.add('hidden');
+            loadTerm(lvl - 1);
+          });
+          grid.appendChild(btn);
+        }
+        box.appendChild(grid);
+      }
+    }
+
+    // =========================================================================
+    // 10. EVENT LISTENERS & BOOTSTRAP
+    // =========================================================================
+    document.getElementById('lightThemeBtn').addEventListener('click', () => applyTheme('light'));
+    document.getElementById('darkThemeBtn').addEventListener('click', () => applyTheme('dark'));
+
+    document.getElementById('clearSlotsBtn').addEventListener('click', () => {
+      const data = TERMS_DB[state.termIndex];
+      state.filledSlots = new Array(data.parts.length).fill(null);
+      state.poolTiles.forEach(t => {
+        if (t.kind === 'morpheme' && !t.trapPair) t.used = false;
+      });
+      renderForgingSlots();
+      renderMorphemeGrid();
+    });
+
+    document.getElementById('hintBtn').addEventListener('click', () => {
+      if (state.score < 5) {
+        showBanner('Need at least 5 pts for a Root Hint!', 'warn');
+        return;
+      }
+      const data = TERMS_DB[state.termIndex];
+      const nextIdx = state.filledSlots.findIndex(s => s === null);
+      if (nextIdx === -1) return;
+      state.score -= 5;
+      updateHeaderUI();
+      const needed = data.parts[nextIdx];
+      showBanner(`💡 Hint: Next [${needed.role}] means "${needed.meaning}"`, 'info');
+    });
+
+    document.getElementById('summonScrollBtn').addEventListener('click', () => {
+      const existing = state.poolTiles.find(t => t.kind === 'lexicon_scroll' && !t.used);
+      if (existing) {
+        showBanner('📜 Golden Lexicon Scroll is already available in your pool!', 'gold');
+        return;
+      }
+      state.poolTiles.splice(Math.floor(Math.random() * state.poolTiles.length), 0, {
+        uid: `scroll_${Math.random()}`,
+        kind: 'lexicon_scroll',
+        label: 'LEXICON SCROLL',
+        meaning: 'Auto-Fill + 4s Freeze',
+        used: false
+      });
+      audio.playTileClick();
+      renderMorphemeGrid();
+      showBanner('📜 A Golden Lexicon Scroll has been added to your morpheme pool!', 'gold');
+    });
+
+    document.getElementById('nextTermBtn').addEventListener('click', () => {
+      document.getElementById('breakdownModal').classList.add('hidden');
+      state.level = Math.min(120, state.level + 1);
+      loadTerm(state.termIndex + 1);
+      if (state.pendingBlitz) {
+        state.pendingBlitz = false;
+        startEtymologyBlitz();
+      }
+    });
+
+    document.getElementById('retryRoundBtn').addEventListener('click', () => {
+      document.getElementById('gameOverModal').classList.add('hidden');
+      state.lives = 3;
+      loadTerm(state.termIndex);
+    });
+
+    document.getElementById('sfxToggleBtn').addEventListener('click', () => {
+      audio.enabled = !audio.enabled;
+      document.getElementById('sfxIcon').textContent = audio.enabled ? '🔊' : '🔇';
+      if (audio.enabled) audio.playTileClick();
+    });
+
+    function openCodex(tab = 'roots') {
+      renderCodexContent(tab);
+      document.getElementById('codexModal').classList.remove('hidden');
+    }
+
+    document.getElementById('backBtn').addEventListener('click', () => {
+      try { if (window.parent && window.parent !== window) { window.parent.postMessage({ type: 'pl_arcade_back' }, '*'); return; } } catch (e) {}
+      openCodex('levels');
+    });
+    document.getElementById('openCodexQuickBtn').addEventListener('click', () => openCodex('roots'));
+    document.getElementById('codexFooterBtn').addEventListener('click', () => openCodex('roots'));
+    document.getElementById('closeCodexBtn').addEventListener('click', () => {
+      document.getElementById('codexModal').classList.add('hidden');
+    });
+    document.getElementById('resumeFromCodexBtn').addEventListener('click', () => {
+      document.getElementById('codexModal').classList.add('hidden');
+    });
+
+    document.getElementById('tabRootsBtn').addEventListener('click', (e) => {
+      e.currentTarget.className = 'py-1.5 rounded-lg bg-sage text-xs font-bold text-white';
+      document.getElementById('tabLevelsBtn').className = 'py-1.5 rounded-lg text-xs font-semibold text-muted';
+      renderCodexContent('roots');
+    });
+
+    document.getElementById('tabLevelsBtn').addEventListener('click', (e) => {
+      e.currentTarget.className = 'py-1.5 rounded-lg bg-sage text-xs font-bold text-white';
+      document.getElementById('tabRootsBtn').className = 'py-1.5 rounded-lg text-xs font-semibold text-muted';
+      renderCodexContent('levels');
+    });
+
+    window.onload = function () {
+      initTheme();
+      const pLvl = parseInt(new URLSearchParams(window.location.search).get('level') || '1', 10) || 1; const pScore = parseInt(new URLSearchParams(window.location.search).get('score') || '27', 10); if (!isNaN(pScore)) state.score = pScore; state.level = Math.min(120, Math.max(1, pLvl)); loadTerm(state.level - 1);
+    };
+  </script>
+</body>
+</html>

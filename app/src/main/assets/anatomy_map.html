@@ -1,0 +1,1820 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Anatomy Map — Psycholexicon Slicer Arcade</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-deep: #141D19;
+      --bg-outer-start: #23352D;
+      --bg-outer-mid: #111915;
+      --bg-outer-end: #0A0F0D;
+      --card-surface: #1D2A24;
+      --card-elevated: #24342D;
+      --sage-accent: #3D5A4C;
+      --sage-hover: #496B5B;
+      --sage-bright: #5B826E;
+      --sage-pill: #2F463B;
+      --border-subtle: rgba(158, 176, 166, 0.16);
+      --border-strong: rgba(158, 176, 166, 0.28);
+      --text-primary: #E6EDE9;
+      --text-secondary: #9EB0A6;
+      --gold-star: #F3C64F;
+      --gold-border: rgba(243, 198, 79, 0.45);
+      --surge-accent: #38BDF8;
+      --arena-grad-1: rgba(61, 90, 76, 0.22);
+      --arena-grad-2: rgba(20, 29, 25, 0.96);
+      --arena-top: #16211C;
+      --arena-bottom: #111915;
+      --overlay-bg: rgba(20, 29, 25, 0.95);
+      --hud-strip-bg: rgba(20, 29, 25, 0.88);
+      --switch-bg: #283730;
+      --switch-knob: #E6EDE9;
+      --shell-border: #2A3831;
+      --shell-shadow: rgba(0, 0, 0, 0.65);
+    }
+
+    html.light-theme {
+      --bg-deep: #F6F9F7;
+      --bg-outer-start: #E4ECE7;
+      --bg-outer-mid: #D5E0DA;
+      --bg-outer-end: #C7D4CD;
+      --card-surface: #FFFFFF;
+      --card-elevated: #EEF4F0;
+      --sage-accent: #2E5A44;
+      --sage-hover: #234735;
+      --sage-bright: #3B7357;
+      --sage-pill: #DCE8E1;
+      --border-subtle: #D2DFD8;
+      --border-strong: #B6C9BF;
+      --text-primary: #111A16;
+      --text-secondary: #485E53;
+      --gold-star: #B47B00;
+      --gold-border: rgba(180, 123, 0, 0.45);
+      --surge-accent: #0284C7;
+      --arena-grad-1: rgba(46, 90, 68, 0.08);
+      --arena-grad-2: rgba(246, 249, 247, 0.96);
+      --arena-top: #F1F6F3;
+      --arena-bottom: #E8F0EC;
+      --overlay-bg: rgba(246, 249, 247, 0.96);
+      --hud-strip-bg: rgba(255, 255, 255, 0.92);
+      --switch-bg: #D2DFD8;
+      --switch-knob: #FFFFFF;
+      --shell-border: #C4D4CC;
+      --shell-shadow: rgba(17, 26, 22, 0.16);
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+      user-select: none;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background: radial-gradient(circle at 50% 15%, var(--bg-outer-start) 0%, var(--bg-outer-mid) 70%, var(--bg-outer-end) 100%);
+      color: var(--text-primary);
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      min-height: 100dvh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      overflow: hidden;
+      transition: background 0.25s ease, color 0.25s ease;
+    }
+
+    .serif-brand {
+      font-family: 'Playfair Display', Georgia, serif;
+    }
+
+    /* Mobile-First Android WebView Shell */
+    .app-shell {
+      width: 100%;
+      max-width: 430px;
+      height: 100dvh;
+      background-color: var(--bg-deep);
+      display: flex;
+      flex-direction: column;
+      position: relative;
+      overflow: hidden;
+      touch-action: none;
+      box-shadow: 0 25px 70px var(--shell-shadow), 0 0 0 1px var(--border-subtle);
+      transition: background-color 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+    }
+
+    @media (min-width: 480px) {
+      .app-shell {
+        height: 840px;
+        max-height: 92dvh;
+        border-radius: 36px;
+        border: 3px solid var(--shell-border);
+      }
+    }
+
+    /* Theme-Aware Semantic Helpers */
+    .bg-deep { background-color: var(--bg-deep); }
+    .bg-card { background-color: var(--card-surface); }
+    .bg-elevated { background-color: var(--card-elevated); }
+    .bg-sage { background-color: var(--sage-accent); }
+    .bg-sage:hover { background-color: var(--sage-hover); }
+    .bg-sage-pill { background-color: var(--sage-pill); }
+    .bg-overlay { background-color: var(--overlay-bg); }
+    .bg-hud-strip { background-color: var(--hud-strip-bg); }
+    .text-main { color: var(--text-primary); }
+    .text-muted { color: var(--text-secondary); }
+    .text-gold { color: var(--gold-star); }
+    .text-surge { color: var(--surge-accent); }
+    .border-subtle { border-color: var(--border-subtle); }
+    .border-strong { border-color: var(--border-strong); }
+    .border-gold { border-color: var(--gold-border); }
+
+    /* Slicing Canvas Arena */
+    .arena-container {
+      position: relative;
+      flex: 1;
+      width: 100%;
+      overflow: hidden;
+      background:
+        radial-gradient(circle at 50% 42%, var(--arena-grad-1) 0%, var(--arena-grad-2) 72%),
+        linear-gradient(180deg, var(--arena-top) 0%, var(--arena-bottom) 100%);
+      touch-action: none;
+      transition: background 0.25s ease;
+    }
+
+    #slicerCanvas {
+      display: block;
+      width: 100%;
+      height: 100%;
+      touch-action: none;
+      cursor: crosshair;
+    }
+
+    /* Screen Shake on Wrong Slice / Bomb */
+    @keyframes screenShake {
+      0%, 100% { transform: translate(0, 0); }
+      20% { transform: translate(-7px, 4px); }
+      40% { transform: translate(7px, -4px); }
+      60% { transform: translate(-5px, -3px); }
+      80% { transform: translate(5px, 3px); }
+    }
+
+    .shake-active {
+      animation: screenShake 0.34s cubic-bezier(0.36, 0.07, 0.19, 0.97);
+    }
+
+    /* Slow-Mo Myelin Surge Aura */
+    .frenzy-border {
+      box-shadow: inset 0 0 36px rgba(56, 189, 248, 0.35);
+    }
+
+    /* Toggle Switch matching Psycholexicon Settings */
+    .sage-switch {
+      width: 36px;
+      height: 20px;
+      background: var(--switch-bg);
+      border-radius: 999px;
+      position: relative;
+      transition: background 0.2s ease;
+      border: 1px solid var(--border-subtle);
+    }
+    .sage-switch.active {
+      background: var(--sage-accent);
+    }
+    .sage-switch-knob {
+      width: 14px;
+      height: 14px;
+      background: var(--switch-knob);
+      border-radius: 50%;
+      position: absolute;
+      top: 2px;
+      left: 2px;
+      box-shadow: 0 1px 2px rgba(0,0,0,0.25);
+      transition: transform 0.2s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+    .sage-switch.active .sage-switch-knob {
+      transform: translateX(16px);
+    }
+
+    /* Psycholexicon Light / Dark Segmented Pill Toggle */
+    .theme-pill-group {
+      display: inline-flex;
+      background-color: var(--card-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: 999px;
+      padding: 2px;
+      gap: 2px;
+    }
+    .theme-pill-btn {
+      font-size: 10px;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: 999px;
+      color: var(--text-secondary);
+      transition: all 0.2s ease;
+      line-height: 1.2;
+    }
+    .theme-pill-btn.active {
+      background-color: var(--sage-accent);
+      color: #FFFFFF;
+    }
+
+    .custom-scroll::-webkit-scrollbar {
+      width: 4px;
+    }
+    .custom-scroll::-webkit-scrollbar-track {
+      background: transparent;
+    }
+    .custom-scroll::-webkit-scrollbar-thumb {
+      background: var(--sage-accent);
+      border-radius: 999px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="app-shell" id="appShell">
+    <!-- Top Android App Bar (Matches Psycholexicon Mockup + Light/Dark Pill Toggle) -->
+    <header class="px-3.5 pt-3.5 pb-2.5 flex items-center justify-between border-b border-subtle bg-deep z-20 shrink-0 gap-1.5">
+      <button id="backBtn" class="flex items-center gap-1 text-xs sm:text-sm font-medium text-muted hover:opacity-80 active:scale-95 transition py-1 px-1 rounded-lg shrink-0">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M10.5 19.5L3 12m0 0l7.5-7.5M3 12h18" />
+        </svg>
+        <span>Back</span>
+      </button>
+
+      <div class="flex flex-col items-center min-w-0">
+        <h1 class="text-[15px] font-bold tracking-tight text-main flex items-center gap-1 truncate">
+          <span>Anatomy Map</span>
+          <span class="text-[9px] font-bold uppercase tracking-wider px-1.5 py-0.5 rounded bg-sage-pill text-muted">Slicer</span>
+        </h1>
+      </div>
+
+      <div class="flex items-center gap-1.5 shrink-0">
+        <!-- Segmented Light / Dark Theme Switcher -->
+        <div class="theme-pill-group" role="group" aria-label="Theme Switcher">
+          <button id="lightThemeBtn" class="theme-pill-btn" title="Light Mode">Light</button>
+          <button id="darkThemeBtn" class="theme-pill-btn active" title="Dark Mode">Dark</button>
+        </div>
+
+        <div class="flex items-center gap-1 bg-card border border-subtle px-2 py-1 rounded-full">
+          <span class="text-gold text-[11px]">★</span>
+          <span id="scoreDisplay" class="text-[11px] font-bold text-gold tabular-nums">27 pts</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- Sub-header: Level Selector, Synaptic Integrity Hearts & SFX Toggle -->
+    <div class="px-4 py-2 flex items-center justify-between text-xs text-muted border-b border-subtle bg-deep shrink-0">
+      <div class="flex items-center gap-2">
+        <span class="font-semibold text-main">Level <span id="levelNum">1</span><span class="text-muted"> / 120</span></span>
+        <span class="opacity-30">|</span>
+        <button id="atlasBtn" class="inline-flex items-center gap-1 text-muted hover:opacity-80 bg-card border border-subtle px-2 py-0.5 rounded-full transition">
+          <span class="font-bold" style="color: var(--sage-bright);">?</span>
+          <span>Atlas</span>
+        </button>
+      </div>
+
+      <!-- 3 Synaptic Integrity Hearts -->
+      <div id="heartsContainer" class="flex items-center gap-1 text-sm" title="Synaptic Integrity Lives">
+        <span>💚</span><span>💚</span><span>💚</span>
+      </div>
+
+      <!-- SFX Switch -->
+      <button id="soundToggleBtn" class="flex items-center gap-1.5 text-[11px] text-muted hover:opacity-80">
+        <span>SFX</span>
+        <div id="soundSwitch" class="sage-switch active">
+          <div class="sage-switch-knob"></div>
+        </div>
+      </button>
+    </div>
+
+    <!-- Active Clinical Target Prompt Banner -->
+    <section class="px-3.5 pt-2.5 pb-2 bg-deep shrink-0 z-10">
+      <div id="targetCard" class="bg-card border border-gold rounded-2xl p-3 shadow-sm transition-colors duration-200">
+        <div class="flex items-center justify-between gap-2 mb-1">
+          <span class="text-[10px] font-extrabold uppercase tracking-wider text-gold flex items-center gap-1">
+            <span>⚔️ SLICE THE STRUCTURE FOR:</span>
+          </span>
+          <span id="progressPill" class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-sage-pill text-main tabular-nums">
+            Mapped 0 / 5
+          </span>
+        </div>
+        <p id="targetPromptText" class="text-[13px] sm:text-sm font-bold text-main leading-snug">
+          Fear Conditioning & Threat Detection
+        </p>
+        <div class="flex items-center justify-between mt-1.5 pt-1.5 border-t border-subtle text-[11px] text-muted">
+          <span id="targetHintSub">Avoid distractors & Cortisol Bombs!</span>
+          <span id="frenzyBadge" class="hidden text-surge font-extrabold animate-pulse">⚡ MYELIN SURGE 2× ACTIVE!</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Main Interactive Neural Slicing Arena -->
+    <main class="arena-container" id="arenaContainer">
+      <canvas id="slicerCanvas"></canvas>
+
+      <!-- Live Correction / Feedback Toast inside Arena -->
+      <div id="feedbackToast" class="hidden pointer-events-none absolute top-3 left-1/2 -translate-x-1/2 w-[92%] max-w-[380px] px-3.5 py-2 rounded-xl text-xs font-semibold text-center shadow-lg border backdrop-blur-md z-20 transition-all">
+      </div>
+
+      <!-- Bottom Mapped Brain Checklist Strip -->
+      <div class="pointer-events-none absolute bottom-2.5 left-3 right-3 flex items-center justify-between gap-1.5 bg-hud-strip backdrop-blur-md border border-subtle rounded-xl px-2.5 py-1.5 z-10">
+        <span class="text-[10px] font-semibold uppercase tracking-wider text-muted shrink-0">Mapped:</span>
+        <div id="mappedChecklist" class="flex items-center gap-1.5 overflow-x-auto">
+          <!-- Populated dynamically -->
+        </div>
+      </div>
+    </main>
+
+    <!-- MODAL 1: Start / Arcade Menu (Matches Psycholexicon UI) -->
+    <div id="menuModal" class="absolute inset-0 bg-overlay backdrop-blur-md z-40 flex flex-col justify-between p-6">
+      <div class="flex items-center justify-between">
+        <span class="text-xs font-semibold tracking-wider uppercase text-muted">Psycholexicon Arcade</span>
+        <span class="text-xs font-bold text-gold bg-card px-2.5 py-1 rounded-full border border-subtle">★ <span id="menuScore">27</span> pts</span>
+      </div>
+
+      <div class="flex flex-col items-center text-center my-auto">
+        <div class="w-20 h-20 rounded-2xl bg-sage-pill border border-strong flex items-center justify-center shadow-md mb-3.5 relative">
+          <span class="serif-brand text-4xl text-main font-bold">Ψ</span>
+          <span class="absolute -bottom-2 -right-2 text-2xl drop-shadow">⚔️</span>
+        </div>
+
+        <h2 class="serif-brand text-3xl font-bold text-main tracking-tight">Anatomy Map</h2>
+        <p class="text-xs italic text-muted mt-1">Read the Clinical Clue. Swipe to Slice the Brain Region.</p>
+
+        <!-- How to Play Card -->
+        <div class="w-full bg-card border border-subtle rounded-2xl p-4 mt-5 text-left space-y-2.5 shadow-sm">
+          <div class="text-xs font-bold text-main flex items-center justify-between">
+            <span>How Neural Slicer Works</span>
+            <span class="text-[10px] px-2 py-0.5 rounded-full bg-sage text-white">Swipe Blade</span>
+          </div>
+          <ul class="text-xs text-muted space-y-2 leading-relaxed">
+            <li class="flex items-start gap-2">
+              <span>🎯</span>
+              <span>Check the <strong class="text-gold">Target Prompt</strong> at the top (e.g., <em>"Fear Conditioning"</em> → slice <strong class="text-main">Amygdala</strong>).</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <span>⚔️</span>
+              <span>Swipe across the flying brain structure to slice it in half (<strong class="text-emerald-500">+10 pts</strong>). Avoid wrong lobes & <strong class="text-rose-500">💣 Cortisol Bombs</strong>!</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <span>⚡</span>
+              <span>Slice the rare <strong class="text-surge">Myelin Surge Orb</strong> anytime for <strong class="text-surge">5s Slow-Mo Flow & 2× Points</strong>!</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="space-y-2.5">
+        <button id="startGameBtn" class="w-full py-3.5 rounded-xl bg-sage active:scale-[0.99] text-white font-bold text-sm shadow-md transition flex items-center justify-center gap-2 border border-subtle">
+          <span>▶</span>
+          <span id="startBtnLabel">Start Level 1</span>
+        </button>
+        <button id="openAtlasMenuBtn" class="w-full py-3 rounded-xl bg-card hover:opacity-90 text-muted font-semibold text-xs border border-subtle transition">
+          Study Neuroanatomy Cheat-Sheet First
+        </button>
+      </div>
+    </div>
+
+    <!-- MODAL 2: Neuroanatomy Atlas Cheat-Sheet -->
+    <div id="atlasModal" class="hidden absolute inset-0 bg-overlay backdrop-blur-md z-50 flex flex-col p-5">
+      <div class="flex items-center justify-between pb-3 border-b border-subtle">
+        <div>
+          <h3 class="text-base font-bold text-main">Neuroanatomy Slicer Atlas</h3>
+          <p class="text-[11px] text-muted">Match each flying structure to its clinical function</p>
+        </div>
+        <button id="closeAtlasBtn" class="w-8 h-8 rounded-full bg-card border border-subtle text-main flex items-center justify-center">✕</button>
+      </div>
+      <div id="atlasList" class="flex-1 overflow-y-auto custom-scroll py-3 space-y-2.5"></div>
+      <button id="closeAtlasBottomBtn" class="mt-2 w-full py-3 rounded-xl bg-sage text-white font-semibold text-xs">
+        Resume Game
+      </button>
+    </div>
+
+    <!-- MODAL 3: Round Complete / Out of Lives Summary -->
+    <div id="resultModal" class="hidden absolute inset-0 bg-overlay backdrop-blur-md z-50 flex flex-col items-center justify-center p-6 text-center">
+      <div id="resultIcon" class="w-16 h-16 rounded-2xl bg-sage-pill border border-gold flex items-center justify-center text-3xl mb-3 shadow-md">
+        🧠
+      </div>
+      <h3 id="resultTitle" class="serif-brand text-2xl font-bold text-main">Anatomy Mapped!</h3>
+      <p id="resultSub" class="text-xs text-muted mt-1 max-w-[290px]">
+        You accurately dissected all target neuro-structures.
+      </p>
+
+      <!-- UGC NET / CUET-PG High-Yield Review Card -->
+      <div class="w-full bg-card border border-subtle rounded-2xl p-4 my-4 text-left space-y-2 shadow-sm">
+        <div class="flex items-center justify-between">
+          <span class="text-[10px] font-bold uppercase tracking-wider text-gold">★ UGC NET / CUET-PG Recall</span>
+          <span id="roundBonusBadge" class="text-[11px] font-bold text-white bg-sage px-2 py-0.5 rounded-full">+15 pts</span>
+        </div>
+        <div id="roundSummaryList" class="space-y-1.5 text-xs text-main"></div>
+      </div>
+
+      <div class="w-full space-y-2.5">
+        <button id="nextLevelBtn" class="w-full py-3.5 rounded-xl bg-sage text-white font-bold text-sm shadow-md transition">
+          Next Level →
+        </button>
+        <button id="retryBtn" class="w-full py-2.5 rounded-xl bg-card text-muted font-semibold text-xs border border-subtle transition">
+          Replay Level
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    /**
+     * ANATOMY MAP — NEURAL SLICER ARCADE
+     * High-responsiveness HTML5 Canvas slicer game for Psycholexicon.
+     * Supports Dark & Light themes, 3-lane anti-clump physics, Smart Target Priority,
+     * 10 high-yield neuroanatomy structures, Cortisol Bombs, and Myelin Surge boosts.
+     */
+
+    // =========================================================================
+    // 1. 10 NEUROANATOMY STRUCTURES & CLINICAL PROMPTS (DARK + LIGHT PALETTES)
+    // =========================================================================
+    const STRUCTURES = [
+      {
+        id: 'frontal',
+        name: 'FRONTAL LOBE',
+        short: 'Frontal Lobe',
+        emoji: '🎯',
+        darkColor: '#6EE7B7',
+        darkBg: '#1F3B30',
+        lightColor: '#059669',
+        lightBg: '#ECFDF5',
+        prompts: [
+          'Primary Motor Cortex & Voluntary Movement Execution',
+          'Precentral Gyrus Somatotopic Motor Homunculus',
+          'Initiating Goal-Directed Motor Sequences'
+        ],
+        summary: 'Frontal Lobe: Houses the primary motor cortex (precentral gyrus) & higher motor planning.'
+      },
+      {
+        id: 'pfc',
+        name: 'PREFRONTAL CORTEX',
+        short: 'Prefrontal',
+        emoji: '🧠',
+        darkColor: '#34D399',
+        darkBg: '#1B382D',
+        lightColor: '#047857',
+        lightBg: '#E6F7F0',
+        prompts: [
+          'Executive Planning & Impulse Control',
+          'Working Memory & Phineas Gage Personality Regulation',
+          'Abstract Reasoning & Wisconsin Card Sorting Flexibility'
+        ],
+        summary: 'Prefrontal Cortex: Governs executive planning, impulse inhibition & working memory.'
+      },
+      {
+        id: 'amygdala',
+        name: 'AMYGDALA',
+        short: 'Amygdala',
+        emoji: '💓',
+        darkColor: '#FDA4AF',
+        darkBg: '#3D2229',
+        lightColor: '#E11D48',
+        lightBg: '#FFF1F2',
+        prompts: [
+          'Fear Conditioning & Threat Detection',
+          'Emotional Salience & Klüver–Bucy Lesion',
+          'Fight-or-Flight Limbic Alarm Center'
+        ],
+        summary: 'Amygdala: Mediates classical fear conditioning, aggression & emotional memory.'
+      },
+      {
+        id: 'hippocampus',
+        name: 'HIPPOCAMPUS',
+        short: 'Hippocampus',
+        emoji: '🏛️',
+        darkColor: '#FCD34D',
+        darkBg: '#3A321C',
+        lightColor: '#D97706',
+        lightBg: '#FFFBEB',
+        prompts: [
+          'Converting Short-Term to Long-Term Explicit Memory',
+          'Declarative Memory Consolidation (Case H.M.)',
+          'Spatial Navigation & Cognitive Place Cells'
+        ],
+        summary: 'Hippocampus: Consolidates explicit/declarative memories & spatial maps.'
+      },
+      {
+        id: 'hypothalamus',
+        name: 'HYPOTHALAMUS',
+        short: 'Hypothalamus',
+        emoji: '🌡️',
+        darkColor: '#F9A8D4',
+        darkBg: '#3B2133',
+        lightColor: '#DB2777',
+        lightBg: '#FDF2F8',
+        prompts: [
+          'Homeostasis & Autonomic Regulation',
+          'Four Fs (Feeding, Fighting, Fleeing, Mating) & Pituitary Control',
+          'Suprachiasmatic Nucleus (SCN) Circadian Rhythm'
+        ],
+        summary: 'Hypothalamus: Regulates homeostasis, endocrine pituitary axis, hunger & circadian rhythms.'
+      },
+      {
+        id: 'occipital',
+        name: 'OCCIPITAL LOBE',
+        short: 'Occipital',
+        emoji: '👁️',
+        darkColor: '#C4B5FD',
+        darkBg: '#2C2442',
+        lightColor: '#7C3AED',
+        lightBg: '#F5F3FF',
+        prompts: [
+          'Primary Visual Processing',
+          'Striate Cortex (V1) & Cortical Blindness',
+          'Dorsal "Where" & Ventral "What" Visual Origin'
+        ],
+        summary: 'Occipital Lobe: Striate cortex (V1) decodes visual edges, color & motion.'
+      },
+      {
+        id: 'temporal',
+        name: 'TEMPORAL LOBE',
+        short: 'Temporal Lobe',
+        emoji: '🎵',
+        darkColor: '#FBBF24',
+        darkBg: '#382C19',
+        lightColor: '#B45309',
+        lightBg: '#FEF3C7',
+        prompts: [
+          'Primary Auditory Cortex & Fusiform Face Recognition',
+          'Heschl’s Gyrus Sound Processing & Prosopagnosia Hub',
+          'Semantic Object Recognition & Auditory Memory'
+        ],
+        summary: 'Temporal Lobe: Processes primary auditory input, object semantics & face recognition.'
+      },
+      {
+        id: 'cerebellum',
+        name: 'CEREBELLUM',
+        short: 'Cerebellum',
+        emoji: '🌿',
+        darkColor: '#93C5FD',
+        darkBg: '#1E3145',
+        lightColor: '#2563EB',
+        lightBg: '#EFF6FF',
+        prompts: [
+          'Motor Coordination & Balance',
+          'Procedural Motor Timing & Eyeblink Conditioning',
+          'Ataxia & Alcohol-Sensitive Purkinje Cells'
+        ],
+        summary: 'Cerebellum: Coordinates motor precision, balance & classical eyeblink learning.'
+      },
+      {
+        id: 'broca',
+        name: "BROCA'S AREA",
+        short: "Broca's Area",
+        emoji: '🗣️',
+        darkColor: '#5EEAD4',
+        darkBg: '#1A3836',
+        lightColor: '#0D9488',
+        lightBg: '#F0FDFA',
+        prompts: [
+          'Speech Production (Expressive Motor Aphasia)',
+          'Left Inferior Frontal Gyrus Articulation Planning',
+          'Telegraphic Non-Fluent Speech Deficit'
+        ],
+        summary: "Broca's Area: Left frontal lobe region controlling speech articulation & grammar."
+      },
+      {
+        id: 'wernicke',
+        name: "WERNICKE'S AREA",
+        short: "Wernicke's",
+        emoji: '👂',
+        darkColor: '#FDBA74',
+        darkBg: '#3D2B1D',
+        lightColor: '#EA580C',
+        lightBg: '#FFF7ED',
+        prompts: [
+          'Auditory & Language Comprehension',
+          'Left Superior Temporal Gyrus Fluent Receptive Aphasia',
+          'Semantic Decoding of Spoken & Written Words'
+        ],
+        summary: "Wernicke's Area: Left temporal lobe hub for language comprehension & meaningful speech."
+      }
+    ];
+
+    // =========================================================================
+    // 2. THEME CONTROLLER (RESPECTS SYSTEM PREFERENCE + MANUAL PILL TOGGLE)
+    // =========================================================================
+    const themeState = {
+      isLight: false
+    };
+
+    function applyTheme(mode) {
+      themeState.isLight = mode === 'light';
+      document.documentElement.classList.toggle('light-theme', themeState.isLight);
+
+      const lightBtn = document.getElementById('lightThemeBtn');
+      const darkBtn = document.getElementById('darkThemeBtn');
+      if (lightBtn && darkBtn) {
+        lightBtn.classList.toggle('active', themeState.isLight);
+        darkBtn.classList.toggle('active', !themeState.isLight);
+      }
+
+      if (typeof renderMappedChecklist === 'function' && game.queue.length > 0) {
+        renderMappedChecklist();
+      }
+    }
+
+    function initTheme() {
+      const urlP = new URLSearchParams(window.location.search); const savedTh = urlP.get('theme') || (function(){try{return localStorage.getItem('pl_theme_v1')}catch(e){return ''}})(); const prefersLight = savedTh ? (savedTh === 'light') : (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches);
+      applyTheme(prefersLight ? 'light' : 'dark');
+
+      if (window.matchMedia) {
+        window.matchMedia('(prefers-color-scheme: light)').addEventListener('change', (e) => {
+          applyTheme(e.matches ? 'light' : 'dark');
+        });
+      }
+    }
+
+    // =========================================================================
+    // 3. WEB AUDIO API SYNTHESIZER (BLADE WHOOSH, SLICE CRUNCH, SURGE CHIME)
+    // =========================================================================
+    class SlicerAudio {
+      constructor() {
+        this.enabled = true;
+        this.ctx = null;
+        this.lastWhoosh = 0;
+      }
+
+      init() {
+        if (!this.ctx) {
+          const AudioCtx = window.AudioContext || window.webkitAudioContext;
+          if (AudioCtx) this.ctx = new AudioCtx();
+        }
+        if (this.ctx && this.ctx.state === 'suspended') {
+          this.ctx.resume();
+        }
+      }
+
+      whoosh() {
+        if (!this.enabled) return;
+        const nowMs = performance.now();
+        if (nowMs - this.lastWhoosh < 130) return;
+        this.lastWhoosh = nowMs;
+        try {
+          this.init();
+          if (!this.ctx) return;
+          const t = this.ctx.currentTime;
+          const osc = this.ctx.createOscillator();
+          const gain = this.ctx.createGain();
+          osc.type = 'sine';
+          osc.frequency.setValueAtTime(620, t);
+          osc.frequency.exponentialRampToValueAtTime(190, t + 0.11);
+          gain.gain.setValueAtTime(0.05, t);
+          gain.gain.exponentialRampToValueAtTime(0.001, t + 0.11);
+          osc.connect(gain);
+          gain.connect(this.ctx.destination);
+          osc.start(t);
+          osc.stop(t + 0.11);
+        } catch (e) {}
+      }
+
+      sliceCorrect() {
+        if (!this.enabled) return;
+        try {
+          this.init();
+          if (!this.ctx) return;
+          const t = this.ctx.currentTime;
+          const osc1 = this.ctx.createOscillator();
+          const osc2 = this.ctx.createOscillator();
+          const g = this.ctx.createGain();
+          osc1.type = 'triangle';
+          osc2.type = 'sine';
+          osc1.frequency.setValueAtTime(523.25, t);
+          osc1.frequency.exponentialRampToValueAtTime(783.99, t + 0.14);
+          osc2.frequency.setValueAtTime(659.25, t + 0.05);
+          osc2.frequency.exponentialRampToValueAtTime(1046.5, t + 0.2);
+          g.gain.setValueAtTime(0.14, t);
+          g.gain.exponentialRampToValueAtTime(0.001, t + 0.22);
+          osc1.connect(g);
+          osc2.connect(g);
+          g.connect(this.ctx.destination);
+          osc1.start(t);
+          osc2.start(t + 0.05);
+          osc1.stop(t + 0.22);
+          osc2.stop(t + 0.22);
+        } catch (e) {}
+      }
+
+      sliceSurge() {
+        if (!this.enabled) return;
+        try {
+          this.init();
+          if (!this.ctx) return;
+          const notes = [587.33, 739.99, 880, 1174.66];
+          notes.forEach((freq, i) => {
+            const t = this.ctx.currentTime + i * 0.055;
+            const osc = this.ctx.createOscillator();
+            const g = this.ctx.createGain();
+            osc.type = 'sine';
+            osc.frequency.setValueAtTime(freq, t);
+            g.gain.setValueAtTime(0.13, t);
+            g.gain.exponentialRampToValueAtTime(0.001, t + 0.22);
+            osc.connect(g);
+            g.connect(this.ctx.destination);
+            osc.start(t);
+            osc.stop(t + 0.22);
+          });
+        } catch (e) {}
+      }
+
+      sliceWrong() {
+        if (!this.enabled) return;
+        try {
+          this.init();
+          if (!this.ctx) return;
+          const t = this.ctx.currentTime;
+          const osc = this.ctx.createOscillator();
+          const g = this.ctx.createGain();
+          osc.type = 'sawtooth';
+          osc.frequency.setValueAtTime(165, t);
+          osc.frequency.linearRampToValueAtTime(95, t + 0.26);
+          g.gain.setValueAtTime(0.14, t);
+          g.gain.exponentialRampToValueAtTime(0.001, t + 0.27);
+          osc.connect(g);
+          g.connect(this.ctx.destination);
+          osc.start(t);
+          osc.stop(t + 0.27);
+        } catch (e) {}
+      }
+    }
+
+    const sfx = new SlicerAudio();
+
+    // =========================================================================
+    // 4. GAME STATE & ENTITIES
+    // =========================================================================
+    const canvas = document.getElementById('slicerCanvas');
+    const ctx = canvas.getContext('2d');
+    const arenaEl = document.getElementById('arenaContainer');
+    const appShellEl = document.getElementById('appShell');
+
+    const game = {
+      running: false,
+      paused: false,
+      level: 1,
+      score: 27, // Matches Psycholexicon mockup ★ 27 pts
+      lives: 3,
+      maxLives: 3,
+      queue: [], // Array of { structureIndex, promptText, mapped }
+      currentStep: 0,
+      items: [], // Active flying targets, distractors, bombs, myelin surge orbs
+      pendingSpawns: [], // Staggered wave queue: { spec, laneIndex, delay }
+      halves: [], // Sliced halves falling apart
+      particles: [], // Synapse sparks
+      floatingTexts: [], // "+10 PTS", "MYELIN SURGE!", etc.
+      bladeTrail: [], // [{ x, y, time }]
+      isPointerDown: false,
+      lastPointer: null,
+      spawnTimer: 0,
+      frenzyTimer: 0 // > 0 means Myelin Surge slow-mo 2x active
+    };
+
+    // =========================================================================
+    // 5. RESPONSIVE CANVAS RESIZING
+    // =========================================================================
+    function resizeCanvas() {
+      const rect = arenaEl.getBoundingClientRect();
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+      canvas.width = rect.width * dpr;
+      canvas.height = rect.height * dpr;
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    }
+
+    window.addEventListener('resize', resizeCanvas);
+
+    // =========================================================================
+    // 6. LEVEL SETUP & TARGET QUEUE
+    // =========================================================================
+    function initLevel(lvl) {
+      game.level = lvl;
+      game.lives = 3;
+      game.items = [];
+      game.pendingSpawns = [];
+      game.halves = [];
+      game.particles = [];
+      game.floatingTexts = [];
+      game.bladeTrail = [];
+      game.frenzyTimer = 0;
+      game.spawnTimer = 0.25;
+      game.currentStep = 0;
+
+      // Build 4 to 6 target sequence for this level
+      const count = Math.min(6, 4 + Math.floor(lvl / 3));
+      const pool = [...STRUCTURES.keys()];
+      for (let i = pool.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [pool[i], pool[j]] = [pool[j], pool[i]];
+      }
+
+      game.queue = [];
+      for (let i = 0; i < count; i++) {
+        const sIdx = pool[i % pool.length];
+        const prompts = STRUCTURES[sIdx].prompts;
+        const promptText = prompts[(lvl + i) % prompts.length];
+        game.queue.push({
+          structureIndex: sIdx,
+          promptText,
+          mapped: false
+        });
+      }
+
+      document.getElementById('levelNum').textContent = lvl;
+      document.getElementById('startBtnLabel').textContent = `Start Level ${lvl}`;
+      updateTopHUD();
+      updateTargetBanner();
+      renderMappedChecklist();
+    }
+
+    function updateTopHUD() {
+      document.getElementById('scoreDisplay').textContent = `${game.score} pts`;
+      document.getElementById('menuScore').textContent = game.score;
+
+      const heartsEl = document.getElementById('heartsContainer');
+      let heartsHTML = '';
+      for (let i = 0; i < game.maxLives; i++) {
+        heartsHTML += i < game.lives ? '<span>💚</span>' : '<span class="opacity-30">🖤</span>';
+      }
+      heartsEl.innerHTML = heartsHTML;
+
+      const frenzyBadge = document.getElementById('frenzyBadge');
+      if (game.frenzyTimer > 0) {
+        frenzyBadge.classList.remove('hidden');
+        arenaEl.classList.add('frenzy-border');
+      } else {
+        frenzyBadge.classList.add('hidden');
+        arenaEl.classList.remove('frenzy-border');
+      }
+    }
+
+    function updateTargetBanner() {
+      const total = game.queue.length;
+      const done = game.queue.filter(q => q.mapped).length;
+      document.getElementById('progressPill').textContent = `Mapped ${done} / ${total}`;
+
+      if (game.currentStep < total) {
+        const current = game.queue[game.currentStep];
+        document.getElementById('targetPromptText').textContent = current.promptText;
+        document.getElementById('targetHintSub').textContent = 'Swipe to slice the matching brain structure!';
+      }
+    }
+
+    function renderMappedChecklist() {
+      const container = document.getElementById('mappedChecklist');
+      container.innerHTML = '';
+      game.queue.forEach((step, idx) => {
+        const st = STRUCTURES[step.structureIndex];
+        const isCurrent = idx === game.currentStep && !step.mapped;
+        const badge = document.createElement('div');
+        badge.className = `flex items-center gap-1 px-2 py-0.5 rounded-full text-[10px] font-bold border shrink-0 transition ${
+          step.mapped
+            ? 'bg-sage-pill border-emerald-500/60 text-emerald-500'
+            : isCurrent
+            ? 'bg-elevated border-gold text-gold'
+            : 'bg-card border-subtle text-muted opacity-70'
+        }`;
+        badge.innerHTML = step.mapped
+          ? `<span>${st.emoji}</span><span>✓</span>`
+          : `<span>?</span>`;
+        container.appendChild(badge);
+      });
+    }
+
+    function showFeedbackToast(msg, type = 'neutral') {
+      const el = document.getElementById('feedbackToast');
+      el.textContent = msg;
+      el.className = 'pointer-events-none absolute top-3 left-1/2 -translate-x-1/2 w-[92%] max-w-[380px] px-3.5 py-2 rounded-xl text-xs font-bold text-center shadow-lg border backdrop-blur-md z-20 transition-all';
+
+      if (themeState.isLight) {
+        if (type === 'success') {
+          el.style.backgroundColor = 'rgba(236, 253, 245, 0.96)';
+          el.style.borderColor = '#10B981';
+          el.style.color = '#065F46';
+        } else if (type === 'error') {
+          el.style.backgroundColor = 'rgba(255, 241, 242, 0.96)';
+          el.style.borderColor = '#F43F5E';
+          el.style.color = '#9F1239';
+        } else if (type === 'surge') {
+          el.style.backgroundColor = 'rgba(240, 249, 255, 0.96)';
+          el.style.borderColor = '#0284C7';
+          el.style.color = '#075985';
+        } else {
+          el.style.backgroundColor = 'rgba(255, 255, 255, 0.96)';
+          el.style.borderColor = '#B6C9BF';
+          el.style.color = '#111A16';
+        }
+      } else {
+        if (type === 'success') {
+          el.style.backgroundColor = 'rgba(31, 59, 48, 0.95)';
+          el.style.borderColor = 'rgba(110, 231, 183, 0.6)';
+          el.style.color = '#6EE7B7';
+        } else if (type === 'error') {
+          el.style.backgroundColor = 'rgba(61, 31, 36, 0.95)';
+          el.style.borderColor = 'rgba(253, 164, 175, 0.7)';
+          el.style.color = '#FDA4AF';
+        } else if (type === 'surge') {
+          el.style.backgroundColor = 'rgba(12, 45, 66, 0.95)';
+          el.style.borderColor = 'rgba(56, 189, 248, 0.8)';
+          el.style.color = '#38BDF8';
+        } else {
+          el.style.backgroundColor = 'rgba(29, 42, 36, 0.95)';
+          el.style.borderColor = 'rgba(158, 176, 166, 0.3)';
+          el.style.color = '#E6EDE9';
+        }
+      }
+
+      clearTimeout(el._hideTimer);
+      el._hideTimer = setTimeout(() => {
+        el.classList.add('hidden');
+      }, 2100);
+    }
+
+    // =========================================================================
+    // 7. NON-OVERLAPPING 3-LANE LAUNCHER & STAGGERED WAVE SPAWNER
+    // =========================================================================
+    function spawnWave() {
+      if (game.currentStep >= game.queue.length) return;
+      if (game.pendingSpawns.length > 0) return;
+
+      const currentTargetIdx = game.queue[game.currentStep].structureIndex;
+
+      const hasCorrectAirborne = game.items.some(
+        it => !it.sliced && it.kind === 'structure' && it.structureIndex === currentTargetIdx
+      );
+
+      const waveItems = [];
+      if (!hasCorrectAirborne) {
+        waveItems.push({ kind: 'structure', structureIndex: currentTargetIdx });
+      }
+
+      // Add 1 distractor (or 2 on higher levels, max 3 items per wave)
+      const distractorCount = game.level >= 4 ? 2 : 1;
+      const usedIndices = new Set([currentTargetIdx]);
+      for (let i = 0; i < distractorCount; i++) {
+        let randIdx;
+        do {
+          randIdx = Math.floor(Math.random() * STRUCTURES.length);
+        } while (usedIndices.has(randIdx));
+        usedIndices.add(randIdx);
+        waveItems.push({ kind: 'structure', structureIndex: randIdx });
+      }
+
+      // 22% chance for a rare Myelin Surge Orb if room in 3 lanes
+      if (waveItems.length < 3 && Math.random() < 0.22 && !game.items.some(it => it.kind === 'surge')) {
+        waveItems.push({ kind: 'surge' });
+      } else if (waveItems.length < 3 && Math.random() < 0.26) {
+        // 26% chance for a Cortisol Bomb hazard in its own dedicated lane
+        waveItems.push({ kind: 'bomb' });
+      }
+
+      // Assign each wave item to a distinct horizontal lane (0: Left, 1: Center, 2: Right)
+      const lanes = [0, 1, 2];
+      for (let i = lanes.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [lanes[i], lanes[j]] = [lanes[j], lanes[i]];
+      }
+
+      // Stagger launch delays by 380–550ms between items so they never clump
+      let cumulativeDelay = 0;
+      waveItems.forEach((spec, idx) => {
+        if (idx > 0) {
+          cumulativeDelay += 0.38 + Math.random() * 0.17;
+        }
+        game.pendingSpawns.push({
+          spec,
+          laneIndex: lanes[idx % lanes.length],
+          delay: cumulativeDelay
+        });
+      });
+    }
+
+    function launchSingleEntity(spec, laneIndex) {
+      const w = arenaEl.clientWidth;
+      const h = arenaEl.clientHeight;
+
+      let laneMinRatio, laneMaxRatio, vx;
+      if (laneIndex === 0) {
+        laneMinRatio = 0.18;
+        laneMaxRatio = 0.28;
+        vx = 14 + Math.random() * 18;
+      } else if (laneIndex === 1) {
+        laneMinRatio = 0.46;
+        laneMaxRatio = 0.54;
+        vx = (Math.random() - 0.5) * 16;
+      } else {
+        laneMinRatio = 0.72;
+        laneMaxRatio = 0.82;
+        vx = -(14 + Math.random() * 18);
+      }
+
+      const launchRatio = laneMinRatio + Math.random() * (laneMaxRatio - laneMinRatio);
+      const launchX = w * launchRatio;
+
+      const peakRatio = laneIndex === 1 ? (0.64 + Math.random() * 0.12) : (0.56 + Math.random() * 0.14);
+      const targetHeight = h * peakRatio;
+      const gravity = 430;
+      const vy = -Math.sqrt(2 * gravity * targetHeight);
+
+      game.items.push({
+        ...spec,
+        x: launchX,
+        y: h + 46,
+        vx,
+        vy,
+        gravity,
+        radius: spec.kind === 'bomb' ? 31 : 36,
+        rotation: 0,
+        vRot: 0,
+        sliced: false
+      });
+    }
+
+    // =========================================================================
+    // 8. SWIPE / BLADE COLLISION WITH SMART TARGET PRIORITY
+    // =========================================================================
+    function getLocalCoords(e) {
+      const rect = canvas.getBoundingClientRect();
+      return {
+        x: e.clientX - rect.left,
+        y: e.clientY - rect.top
+      };
+    }
+
+    canvas.addEventListener('pointerdown', (e) => {
+      if (!game.running || game.paused) return;
+      if (e.pointerId && canvas.setPointerCapture) {
+        try { canvas.setPointerCapture(e.pointerId); } catch (err) {}
+      }
+      sfx.init();
+      game.isPointerDown = true;
+      const pt = getLocalCoords(e);
+      game.lastPointer = pt;
+      game.bladeTrail.push({ x: pt.x, y: pt.y, time: performance.now() });
+    });
+
+    canvas.addEventListener('pointermove', (e) => {
+      if (!game.isPointerDown || !game.running || game.paused) return;
+      const pt = getLocalCoords(e);
+      const now = performance.now();
+      game.bladeTrail.push({ x: pt.x, y: pt.y, time: now });
+
+      if (game.lastPointer) {
+        const dist = Math.hypot(pt.x - game.lastPointer.x, pt.y - game.lastPointer.y);
+        if (dist > 6) {
+          sfx.whoosh();
+          checkBladeSegmentCollisions(game.lastPointer, pt);
+        }
+      }
+      game.lastPointer = pt;
+    });
+
+    window.addEventListener('pointerup', () => {
+      game.isPointerDown = false;
+      game.lastPointer = null;
+    });
+
+    window.addEventListener('pointercancel', () => {
+      game.isPointerDown = false;
+      game.lastPointer = null;
+    });
+
+    function segmentIntersectsCircle(p1, p2, cx, cy, r) {
+      const dx = p2.x - p1.x;
+      const dy = p2.y - p1.y;
+      const lenSq = dx * dx + dy * dy;
+      if (lenSq === 0) return Math.hypot(cx - p1.x, cy - p1.y) <= r;
+      let t = ((cx - p1.x) * dx + (cy - p1.y) * dy) / lenSq;
+      t = Math.max(0, Math.min(1, t));
+      const nearestX = p1.x + t * dx;
+      const nearestY = p1.y + t * dy;
+      return Math.hypot(cx - nearestX, cy - nearestY) <= r;
+    }
+
+    function checkBladeSegmentCollisions(p1, p2) {
+      const sliceAngle = Math.atan2(p2.y - p1.y, p2.x - p1.x);
+      const currentTarget = game.queue[game.currentStep];
+      const targetIdx = currentTarget ? currentTarget.structureIndex : -1;
+
+      const hitTargets = [];
+      const hitSurges = [];
+      const hitOthers = [];
+
+      for (let i = 0; i < game.items.length; i++) {
+        const item = game.items[i];
+        if (item.sliced) continue;
+
+        const isCorrectTarget = item.kind === 'structure' && item.structureIndex === targetIdx;
+        const hitPad = isCorrectTarget || item.kind === 'surge' ? 10 : 4;
+
+        if (segmentIntersectsCircle(p1, p2, item.x, item.y, item.radius + hitPad)) {
+          if (isCorrectTarget) {
+            hitTargets.push(item);
+          } else if (item.kind === 'surge') {
+            hitSurges.push(item);
+          } else {
+            hitOthers.push(item);
+          }
+        }
+      }
+
+      // SMART TARGET PRIORITY
+      if (hitTargets.length > 0) {
+        hitTargets.forEach(item => handleItemSliced(item, sliceAngle));
+        hitSurges.forEach(item => handleItemSliced(item, sliceAngle));
+        return;
+      }
+
+      if (hitSurges.length > 0) {
+        hitSurges.forEach(item => handleItemSliced(item, sliceAngle));
+        return;
+      }
+
+      if (hitOthers.length > 0) {
+        handleItemSliced(hitOthers[0], sliceAngle);
+      }
+    }
+
+    function handleItemSliced(item, sliceAngle) {
+      item.sliced = true;
+      const isLight = themeState.isLight;
+
+      // 1. MYELIN SURGE BOOST ORB POWER-UP
+      if (item.kind === 'surge') {
+        sfx.sliceSurge();
+        game.frenzyTimer = 5.0;
+        const bonus = 15;
+        game.score += bonus;
+        const surgeColor = isLight ? '#0284C7' : '#38BDF8';
+        const surgeBg = isLight ? '#E0F2FE' : '#0C2D42';
+        spawnSlicedHalves(item, sliceAngle, surgeColor, surgeBg, '⚡');
+        spawnBurstParticles(item.x, item.y, surgeColor, 18);
+        spawnFloatingText(item.x, item.y - 16, '⚡ MYELIN SURGE 2×!', surgeColor);
+        showFeedbackToast('⚡ Myelin Surge! 5s Slow-Mo + 2× Points!', 'surge');
+        updateTopHUD();
+        return;
+      }
+
+      // 2. CORTISOL BOMB HAZARD
+      if (item.kind === 'bomb') {
+        sfx.sliceWrong();
+        triggerScreenShake();
+        game.lives = Math.max(0, game.lives - 1);
+        const bombColor = isLight ? '#E11D48' : '#FDA4AF';
+        spawnBurstParticles(item.x, item.y, bombColor, 22);
+        spawnFloatingText(item.x, item.y - 16, '💣 CORTISOL SPIKE! -1 LIFE', bombColor);
+        showFeedbackToast('💣 Cortisol Bomb! Stress overload — avoid slicing bombs!', 'error');
+        updateTopHUD();
+        if (game.lives <= 0) {
+          endRound(false);
+        }
+        return;
+      }
+
+      // 3. ANATOMICAL STRUCTURE
+      const st = STRUCTURES[item.structureIndex];
+      const stColor = isLight ? st.lightColor : st.darkColor;
+      const stBg = isLight ? st.lightBg : st.darkBg;
+      const currentTarget = game.queue[game.currentStep];
+      const isCorrect = currentTarget && item.structureIndex === currentTarget.structureIndex;
+
+      spawnSlicedHalves(item, sliceAngle, stColor, stBg, st.emoji);
+      spawnBurstParticles(item.x, item.y, stColor, 16);
+
+      if (isCorrect) {
+        sfx.sliceCorrect();
+        const mult = game.frenzyTimer > 0 ? 2 : 1;
+        const pts = 10 * mult;
+        game.score += pts;
+        currentTarget.mapped = true;
+
+        const okTextColor = isLight ? '#059669' : '#6EE7B7';
+        spawnFloatingText(item.x, item.y - 18, `+${pts} PTS • ${st.name}!`, okTextColor);
+        showFeedbackToast(`✓ Correct! ${st.name} mapped (+${pts} pts)`, 'success');
+
+        game.currentStep++;
+        updateTopHUD();
+        updateTargetBanner();
+        renderMappedChecklist();
+
+        if (game.currentStep >= game.queue.length) {
+          setTimeout(() => endRound(true), 520);
+        }
+      } else {
+        sfx.sliceWrong();
+        triggerScreenShake();
+        game.lives = Math.max(0, game.lives - 1);
+        const expectedSt = currentTarget ? STRUCTURES[currentTarget.structureIndex] : st;
+        const errTextColor = isLight ? '#E11D48' : '#FDA4AF';
+        spawnFloatingText(item.x, item.y - 18, `✕ WRONG LOBE!`, errTextColor);
+        showFeedbackToast(
+          `Wrong! ${st.short} ≠ Target. Slice ${expectedSt.short}!`,
+          'error'
+        );
+        updateTopHUD();
+        if (game.lives <= 0) {
+          setTimeout(() => endRound(false), 450);
+        }
+      }
+    }
+
+    function spawnSlicedHalves(item, angle, borderColor, fillTint, emoji) {
+      const perp = angle + Math.PI / 2;
+      const splitSpeed = 95;
+      [-1, 1].forEach(side => {
+        game.halves.push({
+          x: item.x + Math.cos(perp) * 8 * side,
+          y: item.y + Math.sin(perp) * 8 * side,
+          vx: item.vx * 0.6 + Math.cos(perp) * splitSpeed * side,
+          vy: item.vy * 0.6 - 60,
+          gravity: 520,
+          radius: item.radius,
+          angle,
+          side,
+          spin: side * 3.2,
+          rotOffset: 0,
+          borderColor,
+          fillTint,
+          emoji,
+          alpha: 1
+        });
+      });
+    }
+
+    function spawnBurstParticles(x, y, color, count) {
+      for (let i = 0; i < count; i++) {
+        const a = (Math.PI * 2 * i) / count + (Math.random() - 0.5) * 0.5;
+        const speed = 70 + Math.random() * 170;
+        game.particles.push({
+          x,
+          y,
+          vx: Math.cos(a) * speed,
+          vy: Math.sin(a) * speed - 40,
+          size: 3 + Math.random() * 3.5,
+          color,
+          alpha: 1
+        });
+      }
+    }
+
+    function spawnFloatingText(x, y, text, color) {
+      const clampedX = Math.max(85, Math.min(arenaEl.clientWidth - 85, x));
+      game.floatingTexts.push({
+        x: clampedX,
+        y,
+        text,
+        color,
+        alpha: 1
+      });
+    }
+
+    function triggerScreenShake() {
+      appShellEl.classList.remove('shake-active');
+      void appShellEl.offsetWidth;
+      appShellEl.classList.add('shake-active');
+    }
+
+    // =========================================================================
+    // 9. MAIN SIMULATION & THEME-AWARE CANVAS RENDER LOOP
+    // =========================================================================
+    let lastTimestamp = 0;
+
+    function gameLoop(timestamp) {
+      if (!lastTimestamp) lastTimestamp = timestamp;
+      const rawDt = Math.min((timestamp - lastTimestamp) / 1000, 0.05);
+      lastTimestamp = timestamp;
+
+      update(rawDt, timestamp);
+      render(timestamp);
+
+      requestAnimationFrame(gameLoop);
+    }
+
+    function update(dt, nowMs) {
+      game.bladeTrail = game.bladeTrail.filter(p => nowMs - p.time < 150);
+
+      if (!game.running || game.paused) return;
+
+      if (game.frenzyTimer > 0) {
+        game.frenzyTimer = Math.max(0, game.frenzyTimer - dt);
+        if (game.frenzyTimer === 0) updateTopHUD();
+      }
+
+      const timeScale = game.frenzyTimer > 0 ? 0.52 : 1.0;
+      const simDt = dt * timeScale;
+
+      // Process staggered wave launches
+      for (let i = game.pendingSpawns.length - 1; i >= 0; i--) {
+        const ps = game.pendingSpawns[i];
+        ps.delay -= simDt;
+        if (ps.delay <= 0) {
+          launchSingleEntity(ps.spec, ps.laneIndex);
+          game.pendingSpawns.splice(i, 1);
+        }
+      }
+
+      game.spawnTimer -= dt;
+      if (game.spawnTimer <= 0 && game.currentStep < game.queue.length && game.pendingSpawns.length === 0) {
+        spawnWave();
+        game.spawnTimer = Math.max(1.85, 2.65 - game.level * 0.03);
+      }
+
+      const w = arenaEl.clientWidth;
+      const h = arenaEl.clientHeight;
+
+      for (let i = game.items.length - 1; i >= 0; i--) {
+        const it = game.items[i];
+        if (it.sliced) {
+          game.items.splice(i, 1);
+          continue;
+        }
+        it.x += it.vx * simDt;
+        it.y += it.vy * simDt;
+        it.vy += it.gravity * simDt;
+
+        const sideMargin = it.radius + 16;
+        if (it.x < sideMargin) {
+          it.x = sideMargin;
+          it.vx = Math.abs(it.vx) * 0.75;
+        } else if (it.x > w - sideMargin) {
+          it.x = w - sideMargin;
+          it.vx = -Math.abs(it.vx) * 0.75;
+        }
+
+        if (it.y > h + 95 && it.vy > 0) {
+          game.items.splice(i, 1);
+        }
+      }
+
+      // REAL-TIME ANTI-CLUMP REPULSION PHYSICS
+      for (let i = 0; i < game.items.length; i++) {
+        for (let j = i + 1; j < game.items.length; j++) {
+          const a = game.items[i];
+          const b = game.items[j];
+          if (a.sliced || b.sliced) continue;
+
+          const minSeparation = 2.4 * Math.max(a.radius, b.radius);
+          const dx = b.x - a.x;
+          const dy = b.y - a.y;
+          const dist = Math.hypot(dx, dy);
+
+          if (dist < minSeparation) {
+            const overlap = minSeparation - dist;
+            const dirX = dist > 1 ? dx / dist : (a.x <= b.x ? 1 : -1);
+            const pushImpulse = overlap * 6.5 * simDt;
+
+            a.vx -= dirX * pushImpulse * 60;
+            b.vx += dirX * pushImpulse * 60;
+
+            const nudge = Math.min(overlap * 0.25, 3.5);
+            a.x = Math.max(a.radius + 14, a.x - dirX * nudge);
+            b.x = Math.min(w - b.radius - 14, b.x + dirX * nudge);
+          }
+        }
+      }
+
+      // Update sliced halves
+      for (let i = game.halves.length - 1; i >= 0; i--) {
+        const hf = game.halves[i];
+        hf.x += hf.vx * dt;
+        hf.y += hf.vy * dt;
+        hf.vy += hf.gravity * dt;
+        hf.rotOffset += hf.spin * dt;
+        hf.alpha -= dt * 1.15;
+        if (hf.alpha <= 0 || hf.y > h + 100) {
+          game.halves.splice(i, 1);
+        }
+      }
+
+      // Update particles
+      for (let i = game.particles.length - 1; i >= 0; i--) {
+        const p = game.particles[i];
+        p.x += p.vx * dt;
+        p.y += p.vy * dt;
+        p.vy += 260 * dt;
+        p.alpha -= dt * 1.7;
+        if (p.alpha <= 0) game.particles.splice(i, 1);
+      }
+
+      // Update floating callouts
+      for (let i = game.floatingTexts.length - 1; i >= 0; i--) {
+        const ft = game.floatingTexts[i];
+        ft.y -= 44 * dt;
+        ft.alpha -= dt * 0.95;
+        if (ft.alpha <= 0) game.floatingTexts.splice(i, 1);
+      }
+    }
+
+    function render(nowMs) {
+      const w = arenaEl.clientWidth;
+      const h = arenaEl.clientHeight;
+      const isLight = themeState.isLight;
+      ctx.clearRect(0, 0, w, h);
+
+      // Theme-aware neural grid watermark
+      ctx.save();
+      ctx.strokeStyle = isLight ? 'rgba(46, 90, 68, 0.07)' : 'rgba(158, 176, 166, 0.05)';
+      ctx.lineWidth = 1;
+      const step = 44;
+      for (let x = step; x < w; x += step) {
+        ctx.beginPath();
+        ctx.moveTo(x, 0);
+        ctx.lineTo(x, h);
+        ctx.stroke();
+      }
+      for (let y = step; y < h; y += step) {
+        ctx.beginPath();
+        ctx.moveTo(0, y);
+        ctx.lineTo(w, y);
+        ctx.stroke();
+      }
+      ctx.restore();
+
+      // 1. Draw Sliced Halves
+      game.halves.forEach(hf => {
+        ctx.save();
+        ctx.globalAlpha = Math.max(0, hf.alpha);
+        ctx.translate(hf.x, hf.y);
+        ctx.rotate(hf.angle + hf.rotOffset);
+
+        ctx.beginPath();
+        if (hf.side === -1) {
+          ctx.arc(0, 0, hf.radius, Math.PI, 0, false);
+        } else {
+          ctx.arc(0, 0, hf.radius, 0, Math.PI, false);
+        }
+        ctx.closePath();
+        ctx.fillStyle = hf.fillTint;
+        ctx.fill();
+        ctx.lineWidth = 2.5;
+        ctx.strokeStyle = hf.borderColor;
+        ctx.stroke();
+
+        ctx.font = '24px sans-serif';
+        ctx.textAlign = 'center';
+        ctx.textBaseline = 'middle';
+        ctx.fillText(hf.emoji, 0, hf.side * 10);
+        ctx.restore();
+      });
+
+      // 2. Draw Active Flying Structures, Myelin Surge Orbs & Cortisol Bombs
+      game.items.forEach(it => {
+        ctx.save();
+        ctx.translate(it.x, it.y);
+
+        if (it.kind === 'surge') {
+          // Rare Myelin Surge Power-Up Orb
+          const pulse = 1 + Math.sin(nowMs * 0.01) * 0.06;
+          ctx.scale(pulse, pulse);
+          const surgeStroke = isLight ? '#0284C7' : '#38BDF8';
+          const surgeFill = isLight ? '#E0F2FE' : '#0C2D42';
+          ctx.shadowColor = isLight ? 'rgba(2, 132, 199, 0.35)' : 'rgba(56, 189, 248, 0.65)';
+          ctx.shadowBlur = 16;
+
+          ctx.beginPath();
+          ctx.arc(0, 0, it.radius, 0, Math.PI * 2);
+          ctx.fillStyle = surgeFill;
+          ctx.fill();
+          ctx.lineWidth = 2.5;
+          ctx.strokeStyle = surgeStroke;
+          ctx.stroke();
+
+          ctx.shadowBlur = 0;
+          ctx.font = '25px sans-serif';
+          ctx.textAlign = 'center';
+          ctx.textBaseline = 'middle';
+          ctx.fillText('⚡', 0, -1);
+
+          drawEntityPillBadge(
+            ctx,
+            'MYELIN 2×',
+            isLight ? '#FFFFFF' : '#0C2D42',
+            surgeStroke,
+            isLight ? '#0369A1' : '#38BDF8',
+            it.radius + 11
+          );
+        } else if (it.kind === 'bomb') {
+          // Cortisol Bomb Hazard
+          const warnPulse = 1 + Math.sin(nowMs * 0.016) * 0.14;
+          const bombStroke = isLight ? '#E11D48' : '#F87171';
+          const bombFill = isLight ? '#FFF1F2' : '#381B20';
+
+          ctx.beginPath();
+          ctx.arc(0, 0, it.radius * warnPulse + 4, 0, Math.PI * 2);
+          ctx.strokeStyle = isLight ? 'rgba(225, 29, 72, 0.35)' : 'rgba(248, 113, 113, 0.45)';
+          ctx.lineWidth = 2;
+          ctx.stroke();
+
+          ctx.shadowColor = isLight ? 'rgba(225, 29, 72, 0.25)' : 'rgba(248, 113, 113, 0.55)';
+          ctx.shadowBlur = 12;
+          ctx.beginPath();
+          ctx.arc(0, 0, it.radius, 0, Math.PI * 2);
+          ctx.fillStyle = bombFill;
+          ctx.fill();
+          ctx.lineWidth = 2.2;
+          ctx.strokeStyle = bombStroke;
+          ctx.stroke();
+
+          ctx.shadowBlur = 0;
+          ctx.font = '24px sans-serif';
+          ctx.textAlign = 'center';
+          ctx.textBaseline = 'middle';
+          ctx.fillText('💣', 0, 0);
+
+          drawEntityPillBadge(
+            ctx,
+            'CORTISOL',
+            isLight ? '#FFFFFF' : '#381B20',
+            bombStroke,
+            isLight ? '#BE123C' : '#FDA4AF',
+            it.radius + 11
+          );
+        } else {
+          // Anatomical Brain Structure Token
+          const st = STRUCTURES[it.structureIndex];
+          const stColor = isLight ? st.lightColor : st.darkColor;
+          const stBg = isLight ? st.lightBg : st.darkBg;
+
+          if (isLight) {
+            ctx.shadowColor = 'rgba(17, 26, 22, 0.12)';
+            ctx.shadowBlur = 10;
+            ctx.shadowOffsetY = 3;
+          }
+
+          ctx.beginPath();
+          ctx.arc(0, 0, it.radius, 0, Math.PI * 2);
+          ctx.fillStyle = stBg;
+          ctx.fill();
+          ctx.lineWidth = 2.5;
+          ctx.strokeStyle = stColor;
+          ctx.stroke();
+
+          ctx.shadowBlur = 0;
+          ctx.shadowOffsetY = 0;
+
+          // Inner ring
+          ctx.beginPath();
+          ctx.arc(0, 0, it.radius - 4, 0, Math.PI * 2);
+          ctx.strokeStyle = isLight ? 'rgba(17, 26, 22, 0.08)' : 'rgba(230, 237, 233, 0.14)';
+          ctx.lineWidth = 1;
+          ctx.stroke();
+
+          ctx.font = '26px sans-serif';
+          ctx.textAlign = 'center';
+          ctx.textBaseline = 'middle';
+          ctx.fillText(st.emoji, 0, 0);
+
+          drawEntityPillBadge(
+            ctx,
+            st.short.toUpperCase(),
+            isLight ? '#FFFFFF' : '#141D19',
+            stColor,
+            isLight ? '#111A16' : '#E6EDE9',
+            it.radius + 11
+          );
+        }
+
+        ctx.restore();
+      });
+
+      // 3. Draw Burst Particles
+      game.particles.forEach(p => {
+        ctx.save();
+        ctx.globalAlpha = Math.max(0, p.alpha);
+        ctx.fillStyle = p.color;
+        ctx.beginPath();
+        ctx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.restore();
+      });
+
+      // 4. Draw Floating Score / Callout Text
+      game.floatingTexts.forEach(ft => {
+        ctx.save();
+        ctx.globalAlpha = Math.max(0, ft.alpha);
+        ctx.font = '800 13px Inter, sans-serif';
+        ctx.textAlign = 'center';
+        ctx.fillStyle = isLight ? 'rgba(255, 255, 255, 0.9)' : '#141D19';
+        ctx.fillText(ft.text, ft.x + 1, ft.y + 1);
+        ctx.fillStyle = ft.color;
+        ctx.fillText(ft.text, ft.x, ft.y);
+        ctx.restore();
+      });
+
+      // 5. Draw Theme-Aware Blade Swipe Trail
+      if (game.bladeTrail.length > 1) {
+        ctx.save();
+        ctx.lineCap = 'round';
+        ctx.lineJoin = 'round';
+
+        for (let i = 1; i < game.bladeTrail.length; i++) {
+          const prev = game.bladeTrail[i - 1];
+          const curr = game.bladeTrail[i];
+          const age = (nowMs - curr.time) / 150;
+          const alpha = Math.max(0, 1 - age);
+          const width = Math.max(1.5, (1 - age) * 8);
+
+          if (game.frenzyTimer > 0) {
+            ctx.strokeStyle = isLight
+              ? `rgba(2, 132, 199, ${alpha})`
+              : `rgba(56, 189, 248, ${alpha})`;
+            ctx.shadowColor = isLight ? '#0284C7' : '#38BDF8';
+          } else {
+            ctx.strokeStyle = isLight
+              ? `rgba(46, 90, 68, ${alpha})`
+              : `rgba(243, 198, 79, ${alpha})`;
+            ctx.shadowColor = isLight ? '#2E5A44' : '#6EE7B7';
+          }
+          ctx.shadowBlur = isLight ? 8 : 12;
+          ctx.lineWidth = width;
+
+          ctx.beginPath();
+          ctx.moveTo(prev.x, prev.y);
+          ctx.lineTo(curr.x, curr.y);
+          ctx.stroke();
+        }
+        ctx.restore();
+      }
+    }
+
+    function drawEntityPillBadge(ctx, text, bgFill, borderStroke, textColor, offsetY) {
+      ctx.font = '800 9.5px Inter, sans-serif';
+      const textW = ctx.measureText(text).width;
+      const padX = 8;
+      const pillW = textW + padX * 2;
+      const pillH = 17;
+      const x = -pillW / 2;
+      const y = offsetY - pillH / 2;
+
+      ctx.beginPath();
+      if (ctx.roundRect) {
+        ctx.roundRect(x, y, pillW, pillH, 8.5);
+      } else {
+        ctx.rect(x, y, pillW, pillH);
+      }
+      ctx.fillStyle = bgFill;
+      ctx.fill();
+      ctx.lineWidth = 1.5;
+      ctx.strokeStyle = borderStroke;
+      ctx.stroke();
+
+      ctx.fillStyle = textColor;
+      ctx.textAlign = 'center';
+      ctx.textBaseline = 'middle';
+      ctx.fillText(text, 0, offsetY + 0.5);
+    }
+
+    // =========================================================================
+    // 10. ROUND END & MODALS
+    // =========================================================================
+    function endRound(won) {
+      game.running = false;
+      const modal = document.getElementById('resultModal');
+      const icon = document.getElementById('resultIcon');
+      const title = document.getElementById('resultTitle');
+      const sub = document.getElementById('resultSub');
+      const bonusBadge = document.getElementById('roundBonusBadge');
+      const summaryList = document.getElementById('roundSummaryList');
+      const nextBtn = document.getElementById('nextLevelBtn');
+
+      summaryList.innerHTML = '';
+      game.queue.forEach(item => {
+        const st = STRUCTURES[item.structureIndex];
+        const row = document.createElement('div');
+        row.className = 'flex items-start gap-2 text-[11px] leading-snug';
+        row.innerHTML = `
+          <span class="shrink-0">${item.mapped ? '✅' : '🎯'}</span>
+          <span class="text-muted"><strong class="text-main">${st.short}:</strong> ${st.summary.split(': ')[1]}</span>
+        `;
+        summaryList.appendChild(row);
+      });
+
+      if (won) { try { if (window.parent && window.parent !== window) window.parent.postMessage({ type: 'pl_arcade_progress', gameId: 'anatomy', level: game.level, scoreDelta: 15 + game.lives * 5 }, '*'); } catch (e) {}
+        sfx.sliceSurge();
+        const bonus = 15 + game.lives * 5;
+        game.score += bonus;
+        updateTopHUD();
+
+        icon.textContent = '🏆';
+        title.textContent = `Level ${game.level} Mapped!`;
+        sub.textContent = 'All target neuroanatomy pathways accurately sliced.';
+        bonusBadge.textContent = `+${bonus} pts`;
+        bonusBadge.classList.remove('hidden');
+        nextBtn.classList.remove('hidden');
+      } else {
+        icon.textContent = '🧠';
+        title.textContent = 'Synaptic Overload';
+        sub.textContent = 'You ran out of lives! Review the target structures below and try again.';
+        bonusBadge.classList.add('hidden');
+        nextBtn.classList.add('hidden');
+      }
+
+      modal.classList.remove('hidden');
+    }
+
+    function populateAtlasModal() {
+      const list = document.getElementById('atlasList');
+      list.innerHTML = '';
+      STRUCTURES.forEach(st => {
+        const card = document.createElement('div');
+        card.className = 'bg-card border border-subtle rounded-2xl p-3 flex items-start gap-3 shadow-sm';
+        card.innerHTML = `
+          <div class="w-10 h-10 rounded-xl bg-sage-pill flex items-center justify-center text-xl shrink-0">
+            ${st.emoji}
+          </div>
+          <div class="flex-1 min-w-0">
+            <div class="text-xs font-bold text-main">${st.name}</div>
+            <p class="text-[11px] text-muted leading-relaxed mt-0.5">${st.summary}</p>
+          </div>
+        `;
+        list.appendChild(card);
+      });
+    }
+
+    // =========================================================================
+    // 11. BUTTON CONTROLS & BOOTSTRAP
+    // =========================================================================
+    document.getElementById('lightThemeBtn').addEventListener('click', () => applyTheme('light'));
+    document.getElementById('darkThemeBtn').addEventListener('click', () => applyTheme('dark'));
+
+    document.getElementById('startGameBtn').addEventListener('click', () => {
+      sfx.init();
+      sfx.sliceCorrect();
+      document.getElementById('menuModal').classList.add('hidden');
+      resizeCanvas();
+      game.running = true;
+      game.paused = false;
+      game.spawnTimer = 0.2;
+    });
+
+    document.getElementById('backBtn').addEventListener('click', () => {
+      if (!document.getElementById('menuModal').classList.contains('hidden')) {
+        try { if (window.parent && window.parent !== window) window.parent.postMessage({ type: 'pl_arcade_back' }, '*'); } catch (e) {}
+        return;
+      }
+      game.paused = true;
+      document.getElementById('menuModal').classList.remove('hidden');
+    });
+
+    document.getElementById('soundToggleBtn').addEventListener('click', () => {
+      sfx.enabled = !sfx.enabled;
+      document.getElementById('soundSwitch').classList.toggle('active', sfx.enabled);
+      if (sfx.enabled) sfx.sliceCorrect();
+    });
+
+    document.getElementById('atlasBtn').addEventListener('click', () => {
+      game.paused = true;
+      document.getElementById('atlasModal').classList.remove('hidden');
+    });
+
+    document.getElementById('openAtlasMenuBtn').addEventListener('click', () => {
+      document.getElementById('atlasModal').classList.remove('hidden');
+    });
+
+    document.getElementById('closeAtlasBtn').addEventListener('click', () => {
+      document.getElementById('atlasModal').classList.add('hidden');
+      if (document.getElementById('menuModal').classList.contains('hidden')) {
+        game.paused = false;
+      }
+    });
+
+    document.getElementById('closeAtlasBottomBtn').addEventListener('click', () => {
+      document.getElementById('atlasModal').classList.add('hidden');
+      if (document.getElementById('menuModal').classList.contains('hidden')) {
+        game.paused = false;
+      }
+    });
+
+    document.getElementById('nextLevelBtn').addEventListener('click', () => {
+      document.getElementById('resultModal').classList.add('hidden');
+      const nextLvl = game.level < 120 ? game.level + 1 : 1;
+      initLevel(nextLvl);
+      game.running = true;
+      game.paused = false;
+    });
+
+    document.getElementById('retryBtn').addEventListener('click', () => {
+      document.getElementById('resultModal').classList.add('hidden');
+      initLevel(game.level);
+      game.running = true;
+      game.paused = false;
+    });
+
+    window.onload = function () {
+      initTheme();
+      populateAtlasModal();
+      resizeCanvas();
+      const pLvl = parseInt(new URLSearchParams(window.location.search).get('level') || '1', 10) || 1; const pScore = parseInt(new URLSearchParams(window.location.search).get('score') || '27', 10); if (!isNaN(pScore)) game.score = pScore; initLevel(Math.min(120, Math.max(1, pLvl)));
+      requestAnimationFrame(gameLoop);
+    };
+  </script>
+</body>
+</html>
