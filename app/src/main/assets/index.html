@@ -976,6 +976,76 @@
       border-radius: 9999px;
     }
 
+
+    /* === CALM ACADEMIC SAGE REFINEMENTS === */
+    .neon-rgb-btn {
+      background: #293D35 !important;
+      border: 1.5px solid #293D35 !important;
+      box-shadow: 0 4px 12px rgba(41, 61, 53, 0.16) !important;
+      animation: none !important;
+      text-transform: none !important;
+      letter-spacing: 0.01em !important;
+      font-size: 0.98rem !important;
+      padding-top: 0.78rem !important;
+      padding-bottom: 0.78rem !important;
+    }
+    .neon-rgb-trim {
+      background: #DCE8DF !important;
+      border: 1px solid #A8B5AC !important;
+      color: #293D35 !important;
+      box-shadow: none !important;
+      animation: none !important;
+    }
+    .calm-icon-btn {
+      min-width: 38px !important;
+      min-height: 38px !important;
+      padding: 0.4rem !important;
+      border-radius: 9999px;
+      color: #54796A;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .calm-back-link {
+      min-width: fit-content !important;
+      min-height: 36px !important;
+      padding: 0.25rem 0.5rem;
+      color: #54796A;
+      font-weight: 700;
+      font-size: 0.9rem;
+    }
+    .match-pair-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.35fr;
+      gap: 0.55rem;
+      align-items: stretch;
+    }
+    .match-term-card {
+      background: #DCE8DF;
+      border: 1px solid #A8B5AC;
+      border-radius: 0.75rem;
+      padding: 0.65rem;
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: #293D35;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+    .match-def-card {
+      background: #FFFFFF;
+      border: 1px solid #DCE8DF;
+      border-radius: 0.75rem;
+      padding: 0.65rem;
+      font-size: 0.76rem;
+      line-height: 1.4;
+      color: #293D35;
+      display: flex;
+      align-items: center;
+      text-align: left;
+    }
+
   </style>
 </head>
 <body>
@@ -1050,7 +1120,12 @@
   <main class="flex-1 w-full max-w-3xl mx-auto px-4 py-5 flex flex-col">
 
     <!-- VIEW 1A: CLEAN LANDING (Vertical Choices Only) -->
-    <section id="view-landing" class="flex-1 flex flex-col justify-center space-y-4">
+    <section id="view-landing" class="flex-1 flex flex-col justify-between space-y-4">
+      <div class="flex justify-end">
+        <button id="btn-landing-settings-top" type="button" aria-label="Settings" class="calm-icon-btn">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.6.85 1 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+        </button>
+      </div>
       <div class="glass-card rounded-2xl p-5 sm:p-6 space-y-4">
         <div class="text-center space-y-1.5 mb-2">
           <div class="mx-auto w-14 h-14 rounded-2xl bg-slate-900 border border-olive-500/30 flex items-center justify-center shadow-md">
@@ -1081,20 +1156,17 @@
           <button id="btn-landing-music" type="button" class="hidden">Music: On</button>
         </div>
       </div>
+      <div></div>
     </section>
 
     <!-- VIEW 1B: SETUP (Shown only after choosing Free Game or Buy Subscription) -->
     <section id="view-setup" class="hidden flex-1 flex flex-col">
       <div class="flex items-center justify-between gap-2 shrink-0">
-        <button id="btn-back-landing" type="button" class="pl-pill px-3.5 py-2 rounded-xl bg-slate-900 border border-slate-800 text-slate-200 text-sm font-semibold">
-          ← Back
-        </button>
-        <div class="flex items-center gap-2">
-          <button id="btn-setup-music" type="button" class="pl-pill px-3 py-2 rounded-xl bg-slate-900 border border-slate-800 text-slate-300 text-xs font-medium">
-            Music: On
-          </button>
-          <button id="btn-setup-settings" type="button" class="pl-pill px-3 py-2 rounded-xl bg-slate-900 border border-slate-800 text-slate-200 text-xs font-semibold">
-            Settings
+        <button id="btn-back-landing" type="button" class="calm-back-link">← Back</button>
+        <div class="flex items-center gap-1">
+          <button id="btn-setup-music" type="button" title="Toggle Music" class="calm-icon-btn text-xs font-bold">🔊</button>
+          <button id="btn-setup-settings" type="button" aria-label="Settings" class="calm-icon-btn">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.6.85 1 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
           </button>
         </div>
       </div>
@@ -1563,13 +1635,11 @@
 
       <!-- Active Arcade Game Stage -->
       <div id="arcade-stage" class="hidden glass-card rounded-2xl p-4 sm:p-5 space-y-4">
-        <div class="flex items-center justify-between gap-2 flex-wrap">
-          <button id="btn-arcade-hub" type="button" class="pl-pill px-3 py-1.5 rounded-lg bg-slate-800 border border-slate-700 text-slate-200 text-xs font-semibold">
-            ← All Games
-          </button>
-          <div id="arc-level-badge" class="text-sm font-bold text-white">Level 1 / 50</div>
+        <div class="flex items-center justify-between gap-2">
+          <button id="btn-arcade-hub" type="button" class="calm-back-link">← Games</button>
+          <div id="arc-level-badge" class="text-sm font-bold text-white">Lvl 1/50</div>
           <div id="arc-star-badge" class="pl-pill px-2.5 py-1 rounded-full bg-amber-500/15 border border-amber-500/30 text-xs font-bold">
-            No Stars Yet
+            ★ 0 pts
           </div>
         </div>
 
@@ -2568,7 +2638,7 @@
         $('music-icon-mobile').textContent = icon; $('music-label-mobile').textContent = label;
         $('btn-sprint-music').textContent = state.musicOn ? 'Music: On' : 'Music: Off';
         $('btn-landing-music').textContent = `Music: ${state.musicOn ? 'On' : 'Off'}`;
-        $('btn-setup-music').textContent = `Music: ${state.musicOn ? 'On' : 'Off'}`;
+        $('btn-setup-music').textContent = state.musicOn ? '🔊' : '🔇';
         $('btn-agreement-music').textContent = `Music: ${state.musicOn ? 'On' : 'Off'}`;
         if (state.musicOn && state.active) startBgMusic();
         else stopBgMusic();
@@ -3348,39 +3418,40 @@
             let selTerm = null, matchedCount = 0;
             const terms = shuffle(pairItems.map((p, i) => ({ i, text: p.answer })));
             const defs = shuffle(pairItems.map((p, i) => ({ i, text: p.definition.slice(0, 90) + (p.definition.length > 90 ? '…' : '') })));
-            body.innerHTML = `<p class="text-xs text-slate-400">Tap a term, then tap its matching definition.</p><div class="grid grid-cols-2 gap-2.5"><div id="m-left" class="space-y-2"></div><div id="m-right" class="space-y-2"></div></div>`;
-            const lBox = $('m-left'), rBox = $('m-right');
-            terms.forEach(t => {
-              const b = document.createElement('button'); b.type = 'button';
-              b.className = 'w-full p-2.5 rounded-xl border border-slate-700 bg-slate-900 text-xs font-bold text-left';
-              b.textContent = t.text;
-              b.addEventListener('click', () => {
-                if (b.disabled) return;
-                lBox.querySelectorAll('button').forEach(x => x.classList.remove('border-olive-500'));
-                b.classList.add('border-olive-500');
-                selTerm = { idx: t.i, btn: b };
+            body.innerHTML = `<p class="text-xs text-slate-400">Tap a term, then tap its matching definition.</p><div id="m-pairs" class="space-y-2"></div>`;
+            const pBox = $('m-pairs');
+            for (let r = 0; r < 4; r++) {
+              const rowDiv = document.createElement('div');
+              rowDiv.className = 'match-pair-grid';
+              const t = terms[r], d = defs[r];
+              const tb = document.createElement('button'); tb.type = 'button';
+              tb.className = 'match-term-card';
+              tb.textContent = t.text;
+              tb.addEventListener('click', () => {
+                if (tb.disabled) return;
+                pBox.querySelectorAll('.match-term-card').forEach(x => x.style.outline = 'none');
+                tb.style.outline = '2px solid #54796A';
+                selTerm = { idx: t.i, btn: tb };
                 playTone('tap');
               });
-              lBox.appendChild(b);
-            });
-            defs.forEach(d => {
-              const b = document.createElement('button'); b.type = 'button';
-              b.className = 'w-full p-2.5 rounded-xl border border-slate-700 bg-slate-900 text-xs text-left';
-              b.textContent = d.text;
-              b.addEventListener('click', () => {
-                if (b.disabled || !selTerm) return;
+              const db = document.createElement('button'); db.type = 'button';
+              db.className = 'match-def-card';
+              db.textContent = d.text;
+              db.addEventListener('click', () => {
+                if (db.disabled || !selTerm) return;
                 if (selTerm.idx === d.i) {
-                  selTerm.btn.disabled = true; b.disabled = true;
-                  selTerm.btn.className = 'w-full p-2.5 rounded-xl border border-olive-500 bg-olive-600 text-white text-xs font-bold text-left';
-                  b.className = 'w-full p-2.5 rounded-xl border border-olive-500 bg-olive-600 text-white text-xs text-left';
+                  selTerm.btn.disabled = true; db.disabled = true;
+                  selTerm.btn.style.background = '#54796A'; selTerm.btn.style.color = '#FFFFFF'; selTerm.btn.style.outline = 'none';
+                  db.style.background = '#54796A'; db.style.color = '#FFFFFF';
                   selTerm = null; matchedCount++; playTone('good');
                   if (matchedCount === 4) finishArcadeLevel(true, 'All 4 pairs matched!');
                 } else {
                   playTone('bad');
                 }
               });
-              rBox.appendChild(b);
-            });
+              rowDiv.appendChild(tb); rowDiv.appendChild(db);
+              pBox.appendChild(rowDiv);
+            }
           } else if (gameId === 'timeline') {
             const tl = TIMELINES[(curLevel - 1) % TIMELINES.length];
             const shuffled = shuffle(tl.items.map((txt, idx) => ({ txt, idx })));
@@ -3741,6 +3812,7 @@
       }
       function openSettings() { syncSettingsUI(); $('settings-modal').classList.remove('hidden'); playTone('tap'); }
       $('btn-landing-settings').addEventListener('click', openSettings);
+      $('btn-landing-settings-top').addEventListener('click', openSettings);
       $('btn-setup-settings').addEventListener('click', openSettings);
       $('btn-close-settings').addEventListener('click', () => $('settings-modal').classList.add('hidden'));
       $('btn-set-music').addEventListener('click', () => { toggleMusic(); syncSettingsUI(); });

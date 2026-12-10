@@ -100,7 +100,7 @@ public class MainActivity extends AppCompatActivity {
         super.onCreate(savedInstanceState);
 
         webView = new WebView(this);
-        webView.setBackgroundColor(Color.parseColor("#121614"));
+        webView.setBackgroundColor(Color.parseColor("#F5F3EE"));
         webView.setLayerType(android.view.View.LAYER_TYPE_HARDWARE, null);
 
         WebSettings settings = webView.getSettings();
