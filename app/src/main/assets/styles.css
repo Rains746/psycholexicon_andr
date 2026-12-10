@@ -431,3 +431,88 @@
     .pl-lesson-body th { background: rgba(85, 107, 47, 0.32); color: #d9f99d; font-weight: 700; padding: 0.5rem 0.65rem; border-bottom: 1px solid rgba(132, 148, 92, 0.35); }
     .pl-lesson-body td { padding: 0.45rem 0.65rem; border-bottom: 1px solid rgba(47, 54, 38, 0.65); vertical-align: top; color: #e2e5dc; }
     .pl-lesson-body tr:last-child td { border-bottom: none; }
+/* === EYE-SAFE WARM SLATE & SAGE STUDY PALETTE + HIGH-DPI CRISP RENDERING === */
+    html, body {
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      text-rendering: optimizeLegibility;
+      background-color: #121614 !important;
+      color: #EDF2EE !important;
+    }
+    svg { shape-rendering: geometricPrecision; }
+    .glass-card {
+      background: rgba(25, 31, 28, 0.96) !important;
+      border: 1px solid rgba(148, 168, 152, 0.22) !important;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.28) !important;
+    }
+    .bg-slate-950, .bg-slate-950\/60, .bg-slate-950\/70 { background-color: #151A17 !important; }
+    .bg-slate-900, .bg-slate-900\/90, .bg-slate-900\/70, .bg-slate-900\/60, .bg-slate-900\/40 { background-color: #202723 !important; }
+    .bg-slate-800, .bg-slate-800\/80, .bg-slate-800\/70 { background-color: #27302B !important; }
+    .text-white, .text-slate-100 { color: #EDF2EE !important; }
+    .text-slate-200 { color: #D4DFD7 !important; }
+    .text-slate-300 { color: #B8C6BC !important; }
+    .text-slate-400 { color: #90A195 !important; }
+    .text-olive-300 { color: #9EE696 !important; }
+    .text-olive-400 { color: #7EC876 !important; }
+    .bg-olive-600 { background-color: #3E6B48 !important; }
+    .bg-olive-600\/20 { background-color: rgba(126, 200, 118, 0.16) !important; }
+    .border-olive-500, .border-olive-400 { border-color: #7EC876 !important; }
+    .border-slate-700, .border-slate-800 { border-color: rgba(148, 168, 152, 0.24) !important; }
+
+    .neon-rgb-btn {
+      background: linear-gradient(135deg, #24382B 0%, #2C4A36 100%) padding-box,
+                  linear-gradient(90deg, #4FA392, #7EC876, #E5B85B, #4FA392) border-box !important;
+      box-shadow: 0 6px 20px rgba(79, 163, 146, 0.22) !important;
+      font-size: 1.05rem !important;
+      padding-top: 0.9rem !important;
+      padding-bottom: 0.9rem !important;
+    }
+    .neon-rgb-trim {
+      background: linear-gradient(#202723, #202723) padding-box,
+                  linear-gradient(90deg, #4FA392, #7EC876, #E5B85B, #4FA392) border-box !important;
+    }
+
+    /* Visual & Text Hierarchy */
+    h1, h2 { color: #F4F7F5 !important; letter-spacing: -0.02em; }
+    h3 { color: #9EE696 !important; }
+    #pl-s { background: radial-gradient(circle at 50% 42%, #1D2822 0%, #121614 72%) !important; }
+    #pl-m-box { background: rgba(15, 19, 17, 0.92) !important; }
+    #pl-m-card { background: #191F1C !important; border: 1px solid rgba(126, 200, 118, 0.34) !important; }
+    #pl-output-box {
+      background: #151A17 !important;
+      border: 1px solid rgba(148, 168, 152, 0.24) !important;
+      padding: 1.15rem !important;
+      font-size: 0.95rem !important;
+      line-height: 1.7 !important;
+      color: #E4ECE6 !important;
+    }
+    .pl-lesson-body h2 {
+      color: #9EE696 !important;
+      font-size: 1.12rem !important;
+      margin-top: 1.15rem !important;
+      margin-bottom: 0.55rem !important;
+      border-bottom: 1px solid rgba(126, 200, 118, 0.28) !important;
+      padding-bottom: 0.3rem !important;
+    }
+    .pl-lesson-body h2:first-child { margin-top: 0 !important; }
+    .pl-lesson-body h3 {
+      color: #7AD1C2 !important;
+      font-size: 1rem !important;
+      margin-top: 0.95rem !important;
+      margin-bottom: 0.4rem !important;
+    }
+    .pl-lesson-body h4 {
+      color: #E5B85B !important;
+      font-size: 0.92rem !important;
+      margin-top: 0.8rem !important;
+      margin-bottom: 0.3rem !important;
+    }
+    .pl-lesson-body blockquote {
+      border-left: 3px solid #7EC876;
+      background: rgba(126, 200, 118, 0.08);
+      padding: 0.6rem 0.85rem;
+      border-radius: 0 0.5rem 0.5rem 0;
+      margin: 0.65rem 0;
+      color: #D4DFD7;
+    }
+    .pl-lesson-body tbody tr:nth-child(even) { background: rgba(148, 168, 152, 0.06); }
