@@ -923,6 +923,59 @@
       margin: 0.75rem 0;
     }
 
+
+    /* === ENHANCED 2-COL ARCADE CARDS, SEGMENTED TABS & PROGRESS BARS === */
+    .arc-seg-bar {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      background: #E7E5DF;
+      border-radius: 9999px;
+      padding: 0.22rem;
+      gap: 0.25rem;
+    }
+    html.dark-theme .arc-seg-bar { background: #202723; }
+    .arc-seg-btn {
+      min-height: 38px !important;
+      border-radius: 9999px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: #54796A;
+      background: transparent;
+      transition: all 0.15s ease;
+    }
+    .arc-seg-btn.active {
+      background: #293D35 !important;
+      color: #FFFFFF !important;
+      box-shadow: 0 2px 8px rgba(41, 61, 53, 0.2);
+    }
+    .arc-game-card {
+      background: #FFFFFF;
+      border: 1px solid #DCE8DF;
+      border-radius: 1rem;
+      padding: 0.85rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 0.45rem;
+      text-align: left;
+      box-shadow: 0 4px 14px rgba(41, 61, 53, 0.05);
+      transition: transform 0.1s ease, border-color 0.15s ease;
+    }
+    .arc-game-card:active { transform: scale(0.98); }
+    html.dark-theme .arc-game-card { background: #191F1C; border-color: rgba(148,168,152,0.25); }
+    .arc-prog-track {
+      flex: 1 1 0%;
+      height: 6px;
+      border-radius: 9999px;
+      background: #DCE8DF;
+      overflow: hidden;
+    }
+    .arc-prog-fill {
+      height: 100%;
+      background: #54796A;
+      border-radius: 9999px;
+    }
+
   </style>
 </head>
 <body>
@@ -1479,20 +1532,30 @@
         </div>
       </div>
 
-      <!-- Arcade Hub: 6 Game Cards + Leaderboard -->
+      <!-- Arcade Hub: Clean Segmented Games | Leaderboard + 2-Col Cards -->
       <div id="arcade-hub" class="space-y-4">
-        <div class="glass-card rounded-2xl p-4 sm:p-5 space-y-3">
-          <div class="flex items-center justify-between gap-2 flex-wrap">
-            <h2 class="text-lg sm:text-xl font-bold text-white">Choose a Game (Levels 1–50)</h2>
-            <span class="text-xs text-slate-400">10/20/30: Silver ★ • 31+: 1 Gold ★ • 50: 2 Gold ★</span>
+        <div class="flex items-center justify-between gap-2">
+          <div class="flex items-baseline gap-2 flex-wrap">
+            <h2 class="text-xl sm:text-2xl font-bold text-white">Choose a Game</h2>
+            <span class="text-xs sm:text-sm font-medium text-slate-400">Levels 1–50</span>
           </div>
-          <div id="arcade-games-grid" class="grid grid-cols-1 sm:grid-cols-2 gap-3"></div>
+          <button id="btn-arc-rules" type="button" title="Star Rules" class="pl-pill w-7 h-7 min-h-0 min-w-0 rounded-full border border-slate-700 text-xs font-bold text-slate-400 flex items-center justify-center">?</button>
+        </div>
+        <div id="arc-rules-tip" class="hidden p-2.5 rounded-xl bg-slate-900 border border-olive-500/30 text-xs text-slate-300">
+          <strong>Star Rules:</strong> Lvl 10 = 1 Silver ★ &bull; Lvl 20 = 2 Silver ★ &bull; Lvl 30 = 3 Silver ★ &bull; Lvl 31–49 = 1 Gold ★ &bull; Lvl 50 = 2 Gold ★
         </div>
 
-        <div class="glass-card rounded-2xl p-4 sm:p-5 space-y-3">
-          <div class="flex items-center justify-between gap-2 flex-wrap">
+        <div class="arc-seg-bar">
+          <button id="tab-arc-games" type="button" class="arc-seg-btn active">Games</button>
+          <button id="tab-arc-board" type="button" class="arc-seg-btn">Leaderboard</button>
+        </div>
+
+        <div id="arcade-games-grid" class="grid grid-cols-2 gap-3"></div>
+
+        <div id="arcade-board-card" class="glass-card rounded-2xl p-4 space-y-2.5">
+          <div class="flex items-center justify-between gap-2">
             <h3 class="text-base font-bold text-white">🏆 Arcade Leaderboard</h3>
-            <span class="text-xs text-slate-400">Ranked by Stars &amp; Score</span>
+            <span class="text-xs text-slate-400">Stars &amp; Score</span>
           </div>
           <div id="arcade-leaderboard" class="space-y-2 text-xs sm:text-sm"></div>
         </div>
@@ -3037,12 +3100,12 @@
         const ARCADE_KEY = 'pl_arcade_v1';
         const MAX_LEVEL = 50;
         const GAMES = [
-          { id: 'wordle', name: 'Term Wordle', desc: '6-try letter tiles + QWERTY' },
-          { id: 'match', name: 'Theory Match-Up', desc: 'Pair 4 concepts & definitions' },
-          { id: 'timeline', name: 'Timeline Sort', desc: 'Order 4 stages or milestones' },
-          { id: 'vignette', name: 'Case Detective', desc: 'Diagnose scenario + clues' },
-          { id: 'connections', name: 'Connections 4×4', desc: 'Group 16 terms into 4 sets' },
-          { id: 'truefalse', name: 'True / False Blitz', desc: 'Spot UGC NET exam traps' }
+          { id: 'wordle', name: 'Term Wordle', desc: '6-try letter tiles', icon: '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#293D35" stroke-width="2"><rect x="3" y="3" width="5" height="5" rx="1"/><rect x="10" y="3" width="5" height="5" rx="1"/><rect x="17" y="3" width="4" height="5" rx="1"/><rect x="3" y="10" width="5" height="5" rx="1"/><rect x="10" y="10" width="5" height="5" rx="1"/><rect x="17" y="10" width="4" height="5" rx="1"/></svg>' },
+          { id: 'match', name: 'Theory Match-Up', desc: 'Pair 4 concepts', icon: '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#293D35" stroke-width="2" stroke-linecap="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>' },
+          { id: 'timeline', name: 'Timeline Sort', desc: 'Order 4 stages', icon: '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#293D35" stroke-width="2" stroke-linecap="round"><path d="M4 6h12M4 12h16M4 18h10"/><circle cx="18" cy="6" r="2"/><circle cx="16" cy="18" r="2"/></svg>' },
+          { id: 'vignette', name: 'Case Detective', desc: 'Diagnose scenario', icon: '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#293D35" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>' },
+          { id: 'connections', name: 'Connections 4×4', desc: 'Group 16 terms', icon: '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#293D35" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>' },
+          { id: 'truefalse', name: 'True / False Blitz', desc: 'Spot UGC NET traps', icon: '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#293D35" stroke-width="2" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>' }
         ];
 
         const TIMELINES = [
@@ -3106,24 +3169,29 @@
 
           const grid = $('arcade-games-grid');
           grid.innerHTML = '';
-          GAMES.forEach(gm => {
+          GAMES.forEach((gm, idx) => {
             const done = Math.min(MAX_LEVEL, arc.levels[gm.id] || 0);
             const nextLvl = Math.min(MAX_LEVEL, done + 1);
-            const star = getStarInfo(done);
-            const card = document.createElement('div');
-            card.className = 'p-3.5 rounded-xl bg-slate-900/90 border border-slate-800 space-y-2';
+            const pct = Math.round((done / MAX_LEVEL) * 100);
+            const card = document.createElement('button');
+            card.type = 'button';
+            card.className = 'arc-game-card';
             card.innerHTML = `
-              <div class="flex items-center justify-between gap-2">
-                <span class="font-bold text-white text-sm">${gm.name}</span>
-                <span class="text-xs font-bold text-olive-300">Lvl ${done}/${MAX_LEVEL}</span>
+              <div class="flex items-center justify-between gap-2 w-full">
+                <span>${gm.icon}</span>
+                <span class="text-slate-400 text-sm font-bold">&rsaquo;</span>
               </div>
-              <p class="text-xs text-slate-400">${gm.desc}</p>
-              <div class="flex items-center justify-between gap-2 pt-1">
-                <span class="text-xs font-semibold text-amber-300">${star.label}</span>
-                <button type="button" class="pl-pill px-3 py-1.5 rounded-lg bg-olive-600 text-white text-xs font-bold">Play Lvl ${nextLvl}</button>
+              <div>
+                <div class="font-bold text-white text-sm leading-tight">${gm.name}</div>
+                <div class="text-xs text-slate-400 mt-0.5">${gm.desc}</div>
+              </div>
+              ${idx === 0 ? `<span class="pl-pill inline-flex items-center px-3 py-1 rounded-full bg-olive-600 text-white text-xs font-bold">Play &rarr;</span>` : ''}
+              <div class="flex items-center gap-2 w-full pt-1">
+                <div class="arc-prog-track"><div class="arc-prog-fill" style="width:${pct}%"></div></div>
+                <span class="text-xs font-bold text-slate-400 tabular-nums">${done}/${MAX_LEVEL}</span>
               </div>
             `;
-            card.querySelector('button').addEventListener('click', () => launchArcadeLevel(gm.id, nextLvl));
+            card.addEventListener('click', () => launchArcadeLevel(gm.id, nextLvl));
             grid.appendChild(card);
           });
 
@@ -3419,6 +3487,24 @@
           }
         }
 
+                $('btn-arc-rules').addEventListener('click', () => {
+          $('arc-rules-tip').classList.toggle('hidden');
+          playTone('tap');
+        });
+        $('tab-arc-games').addEventListener('click', () => {
+          $('tab-arc-games').classList.add('active');
+          $('tab-arc-board').classList.remove('active');
+          $('arcade-games-grid').classList.remove('hidden');
+          $('arcade-board-card').classList.remove('hidden');
+          playTone('tap');
+        });
+        $('tab-arc-board').addEventListener('click', () => {
+          $('tab-arc-board').classList.add('active');
+          $('tab-arc-games').classList.remove('active');
+          $('arcade-games-grid').classList.add('hidden');
+          $('arcade-board-card').classList.remove('hidden');
+          playTone('tap');
+        });
         $('btn-open-arcade').addEventListener('click', () => {
           $('arcade-hub').classList.remove('hidden');
           $('arcade-stage').classList.add('hidden');
