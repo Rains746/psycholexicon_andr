@@ -868,6 +868,61 @@
     .wd-key.present { background: #D9A86C; border-color: #D9A86C; color: #FFFFFF; }
     .wd-key.absent  { background: #4A5952; border-color: #4A5952; color: #FFFFFF; }
 
+
+    @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@500;700&family=Poppins:wght@500;700&display=swap');
+
+    body.font-poppins, body.font-poppins * { font-family: 'Poppins', sans-serif !important; }
+    body.font-dmsans, body.font-dmsans * { font-family: 'DM Sans', sans-serif !important; }
+
+    /* Optional Dark Theme toggle in Settings */
+    html.dark-theme, html.dark-theme body {
+      background-color: #121614 !important;
+      color: #EDF2EE !important;
+    }
+    html.dark-theme .glass-card, html.dark-theme #pl-m-card {
+      background: #191F1C !important;
+      border-color: rgba(148, 168, 152, 0.25) !important;
+    }
+    html.dark-theme .bg-slate-950, html.dark-theme .bg-slate-950\/60, html.dark-theme .bg-slate-950\/70 {
+      background-color: #141916 !important;
+    }
+    html.dark-theme .bg-slate-900, html.dark-theme .bg-slate-900\/90, html.dark-theme .bg-slate-800 {
+      background-color: #202723 !important;
+    }
+    html.dark-theme .text-white, html.dark-theme .text-slate-100, html.dark-theme .text-slate-200,
+    html.dark-theme h1, html.dark-theme h2, html.dark-theme h3 {
+      color: #EDF2EE !important;
+    }
+    html.dark-theme .text-slate-300, html.dark-theme .text-slate-400, html.dark-theme .text-olive-300 {
+      color: #9EE696 !important;
+    }
+    html.dark-theme select, html.dark-theme input {
+      background-color: #141916 !important;
+      color: #EDF2EE !important;
+      border-color: rgba(148, 168, 152, 0.35) !important;
+    }
+    html.dark-theme #pl-output-box, html.dark-theme #pl-psych-answer {
+      background: #141916 !important;
+      color: #EDF2EE !important;
+    }
+
+    /* Celebratory Well Done Card */
+    .arc-celebrate-card {
+      background: linear-gradient(160deg, #293D35 0%, #1B2923 100%) !important;
+      border: 1.5px solid #D9A86C !important;
+      border-radius: 1rem;
+      padding: 1.25rem;
+      color: #FFFFFF !important;
+      text-align: center;
+    }
+    .arc-celebrate-card .arc-term-box {
+      background: #FFFFFF;
+      color: #293D35;
+      border-radius: 0.75rem;
+      padding: 0.85rem;
+      margin: 0.75rem 0;
+    }
+
   </style>
 </head>
 <body>
@@ -944,9 +999,15 @@
     <!-- VIEW 1A: CLEAN LANDING (Vertical Choices Only) -->
     <section id="view-landing" class="flex-1 flex flex-col justify-center space-y-4">
       <div class="glass-card rounded-2xl p-5 sm:p-6 space-y-4">
-        <div class="text-center space-y-1 mb-2">
-          <h2 class="text-xl sm:text-2xl font-bold text-white">Psycholexicon</h2>
-          <p class="text-sm text-slate-400">Choose how you want to play</p>
+        <div class="text-center space-y-1.5 mb-2">
+          <div class="mx-auto w-14 h-14 rounded-2xl bg-slate-900 border border-olive-500/30 flex items-center justify-center shadow-md">
+            <svg viewBox="0 0 64 64" width="38" height="38" fill="none" xmlns="http://www.w3.org/2000/svg" shape-rendering="geometricPrecision">
+              <circle cx="32" cy="32" r="28" fill="#DCE8DF" stroke="#54796A" stroke-width="2.5"/>
+              <path d="M32 16V48M21 24C21 31 26 35 32 35C38 35 43 31 43 24" stroke="#293D35" stroke-width="4" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h2 class="text-2xl font-bold text-white">Psycholexicon</h2>
+          <p class="text-xs sm:text-sm text-slate-400">Think. Decode. Understand.</p>
         </div>
         <div class="grid grid-cols-2 gap-3">
           <button id="tab-free-tier" type="button" class="w-full py-4 px-5 rounded-xl neon-rgb-trim text-white font-bold text-lg shadow-lg text-center flex items-center justify-center">
@@ -1474,6 +1535,21 @@
         <button id="btn-close-settings" type="button" class="pl-pill px-3 py-1.5 rounded-lg bg-slate-800 border border-slate-700 text-slate-200 text-xs font-semibold">Close</button>
       </div>
       <div class="space-y-3 text-sm">
+        <div class="p-3 rounded-xl bg-slate-900/90 border border-slate-800 space-y-2">
+          <span class="block text-xs font-semibold uppercase tracking-wider text-slate-400">Appearance</span>
+          <div class="grid grid-cols-2 gap-2">
+            <button id="btn-theme-light" type="button" class="pl-pill py-2 px-3 rounded-xl bg-olive-600 text-white text-xs font-bold">☀️ Light Theme</button>
+            <button id="btn-theme-dark" type="button" class="pl-pill py-2 px-3 rounded-xl bg-slate-950 border border-slate-700 text-xs font-bold">🌙 Dark Theme</button>
+          </div>
+        </div>
+        <div class="p-3 rounded-xl bg-slate-900/90 border border-slate-800 space-y-2">
+          <span class="block text-xs font-semibold uppercase tracking-wider text-slate-400">Font Style</span>
+          <div class="grid grid-cols-3 gap-1.5">
+            <button type="button" data-font="vwm" class="font-opt-btn pl-pill py-1.5 px-2 rounded-lg bg-olive-600 text-white text-xs font-bold">Editorial</button>
+            <button type="button" data-font="poppins" class="font-opt-btn pl-pill py-1.5 px-2 rounded-lg bg-slate-950 border border-slate-700 text-xs font-bold">Poppins</button>
+            <button type="button" data-font="dmsans" class="font-opt-btn pl-pill py-1.5 px-2 rounded-lg bg-slate-950 border border-slate-700 text-xs font-bold">DM Sans</button>
+          </div>
+        </div>
         <div class="flex items-center justify-between gap-2 p-3 rounded-xl bg-slate-900/90 border border-slate-800">
           <span class="text-slate-200 font-medium">Background Music</span>
           <button id="btn-set-music" type="button" class="pl-pill px-3 py-1.5 rounded-lg bg-olive-600 text-white text-xs font-bold">On</button>
@@ -3083,8 +3159,17 @@
             if (curLevel > (arc.levels[curGame] || 0)) arc.levels[curGame] = curLevel;
             arc.score += 25 + curLevel * 2;
             saveArcade(arc);
-            fb.classList.add('bg-emerald-500/15', 'border-emerald-500/40');
-            fb.innerHTML = `<strong>Level ${curLevel} Cleared!</strong> ${escapeHtml(msg)}`;
+            fb.className = 'arc-celebrate-card';
+            fb.innerHTML = `
+              <div style="font-size:1.35rem;font-weight:800;color:#D9A86C;font-family:'Merriweather',serif;">Well Done!</div>
+              <div style="font-size:0.78rem;color:#DCE8DF;margin-top:0.15rem;">Level ${curLevel} Cleared • ${getStarInfo(arc.levels[curGame]).label}</div>
+              <div class="arc-term-box">
+                <div style="font-weight:800;font-size:0.92rem;">${escapeHtml(msg)}</div>
+              </div>
+              <div style="display:flex;justify-content:center;gap:0.75rem;font-size:0.78rem;color:#DCE8DF;">
+                <span>★ Total Score: <strong>${arc.score}</strong></span>
+              </div>
+            `;
             $('arc-star-badge').textContent = getStarInfo(arc.levels[curGame]).label;
             $('btn-arc-next').classList.toggle('hidden', curLevel >= MAX_LEVEL);
             $('btn-arc-retry').classList.add('hidden');
@@ -3103,7 +3188,7 @@
           curLevel = Math.min(MAX_LEVEL, Math.max(1, lvl));
           $('arcade-hub').classList.add('hidden');
           $('arcade-stage').classList.remove('hidden');
-          $('arc-feedback').classList.add('hidden');
+          $('arc-feedback').className = 'hidden rounded-xl p-3 border text-xs sm:text-sm';
           $('btn-arc-next').classList.add('hidden');
           $('btn-arc-retry').classList.add('hidden');
 
@@ -3533,6 +3618,30 @@
       $('btn-continue-game').addEventListener('click', () => {
         ensureAudioReady();
         if (store.savedGame) startSprint(false, store.savedGame);
+      });
+
+
+      function applyThemeAndFont() {
+        const th = localStorage.getItem('pl_theme_v1') || 'light';
+        const fn = localStorage.getItem('pl_font_v1') || 'vwm';
+        document.documentElement.classList.toggle('dark-theme', th === 'dark');
+        document.body.classList.remove('font-poppins', 'font-dmsans');
+        if (fn === 'poppins') document.body.classList.add('font-poppins');
+        if (fn === 'dmsans') document.body.classList.add('font-dmsans');
+        if ($('btn-theme-light')) {
+          $('btn-theme-light').className = `pl-pill py-2 px-3 rounded-xl text-xs font-bold ${th === 'light' ? 'bg-olive-600 text-white' : 'bg-slate-950 border border-slate-700'}`;
+          $('btn-theme-dark').className = `pl-pill py-2 px-3 rounded-xl text-xs font-bold ${th === 'dark' ? 'bg-olive-600 text-white' : 'bg-slate-950 border border-slate-700'}`;
+          document.querySelectorAll('.font-opt-btn').forEach(b => {
+            const act = b.dataset.font === fn;
+            b.className = `font-opt-btn pl-pill py-1.5 px-2 rounded-lg text-xs font-bold ${act ? 'bg-olive-600 text-white' : 'bg-slate-950 border border-slate-700'}`;
+          });
+        }
+      }
+      applyThemeAndFont();
+      $('btn-theme-light').addEventListener('click', () => { localStorage.setItem('pl_theme_v1', 'light'); applyThemeAndFont(); playTone('tap'); });
+      $('btn-theme-dark').addEventListener('click', () => { localStorage.setItem('pl_theme_v1', 'dark'); applyThemeAndFont(); playTone('tap'); });
+      document.querySelectorAll('.font-opt-btn').forEach(b => {
+        b.addEventListener('click', () => { localStorage.setItem('pl_font_v1', b.dataset.font); applyThemeAndFont(); playTone('tap'); });
       });
 
       function syncSettingsUI() {
