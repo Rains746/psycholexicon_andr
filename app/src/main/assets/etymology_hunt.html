@@ -208,6 +208,23 @@
       background: var(--sage-accent);
       border-radius: 999px;
     }
+
+    html, body { width: 100%; height: 100%; overflow: hidden; }
+    .app-shell {
+      width: 100% !important;
+      max-width: 100% !important;
+      height: 100dvh !important;
+      max-height: 100dvh !important;
+      border-radius: 0 !important;
+      border: none !important;
+    }
+    #arenaMain {
+      overflow-y: auto !important;
+    }
+    #breakdownModal, #codexModal, #gameOverModal {
+      overflow-y: auto !important;
+    }
+
   </style>
 </head>
 <body>
@@ -326,7 +343,7 @@
           </button>
         </div>
 
-        <div id="morphemeGrid" class="grid grid-cols-2 gap-2.5 my-auto">
+        <div id="morphemeGrid" class="grid grid-cols-2 gap-2 my-auto">
           <!-- Evenly spaced, non-overlapping Greek/Latin morpheme tiles -->
         </div>
 
