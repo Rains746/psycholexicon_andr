@@ -538,16 +538,9 @@
   <!-- SPLASH SCREEN (#pl-s) -->
   <div id="pl-s" role="dialog" aria-label="PL Studio Splash">
     <div id="pl-head-lock">
-      <svg viewBox="0 0 100 100" width="76" height="76" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-        <line x1="50" y1="8" x2="50" y2="18" stroke="#a3e635" stroke-width="4" stroke-linecap="round"/>
-        <circle cx="50" cy="7" r="4" fill="#d9f99d"/>
-        <rect x="20" y="20" width="60" height="56" rx="18" fill="#11190c" stroke="#a3e635" stroke-width="4"/>
-        <rect x="12" y="38" width="8" height="20" rx="4" fill="#84cc16"/>
-        <rect x="80" y="38" width="8" height="20" rx="4" fill="#84cc16"/>
-        <circle cx="38" cy="44" r="6" fill="#d9f99d"/>
-        <circle cx="62" cy="44" r="6" fill="#d9f99d"/>
-        <path d="M36 61 H50 C57 61 62 56 62 49" stroke="#a3e635" stroke-width="4" stroke-linecap="round"/>
-        <path d="M36 61 V40" stroke="#a3e635" stroke-width="4" stroke-linecap="round"/>
+      <svg viewBox="0 0 100 100" width="76" height="76" fill="none" xmlns="http://www.w3.org/2000/svg" shape-rendering="geometricPrecision" aria-hidden="true">
+        <path d="M34 74V26H54C64.5 26 71 32 71 41.5C71 51 64.5 57 54 57H34" stroke="#a3e635" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="54" cy="41.5" r="5" fill="#d9f99d"/>
       </svg>
     </div>
     <div id="pl-stage-title">PL STUDIO</div>
@@ -1111,7 +1104,13 @@
 
         <div class="flex flex-wrap items-center gap-2">
           <button id="pl-gen-btn" type="button" class="flex-1 px-4 py-2.5 rounded-xl bg-olive-600 text-white text-sm font-bold">
-            Generate Unit Module
+            Load / Generate Unit
+          </button>
+          <button id="pl-refresh-btn" type="button" class="hidden px-3 py-2.5 rounded-xl bg-slate-800 border border-slate-700 text-slate-200 text-xs font-semibold">
+            Refresh
+          </button>
+          <button id="pl-export-vault-btn" type="button" class="pl-pill px-3 py-2.5 rounded-xl bg-slate-800 border border-slate-700 text-olive-300 text-xs font-semibold">
+            Export Vault (<span id="pl-vault-count">0</span>)
           </button>
           <button id="pl-resume-study-btn" type="button" class="hidden px-3.5 py-2.5 rounded-xl bg-amber-500/15 border border-amber-500/30 text-amber-300 text-xs font-bold">
             Resume Saved Study
@@ -1503,31 +1502,58 @@
         return picked;
       })();
 
-      function computeKeySig(code4) {
-        const s = `${code4}:PSYCH_MOD_2026_KEY`;
-        let h = 2166136261;
-        for (let i = 0; i < s.length; i++) {
-          h ^= s.charCodeAt(i);
-          h = Math.imul(h, 16777619) >>> 0;
+      function sha256Hex(ascii) {
+        function rr(v, a) { return (v >>> a) | (v << (32 - a)); }
+        const mathPow = Math.pow, maxWord = mathPow(2, 32);
+        let result = '', words = [], asciiBitLength = ascii.length * 8;
+        const hash = [], k = [];
+        let primeCounter = 0;
+        const isComposite = {};
+        for (let candidate = 2; primeCounter < 64; candidate++) {
+          if (!isComposite[candidate]) {
+            for (let i = 0; i < 313; i += candidate) isComposite[i] = candidate;
+            hash[primeCounter] = (mathPow(candidate, 0.5) * maxWord) | 0;
+            k[primeCounter++] = (mathPow(candidate, 1 / 3) * maxWord) | 0;
+          }
         }
-        const alpha = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
-        let out = '';
-        for (let i = 0; i < 4; i++) {
-          out += alpha[(h >>> (i * 5)) & 31];
+        ascii += '\x80';
+        while (ascii.length % 64 - 56) ascii += '\x00';
+        for (let i = 0; i < ascii.length; i++) {
+          const j = ascii.charCodeAt(i);
+          words[i >> 2] |= j << ((3 - i) % 4) * 8;
         }
-        return out;
+        words[words.length] = (asciiBitLength / maxWord) | 0;
+        words[words.length] = asciiBitLength;
+        for (let j = 0; j < words.length;) {
+          const w = words.slice(j, j += 16), oldHash = hash.slice(0);
+          for (let i = 0; i < 64; i++) {
+            const w15 = w[i - 15], w2 = w[i - 2];
+            const a = hash[0], e = hash[4];
+            const t1 = hash[7] + (rr(e, 6) ^ rr(e, 11) ^ rr(e, 25)) + ((e & hash[5]) ^ ((~e) & hash[6])) + k[i] + (w[i] = (i < 16) ? w[i] : (w[i - 16] + (rr(w15, 7) ^ rr(w15, 18) ^ (w15 >>> 3)) + w[i - 7] + (rr(w2, 17) ^ rr(w2, 19) ^ (w2 >>> 10))) | 0);
+            const t2 = (rr(a, 2) ^ rr(a, 13) ^ rr(a, 22)) + ((a & hash[1]) ^ (a & hash[2]) ^ (hash[1] & hash[2]));
+            hash.unshift((t1 + t2) | 0);
+            hash[4] = (hash[4] + t1) | 0;
+            hash.pop();
+          }
+          for (let i = 0; i < 8; i++) hash[i] = (hash[i] + oldHash[i]) | 0;
+        }
+        for (let i = 0; i < 8; i++) {
+          for (let j = 3; j + 1; j--) {
+            const b = (hash[i] >> (j * 8)) & 255;
+            result += ((b < 16) ? '0' : '') + b.toString(16);
+          }
+        }
+        return result;
       }
+
+      const VALID_KEY_HASHES = {"7560a80d5adb31f8cae35f0c196aadc18eb0585ca964ad162848f3020812a3b6":"1m","bb66fd8b430f77de95a64a4ecaa53633f9bd165cee8f277a4844adf1969f2f3c":"1m","716f6268189b671a6003ef3de72def9490117fa105633f1d1b79ebd14a276843":"1m","5162d218ef0e43b80586a68b3236334b3d29a7914bb19cac5e68090426c5c027":"1m","7520eca9a28de77870b363af1843d8f87c4bdc799215f6ce57228828c90a1ffe":"1m","6375f25230933428c0f933582c4e64a7f6aaa71e3cb52d081f8bddfa3f2963c5":"1m","55fd3e65f095838e60c72085c73eb45de3a66b127725a2eac0589900529785d8":"1m","d8894df2fdf623cb4bcbbdd78d58e2b0a2d888bd4ba9cdf3dabead879e3d9d41":"1m","0f2f7b3e46b48fde0657772ecef8bbc2d5ac1e23eeb134e6d347b90023532bf6":"1m","eb770598be86732d918361d8f02b3b4c82ddb32d00f5765561509431f71c7f9e":"1m","d34f4dd7553a6835132251d66c3e4930326bcd51bee0d1488c6b7bb997cfeb05":"1m","de41998aa1820535731c6caaa8c781cbf8a382c297e6cc7a387ca4d5fcf9e1e1":"1m","699d3f63fabf63aab29fef546816f15ce1062b470cb46dcd12b4f2fc6aab88cf":"1m","57735f9584724eb141d33fdef1539be5680a9a69a4621e2856b8713f003e154f":"1m","ecb026980cadc1aacda64feb9ef827cfee8413fd02725364f52dd276f6c99a9b":"1m","e9d564302f97c4c95ca46a26fd1be64ca1ccfbe1c74c08bbcf06c64d6f45026a":"1m","3f1de3db7ade3ed98295495019781538bf88f59ded799bc6c975a107336e8163":"1m","7388f2078aeeb9209355fef821e162b8c8733644edb8ddae54fb2581980c4d1c":"1m","e9009b36829cb215249705f7ff69cfcfc959b04fba4cc5029cdd977a4978d009":"1m","718406a4f19ec8fb1f633d5c5d5d2658144cff3869d54c4cf4bd618340304725":"1m","a74e9061bd49e38c278700709a1fe0031e34748f0918a8f3dd762dbdec0833e7":"1m","2ed404c06e2cd77207c5c8c9c81035e8c8f5e6b54fb4d07bca28e1c36f649ff9":"1m","cd37d6a7356c8f015ace5f4024c14b260aea1acfaa326cc41caf7c1f76623a2b":"1m","e8741e88238f9f608f225ae9b838d0c3a06d8724f770c2f3b248916ec660a49a":"1m","2eef23198fc2d058d06281feddd6b93d3e039319f0cbed28ee36a977f34df385":"1m","db565bab0ef2799b9a6be5c737db6048344c62fdb995094304bc1409a2ede6ba":"1m","40c17fc3167a449f390a6562cb50897d840cebbe62d7e0b891da1ca2732da042":"1m","251bf416d1727fc6fba260de998fb128c2d6f0de0aa80ccb5f6993b7821d9378":"1m","00c1693634f169d03cacb8819bfb085c9b134b5874c07fa0c968f8702e4cfeeb":"1m","3872eee5f0363d1ebb8dc765e22aeb5e433d4731908568b67be4f4ffd499511a":"1m","fa5f5c40084b90c8106ffe0fd630969701f23ebac0a8d4e2a88dc5aae301a1a4":"1m","eb0e9ccf3b0cd560497c260ebacb3f661d681d31550d28da92f828b6deb5b337":"1m","d552fd74b1b26990c166e192d7789d6979e4dac73c05fd6891a24c055944b201":"1m","637c98c39a2e6be85658306c091bbce139212a17dca428175fdd9591d994122b":"1m","f5f95bed4933ec70f28cae7e4e02e9263d06a6ecf3bd5c059bd0afb444510fa2":"1m","1e38a81cbc2f881635442a66eacbb7821e98fa020ba196b27123443a89fed4df":"1m","2ff987e59ae9551c7fa26d360048e6a5f8d5a4c4eb6eb7e522a06197745606d7":"1m","cc1353c29324add42bb2b48d248d636d6c94f8e7ca75a27ac20d232f0420f6cb":"1m","8f5cf4ce96d7daf09475e64b3aa0edd6900494fb3f179a0392cacd40d8d84262":"1m","93649a41132e0c5160830e066d5d51ac2777b837bc069847713b5fa876d7c9f7":"1m","d49310dfd4e0ec460bd679cde43190fe22e569e5241097f90d6af32eab79cf6d":"1m","82083a64df4281ee726de671f706dd8398f817da0e20e2493f5d9618423267bb":"1m","c83536d539e9f557ab2413d6e97e5bdc96d437e6deae75b5a44cbcde82c385bc":"1m","d1f80b12f3267880c1dec3bfd0a8d203bb50e985b90dcfd6e08068d2850525ca":"1m","26d5d495451814438918b6e2581a3372b2e4253b50989f4190b8ee2e0f69b0b6":"1m","50cf67e56326b4b7bd1d49e689d642115494ffe0b40d106fd483258bb62d69e2":"1m","1cc65b4b04931cdf0d055e4bf3c3978a7fc64fecdf6f6ff99d8899cb6c19644b":"1m","f63f96c85fc9c63bdd8ba968128d08effa8ea5ef7d54760c831cc7fb0d7dfc21":"1m","2a711f82dba3885ab69090811bbc64737abce7129494c7c9006a1d9ca436f819":"1m","6214c3de6ae316206ace1d960d4660d01a79308072edea48889c4b78740e8013":"1m","d17dd8131cc9b0354821845ed96895eef71c8fda76150336645a77a297ac989d":"3m","1132bb1b892232f6a373aeddc29e20a97b43d32493f380d3b42256827ce79a7d":"3m","b9725c860418c75841a5496f3d73a7d17ad299da9bb2840f01a09fd2497ad40a":"3m","dc113910448aa1cd935bc2e365f08b38a1fdf7906f5413485f52c3343bfb12c1":"3m","a6270706944cd9f011e3685a5e682344b42f75ff1877d1200ce178b7f312ff5c":"3m","d88cc71b70ac08e696460f247c4db6a6a1400aa593629673795bddd59e9dd1bf":"3m","82ba361c24a39cb29fac5744e3649755c1a77907b186404833078efaaa57122a":"3m","ba81ba65e839e36cbf061e971fef2bc5af042e1be753e7c8104736f0e3ca2f1c":"3m","4dc7adf60cef6350cd8ac92e011b03fd8d0ef1d7970d1cfdb5ab1920a49bc6f8":"3m","fc50060032b7ea79e1048ff8d34f820bb6190d85ea4bca964ef0b2da17466123":"3m","c6271bbc7a613b53aba680a5547d30ce301f3ca73dc95990413ff0eb6a0198a3":"3m","ea3d36050f9472fa6c3f87f842afcf1e6e50f642dd8250fa36f0be9a2f7d347a":"3m","644b2cc92789a77e0169f5e682dd31eab02da1cb5c2019c4f6a1f227f41cafe2":"3m","6819ba769f1fc5a94c9c2b8a1a57010031fb2f6998ce18815c44ea1a2780b856":"3m","9ce1cebeb52c58d7a0d75d8ebd01f629a87dec8fb25585f1f71b6ea379563a11":"3m","1343a4c53c8cb5f619487eae8c6f7302b2da9ef210093542b7d8d6c7691a31e0":"3m","a217bcc3955203db2860cca2a5c1fd75993174f765107c76f49347233bcd3386":"3m","b0e9cb68fa33f78d7853c11a571d596873a89f1ee50cc050f83d70324d36dcdd":"3m","c34929cd063a3fec3c09384f0246c6a60915096a8197d982ac8b28218dc316e9":"3m","7cb8aeb5e77a282b87228255412627544da74a11c80731fdc5500596dacee746":"3m","d69cf070e07036abcada02aa54799f43d844ae4c7e8306af51e8ee57d4104493":"3m","9a4a9add4cff4ef24764d3f87089c255351785adcff6fde0b56bf502005f2f0a":"3m","324a9a606f5337ab6740da8ff722249d4c2ef7ebda1d24461a31ec6fe4137f48":"3m","6d3be4f1c684e556a2d97116948dcfa5fb937ed69817e67dbbb08d01cd6480b2":"3m","66d26adb9597876e4971d7970fadc81d56d6d4317e191fffeb24ce2ad0fbf5a6":"3m","cdb95786520eec8f0f8657f138a24e5ce3f65764db59192e2bf26966fed7beae":"3m","28bcf9b2736c5af1e9b2ca52d68def84bde9625b8a3820b973c5ae2610db2949":"3m","fd97df3aa7f2f52f20d068ae050f6aea48aa8848d884e627952344d7d9197548":"3m","fc89ac7f8182e88cfdbed2cbbdd989561262a2bcf4c41034ec4787705131d673":"3m","1b10500d88005109639ff199aa6d7a801d9c1bb686c4e9dab6d05e0eed51881d":"3m","f89fd6647e971bca9ebabf99d3413b4b19f6e5a85375feecdbc8570c36557a47":"3m","6fbde611f63117906eb27434c8f5dc89a9716da0ca7f802c2a366eee8e843b0f":"3m","71740d4cb29f121dcd336343d58f1c4337400225616cf596f738d8d6008990fc":"3m","d62a0e9140edf9c1537ce88cc77e153e6973cdee1500bf4dc0f03732bd10de6e":"3m","69b7480076c65f79b67f7cbb3c3844f4477dd01ebc6386f2b2a72defbaf22a7a":"3m","1bc564033361bb3beac406fdf7f60cb6d5d2873ca050e25ab5e2399a2ff5fd3e":"3m","5ce475708b84c8b4b5c2e01e8b748f92a05dd6dff419314642d2683095affcb9":"3m","ea8169f99a012e8873678eac04b410ca20adf86ef4fbe031d8427520e312d3b9":"3m","bebdab13ae55e458201caf46ecb6c840dd8570254f844ba2663c70e88d32e67f":"3m","c9ac81de283849d27206d3ce7cef50ec2d22ffeea4b8c1b5f05a9e3092376056":"3m","437d244cdb170b2cabb478f873582d4a9b79d866f54d1524451a25ae7c1f15a9":"3m","b29fb52cd9446961b5b56961d1790bb61483608269f053a44de6f6168c17659b":"3m","af92d5e1d5a7139021506626cf9a0185d7bb3622dd30178578220b69961439e2":"3m","10865aeb857aa43f70f273800e6a31c9f59eaa7e098ccddd05d643eb80b5b93b":"3m","d5b37312cfdd472dd172f4cf5a09dcf5c3e19c869d68d28b570cd5a69adce217":"3m","657478e61c94008cdc8232ac1c0938f7578552a2c02e5bf4a1bf3f814a5fcaed":"3m","a6da20f25a6ca9a16c9bdcb9d0db85f0271e171362912da17d8468aa8e35207e":"3m","81ce7130150d705422e02a009caf23ca0c3f77844237f2cd85e4172d27803911":"3m","f178f06e0728f5e3c793017e2d85e892011abd2b69b87cee81cba92d25d8f0cd":"3m","2f24b9a9c821d430a0d954dfcad11dc130f2d9f969e3fdad85a738ca92773e55":"3m","ab3e8cccd6e23316271cb88a547860fb8d267615395aa233305776c072a887e7":"1y","8733826fcc719583f6e175f69b9c688dfa2e45d996e67e25f201d59bb5bb543d":"1y","5b88496831771e1ad689b6d3e56c85625bd8e569db2a837d118b39d0d712bfe1":"1y","ca9ae346915d4acad6786c0340efe975b612c02b7f8921c90d609f91fce461b8":"1y","a892899a0bb10bb3d33f0acc48b68dc9cb5e74e3b6d699c66b652b0f0573d04a":"1y","9207665ee6eda088656712aee07d69989588ac70ad89fdc403ec4caea97826bb":"1y","877bdec6457258317c7ebb751bcae3b0e219e7408f5928a01dce4de9755e2f4a":"1y","f2991912a2ce22736a3a92f0e8f8583289b398792b3c2186db276d371a936404":"1y","12e41f6ae7a491be5dbb76918ed4c2f7cc5c992931cfca72d7e06270d9a4b363":"1y","04139b7cf4ddbc56ac3c6d128c171acddbe5779fe441c5325a10dd232caad779":"1y","9922ddf1fdbcf7fa74794b86f36bba4d09f4cfe64ab6aeeb64e2db838e0af47d":"1y","065ac3b75a3b302dd323641f7f42e6586b7991d395f6a89fd139d068a57aedc0":"1y","555722b1ff32e08f73b970a7892f17c444a18114ddcc936b95747473cc224ecb":"1y","df321fb6c823f3579c4b462fd47825ef09eb13aa785592eb7e1b69a90ff59953":"1y","2721a1a14795bd81e453184081701ffc75d2e33f789b405eb49ec95c0279551d":"1y","6397b36d7320afce4a61f80dcc8e096cec80b8baf0c6a455ef2ebfbc66a0f93a":"1y","57c2b37d6ab960ce3a739034235f97b728a49db429ed4ada5f8d196a43f86303":"1y","5d5f91aef412092666c0508019719b5442a7956b9fd35424d3acabeca737ca3f":"1y","a10fbd89cd0dd548627fac95dbfb06988dedf1aed32c3c6ed657ee382a62a5a9":"1y","262a644c1604561a0208ff78f8b527d55f2c734471549aa5aae16e0ab33b202a":"1y","2ca82cee2c88a0d4698064ed8233db9e4f7daad0856665ccb2c43b83058e1d5f":"1y","761c61b09e4f5c4b01fdd485c081492a59cf6bffa909ac9d78d10580afc62bd3":"1y","7341147a9e840102b42322263b9d06e0941ee7ae24e35e1c06a94bb1f374b050":"1y","4f60b10fbe2ddc3833347e9d3342366a4f27c5a043f8672d0b922a7e13b560c1":"1y","360d34526e185212a5b7b35ccbad9f0e6f64548491bc92d604ab2586edfab709":"1y","f17dda882dd2e0d64b6cd2d93d784474c1c48047a4393112b61e3a1f1e0e4aca":"1y","dc41c844a4ff9398b917ddfae66481d11c0fa93c27186bcd0e628a024d1035f5":"1y","085f26cb0e3558a9ded0be09d1cf456a6d44c48cf271ac130d4f7f8a489cc7c3":"1y","6d430bd4706852a3b6b3a7ca37a4e7c43fde61277859a5c4955e0427243dccb3":"1y","12450b963764d89c184bcbba67aa92c8c51d9e7108d6ae99c75ff2dfcf24956e":"1y","ec67c4846bb9b168c0ef1b89a7f458f8e86b781a68618328d418d4ff2472fb4d":"1y","cca6404a266576290726c2c020f2c620e0e5c7d0725fc1ef4789b6116b93f87b":"1y","066fa8372ed2d0f9adf3e06403851e70e7139cd4e78f4beb9e61fa31a9ca66b1":"1y","b49104cf0b4637ef0cb75e97fe92e60636063ddf9f9356f65f39ad3181c7d1e9":"1y","5b33b3c9f9e209a8b7b45bffe74e3d14f0713e533fe2fe39f614e0c026243964":"1y","33321ddcb28f5da357a7ca58bcf7ff97d0831668aa0bef260d8f9c359825fee9":"1y","28cbc1c95e6f6d253e123a8d9fcf17872ccf4d80ad567d4859456cfeba28780c":"1y","bc2df8c040e1a9eaae1ad3e44f15e4f81ec0b394e843e9aa5d2c9be31bf11069":"1y","3080de22344e24c544101c4ca1a0483408c2f2096e3e20e7f5ea6111523f35b6":"1y","811a2e50051f5b331c353071edd3e3456b100937f55541b26154139881598b7c":"1y","30dd80905ffa1ed320f32dbf84ea8f35dfb502fbf2532d19aea74023dfd6a126":"1y","c9ad04b9ed2dac4756f34615722ec13282c1e75699a53a07d0d009f126496b57":"1y","6db908300e3855466d13494ee227a1bb6c289327e987445530b8e278576bc21e":"1y","2031bd1776f68f9c6606e36f69e0db3f3668562212624d560a64cc155002d0fd":"1y","8b7c61b739e21329cfa2c217e87651ea93efff7b4b67ae3540f64e0a0e631abf":"1y","f5dbe0c4ea7320f693fc80d8b913387907193fe5110ac64cb7b7b7df7c607aa9":"1y","f2d6daef443320efa26022bdd379450b92fcb63a82638f991c0da5cca3b043cd":"1y","c53938570938b5730546cd3109fde0544ae23a8714dddc48629fecb576536323":"1y","e03bcb8bdbe8a606be97898eabd9bc6f314810b0e4fc3643d313364343450ad3":"1y","a34b5a2c0845411bd802a40d3be66a7d8959d16f380b9e94ec67510090aed56f":"1y"};
 
       function isValidProKey(key, selectedPlan) {
         const cleaned = key.trim().toUpperCase();
-        const m = /^(PRO|IDP|SQI)-([A-Z0-9]{4})-([A-Z0-9]{4})$/.exec(cleaned);
-        if (!m) return false;
-        if (m[3] !== computeKeySig(m[2])) return false;
-        const planByPrefix = { PRO: '1m', IDP: '3m', SQI: '1y' };
-        if (selectedPlan) {
-          return planByPrefix[m[1]] === selectedPlan;
-        }
-        return true;
+        if (!/^(PRO|IDP|SQI)-[A-Z0-9]{4}-[A-Z0-9]{4}$/.test(cleaned)) return false;
+        const plan = VALID_KEY_HASHES[sha256Hex('PL_KEY_V3:' + cleaned)];
+        if (!plan) return false;
+        return selectedPlan ? plan === selectedPlan : true;
       }
       if (store.isPro && store.proExpiresTs && Date.now() > store.proExpiresTs) {
         store.isPro = false;
@@ -2742,22 +2768,95 @@
           return out.join('');
         }
 
-        $('pl-gen-btn').addEventListener('click', async () => {
+        const VAULT_KEY = 'pl_learned_vault_v1';
+        function loadVault() {
+          try { return JSON.parse(localStorage.getItem(VAULT_KEY) || '{}') || {}; } catch (e) { return {}; }
+        }
+        function saveVault(v) {
+          try { localStorage.setItem(VAULT_KEY, JSON.stringify(v)); } catch (e) {}
+          updateVaultCount();
+        }
+        function updateVaultCount() {
+          const v = loadVault();
+          $('pl-vault-count').textContent = Object.keys(v).length;
+        }
+        updateVaultCount();
+
+        function getVaultKey() {
+          return `${plTrack}|${unitSel.value}|${plMode}`;
+        }
+
+        function synthesizeOfflineUnit(trackName, unit, mode) {
+          const keywords = unit.toLowerCase().replace(/unit\s*\d+:/i, '').split(/[^a-z]+/).filter(w => w.length >= 4);
+          let matched = ITEMS.filter(q => {
+            const hay = (q.category + ' ' + q.definition + ' ' + q.answer).toLowerCase();
+            return keywords.some(k => hay.includes(k));
+          });
+          if (matched.length < 8) matched = ITEMS.slice(0, 12);
+          const sample = matched.slice(0, 8);
+          if (mode === 'schedule') {
+            return `## ${trackName} — ${unit} (Offline Study Schedule)\n\n| Block | Duration | Focus Activity |\n| :--- | :--- | :--- |\n| Block 1 | ${plReadMins} Min | Core Concepts & Definitions Review |\n| Block 2 | 5 Min | Timed MCQ Sprint (${sample[0].category}) |\n| Block 3 | 5 Min | Mistake Bank & Active Recall |`;
+          }
+          let md = `## ${trackName} — ${unit} (Offline Q-Bank Synthesis)\n\n> Generated locally from Psycholexicon's 10,500-item knowledge base (zero API needed).\n\n| Term | Core Definition | Category |\n| :--- | :--- | :--- |\n`;
+          sample.forEach(q => {
+            md += `| **${q.answer.replace(/\|/g, '/')}** | ${q.definition.replace(/\|/g, '/')} | ${q.category} |\n`;
+          });
+          return md;
+        }
+
+        $('pl-export-vault-btn').addEventListener('click', () => {
+          const v = loadVault();
+          const count = Object.keys(v).length;
+          if (!count) {
+            keyStatus.textContent = 'Vault is empty—generate at least one module first.';
+            playTone('bad');
+            return;
+          }
+          const blob = new Blob([JSON.stringify(v, null, 2)], { type: 'application/json' });
+          const url = URL.createObjectURL(blob);
+          const a = document.createElement('a');
+          a.href = url;
+          a.download = 'psycholexicon_learned_vault.json';
+          document.body.appendChild(a);
+          a.click();
+          document.body.removeChild(a);
+          URL.revokeObjectURL(url);
+          keyStatus.textContent = `Exported ${count} learned unit(s) to psycholexicon_learned_vault.json.`;
+          playTone('done');
+        });
+
+        async function runModuleLoad(forceRefresh) {
           if (!isPreSprintGateReady()) {
             outBox.classList.remove('hidden');
             outBox.innerHTML = '<p class="text-rose-300">Access Denied: Turn on Do Not Disturb and Pin this app first.</p>';
             playTone('bad');
             return;
           }
+          const vKey = getVaultKey();
+          const vault = loadVault();
+          if (!forceRefresh && vault[vKey] && vault[vKey].md) {
+            outBox.classList.remove('hidden');
+            outBox.innerHTML = `<div class="text-xs font-semibold text-olive-300 mb-2">✓ Loaded from Learned Vault (Offline Ready)</div>` + mdToSafeHtml(vault[vKey].md);
+            $('pl-refresh-btn').classList.remove('hidden');
+            if (plMode === 'readquiz') startStudyCountdown(plReadMins * 60);
+            else { stopStudyTimer(); setReadingFocusLock(false); $('pl-study-timer-bar').classList.add('hidden'); }
+            playTone('done');
+            return;
+          }
+
           const apiKey = keyInput.value.trim() || (localStorage.getItem('pl_groq_api_key') || '');
           const trackName = plTrack === 'UGC_NET' ? 'UGC NET / JRF Psychology' : 'CUET-PG Psychology';
           const unit = unitSel.value;
           if (!apiKey) {
+            const offlineMd = synthesizeOfflineUnit(trackName, unit, plMode);
             outBox.classList.remove('hidden');
-            outBox.innerHTML = '<p class="text-rose-300">Enter and save your Groq API key above to generate live unit modules.</p>';
-            playTone('bad');
+            outBox.innerHTML = `<div class="text-xs font-semibold text-amber-300 mb-2">⚡ Offline Mode (No API Key Needed)</div>` + mdToSafeHtml(offlineMd);
+            if (plMode === 'readquiz') startStudyCountdown(plReadMins * 60);
+            else { stopStudyTimer(); setReadingFocusLock(false); $('pl-study-timer-bar').classList.add('hidden'); }
+            playTone('done');
             return;
           }
+
           const promptMap = {
             lesson: `Write a rigorous, textbook-style Deep Lesson for ${trackName} — ${unit}. Use clear ## headings, concise bullet points, and a structured Markdown table for key theorists/dates and exam traps.`,
             readquiz: `Write a focused ${plReadMins}-minute high-yield reading brief for ${trackName} — ${unit} using ## headings, crisp bullet points, and a summary table, followed by 3 quick self-check recall prompts.`,
@@ -2767,7 +2866,7 @@
           $('pl-gen-btn').disabled = true;
           $('pl-gen-btn').textContent = 'Generating...';
           outBox.classList.remove('hidden');
-          outBox.innerHTML = '<p class="text-slate-400">Loading module...</p>';
+          outBox.innerHTML = '<p class="text-slate-400">Loading module &amp; saving to Learned Vault...</p>';
           try {
             const callGroq = async (modelId) => {
               const r = await fetch('https://api.groq.com/openai/v1/chat/completions', {
@@ -2811,7 +2910,13 @@
             const data = result.data;
             if (!result.ok) throw new Error((data.error && data.error.message) || `HTTP ${result.status}`);
             const text = (data.choices && data.choices[0] && data.choices[0].message && data.choices[0].message.content) || '';
-            outBox.innerHTML = mdToSafeHtml(text);
+
+            // Learn & store permanently in local Learned Vault
+            vault[vKey] = { track: plTrack, unit, mode: plMode, md: text, savedAt: Date.now() };
+            saveVault(vault);
+            $('pl-refresh-btn').classList.remove('hidden');
+
+            outBox.innerHTML = `<div class="text-xs font-semibold text-olive-300 mb-2">✓ Saved to Learned Vault (Available Offline)</div>` + mdToSafeHtml(text);
             if (plMode === 'readquiz') startStudyCountdown(plReadMins * 60);
             else {
               stopStudyTimer();
@@ -2820,13 +2925,17 @@
             }
             playTone('done');
           } catch (err) {
-            outBox.innerHTML = `<p class="text-rose-300">Request failed: ${escapeHtml(err.message || 'Network error')}</p>`;
+            const offlineMd = synthesizeOfflineUnit(trackName, unit, plMode);
+            outBox.innerHTML = `<div class="text-xs font-semibold text-amber-300 mb-2">⚡ Offline Fallback (${escapeHtml(err.message || 'Network error')})</div>` + mdToSafeHtml(offlineMd);
             playTone('bad');
           } finally {
             $('pl-gen-btn').disabled = false;
-            $('pl-gen-btn').textContent = 'Generate Unit Module';
+            $('pl-gen-btn').textContent = 'Load / Generate Unit';
           }
-        });
+        }
+
+        $('pl-gen-btn').addEventListener('click', () => runModuleLoad(false));
+        $('pl-refresh-btn').addEventListener('click', () => runModuleLoad(true));
       })();
 
     })();
