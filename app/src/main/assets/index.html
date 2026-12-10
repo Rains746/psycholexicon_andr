@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <meta name="theme-color" content="#121614" />
+  <meta name="theme-color" content="#F5F3EE" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="mobile-web-app-capable" content="yes" />
   <title>Psycholexicon</title>
@@ -619,6 +619,255 @@
       padding-right: 0.65rem !important;
     }
 
+
+    /* === VERYWELL MIND EDITORIAL TYPOGRAPHY & BOTANICAL SAGE PALETTE === */
+    @import url('https://fonts.googleapis.com/css2?family=Lato:wght@400;600;700;900&family=Merriweather:wght@700;900&display=swap');
+
+    html, body {
+      font-family: 'Lato', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;
+      background-color: #F5F3EE !important;
+      color: #293D35 !important;
+    }
+    h1, h2, h3, h4, #pl-stage-title, .pl-lesson-body h2, .pl-lesson-body h3 {
+      font-family: 'Merriweather', Georgia, serif !important;
+      color: #293D35 !important;
+      letter-spacing: -0.015em !important;
+    }
+    button, input, select {
+      font-family: 'Lato', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;
+    }
+
+    /* Surfaces */
+    .glass-card, #pl-m-card {
+      background: #FFFFFF !important;
+      border: 1px solid #DCE8DF !important;
+      box-shadow: 0 10px 28px rgba(41, 61, 53, 0.08) !important;
+    }
+    .bg-slate-950, .bg-slate-950\/60, .bg-slate-950\/70 {
+      background-color: #F5F3EE !important;
+    }
+    .bg-slate-900, .bg-slate-900\/90, .bg-slate-900\/70, .bg-slate-900\/60, .bg-slate-900\/40 {
+      background-color: #DCE8DF !important;
+    }
+    .bg-slate-800, .bg-slate-800\/80, .bg-slate-800\/70 {
+      background-color: #DCE8DF !important;
+    }
+    .bg-olive-600 {
+      background-color: #54796A !important;
+      color: #FFFFFF !important;
+    }
+    .bg-olive-600\/20, .bg-olive-500\/15 {
+      background-color: #DCE8DF !important;
+    }
+    .bg-amber-500\/10, .bg-amber-500\/15 {
+      background-color: rgba(217, 168, 108, 0.22) !important;
+    }
+    .bg-emerald-500\/15, .bg-emerald-600\/25 {
+      background-color: #DCE8DF !important;
+    }
+    .bg-rose-500\/15, .bg-rose-600\/20, .bg-rose-600\/25 {
+      background-color: #FBEAEA !important;
+    }
+    .bg-black\/75 {
+      background-color: rgba(41, 61, 53, 0.55) !important;
+    }
+
+    /* Text Colors */
+    .text-white, .text-slate-100, .text-slate-200 {
+      color: #293D35 !important;
+    }
+    .text-slate-300, .text-slate-400, .text-slate-500 {
+      color: #54796A !important;
+    }
+    .text-olive-300, .text-olive-400 {
+      color: #54796A !important;
+    }
+    .text-amber-300, .text-amber-400, .text-amber-200\/90 {
+      color: #293D35 !important;
+    }
+    .text-emerald-100, .text-emerald-300, .text-emerald-400 {
+      color: #293D35 !important;
+    }
+    .text-rose-100, .text-rose-300, .text-rose-200 {
+      color: #8C2D2D !important;
+    }
+
+    /* Keep white text on solid #54796A primary buttons */
+    .bg-olive-600, .bg-olive-600 *, .neon-rgb-btn, .neon-rgb-btn *,
+    .pl-track-btn.active, .pl-mode-btn.active, .pl-dur-btn.active {
+      color: #FFFFFF !important;
+    }
+    .pl-track-btn.active, .pl-mode-btn.active, .pl-dur-btn.active {
+      background-color: #54796A !important;
+      border-color: #293D35 !important;
+    }
+
+    /* Borders & Accents */
+    .border, .border-slate-700, .border-slate-800, .border-slate-700\/70, .border-slate-700\/80, .border-slate-800\/60, .border-slate-800\/80 {
+      border-color: #A8B5AC !important;
+    }
+    .border-olive-500, .border-olive-400, .border-olive-500\/30, .border-olive-500\/40 {
+      border-color: #54796A !important;
+    }
+    .border-amber-500\/20, .border-amber-500\/30 {
+      border-color: #D9A86C !important;
+    }
+    .border-l-4 {
+      border-left: 4px solid #54796A !important;
+    }
+
+    /* Primary & Secondary CTA Buttons */
+    .neon-rgb-btn {
+      background: linear-gradient(135deg, #54796A 0%, #293D35 100%) padding-box,
+                  linear-gradient(90deg, #54796A, #D9A86C, #54796A) border-box !important;
+      box-shadow: 0 6px 18px rgba(41, 61, 53, 0.18) !important;
+      color: #FFFFFF !important;
+    }
+    .neon-rgb-trim {
+      background: linear-gradient(#FFFFFF, #FFFFFF) padding-box,
+                  linear-gradient(90deg, #54796A, #D9A86C, #54796A) border-box !important;
+      color: #293D35 !important;
+    }
+
+    /* Inputs & Selects */
+    select, input[type="text"], input[type="password"], input[type="time"] {
+      background-color: #FFFFFF !important;
+      color: #293D35 !important;
+      border: 1px solid #A8B5AC !important;
+    }
+    select:focus, input:focus {
+      border-color: #54796A !important;
+    }
+
+    /* Splash Screen (#pl-s) */
+    #pl-s {
+      background: radial-gradient(circle at 50% 42%, #DCE8DF 0%, #F5F3EE 72%) !important;
+    }
+    #pl-head-lock {
+      background: #FFFFFF !important;
+      border-color: #54796A !important;
+      box-shadow: 0 10px 30px rgba(84, 121, 106, 0.24) !important;
+    }
+    #pl-stage-sub {
+      color: #54796A !important;
+    }
+    #pl-skip-btn {
+      background: #54796A !important;
+      border-color: #293D35 !important;
+      color: #FFFFFF !important;
+    }
+
+    /* Curriculum Engine Reading Box */
+    #pl-m-box {
+      background: rgba(41, 61, 53, 0.45) !important;
+    }
+    #pl-output-box, #pl-psych-answer {
+      background: #FFFFFF !important;
+      border: 1px solid #DCE8DF !important;
+      color: #293D35 !important;
+    }
+    .pl-lesson-body h2 {
+      color: #293D35 !important;
+      border-bottom: 2px solid #DCE8DF !important;
+    }
+    .pl-lesson-body h3 {
+      color: #54796A !important;
+    }
+    .pl-lesson-body h4 {
+      color: #9A6B2F !important;
+    }
+    .pl-lesson-body blockquote {
+      border-left: 4px solid #D9A86C !important;
+      background: #F5F3EE !important;
+      color: #293D35 !important;
+    }
+    .pl-lesson-body th {
+      background: #DCE8DF !important;
+      color: #293D35 !important;
+      border-bottom: 1px solid #A8B5AC !important;
+    }
+    .pl-lesson-body td {
+      color: #293D35 !important;
+      border-bottom: 1px solid #DCE8DF !important;
+    }
+    .pl-lesson-body tbody tr:nth-child(even) {
+      background: #F5F3EE !important;
+    }
+    .pl-lesson-body code {
+      background: #DCE8DF !important;
+      color: #293D35 !important;
+    }
+
+
+    /* === PSYCHWORDLE TILE GRID & QWERTY KEYBOARD === */
+    .wd-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+      align-items: center;
+      margin-bottom: 0.85rem;
+    }
+    .wd-row {
+      display: flex;
+      gap: 0.25rem;
+      justify-content: center;
+      width: 100%;
+    }
+    .wd-tile {
+      flex: 1 1 0%;
+      max-width: 2.35rem;
+      aspect-ratio: 1 / 1;
+      border-radius: 0.45rem;
+      border: 1.5px solid #A8B5AC;
+      background: #FFFFFF;
+      color: #293D35;
+      font-weight: 800;
+      font-size: clamp(0.75rem, 3.2vw, 1.05rem);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-transform: uppercase;
+      user-select: none;
+    }
+    .wd-tile.filled { border-color: #54796A; }
+    .wd-tile.correct { background: #54796A; border-color: #54796A; color: #FFFFFF; }
+    .wd-tile.present { background: #D9A86C; border-color: #D9A86C; color: #FFFFFF; }
+    .wd-tile.absent  { background: #4A5952; border-color: #4A5952; color: #FFFFFF; }
+
+    .wd-kb {
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+      width: 100%;
+      margin-top: 0.35rem;
+    }
+    .wd-kb-row {
+      display: flex;
+      gap: 0.22rem;
+      justify-content: center;
+      width: 100%;
+    }
+    .wd-key {
+      flex: 1 1 0%;
+      min-width: 0 !important;
+      min-height: 40px !important;
+      padding: 0 0.2rem;
+      border-radius: 0.45rem;
+      background: #FFFFFF;
+      border: 1px solid #A8B5AC;
+      color: #293D35;
+      font-weight: 700;
+      font-size: 0.78rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      white-space: nowrap !important;
+    }
+    .wd-key.wide { flex: 1.6 1 0%; background: #DCE8DF; font-size: 0.72rem; }
+    .wd-key.correct { background: #54796A; border-color: #54796A; color: #FFFFFF; }
+    .wd-key.present { background: #D9A86C; border-color: #D9A86C; color: #FFFFFF; }
+    .wd-key.absent  { background: #4A5952; border-color: #4A5952; color: #FFFFFF; }
+
   </style>
 </head>
 <body>
@@ -626,8 +875,8 @@
   <div id="pl-s" role="dialog" aria-label="PL Studio Splash">
     <div id="pl-head-lock">
       <svg viewBox="0 0 100 100" width="76" height="76" fill="none" xmlns="http://www.w3.org/2000/svg" shape-rendering="geometricPrecision" aria-hidden="true">
-        <path d="M34 74V26H54C64.5 26 71 32 71 41.5C71 51 64.5 57 54 57H34" stroke="#a3e635" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round"/>
-        <circle cx="54" cy="41.5" r="5" fill="#d9f99d"/>
+        <path d="M34 74V26H54C64.5 26 71 32 71 41.5C71 51 64.5 57 54 57H34" stroke="#54796A" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="54" cy="41.5" r="5" fill="#D9A86C"/>
       </svg>
     </div>
     <div id="pl-stage-title">PL STUDIO</div>
@@ -707,6 +956,7 @@
             <span>Buy Subscription</span>
           </button>
         </div>
+
         <div class="grid grid-cols-2 gap-2.5 pt-2">
           <button id="btn-landing-settings" type="button" class="pl-pill px-3 py-2.5 rounded-xl bg-slate-900 border border-slate-800 text-slate-200 text-xs font-semibold">
             Settings
@@ -788,6 +1038,20 @@
           </div>
         </div>
 
+        <!-- Subscription Games Arcade Launcher (No Focus Lock Requirement) -->
+        <div id="pl-arcade-card" class="hidden mb-5 p-4 rounded-xl bg-slate-900/90 border border-olive-500/40 space-y-2.5">
+          <div class="flex items-center justify-between gap-2 flex-wrap">
+            <div>
+              <div class="text-xs font-bold uppercase tracking-wider text-olive-300">Psychology Games Arcade</div>
+              <div class="text-sm font-bold text-white">6 Games &bull; 50 Levels Each &bull; Stars &amp; Leaderboard</div>
+            </div>
+            <button id="btn-open-arcade" type="button" class="pl-pill px-3.5 py-2 rounded-xl bg-olive-600 text-white text-xs font-bold">
+              Open Games
+            </button>
+          </div>
+          <p class="text-xs text-slate-400">Term Wordle, Theory Match-Up, Timeline Sort, Case Detective, Connections &amp; True/False Blitz (no lock required).</p>
+        </div>
+
         <!-- Premium Curriculum Engine Launcher (Subscription Only) -->
         <div id="pl-launch-card" class="hidden mb-5 p-4 rounded-xl bg-slate-900/90 border border-olive-500/40 space-y-2.5">
           <div class="flex items-center justify-between gap-2 flex-wrap">
@@ -832,14 +1096,18 @@
         <!-- Mode Selector (Subscription Only; Free is MCQ) -->
         <div id="mode-section" class="hidden mb-5">
           <label class="block text-xs font-semibold uppercase tracking-wider text-slate-400 mb-2">Quiz Format</label>
-          <div class="grid grid-cols-2 gap-2.5" id="mode-grid">
-            <button type="button" data-mode="mcq" class="mode-btn p-3 rounded-xl border text-left bg-olive-600/20 border-olive-500 text-white">
-              <div class="text-sm font-bold">UGC NET MCQ</div>
-              <div class="text-xs text-slate-300 mt-0.5">4 smart domain-matched options</div>
+          <div class="grid grid-cols-3 gap-2" id="mode-grid">
+            <button type="button" data-mode="mcq" class="mode-btn p-2.5 rounded-xl border text-left bg-olive-600/20 border-olive-500 text-white">
+              <div class="text-xs sm:text-sm font-bold">UGC MCQ</div>
+              <div class="text-xs text-slate-300 mt-0.5">4 options</div>
             </button>
-            <button type="button" data-mode="recall" class="mode-btn p-3 rounded-xl border text-left bg-slate-900/90 border-slate-800 text-slate-300">
-              <div class="text-sm font-bold">Active Recall</div>
-              <div class="text-xs text-slate-400 mt-0.5">Type the term + 3 hints</div>
+            <button type="button" data-mode="recall" class="mode-btn p-2.5 rounded-xl border text-left bg-slate-900/90 border-slate-800 text-slate-300">
+              <div class="text-xs sm:text-sm font-bold">Recall</div>
+              <div class="text-xs text-slate-400 mt-0.5">Type + hints</div>
+            </button>
+            <button type="button" data-mode="wordle" class="mode-btn p-2.5 rounded-xl border text-left bg-slate-900/90 border-slate-800 text-slate-300">
+              <div class="text-xs sm:text-sm font-bold">Term Wordle</div>
+              <div class="text-xs text-slate-400 mt-0.5">Letter tiles</div>
             </button>
           </div>
         </div>
@@ -1016,6 +1284,17 @@
           <div id="recall-hints-box" class="hidden space-y-1 text-xs text-amber-200/90 bg-amber-500/10 border border-amber-500/20 rounded-xl p-3"></div>
         </div>
 
+        <div id="wordle-container" class="hidden space-y-2.5">
+          <div class="flex items-center justify-between gap-2">
+            <span id="wordle-len-label" class="text-xs font-bold text-slate-400">0 letters • 6 tries</span>
+            <button id="btn-wordle-hint" type="button" class="pl-pill px-3 py-1 rounded-full bg-amber-500/15 border border-amber-500/30 text-xs font-bold text-amber-300">
+              💡 Hint (3)
+            </button>
+          </div>
+          <div id="wordle-grid" class="wd-grid"></div>
+          <div id="wordle-kb" class="wd-kb"></div>
+        </div>
+
         <div id="feedback-box" class="hidden mt-4 rounded-xl p-4 border">
           <div class="flex items-center justify-between gap-2 mb-1">
             <span id="feedback-title" class="font-bold text-sm"></span>
@@ -1123,6 +1402,65 @@
         </div>
       </div>
       </div>
+      </div>
+    </section>
+
+
+    <!-- VIEW 5: SUBSCRIPTION GAMES ARCADE (6 Games x 50 Levels + Leaderboard) -->
+    <section id="view-arcade" class="hidden flex-1 flex flex-col space-y-4">
+      <div class="flex items-center justify-between gap-2 shrink-0">
+        <button id="btn-arcade-back" type="button" class="pl-pill px-3.5 py-2 rounded-xl bg-slate-900 border border-slate-800 text-slate-200 text-sm font-semibold">
+          ← Back
+        </button>
+        <div class="text-right">
+          <div class="text-xs font-bold uppercase tracking-wider text-olive-300">Games Arcade</div>
+          <div id="arcade-total-stars" class="text-xs font-semibold text-slate-400">0 Stars • 0 pts</div>
+        </div>
+      </div>
+
+      <!-- Arcade Hub: 6 Game Cards + Leaderboard -->
+      <div id="arcade-hub" class="space-y-4">
+        <div class="glass-card rounded-2xl p-4 sm:p-5 space-y-3">
+          <div class="flex items-center justify-between gap-2 flex-wrap">
+            <h2 class="text-lg sm:text-xl font-bold text-white">Choose a Game (Levels 1–50)</h2>
+            <span class="text-xs text-slate-400">10/20/30: Silver ★ • 31+: 1 Gold ★ • 50: 2 Gold ★</span>
+          </div>
+          <div id="arcade-games-grid" class="grid grid-cols-1 sm:grid-cols-2 gap-3"></div>
+        </div>
+
+        <div class="glass-card rounded-2xl p-4 sm:p-5 space-y-3">
+          <div class="flex items-center justify-between gap-2 flex-wrap">
+            <h3 class="text-base font-bold text-white">🏆 Arcade Leaderboard</h3>
+            <span class="text-xs text-slate-400">Ranked by Stars &amp; Score</span>
+          </div>
+          <div id="arcade-leaderboard" class="space-y-2 text-xs sm:text-sm"></div>
+        </div>
+      </div>
+
+      <!-- Active Arcade Game Stage -->
+      <div id="arcade-stage" class="hidden glass-card rounded-2xl p-4 sm:p-5 space-y-4">
+        <div class="flex items-center justify-between gap-2 flex-wrap">
+          <button id="btn-arcade-hub" type="button" class="pl-pill px-3 py-1.5 rounded-lg bg-slate-800 border border-slate-700 text-slate-200 text-xs font-semibold">
+            ← All Games
+          </button>
+          <div id="arc-level-badge" class="text-sm font-bold text-white">Level 1 / 50</div>
+          <div id="arc-star-badge" class="pl-pill px-2.5 py-1 rounded-full bg-amber-500/15 border border-amber-500/30 text-xs font-bold">
+            No Stars Yet
+          </div>
+        </div>
+
+        <div id="arc-game-title" class="text-base font-bold text-olive-300"></div>
+        <div id="arc-game-body" class="space-y-3"></div>
+        <div id="arc-feedback" class="hidden rounded-xl p-3 border text-xs sm:text-sm"></div>
+
+        <div class="flex items-center justify-between gap-2 pt-1">
+          <button id="btn-arc-next" type="button" class="hidden flex-1 px-4 py-2.5 rounded-xl bg-olive-600 text-white text-sm font-bold">
+            Next Level →
+          </button>
+          <button id="btn-arc-retry" type="button" class="hidden flex-1 px-4 py-2.5 rounded-xl bg-slate-800 border border-slate-700 text-slate-200 text-sm font-bold">
+            Retry Level
+          </button>
+        </div>
       </div>
     </section>
 
@@ -1579,7 +1917,8 @@
         agreement: $('view-agreement'),
         sprint: $('view-sprint'),
         summary: $('view-summary'),
-        stats: $('view-stats')
+        stats: $('view-stats'),
+        arcade: $('view-arcade')
       };
       function showView(name) {
         Object.keys(views).forEach(k => views[k].classList.toggle('hidden', k !== name));
@@ -1629,8 +1968,8 @@
         document.querySelectorAll('.mode-btn').forEach(b => {
           const active = b.dataset.mode === state.mode;
           b.className = active
-            ? 'mode-btn p-3 rounded-xl border text-left bg-olive-600/20 border-olive-500 text-white'
-            : 'mode-btn p-3 rounded-xl border text-left bg-slate-900/90 border-slate-800 text-slate-300';
+            ? 'mode-btn p-2.5 rounded-xl border text-left bg-olive-600/20 border-olive-500 text-white'
+            : 'mode-btn p-2.5 rounded-xl border text-left bg-slate-900/90 border-slate-800 text-slate-300';
         });
       }
       syncDurationAndModeButtons();
@@ -1791,6 +2130,7 @@
           $('mode-section').classList.remove('hidden');
           $('pro-focus-section').classList.remove('hidden');
           $('pl-launch-card').classList.remove('hidden');
+          $('pl-arcade-card').classList.remove('hidden');
           if (store.savedGame) {
             $('pro-saved-banner').classList.remove('hidden');
             $('saved-meta-text').textContent = `${store.savedGame.category === 'ALL' ? 'Mixed' : store.savedGame.category} • ${formatTime(store.savedGame.timeLeftSec)} left`;
@@ -1805,6 +2145,7 @@
           $('mode-section').classList.add('hidden');
           $('pro-focus-section').classList.add('hidden');
           $('pl-launch-card').classList.add('hidden');
+          $('pl-arcade-card').classList.add('hidden');
           $('pro-saved-banner').classList.add('hidden');
         }
         const contBtn = $('btn-continue-game');
@@ -1819,6 +2160,10 @@
       function updateStartGateUI() {
         const btn = $('btn-start-sprint');
         const pill = $('gate-status-pill');
+        if (state.mode === 'wordle') {
+          const wordlePool = orderedPool.filter(q => /^[A-Za-z]{5,11}$/.test(q.answer.trim()));
+          return wordlePool.length ? wordlePool : ITEMS.filter(q => /^[A-Za-z]{5,11}$/.test(q.answer.trim()));
+        }
         if (state.tier === 'free') {
           btn.disabled = false;
           $('gate-deny-msg').classList.add('hidden');
@@ -2267,7 +2612,7 @@
           state.difficulty = diffSelect.value;
           if (state.tier === 'free') {
             state.durationMins = 0;
-            state.mode = 'mcq';
+            if (state.mode !== 'wordle') state.mode = 'mcq';
           }
           state.totalSprintSec = state.durationMins * 60;
           state.timeLeftSec = state.totalSprintSec;
@@ -2373,6 +2718,7 @@
         if (state.mode === 'mcq') {
           $('mcq-container').classList.remove('hidden');
           $('recall-container').classList.add('hidden');
+          $('wordle-container').classList.add('hidden');
           const { options, correctIdx } = (Array.isArray(q.options) && q.options.length === 4 && typeof q.correctIdx === 'number') ? { options: q.options, correctIdx: q.correctIdx } : buildMcqOptions(q);
           state.currentOptions = options;
           state.correctOptIdx = correctIdx;
@@ -2388,8 +2734,14 @@
             btn.addEventListener('click', () => handleMcqAnswer(idx));
             container.appendChild(btn);
           });
+        } else if (state.mode === 'wordle') {
+          $('mcq-container').classList.add('hidden');
+          $('recall-container').classList.add('hidden');
+          $('wordle-container').classList.remove('hidden');
+          initWordleRound(q);
         } else {
           $('mcq-container').classList.add('hidden');
+          $('wordle-container').classList.add('hidden');
           $('recall-container').classList.remove('hidden');
           $('recall-input').value = '';
           $('recall-input').disabled = false;
@@ -2472,6 +2824,532 @@
           }, state.autoAdvanceMs);
         }
       }
+
+
+      let wdTarget = '', wdRow = 0, wdGuess = '', wdGrid = [], wdKeyStates = {}, wdHintsLeft = 3;
+      const WD_ROWS = 6;
+      const KB_ROWS = [
+        ['Q','W','E','R','T','Y','U','I','O','P'],
+        ['A','S','D','F','G','H','J','K','L'],
+        ['BACK','Z','X','C','V','B','N','M','ENTER']
+      ];
+
+      function initWordleRound(q) {
+        wdTarget = q.answer.trim().toUpperCase().replace(/[^A-Z]/g, '');
+        if (!wdTarget || wdTarget.length < 4) wdTarget = 'PSYCHOLOGY';
+        wdRow = 0;
+        wdGuess = '';
+        wdHintsLeft = 3;
+        wdGrid = Array.from({ length: WD_ROWS }, () => Array.from({ length: wdTarget.length }, () => ({ ch: '', st: '' })));
+        wdKeyStates = {};
+        $('wordle-len-label').textContent = `${wdTarget.length} letters • ${WD_ROWS} tries`;
+        $('btn-wordle-hint').textContent = `💡 Hint (${wdHintsLeft})`;
+        $('btn-wordle-hint').disabled = false;
+        renderWordle();
+      }
+
+      function renderWordle() {
+        const gEl = $('wordle-grid');
+        gEl.innerHTML = '';
+        for (let r = 0; r < WD_ROWS; r++) {
+          const rowEl = document.createElement('div');
+          rowEl.className = 'wd-row';
+          for (let c = 0; c < wdTarget.length; c++) {
+            const tile = document.createElement('div');
+            let ch = wdGrid[r][c].ch;
+            let st = wdGrid[r][c].st;
+            if (r === wdRow && !st && c < wdGuess.length) ch = wdGuess[c];
+            tile.className = 'wd-tile' + (st ? ' ' + st : (ch ? ' filled' : ''));
+            tile.textContent = ch;
+            rowEl.appendChild(tile);
+          }
+          gEl.appendChild(rowEl);
+        }
+        const kEl = $('wordle-kb');
+        kEl.innerHTML = '';
+        KB_ROWS.forEach(row => {
+          const rEl = document.createElement('div');
+          rEl.className = 'wd-kb-row';
+          row.forEach(k => {
+            const btn = document.createElement('button');
+            btn.type = 'button';
+            const isWide = (k === 'BACK' || k === 'ENTER');
+            const st = wdKeyStates[k] || '';
+            btn.className = 'wd-key' + (isWide ? ' wide' : '') + (st ? ' ' + st : '');
+            btn.textContent = k === 'BACK' ? '⌫' : (k === 'ENTER' ? 'Enter' : k);
+            btn.addEventListener('click', () => handleWordleKey(k));
+            rEl.appendChild(btn);
+          });
+          kEl.appendChild(rEl);
+        });
+      }
+
+      function handleWordleKey(k) {
+        if (state.answeredThisQ || !state.active || state.mode !== 'wordle') return;
+        if (k === 'BACK') {
+          wdGuess = wdGuess.slice(0, -1);
+          renderWordle();
+          return;
+        }
+        if (k === 'ENTER') {
+          if (wdGuess.length < wdTarget.length) { playTone('bad'); return; }
+          const targetArr = wdTarget.split('');
+          const guessArr = wdGuess.split('');
+          const states = Array(wdTarget.length).fill('absent');
+          const used = Array(wdTarget.length).fill(false);
+
+          for (let i = 0; i < wdTarget.length; i++) {
+            if (guessArr[i] === targetArr[i]) {
+              states[i] = 'correct';
+              used[i] = true;
+            }
+          }
+          for (let i = 0; i < wdTarget.length; i++) {
+            if (states[i] === 'correct') continue;
+            const idx = targetArr.findIndex((ch, j) => !used[j] && ch === guessArr[i]);
+            if (idx !== -1) { states[i] = 'present'; used[idx] = true; }
+          }
+
+          const rank = { absent: 1, present: 2, correct: 3 };
+          for (let i = 0; i < wdTarget.length; i++) {
+            wdGrid[wdRow][i] = { ch: guessArr[i], st: states[i] };
+            const prev = wdKeyStates[guessArr[i]];
+            if (!prev || rank[states[i]] > rank[prev]) wdKeyStates[guessArr[i]] = states[i];
+          }
+
+          const won = wdGuess === wdTarget;
+          wdRow++;
+          wdGuess = '';
+          renderWordle();
+
+          if (won) {
+            state.answeredThisQ = true;
+            recordResult(true);
+          } else if (wdRow >= WD_ROWS) {
+            state.answeredThisQ = true;
+            recordResult(false);
+          } else {
+            playTone('tap');
+          }
+          return;
+        }
+        if (/^[A-Z]$/.test(k) && wdGuess.length < wdTarget.length) {
+          wdGuess += k;
+          renderWordle();
+        }
+      }
+
+      $('btn-wordle-hint').addEventListener('click', () => {
+        if (state.answeredThisQ || !state.active || wdHintsLeft <= 0) return;
+        const nextIdx = wdGuess.length < wdTarget.length ? wdGuess.length : 0;
+        if (wdGuess.length < wdTarget.length) {
+          wdGuess += wdTarget[nextIdx];
+        } else {
+          wdGuess = wdTarget[0] + wdGuess.slice(1);
+        }
+        wdHintsLeft--;
+        $('btn-wordle-hint').textContent = `💡 Hint (${wdHintsLeft})`;
+        if (wdHintsLeft <= 0) $('btn-wordle-hint').disabled = true;
+        playTone('tap');
+        renderWordle();
+      });
+
+      // ========================
+      // SUBSCRIPTION GAMES ARCADE (6 Games x 50 Levels + Stars + Leaderboard)
+      // ========================
+      (function initArcade() {
+        const ARCADE_KEY = 'pl_arcade_v1';
+        const MAX_LEVEL = 50;
+        const GAMES = [
+          { id: 'wordle', name: 'Term Wordle', desc: '6-try letter tiles + QWERTY' },
+          { id: 'match', name: 'Theory Match-Up', desc: 'Pair 4 concepts & definitions' },
+          { id: 'timeline', name: 'Timeline Sort', desc: 'Order 4 stages or milestones' },
+          { id: 'vignette', name: 'Case Detective', desc: 'Diagnose scenario + clues' },
+          { id: 'connections', name: 'Connections 4×4', desc: 'Group 16 terms into 4 sets' },
+          { id: 'truefalse', name: 'True / False Blitz', desc: 'Spot UGC NET exam traps' }
+        ];
+
+        const TIMELINES = [
+          { title: 'Freud Psychosexual Stages', items: ['Oral Stage (0–1 yr)', 'Anal Stage (1–3 yrs)', 'Phallic Stage (3–6 yrs)', 'Genital Stage (Puberty+)'] },
+          { title: 'Piaget Cognitive Development', items: ['Sensorimotor (0–2 yrs)', 'Preoperational (2–7 yrs)', 'Concrete Operational (7–11 yrs)', 'Formal Operational (11+ yrs)'] },
+          { title: 'History of Psychology Milestones', items: ['Wundt Leipzig Lab (1879)', 'James Principles (1890)', 'Watson Behaviorism (1913)', 'Cognitive Revolution (1956)'] },
+          { title: 'Maslow Hierarchy (Bottom to Top)', items: ['Physiological Needs', 'Safety Needs', 'Love & Belonging', 'Self-Actualization'] },
+          { title: 'Test Construction Pipeline', items: ['Define Construct & Domain', 'Generate Item Pool', 'Pilot & Item Analysis', 'Standardize & Establish Norms'] },
+          { title: 'Information Processing Flow', items: ['Sensory Register', 'Selective Attention', 'Working Memory', 'Long-Term Consolidation'] },
+          { title: 'Erikson Early-to-Mid Stages', items: ['Trust vs. Mistrust', 'Autonomy vs. Shame', 'Initiative vs. Guilt', 'Identity vs. Role Confusion'] }
+        ];
+
+        const TRAPS = [
+          { stmt: 'High reliability guarantees high validity of a psychological test.', ans: false, exp: 'False: Reliability is necessary but not sufficient for validity; a test can be consistently wrong.' },
+          { stmt: 'Cronbach & Meehl (1955) introduced construct validity and the nomological network.', ans: true, exp: 'True: Their 1955 paper formalized construct validity.' },
+          { stmt: 'A Type II error occurs when a researcher rejects a true null hypothesis.', ans: false, exp: 'False: Rejecting a true null hypothesis is a Type I error (alpha); failing to reject a false null is Type II (beta).' },
+          { stmt: 'Negative reinforcement decreases the probability of a target behavior.', ans: false, exp: 'False: Negative reinforcement INCREASES behavior by removing an aversive stimulus; punishment decreases it.' },
+          { stmt: 'In a positively skewed distribution, the mean is typically greater than the median.', ans: true, exp: 'True: Extreme high scores pull the mean toward the right tail.' },
+          { stmt: 'Spearman g-factor theory proposes completely independent primary mental abilities.', ans: false, exp: 'False: Primary Mental Abilities (PMA) was proposed by L. L. Thurstone, not Spearman.' },
+          { stmt: 'Retroactive interference happens when new learning disrupts recall of older memories.', ans: true, exp: 'True: New interferes with old (retroactive); old interferes with new (proactive).' },
+          { stmt: 'Parametric tests like ANOVA require ratio or interval data and normality assumptions.', ans: true, exp: 'True: Ordinal or skewed small samples typically use non-parametric equivalents like Kruskal-Wallis.' }
+        ];
+
+        function loadArcade() {
+          try {
+            const d = JSON.parse(localStorage.getItem(ARCADE_KEY) || '{}');
+            if (!d.levels) d.levels = {};
+            if (typeof d.score !== 'number') d.score = 0;
+            return d;
+          } catch (e) { return { levels: {}, score: 0 }; }
+        }
+        function saveArcade(d) {
+          try { localStorage.setItem(ARCADE_KEY, JSON.stringify(d)); } catch (e) {}
+        }
+
+        // Star rule: 10->1 Silver, 20->2 Silver, 30->3 Silver, 31-49->1 Gold, 50->2 Gold
+        function getStarInfo(lvlCompleted) {
+          if (lvlCompleted >= 50) return { label: '🥇★★ 2 Gold Stars', silver: 0, gold: 2, rankVal: 5 };
+          if (lvlCompleted > 30)  return { label: '🥇★ 1 Gold Star', silver: 0, gold: 1, rankVal: 4 };
+          if (lvlCompleted >= 30) return { label: '🥈★★★ 3 Silver Stars', silver: 3, gold: 0, rankVal: 3 };
+          if (lvlCompleted >= 20) return { label: '🥈★★ 2 Silver Stars', silver: 2, gold: 0, rankVal: 2 };
+          if (lvlCompleted >= 10) return { label: '🥈★ 1 Silver Star', silver: 1, gold: 0, rankVal: 1 };
+          return { label: 'Next star at Lvl 10', silver: 0, gold: 0, rankVal: 0 };
+        }
+
+        function totalArcadeStars(arc) {
+          let s = 0, g = 0;
+          GAMES.forEach(gm => {
+            const info = getStarInfo(arc.levels[gm.id] || 0);
+            s += info.silver; g += info.gold;
+          });
+          return { silver: s, gold: g, total: g * 4 + s };
+        }
+
+        let curGame = 'wordle', curLevel = 1;
+
+        function renderArcadeHub() {
+          const arc = loadArcade();
+          const st = totalArcadeStars(arc);
+          $('arcade-total-stars').textContent = `🥇 ${st.gold} Gold • 🥈 ${st.silver} Silver • ${arc.score} pts`;
+
+          const grid = $('arcade-games-grid');
+          grid.innerHTML = '';
+          GAMES.forEach(gm => {
+            const done = Math.min(MAX_LEVEL, arc.levels[gm.id] || 0);
+            const nextLvl = Math.min(MAX_LEVEL, done + 1);
+            const star = getStarInfo(done);
+            const card = document.createElement('div');
+            card.className = 'p-3.5 rounded-xl bg-slate-900/90 border border-slate-800 space-y-2';
+            card.innerHTML = `
+              <div class="flex items-center justify-between gap-2">
+                <span class="font-bold text-white text-sm">${gm.name}</span>
+                <span class="text-xs font-bold text-olive-300">Lvl ${done}/${MAX_LEVEL}</span>
+              </div>
+              <p class="text-xs text-slate-400">${gm.desc}</p>
+              <div class="flex items-center justify-between gap-2 pt-1">
+                <span class="text-xs font-semibold text-amber-300">${star.label}</span>
+                <button type="button" class="pl-pill px-3 py-1.5 rounded-lg bg-olive-600 text-white text-xs font-bold">Play Lvl ${nextLvl}</button>
+              </div>
+            `;
+            card.querySelector('button').addEventListener('click', () => launchArcadeLevel(gm.id, nextLvl));
+            grid.appendChild(card);
+          });
+
+          // Leaderboard
+          const playerName = (store.agreementName || 'You (Subscriber)').trim();
+          const board = [
+            { name: 'Dr. Ananya S.', gold: 6, silver: 4, score: 4850 },
+            { name: 'Rohan V. (JRF)', gold: 4, silver: 5, score: 3420 },
+            { name: 'Meera K.', gold: 2, silver: 6, score: 2150 },
+            { name: 'Kabir N.', gold: 1, silver: 3, score: 1180 },
+            { name: playerName + ' (You)', gold: st.gold, silver: st.silver, score: arc.score, isMe: true }
+          ].sort((a, b) => (b.gold * 10000 + b.silver * 1000 + b.score) - (a.gold * 10000 + a.silver * 1000 + a.score));
+
+          $('arcade-leaderboard').innerHTML = board.map((row, i) => `
+            <div class="p-2.5 rounded-xl flex items-center justify-between gap-2 ${row.isMe ? 'bg-olive-600/20 border border-olive-500' : 'bg-slate-950/60 border border-slate-800'}">
+              <div class="flex items-center gap-2 min-w-0">
+                <span class="font-bold text-olive-300">#${i + 1}</span>
+                <span class="font-semibold text-white truncate">${escapeHtml(row.name)}</span>
+              </div>
+              <div class="flex items-center gap-2 shrink-0 text-xs">
+                <span>🥇${row.gold} 🥈${row.silver}</span>
+                <span class="font-bold text-olive-300">${row.score} pts</span>
+              </div>
+            </div>
+          `).join('');
+        }
+
+        function finishArcadeLevel(won, msg) {
+          const fb = $('arc-feedback');
+          fb.classList.remove('hidden', 'bg-emerald-500/15', 'border-emerald-500/40', 'bg-rose-500/15', 'border-rose-500/40');
+          if (won) {
+            const arc = loadArcade();
+            if (curLevel > (arc.levels[curGame] || 0)) arc.levels[curGame] = curLevel;
+            arc.score += 25 + curLevel * 2;
+            saveArcade(arc);
+            fb.classList.add('bg-emerald-500/15', 'border-emerald-500/40');
+            fb.innerHTML = `<strong>Level ${curLevel} Cleared!</strong> ${escapeHtml(msg)}`;
+            $('arc-star-badge').textContent = getStarInfo(arc.levels[curGame]).label;
+            $('btn-arc-next').classList.toggle('hidden', curLevel >= MAX_LEVEL);
+            $('btn-arc-retry').classList.add('hidden');
+            playTone('done');
+          } else {
+            fb.classList.add('bg-rose-500/15', 'border-rose-500/40');
+            fb.innerHTML = `<strong>Try Again:</strong> ${escapeHtml(msg)}`;
+            $('btn-arc-next').classList.add('hidden');
+            $('btn-arc-retry').classList.remove('hidden');
+            playTone('bad');
+          }
+        }
+
+        function launchArcadeLevel(gameId, lvl) {
+          curGame = gameId;
+          curLevel = Math.min(MAX_LEVEL, Math.max(1, lvl));
+          $('arcade-hub').classList.add('hidden');
+          $('arcade-stage').classList.remove('hidden');
+          $('arc-feedback').classList.add('hidden');
+          $('btn-arc-next').classList.add('hidden');
+          $('btn-arc-retry').classList.add('hidden');
+
+          const arc = loadArcade();
+          const gm = GAMES.find(g => g.id === gameId);
+          $('arc-level-badge').textContent = `Level ${curLevel} / ${MAX_LEVEL}`;
+          $('arc-star-badge').textContent = getStarInfo(arc.levels[gameId] || 0).label;
+          $('arc-game-title').textContent = gm.name;
+
+          const body = $('arc-game-body');
+          body.innerHTML = '';
+
+          if (gameId === 'wordle') {
+            const pool = ITEMS.filter(q => /^[A-Za-z]{5,11}$/.test(q.answer.trim()));
+            const item = pool[(curLevel * 17 + Math.floor(Math.random() * 5)) % pool.length];
+            const target = item.answer.trim().toUpperCase();
+            let row = 0, guess = '', hints = 3, done = false;
+            const gridData = Array.from({ length: 6 }, () => Array.from({ length: target.length }, () => ({ ch: '', st: '' })));
+            const keySt = {};
+            body.innerHTML = `
+              <blockquote class="p-3 rounded-xl bg-slate-950/60 border-l-4 text-sm text-slate-100">${escapeHtml(item.definition)}</blockquote>
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-xs font-bold text-slate-400">${target.length} letters • 6 tries</span>
+                <button id="arc-wd-hint" type="button" class="pl-pill px-3 py-1 rounded-full bg-amber-500/15 border border-amber-500/30 text-xs font-bold">💡 Hint (3)</button>
+              </div>
+              <div id="arc-wd-grid" class="wd-grid"></div>
+              <div id="arc-wd-kb" class="wd-kb"></div>
+            `;
+            const KB = [['Q','W','E','R','T','Y','U','I','O','P'],['A','S','D','F','G','H','J','K','L'],['BACK','Z','X','C','V','B','N','M','ENTER']];
+            const draw = () => {
+              const g = $('arc-wd-grid'); g.innerHTML = '';
+              for (let r = 0; r < 6; r++) {
+                const reEl = document.createElement('div'); reEl.className = 'wd-row';
+                for (let c = 0; c < target.length; c++) {
+                  const t = document.createElement('div');
+                  const ch = gridData[r][c].ch || (r === row && !gridData[r][c].st && c < guess.length ? guess[c] : '');
+                  const st = gridData[r][c].st;
+                  t.className = 'wd-tile' + (st ? ' ' + st : (ch ? ' filled' : ''));
+                  t.textContent = ch;
+                  reEl.appendChild(t);
+                }
+                g.appendChild(reEl);
+              }
+              const kb = $('arc-wd-kb'); kb.innerHTML = '';
+              KB.forEach(kr => {
+                const rEl = document.createElement('div'); rEl.className = 'wd-kb-row';
+                kr.forEach(k => {
+                  const b = document.createElement('button'); b.type = 'button';
+                  b.className = 'wd-key' + (k === 'BACK' || k === 'ENTER' ? ' wide' : '') + (keySt[k] ? ' ' + keySt[k] : '');
+                  b.textContent = k === 'BACK' ? '⌫' : (k === 'ENTER' ? 'Enter' : k);
+                  b.addEventListener('click', () => {
+                    if (done) return;
+                    if (k === 'BACK') { guess = guess.slice(0, -1); draw(); return; }
+                    if (k === 'ENTER') {
+                      if (guess.length < target.length) { playTone('bad'); return; }
+                      const tA = target.split(''), gA = guess.split(''), stA = Array(target.length).fill('absent'), uA = Array(target.length).fill(false);
+                      for (let i = 0; i < target.length; i++) if (gA[i] === tA[i]) { stA[i] = 'correct'; uA[i] = true; }
+                      for (let i = 0; i < target.length; i++) if (stA[i] !== 'correct') {
+                        const j = tA.findIndex((x, idx) => !uA[idx] && x === gA[i]);
+                        if (j !== -1) { stA[i] = 'present'; uA[j] = true; }
+                      }
+                      const rk = { absent: 1, present: 2, correct: 3 };
+                      for (let i = 0; i < target.length; i++) {
+                        gridData[row][i] = { ch: gA[i], st: stA[i] };
+                        if (!keySt[gA[i]] || rk[stA[i]] > rk[keySt[gA[i]]]) keySt[gA[i]] = stA[i];
+                      }
+                      const won = guess === target; row++; guess = ''; draw();
+                      if (won) { done = true; finishArcadeLevel(true, `Term: ${target}`); }
+                      else if (row >= 6) { done = true; finishArcadeLevel(false, `The term was ${target}.`); }
+                      else playTone('tap');
+                      return;
+                    }
+                    if (guess.length < target.length) { guess += k; draw(); }
+                  });
+                  rEl.appendChild(b);
+                });
+                kb.appendChild(rEl);
+              });
+            };
+            $('arc-wd-hint').addEventListener('click', () => {
+              if (done || hints <= 0) return;
+              if (guess.length < target.length) guess += target[guess.length];
+              hints--; $('arc-wd-hint').textContent = `💡 Hint (${hints})`;
+              playTone('tap'); draw();
+            });
+            draw();
+          } else if (gameId === 'match') {
+            const pairItems = shuffle(ITEMS).slice(0, 4);
+            let selTerm = null, matchedCount = 0;
+            const terms = shuffle(pairItems.map((p, i) => ({ i, text: p.answer })));
+            const defs = shuffle(pairItems.map((p, i) => ({ i, text: p.definition.slice(0, 90) + (p.definition.length > 90 ? '…' : '') })));
+            body.innerHTML = `<p class="text-xs text-slate-400">Tap a term, then tap its matching definition.</p><div class="grid grid-cols-2 gap-2.5"><div id="m-left" class="space-y-2"></div><div id="m-right" class="space-y-2"></div></div>`;
+            const lBox = $('m-left'), rBox = $('m-right');
+            terms.forEach(t => {
+              const b = document.createElement('button'); b.type = 'button';
+              b.className = 'w-full p-2.5 rounded-xl border border-slate-700 bg-slate-900 text-xs font-bold text-left';
+              b.textContent = t.text;
+              b.addEventListener('click', () => {
+                if (b.disabled) return;
+                lBox.querySelectorAll('button').forEach(x => x.classList.remove('border-olive-500'));
+                b.classList.add('border-olive-500');
+                selTerm = { idx: t.i, btn: b };
+                playTone('tap');
+              });
+              lBox.appendChild(b);
+            });
+            defs.forEach(d => {
+              const b = document.createElement('button'); b.type = 'button';
+              b.className = 'w-full p-2.5 rounded-xl border border-slate-700 bg-slate-900 text-xs text-left';
+              b.textContent = d.text;
+              b.addEventListener('click', () => {
+                if (b.disabled || !selTerm) return;
+                if (selTerm.idx === d.i) {
+                  selTerm.btn.disabled = true; b.disabled = true;
+                  selTerm.btn.className = 'w-full p-2.5 rounded-xl border border-olive-500 bg-olive-600 text-white text-xs font-bold text-left';
+                  b.className = 'w-full p-2.5 rounded-xl border border-olive-500 bg-olive-600 text-white text-xs text-left';
+                  selTerm = null; matchedCount++; playTone('good');
+                  if (matchedCount === 4) finishArcadeLevel(true, 'All 4 pairs matched!');
+                } else {
+                  playTone('bad');
+                }
+              });
+              rBox.appendChild(b);
+            });
+          } else if (gameId === 'timeline') {
+            const tl = TIMELINES[(curLevel - 1) % TIMELINES.length];
+            const shuffled = shuffle(tl.items.map((txt, idx) => ({ txt, idx })));
+            let step = 0;
+            body.innerHTML = `<div class="text-sm font-bold text-white">${escapeHtml(tl.title)}</div><p class="text-xs text-slate-400">Tap in order from earliest / lowest (1) to latest / highest (4).</p><div id="tl-btns" class="space-y-2"></div>`;
+            shuffled.forEach(item => {
+              const b = document.createElement('button'); b.type = 'button';
+              b.className = 'w-full p-3 rounded-xl border border-slate-700 bg-slate-900 text-sm font-semibold text-left';
+              b.textContent = item.txt;
+              b.addEventListener('click', () => {
+                if (b.disabled) return;
+                if (item.idx === step) {
+                  b.disabled = true;
+                  b.className = 'w-full p-3 rounded-xl border border-olive-500 bg-olive-600 text-white text-sm font-bold text-left';
+                  b.textContent = `${step + 1}. ${item.txt}`;
+                  step++; playTone('good');
+                  if (step === 4) finishArcadeLevel(true, 'Correct sequence!');
+                } else {
+                  finishArcadeLevel(false, `Expected "${tl.items[step]}" next.`);
+                  $('tl-btns').querySelectorAll('button').forEach(x => x.disabled = true);
+                }
+              });
+              $('tl-btns').appendChild(b);
+            });
+          } else if (gameId === 'vignette') {
+            const q = ITEMS[(curLevel * 31) % ITEMS.length];
+            const { options, correctIdx } = buildMcqOptions(q);
+            let hintIdx = 0;
+            body.innerHTML = `
+              <blockquote class="p-3 rounded-xl bg-slate-950/60 border-l-4 text-sm text-slate-100">${escapeHtml(q.definition)}</blockquote>
+              <button id="vig-clue-btn" type="button" class="pl-pill px-3 py-1 rounded-full bg-amber-500/15 border border-amber-500/30 text-xs font-bold">Reveal Clue (${(q.hints || []).length} left)</button>
+              <div id="vig-clue-box" class="hidden text-xs p-2.5 rounded-xl bg-slate-900 border border-slate-700"></div>
+              <div id="vig-opts" class="space-y-2"></div>
+            `;
+            $('vig-clue-btn').addEventListener('click', () => {
+              if (!q.hints || hintIdx >= q.hints.length) return;
+              $('vig-clue-box').classList.remove('hidden');
+              $('vig-clue-box').textContent = q.hints[hintIdx++];
+              $('vig-clue-btn').textContent = `Reveal Clue (${q.hints.length - hintIdx} left)`;
+            });
+            options.forEach((opt, i) => {
+              const b = document.createElement('button'); b.type = 'button';
+              b.className = 'w-full p-3 rounded-xl border border-slate-700 bg-slate-900 text-sm font-semibold text-left';
+              b.textContent = opt;
+              b.addEventListener('click', () => {
+                $('vig-opts').querySelectorAll('button').forEach(x => x.disabled = true);
+                finishArcadeLevel(i === correctIdx, q.explanation || `Answer: ${q.answer}`);
+              });
+              $('vig-opts').appendChild(b);
+            });
+          } else if (gameId === 'connections') {
+            const pickedCats = shuffle(CATS).slice(0, 4);
+            const tiles = [];
+            pickedCats.forEach((catName, gIdx) => {
+              const catItems = shuffle(ITEMS.filter(x => x.category === catName)).slice(0, 4);
+              catItems.forEach(it => tiles.push({ id: it.id, label: it.answer, cat: catName, gIdx, solved: false }));
+            });
+            const board = shuffle(tiles);
+            let selected = [], solvedGroups = 0;
+            body.innerHTML = `<p class="text-xs text-slate-400">Select 4 terms that belong to the same psychology category.</p><div id="conn-grid" class="grid grid-cols-2 sm:grid-cols-4 gap-2"></div>`;
+            const drawConn = () => {
+              const g = $('conn-grid'); g.innerHTML = '';
+              board.forEach(t => {
+                const b = document.createElement('button'); b.type = 'button';
+                const isSel = selected.includes(t);
+                b.disabled = t.solved;
+                b.className = 'p-2 rounded-xl border text-xs font-bold text-center ' + (t.solved ? 'bg-olive-600 text-white border-olive-500' : (isSel ? 'bg-amber-500/15 border-amber-500/30' : 'bg-slate-900 border-slate-700'));
+                b.textContent = t.label;
+                b.addEventListener('click', () => {
+                  if (t.solved) return;
+                  if (selected.includes(t)) selected = selected.filter(x => x !== t);
+                  else if (selected.length < 4) selected.push(t);
+                  if (selected.length === 4) {
+                    const g0 = selected[0].gIdx;
+                    if (selected.every(x => x.gIdx === g0)) {
+                      selected.forEach(x => x.solved = true);
+                      solvedGroups++; selected = []; playTone('good');
+                      if (solvedGroups === 4) finishArcadeLevel(true, 'All 4 psychology groups connected!');
+                    } else {
+                      selected = []; playTone('bad');
+                    }
+                  }
+                  drawConn();
+                });
+                g.appendChild(b);
+              });
+            };
+            drawConn();
+          } else if (gameId === 'truefalse') {
+            const tf = TRAPS[(curLevel - 1) % TRAPS.length];
+            body.innerHTML = `
+              <blockquote class="p-3.5 rounded-xl bg-slate-950/60 border-l-4 text-sm font-medium text-slate-100">${escapeHtml(tf.stmt)}</blockquote>
+              <div class="grid grid-cols-2 gap-3">
+                <button id="tf-true" type="button" class="p-3 rounded-xl bg-olive-600 text-white font-bold text-sm">True</button>
+                <button id="tf-false" type="button" class="p-3 rounded-xl bg-slate-800 border border-slate-700 text-slate-200 font-bold text-sm">False</button>
+              </div>
+            `;
+            const answerTf = val => {
+              $('tf-true').disabled = true; $('tf-false').disabled = true;
+              finishArcadeLevel(val === tf.ans, tf.exp);
+            };
+            $('tf-true').addEventListener('click', () => answerTf(true));
+            $('tf-false').addEventListener('click', () => answerTf(false));
+          }
+        }
+
+        $('btn-open-arcade').addEventListener('click', () => {
+          $('arcade-hub').classList.remove('hidden');
+          $('arcade-stage').classList.add('hidden');
+          renderArcadeHub();
+          showView('arcade');
+          playTone('tap');
+        });
+        $('btn-arcade-back').addEventListener('click', () => { showView('setup'); renderTierUI(); });
+        $('btn-arcade-hub').addEventListener('click', () => {
+          $('arcade-stage').classList.add('hidden');
+          $('arcade-hub').classList.remove('hidden');
+          renderArcadeHub();
+        });
+        $('btn-arc-next').addEventListener('click', () => launchArcadeLevel(curGame, curLevel + 1));
+        $('btn-arc-retry').addEventListener('click', () => launchArcadeLevel(curGame, curLevel));
+      })();
 
       function handleMcqAnswer(selectedIdx) {
         if (state.answeredThisQ || !state.active) return;
