@@ -1029,6 +1029,9 @@
         </div>
 
         <div class="flex flex-wrap justify-center gap-3">
+          <button id="btn-summary-save-game" type="button" class="hidden px-5 py-3 rounded-xl bg-amber-500/15 border border-amber-500/30 text-amber-300 font-bold text-sm">
+            Save Game
+          </button>
           <button id="btn-another-sprint" type="button" class="px-5 py-3 rounded-xl bg-olive-600 text-white font-bold text-sm">
             Start Another
           </button>
@@ -1216,6 +1219,15 @@
         </div>
 
         <div id="pl-output-box" class="hidden rounded-xl bg-slate-950/70 border border-slate-800 p-4 text-sm text-slate-200 leading-relaxed pl-lesson-body"></div>
+
+        <div id="pl-psych-search-wrap" class="p-3.5 rounded-xl bg-slate-900/90 border border-slate-700 space-y-2.5">
+          <label for="pl-psych-query" class="block text-xs font-bold uppercase tracking-wider text-olive-300">Psychology Concept Search (Psychology Only)</label>
+          <div class="flex gap-2">
+            <input id="pl-psych-query" type="text" autocomplete="off" placeholder="Search any psychology term, theorist, or concept..." class="flex-1 rounded-xl bg-slate-950 border border-slate-700 text-white px-3 py-2 text-xs sm:text-sm" />
+            <button id="pl-psych-ask-btn" type="button" class="pl-pill px-4 py-2 rounded-xl bg-olive-600 text-white text-xs font-bold">Search</button>
+          </div>
+          <div id="pl-psych-answer" class="hidden rounded-xl bg-slate-950/70 border border-slate-800 p-3 text-xs sm:text-sm text-slate-200 leading-relaxed pl-lesson-body"></div>
+        </div>
       </div>
     </div>
   </div>
@@ -1577,18 +1589,33 @@
         }
         return webId;
       }
+      const FREE_LIMIT = 100;
+      const DAILY_SOLVE_LIMIT = 50;
       const FREE_ITEMS = (() => {
         const picked = [];
         const used = new Set();
-        for (let c = 0; c < CATS.length && picked.length < 50; c++) {
-          const match = ITEMS.find(q => q.catIdx === c && !used.has(q.id));
-          if (match) { used.add(match.id); picked.push(match); }
+        for (let round = 0; round < 5 && picked.length < FREE_LIMIT; round++) {
+          for (let c = 0; c < CATS.length && picked.length < FREE_LIMIT; c++) {
+            const match = ITEMS.find(q => q.catIdx === c && !used.has(q.id));
+            if (match) { used.add(match.id); picked.push(match); }
+          }
         }
-        for (let i = 0; i < ITEMS.length && picked.length < 50; i++) {
+        for (let i = 0; i < ITEMS.length && picked.length < FREE_LIMIT; i++) {
           if (!used.has(ITEMS[i].id)) { used.add(ITEMS[i].id); picked.push(ITEMS[i]); }
         }
         return picked;
       })();
+      function getTodayKey() {
+        const d = new Date();
+        return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+      }
+      function getDailySolvedCount() {
+        const today = getTodayKey();
+        if (!store.dailySolved || store.dailySolved.date !== today) {
+          store.dailySolved = { date: today, count: 0 };
+        }
+        return store.dailySolved.count;
+      }
 
       function sha256Hex(ascii) {
         function rr(v, a) { return (v >>> a) | (v << (32 - a)); }
@@ -2100,8 +2127,11 @@
         if (state.difficulty !== 'ALL') pushTier(ITEMS.filter(q => q.difficulty === state.difficulty));
         pushTier(ITEMS);
         if (state.tier === 'free') {
-          const freeFiltered = FREE_ITEMS.filter(q => (state.category === 'ALL' || q.category === state.category) && (state.difficulty === 'ALL' || q.difficulty === state.difficulty));
-          return freeFiltered.length ? freeFiltered : FREE_ITEMS;
+          const freeSolved = new Set(Array.isArray(store.freeSolvedIds) ? store.freeSolvedIds : []);
+          const remainingFree = FREE_ITEMS.filter(q => !freeSolved.has(q.id));
+          if (!remainingFree.length) return [];
+          const freeFiltered = remainingFree.filter(q => (state.category === 'ALL' || q.category === state.category) && (state.difficulty === 'ALL' || q.difficulty === state.difficulty));
+          return freeFiltered.length ? freeFiltered : remainingFree;
         }
         return orderedPool;
       }
@@ -2178,7 +2208,21 @@
           state.fiveMinPromptShown = false;
         }
 
+        if (getDailySolvedCount() >= DAILY_SOLVE_LIMIT) {
+          $('gate-deny-msg').textContent = `Daily Limit Reached (${DAILY_SOLVE_LIMIT}/${DAILY_SOLVE_LIMIT} questions solved today). Come back tomorrow!`;
+          $('gate-deny-msg').classList.remove('hidden');
+          playTone('bad');
+          showView('setup');
+          return;
+        }
         state.pool = buildOrderedPool(mistakeDrill);
+        if (state.tier === 'free' && !mistakeDrill && state.pool.length === 0) {
+          $('gate-deny-msg').textContent = `Free Trial Complete (${FREE_LIMIT}/${FREE_LIMIT} free questions solved). Upgrade to Subscription for unlimited access!`;
+          $('gate-deny-msg').classList.remove('hidden');
+          playTone('bad');
+          showView('setup');
+          return;
+        }
         state.poolIndex = (resumeData && typeof resumeData.poolIndex === 'number') ? resumeData.poolIndex : 0;
         state.missedThisSprint = [];
         state.active = true;
@@ -2297,6 +2341,21 @@
       function recordResult(isCorrect) {
         state.solved++;
         store.totalAnswered++;
+        const today = getTodayKey();
+        if (!store.dailySolved || store.dailySolved.date !== today) store.dailySolved = { date: today, count: 0 };
+        store.dailySolved.count++;
+        if (state.tier === 'free' && !state.mistakeDrill) {
+          if (!Array.isArray(store.freeSolvedIds)) store.freeSolvedIds = [];
+          if (!store.freeSolvedIds.includes(state.currentQ.id)) store.freeSolvedIds.push(state.currentQ.id);
+        }
+        if (state.activeUnitKey && state.currentQ) {
+          try {
+            const uSolved = JSON.parse(localStorage.getItem('pl_unit_solved_v1') || '{}');
+            if (!Array.isArray(uSolved[state.activeUnitKey])) uSolved[state.activeUnitKey] = [];
+            if (!uSolved[state.activeUnitKey].includes(state.currentQ.id)) uSolved[state.activeUnitKey].push(state.currentQ.id);
+            localStorage.setItem('pl_unit_solved_v1', JSON.stringify(uSolved));
+          } catch (e) {}
+        }
         const q = state.currentQ;
         if (isCorrect) {
           state.correct++;
@@ -2334,7 +2393,12 @@
         $('feedback-explanation').textContent = q.explanation;
 
         state.autoAdvanceTimeout = setTimeout(() => {
-          if (state.active) loadNextQuestion();
+          if (!state.active) return;
+          if (getDailySolvedCount() >= DAILY_SOLVE_LIMIT) {
+            finishSprint('Daily 50-question limit reached! Save your progress or review your scorecard.');
+            return;
+          }
+          loadNextQuestion();
         }, 2200);
       }
 
@@ -2429,7 +2493,7 @@
         finishSprint();
       });
 
-      function finishSprint() {
+      function finishSprint(customSubheading) {
         state.active = false;
         clearTimers();
         if (hasNativeBridge) {
@@ -2442,9 +2506,10 @@
         $('sum-accuracy').textContent = `${acc}%`;
         $('sum-streak').textContent = state.bestStreak;
         $('sum-score').textContent = state.score;
-        $('summary-subheading').textContent = state.durationMins > 0
-          ? `Completed ${state.durationMins}-minute session (${state.correct}/${state.solved} correct).`
-          : `Completed ${state.solved} practice questions.`;
+        $('summary-subheading').textContent = customSubheading || (state.durationMins > 0
+          ? `Completed ${state.durationMins}-minute session (${state.correct}/${state.solved} correct). Save your progress or start another!`
+          : `Completed ${state.solved} practice questions.`);
+        $('btn-summary-save-game').classList.toggle('hidden', state.tier !== 'pro');
 
         const missedWrap = $('summary-missed-wrap');
         const missedList = $('summary-missed-list');
@@ -2515,6 +2580,28 @@
         store.savedGame = null;
         saveStore(store);
         renderTierUI();
+      });
+      $('btn-summary-save-game').addEventListener('click', () => {
+        if (state.tier !== 'pro') return;
+        store.savedGame = {
+          durationMins: state.durationMins,
+          mode: state.mode,
+          category: state.category,
+          difficulty: state.difficulty,
+          timeLeftSec: state.timeLeftSec > 0 ? state.timeLeftSec : (state.durationMins * 60),
+          totalSprintSec: state.totalSprintSec,
+          elapsedSec: state.elapsedSec,
+          solved: state.solved,
+          correct: state.correct,
+          streak: state.streak,
+          bestStreak: state.bestStreak,
+          score: state.score,
+          customPool: state.customPool,
+          poolIndex: state.poolIndex
+        };
+        saveStore(store);
+        $('btn-summary-save-game').textContent = 'Saved ✓';
+        playTone('done');
       });
       $('btn-another-sprint').addEventListener('click', () => { showView('setup'); renderTierUI(); });
       $('btn-summary-home').addEventListener('click', () => { showView('landing'); renderTierUI(); });
@@ -2835,7 +2922,10 @@
           $('pl-m-box').classList.add('hidden');
           state.durationMins = 5;
           state.mode = 'mcq';
-          state.customPool = (Array.isArray(activeReadingMcqs) && activeReadingMcqs.length) ? activeReadingMcqs : null;
+          const uKey = getUnitBankKey();
+          state.activeUnitKey = uKey;
+          const unsolved = getUnsolvedUnitMcqs(uKey);
+          state.customPool = unsolved.length ? unsolved : ((Array.isArray(activeReadingMcqs) && activeReadingMcqs.length) ? activeReadingMcqs : null);
           syncDurationAndModeButtons();
           startSprint(false, null);
         });
@@ -2859,6 +2949,7 @@
 
         function inlineMd(s) {
           return escapeHtml(s)
+            .replace(/&lt;br\s*\/?&gt;/gi, '<br>')
             .replace(/`([^`]+)`/g, '<code>$1</code>')
             .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')
             .replace(/\*([^*]+)\*/g, '<em>$1</em>');
@@ -2992,8 +3083,8 @@
         function parseReadingAndMcqs(rawText, unitLabel) {
           const marker = '===UGC_MCQS_JSON===';
           const idx = rawText.indexOf(marker);
-          if (idx === -1) return { md: rawText.trim(), mcqs: null };
-          const md = rawText.slice(0, idx).trim();
+          if (idx === -1) return { md: rawText.replace(/\n+---\s*\n+(?:\*\*)?Study Prompt:[\s\S]*$/i, '').replace(/\n+(?:\*)?Working through this prompt[\s\S]*$/i, '').trim(), mcqs: null };
+          const md = rawText.slice(0, idx).replace(/\n+---\s*\n+(?:\*\*)?Study Prompt:[\s\S]*$/i, '').replace(/\n+(?:\*\*)?Study Prompt:[\s\S]*$/i, '').trim();
           const jsonPart = rawText.slice(idx + marker.length).replace(/```json|```/gi, '').trim();
           try {
             const arr = JSON.parse(jsonPart);
@@ -3077,7 +3168,7 @@
 - Numbered conceptual sections (1., 2., 3.) and Part 1 / Part 2 dividers
 - Simple concrete example (e.g., hypothetical test score or research study)
 - **Important principle:** callout
-- **NET Fact:** high-yield exam trap or theorist-year milestone (e.g., Cronbach & Meehl, 1955).`;
+- **NET Fact:** high-yield exam trap or theorist-year milestone (e.g., Cronbach & Meehl, 1955).\nDo NOT include HTML <br> tags, do NOT include a 'Study Prompt', and do NOT add any closing summary or motivational paragraph at the end.`;
 
           const promptMap = {
             lesson: `Write a Deep Learning lesson for ${trackName} — ${unit}.
@@ -3087,7 +3178,7 @@ ${lessonFormatRules}
 
 After the lesson, output the exact line:
 ===UGC_MCQS_JSON===
-Followed by a valid JSON array of 6 challenging UGC NET / JRF level MCQs derived strictly from the reading above. Format each item as: {"question":"...","options":["...","...","...","..."],"correctIdx":0,"explanation":"..."}`,
+Followed by a valid JSON array of 20 challenging UGC NET / JRF level MCQs derived strictly from the reading above. Format each item as: {"question":"...","options":["...","...","...","..."],"correctIdx":0,"explanation":"..."}`,
             compare: `Write a structured English-only Theory Comparison for ${trackName} — ${unit} using ## headings, numbered contrasts, concrete examples, **Important principle:**, and **NET Fact:** callouts.`
           };
           $('pl-gen-btn').disabled = true;
@@ -3140,6 +3231,7 @@ Followed by a valid JSON array of 6 challenging UGC NET / JRF level MCQs derived
             const parsed = parseReadingAndMcqs(rawText, unit);
             activeReadingMcqs = parsed.mcqs;
 
+            if (parsed.mcqs) appendToUnitMcqBank(getUnitBankKey(), parsed.mcqs);
             vault[vKey] = { track: plTrack, unit, mode: plMode, md: parsed.md, mcqs: parsed.mcqs, savedAt: Date.now() };
             saveVault(vault);
             $('pl-refresh-btn').classList.remove('hidden');
@@ -3162,6 +3254,96 @@ Followed by a valid JSON array of 6 challenging UGC NET / JRF level MCQs derived
             $('pl-gen-btn').textContent = 'Load / Generate Unit';
           }
         }
+
+
+        const UNIT_BANK_KEY = 'pl_unit_mcqs_v1';
+        function getUnitBankKey() { return `${plTrack}|${unitSel.value}`; }
+        function appendToUnitMcqBank(unitKey, newMcqs) {
+          if (!Array.isArray(newMcqs) || !newMcqs.length) return [];
+          try {
+            const bank = JSON.parse(localStorage.getItem(UNIT_BANK_KEY) || '{}');
+            const existing = Array.isArray(bank[unitKey]) ? bank[unitKey] : [];
+            const seenQ = new Set(existing.map(x => (x.definition || '').trim().toLowerCase()));
+            newMcqs.forEach(m => {
+              const k = (m.definition || '').trim().toLowerCase();
+              if (k && !seenQ.has(k) && existing.length < 500) {
+                seenQ.add(k);
+                existing.push(m);
+              }
+            });
+            bank[unitKey] = existing;
+            localStorage.setItem(UNIT_BANK_KEY, JSON.stringify(bank));
+            return existing;
+          } catch (e) { return newMcqs; }
+        }
+        function getUnsolvedUnitMcqs(unitKey) {
+          try {
+            const bank = JSON.parse(localStorage.getItem(UNIT_BANK_KEY) || '{}');
+            const all = Array.isArray(bank[unitKey]) ? bank[unitKey] : [];
+            const uSolved = JSON.parse(localStorage.getItem('pl_unit_solved_v1') || '{}');
+            const solvedSet = new Set(Array.isArray(uSolved[unitKey]) ? uSolved[unitKey] : []);
+            return all.filter(q => !solvedSet.has(q.id));
+          } catch (e) { return []; }
+        }
+
+        const PSYCH_KEYWORDS = /psych|cognit|behav|freud|skinner|pavlov|piaget|vygotsky|erikson|maslow|rogers|bandura|jung|adler|cronbach|meehl|spearman|thurstone|gardner|sternberg|kohlberg|bowlby|ainsworth|beck|ellis|memory|learning|perception|attention|emotion|motivation|personality|intelligence|validity|reliability|norm|anova|chi|correlation|regression|hypothesis|sampling|neuro|brain|synapse|neuron|cortex|limbic|dopamine|serotonin|dsm|icd|schizo|depress|anxiety|ocd|ptsd|therapy|counsel|social|attitude|conformity|obedience|milgram|asch|zimbardo|gestalt|wundt|james|titchener|watson|thorndike|tolman|hull|stress|coping|locus|attribution|heuristic|bias|schema|statist|test|scale|psychometr/i;
+
+        $('pl-psych-ask-btn').addEventListener('click', async () => {
+          const q = $('pl-psych-query').value.trim();
+          const ansBox = $('pl-psych-answer');
+          if (!q) return;
+          ansBox.classList.remove('hidden');
+
+          // Check local 10,500-item Q-bank first
+          const ql = q.toLowerCase();
+          const localMatches = ITEMS.filter(it => it.answer.toLowerCase().includes(ql) || it.definition.toLowerCase().includes(ql)).slice(0, 4);
+          if (!PSYCH_KEYWORDS.test(q) && localMatches.length === 0) {
+            ansBox.innerHTML = '<p class="text-amber-300">Psychology Only: Please ask a question related to psychology, theorists, research methods, statistics, or psychometrics.</p>';
+            playTone('bad');
+            return;
+          }
+
+          const apiKey = keyInput.value.trim() || (localStorage.getItem('pl_groq_api_key') || '');
+          if (!apiKey) {
+            if (localMatches.length) {
+              ansBox.innerHTML = mdToSafeHtml(localMatches.map((m, i) => `### ${i + 1}. ${m.answer}\n${m.definition}\n- **NET Fact:** ${m.explanation || m.category}`).join('\n\n'));
+              playTone('done');
+            } else {
+              ansBox.innerHTML = '<p class="text-slate-300">No exact local match found. Save a Groq API key above for live psychology explanations.</p>';
+            }
+            return;
+          }
+
+          $('pl-psych-ask-btn').disabled = true;
+          ansBox.innerHTML = '<p class="text-slate-400">Searching psychology knowledge base...</p>';
+          try {
+            const r = await fetch('https://api.groq.com/openai/v1/chat/completions', {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json', 'Authorization': `Bearer ${apiKey}` },
+              body: JSON.stringify({
+                model: 'openai/gpt-oss-120b',
+                temperature: 0.25,
+                max_tokens: 900,
+                messages: [
+                  { role: 'system', content: 'You are a strict psychology-only academic assistant for UGC NET / JRF and CUET-PG. ONLY answer psychology, neuroscience, psychometrics, and research statistics questions in clear English. If the query is not about psychology, reply exactly: "Psychology Only: Please ask a psychology-related question."' },
+                  { role: 'user', content: q }
+                ]
+              })
+            });
+            const d = await r.json();
+            const txt = (d.choices && d.choices[0] && d.choices[0].message && d.choices[0].message.content) || '';
+            ansBox.innerHTML = mdToSafeHtml(txt || 'No answer returned.');
+            playTone('done');
+          } catch (e) {
+            if (localMatches.length) {
+              ansBox.innerHTML = mdToSafeHtml(localMatches.map((m, i) => `### ${i + 1}. ${m.answer}\n${m.definition}`).join('\n\n'));
+            } else {
+              ansBox.innerHTML = `<p class="text-rose-300">Search failed: ${escapeHtml(e.message || 'Network error')}</p>`;
+            }
+          } finally {
+            $('pl-psych-ask-btn').disabled = false;
+          }
+        });
 
         $('pl-gen-btn').addEventListener('click', () => runModuleLoad(false));
         $('pl-refresh-btn').addEventListener('click', () => runModuleLoad(true));
