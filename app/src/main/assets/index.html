@@ -1687,6 +1687,16 @@
           </div>
         </div>
 
+        
+        <!-- CATEGORY-FIRST 11+11 HUB (Subscription Only) -->
+        <div id="sub-cat-hub" class="hidden space-y-3 py-1">
+          <div class="flex items-center justify-between gap-2">
+            <span class="text-xs font-bold uppercase tracking-wider text-slate-400">20 Categories + UGC NET &amp; CUET-PG (11 + 11)</span>
+            <span id="sub-cat-total-badge" class="text-[11px] font-bold text-olive-300">1+ Year / Category</span>
+          </div>
+          <div id="sub-cat-grid" class="sub-cat-grid"></div>
+        </div>
+
         <!-- Subscription Games Arcade Launcher (No Focus Lock Requirement) -->
         <div id="pl-arcade-card" class="hidden hub-feature-card">
           <div>
@@ -1760,7 +1770,7 @@
         </div>
 
         <!-- Category & Difficulty -->
-        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-5">
+        <div id="cat-diff-row" class="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-5">
           <div>
             <label for="select-category" class="block text-xs font-semibold uppercase tracking-wider text-slate-400 mb-1.5">Category</label>
             <select id="select-category" class="w-full rounded-xl bg-slate-900 border border-slate-700/80 text-slate-100 text-sm px-3 py-2.5">
@@ -2132,6 +2142,194 @@
       </div>
     </section>
 
+
+    <!-- VIEW 6: CATEGORY -> 12 PROGRESSIVE LEVELS -->
+    <section id="view-cat-levels" class="hidden flex-1 flex flex-col">
+      <header class="app-header">
+        <button id="btn-cat-levels-back" type="button" class="calm-back-link">← Back</button>
+        <div id="cat-levels-title" class="app-header-title truncate">Category</div>
+        <div class="flex items-center gap-1">
+          <button id="btn-cat-music" type="button" title="Toggle Music" class="calm-icon-btn text-xs font-bold">🔊</button>
+          <button id="btn-cat-settings" type="button" aria-label="Settings" class="calm-icon-btn">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.6.85 1 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+          </button>
+        </div>
+      </header>
+      <div class="flex-1 overflow-y-auto space-y-3 py-2">
+        <div class="lh-section-card flex items-center justify-between gap-2">
+          <div>
+            <div id="cat-levels-subtitle" class="text-sm font-bold">12 Progressive Levels • 372 Modules</div>
+            <div class="text-xs text-slate-400">Over 1 full year of reading material &amp; references</div>
+          </div>
+          <span id="cat-levels-pct" class="pl-pill px-2.5 py-1 rounded-full bg-olive-600/20 border border-olive-500/30 text-xs font-bold">0/372</span>
+        </div>
+        <div id="cat-levels-list" class="space-y-2.5"></div>
+      </div>
+    </section>
+
+    <!-- VIEW 7: INSIDE LEVEL -> DEEP READING (DND + PINNING), MCQs & 7 PROGRESSIVE ARCADES -->
+    <section id="view-level-hub" class="hidden flex-1 flex flex-col">
+      <header class="app-header">
+        <button id="btn-lh-back" type="button" class="calm-back-link">← Back</button>
+        <div id="lh-title" class="app-header-title truncate">Level 1</div>
+        <div class="flex items-center gap-1">
+          <button id="btn-lh-music" type="button" title="Toggle Music" class="calm-icon-btn text-xs font-bold">🔊</button>
+          <button id="btn-lh-settings" type="button" aria-label="Settings" class="calm-icon-btn">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.6.85 1 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+          </button>
+        </div>
+      </header>
+
+      <div class="flex-1 overflow-y-auto space-y-3.5 py-2">
+        <!-- 1. Deep Reading Card (Requires DND + App Pinning) -->
+        <div class="lh-section-card space-y-3">
+          <div class="flex items-center justify-between gap-2">
+            <div>
+              <div class="text-sm font-bold">Deep Reading (3+ Pages)</div>
+              <div class="text-xs text-slate-400">31 Daily Modules &bull; Theory, Paradigms &amp; References</div>
+            </div>
+            <span id="lh-read-count" class="text-xs font-bold text-olive-300">0/31 Read</span>
+          </div>
+
+          <div>
+            <label for="lh-module-select" class="block text-[11px] font-bold uppercase tracking-wider text-slate-400 mb-1">Select Reading Module (1&ndash;31)</label>
+            <select id="lh-module-select" class="w-full rounded-xl bg-slate-900 border border-slate-700 text-slate-100 text-xs sm:text-sm px-3 py-2"></select>
+          </div>
+
+          <!-- DND + App Pinning Lock Gate -->
+          <div id="lh-focus-gate" class="p-3 rounded-xl bg-slate-900/80 border border-amber-500/30 space-y-2">
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-[11px] font-bold uppercase tracking-wider text-amber-300">Deep Reading Lock Requirements</span>
+              <span id="lh-gate-pill" class="text-[11px] font-bold px-2 py-0.5 rounded-md bg-rose-500/15 text-rose-300 border border-rose-500/40">Locked</span>
+            </div>
+            <div id="lh-browser-note" class="hidden text-xs text-slate-400">
+              Android APK enforces real DND &amp; App Pinning. Browser preview mode ready.
+            </div>
+            <div id="lh-native-controls" class="space-y-2">
+              <div class="flex items-center justify-between gap-2">
+                <span id="lh-dnd-status" class="text-xs font-medium">Do Not Disturb: OFF</span>
+                <button id="btn-lh-dnd" type="button" class="px-3 py-1 rounded-lg bg-olive-600 text-white text-xs font-bold">Turn On DND</button>
+              </div>
+              <div class="flex items-center justify-between gap-2">
+                <span id="lh-pin-status" class="text-xs font-medium">App Pinning: NOT PINNED</span>
+                <button id="btn-lh-pin" type="button" class="px-3 py-1 rounded-lg bg-olive-600 text-white text-xs font-bold">Pin App Now</button>
+              </div>
+            </div>
+          </div>
+
+          <p id="lh-gate-deny" class="hidden text-xs text-rose-300 font-semibold">
+            Turn on Do Not Disturb and Pin this app first to open Deep Reading.
+          </p>
+
+          <button id="btn-start-deep-read" type="button" class="hub-primary-btn">
+            Start Deep Reading (3+ Pages) &rarr;
+          </button>
+        </div>
+
+        <!-- 2. Critical MCQs Card (Non-Repeating From What You Read) -->
+        <div class="lh-section-card space-y-2.5">
+          <div class="flex items-center justify-between gap-2">
+            <div>
+              <div class="text-sm font-bold">Critical MCQs (From Reading)</div>
+              <div class="text-xs text-slate-400">20 non-repeating analytical questions from this module</div>
+            </div>
+            <span id="lh-mcq-badge" class="text-xs font-bold text-olive-300">Ready</span>
+          </div>
+          <button id="btn-start-level-mcq" type="button" class="hub-primary-btn">
+            Start Critical MCQs &rarr;
+          </button>
+        </div>
+
+        <!-- 3. 7 Progressive Arcades Card -->
+        <div class="lh-section-card space-y-2.5">
+          <div class="flex items-center justify-between gap-2">
+            <div>
+              <div class="text-sm font-bold">7 Progressive Arcades</div>
+              <div class="text-xs text-slate-400">Complete each game to unlock the next</div>
+            </div>
+            <span id="lh-arc-progress" class="text-xs font-bold text-olive-300">0/7 Done</span>
+          </div>
+          <div id="lh-arcade-grid" class="lh-arcade-grid"></div>
+        </div>
+
+        <!-- Unlock Next Level Action -->
+        <button id="btn-lh-unlock-next" type="button" class="w-full py-3 px-4 rounded-xl bg-slate-900 border border-slate-700 text-xs font-bold">
+          Mark Level Complete &amp; Unlock Next Level &rarr;
+        </button>
+      </div>
+    </section>
+
+    <!-- VIEW 8: 3-PAGE DEEP READER (IN-PLACE SAVE WITHOUT EXITING) -->
+    <section id="view-deep-reader" class="hidden flex-1 flex flex-col">
+      <header class="app-header">
+        <button id="btn-dr-back" type="button" class="calm-back-link">← Level</button>
+        <div id="dr-header-title" class="app-header-title truncate">Deep Reading</div>
+        <button id="btn-dr-save" type="button" class="pl-pill px-3 py-1 rounded-full bg-olive-600 text-white text-xs font-bold">
+          Save Progress
+        </button>
+      </header>
+
+      <div class="flex items-center justify-between gap-2 py-2 border-b border-slate-800/40 text-xs">
+        <span id="dr-module-badge" class="font-bold text-olive-300">Module 1 / 31</span>
+        <div class="flex items-center gap-1.5">
+          <button type="button" data-drpage="0" class="dr-page-pill px-2.5 py-1 rounded-full font-bold text-xs bg-olive-600 text-white">Page 1</button>
+          <button type="button" data-drpage="1" class="dr-page-pill px-2.5 py-1 rounded-full font-bold text-xs bg-slate-800 text-slate-300">Page 2</button>
+          <button type="button" data-drpage="2" class="dr-page-pill px-2.5 py-1 rounded-full font-bold text-xs bg-slate-800 text-slate-300">Page 3</button>
+        </div>
+      </div>
+
+      <div id="dr-scroll-body" class="flex-1 overflow-y-auto py-3 space-y-3">
+        <div id="dr-page-content" class="dr-page-card"></div>
+      </div>
+
+      <div class="pt-2 border-t border-slate-800/40 space-y-2">
+        <div id="dr-save-toast" class="hidden text-center text-xs font-bold text-emerald-400">
+          Progress Saved ✓ (Continuing in-place — no exit required)
+        </div>
+        <div class="flex items-center justify-between gap-2">
+          <button id="btn-dr-prev" type="button" class="px-4 py-2.5 rounded-xl bg-slate-800 text-slate-200 text-xs font-bold">← Prev</button>
+          <button id="btn-dr-quiz-now" type="button" class="flex-1 px-3 py-2.5 rounded-xl bg-amber-500/15 border border-amber-500/40 text-amber-300 text-xs font-bold">
+            Quiz From Reading →
+          </button>
+          <button id="btn-dr-next" type="button" class="px-4 py-2.5 rounded-xl bg-olive-600 text-white text-xs font-bold">Next →</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIEW 9: NON-REPEATING CRITICAL MCQs (FROM WHAT YOU READ) -->
+    <section id="view-level-mcq" class="hidden flex-1 flex flex-col">
+      <header class="app-header">
+        <button id="btn-lm-back" type="button" class="calm-back-link">← Level</button>
+        <div id="lm-title" class="app-header-title truncate">Critical MCQs</div>
+        <button id="btn-lm-save" type="button" class="pl-pill px-3 py-1 rounded-full bg-olive-600 text-white text-xs font-bold">
+          Save Progress
+        </button>
+      </header>
+      <div class="flex-1 overflow-y-auto py-3 space-y-3">
+        <div class="flex items-center justify-between text-xs font-bold">
+          <span id="lm-counter">Question 1 / 20</span>
+          <span id="lm-score" class="text-olive-300">Score: 0</span>
+        </div>
+        <div id="lm-card" class="lh-section-card space-y-3">
+          <div id="lm-q-type" class="text-[11px] font-bold uppercase tracking-wider text-amber-400">Analytical MCQ</div>
+          <p id="lm-q-stem" class="text-sm font-bold leading-relaxed"></p>
+          <div id="lm-options" class="space-y-2"></div>
+          <div id="lm-rationale" class="hidden p-3 rounded-xl bg-slate-900/70 border border-slate-700 text-xs leading-relaxed"></div>
+        </div>
+        <div id="lm-save-toast" class="hidden text-center text-xs font-bold text-emerald-400">
+          MCQ Progress Saved ✓
+        </div>
+      </div>
+      <div class="pt-2 border-t border-slate-800/40 flex items-center gap-2">
+        <button id="btn-lm-next" type="button" class="hidden flex-1 py-2.5 rounded-xl bg-olive-600 text-white text-sm font-bold">
+          Next Question →
+        </button>
+        <button id="btn-lm-fresh" type="button" class="py-2.5 px-4 rounded-xl bg-slate-800 text-slate-200 text-xs font-bold">
+          New 20 Questions (Non-Repeating)
+        </button>
+      </div>
+    </section>
+
   </main>
 
   <!-- SETTINGS MODAL -->
@@ -2238,7 +2436,10 @@
           </div>
         </div>
         <div>
-          <label for="pl-part-select" class="block text-xs font-semibold uppercase tracking-wider text-slate-400 mb-1.5">Unit Part (1&ndash;10 &bull; 3+ Pages Each)</label>
+          <div class="flex items-center justify-between gap-2 mb-1.5 flex-wrap">
+            <label for="pl-part-select" class="text-xs font-semibold uppercase tracking-wider text-slate-400">Unit Part (1&ndash;37 &bull; 370 Parts / 1+ Year)</label>
+            <span id="pl-year-progress" class="text-[11px] font-bold text-olive-300">0 / 370 Parts Completed</span>
+          </div>
           <select id="pl-part-select" class="rounded-xl bg-slate-900 border border-slate-700 text-slate-100 text-xs sm:text-sm px-3 py-2 w-full"></select>
         </div>
 
@@ -2621,7 +2822,11 @@
         sprint: $('view-sprint'),
         summary: $('view-summary'),
         stats: $('view-stats'),
-        arcade: $('view-arcade')
+        arcade: $('view-arcade'),
+        catLevels: $('view-cat-levels'),
+        levelHub: $('view-level-hub'),
+        deepReader: $('view-deep-reader'),
+        levelMcq: $('view-level-mcq')
       };
       function showView(name) {
         Object.keys(views).forEach(k => views[k].classList.toggle('hidden', k !== name));
@@ -2823,31 +3028,34 @@
         $('game-setup-card').classList.remove('hidden');
 
         if (isProTab) {
-          $('setup-heading').textContent = 'Subscription';
+          $('setup-heading').textContent = 'Categories';
           $('pro-plan-pill').textContent = PLAN_LABELS[store.proPlan || '1m'] || '1 Month';
           $('pro-plan-pill').classList.remove('hidden');
           $('btn-view-agreement').classList.remove('hidden');
-          $('duration-section').classList.remove('hidden');
-          $('mode-section').classList.remove('hidden');
-          $('pro-focus-section').classList.remove('hidden');
-          $('pl-launch-card').classList.remove('hidden');
-          $('pl-arcade-card').classList.remove('hidden');
-          if (store.savedGame) {
-            $('pro-saved-banner').classList.remove('hidden');
-            $('saved-meta-text').textContent = `${store.savedGame.category === 'ALL' ? 'Mixed' : store.savedGame.category} • ${formatTime(store.savedGame.timeLeftSec)} left`;
-          } else {
-            $('pro-saved-banner').classList.add('hidden');
-          }
-        } else {
-          $('setup-heading').textContent = 'Free Game';
-          $('pro-plan-pill').classList.add('hidden');
-          $('btn-view-agreement').classList.add('hidden');
+          if ($('sub-cat-hub')) $('sub-cat-hub').classList.remove('hidden');
+          if ($('cat-diff-row')) $('cat-diff-row').classList.add('hidden');
           $('duration-section').classList.add('hidden');
           $('mode-section').classList.add('hidden');
           $('pro-focus-section').classList.add('hidden');
           $('pl-launch-card').classList.add('hidden');
           $('pl-arcade-card').classList.add('hidden');
           $('pro-saved-banner').classList.add('hidden');
+          if ($('gate-deny-msg')) $('gate-deny-msg').classList.add('hidden');
+          if ($('start-actions-row')) $('start-actions-row').classList.add('hidden');
+          if (typeof window.renderSubCatHub === 'function') window.renderSubCatHub();
+        } else {
+          $('setup-heading').textContent = 'Free Game';
+          $('pro-plan-pill').classList.add('hidden');
+          $('btn-view-agreement').classList.add('hidden');
+          if ($('sub-cat-hub')) $('sub-cat-hub').classList.add('hidden');
+          if ($('cat-diff-row')) $('cat-diff-row').classList.remove('hidden');
+          $('duration-section').classList.add('hidden');
+          $('mode-section').classList.add('hidden');
+          $('pro-focus-section').classList.add('hidden');
+          $('pl-launch-card').classList.add('hidden');
+          $('pl-arcade-card').classList.add('hidden');
+          $('pro-saved-banner').classList.add('hidden');
+          if ($('start-actions-row')) $('start-actions-row').classList.remove('hidden');
         }
         const contBtn = $('btn-continue-game');
         if (contBtn) {
@@ -4481,16 +4689,66 @@
         };
 
         const UNIT_PART_TOPICS = {
-          1: ['Classical & Indian Philosophical Roots','Schools: Structuralism to Humanism','Neurophilosophy & Consciousness','Epistemology & Paradigms in Psychology','Yoga, Vedanta & Buddhist Psychology','Sufism & Integral Psychology','Indigenous & Cultural Perspectives','Systems & Ecological Approaches','Contemporary Cognitive Revolution','Synthesis & UGC NET Critical Debates'],
-          2: ['Quantitative vs Qualitative Paradigms','Sampling Designs & Power Analysis','Experimental & Quasi-Experimental Designs','Between, Within & Factorial Designs','Correlation, Regression & Factor Analysis','ANOVA, MANOVA & Non-Parametric Tests','Psychometric Scaling & Reliability','Validity Frameworks & Item Response Theory','Qualitative Methods: Grounded Theory & IPA','Ethical Research Conduct & Critical Traps'],
-          3: ['Classical Test Theory & Error Variance','Norm-Referenced vs Criterion Testing','Intelligence & Aptitude Test Construction','Personality Inventories & Projective Tests','Standardization, Norms & Bias Control','Item Analysis: Difficulty & Discrimination','Computerized Adaptive Testing (CAT)','Neuropsychological & Clinical Batteries','Organizational & Career Assessment','Test Evaluation & NET Psychometric Traps'],
-          4: ['Neuron, Synapses & Neurotransmitters','CNS, ANS & Cortical Localization','Brain Imaging: fMRI, PET, EEG & TMS','Sensory Transduction & Visual Pathways','Auditory, Vestibular & Somatosensory Systems','Endocrine System & HPA Axis Stress','Genetics, Epigenetics & Behavior','Sleep Stages, Circadian Rhythms & Disorders','Neuroplasticity & Brain Damage Recovery','Clinical Neuropsychology & NET Traps'],
-          5: ['Attention: Selective, Divided & Bottleneck','Signal Detection & Perceptual Organization','Depth, Motion & Perceptual Constancies','Classical Conditioning & Rescorla-Wagner','Operant Conditioning & Schedules','Observational & Latent Learning','Memory Models: Atkinson-Shiffrin & Working','Long-Term Memory, Schemas & Forgetting','Problem Solving, Heuristics & Biases','Language, Concepts & Critical Synthesis'],
-          6: ['Drive, Arousal & Homeostatic Theories','Maslow, Self-Determination & Intrinsic','Achievement Motivation & Attribution','Emotion: James-Lange to Schachter-Singer','Cognitive Appraisal & Affective Neuroscience','Emotional Intelligence & Regulation','Stress Models: Selye & Lazarus-Folkman','Coping Strategies & Resilience','Well-Being, Flow & Positive Psychology','Motivational Conflicts & NET Exam Traps'],
-          7: ['Spearman, Thurstone & Cattell-Horn-Carroll','Sternberg Triarchic & Gardner Multiple','Biological & Cross-Cultural Intelligence','Freudian Psychoanalysis & Defense','Neo-Freudians: Jung, Adler, Horney, Erikson','Trait Theories: Allport, Cattell, Eysenck, Big 5','Behavioral & Social-Cognitive Personality','Humanistic & Existential Personality','Creativity: Guilford, Torrance & Investment','Personality Assessment & Critical Cases'],
-          8: ['Social Perception, Schemas & Attribution','Attitudes, Persuasion & Cognitive Dissonance','Social Influence: Conformity & Obedience','Group Dynamics, Polarization & Groupthink','Prejudice, Stereotyping & Contact Hypothesis','Prosocial Behavior & Bystander Effect','Aggression Theories & Deindividuation','Interpersonal Attraction & Close Relationships','Leadership & Organizational Behavior','Applied Social & Environmental Traps'],
-          9: ['Prenatal, Infancy & Attachment Theories','Piagetian Cognitive Development','Vygotsky Sociocultural & Information Processing','Moral Development: Kohlberg & Gilligan','Adolescence, Identity & Erikson Stages','Adulthood, Aging & Neurocognitive Change','DSM-5-TR & ICD-11 Diagnostic Frameworks','Mood, Anxiety, OCD & Trauma Disorders','Schizophrenia, Personality & Neurodevelopmental','Evidence-Based Psychotherapies & Ethics'],
-          10: ['Health Psychology & Biopsychosocial Model','Chronic Illness, Pain & Psycho-Oncology','Counseling Process, Microskills & Ethics','Career Counseling & School Psychology','Organizational Culture, Motivation & Burnout','Work Stress, Ergonomics & Selection','Forensic & Correctional Psychology','Sports, Peak Performance & Rehabilitation','Community Mental Health & Prevention','Integrated Applied Case Synthesis']
+          1: [
+            'Classical Greek & Indian Philosophical Roots','Structuralism: Wundt & Titchener','Functionalism: William James & Dewey','Behaviorism: Watson, Pavlov & Skinner','Gestalt Psychology: Wertheimer, Koffka & Kohler','Classical Psychoanalysis: Freud','Neo-Freudians: Jung, Adler, Horney & Sullivan','Humanistic & Existential Psychology','Cognitive Revolution & Information Processing','Neurophilosophy & Mind-Brain Problem',
+            'Epistemology: Positivism vs Post-Positivism','Social Constructionism & Critical Psychology','Vedic & Upanishadic Psychology (Atman/Manas)','Sankhya Philosophy: Purusha, Prakriti & Gunas','Patanjali Yoga Sutras & Ashtanga Yoga','Buddhist Psychology: Abhidhamma & Mindfulness','Jain Psychology: Syadvada & Anekantavada','Sufism & Transpersonal Psychology','Sri Aurobindo & Integral Psychology','Gandhian Non-Violence & Applied Ethics',
+            'Indigenous Psychology: Sinha & Paranjpe','Cross-Cultural vs Cultural Psychology','Bronfenbrenner Ecological Systems','Cybernetics & General Systems Theory','Evolutionary Psychology & Adaptation','Feminist Psychology & Standpoint Theory','Phenomenology: Husserl & Merleau-Ponty','Hermeneutics & Narrative Psychology','History of Psychology in India (1916–Present)','Consciousness: Altered States & Meditation',
+            'Determinism vs Free Will Debates','Reductionism vs Holism in Research','Idiographic vs Nomothetic Traditions','Ethics in Historical Psychological Studies','Integrative Mind-Body Paradigms','Comparative East-West Self Models','Unit 1 Synthesis & UGC NET Critical Debates'
+          ],
+          2: [
+            'Scientific Method & Hypothesis Formulation','Variables: IV, DV, Extraneous & Confounding','Quantitative vs Qualitative Paradigms','Probability Sampling: Simple, Stratified, Cluster','Non-Probability Sampling & Bias Control','Sample Size Estimation & Statistical Power','Experimental Designs: Pre-Test Post-Test','Randomized Block & Latin Square Designs','Factorial Designs: Main Effects & Interactions','Within-Subjects & Counterbalancing',
+            'Quasi-Experimental & Interrupted Time-Series','Single-Subject Designs (ABA, Multiple Baseline)','Ex Post Facto & Correlational Research','Survey, Cross-Sectional & Longitudinal Designs','Descriptive Statistics: Central Tendency & Dispersion','Normal Probability Curve, Skewness & Kurtosis','Standard Scores: Z, T, Stanine & Percentile','Hypothesis Testing: Type I & II Errors','Parametric t-Tests & Confidence Intervals','One-Way & Two-Way ANOVA Mechanics',
+            'Post-Hoc Tests: Tukey, Scheffe & Bonferroni','Repeated Measures ANOVA & Sphericity','MANOVA, ANCOVA & Discriminant Analysis','Non-Parametric Tests: Chi-Square & Mann-Whitney','Kruskal-Wallis, Wilcoxon & Friedman Tests','Pearson r, Spearman rho, Biserial & Phi','Multiple Regression & Path Analysis','Exploratory vs Confirmatory Factor Analysis','Structural Equation Modeling (SEM) Basics','Psychometric Scaling: Thurstone, Likert & Guttman',
+            'Grounded Theory & Constant Comparison','Phenomenological Analysis (IPA) & Ethnography','Case Study, Discourse & Thematic Analysis','Triangulation & Qualitative Trustworthiness','APA Ethical Principles & Informed Consent','Plagiarism, Fabrication & Debriefing Protocols','Unit 2 Synthesis & Research Design Traps'
+          ],
+          3: [
+            'Nature, History & Uses of Psychological Testing','Classical Test Theory (CTT): True & Error Score','Standard Error of Measurement (SEM)','Norm-Referenced vs Criterion-Referenced Tests','Age, Grade, Percentile & Standard Norms','Test-Retest & Parallel-Forms Reliability','Internal Consistency: Split-Half, KR-20 & Alpha','Inter-Rater Reliability & Cohen Kappa','Content & Face Validity Frameworks','Construct Validity: Convergent & Discriminant',
+            'Multitrait-Multimethod Matrix (Campbell-Fiske)','Criterion-Related: Concurrent & Predictive Validity','Item Analysis: Difficulty Index (p-value)','Item Discrimination Index & Point-Biserial','Distractor Effectiveness Analysis','Item Response Theory (IRT): 1PL, 2PL, 3PL','Computerized Adaptive Testing (CAT)','Stanford-Binet & Wechsler Scales (WAIS/WISC)','Raven Progressive Matrices & Culture-Fair Tests','Differential Aptitude & Vocational Batteries',
+            'Self-Report Inventories: MMPI-2 & MCMI','Big Five Instruments: NEO-PI-R & 16PF','Projective Techniques: Rorschach (Exner System)','Thematic Apperception Test (TAT) & Sentence Completion','Neuropsychological Batteries: Halstead-Reitan & Luria','Clinical Screening: BDI, BAI, HAM-D & PANSS','Test Bias, Fairness & Differential Prediction','Cross-Cultural Adaptation & Back-Translation','Response Sets: Social Desirability & Acquiescence','Ethical Standards in Test Administration',
+            'Testing Special Populations & Accommodations','Reporting Test Results & Confidentiality','Automated Scoring & AI Assessment Issues','Factor-Analytic Test Construction','Standardization Sample Representativeness','Psychometric Equating & Scaling','Unit 3 Synthesis & Psychometric Exam Traps'
+          ],
+          4: [
+            'Neuron Structure, Glia & Myelin Sheath','Resting Potential & Action Potential Ions','Synaptic Transmission & Receptor Types','Major Neurotransmitters: ACh, DA, NE, 5-HT, GABA','Neuropeptides, Endorphins & Nitric Oxide','Central Nervous System: Spinal Cord & Brainstem','Hindbrain & Midbrain: Cerebellum, Pons, Reticular','Limbic System: Amygdala, Hippocampus & Septum','Basal Ganglia & Extrapyramidal Motor Control','Thalamus & Hypothalamic Nuclei',
+            'Cerebral Cortex Lobes & Brodmann Areas','Hemispheric Lateralization & Split-Brain Studies','Autonomic Nervous System: Sympathetic vs Parasympathetic','Structural Imaging: CT & MRI','Functional Imaging: fMRI, PET & SPECT','Electrophysiology: EEG, ERP & MEG','Brain Stimulation: TMS, tDCS & DBS','Visual Pathway: Retina, LGN & V1 Striate Cortex','Color Vision & Dorsal/Ventral Streams','Auditory Pathway: Cochlea to A1 Cortex',
+            'Vestibular, Gustatory & Olfactory Systems','Somatosensory Pathways & Gate Control of Pain','Endocrine System: Pituitary & Thyroid Axes','Adrenal Gland & HPA Axis Stress Response','Gonadal Hormones & Behavioral Endocrinology','Behavioral Genetics: Twin & Adoption Studies','Chromosomal & Polygenic Disorders','Epigenetics & Gene-Environment Interaction','Circadian Rhythms & Suprachiasmatic Nucleus','Sleep Stages (NREM/REM) & Sleep Disorders',
+            'Neuroplasticity, Long-Term Potentiation (LTP)','Neurogenesis & Recovery from Brain Injury','Aphasias, Agnosias & Apraxias','Neurodegenerative Disorders: Alzheimer & Parkinson','Epilepsy & Traumatic Brain Injury','Psychoneuroimmunology & Gut-Brain Axis','Unit 4 Synthesis & Biopsychology Traps'
+          ],
+          5: [
+            'Sensory Thresholds & Psychophysics (Weber/Fechner)','Stevens Power Law & Signal Detection Theory','Attention: Selective, Divided & Sustained','Filter Models: Broadbent, Treisman & Deutsch','Attentional Blink & Inattentional Blindness','Perceptual Organization: Gestalt Laws','Depth Perception: Monocular & Binocular Cues','Motion Perception & Perceptual Constancies','Subliminal Perception & Perceptual Set','Habituation, Sensitization & Imprinting',
+            'Classical Conditioning: Pavlovian Paradigms','Acquisition, Extinction & Spontaneous Recovery','Blocking, Overshadowing & Rescorla-Wagner','Operant Conditioning: Thorndike & Skinner','Schedules of Reinforcement (FR, VR, FI, VI)','Punishment, Avoidance & Learned Helplessness','Biological Constraints & Instinctive Drift','Observational Learning (Bandura) & Mirror Neurons','Latent Learning & Cognitive Maps (Tolman)','Sensory Memory: Iconic & Echoic Stores',
+            'Short-Term Memory & Miller Magic Number','Baddeley Working Memory Model (4 Components)','Levels of Processing (Craik & Lockhart)','Long-Term Memory: Episodic, Semantic, Procedural','Encoding Specificity & State-Dependent Memory','Forgetting: Decay, Interference & Cue Failure','Reconstructive Memory & Misinformation (Loftus)','Schemas, Scripts & Autobiographical Memory','Neurobiology of Memory: Consolidation & Amnesia','Concept Formation, Prototypes & Exemplars',
+            'Deductive vs Inductive Reasoning & Syllogisms','Problem Solving: Insight, Means-Ends & Analogy','Heuristics, Biases & Framing (Kahneman-Tversky)','Decision Making & Dual-Process Theory','Language Acquisition: Chomsky vs Skinner','Linguistic Relativity & Psycholinguistics','Unit 5 Synthesis & Cognitive Exam Traps'
+          ],
+          6: [
+            'Instinct, Ethology & Evolutionary Motivation','Drive-Reduction Theory (Hull) & Homeostasis','Optimal Arousal & Yerkes-Dodson Law','Opponent-Process Theory of Motivation','Incentive & Expectancy-Value Theories','Maslow Hierarchy of Needs & Self-Actualization','ERG Theory (Alderfer) & Two-Factor (Herzberg)','Self-Determination Theory (Deci & Ryan)','Achievement Motivation (McClelland & Atkinson)','Weiner Attribution Theory of Motivation',
+            'Intrinsic vs Extrinsic & Overjustification','Hunger Regulation: VMH, LH, Ghrelin & Leptin','Thirst, Sexual Motivation & Social Motives','Motivational Conflicts (Approach-Avoidance)','James-Lange Theory of Emotion','Cannon-Bard Thalamic Theory of Emotion','Schachter-Singer Two-Factor Theory','Cognitive Appraisal: Lazarus & Scherer','Zajonc Primacy of Affect Debate','Facial Feedback Hypothesis & Ekman Universals',
+            'Affective Neuroscience: Amygdala & PFC Circuits','Polyvagal Theory & Autonomic Arousal','Emotional Intelligence: Mayer-Salovey vs Goleman','Emotion Regulation: Reappraisal vs Suppression','Stress Models: Selye General Adaptation Syndrome','Lazarus & Folkman Transactional Stress Model','Holmes-Rahe Life Events & Daily Hassles','Coping Strategies: Problem vs Emotion-Focused','Psychological Resilience & Hardiness (Kobasa)','Type A/B/D Behavior & Cardiovascular Risk',
+            'Post-Traumatic Growth & Meaning-Making','Positive Psychology: Seligman PERMA Model','Csikszentmihalyi Flow & Optimal Experience','Self-Efficacy & Hope Theory (Snyder)','Cross-Cultural Variations in Emotion Display','Workplace Burnout & Compassion Fatigue','Unit 6 Synthesis & Motivation-Emotion Traps'
+          ],
+          7: [
+            'Spearman Two-Factor Theory (g & s)','Thurstone Primary Mental Abilities','Cattell-Horn Fluid & Crystallized Intelligence','Carroll Three-Stratum & CHC Model','Guilford Structure of Intellect (SOI)','Sternberg Triarchic Theory of Intelligence','Gardner Theory of Multiple Intelligences','PASS Theory of Intelligence (Das & Naglieri)','Biological & Neural Correlates of Intelligence','Flynn Effect & Heritability Debates',
+            'Cultural Perspectives on Intelligence','Intellectual Disability & Giftedness','Freud Structural & Topographical Models','Freud Psychosexual Stages & Fixation','Ego Defense Mechanisms & Clinical Examples','Jung Analytical Psychology & Archetypes','Adler Individual Psychology & Birth Order','Horney Basic Anxiety & Neurotic Needs','Erikson Psychosocial Stages (1–8)','Allport Trait Theory & Functional Autonomy',
+            'Cattell 16PF: Source vs Surface Traits','Eysenck PEN Model & Biological Arousal','Big Five (OCEAN) & HEXACO Models','Gray Reinforcement Sensitivity Theory (BIS/BAS)','Skinner Radical Behaviorism & Personality','Dollard & Miller Learning-Psychoanalytic Synthesis','Bandura Social-Cognitive Theory & Reciprocal Determinism','Rotter Locus of Control & Mischel CAPS','Kelly Personal Construct Theory','Rogers Person-Centered Self Theory',
+            'Maslow Self-Actualizing Characteristics','Frankl Logotherapy & Existential Psychology','Eastern Personality Models: Triguna & Panchakosha','Creativity: Divergent Thinking & Torrance','Wallas Stages & Sternberg Investment Theory','Person-Situation Debate & Idiographic Assessment','Unit 7 Synthesis & Personality-Intelligence Traps'
+          ],
+          8: [
+            'Social Cognition, Schemas & Heuristics','Person Perception & Impression Formation','Attribution Theories: Heider, Jones-Davis, Kelley','Attribution Biases: FAE, Actor-Observer, Self-Serving','Self-Concept, Self-Esteem & Self-Monitoring','Social Identity Theory (Tajfel & Turner)','Attitudes: ABC Model & Measurement','Attitude-Behavior Link (Ajzen Theory of Planned Behavior)','Cognitive Dissonance Theory (Festinger)','Persuasion: Elaboration Likelihood Model (ELM)',
+            'Heuristic-Systematic Model & Inoculation Theory','Conformity: Sherif & Asch Classic Studies','Compliance Techniques: Foot-in-Door, Door-in-Face','Obedience to Authority (Milgram & Variations)','Social Facilitation & Social Loafing','Groupthink (Janis) & Group Polarization','Deindividuation & Zimbardo Prison Study','Group Cohesiveness, Norms & Roles','Stereotypes, Prejudice & Implicit Bias','Realistic Conflict & Scapegoat Theories',
+            'Contact Hypothesis & Jigsaw Classroom','Prosocial Behavior & Empathy-Altruism','Bystander Effect & Diffusion of Responsibility','Aggression: Frustration-Aggression & GAM','Media Violence & Hostile Attribution Bias','Interpersonal Attraction & Mere Exposure','Sternberg Triangular Theory of Love','Social Exchange & Equity in Relationships','Leadership Theories: Trait, Behavioral, Contingency','Transformational vs Transactional Leadership',
+            'Conflict Resolution & Prisoner Dilemma','Environmental Psychology: Crowding & Personal Space','Urban Stressors, Noise & Territoriality','Applied Social Psychology in Public Health','Cross-Cultural Social Norms (Tight vs Loose)','Political Psychology & Collective Behavior','Unit 8 Synthesis & Social Psychology Traps'
+          ],
+          9: [
+            'Prenatal Development & Teratogens','Infancy Reflexes, Temperament & Perceptual Growth','Attachment Theory: Bowlby & Ainsworth','Piaget Stages: Sensorimotor to Preoperational','Piaget Concrete & Formal Operational Stages','Vygotsky Zone of Proximal Development & Scaffolding','Information Processing & Theory of Mind','Language & Moral Development (Kohlberg & Gilligan)','Adolescence, Identity Statuses (Marcia) & Storm','Adulthood, Career & Levinson Seasons',
+            'Aging, Wisdom & Neurocognitive Decline','Death, Dying & Kubler-Ross Stages','Classification: DSM-5-TR vs ICD-11','Models of Psychopathology: Diathesis-Stress','Neurodevelopmental: ASD, ADHD & Specific Learning','Schizophrenia Spectrum & Dopamine Hypothesis','Bipolar & Related Disorders','Major Depressive & Persistent Depressive Disorders','Anxiety Disorders: Panic, Phobias, GAD & Social','Obsessive-Compulsive & Related Disorders',
+            'Trauma & Stressor-Related: PTSD & Acute Stress','Dissociative Disorders: DID & Amnesia','Somatic Symptom & Illness Anxiety Disorders','Feeding, Eating & Sleep-Wake Disorders','Personality Disorders: Cluster A, B & C','Substance-Related & Addictive Disorders','Neurocognitive Disorders: Delirium vs Dementia','Psychodynamic & Interpersonal Psychotherapies','Behavioral Therapies: Flooding, SD, Token Economy','Cognitive Therapy (Beck) & REBT (Ellis)',
+            'Third-Wave CBT: ACT, DBT & Mindfulness','Humanistic & Existential Therapies','Family Systems & Group Therapy Approaches','Psychopharmacology: Antidepressants & Antipsychotics','Anxiolytics, Mood Stabilizers & ECT','Clinical Ethics, Confidentiality & Suicide Risk','Unit 9 Synthesis & Clinical-Developmental Traps'
+          ],
+          10: [
+            'Health Psychology & Biopsychosocial Model','Health Belief Model & Transtheoretical Stages','Adherence, Illness Perceptions & Placebo','Chronic Illness: Diabetes, CHD & Cancer','Pain Management & Psychophysiological Disorders','Psycho-Oncology & Palliative Care Psychology','Counseling Process: Rapport, Intake & Termination','Egan Skilled Helper & Microskills','Career Counseling: Holland RIASEC & Super','School Psychology & Inclusive Education (IEP)',
+            'Guidance, Aptitude & Academic Interventions','Organizational Behavior & Job Attitudes','Work Motivation: Expectancy, Equity & Goal-Setting','Organizational Culture, Climate & Change','Personnel Selection, Job Analysis & Assessment Centers','Performance Appraisal & 360-Degree Feedback','Work Stress, Burnout & Ergonomics','Forensic Psychology: Criminal Profiling & Competency','Eyewitness Testimony & Jury Decision-Making','Correctional Rehabilitation & Risk Assessment',
+            'Sports Psychology: Arousal, Imagery & Flow','Team Cohesion & Peak Performance Training','Rehabilitation Psychology & Disability Adjustment','Community Mental Health & Primary Prevention','Crisis Intervention & Disaster Mental Health','Poverty, Marginalization & Social Justice','Digital Mental Health, Teletherapy & AI Ethics','Positive Interventions in Schools & Workplaces','Geriatric Counseling & Caregiver Support','Military & Aviation Psychology Applications',
+            'Consumer Psychology & Behavioral Economics','Environmental Sustainability & Pro-Ecological Behavior','Program Evaluation & Community Needs Assessment','Supervision, Consultation & Professional Burnout','Indian Mental Healthcare Act (2017) & RCI Guidelines','Integrated Multi-Domain Case Formulation','Unit 10 Synthesis & Applied Exam Traps'
+          ]
         };
 
         let plTrack = 'UGC_NET';
@@ -4508,20 +4766,35 @@
         const keyStatus = $('pl-key-status');
         const outBox = $('pl-output-box');
 
+        const COMPLETED_PARTS_KEY = 'pl_completed_parts_v1';
+        function loadCompletedParts() {
+          try { return JSON.parse(localStorage.getItem(COMPLETED_PARTS_KEY) || '{}'); } catch (e) { return {}; }
+        }
+        function updateYearProgressUI() {
+          const el = $('pl-year-progress');
+          if (!el) return;
+          const done = Object.keys(loadCompletedParts()).length;
+          el.textContent = `${done} / 370 Parts Completed`;
+        }
+        updateYearProgressUI();
+
         function populateParts() {
           if (!partSel) return;
           const unitIdxMatch = String(unitSel.value || '').match(/Unit\s*(\d+)/i);
           const uNum = unitIdxMatch ? Math.min(10, Math.max(1, parseInt(unitIdxMatch[1], 10))) : 1;
           const topics = UNIT_PART_TOPICS[uNum] || UNIT_PART_TOPICS[1];
           const prev = partSel.value || '1';
+          const completed = loadCompletedParts();
           partSel.innerHTML = '';
           topics.forEach((t, idx) => {
             const opt = document.createElement('option');
             opt.value = String(idx + 1);
-            opt.textContent = `Part ${idx + 1}: ${t}`;
+            const isDone = !!completed[`${plTrack}|${unitSel.value}|Part ${idx + 1}`];
+            opt.textContent = `${isDone ? '✓ ' : ''}Part ${idx + 1}: ${t}`;
             partSel.appendChild(opt);
           });
-          partSel.value = prev;
+          if (parseInt(prev, 10) >= 1 && parseInt(prev, 10) <= topics.length) partSel.value = prev;
+          else partSel.value = '1';
           plPart = parseInt(partSel.value, 10) || 1;
         }
 
@@ -4546,6 +4819,11 @@
             keyStatus.textContent = 'Groq API key loaded from local device storage.';
           }
           if (localStorage.getItem('pl_saved_study_v1')) {
+            const comp = loadCompletedParts();
+            comp[`${plTrack}|${unitSel.value}|Part ${plPart}`] = Date.now();
+            localStorage.setItem(COMPLETED_PARTS_KEY, JSON.stringify(comp));
+            updateYearProgressUI();
+            populateParts();
             $('pl-resume-study-btn').classList.remove('hidden');
           }
         } catch (e) {}
@@ -4940,10 +5218,12 @@
             const hay = (q.category + ' ' + q.definition + ' ' + q.answer).toLowerCase();
             return keywords.some(k => hay.includes(k));
           });
-          if (matched.length < 24) {
-            const offset = ((plPart - 1) * 18) % Math.max(1, ITEMS.length - 24);
-            matched = matched.concat(ITEMS.slice(offset, offset + 24));
-          }
+          const unitNumMatch = String(unit || '').match(/Unit\s*(\d+)/i);
+          const uNum = unitNumMatch ? Math.min(10, Math.max(1, parseInt(unitNumMatch[1], 10))) : 1;
+          const globalSlot = ((uNum - 1) * 37 + (plPart - 1));
+          const offset = (globalSlot * 28) % Math.max(1, ITEMS.length - 28);
+          const partSlice = ITEMS.slice(offset, offset + 21);
+          matched = partSlice.concat(matched);
           const uniq = [];
           const usedIds = new Set();
           for (const item of matched) {
@@ -5399,5 +5679,730 @@ Do NOT include HTML <br> tags, do NOT include a 'Study Prompt', and do NOT add f
 
     })();
   </script>
+
+<script id="pl-category-first-engine">
+(function() {
+  const CAT_PROG_KEY = 'pl_cat_progress_v1';
+  const SEEN_MCQ_KEY = 'pl_part_seen_mcqs_v1';
+  const LEVELS_PER_CAT = 12;
+  const MODULES_PER_LEVEL = 31; // 12 * 31 = 372 modules (> 1 full year) per category
+
+  const ARCADES_7 = [
+    { id: 'anatomy_map', name: 'Anatomy Map', icon: '⚔️', desc: 'Neural Slicer' },
+    { id: 'etymology_hunt', name: 'Etymology Hunt', icon: '📜', desc: 'Root Alchemy' },
+    { id: 'term_matching', name: 'Term Matching', icon: '🔗', desc: 'Synaptic Link' },
+    { id: 'definition_quiz', name: 'Definition Quiz', icon: '🔍', desc: 'Clinical Decoder' },
+    { id: 'speed_recall', name: 'Speed Recall', icon: '⚡', desc: '45s Reflex Sprint' },
+    { id: 'case_study', name: 'Case Study', icon: '🩺', desc: 'Diagnostic Lab' },
+    { id: 'visual_vignettes', name: 'Visual Vignettes', icon: '🖼️', desc: 'Picture Story' }
+  ];
+
+  const LEVEL_TITLES_STD = [
+    'Foundations & Core Terminology',
+    'Classical Paradigms & Historical Roots',
+    'Theoretical Frameworks & Models',
+    'Experimental Designs & Methods',
+    'Neurobiological & Cognitive Mechanisms',
+    'Psychometric & Diagnostic Assessment',
+    'Clinical Vignettes & Case Formulation',
+    'Applied Interventions & Protocols',
+    'Comparative Schools & Debates',
+    'Statistical & Research Synthesis',
+    'High-Yield Exam Traps & Assertion-Reason',
+    'Integrative Mastery & Landmark Literature'
+  ];
+
+  const UGC_UNIT_TITLES = [
+    'Unit 1: Emergence of Psychology',
+    'Unit 2: Research Methodology & Statistics',
+    'Unit 3: Psychological Testing',
+    'Unit 4: Biological Basis of Behavior',
+    'Unit 5: Attention, Perception, Learning, Memory & Forgetting',
+    'Unit 6: Thinking, Intelligence & Creativity',
+    'Unit 7: Personality, Motivation, Emotion, Stress & Coping',
+    'Unit 8: Social Psychology',
+    'Unit 9: Human Development & Interventions',
+    'Unit 10: Emerging Areas (Health, Positive, Forensic, Peace)',
+    'Level 11: Cross-Unit Assertion-Reason Synthesis',
+    'Level 12: Grand JRF / CUET-PG Integrative Mastery'
+  ];
+
+  const CAT_ACADEMIC_REFS = {
+    'UGC_NET': [
+      'Ciccarelli, S. K., & White, J. N. (2020). Psychology (6th ed.). Pearson.',
+      'Baron, R. A., & Misra, G. (2016). Psychology (Indian Subcontinent Adaptation). Pearson.',
+      'Rao, K. R., & Paranjpe, A. C. (2016). Psychology in the Indian Tradition. Springer.',
+      'Singh, A. K. (2019). Tests, Measurements and Research Methods in Behavioural Sciences. Bharati Bhawan.'
+    ],
+    'CUET_PG': [
+      'Passer, M. W., & Smith, R. E. (2021). Psychology: The Science of Mind and Behaviour. McGraw-Hill.',
+      'Feldman, R. S. (2022). Understanding Psychology (15th ed.). McGraw-Hill.',
+      'Morgan, C. T., King, R. A., Weisz, J. R., & Schopler, J. (2017). Introduction to Psychology. Tata McGraw-Hill.'
+    ],
+    'Abnormal Psychology': [
+      'American Psychiatric Association. (2022). DSM-5-TR: Diagnostic and Statistical Manual of Mental Disorders.',
+      'Butcher, J. N., Hooley, J. M., & Mineka, S. (2020). Abnormal Psychology (18th ed.). Pearson.',
+      'Barlow, D. H., & Durand, V. M. (2018). Abnormal Psychology: An Integrative Approach. Cengage.'
+    ],
+    'Applied Behaviour Analysis': [
+      'Cooper, J. O., Heron, T. E., & Heward, W. L. (2020). Applied Behavior Analysis (3rd ed.). Pearson.',
+      'Miltenberger, R. G. (2016). Behavior Modification: Principles and Procedures. Cengage.',
+      'Skinner, B. F. (1953). Science and Human Behavior. Macmillan.'
+    ],
+    'Behaviourism': [
+      'Skinner, B. F. (1974). About Behaviorism. Knopf.',
+      'Watson, J. B. (1913). Psychology as the behaviorist views it. Psychological Review, 20(2), 158–177.',
+      'Mazur, J. E. (2017). Learning and Behavior (8th ed.). Routledge.'
+    ],
+    'Biological Psychology': [
+      'Carlson, N. R., & Birkett, M. A. (2021). Physiology of Behavior (13th ed.). Pearson.',
+      'Pinel, J. P. J., & Barnes, S. J. (2021). Biopsychology (11th ed.). Pearson.',
+      'Kandel, E. R., et al. (2021). Principles of Neural Science (6th ed.). McGraw-Hill.'
+    ],
+    'Clinical Psychology': [
+      'Pomerantz, A. M. (2020). Clinical Psychology: Science, Practice, and Diversity (5th ed.). SAGE.',
+      'Sadock, B. J., Sadock, V. A., & Ruiz, P. (2015). Kaplan & Sadock’s Synopsis of Psychiatry. Wolters Kluwer.',
+      'Beck, J. S. (2020). Cognitive Behavior Therapy: Basics and Beyond (3rd ed.). Guilford Press.'
+    ],
+    'Cognitive Psychology': [
+      'Sternberg, R. J., & Sternberg, K. (2017). Cognitive Psychology (7th ed.). Cengage.',
+      'Eysenck, M. W., & Keane, M. T. (2020). Cognitive Psychology: A Student’s Handbook (8th ed.). Psychology Press.',
+      'Goldstein, E. B. (2019). Cognitive Psychology: Connecting Mind, Research, and Everyday Experience.'
+    ],
+    'Developmental Psychology': [
+      'Berk, L. E. (2022). Child Development (10th ed.) & Exploring Lifespan Development. Pearson.',
+      'Santrock, J. W. (2021). Life-Span Development (18th ed.). McGraw-Hill.',
+      'Piaget, J. (1952). The Origins of Intelligence in Children; Vygotsky, L. S. (1978). Mind in Society.'
+    ],
+    'History of Psychology': [
+      'Schultz, D. P., & Schultz, S. E. (2016). A History of Modern Psychology (11th ed.). Cengage.',
+      'Hergenhahn, B. R., & Henley, T. (2019). An Introduction to the History of Psychology. Cengage.',
+      'Leahey, T. H. (2018). A History of Psychology: From Antiquity to Modernity. Routledge.'
+    ],
+    'Industrial and Organizational Psychology': [
+      'Aamodt, M. G. (2022). Industrial/Organizational Psychology: An Applied Approach (9th ed.). Cengage.',
+      'Muchinsky, P. M., & Howes, S. S. (2019). Psychology Applied to Work. Hypergraphic Press.',
+      'Robbins, S. P., & Judge, T. A. (2022). Organizational Behavior (19th ed.). Pearson.'
+    ],
+    'Intelligence': [
+      'Sternberg, R. J. (2020). Human Intelligence: An Introduction. Cambridge University Press.',
+      'Gardner, H. (2011). Frames of Mind: The Theory of Multiple Intelligences. Basic Books.',
+      'Carroll, J. B. (1993). Human Cognitive Abilities: A Survey of Factor-Analytic Studies.'
+    ],
+    'Learning and Memory': [
+      'Baddeley, A., Eysenck, M. W., & Anderson, M. C. (2020). Memory (3rd ed.). Psychology Press.',
+      'Domjan, M. (2018). The Essentials of Conditioning and Learning (4th ed.). APA.',
+      'Tulving, E., & Craik, F. I. M. (2000). The Oxford Handbook of Memory.'
+    ],
+    'Motivation and Emotion': [
+      'Reeve, J. (2018). Understanding Motivation and Emotion (7th ed.). Wiley.',
+      'Petri, H. L., & Govern, J. M. (2013). Motivation: Theory, Research, and Application. Cengage.',
+      'Ekman, P. (2003). Emotions Revealed; Schachter, S., & Singer, J. (1962). Psychological Review.'
+    ],
+    'Personality Psychology': [
+      'Feist, J., Feist, G. J., & Roberts, T. (2018). Theories of Personality (9th ed.). McGraw-Hill.',
+      'Larsen, R. J., & Buss, D. M. (2021). Personality Psychology: Domains of Knowledge About Human Nature.',
+      'Hall, C. S., Lindzey, G., & Campbell, J. B. (2007). Theories of Personality (4th ed.). Wiley.'
+    ],
+    'Psychological Statistics': [
+      'Field, A. (2018). Discovering Statistics Using IBM SPSS Statistics (5th ed.). SAGE.',
+      'Garrett, H. E. (2014). Statistics in Psychology and Education. Paragon.',
+      'Howell, D. C. (2017). Fundamental Statistics for the Behavioral Sciences (9th ed.). Cengage.'
+    ],
+    'Psychological Theories': [
+      'Marx, M. H., & Hillix, W. A. (1987). Systems and Theories in Psychology. McGraw-Hill.',
+      'Bandura, A. (1986). Social Foundations of Thought and Action: A Social Cognitive Theory.',
+      'Maslow, A. H. (1943). A theory of human motivation. Psychological Review, 50(4), 370–396.'
+    ],
+    'Psychometrics': [
+      'Anastasi, A., & Urbina, S. (1997). Psychological Testing (7th ed.). Pearson.',
+      'Kaplan, R. M., & Saccuzzo, D. P. (2018). Psychological Testing: Principles, Applications, and Issues.',
+      'Gregory, R. J. (2015). Psychological Testing: History, Principles, and Applications (7th ed.).'
+    ],
+    'Psychotherapy': [
+      'Corey, G. (2021). Theory and Practice of Counseling and Psychotherapy (10th ed.). Cengage.',
+      'Prochaska, J. O., & Norcross, J. C. (2018). Systems of Psychotherapy: A Transtheoretical Analysis.',
+      'Linehan, M. M. (2015). DBT Skills Training Manual (2nd ed.). Guilford Press.'
+    ],
+    'Research Methodology': [
+      'Kerlinger, F. N., & Lee, H. B. (2000). Foundations of Behavioral Research (4th ed.). Wadsworth.',
+      'Shadish, W. R., Cook, T. D., & Campbell, D. T. (2002). Experimental and Quasi-Experimental Designs.',
+      'Creswell, J. W., & Creswell, J. D. (2023). Research Design: Qualitative, Quantitative, and Mixed Methods.'
+    ],
+    'Social Psychology': [
+      'Baron, R. A., & Branscombe, N. R. (2017). Social Psychology (14th ed.). Pearson.',
+      'Myers, D. G., & Twenge, J. M. (2022). Social Psychology (14th ed.). McGraw-Hill.',
+      'Aronson, E., Wilson, T. D., & Akert, R. M. (2021). Social Psychology (10th ed.). Pearson.'
+    ],
+    'UGC NET Psychology': [
+      'NTA UGC NET Paper 2 Psychology Official Syllabus (Units 1–10) & PYQ Compendium.',
+      'Ciccarelli, S. K., & Misra, G. (2018). Psychology (5th Indian ed.). Pearson.',
+      'Baron, R. A., & Branscombe, N. R. (2017). Social Psychology; Carlson, N. R. Physiology of Behavior.'
+    ]
+  };
+
+  function getQbank() {
+    if (window._PL_QBANK) return window._PL_QBANK;
+    try {
+      const el = document.getElementById('qbank-data');
+      window._PL_QBANK = el ? JSON.parse(el.textContent) : { cats: [], diffs: [], items: [] };
+    } catch (e) {
+      window._PL_QBANK = { cats: [], diffs: [], items: [] };
+    }
+    return window._PL_QBANK;
+  }
+
+  function loadCatProg() {
+    try {
+      return JSON.parse(localStorage.getItem(CAT_PROG_KEY) || '{}') || {};
+    } catch (e) {
+      return {};
+    }
+  }
+  function saveCatProg(obj) {
+    try { localStorage.setItem(CAT_PROG_KEY, JSON.stringify(obj)); } catch (e) {}
+  }
+
+  function getCatRecord(catKey) {
+    const all = loadCatProg();
+    if (!all[catKey]) {
+      all[catKey] = { unlockedLevel: 1, modules: {}, mcqs: {}, arcades: {} };
+      saveCatProg(all);
+    }
+    return all[catKey];
+  }
+
+  function updateCatRecord(catKey, fn) {
+    const all = loadCatProg();
+    if (!all[catKey]) all[catKey] = { unlockedLevel: 1, modules: {}, mcqs: {}, arcades: {} };
+    fn(all[catKey]);
+    saveCatProg(all);
+  }
+
+  function countCompletedModules(catKey) {
+    const rec = getCatRecord(catKey);
+    return Object.keys(rec.modules || {}).filter(k => rec.modules[k]).length;
+  }
+
+  const cfState = {
+    catKey: 'UGC_NET',
+    catTitle: 'UGC NET / JRF',
+    levelNum: 1,
+    modNum: 1,
+    pageIdx: 0,
+    pages: ['', '', ''],
+    mcqs: [],
+    mcqIdx: 0,
+    mcqScore: 0,
+    mcqAnswered: false,
+    gateTimer: null
+  };
+
+  function buildAll22Tiles() {
+    const qb = getQbank();
+    const tiles = [
+      { key: 'UGC_NET', title: 'UGC NET / JRF', icon: '🎓', isCurr: true },
+      { key: 'CUET_PG', title: 'CUET-PG', icon: '📘', isCurr: true }
+    ];
+    const icons = ['🧠','⚡','🔬','🧬','🩺','💭','🌱','🏛️','💼','💡','📚','❤️','🎭','📊','📐','📏','🛋️','🔍','🤝','🎯'];
+    (qb.cats || []).forEach((c, idx) => {
+      tiles.push({ key: c, title: c, icon: icons[idx % icons.length], isCurr: false });
+    });
+    return tiles;
+  }
+
+  window.renderSubCatHub = function() {
+    const grid = document.getElementById('sub-cat-grid');
+    if (!grid) return;
+    const tiles = buildAll22Tiles();
+    grid.innerHTML = '';
+    tiles.forEach(t => {
+      const rec = getCatRecord(t.key);
+      const doneMods = countCompletedModules(t.key);
+      const totalMods = LEVELS_PER_CAT * MODULES_PER_LEVEL; // 372
+      const pct = Math.min(100, Math.round((doneMods / totalMods) * 100));
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'sub-cat-tile' + (t.isCurr ? ' is-curriculum' : '');
+      btn.innerHTML = `
+        <div class="flex items-center justify-between gap-1">
+          <span class="text-base">${t.icon}</span>
+          <span class="text-[10px] font-bold opacity-80">Lvl ${rec.unlockedLevel || 1}/${LEVELS_PER_CAT}</span>
+        </div>
+        <div class="sub-cat-name">${t.title}</div>
+        <div class="sub-cat-meta">
+          <span>${doneMods}/${totalMods} Read</span>
+          <span>${pct}%</span>
+        </div>
+        <div class="sub-cat-bar"><div class="sub-cat-fill" style="width:${pct}%"></div></div>
+      `;
+      btn.addEventListener('click', () => openCategoryLevels(t.key, t.title));
+      grid.appendChild(btn);
+    });
+  };
+
+  function showNamedView(viewId) {
+    const allIds = ['view-landing','view-setup','view-agreement','view-sprint','view-summary','view-stats','view-arcade','view-cat-levels','view-level-hub','view-deep-reader','view-level-mcq'];
+    allIds.forEach(id => {
+      const el = document.getElementById(id);
+      if (el) el.classList.toggle('hidden', id !== viewId);
+    });
+    const sh = document.getElementById('setup-header');
+    if (sh) sh.classList.add('hidden');
+  }
+
+  function openCategoryLevels(catKey, catTitle) {
+    cfState.catKey = catKey;
+    cfState.catTitle = catTitle;
+    const rec = getCatRecord(catKey);
+    const doneMods = countCompletedModules(catKey);
+    const totalMods = LEVELS_PER_CAT * MODULES_PER_LEVEL;
+    document.getElementById('cat-levels-title').textContent = catTitle;
+    document.getElementById('cat-levels-pct').textContent = `${doneMods}/${totalMods}`;
+
+    const list = document.getElementById('cat-levels-list');
+    list.innerHTML = '';
+    const titles = (catKey === 'UGC_NET' || catKey === 'CUET_PG') ? UGC_UNIT_TITLES : LEVEL_TITLES_STD;
+
+    for (let lvl = 1; lvl <= LEVELS_PER_CAT; lvl++) {
+      const unlocked = lvl <= (rec.unlockedLevel || 1);
+      let lvlRead = 0;
+      for (let m = 1; m <= MODULES_PER_LEVEL; m++) {
+        if (rec.modules && rec.modules[`${lvl}_${m}`]) lvlRead++;
+      }
+      let lvlArcs = 0;
+      ARCADES_7.forEach(a => {
+        if (rec.arcades && rec.arcades[`${lvl}_${a.id}`]) lvlArcs++;
+      });
+      const isActive = unlocked && lvl === (rec.unlockedLevel || 1);
+
+      const card = document.createElement('button');
+      card.type = 'button';
+      card.className = 'cat-level-card' + (unlocked ? (isActive ? ' is-active' : '') : ' is-locked');
+      card.disabled = !unlocked;
+      card.innerHTML = `
+        <div class="min-w-0 flex-1">
+          <div class="flex items-center gap-2">
+            <span class="text-xs font-extrabold uppercase tracking-wider text-olive-300">Level ${lvl}</span>
+            <span class="text-[11px] font-bold">${unlocked ? (lvlRead >= MODULES_PER_LEVEL && lvlArcs >= 7 ? 'Completed ✓' : 'Unlocked ▶') : '🔒 Locked'}</span>
+          </div>
+          <div class="text-sm font-bold truncate mt-0.5">${titles[lvl - 1]}</div>
+          <div class="text-xs text-slate-400 mt-0.5">Reading ${lvlRead}/31 &bull; Arcades ${lvlArcs}/7 &bull; Non-Repeating MCQs</div>
+        </div>
+        <span class="text-sm font-bold">${unlocked ? 'Open →' : '🔒'}</span>
+      `;
+      if (unlocked) {
+        card.addEventListener('click', () => openLevelHub(lvl));
+      }
+      list.appendChild(card);
+    }
+
+    showNamedView('view-cat-levels');
+  }
+
+  function pollFocusBridgeForLevelHub() {
+    const gatePill = document.getElementById('lh-gate-pill');
+    const browserNote = document.getElementById('lh-browser-note');
+    const nativeBox = document.getElementById('lh-native-controls');
+    const dndEl = document.getElementById('lh-dnd-status');
+    const pinEl = document.getElementById('lh-pin-status');
+    const btnDnd = document.getElementById('btn-lh-dnd');
+    const btnPin = document.getElementById('btn-lh-pin');
+
+    if (typeof AndroidFocusBridge === 'undefined' || !AndroidFocusBridge.getStatusJson) {
+      if (browserNote) browserNote.classList.remove('hidden');
+      if (nativeBox) nativeBox.classList.add('hidden');
+      if (gatePill) {
+        gatePill.textContent = 'Preview Ready';
+        gatePill.className = 'text-[11px] font-bold px-2 py-0.5 rounded-md bg-emerald-500/15 text-emerald-300 border border-emerald-500/40';
+      }
+      return { isNative: false, ok: true };
+    }
+
+    if (browserNote) browserNote.classList.add('hidden');
+    if (nativeBox) nativeBox.classList.remove('hidden');
+
+    let st = { dndOn: false, dndPermission: false, pinned: false };
+    try { st = JSON.parse(AndroidFocusBridge.getStatusJson()); } catch (e) {}
+
+    if (dndEl) dndEl.textContent = st.dndOn ? 'Do Not Disturb: ON ✓' : (st.dndPermission ? 'Do Not Disturb: OFF' : 'Do Not Disturb: Permission Needed');
+    if (btnDnd) btnDnd.classList.toggle('hidden', !!st.dndOn);
+    if (pinEl) pinEl.textContent = st.pinned ? 'App Pinning: PINNED ✓' : 'App Pinning: NOT PINNED';
+    if (btnPin) btnPin.classList.toggle('hidden', !!st.pinned);
+
+    const ok = Boolean(st.dndOn && st.pinned);
+    if (gatePill) {
+      gatePill.textContent = ok ? 'Unlocked ✓' : 'Locked';
+      gatePill.className = ok
+        ? 'text-[11px] font-bold px-2 py-0.5 rounded-md bg-emerald-500/15 text-emerald-300 border border-emerald-500/40'
+        : 'text-[11px] font-bold px-2 py-0.5 rounded-md bg-rose-500/15 text-rose-300 border border-rose-500/40';
+    }
+    if (ok && document.getElementById('lh-gate-deny')) {
+      document.getElementById('lh-gate-deny').classList.add('hidden');
+    }
+    return { isNative: true, ok };
+  }
+
+  function openLevelHub(lvl) {
+    cfState.levelNum = lvl;
+    const rec = getCatRecord(cfState.catKey);
+    document.getElementById('lh-title').textContent = `${cfState.catTitle} • Lvl ${lvl}`;
+
+    // Populate 31 daily modules for this Level
+    const modSel = document.getElementById('lh-module-select');
+    modSel.innerHTML = '';
+    let readDone = 0;
+    for (let m = 1; m <= MODULES_PER_LEVEL; m++) {
+      const done = Boolean(rec.modules && rec.modules[`${lvl}_${m}`]);
+      if (done) readDone++;
+      const opt = document.createElement('option');
+      opt.value = String(m);
+      const dayNum = (lvl - 1) * MODULES_PER_LEVEL + m;
+      opt.textContent = `Module ${m}/31 (Day ${dayNum}/372)${done ? ' ✓ Read' : ''}`;
+      modSel.appendChild(opt);
+    }
+    modSel.value = String(cfState.modNum || 1);
+    document.getElementById('lh-read-count').textContent = `${readDone}/31 Read`;
+
+    // Render 7 Progressive Arcades
+    const arcGrid = document.getElementById('lh-arcade-grid');
+    arcGrid.innerHTML = '';
+    let arcsDone = 0;
+    ARCADES_7.forEach((gm, idx) => {
+      const isDone = Boolean(rec.arcades && rec.arcades[`${lvl}_${gm.id}`]);
+      if (isDone) arcsDone++;
+      const prevDone = idx === 0 ? true : Boolean(rec.arcades && rec.arcades[`${lvl}_${ARCADES_7[idx - 1].id}`]);
+      const unlocked = isDone || prevDone;
+
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'lh-arc-btn' + (idx === 6 ? ' is-span-2' : '') + (isDone ? ' is-done' : (!unlocked ? ' is-locked' : ''));
+      btn.disabled = !unlocked;
+      btn.innerHTML = `
+        <div class="flex items-center justify-between gap-1">
+          <span class="text-base">${gm.icon}</span>
+          <span class="text-[10px] font-bold">${isDone ? '✓ Done' : (unlocked ? 'Play ▶' : '🔒 Locked')}</span>
+        </div>
+        <div class="text-xs font-bold leading-tight">${idx + 1}. ${gm.name}</div>
+        <div class="text-[10px] text-slate-400">${gm.desc}</div>
+      `;
+      if (unlocked) {
+        btn.addEventListener('click', () => launchLevelArcade(gm.id));
+      }
+      arcGrid.appendChild(btn);
+    });
+    document.getElementById('lh-arc-progress').textContent = `${arcsDone}/7 Done`;
+
+    pollFocusBridgeForLevelHub();
+    clearInterval(cfState.gateTimer);
+    cfState.gateTimer = setInterval(() => {
+      if (!document.getElementById('view-level-hub').classList.contains('hidden')) {
+        pollFocusBridgeForLevelHub();
+      } else {
+        clearInterval(cfState.gateTimer);
+      }
+    }, 1200);
+
+    showNamedView('view-level-hub');
+  }
+
+  function getCategorySlice(catKey, levelNum, modNum, count) {
+    const qb = getQbank();
+    const catIdx = (qb.cats || []).indexOf(catKey);
+    let pool = catIdx >= 0
+      ? (qb.items || []).filter(it => it[1] === catIdx)
+      : (qb.items || []);
+    if (!pool.length) pool = qb.items || [];
+    const offset = ((levelNum - 1) * MODULES_PER_LEVEL + (modNum - 1)) * 7;
+    const picked = [];
+    for (let i = 0; i < Math.min(count, pool.length); i++) {
+      picked.push(pool[(offset + i) % pool.length]);
+    }
+    return picked;
+  }
+
+  function buildYearModuleContent(catKey, catTitle, levelNum, modNum) {
+    const dayNum = (levelNum - 1) * MODULES_PER_LEVEL + modNum;
+    const titles = (catKey === 'UGC_NET' || catKey === 'CUET_PG') ? UGC_UNIT_TITLES : LEVEL_TITLES_STD;
+    const levelTitle = titles[levelNum - 1] || `Level ${levelNum}`;
+    const slice = getCategorySlice(catKey, levelNum, modNum, 9);
+    const refs = CAT_ACADEMIC_REFS[catKey] || CAT_ACADEMIC_REFS['UGC_NET'];
+
+    const p1Items = slice.slice(0, 4).map(it => `
+      <div class="dr-ref-item">
+        <strong>${it[3].toUpperCase()}</strong>: ${it[4]}
+        <div class="mt-1 text-xs opacity-85">${it[5]}</div>
+      </div>
+    `).join('');
+
+    const page1 = `
+      <div class="text-xs font-bold uppercase tracking-wider text-olive-300">Page 1 of 3 &bull; Core Theory &amp; Conceptual Architecture</div>
+      <h3 class="text-lg mt-1">${catTitle} — ${levelTitle}</h3>
+      <p class="text-xs opacity-80 mb-2">Module ${modNum}/31 (Day ${dayNum} of 372-Day Mastery Track)</p>
+      <p>This deep reading module examines foundational mechanisms, operational definitions, and theoretical distinctions within <strong>${catTitle}</strong> at Level ${levelNum}. Focus on precision of terminology and how each construct maps onto empirical paradigms.</p>
+      ${p1Items}
+    `;
+
+    const p2Items = slice.slice(4, 9).map((it, idx) => `
+      <div class="dr-ref-item">
+        <strong>Paradigm &amp; Contrast ${idx + 1} (${it[3]})</strong>: ${it[5]}
+        <div class="mt-1 text-xs opacity-85"><em>Key Exam Cue:</em> ${it[4]}</div>
+      </div>
+    `).join('');
+
+    const page2 = `
+      <div class="text-xs font-bold uppercase tracking-wider text-olive-300">Page 2 of 3 &bull; Experimental Paradigms, Vignettes &amp; Exam Contrasts</div>
+      <h3 class="text-lg mt-1">Mechanisms &amp; Differential Traps</h3>
+      <p>In UGC NET Paper 2 and CUET-PG examinations, distractors frequently invert directionality, misattribute theorists, or confuse closely related clinical/methodological constructs. Compare each concept below carefully:</p>
+      ${p2Items}
+    `;
+
+    const refHtml = refs.map((r, i) => `<div class="dr-ref-item"><strong>[${i + 1}]</strong> ${r}</div>`).join('');
+    const page3 = `
+      <div class="text-xs font-bold uppercase tracking-wider text-olive-300">Page 3 of 3 &bull; Primary Academic References &amp; Critical Synthesis</div>
+      <h3 class="text-lg mt-1">Authoritative Textbooks &amp; Landmark Literature</h3>
+      <p>Cross-verify all definitions and empirical claims from this module against the primary academic sources below:</p>
+      ${refHtml}
+      <h4 class="mt-4">Critical Active-Recall Synthesis</h4>
+      <ul class="list-disc pl-5 space-y-1 text-xs mt-1">
+        <li>Explain <strong>${slice[0] ? slice[0][3] : catTitle}</strong> in one rigorous sentence without circular phrasing.</li>
+        <li>Contrast <strong>${slice[1] ? slice[1][3] : 'Primary Mechanism'}</strong> against <strong>${slice[4] ? slice[4][3] : 'Alternative Model'}</strong> under controlled experimental conditions.</li>
+        <li>Save your progress below and launch the non-repeating <strong>Critical MCQs</strong> generated strictly from this module.</li>
+      </ul>
+    `;
+
+    return [page1, page2, page3];
+  }
+
+  function openDeepReader() {
+    const gate = pollFocusBridgeForLevelHub();
+    if (gate.isNative && !gate.ok) {
+      document.getElementById('lh-gate-deny').classList.remove('hidden');
+      return;
+    }
+    const modSel = document.getElementById('lh-module-select');
+    cfState.modNum = parseInt(modSel.value || '1', 10);
+    cfState.pageIdx = 0;
+    cfState.pages = buildYearModuleContent(cfState.catKey, cfState.catTitle, cfState.levelNum, cfState.modNum);
+
+    document.getElementById('dr-header-title').textContent = `${cfState.catTitle} • Lvl ${cfState.levelNum}`;
+    document.getElementById('dr-module-badge').textContent = `Module ${cfState.modNum} / 31 (Day ${(cfState.levelNum - 1) * 31 + cfState.modNum}/372)`;
+    document.getElementById('dr-save-toast').classList.add('hidden');
+    renderDeepReaderPage();
+    showNamedView('view-deep-reader');
+  }
+
+  function renderDeepReaderPage() {
+    document.getElementById('dr-page-content').innerHTML = cfState.pages[cfState.pageIdx] || '';
+    document.getElementById('dr-scroll-body').scrollTop = 0;
+    document.querySelectorAll('.dr-page-pill').forEach(btn => {
+      const p = parseInt(btn.dataset.drpage, 10);
+      btn.className = p === cfState.pageIdx
+        ? 'dr-page-pill px-2.5 py-1 rounded-full font-bold text-xs bg-olive-600 text-white'
+        : 'dr-page-pill px-2.5 py-1 rounded-full font-bold text-xs bg-slate-800 text-slate-300';
+    });
+    document.getElementById('btn-dr-prev').disabled = cfState.pageIdx === 0;
+    document.getElementById('btn-dr-next').textContent = cfState.pageIdx === 2 ? 'Save & Finish ✓' : 'Next →';
+  }
+
+  function saveDeepReadingInPlace() {
+    updateCatRecord(cfState.catKey, (rec) => {
+      if (!rec.modules) rec.modules = {};
+      rec.modules[`${cfState.levelNum}_${cfState.modNum}`] = true;
+    });
+    const toast = document.getElementById('dr-save-toast');
+    toast.classList.remove('hidden');
+    setTimeout(() => toast.classList.add('hidden'), 2600);
+  }
+
+  function buildNonRepeatingMcqs(catKey, levelNum, modNum) {
+    const qb = getQbank();
+    const catIdx = (qb.cats || []).indexOf(catKey);
+    let pool = catIdx >= 0 ? (qb.items || []).filter(it => it[1] === catIdx) : (qb.items || []);
+    if (pool.length < 20) pool = qb.items || [];
+
+    let seenMap = {};
+    try { seenMap = JSON.parse(localStorage.getItem(SEEN_MCQ_KEY) || '{}') || {}; } catch (e) {}
+    const key = `${catKey}__${levelNum}__${modNum}`;
+    const seenSet = new Set(seenMap[key] || []);
+
+    const slice = getCategorySlice(catKey, levelNum, modNum, 28);
+    let fresh = slice.filter(it => !seenSet.has(it[0]));
+    if (fresh.length < 20) {
+      const extra = pool.filter(it => !seenSet.has(it[0]));
+      fresh = fresh.concat(extra);
+    }
+    if (fresh.length < 20) {
+      // Reset seen pool for this module once all items are exhausted
+      seenSet.clear();
+      fresh = slice.concat(pool);
+    }
+
+    const picked = [];
+    const usedIds = new Set();
+    for (const it of fresh) {
+      if (!usedIds.has(it[0])) {
+        usedIds.add(it[0]);
+        picked.push(it);
+        seenSet.add(it[0]);
+      }
+      if (picked.length >= 20) break;
+    }
+
+    seenMap[key] = Array.from(seenSet);
+    try { localStorage.setItem(SEEN_MCQ_KEY, JSON.stringify(seenMap)); } catch (e) {}
+
+    return picked.map((it, idx) => {
+      const distractors = [];
+      for (let j = 0; j < pool.length && distractors.length < 3; j++) {
+        const cand = pool[(idx * 7 + j * 13 + modNum * 3) % pool.length];
+        if (cand[3] !== it[3] && !distractors.includes(cand[3])) distractors.push(cand[3]);
+      }
+      const opts = [it[3], ...distractors].sort(() => Math.random() - 0.5);
+      const templates = [
+        `Critical Analysis: Which psychological construct is characterized by: "${it[4]}"?`,
+        `Assertion-Context: In ${catKey}, which concept aligns with the mechanism: "${it[5]}"?`,
+        `Differential Recall: Identify the exact term matching this clinical/empirical profile: "${it[4]}"`
+      ];
+      return {
+        stem: templates[idx % templates.length],
+        options: opts,
+        answer: it[3],
+        rationale: it[5]
+      };
+    });
+  }
+
+  function openLevelMcq() {
+    cfState.modNum = parseInt(document.getElementById('lh-module-select').value || '1', 10);
+    cfState.mcqs = buildNonRepeatingMcqs(cfState.catKey, cfState.levelNum, cfState.modNum);
+    cfState.mcqIdx = 0;
+    cfState.mcqScore = 0;
+    document.getElementById('lm-title').textContent = `${cfState.catTitle} • Lvl ${cfState.levelNum} MCQs`;
+    document.getElementById('lm-save-toast').classList.add('hidden');
+    renderMcqQuestion();
+    showNamedView('view-level-mcq');
+  }
+
+  function renderMcqQuestion() {
+    cfState.mcqAnswered = false;
+    const q = cfState.mcqs[cfState.mcqIdx];
+    document.getElementById('lm-counter').textContent = `Question ${cfState.mcqIdx + 1} / ${cfState.mcqs.length}`;
+    document.getElementById('lm-score').textContent = `Score: ${cfState.mcqScore}`;
+    document.getElementById('lm-q-stem').textContent = q.stem;
+    document.getElementById('lm-rationale').classList.add('hidden');
+    document.getElementById('btn-lm-next').classList.add('hidden');
+
+    const box = document.getElementById('lm-options');
+    box.innerHTML = '';
+    q.options.forEach(opt => {
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'w-full text-left p-3 rounded-xl border border-slate-700 bg-slate-900/80 text-xs sm:text-sm font-semibold';
+      btn.textContent = opt;
+      btn.addEventListener('click', () => {
+        if (cfState.mcqAnswered) return;
+        cfState.mcqAnswered = true;
+        const ok = opt === q.answer;
+        if (ok) cfState.mcqScore++;
+        Array.from(box.children).forEach(b => {
+          b.disabled = true;
+          if (b.textContent === q.answer) b.className = 'w-full text-left p-3 rounded-xl border border-emerald-500 bg-emerald-500/20 text-xs sm:text-sm font-bold';
+          else if (b === btn && !ok) b.className = 'w-full text-left p-3 rounded-xl border border-rose-500 bg-rose-500/20 text-xs sm:text-sm font-bold';
+        });
+        const rat = document.getElementById('lm-rationale');
+        rat.innerHTML = `<strong>${ok ? '✓ Correct' : '✕ Answer: ' + q.answer}:</strong> ${q.rationale}`;
+        rat.classList.remove('hidden');
+        document.getElementById('lm-score').textContent = `Score: ${cfState.mcqScore}`;
+        document.getElementById('btn-lm-next').classList.toggle('hidden', cfState.mcqIdx >= cfState.mcqs.length - 1);
+        if (cfState.mcqIdx >= cfState.mcqs.length - 1) {
+          updateCatRecord(cfState.catKey, (rec) => {
+            if (!rec.mcqs) rec.mcqs = {};
+            rec.mcqs[`${cfState.levelNum}_${cfState.modNum}`] = true;
+          });
+        }
+      });
+      box.appendChild(btn);
+    });
+  }
+
+  function launchLevelArcade(gameId) {
+    const wrap = document.getElementById('arc-fullscreen-wrap');
+    if (!wrap) return;
+    const isLight = !document.documentElement.classList.contains('dark-theme');
+    const theme = isLight ? 'light' : 'dark';
+    const src = `./${gameId}.html?embed=1&theme=${theme}&level=${cfState.levelNum}&cat=${encodeURIComponent(cfState.catKey)}`;
+    wrap.innerHTML = `<iframe src="${src}" style="width:100%;height:100%;border:0;display:block;" allow="autoplay"></iframe>`;
+    wrap.classList.remove('hidden');
+    showNamedView('view-arcade');
+    if (document.getElementById('arcade-hub')) document.getElementById('arcade-hub').classList.add('hidden');
+    if (document.getElementById('arcade-hub-header')) document.getElementById('arcade-hub-header').classList.add('hidden');
+    if (document.getElementById('arcade-stage')) document.getElementById('arcade-stage').classList.add('hidden');
+  }
+
+  // Listen for full-screen arcade bridge messages
+  window.addEventListener('message', (ev) => {
+    const d = ev && ev.data;
+    if (!d || typeof d !== 'object') return;
+    if (d.type === 'pl_arcade_back') {
+      const wrap = document.getElementById('arc-fullscreen-wrap');
+      if (wrap) {
+        wrap.classList.add('hidden');
+        wrap.innerHTML = '';
+      }
+      openLevelHub(cfState.levelNum);
+    } else if (d.type === 'pl_arcade_progress' && d.gameId) {
+      if (d.completed || (d.scoreDelta && d.scoreDelta > 0)) {
+        updateCatRecord(cfState.catKey, (rec) => {
+          if (!rec.arcades) rec.arcades = {};
+          rec.arcades[`${cfState.levelNum}_${d.gameId}`] = true;
+        });
+      }
+    }
+  });
+
+  // Wire UI buttons
+  window.addEventListener('DOMContentLoaded', () => {
+    const bind = (id, fn) => { const el = document.getElementById(id); if (el) el.addEventListener('click', fn); };
+    bind('btn-cat-levels-back', () => { showNamedView('view-setup'); if (window.renderSubCatHub) window.renderSubCatHub(); });
+    bind('btn-cat-settings', () => { const sm = document.getElementById('settings-modal'); if (sm) sm.classList.remove('hidden'); });
+    bind('btn-lh-settings', () => { const sm = document.getElementById('settings-modal'); if (sm) sm.classList.remove('hidden'); });
+    bind('btn-lh-back', () => openCategoryLevels(cfState.catKey, cfState.catTitle));
+    bind('btn-lh-dnd', () => { if (typeof AndroidFocusBridge !== 'undefined' && AndroidFocusBridge.enableDnd) AndroidFocusBridge.enableDnd(); });
+    bind('btn-lh-pin', () => { if (typeof AndroidFocusBridge !== 'undefined' && AndroidFocusBridge.pinApp) AndroidFocusBridge.pinApp(); });
+    bind('btn-start-deep-read', openDeepReader);
+    bind('btn-start-level-mcq', openLevelMcq);
+    bind('btn-lh-unlock-next', () => {
+      updateCatRecord(cfState.catKey, (rec) => {
+        rec.unlockedLevel = Math.min(LEVELS_PER_CAT, Math.max(rec.unlockedLevel || 1, cfState.levelNum + 1));
+      });
+      openCategoryLevels(cfState.catKey, cfState.catTitle);
+    });
+    bind('btn-dr-back', () => openLevelHub(cfState.levelNum));
+    bind('btn-dr-save', saveDeepReadingInPlace);
+    bind('btn-dr-prev', () => { if (cfState.pageIdx > 0) { cfState.pageIdx--; renderDeepReaderPage(); } });
+    bind('btn-dr-next', () => {
+      if (cfState.pageIdx < 2) { cfState.pageIdx++; renderDeepReaderPage(); }
+      else { saveDeepReadingInPlace(); }
+    });
+    bind('btn-dr-quiz-now', () => { saveDeepReadingInPlace(); openLevelMcq(); });
+    document.querySelectorAll('.dr-page-pill').forEach(btn => {
+      btn.addEventListener('click', () => { cfState.pageIdx = parseInt(btn.dataset.drpage, 10); renderDeepReaderPage(); });
+    });
+    bind('btn-lm-back', () => openLevelHub(cfState.levelNum));
+    bind('btn-lm-save', () => {
+      updateCatRecord(cfState.catKey, (rec) => {
+        if (!rec.mcqs) rec.mcqs = {};
+        rec.mcqs[`${cfState.levelNum}_${cfState.modNum}`] = true;
+      });
+      const t = document.getElementById('lm-save-toast');
+      if (t) { t.classList.remove('hidden'); setTimeout(() => t.classList.add('hidden'), 2400); }
+    });
+    bind('btn-lm-next', () => { if (cfState.mcqIdx < cfState.mcqs.length - 1) { cfState.mcqIdx++; renderMcqQuestion(); } });
+    bind('btn-lm-fresh', openLevelMcq);
+  });
+})();
+</script>
+
 </body>
 </html>

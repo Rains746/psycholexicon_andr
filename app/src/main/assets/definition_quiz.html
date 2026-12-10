@@ -1,0 +1,1716 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Definition Quiz — Psycholexicon Arcade</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-deep: #141D19;
+      --bg-outer-start: #23352D;
+      --bg-outer-mid: #101814;
+      --bg-outer-end: #0A0E0C;
+      --card-surface: #1D2A24;
+      --card-elevated: #24352E;
+      --card-border: #283A31;
+      --sage-accent: #3D5A4C;
+      --sage-hover: #496B5B;
+      --sage-bright: #5B826E;
+      --sage-pill: #2B3F36;
+      --text-primary: #E8EFEA;
+      --text-secondary: #8BA899;
+      --gold-star: #F3C64F;
+      --gold-surface: rgba(243, 198, 79, 0.14);
+      --gold-border: rgba(243, 198, 79, 0.55);
+      --ok-color: #4ADE80;
+      --ok-bg: rgba(74, 222, 128, 0.14);
+      --ok-border: rgba(74, 222, 128, 0.65);
+      --err-color: #F87171;
+      --err-bg: rgba(248, 113, 113, 0.14);
+      --err-border: rgba(248, 113, 113, 0.65);
+      --border-subtle: rgba(139, 168, 153, 0.18);
+      --border-strong: rgba(139, 168, 153, 0.34);
+      --overlay-bg: rgba(20, 29, 25, 0.96);
+      --shell-border: #2A3831;
+      --shell-shadow: rgba(0, 0, 0, 0.68);
+    }
+
+    html.light-theme {
+      --bg-deep: #F4F7F5;
+      --bg-outer-start: #E2ECE6;
+      --bg-outer-mid: #D3E0D9;
+      --bg-outer-end: #C5D4CC;
+      --card-surface: #FFFFFF;
+      --card-elevated: #EDF3EF;
+      --card-border: #D4E0D9;
+      --sage-accent: #2D4A3C;
+      --sage-hover: #22392E;
+      --sage-bright: #3B624F;
+      --sage-pill: #DCE8E1;
+      --text-primary: #141D19;
+      --text-secondary: #4B6357;
+      --gold-star: #B8860B;
+      --gold-surface: rgba(184, 134, 11, 0.11);
+      --gold-border: rgba(184, 134, 11, 0.55);
+      --ok-color: #15803D;
+      --ok-bg: rgba(21, 128, 61, 0.10);
+      --ok-border: rgba(21, 128, 61, 0.55);
+      --err-color: #DC2626;
+      --err-bg: rgba(220, 38, 38, 0.09);
+      --err-border: rgba(220, 38, 38, 0.55);
+      --border-subtle: #D4E0D9;
+      --border-strong: #B6C9BF;
+      --overlay-bg: rgba(244, 247, 245, 0.97);
+      --shell-border: #C2D3CA;
+      --shell-shadow: rgba(20, 29, 25, 0.16);
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+      user-select: none;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background: radial-gradient(circle at 50% 12%, var(--bg-outer-start) 0%, var(--bg-outer-mid) 72%, var(--bg-outer-end) 100%);
+      color: var(--text-primary);
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      min-height: 100dvh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      overflow: hidden;
+      transition: background 0.25s ease, color 0.25s ease;
+    }
+
+    .serif-brand {
+      font-family: 'Playfair Display', Georgia, serif;
+    }
+
+    /* Mobile-First Android WebView Container */
+    .app-shell {
+      width: 100%;
+      max-width: 450px;
+      height: 100dvh;
+      background-color: var(--bg-deep);
+      display: flex;
+      flex-direction: column;
+      position: relative;
+      overflow: hidden;
+      box-shadow: 0 25px 70px var(--shell-shadow), 0 0 0 1px var(--border-subtle);
+      transition: background-color 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+    }
+
+    @media (min-width: 490px) {
+      .app-shell {
+        height: 860px;
+        max-height: 94dvh;
+        border-radius: 36px;
+        border: 3px solid var(--shell-border);
+      }
+    }
+
+    /* Theme Semantic Helpers */
+    .bg-deep { background-color: var(--bg-deep); }
+    .bg-card { background-color: var(--card-surface); }
+    .bg-elevated { background-color: var(--card-elevated); }
+    .bg-sage { background-color: var(--sage-accent); }
+    .bg-sage:hover { background-color: var(--sage-hover); }
+    .bg-sage-pill { background-color: var(--sage-pill); }
+    .bg-overlay { background-color: var(--overlay-bg); }
+    .text-main { color: var(--text-primary); }
+    .text-muted { color: var(--text-secondary); }
+    .text-gold { color: var(--gold-star); }
+    .border-card { border-color: var(--card-border); }
+    .border-subtle { border-color: var(--border-subtle); }
+    .border-strong { border-color: var(--border-strong); }
+    .border-gold { border-color: var(--gold-border); }
+
+    /* Segmented Light / Dark Pill Switcher */
+    .theme-pill-group {
+      display: inline-flex;
+      background-color: var(--card-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: 999px;
+      padding: 2px;
+      gap: 2px;
+    }
+    .theme-pill-btn {
+      font-size: 10px;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: 999px;
+      color: var(--text-secondary);
+      transition: all 0.2s ease;
+      line-height: 1.2;
+    }
+    .theme-pill-btn.active {
+      background-color: var(--sage-accent);
+      color: #FFFFFF;
+    }
+
+    /* Option Card States */
+    .option-card {
+      background-color: var(--card-surface);
+      border: 1.5px solid var(--card-border);
+      border-radius: 14px;
+      transition: transform 0.14s ease, border-color 0.2s ease, background-color 0.2s ease, opacity 0.25s ease;
+    }
+    .option-card:active:not(:disabled) {
+      transform: scale(0.985);
+    }
+    .option-card:hover:not(:disabled) {
+      background-color: var(--card-elevated);
+      border-color: var(--border-strong);
+    }
+    .option-card.eliminated {
+      opacity: 0.28;
+      pointer-events: none;
+      text-decoration: line-through;
+    }
+    .option-card.correct-state {
+      background-color: var(--ok-bg) !important;
+      border-color: var(--ok-border) !important;
+    }
+    .option-card.wrong-state {
+      background-color: var(--err-bg) !important;
+      border-color: var(--err-border) !important;
+      animation: gentleShake 0.36s ease-in-out;
+    }
+
+    @keyframes gentleShake {
+      0%, 100% { transform: translateX(0); }
+      22% { transform: translateX(-5px); }
+      44% { transform: translateX(5px); }
+      66% { transform: translateX(-4px); }
+      88% { transform: translateX(4px); }
+    }
+
+    @keyframes slideUpFade {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .rationale-enter {
+      animation: slideUpFade 0.24s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    .custom-scroll::-webkit-scrollbar {
+      width: 4px;
+    }
+    .custom-scroll::-webkit-scrollbar-track {
+      background: transparent;
+    }
+    .custom-scroll::-webkit-scrollbar-thumb {
+      background: var(--sage-accent);
+      border-radius: 999px;
+    }
+  </style>
+
+<style id="pl-fullscreen-override">
+  html, body {
+    width: 100% !important;
+    height: 100dvh !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    overflow: hidden !important;
+  }
+  .app-shell {
+    width: 100% !important;
+    max-width: 100% !important;
+    height: 100dvh !important;
+    max-height: 100dvh !important;
+    border-radius: 0 !important;
+    border: none !important;
+    box-shadow: none !important;
+  }
+  .modal-overlay, #menuModal, #atlasModal, #resultModal, #breakdownModal, #codexModal, #gameOverModal, #recallModal, #decksModal, #summaryModal, #drawerModal, #boardModal, #arcadeDrawer {
+    overflow-y: auto !important;
+    -webkit-overflow-scrolling: touch !important;
+  }
+</style>
+
+</head>
+<body>
+
+  <div class="app-shell" id="appShell">
+    <!-- 1. TOP HEADER: Back, Centered Title, Light/Dark Pill Toggle & Star Points -->
+    <header class="px-3.5 pt-3.5 pb-2.5 flex items-center justify-between border-b border-subtle bg-deep shrink-0 z-20 gap-1.5">
+      <button id="backBtn" class="flex items-center gap-1 text-xs sm:text-sm font-medium text-muted hover:opacity-80 active:scale-95 transition py-1 px-1 rounded-lg shrink-0" title="Open Deck & Level Selector (Levels 1–50)">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M10.5 19.5L3 12m0 0l7.5-7.5M3 12h18" />
+        </svg>
+        <span>Back</span>
+      </button>
+
+      <h1 class="text-[15px] font-bold tracking-tight text-main truncate">Definition Quiz</h1>
+
+      <div class="flex items-center gap-1.5 shrink-0">
+        <!-- Segmented Light / Dark Pill Toggle -->
+        <div class="theme-pill-group" role="group" aria-label="Theme Switcher">
+          <button id="lightThemeBtn" class="theme-pill-btn" title="Sage-Ivory Light Mode">Light</button>
+          <button id="darkThemeBtn" class="theme-pill-btn active" title="Deep Forest Sage Dark Mode">Dark</button>
+        </div>
+
+        <div class="flex items-center gap-1 bg-card border border-subtle px-2 py-1 rounded-full">
+          <span class="text-gold text-[11px]">★</span>
+          <span id="scoreDisplay" class="text-[11px] font-bold text-gold tabular-nums">27 pts</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- 2. SUB-BAR: Level 1 / 50, Active Deck Pill, 3 Synaptic Integrity Hearts & SFX Toggle -->
+    <div class="px-3.5 py-2 bg-deep border-b border-subtle shrink-0 space-y-2 z-20">
+      <div class="flex items-center justify-between gap-1.5 text-xs">
+        <div class="flex items-center gap-1.5 min-w-0">
+          <span id="levelIndicator" class="font-bold text-main shrink-0">Level 1 <span class="text-muted font-normal">/ 50</span></span>
+          <button id="activeDeckPill" class="text-[10px] font-semibold px-2 py-0.5 rounded-full bg-sage-pill text-main truncate max-w-[145px] sm:max-w-[175px] hover:opacity-85 transition" title="Switch Curriculum Deck">
+            Unit 5: Attention & Learning
+          </button>
+        </div>
+
+        <div class="flex items-center gap-2 shrink-0">
+          <!-- 3 Synaptic Integrity Hearts -->
+          <div id="heartsContainer" class="flex items-center gap-0.5 text-xs" title="Synaptic Integrity">
+            <span>💚</span><span>💚</span><span>💚</span>
+          </div>
+
+          <!-- Web Audio SFX Toggle -->
+          <button id="sfxToggleBtn" class="px-2 py-0.5 rounded-full bg-card border border-subtle text-[10px] font-bold text-muted hover:text-main transition flex items-center gap-1" title="Toggle Sound Effects">
+            <span id="sfxIcon">🔊</span>
+            <span>SFX</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- 20-Second Non-Punitive Speed Bonus Bar & Round Question Counter -->
+      <div class="flex items-center gap-2">
+        <span id="speedBonusLabel" class="text-[10px] font-bold text-gold shrink-0 flex items-center gap-1">
+          <span>⚡ Speed Bonus</span>
+          <span class="opacity-80">(+5 pts)</span>
+        </span>
+        <div class="flex-1 h-1.5 bg-card border border-subtle rounded-full overflow-hidden">
+          <div id="speedBarFill" class="h-full rounded-full transition-all duration-200" style="width: 100%; background-color: var(--gold-star);"></div>
+        </div>
+        <div class="flex items-center gap-1.5 shrink-0">
+          <span id="streakBadge" class="text-[10px] font-extrabold text-gold tabular-nums">1.0×</span>
+          <span id="qProgressText" class="text-[10px] font-bold text-muted tabular-nums">Q 1/6</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 3. SCROLLABLE CLINICAL DECODER ARENA -->
+    <main id="quizMain" class="flex-1 px-3.5 py-2.5 overflow-y-auto custom-scroll flex flex-col justify-between gap-2.5">
+      <!-- Clinical Vignette / Definition Prompt Card -->
+      <section class="bg-card border border-card rounded-2xl p-3.5 shadow-sm space-y-2 shrink-0">
+        <div class="flex items-center justify-between gap-2">
+          <span id="vignetteTag" class="text-[10px] font-extrabold uppercase tracking-wider text-gold">
+            🔍 CLINICAL DECODER • VIGNETTE 1 OF 6
+          </span>
+          <span id="topicSubTag" class="text-[10px] font-semibold px-2 py-0.5 rounded-full bg-elevated text-muted border border-subtle">
+            Associative Learning
+          </span>
+        </div>
+
+        <p id="vignetteText" class="text-[13.5px] sm:text-[14.5px] font-bold text-main leading-snug">
+          Loading clinical vignette...
+        </p>
+
+        <!-- Confidence Wager Toggle ('Standard 1×' vs 'High-Stakes 2×') -->
+        <div class="pt-2 border-t border-subtle flex items-center justify-between gap-2">
+          <div class="min-w-0">
+            <div class="text-[10px] font-bold uppercase tracking-wider text-muted">Confidence Wager</div>
+            <div id="wagerSubtext" class="text-[10.5px] text-muted truncate">Standard: +10 pts × streak</div>
+          </div>
+
+          <div class="inline-flex bg-elevated border border-subtle rounded-full p-0.5 shrink-0" role="group" aria-label="Confidence Wager">
+            <button id="wager1xBtn" class="px-2.5 py-1 rounded-full text-[10.5px] font-bold bg-sage text-white transition">
+              Standard 1×
+            </button>
+            <button id="wager2xBtn" class="px-2.5 py-1 rounded-full text-[10.5px] font-bold text-muted hover:text-main transition">
+              🔥 2× Wager
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Tactical Etymology / Clue Banner (Revealed via Clue Lifeline) -->
+      <div id="clueBanner" class="hidden bg-elevated border border-gold rounded-xl px-3 py-2 text-[11px] font-medium text-main flex items-start gap-2 shrink-0">
+        <span class="text-gold shrink-0">🧭</span>
+        <span id="clueBannerText" class="leading-snug"></span>
+      </div>
+
+      <!-- 4 Term Options (A, B, C, D) -->
+      <section id="optionsGrid" class="space-y-2 my-auto shrink-0">
+        <!-- Populated dynamically -->
+      </section>
+
+      <!-- Instant Micro-Rationale Card (Slides in immediately after answering) -->
+      <section id="rationaleCard" class="hidden bg-card border border-strong rounded-2xl p-3.5 shadow-md space-y-2.5 rationale-enter shrink-0">
+        <div class="flex items-center justify-between gap-2">
+          <span id="rationaleStatusBadge" class="text-[10.5px] font-extrabold uppercase tracking-wider px-2.5 py-0.5 rounded-full">
+            ✓ Decoded (+10 pts)
+          </span>
+          <button id="bookmarkMistakeBtn" class="text-[10.5px] font-bold px-2.5 py-0.5 rounded-full bg-elevated border border-subtle text-muted hover:text-gold transition">
+            ☆ Save to Mistake Log
+          </button>
+        </div>
+
+        <div class="space-y-1.5 text-[11.5px] leading-relaxed">
+          <p class="text-main">
+            <strong class="text-gold">Why it fits:</strong>
+            <span id="rationaleWhyFits"></span>
+          </p>
+          <p class="text-muted">
+            <strong class="text-main">Distractor contrast:</strong>
+            <span id="rationaleContrast"></span>
+          </p>
+        </div>
+
+        <button id="nextQuestionBtn" class="w-full py-2.5 rounded-xl bg-sage text-white font-bold text-xs sm:text-sm shadow-sm transition active:scale-[0.99]">
+          Next Term →
+        </button>
+      </section>
+    </main>
+
+    <!-- 4. BOTTOM LIFELINES BAR (2 Uses per Round: 50:50 Eliminate & Etymology / Clue) -->
+    <footer id="lifelinesFooter" class="px-3.5 py-2.5 border-t border-subtle bg-deep shrink-0 flex items-center justify-between gap-2 z-20">
+      <div class="flex items-center gap-1.5 shrink-0">
+        <span class="text-[10px] font-extrabold uppercase tracking-wider text-muted">Lifelines</span>
+        <span id="lifelineChargesBadge" class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-card border border-subtle text-gold tabular-nums">
+          2 / 2 Left
+        </span>
+      </div>
+
+      <div class="flex items-center gap-2 flex-1 justify-end">
+        <button id="lifeline5050Btn" class="py-2 px-3 rounded-xl bg-card hover:bg-elevated border border-subtle text-[11px] font-bold text-main transition active:scale-95 flex items-center gap-1 disabled:opacity-35 disabled:pointer-events-none">
+          <span>✂️</span>
+          <span>50:50 Eliminate</span>
+        </button>
+
+        <button id="lifelineClueBtn" class="py-2 px-3 rounded-xl bg-card hover:bg-elevated border border-subtle text-[11px] font-bold text-gold transition active:scale-95 flex items-center gap-1 disabled:opacity-35 disabled:pointer-events-none">
+          <span>💡</span>
+          <span>Etymology / Clue</span>
+        </button>
+      </div>
+    </footer>
+
+    <!-- MODAL 1: POST-ROUND DIAGNOSTIC SUMMARY & MISTAKE LOG -->
+    <div id="summaryModal" class="hidden absolute inset-0 bg-overlay backdrop-blur-md z-40 flex flex-col p-4 sm:p-5">
+      <div class="flex items-center justify-between pb-2.5 border-b border-subtle shrink-0">
+        <div>
+          <span class="text-[10px] font-extrabold uppercase tracking-wider text-gold">★ Diagnostic Summary & Mistake Log</span>
+          <h2 id="summaryTitle" class="serif-brand text-xl font-bold text-main">Level 1 Complete</h2>
+        </div>
+        <div class="text-right">
+          <div id="summaryEarnedPts" class="text-xs font-extrabold text-gold">+75 pts</div>
+          <div id="summaryAccuracyText" class="text-[10px] text-muted">83% Accuracy • 1.8× Streak</div>
+        </div>
+      </div>
+
+      <!-- KPI Strip -->
+      <div class="grid grid-cols-3 gap-2 my-2.5 shrink-0">
+        <div class="bg-card border border-subtle rounded-xl p-2 text-center">
+          <div id="kpiAccuracy" class="text-sm font-extrabold text-main tabular-nums">100%</div>
+          <div class="text-[9.5px] font-semibold uppercase text-muted">Accuracy</div>
+        </div>
+        <div class="bg-card border border-subtle rounded-xl p-2 text-center">
+          <div id="kpiPeakStreak" class="text-sm font-extrabold text-gold tabular-nums">2.2×</div>
+          <div class="text-[9.5px] font-semibold uppercase text-muted">Peak Streak</div>
+        </div>
+        <div class="bg-card border border-subtle rounded-xl p-2 text-center">
+          <div id="kpiMistakeCount" class="text-sm font-extrabold text-main tabular-nums">0 Saved</div>
+          <div class="text-[9.5px] font-semibold uppercase text-muted">Mistake Log</div>
+        </div>
+      </div>
+
+      <!-- Reviewable 6-Term List with Save to Mistake Log Flags -->
+      <div id="summaryTermList" class="flex-1 overflow-y-auto custom-scroll space-y-2 pr-1">
+        <!-- Populated dynamically -->
+      </div>
+
+      <div class="pt-2.5 border-t border-subtle flex items-center gap-2 shrink-0">
+        <button id="replayDeckBtn" class="py-3 px-4 rounded-xl bg-card border border-subtle text-xs font-bold text-muted hover:text-main transition">
+          Replay Deck
+        </button>
+        <button id="playNextLevelBtn" class="flex-1 py-3 rounded-xl bg-sage text-white text-xs sm:text-sm font-bold shadow-md transition active:scale-[0.99]">
+          Play Next Level →
+        </button>
+      </div>
+    </div>
+
+    <!-- MODAL 2: DECK & LEVEL SELECTOR DRAWER (LEVELS 1–50 & MISTAKE LOG) -->
+    <div id="drawerModal" class="hidden absolute inset-0 bg-overlay backdrop-blur-md z-50 flex flex-col p-4 sm:p-5">
+      <div class="flex items-center justify-between pb-3 border-b border-subtle shrink-0">
+        <div>
+          <h3 class="text-base font-bold text-main">Definition Quiz • Levels 1–50</h3>
+          <p class="text-[11px] text-muted">Select a UGC NET / CUET-PG Deck, Level, or Mistake Log</p>
+        </div>
+        <button id="closeDrawerBtn" class="w-8 h-8 rounded-full bg-card border border-subtle text-main flex items-center justify-center">✕</button>
+      </div>
+
+      <!-- Drawer Tabs -->
+      <div class="grid grid-cols-3 gap-1 bg-card p-1 rounded-xl my-3 border border-subtle shrink-0">
+        <button id="tabDecksBtn" class="py-1.5 rounded-lg bg-sage text-[11px] font-bold text-white">📚 6 Decks</button>
+        <button id="tabLevelsBtn" class="py-1.5 rounded-lg text-[11px] font-semibold text-muted">🎯 Levels 1–50</button>
+        <button id="tabMistakesBtn" class="py-1.5 rounded-lg text-[11px] font-semibold text-muted">🔖 Mistakes (<span id="drawerMistakeCount">0</span>)</button>
+      </div>
+
+      <div id="drawerContent" class="flex-1 overflow-y-auto custom-scroll space-y-2.5 pr-1">
+        <!-- Populated dynamically -->
+      </div>
+
+      <button id="resumeQuizBtn" class="mt-3 w-full py-3 rounded-xl bg-sage text-white font-bold text-xs shadow-sm shrink-0">
+        Resume Quiz
+      </button>
+    </div>
+  </div>
+
+  <script>
+    /**
+     * DEFINITION QUIZ — CLINICAL DECODER & CONFIDENCE WAGER
+     * Mobile-first UGC NET / CUET-PG Psychology arcade web app for Psycholexicon.
+     * Features 36 curated items across 6 syllabus decks, Confidence Wager (1x / 2x),
+     * 50:50 & Etymology/Clue lifelines, instant micro-rationales, Mistake Log, and Dark/Light themes.
+     */
+
+    // =========================================================================
+    // 1. CURATED 36-ITEM UGC NET / CUET-PG QUESTION BANK (6 DECKS × 6 ITEMS)
+    // =========================================================================
+    const QUIZ_DECKS = [
+      {
+        id: 'unit5_attention_learning',
+        shortTitle: 'Unit 5: Attention & Learning',
+        fullTitle: 'Unit 5: Attention, Perception & Learning',
+        subtitle: 'Kamin Blocking, Rescorla-Wagner, Attentional Blink & IOR',
+        questions: [
+          {
+            id: 'u5_q1',
+            topic: 'Classical Conditioning',
+            vignette: 'After a rat learns that a Tone (CS1) reliably predicts a shock, pairing a Tone + Light compound (CS1+CS2) with the same shock yields almost no conditioned fear to the Light alone.',
+            options: ['Blocking Effect (Kamin)', 'Latent Inhibition (Lubow)', 'Sensory Preconditioning', 'Higher-Order Conditioning'],
+            answerIndex: 0,
+            clue: 'Discovered by Leon Kamin (1969): prior predictive learning "blocks" associative strength from accruing to a redundant added cue.',
+            whyFits: 'Kamin’s Blocking Effect occurs because CS1 already fully predicts the US, leaving zero surprise (prediction error) when CS2 is added.',
+            distractorContrast: 'Latent Inhibition involves pre-exposing a single CS alone before conditioning, whereas Blocking involves a pre-trained CS1 in a compound.'
+          },
+          {
+            id: 'u5_q2',
+            topic: 'Associative Models',
+            vignette: 'In associative learning theory, conditioning occurs on a trial only to the extent that the Unconditioned Stimulus (US) is surprising—quantified mathematically as (λ − ΣV).',
+            options: ['Rescorla-Wagner Prediction Error', 'Garcia-Koelling Equipotentiality', 'Hull’s Drive Reduction Postulate', 'Guthrie’s Contiguity Principle'],
+            answerIndex: 0,
+            clue: 'Formulated in 1972: λ represents maximum associative asymptote and ΣV is the summed predictive expectation of all present cues.',
+            whyFits: 'The Rescorla-Wagner model formalizes learning as proportional to prediction error (λ − ΣV), neatly explaining blocking and overexpectation.',
+            distractorContrast: 'Guthrie argued mere temporal contiguity suffices without error-correction, while Garcia demonstrated biological preparedness.'
+          },
+          {
+            id: 'u5_q3',
+            topic: 'Visual Attention',
+            vignette: 'In a Rapid Serial Visual Presentation (RSVP) stream, successfully detecting Target 1 (T1) severely impairs a participant’s ability to detect Target 2 (T2) when T2 appears 200–500 ms later.',
+            options: ['Attentional Blink', 'Change Blindness', 'Inattentional Blindness', 'Hemispatial Neglect'],
+            answerIndex: 0,
+            clue: 'A brief temporal refractory bottleneck (~200–500 ms post-T1) during rapid serial visual streams.',
+            whyFits: 'Attentional Blink reflects limited-capacity consolidation of T1 into working memory, temporarily depriving T2 of conscious processing.',
+            distractorContrast: 'Change Blindness is failure to notice scene alterations across visual disruptions (flicker/saccades), not a 200–500 ms RSVP lag.'
+          },
+          {
+            id: 'u5_q4',
+            topic: 'Spatial Orienting',
+            vignette: 'In Posner’s exogenous spatial cueing task, reaction times to a target at a previously cued peripheral location become slower than at an uncued location when the SOA exceeds ~300 ms.',
+            options: ['Inhibition of Return (IOR)', 'Pop-Out Parallel Search', 'Perceptual Load Bottleneck', 'Stroop Interference'],
+            answerIndex: 0,
+            clue: 'Coined by Posner & Cohen: prevents visual attention from perseverating on already-inspected peripheral locations.',
+            whyFits: 'Inhibition of Return (IOR) biases spatial orienting toward novel, unexplored locations once initial exogenous capture (>300 ms SOA) dissipates.',
+            distractorContrast: 'Pop-out search refers to pre-attentive single-feature detection independent of set size, rather than delayed spatial cueing.'
+          },
+          {
+            id: 'u5_q5',
+            topic: 'Perceptual Organization',
+            vignette: 'An observer perceives continuous apparent motion when two stationary adjacent lights flash alternately at an optimal inter-stimulus interval of ~60–100 ms.',
+            options: ['Phi Phenomenon', 'Autokinetic Effect', 'Induced Motion', 'Motion Aftereffect'],
+            answerIndex: 0,
+            clue: 'Investigated by Max Wertheimer (1912), launching the Gestalt school of psychology.',
+            whyFits: 'The Phi Phenomenon is illusionary movement generated by rapid sequential presentation of stationary visual stimuli.',
+            distractorContrast: 'The Autokinetic Effect is apparent wandering of a single stationary pinpoint of light in a pitch-dark room.'
+          },
+          {
+            id: 'u5_q6',
+            topic: 'Perceptual Constancy',
+            vignette: 'Emmert’s Law explains why a retinal afterimage projected onto a distant wall appears significantly larger than the exact same afterimage projected onto a nearby sheet of paper.',
+            options: ['Size-Distance Invariance', 'Binocular Disparity', 'Texture Gradient Perspective', 'Ponzo Depth Illusion'],
+            answerIndex: 0,
+            clue: 'Perceived size (S) scales proportionally with perceived distance (D) when retinal image size (R) remains constant (S = R × D).',
+            whyFits: 'Size-Distance Invariance (Emmert’s Law) shows that because an afterimage has a fixed retinal size, scaling it to a farther surface enlarges perceived size.',
+            distractorContrast: 'Binocular disparity relies on horizontal retinal offset between left and right eyes, whereas Emmert’s Law operates even monocularly.'
+          }
+        ]
+      },
+      {
+        id: 'memory_forgetting',
+        shortTitle: 'Memory & Schemas',
+        fullTitle: 'Memory, Forgetting & Schemas',
+        subtitle: 'Retrieval-Induced Forgetting, Prospective Memory & Confabulation',
+        questions: [
+          {
+            id: 'm_q1',
+            topic: 'Retrieval Dynamics',
+            vignette: 'Repeatedly practicing recall of "Fruit–Orange" strengthens that exemplar, yet actively suppresses later recall of unpracticed items from the same category (e.g., "Fruit–Banana") compared to baseline categories.',
+            options: ['Retrieval-Induced Forgetting (RIF)', 'Proactive Interference', 'Encoding Specificity Failure', 'Decay Theory'],
+            answerIndex: 0,
+            clue: 'Anderson, Bjork & Bjork (1994): inhibitory control suppresses competing memories during selective retrieval practice.',
+            whyFits: 'Retrieval-Induced Forgetting (RIF) demonstrates that active retrieval inhibits rival competitors sharing the same retrieval cue.',
+            distractorContrast: 'Proactive Interference is passive competition from older prior learning, whereas RIF is active inhibition caused by selective retrieval.'
+          },
+          {
+            id: 'm_q2',
+            topic: 'Memory Systems',
+            vignette: 'Remembering to take prescribed medication at 8:00 PM tonight or remembering to post a letter when walking past a mailbox relies on which memory subsystem?',
+            options: ['Prospective Memory', 'Episodic Retrospective Memory', 'Procedural Implicit Memory', 'Semantic Priming'],
+            answerIndex: 0,
+            clue: 'Latin "pro-" (forward) + "specere" (to look): "remembering to remember" future intentions.',
+            whyFits: 'Prospective Memory governs executing delayed intentions at an appropriate time (time-based) or cue (event-based), engaging frontopolar cortex.',
+            distractorContrast: 'Retrospective memory recalls past events or facts, whereas prospective memory maintains future action intentions.'
+          },
+          {
+            id: 'm_q3',
+            topic: 'Clinical Amnesia',
+            vignette: 'A patient with Korsakoff’s syndrome fabricates detailed, plausible—yet entirely false—accounts of yesterday’s events to fill memory gaps without any conscious intent to deceive.',
+            options: ['Confabulation', 'Malingering', 'Source Amnesia', 'Cryptomnesia'],
+            answerIndex: 0,
+            clue: 'Latin "confabulari" (to converse/fabricate): "honest lying" seen in diencephalic/frontal amnesia.',
+            whyFits: 'Confabulation is involuntary production of fabricated memories without intent to deceive, typical in Korsakoff’s psychosis and frontal lesions.',
+            distractorContrast: 'Malingering involves intentional fabrication for external gain; Cryptomnesia is mistaking a forgotten memory for an original idea.'
+          },
+          {
+            id: 'm_q4',
+            topic: 'Constructive Memory',
+            vignette: 'In Bartlett’s "War of the Ghosts" study, British participants progressively shortened the Native American folktale and altered unfamiliar supernatural elements into culturally familiar concepts.',
+            options: ['Schema Assimilation & Rationalization', 'Flashbulb Consolidation', 'State-Dependent Retrieval', 'Zeigarnik Tension'],
+            answerIndex: 0,
+            clue: 'Frederic Bartlett (1932) proposed memory is reconstructive, guided by pre-existing cognitive knowledge structures.',
+            whyFits: 'Schemas actively reconstruct memories during recall, omitting culturally inconsistent details and rationalizing unfamiliar elements.',
+            distractorContrast: 'Flashbulb memories are vivid snapshots of shocking public events, whereas Bartlett demonstrated systematic distortion.'
+          },
+          {
+            id: 'm_q5',
+            topic: 'Retrieval Cues',
+            vignette: 'Divers who learn a word list underwater recall significantly more words when tested underwater than on dry land, illustrating Tulving’s principle that cues are effective only if encoded with the trace.',
+            options: ['Encoding Specificity Principle', 'Serial Position Recency', 'Levels of Processing', 'Consolidation Blockade'],
+            answerIndex: 0,
+            clue: 'Godden & Baddeley (1975) underwater experiment operationalizing Endel Tulving’s cue-target overlap rule.',
+            whyFits: 'The Encoding Specificity Principle states retrieval succeeds best when contextual/internal cues at test match those encoded at study.',
+            distractorContrast: 'Levels of Processing focuses on semantic vs. shallow encoding depth rather than context match between study and test.'
+          },
+          {
+            id: 'm_q6',
+            topic: 'Working Memory',
+            vignette: 'Repeating an unfamiliar phone number subvocally prevents trace decay, while performing concurrent articulatory suppression ("the, the, the") abolishes the word-length effect.',
+            options: ['Phonological Loop (Articulatory Control)', 'Visuospatial Sketchpad', 'Episodic Buffer', 'Iconic Sensory Register'],
+            answerIndex: 0,
+            clue: 'Baddeley & Hitch’s verbal slave system comprising a passive phonological store and subvocal rehearsal process.',
+            whyFits: 'The Phonological Loop maintains speech-based information via subvocal rehearsal, which is disrupted by articulatory suppression.',
+            distractorContrast: 'The Episodic Buffer integrates multimodal information across time rather than performing subvocal verbal rehearsal.'
+          }
+        ]
+      },
+      {
+        id: 'behavioral_aba',
+        shortTitle: 'Behavioral & ABA',
+        fullTitle: 'Behavioral & ABA Principles',
+        subtitle: "Skinner's Three Levels, Tact vs Mand & DRI Schedules",
+        questions: [
+          {
+            id: 'b_q1',
+            topic: 'Radical Behaviorism',
+            vignette: 'B.F. Skinner proposed that human behavior is shaped simultaneously by evolutionary contingencies (phylogeny), lifetime operant reinforcement (ontogeny), and social practices transmitted across groups.',
+            options: ['Three Levels of Selection', 'Triadic Reciprocal Determinism', 'Three-Term Contingency (ABC)', 'Premack Probability Principle'],
+            answerIndex: 0,
+            clue: 'Skinner’s 1981 Science paper "Selection by Consequences" parallels Darwinian natural selection across three timescales.',
+            whyFits: 'Skinner’s Three Levels of Selection (Phylogenic, Ontogenic, and Cultural) explain behavior via selection by consequences across biology, lifespan, and culture.',
+            distractorContrast: 'The Three-Term Contingency (Antecedent–Behavior–Consequence) is the molecular unit of operant analysis, not the three evolutionary/cultural timescales.'
+          },
+          {
+            id: 'b_q2',
+            topic: 'Verbal Behavior',
+            vignette: 'In Skinner’s Verbal Behavior (1957), a child says "Water!" when deprived of fluids (controlled by a motivating operation and specific reinforcement), rather than naming a glass of water seen on a table.',
+            options: ['Mand vs. Tact', 'Echoic vs. Intraverbal', 'Textual vs. Transcription', 'Autoclitic vs. Mimetic'],
+            answerIndex: 0,
+            clue: '"Mand" derives from command/demand (driven by deprivation/MO); "Tact" derives from making contact with a nonverbal stimulus.',
+            whyFits: 'A Mand is evoked by a Motivating Operation (e.g., thirst) and reinforced by the specific item requested, whereas a Tact labels a discriminative stimulus.',
+            distractorContrast: 'An Echoic repeats another speaker’s vocalization with point-to-point correspondence; an Intraverbal answers a question without matching its form.'
+          },
+          {
+            id: 'b_q3',
+            topic: 'Differential Reinforcement',
+            vignette: 'To reduce a student’s classroom out-of-seat wandering, a behavior analyst reinforces staying seated at the desk—a behavior that cannot physically occur at the same time as wandering.',
+            options: ['Differential Reinforcement of Incompatible Behavior (DRI)', 'Differential Reinforcement of Other Behavior (DRO)', 'Differential Reinforcement of Low Rates (DRL)', 'Noncontingent Reinforcement (NCR)'],
+            answerIndex: 0,
+            clue: 'The replacement behavior is topographically and physically mutually exclusive with the problem behavior.',
+            whyFits: 'DRI reinforces a specific behavior (sitting) that is physically incompatible with the target problem behavior (walking around).',
+            distractorContrast: 'DRO delivers reinforcement whenever the problem behavior is absent for a set interval, without requiring a specific incompatible response.'
+          },
+          {
+            id: 'b_q4',
+            topic: 'Schedules of Reinforcement',
+            vignette: 'Slot machines and unpredictable email notifications generate high, steady response rates with virtually no post-reinforcement pause because reinforcement occurs after an unpredictable number of responses.',
+            options: ['Variable Ratio (VR) Schedule', 'Fixed Interval (FI) Schedule', 'Variable Interval (VI) Schedule', 'Fixed Ratio (FR) Schedule'],
+            answerIndex: 0,
+            clue: 'Produces the steepest, most consistent cumulative record and highest resistance to extinction.',
+            whyFits: 'Variable Ratio (VR) schedules reinforce after an unpredictable average number of responses, eliminating post-reinforcement pauses.',
+            distractorContrast: 'Fixed Interval (FI) schedules produce a characteristic "scallop" pattern with a long post-reinforcement pause.'
+          },
+          {
+            id: 'b_q5',
+            topic: 'Operant Shaping',
+            vignette: 'A high-probability behavior (such as playing video games) can be used to reinforce a low-probability behavior (such as completing statistics homework).',
+            options: ['Premack Principle', 'Rescorla Contingency Rule', 'Kamin Blocking Effect', 'Garcia Preparedness'],
+            answerIndex: 0,
+            clue: 'Often called "Grandma’s Rule": access to a preferred activity reinforces a less-preferred activity.',
+            whyFits: 'The Premack Principle defines reinforcement relationally: any higher-probability behavior can reinforce any lower-probability behavior.',
+            distractorContrast: 'Drive reduction theory requires physiological homeostasis restoration, whereas Premack’s rule is purely behavioral and relative.'
+          },
+          {
+            id: 'b_q6',
+            topic: 'Behavioral Contrast',
+            vignette: 'When reinforcement is suddenly withdrawn from a previously reinforced behavior, the organism initially exhibits a temporary surge in frequency, intensity, and variability of that behavior.',
+            options: ['Extinction Burst', 'Spontaneous Recovery', 'Stimulus Generalization', 'Behavioral Momentum'],
+            answerIndex: 0,
+            clue: 'An expected, acute spike in responding immediately after initiating an extinction procedure.',
+            whyFits: 'An Extinction Burst is the temporary increase in rate, magnitude, or emotional aggression when expected reinforcement is first withheld.',
+            distractorContrast: 'Spontaneous Recovery is the reappearance of an extinguished response after a rest period without further training.'
+          }
+        ]
+      },
+      {
+        id: 'psychopathology',
+        shortTitle: 'Psychopathology',
+        fullTitle: 'Psychopathology & Clinical Syndromes',
+        subtitle: 'Anhedonia, Capgras Delusion, Bleuler’s 4 A’s & Thought Disorders',
+        questions: [
+          {
+            id: 'p_q1',
+            topic: 'Mood & Psychosis',
+            vignette: 'A patient reports an inability to experience joy or pleasure from hobbies, social praise, or favorite foods—representing both a cardinal DSM-5 symptom of MDD and a core negative symptom of Schizophrenia.',
+            options: ['Anhedonia', 'Alexithymia', 'Avolition', 'Alogia'],
+            answerIndex: 0,
+            clue: 'Greek "an-" (without) + "hedone" (pleasure): blunted reward sensitivity in the mesolimbic pathway.',
+            whyFits: 'Anhedonia is the diminished capacity to experience pleasure (consummatory) or anticipate reward (anticipatory).',
+            distractorContrast: 'Alexithymia is difficulty identifying and describing one’s own emotions; Avolition is lack of goal-directed motivation.'
+          },
+          {
+            id: 'p_q2',
+            topic: 'Delusional Misidentification',
+            vignette: 'Following a right temporoparietal lesion, a patient insists that his spouse looks identical to his wife in every physical detail, yet is an impostor who has replaced her.',
+            options: ['Capgras Delusion', 'Fregoli Delusion', 'Cotard Syndrome', 'Charles Bonnet Syndrome'],
+            answerIndex: 0,
+            clue: 'Caused by intact ventral visual recognition ("who") disconnected from amygdala autonomic emotional familiarity ("warmth").',
+            whyFits: 'Capgras Delusion is the belief that a familiar loved one has been replaced by an identical-looking impostor.',
+            distractorContrast: 'Fregoli Delusion is the opposite belief that different strangers are actually a single persecutor in disguise.'
+          },
+          {
+            id: 'p_q3',
+            topic: 'Formal Thought Disorder',
+            vignette: 'During a clinical interview, a patient’s speech shifts rapidly from topic to topic based on loose, tangential associations or rhyming sounds ("clang associations") rather than logical goal-direction.',
+            options: ['Derailment (Loosening of Associations)', 'Circumstantiality', 'Perseveration', 'Echolalia'],
+            answerIndex: 0,
+            clue: 'One of Eugen Bleuler’s fundamental "Four A’s" of Schizophrenia (Association, Affect, Ambivalence, Autism).',
+            whyFits: 'Derailment (loosening of associations) involves slipping off the logical track onto obliquely related or unrelated ideas.',
+            distractorContrast: 'Circumstantiality includes tedious, over-inclusive detours, but the speaker eventually returns to answer the original question.'
+          },
+          {
+            id: 'p_q4',
+            topic: 'Somatic & Dissociative',
+            vignette: 'A patient presents with sudden bilateral paralysis of the legs with no neurological pathology, yet displays a striking, paradoxical calmness and lack of emotional distress about the disability.',
+            options: ['La Belle Indifférence', 'Folie à Deux', 'Depersonalization', 'Munchausen Syndrome'],
+            answerIndex: 0,
+            clue: 'French clinical term historically linked to Conversion Disorder (Functional Neurological Symptom Disorder).',
+            whyFits: 'La Belle Indifférence refers to an inappropriate lack of concern regarding severe functional neurological symptoms.',
+            distractorContrast: 'Folie à Deux (Shared Psychotic Disorder) involves transference of delusional beliefs between two closely associated individuals.'
+          },
+          {
+            id: 'p_q5',
+            topic: 'Schizophrenia Spectrum',
+            vignette: 'In Kurt Schneider’s classification, hearing one’s own thoughts spoken aloud ("Gedankenlautwerden") or hearing voices commenting on one’s ongoing actions are categorized as:',
+            options: ['Schneiderian First-Rank Symptoms', 'Bleulerian Accessory Symptoms', 'Negative Deficit Symptoms', 'Prodromal Attenuated Signs'],
+            answerIndex: 0,
+            clue: 'Includes audible thoughts, voices arguing/commenting, somatic passivity, thought withdrawal/insertion/broadcasting, and delusional perception.',
+            whyFits: 'Schneider’s First-Rank Symptoms identify specific passivity experiences and auditory hallucinations historically used to diagnose schizophrenia.',
+            distractorContrast: 'Bleuler’s Four A’s emphasize fundamental associative and affective splitting rather than specific passivity delusions.'
+          },
+          {
+            id: 'p_q6',
+            topic: 'Defense Mechanisms',
+            vignette: 'A person harboring unacceptable hostile impulses toward a colleague unconsciously transforms those impulses into exaggerated warmth, solicitousness, and praise.',
+            options: ['Reaction Formation', 'Sublimation', 'Projection', 'Undoing'],
+            answerIndex: 0,
+            clue: 'Anna Freud’s Ego Defense: replacing an anxiety-provoking impulse with its exact behavioral opposite.',
+            whyFits: 'Reaction Formation defends the ego by expressing the diametrically opposite attitude or behavior to an unconscious unacceptable urge.',
+            distractorContrast: 'Sublimation channels unacceptable impulses into socially constructive achievements (e.g., art or athletics) rather than rigid behavioral opposites.'
+          }
+        ]
+      },
+      {
+        id: 'neuropsychology',
+        shortTitle: 'Neuropsychology',
+        fullTitle: 'Neuropsychology & Sensation',
+        subtitle: "Prosopagnosia, Wernicke's Aphasia, Gate Control & Opponent Process",
+        questions: [
+          {
+            id: 'n_q1',
+            topic: 'Visual Agnosias',
+            vignette: 'Following a stroke affecting the right inferior temporal fusiform gyrus, a patient can describe facial features ("eyes, nose, mustache") and recognize voices, yet cannot identify family members by sight.',
+            options: ['Prosopagnosia', 'Simultanagnosia', 'Achromatopsia', 'Optic Ataxia'],
+            answerIndex: 0,
+            clue: 'Greek "prosopon" (face) + "a-gnosis" (without knowledge): Fusiform Face Area (FFA) deficit.',
+            whyFits: 'Prosopagnosia (face blindness) selectively impairs recognition of familiar faces despite intact low-level visual acuity and object recognition.',
+            distractorContrast: 'Simultanagnosia (part of Bálint’s syndrome) is the inability to perceive more than one object at a time in a visual scene.'
+          },
+          {
+            id: 'n_q2',
+            topic: 'Language Pathways',
+            vignette: 'A patient speaks effortlessly at a normal rate with preserved melodic intonation, yet produces neologisms ("word salad") and cannot comprehend spoken or written commands.',
+            options: ["Wernicke's (Receptive) Aphasia", "Broca's (Expressive) Aphasia", 'Conduction Aphasia', 'Transcortical Motor Aphasia'],
+            answerIndex: 0,
+            clue: 'Lesion to left posterior superior temporal gyrus (Brodmann area 22): fluent but semantically empty speech.',
+            whyFits: "Wernicke's Aphasia impairs language comprehension and semantic retrieval while sparing speech fluency and syntax.",
+            distractorContrast: "Broca's Aphasia causes effortful, telegraphic, non-fluent speech with relatively preserved comprehension."
+          },
+          {
+            id: 'n_q3',
+            topic: 'Somatosensory Pain',
+            vignette: 'Rubbing an injured shin relieves pain because large-diameter myelinated A-beta mechanoreceptor fibers stimulate inhibitory interneurons in the spinal dorsal horn, closing the transmission gate.',
+            options: ['Melzack-Wall Gate Control Theory', 'Müller’s Specific Nerve Energies', 'Weber-Fechner Logarithmic Law', 'Stevens’ Power Law'],
+            answerIndex: 0,
+            clue: 'Proposed in 1965: substantia gelatinosa interneurons modulate small C-fiber nociceptive input.',
+            whyFits: 'Gate Control Theory explains how non-painful A-beta tactile input and descending brain pathways inhibit pain transmission in the dorsal horn.',
+            distractorContrast: 'Müller’s Law of Specific Nerve Energies states sensory modality depends on which neural pathway is stimulated, not stimulus type.'
+          },
+          {
+            id: 'n_q4',
+            topic: 'Color Vision',
+            vignette: 'Staring at a bright green square for 30 seconds and then looking at a white wall produces a vivid red negative afterimage, reflecting antagonistic neural firing in retinal ganglion and LGN cells.',
+            options: ['Opponent-Process Theory (Hering)', 'Trichromatic Theory (Young-Helmholtz)', 'Duplicity Theory of Vision', 'Lateral Inhibition Mach Bands'],
+            answerIndex: 0,
+            clue: 'Ewald Hering proposed three opponent channels: Red–Green, Blue–Yellow, and Black–White.',
+            whyFits: 'Opponent-Process Theory accounts for complementary negative afterimages and why humans never perceive "reddish-green" or "bluish-yellow".',
+            distractorContrast: 'Trichromatic Theory explains color matching at the three S, M, L cone photoreceptors before ganglion opponent processing.'
+          },
+          {
+            id: 'n_q5',
+            topic: 'Hemispheric Specialization',
+            vignette: 'In Sperry & Gazzaniga’s split-brain patients (corpus callosotomy), an object flashed exclusively to the left visual field cannot be named vocally, yet can be accurately picked up by the left hand.',
+            options: ['Contralateral Right-Hemisphere Visuomotor Processing', 'Left-Hemisphere Broca Dominance for Left Hand', 'Ipsilateral Optic Chiasm Crossover', 'Akinetopsia Motion Blindness'],
+            answerIndex: 0,
+            clue: 'Left visual field projects to the right visual cortex (mute, spatial), which controls the left hand.',
+            whyFits: 'Without the corpus callosum, left-visual-field info reaches the non-verbal right hemisphere (guiding the left hand) but cannot reach left-hemisphere speech centers.',
+            distractorContrast: 'Nasal retinal fibers cross at the optic chiasm, meaning the left visual field always projects to the right hemisphere, never ipsilaterally.'
+          },
+          {
+            id: 'n_q6',
+            topic: 'Neuroendocrinology',
+            vignette: 'Known as the "master clock" of the mammalian brain, this anterior hypothalamic nucleus receives direct retinohypothalamic input to entrain circadian melatonin secretion.',
+            options: ['Suprachiasmatic Nucleus (SCN)', 'Ventromedial Hypothalamus (VMH)', 'Lateral Geniculate Nucleus (LGN)', 'Substantia Nigra Pars Compacta'],
+            answerIndex: 0,
+            clue: 'Located directly dorsal to the optic chiasm; coordinates pineal gland melatonin release.',
+            whyFits: 'The Suprachiasmatic Nucleus (SCN) regulates endogenous ~24-hour circadian rhythms via light cues from intrinsically photosensitive retinal ganglion cells.',
+            distractorContrast: 'The Ventromedial Hypothalamus (VMH) is classically associated with satiety regulation, while LGN is the thalamic visual relay.'
+          }
+        ]
+      },
+      {
+        id: 'research_methods',
+        shortTitle: 'Research & Psychometrics',
+        fullTitle: 'Research Methods & Psychometrics',
+        subtitle: 'Nomothetic vs Idiographic, Internal vs Ecological Validity & ANOVA',
+        questions: [
+          {
+            id: 'r_q1',
+            topic: 'Personality & Methodology',
+            vignette: 'Wilhelm Windelband and Gordon Allport contrasted discovering universal behavioral laws across large groups with conducting intensive, morphogenic analyses of a single unique individual.',
+            options: ['Nomothetic vs. Idiographic', 'Emic vs. Etic', 'Cross-Sectional vs. Longitudinal', 'Inductive vs. Deductive'],
+            answerIndex: 0,
+            clue: 'Greek "nomos" (law) = general group laws; Greek "idios" (one’s own) = unique individual study.',
+            whyFits: 'Nomothetic research seeks generalizable laws across populations, whereas Idiographic research examines unique individual personality structure.',
+            distractorContrast: 'Emic vs. Etic contrasts culture-specific insider perspectives with cross-cultural universal comparisons.'
+          },
+          {
+            id: 'r_q2',
+            topic: 'Experimental Validity',
+            vignette: 'Random assignment in a tightly controlled laboratory experiment maximizes causal confidence (X caused Y), yet artificial lab conditions may limit generalizability to real-world settings.',
+            options: ['Internal vs. Ecological Validity', 'Convergent vs. Discriminant Validity', 'Content vs. Face Validity', 'Predictive vs. Concurrent Validity'],
+            answerIndex: 0,
+            clue: 'Causal inference within the study versus real-world environmental generalizability (a subtype of external validity).',
+            whyFits: 'Internal Validity reflects causal certainty by ruling out confounds, whereas Ecological Validity assesses whether findings generalize to natural everyday settings.',
+            distractorContrast: 'Convergent and Discriminant validity are components of Construct Validity within Campbell & Fiske’s MTMM matrix.'
+          },
+          {
+            id: 'r_q3',
+            topic: 'Experimental Designs',
+            vignette: 'To test whether administering a pretest sensitizes participants and alters how they respond to an experimental intervention, a researcher uses two pretested groups and two unpretested groups.',
+            options: ['Solomon Four-Group Design', 'Latin Square Counterbalanced Design', 'ABAB Reversal Single-Case Design', 'Ex Post Facto Quasi-Design'],
+            answerIndex: 0,
+            clue: 'Combines a Pretest-Posttest Control Group design with a Posttest-Only Control Group design.',
+            whyFits: 'The Solomon Four-Group Design explicitly isolates main treatment effects from pretest sensitization and pretest × treatment interactions.',
+            distractorContrast: 'A Latin Square design counterbalances order/carryover effects in within-subjects repeated-measures experiments.'
+          },
+          {
+            id: 'r_q4',
+            topic: 'Psychometric Reliability',
+            vignette: 'Mathematically equivalent to the mean of all possible split-half reliability coefficients on a multi-item Likert scale, this index quantifies internal consistency.',
+            options: ["Cronbach's Alpha (α)", 'Cohen’s Kappa (κ)', 'Kuder-Richardson 20 (KR-20)', 'Spearman-Brown Prophecy Formula'],
+            answerIndex: 0,
+            clue: 'Developed by Lee Cronbach (1951) for polytomous items (such as 1–5 Likert scales).',
+            whyFits: "Cronbach's Alpha measures internal consistency across multi-point scale items and equals the average of all possible split-half correlations.",
+            distractorContrast: 'KR-20 is restricted to dichotomous (0/1 right/wrong) items, while Cohen’s Kappa measures inter-rater categorical agreement.'
+          },
+          {
+            id: 'r_q5',
+            topic: 'Inferential Statistics',
+            vignette: 'When comparing three independent clinical groups on an ordinal symptom-severity scale with severe skewness, which non-parametric test replaces one-way ANOVA?',
+            options: ['Kruskal-Wallis H Test', 'Mann-Whitney U Test', 'Wilcoxon Signed-Rank Test', 'Friedman Two-Way ANOVA'],
+            answerIndex: 0,
+            clue: 'Rank-based non-parametric equivalent of independent-groups one-way ANOVA for k ≥ 3 groups.',
+            whyFits: 'The Kruskal-Wallis H Test evaluates median/rank differences across three or more independent groups without normality assumptions.',
+            distractorContrast: 'Mann-Whitney U compares only two independent groups; Friedman’s test is the non-parametric repeated-measures ANOVA.'
+          },
+          {
+            id: 'r_q6',
+            topic: 'Hypothesis Testing',
+            vignette: 'Increasing sample size (N), raising alpha from .01 to .05, and reducing measurement error all directly increase statistical power (1 − β) by lowering the probability of:',
+            options: ['Type II Error (False Negative)', 'Type I Error (False Positive)', 'Regression Toward the Mean', 'Hawthorne Reactivity Bias'],
+            answerIndex: 0,
+            clue: 'Beta (β) is the probability of failing to reject a false null hypothesis.',
+            whyFits: 'Statistical Power (1 − β) is the probability of detecting a true effect, which rises as Type II error (β) decreases.',
+            distractorContrast: 'Type I Error (α) is rejecting a true null hypothesis (a false positive), which increases if alpha is raised.'
+          }
+        ]
+      }
+    ];
+
+    // =========================================================================
+    // 2. THEME CONTROLLER (AUTOMATIC SYSTEM PREFERENCE + MANUAL PILL TOGGLE)
+    // =========================================================================
+    const themeState = { isLight: false };
+
+    function applyTheme(mode) {
+      themeState.isLight = mode === 'light';
+      document.documentElement.classList.toggle('light-theme', themeState.isLight);
+
+      const lightBtn = document.getElementById('lightThemeBtn');
+      const darkBtn = document.getElementById('darkThemeBtn');
+      if (lightBtn && darkBtn) {
+        lightBtn.classList.toggle('active', themeState.isLight);
+        darkBtn.classList.toggle('active', !themeState.isLight);
+      }
+    }
+
+    function initTheme() {
+      const prefersLight = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches;
+      applyTheme(prefersLight ? 'light' : 'dark');
+
+      if (window.matchMedia) {
+        window.matchMedia('(prefers-color-scheme: light)').addEventListener('change', (e) => {
+          applyTheme(e.matches ? 'light' : 'dark');
+        });
+      }
+    }
+
+    // =========================================================================
+    // 3. WEB AUDIO API SYNTHESIZER (CRISP CHIMES, LIFELINE TONES, GENTLE THUDS)
+    // =========================================================================
+    class QuizAudio {
+      constructor() {
+        this.enabled = true;
+        this.ctx = null;
+      }
+
+      init() {
+        if (!this.ctx) {
+          const AudioCtx = window.AudioContext || window.webkitAudioContext;
+          if (AudioCtx) this.ctx = new AudioCtx();
+        }
+        if (this.ctx && this.ctx.state === 'suspended') {
+          this.ctx.resume();
+        }
+      }
+
+      playTap(freq = 540) {
+        if (!this.enabled) return;
+        try {
+          this.init();
+          const t = this.ctx.currentTime;
+          const osc = this.ctx.createOscillator();
+          const g = this.ctx.createGain();
+          osc.type = 'sine';
+          osc.frequency.setValueAtTime(freq, t);
+          osc.frequency.exponentialRampToValueAtTime(freq * 1.25, t + 0.08);
+          g.gain.setValueAtTime(0.08, t);
+          g.gain.exponentialRampToValueAtTime(0.001, t + 0.09);
+          osc.connect(g);
+          g.connect(this.ctx.destination);
+          osc.start(t);
+          osc.stop(t + 0.09);
+        } catch (e) {}
+      }
+
+      playCorrect(is2x = false) {
+        if (!this.enabled) return;
+        try {
+          this.init();
+          const notes = is2x ? [523.25, 659.25, 783.99, 1046.5] : [523.25, 659.25, 783.99];
+          notes.forEach((f, i) => {
+            const t = this.ctx.currentTime + i * 0.05;
+            const osc = this.ctx.createOscillator();
+            const g = this.ctx.createGain();
+            osc.type = 'triangle';
+            osc.frequency.setValueAtTime(f, t);
+            g.gain.setValueAtTime(0.11, t);
+            g.gain.exponentialRampToValueAtTime(0.001, t + 0.22);
+            osc.connect(g);
+            g.connect(this.ctx.destination);
+            osc.start(t);
+            osc.stop(t + 0.22);
+          });
+        } catch (e) {}
+      }
+
+      playWrong() {
+        if (!this.enabled) return;
+        try {
+          this.init();
+          const t = this.ctx.currentTime;
+          const osc = this.ctx.createOscillator();
+          const g = this.ctx.createGain();
+          osc.type = 'sawtooth';
+          osc.frequency.setValueAtTime(175, t);
+          osc.frequency.linearRampToValueAtTime(110, t + 0.24);
+          g.gain.setValueAtTime(0.11, t);
+          g.gain.exponentialRampToValueAtTime(0.001, t + 0.26);
+          osc.connect(g);
+          g.connect(this.ctx.destination);
+          osc.start(t);
+          osc.stop(t + 0.26);
+        } catch (e) {}
+      }
+
+      playLifeline() {
+        if (!this.enabled) return;
+        try {
+          this.init();
+          const notes = [659.25, 880];
+          notes.forEach((f, i) => {
+            const t = this.ctx.currentTime + i * 0.06;
+            const osc = this.ctx.createOscillator();
+            const g = this.ctx.createGain();
+            osc.type = 'sine';
+            osc.frequency.setValueAtTime(f, t);
+            g.gain.setValueAtTime(0.09, t);
+            g.gain.exponentialRampToValueAtTime(0.001, t + 0.16);
+            osc.connect(g);
+            g.connect(this.ctx.destination);
+            osc.start(t);
+            osc.stop(t + 0.16);
+          });
+        } catch (e) {}
+      }
+    }
+
+    const audio = new QuizAudio();
+
+    // =========================================================================
+    // 4. QUIZ STATE
+    // =========================================================================
+    const state = {
+      level: 1,
+      score: 27, // Starts at ★ 27 pts matching Psycholexicon mockup
+      lives: 3,
+      streak: 0,
+      peakMultiplier: 1.0,
+      currentDeck: null,
+      roundQuestions: [],
+      currentIndex: 0,
+      wager2x: false,
+      answered: false,
+      lifelinesLeft: 2,
+      used5050OnCurrent: false,
+      usedClueOnCurrent: false,
+      shuffledOptions: [],
+      speedRemaining: 100, // 20s non-punitive speed bonus bar
+      speedInterval: null,
+      roundResults: [], // [{ question, wasCorrect, earnedPts }]
+      mistakeLog: [] // Saved question objects for review
+    };
+
+    // =========================================================================
+    // 5. ROUND INITIALIZATION & QUESTION RENDERING
+    // =========================================================================
+    function initRound(levelNum, explicitDeckIdx = null) {
+      state.level = Math.max(1, Math.min(50, levelNum));
+      state.lives = 3;
+      state.streak = 0;
+      state.peakMultiplier = 1.0;
+      state.currentIndex = 0;
+      state.lifelinesLeft = 2;
+      state.roundResults = [];
+
+      const deckIdx = explicitDeckIdx !== null ? explicitDeckIdx : (state.level - 1) % QUIZ_DECKS.length;
+      state.currentDeck = QUIZ_DECKS[deckIdx];
+
+      // Shuffle the 6 questions for fresh order each play
+      state.roundQuestions = [...state.currentDeck.questions].sort(() => Math.random() - 0.5);
+
+      loadQuestion(0);
+    }
+
+    function loadQuestion(idx) {
+      state.currentIndex = idx;
+      state.answered = false;
+      state.wager2x = false;
+      state.used5050OnCurrent = false;
+      state.usedClueOnCurrent = false;
+
+      const q = state.roundQuestions[idx];
+
+      // Shuffle options while tracking correct option
+      const tagged = q.options.map((text, i) => ({
+        text,
+        isCorrect: i === q.answerIndex
+      }));
+      for (let i = tagged.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [tagged[i], tagged[j]] = [tagged[j], tagged[i]];
+      }
+      state.shuffledOptions = tagged;
+
+      // Reset UI elements
+      document.getElementById('clueBanner').classList.add('hidden');
+      document.getElementById('rationaleCard').classList.add('hidden');
+
+      document.getElementById('vignetteTag').textContent = `🔍 CLINICAL DECODER • VIGNETTE ${idx + 1} OF ${state.roundQuestions.length}`;
+      document.getElementById('topicSubTag').textContent = q.topic;
+      document.getElementById('vignetteText').textContent = q.vignette;
+
+      updateWagerUI();
+      updateHUD();
+      renderOptions();
+      startSpeedBonusTimer();
+
+      document.getElementById('quizMain').scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function getCurrentMultiplier() {
+      return Math.min(2.5, +(1.0 + state.streak * 0.25).toFixed(2));
+    }
+
+    function updateHUD() {
+      document.getElementById('scoreDisplay').textContent = `${state.score} pts`;
+      document.getElementById('levelIndicator').innerHTML = `Level ${state.level} <span class="text-muted font-normal">/ 50</span>`;
+      document.getElementById('activeDeckPill').textContent = state.currentDeck.shortTitle;
+
+      // 3 Synaptic Integrity Hearts
+      const heartsEl = document.getElementById('heartsContainer');
+      let hStr = '';
+      for (let i = 0; i < 3; i++) {
+        hStr += i < state.lives ? '<span>💚</span>' : '<span class="opacity-30">🖤</span>';
+      }
+      heartsEl.innerHTML = hStr;
+
+      const mult = getCurrentMultiplier();
+      state.peakMultiplier = Math.max(state.peakMultiplier, mult);
+      document.getElementById('streakBadge').textContent = `${mult.toFixed(1)}×`;
+      document.getElementById('qProgressText').textContent = `Q ${state.currentIndex + 1}/${state.roundQuestions.length}`;
+
+      // Lifelines bar state
+      document.getElementById('lifelineChargesBadge').textContent = `${state.lifelinesLeft} / 2 Left`;
+      const btn5050 = document.getElementById('lifeline5050Btn');
+      const btnClue = document.getElementById('lifelineClueBtn');
+      btn5050.disabled = state.answered || state.lifelinesLeft <= 0 || state.used5050OnCurrent;
+      btnClue.disabled = state.answered || state.lifelinesLeft <= 0 || state.usedClueOnCurrent;
+    }
+
+    function updateWagerUI() {
+      const btn1x = document.getElementById('wager1xBtn');
+      const btn2x = document.getElementById('wager2xBtn');
+      const sub = document.getElementById('wagerSubtext');
+      const mult = getCurrentMultiplier();
+
+      if (state.wager2x) {
+        btn2x.className = 'px-2.5 py-1 rounded-full text-[10.5px] font-bold bg-sage text-white transition';
+        btn1x.className = 'px-2.5 py-1 rounded-full text-[10.5px] font-bold text-muted hover:text-main transition';
+        const potential = Math.round(20 * mult);
+        sub.innerHTML = `<span class="text-gold font-bold">2× High-Stakes: +${potential} pts</span> (or −1 Heart if wrong)`;
+      } else {
+        btn1x.className = 'px-2.5 py-1 rounded-full text-[10.5px] font-bold bg-sage text-white transition';
+        btn2x.className = 'px-2.5 py-1 rounded-full text-[10.5px] font-bold text-muted hover:text-main transition';
+        const potential = Math.round(10 * mult);
+        sub.textContent = `Standard: +${potential} pts × streak`;
+      }
+    }
+
+    function renderOptions() {
+      const grid = document.getElementById('optionsGrid');
+      grid.innerHTML = '';
+      const letters = ['A', 'B', 'C', 'D'];
+
+      state.shuffledOptions.forEach((opt, idx) => {
+        const btn = document.createElement('button');
+        btn.className = 'option-card w-full p-3 text-left flex items-center gap-3 shadow-sm';
+        btn.dataset.optIndex = idx;
+        btn.innerHTML = `
+          <span class="w-7 h-7 rounded-lg bg-elevated border border-subtle flex items-center justify-center text-xs font-extrabold text-gold shrink-0 opt-badge">
+            ${letters[idx]}
+          </span>
+          <span class="text-xs sm:text-[13px] font-bold text-main leading-snug flex-1">
+            ${opt.text}
+          </span>
+        `;
+
+        btn.addEventListener('click', () => handleOptionSelect(idx));
+        grid.appendChild(btn);
+      });
+    }
+
+    // =========================================================================
+    // 6. ANSWER EVALUATION, CONFIDENCE WAGER & MICRO-RATIONALE
+    // =========================================================================
+    function handleOptionSelect(selectedIdx) {
+      if (state.answered) return;
+      state.answered = true;
+      clearInterval(state.speedInterval);
+
+      const q = state.roundQuestions[state.currentIndex];
+      const chosen = state.shuffledOptions[selectedIdx];
+      const optionButtons = document.querySelectorAll('#optionsGrid .option-card');
+
+      // Disable all option buttons and highlight correct vs wrong
+      optionButtons.forEach((btn, i) => {
+        btn.disabled = true;
+        const opt = state.shuffledOptions[i];
+        const badge = btn.querySelector('.opt-badge');
+        if (opt.isCorrect) {
+          btn.classList.add('correct-state');
+          badge.textContent = '✓';
+        } else if (i === selectedIdx && !opt.isCorrect) {
+          btn.classList.add('wrong-state');
+          badge.textContent = '✕';
+        }
+      });
+
+      let earnedPts = 0;
+      const mult = getCurrentMultiplier();
+      const speedBonus = state.speedRemaining > 0 ? 5 : 0;
+
+      if (chosen.isCorrect) {
+        const basePts = state.wager2x ? 20 : 10;
+        earnedPts = Math.round(basePts * mult) + speedBonus;
+        state.score += earnedPts;
+        state.streak++;
+        audio.playCorrect(state.wager2x);
+      } else {
+        state.streak = 0;
+        if (state.wager2x) {
+          state.lives = Math.max(0, state.lives - 1);
+        }
+        // Automatically save missed question to Mistake Log if not already there
+        saveQuestionToMistakes(q, true);
+        audio.playWrong();
+      }
+
+      state.roundResults.push({
+        question: q,
+        wasCorrect: chosen.isCorrect,
+        earnedPts
+      });
+
+      updateHUD();
+      showMicroRationale(q, chosen.isCorrect, earnedPts, speedBonus);
+    }
+
+    function showMicroRationale(q, wasCorrect, earnedPts, speedBonus) {
+      const card = document.getElementById('rationaleCard');
+      const badge = document.getElementById('rationaleStatusBadge');
+      const whyEl = document.getElementById('rationaleWhyFits');
+      const contrastEl = document.getElementById('rationaleContrast');
+      const nextBtn = document.getElementById('nextQuestionBtn');
+      const bookmarkBtn = document.getElementById('bookmarkMistakeBtn');
+
+      if (wasCorrect) {
+        badge.textContent = `✓ Decoded (+${earnedPts} pts${speedBonus ? ' incl. +5 Speed' : ''})`;
+        badge.style.backgroundColor = 'var(--ok-bg)';
+        badge.style.color = 'var(--ok-color)';
+      } else {
+        badge.textContent = state.wager2x
+          ? '✕ 2× Wager Lost (−1 Heart)'
+          : '✕ Incorrect • Auto-Logged to Mistakes';
+        badge.style.backgroundColor = 'var(--err-bg)';
+        badge.style.color = 'var(--err-color)';
+      }
+
+      whyEl.textContent = q.whyFits;
+      contrastEl.textContent = q.distractorContrast;
+
+      const isSaved = state.mistakeLog.some(item => item.id === q.id);
+      bookmarkBtn.textContent = isSaved ? '★ Saved in Mistake Log' : '☆ Save to Mistake Log';
+
+      const isLast = state.currentIndex >= state.roundQuestions.length - 1 || state.lives <= 0;
+      nextBtn.textContent = isLast ? 'View Diagnostic Summary →' : 'Next Term →';
+
+      card.classList.remove('hidden');
+
+      // Ensure smooth scroll into view on compact mobile viewports
+      requestAnimationFrame(() => {
+        const main = document.getElementById('quizMain');
+        main.scrollTo({ top: main.scrollHeight, behavior: 'smooth' });
+      });
+    }
+
+    // =========================================================================
+    // 7. TACTICAL STUDY LIFELINES (50:50 ELIMINATE & ETYMOLOGY / CLUE)
+    // =========================================================================
+    document.getElementById('lifeline5050Btn').addEventListener('click', () => {
+      if (state.answered || state.lifelinesLeft <= 0 || state.used5050OnCurrent) return;
+      state.lifelinesLeft--;
+      state.used5050OnCurrent = true;
+      audio.playLifeline();
+
+      const wrongIndices = state.shuffledOptions
+        .map((opt, idx) => (!opt.isCorrect ? idx : -1))
+        .filter(idx => idx !== -1)
+        .sort(() => Math.random() - 0.5)
+        .slice(0, 2);
+
+      const optionButtons = document.querySelectorAll('#optionsGrid .option-card');
+      wrongIndices.forEach(idx => {
+        if (optionButtons[idx]) {
+          optionButtons[idx].classList.add('eliminated');
+          optionButtons[idx].disabled = true;
+        }
+      });
+
+      updateHUD();
+    });
+
+    document.getElementById('lifelineClueBtn').addEventListener('click', () => {
+      if (state.answered || state.lifelinesLeft <= 0 || state.usedClueOnCurrent) return;
+      state.lifelinesLeft--;
+      state.usedClueOnCurrent = true;
+      audio.playLifeline();
+
+      const q = state.roundQuestions[state.currentIndex];
+      document.getElementById('clueBannerText').textContent = q.clue;
+      document.getElementById('clueBanner').classList.remove('hidden');
+
+      updateHUD();
+    });
+
+    // =========================================================================
+    // 8. 20-SECOND NON-PUNITIVE SPEED BONUS BAR
+    // =========================================================================
+    function startSpeedBonusTimer() {
+      clearInterval(state.speedInterval);
+      state.speedRemaining = 100;
+      const bar = document.getElementById('speedBarFill');
+      const label = document.getElementById('speedBonusLabel');
+      bar.style.width = '100%';
+      bar.style.backgroundColor = 'var(--gold-star)';
+      label.innerHTML = `<span>⚡ Speed Bonus</span><span class="opacity-80">(+5 pts)</span>`;
+
+      state.speedInterval = setInterval(() => {
+        if (state.answered) return;
+        if (!document.getElementById('drawerModal').classList.contains('hidden')) return;
+
+        // 20 seconds total -> 1% every 200ms
+        state.speedRemaining = Math.max(0, +(state.speedRemaining - 1).toFixed(1));
+        bar.style.width = `${state.speedRemaining}%`;
+
+        if (state.speedRemaining <= 0) {
+          clearInterval(state.speedInterval);
+          bar.style.backgroundColor = 'var(--sage-bright)';
+          label.innerHTML = `<span class="text-muted">Steady Recall Mode</span>`;
+        }
+      }, 200);
+    }
+
+    // =========================================================================
+    // 9. MISTAKE LOG & POST-ROUND DIAGNOSTIC SUMMARY
+    // =========================================================================
+    function saveQuestionToMistakes(q, silent = false) {
+      if (!state.mistakeLog.some(item => item.id === q.id)) {
+        state.mistakeLog.unshift(q);
+      }
+      document.getElementById('drawerMistakeCount').textContent = state.mistakeLog.length;
+      if (!silent) {
+        audio.playTap(660);
+      }
+    }
+
+    function toggleQuestionInMistakes(q) {
+      const idx = state.mistakeLog.findIndex(item => item.id === q.id);
+      if (idx === -1) {
+        state.mistakeLog.unshift(q);
+        audio.playTap(660);
+      } else {
+        state.mistakeLog.splice(idx, 1);
+        audio.playTap(420);
+      }
+      document.getElementById('drawerMistakeCount').textContent = state.mistakeLog.length;
+      return idx === -1;
+    }
+
+    function openDiagnosticSummary() {
+      clearInterval(state.speedInterval);
+      audio.playCorrect(true);
+
+      const totalAnswered = state.roundResults.length;
+      const correctCount = state.roundResults.filter(r => r.wasCorrect).length;
+      const accuracy = totalAnswered > 0 ? Math.round((correctCount / totalAnswered) * 100) : 0;
+      const totalEarned = state.roundResults.reduce((sum, r) => sum + r.earnedPts, 0);
+
+      document.getElementById('summaryTitle').textContent =
+        state.lives <= 0 ? 'Synaptic Hearts Depleted' : `Level ${state.level} • ${state.currentDeck.shortTitle}`;
+      document.getElementById('summaryEarnedPts').textContent = `+${totalEarned} pts`;
+      document.getElementById('summaryAccuracyText').textContent = `${accuracy}% Accuracy • ${state.peakMultiplier.toFixed(1)}× Peak`;
+
+      document.getElementById('kpiAccuracy').textContent = `${accuracy}%`;
+      document.getElementById('kpiPeakStreak').textContent = `${state.peakMultiplier.toFixed(1)}×`;
+      document.getElementById('kpiMistakeCount').textContent = `${state.mistakeLog.length} Saved`;
+
+      const list = document.getElementById('summaryTermList');
+      list.innerHTML = '';
+
+      state.roundResults.forEach((res) => {
+        const q = res.question;
+        const correctTerm = q.options[q.answerIndex];
+        const isSaved = state.mistakeLog.some(m => m.id === q.id);
+
+        const card = document.createElement('div');
+        card.className = 'bg-card border border-subtle rounded-2xl p-3 space-y-1.5 shadow-sm';
+        card.innerHTML = `
+          <div class="flex items-center justify-between gap-2">
+            <div class="flex items-center gap-1.5 min-w-0">
+              <span class="text-xs font-extrabold" style="color: ${res.wasCorrect ? 'var(--ok-color)' : 'var(--err-color)'};">
+                ${res.wasCorrect ? '✓' : '✕'}
+              </span>
+              <span class="text-xs font-extrabold text-main truncate">${correctTerm}</span>
+            </div>
+            <button class="save-flag-btn text-[10px] font-bold px-2 py-0.5 rounded-full bg-elevated border border-subtle text-gold shrink-0">
+              ${isSaved ? '★ Saved' : '☆ Mistake Log'}
+            </button>
+          </div>
+          <p class="text-[11px] text-muted leading-snug">${q.whyFits}</p>
+        `;
+
+        const flagBtn = card.querySelector('.save-flag-btn');
+        flagBtn.addEventListener('click', () => {
+          const nowSaved = toggleQuestionInMistakes(q);
+          flagBtn.textContent = nowSaved ? '★ Saved' : '☆ Mistake Log';
+          document.getElementById('kpiMistakeCount').textContent = `${state.mistakeLog.length} Saved`;
+        });
+
+        list.appendChild(card);
+      });
+
+      document.getElementById('summaryModal').classList.remove('hidden');
+    }
+
+    // =========================================================================
+    // 10. DECK & LEVEL SELECTOR DRAWER (LEVELS 1–50 + MISTAKE LOG)
+    // =========================================================================
+    function renderDrawer(tab = 'decks') {
+      const box = document.getElementById('drawerContent');
+      box.innerHTML = '';
+
+      if (tab === 'decks') {
+        QUIZ_DECKS.forEach((deck, idx) => {
+          const isCurrent = state.currentDeck && state.currentDeck.id === deck.id;
+          const btn = document.createElement('button');
+          btn.className = `w-full text-left p-3.5 rounded-2xl border transition flex items-center justify-between gap-3 ${
+            isCurrent
+              ? 'bg-elevated border-gold shadow-sm'
+              : 'bg-card border-subtle hover:bg-elevated'
+          }`;
+          btn.innerHTML = `
+            <div class="min-w-0">
+              <div class="flex items-center gap-2">
+                <span class="text-xs font-extrabold text-main truncate">${deck.fullTitle}</span>
+              </div>
+              <p class="text-[11px] text-muted mt-0.5 truncate">${deck.subtitle}</p>
+            </div>
+            <span class="text-xs font-bold text-gold shrink-0">Play →</span>
+          `;
+          btn.addEventListener('click', () => {
+            document.getElementById('drawerModal').classList.add('hidden');
+            document.getElementById('summaryModal').classList.add('hidden');
+            initRound(idx + 1, idx);
+          });
+          box.appendChild(btn);
+        });
+      } else if (tab === 'levels') {
+        const grid = document.createElement('div');
+        grid.className = 'grid grid-cols-5 gap-2';
+        for (let lvl = 1; lvl <= 50; lvl++) {
+          const btn = document.createElement('button');
+          const active = lvl === state.level;
+          btn.className = `py-2.5 rounded-xl text-xs font-bold border transition ${
+            active
+              ? 'bg-sage border-gold text-white'
+              : 'bg-card border-subtle text-muted hover:text-main'
+          }`;
+          btn.textContent = lvl;
+          btn.addEventListener('click', () => {
+            document.getElementById('drawerModal').classList.add('hidden');
+            document.getElementById('summaryModal').classList.add('hidden');
+            initRound(lvl);
+          });
+          grid.appendChild(btn);
+        }
+        box.appendChild(grid);
+      } else {
+        if (state.mistakeLog.length === 0) {
+          box.innerHTML = `
+            <div class="bg-card border border-subtle rounded-2xl p-6 text-center space-y-1.5">
+              <div class="text-2xl">🔖</div>
+              <div class="text-xs font-bold text-main">Mistake Log is Clean!</div>
+              <p class="text-[11px] text-muted">Missed questions or bookmarked terms from any round appear here for focused revision.</p>
+            </div>
+          `;
+          return;
+        }
+
+        state.mistakeLog.forEach((q) => {
+          const card = document.createElement('div');
+          card.className = 'bg-card border border-subtle rounded-2xl p-3 space-y-1.5 shadow-sm';
+          card.innerHTML = `
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-xs font-extrabold text-gold">${q.options[q.answerIndex]}</span>
+              <button class="remove-mistake-btn text-[10px] font-semibold text-muted hover:text-main px-2 py-0.5 rounded bg-elevated border border-subtle">
+                Remove
+              </button>
+            </div>
+            <p class="text-[11px] text-main leading-snug">${q.whyFits}</p>
+            <p class="text-[10.5px] text-muted leading-snug">${q.distractorContrast}</p>
+          `;
+          card.querySelector('.remove-mistake-btn').addEventListener('click', () => {
+            toggleQuestionInMistakes(q);
+            renderDrawer('mistakes');
+          });
+          box.appendChild(card);
+        });
+      }
+    }
+
+    function openDrawer(tab = 'decks') {
+      updateDrawerTabStyles(tab);
+      renderDrawer(tab);
+      document.getElementById('drawerModal').classList.remove('hidden');
+    }
+
+    function updateDrawerTabStyles(activeTab) {
+      const tabs = {
+        decks: document.getElementById('tabDecksBtn'),
+        levels: document.getElementById('tabLevelsBtn'),
+        mistakes: document.getElementById('tabMistakesBtn')
+      };
+      Object.entries(tabs).forEach(([key, btn]) => {
+        if (key === activeTab) {
+          btn.className = 'py-1.5 rounded-lg bg-sage text-[11px] font-bold text-white';
+        } else {
+          btn.className = 'py-1.5 rounded-lg text-[11px] font-semibold text-muted';
+        }
+      });
+    }
+
+    // =========================================================================
+    // 11. EVENT LISTENERS & BOOTSTRAP
+    // =========================================================================
+    document.getElementById('lightThemeBtn').addEventListener('click', () => applyTheme('light'));
+    document.getElementById('darkThemeBtn').addEventListener('click', () => applyTheme('dark'));
+
+    document.getElementById('sfxToggleBtn').addEventListener('click', () => {
+      audio.enabled = !audio.enabled;
+      document.getElementById('sfxIcon').textContent = audio.enabled ? '🔊' : '🔇';
+      if (audio.enabled) audio.playTap(600);
+    });
+
+    document.getElementById('wager1xBtn').addEventListener('click', () => {
+      if (state.answered) return;
+      state.wager2x = false;
+      audio.playTap(480);
+      updateWagerUI();
+    });
+
+    document.getElementById('wager2xBtn').addEventListener('click', () => {
+      if (state.answered) return;
+      state.wager2x = true;
+      audio.playTap(680);
+      updateWagerUI();
+    });
+
+    document.getElementById('bookmarkMistakeBtn').addEventListener('click', () => {
+      const q = state.roundQuestions[state.currentIndex];
+      const nowSaved = toggleQuestionInMistakes(q);
+      document.getElementById('bookmarkMistakeBtn').textContent = nowSaved
+        ? '★ Saved in Mistake Log'
+        : '☆ Save to Mistake Log';
+    });
+
+    document.getElementById('nextQuestionBtn').addEventListener('click', () => {
+      if (state.currentIndex >= state.roundQuestions.length - 1 || state.lives <= 0) {
+        openDiagnosticSummary();
+      } else {
+        loadQuestion(state.currentIndex + 1);
+      }
+    });
+
+    document.getElementById('playNextLevelBtn').addEventListener('click', () => {
+      document.getElementById('summaryModal').classList.add('hidden');
+      const next = state.level < 50 ? state.level + 1 : 1;
+      initRound(next);
+    });
+
+    document.getElementById('replayDeckBtn').addEventListener('click', () => {
+      document.getElementById('summaryModal').classList.add('hidden');
+      const deckIdx = QUIZ_DECKS.findIndex(d => d.id === state.currentDeck.id);
+      initRound(state.level, deckIdx);
+    });
+
+    document.getElementById('backBtn').addEventListener('click', () => openDrawer('levels'));
+    document.getElementById('activeDeckPill').addEventListener('click', () => openDrawer('decks'));
+    document.getElementById('closeDrawerBtn').addEventListener('click', () => {
+      document.getElementById('drawerModal').classList.add('hidden');
+    });
+    document.getElementById('resumeQuizBtn').addEventListener('click', () => {
+      document.getElementById('drawerModal').classList.add('hidden');
+    });
+
+    document.getElementById('tabDecksBtn').addEventListener('click', () => {
+      updateDrawerTabStyles('decks');
+      renderDrawer('decks');
+    });
+    document.getElementById('tabLevelsBtn').addEventListener('click', () => {
+      updateDrawerTabStyles('levels');
+      renderDrawer('levels');
+    });
+    document.getElementById('tabMistakesBtn').addEventListener('click', () => {
+      updateDrawerTabStyles('mistakes');
+      renderDrawer('mistakes');
+    });
+
+    // Keyboard shortcuts (A/B/C/D or 1/2/3/4, Enter/Space for Next)
+    window.addEventListener('keydown', (e) => {
+      if (!document.getElementById('drawerModal').classList.contains('hidden')) return;
+      if (!document.getElementById('summaryModal').classList.contains('hidden')) return;
+
+      const key = e.key.toUpperCase();
+      const map = { A: 0, '1': 0, B: 1, '2': 1, C: 2, '3': 2, D: 3, '4': 3 };
+      if (!state.answered && key in map) {
+        const idx = map[key];
+        const btn = document.querySelector(`#optionsGrid .option-card[data-opt-index="${idx}"]`);
+        if (btn && !btn.disabled) handleOptionSelect(idx);
+      } else if (state.answered && (e.key === 'Enter' || e.key === ' ')) {
+        e.preventDefault();
+        document.getElementById('nextQuestionBtn').click();
+      }
+    });
+
+    window.onload = function () {
+      initTheme();
+      initRound(1, 0);
+    };
+  </script>
+
+<script id="pl-arcade-bridge">
+(function() {
+  const GAME_ID = 'definition_quiz';
+  const params = new URLSearchParams(window.location.search);
+  const isEmbedded = params.get('embed') === '1' || window.parent !== window;
+  const urlTheme = params.get('theme');
+  const urlLevel = parseInt(params.get('level') || '0', 10);
+
+  function syncThemeFromUrl() {
+    if (urlTheme === 'light' || urlTheme === 'dark') {
+      if (typeof window.applyTheme === 'function') {
+        window.applyTheme(urlTheme);
+      } else {
+        document.documentElement.classList.toggle('light-theme', urlTheme === 'light');
+      }
+    }
+  }
+
+  function postProgress(scoreDelta, completed) {
+    if (!isEmbedded) return;
+    try {
+      window.parent.postMessage({
+        type: 'pl_arcade_progress',
+        gameId: GAME_ID,
+        level: urlLevel > 0 ? urlLevel : 1,
+        scoreDelta: scoreDelta || 0,
+        completed: !!completed
+      }, '*');
+    } catch (e) {}
+  }
+
+  window.addEventListener('DOMContentLoaded', function() {
+    setTimeout(syncThemeFromUrl, 30);
+    setTimeout(syncThemeFromUrl, 250);
+  });
+  window.addEventListener('load', function() {
+    setTimeout(syncThemeFromUrl, 60);
+
+    // Wire Back button to exit back to Psycholexicon Level Hub when embedded
+    if (isEmbedded) {
+      const backBtn = document.getElementById('backBtn');
+      if (backBtn) {
+        const clone = backBtn.cloneNode(true);
+        backBtn.parentNode.replaceChild(clone, backBtn);
+        clone.addEventListener('click', function(e) {
+          e.preventDefault();
+          e.stopPropagation();
+          try {
+            window.parent.postMessage({ type: 'pl_arcade_back', gameId: GAME_ID }, '*');
+          } catch (err) {}
+        });
+      }
+    }
+
+    // Watch scoreDisplay increases & completion modals to report progressive completion
+    let lastScore = null;
+    const scoreEl = document.getElementById('scoreDisplay');
+    if (scoreEl) {
+      const parsePts = (txt) => parseInt(String(txt || '').replace(/[^0-9-]/g, ''), 10) || 0;
+      lastScore = parsePts(scoreEl.textContent);
+      const obs = new MutationObserver(() => {
+        const cur = parsePts(scoreEl.textContent);
+        if (lastScore !== null && cur > lastScore) {
+          postProgress(cur - lastScore, false);
+        }
+        lastScore = cur;
+      });
+      obs.observe(scoreEl, { childList: true, characterData: true, subtree: true });
+    }
+
+    // Detect round/level completion modals becoming visible
+    const completionIds = ['resultModal', 'breakdownModal', 'recallModal', 'summaryModal', 'boardModal', 'epilogueModal'];
+    completionIds.forEach(id => {
+      const el = document.getElementById(id);
+      if (!el) return;
+      const mObs = new MutationObserver(() => {
+        const isOpen = !el.classList.contains('hidden') && (el.classList.contains('open') || getComputedStyle(el).display !== 'none');
+        if (isOpen) {
+          postProgress(0, true);
+        }
+      });
+      mObs.observe(el, { attributes: true, attributeFilter: ['class', 'style'] });
+    });
+  });
+})();
+</script>
+
+</body>
+</html>

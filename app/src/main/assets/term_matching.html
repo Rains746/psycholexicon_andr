@@ -1,0 +1,1496 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Term Matching — Psycholexicon Arcade</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-deep: #141D19;
+      --bg-outer-start: #23352D;
+      --bg-outer-mid: #101814;
+      --bg-outer-end: #0A0E0C;
+      --card-surface: #1D2A24;
+      --card-elevated: #24352E;
+      --card-border: #283A31;
+      --sage-accent: #3D5A4C;
+      --sage-hover: #496B5B;
+      --sage-bright: #5B826E;
+      --sage-pill: #2B3F36;
+      --link-locked: #4ADE80;
+      --link-locked-bg: rgba(74, 222, 128, 0.12);
+      --link-active: #F3C64F;
+      --link-error: #F87171;
+      --link-error-bg: rgba(248, 113, 113, 0.14);
+      --border-subtle: rgba(143, 168, 155, 0.18);
+      --border-strong: rgba(143, 168, 155, 0.32);
+      --text-primary: #E8F0EC;
+      --text-secondary: #9BB0A5;
+      --gold-star: #F3C64F;
+      --gold-surface: rgba(243, 198, 79, 0.14);
+      --gold-border: rgba(243, 198, 79, 0.55);
+      --overlay-bg: rgba(20, 29, 25, 0.96);
+      --shell-border: #2A3831;
+      --shell-shadow: rgba(0, 0, 0, 0.68);
+    }
+
+    html.light-theme {
+      --bg-deep: #F4F7F5;
+      --bg-outer-start: #E2ECE6;
+      --bg-outer-mid: #D3E0D9;
+      --bg-outer-end: #C5D4CC;
+      --card-surface: #FFFFFF;
+      --card-elevated: #EDF3EF;
+      --card-border: #CEDDD5;
+      --sage-accent: #2F5A45;
+      --sage-hover: #244736;
+      --sage-bright: #3B7056;
+      --sage-pill: #DCE8E1;
+      --link-locked: #2F5A45;
+      --link-locked-bg: rgba(47, 90, 69, 0.10);
+      --link-active: #B8860B;
+      --link-error: #DC2626;
+      --link-error-bg: rgba(220, 38, 38, 0.09);
+      --border-subtle: #D1DFD7;
+      --border-strong: #B4C8BD;
+      --text-primary: #141D19;
+      --text-secondary: #485F53;
+      --gold-star: #B8860B;
+      --gold-surface: rgba(184, 134, 11, 0.11);
+      --gold-border: rgba(184, 134, 11, 0.55);
+      --overlay-bg: rgba(244, 247, 245, 0.97);
+      --shell-border: #C2D3CA;
+      --shell-shadow: rgba(20, 29, 25, 0.16);
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+      user-select: none;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background: radial-gradient(circle at 50% 12%, var(--bg-outer-start) 0%, var(--bg-outer-mid) 72%, var(--bg-outer-end) 100%);
+      color: var(--text-primary);
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      min-height: 100dvh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      overflow: hidden;
+      transition: background 0.25s ease, color 0.25s ease;
+    }
+
+    .serif-brand {
+      font-family: 'Playfair Display', Georgia, serif;
+    }
+
+    /* Mobile-First Android WebView Container */
+    .app-shell {
+      width: 100%;
+      max-width: 460px;
+      height: 100dvh;
+      background-color: var(--bg-deep);
+      display: flex;
+      flex-direction: column;
+      position: relative;
+      overflow: hidden;
+      box-shadow: 0 25px 70px var(--shell-shadow), 0 0 0 1px var(--border-subtle);
+      transition: background-color 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+    }
+
+    @media (min-width: 500px) {
+      .app-shell {
+        height: 860px;
+        max-height: 94dvh;
+        border-radius: 36px;
+        border: 3px solid var(--shell-border);
+      }
+    }
+
+    /* Theme Semantic Helpers */
+    .bg-deep { background-color: var(--bg-deep); }
+    .bg-card { background-color: var(--card-surface); }
+    .bg-elevated { background-color: var(--card-elevated); }
+    .bg-sage { background-color: var(--sage-accent); }
+    .bg-sage:hover { background-color: var(--sage-hover); }
+    .bg-sage-pill { background-color: var(--sage-pill); }
+    .bg-overlay { background-color: var(--overlay-bg); }
+    .text-main { color: var(--text-primary); }
+    .text-muted { color: var(--text-secondary); }
+    .text-gold { color: var(--gold-star); }
+    .border-card { border-color: var(--card-border); }
+    .border-subtle { border-color: var(--border-subtle); }
+    .border-strong { border-color: var(--border-strong); }
+    .border-gold { border-color: var(--gold-border); }
+
+    /* Psycholexicon Light / Dark Segmented Pill Toggle */
+    .theme-pill-group {
+      display: inline-flex;
+      background-color: var(--card-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: 999px;
+      padding: 2px;
+      gap: 2px;
+    }
+    .theme-pill-btn {
+      font-size: 10px;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: 999px;
+      color: var(--text-secondary);
+      transition: all 0.2s ease;
+      line-height: 1.2;
+    }
+    .theme-pill-btn.active {
+      background-color: var(--sage-accent);
+      color: #FFFFFF;
+    }
+
+    /* Node Cards & Ports */
+    .node-card {
+      background-color: var(--card-surface);
+      border: 1.5px solid var(--card-border);
+      border-radius: 14px;
+      position: relative;
+      transition: transform 0.16s ease, border-color 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+      touch-action: none;
+    }
+
+    .node-card:active {
+      transform: scale(0.985);
+    }
+
+    .node-card.selected {
+      border-color: var(--link-active);
+      background-color: var(--card-elevated);
+      box-shadow: 0 0 0 2px var(--gold-surface);
+    }
+
+    .node-card.linked {
+      border-color: var(--link-locked);
+      background-color: var(--link-locked-bg);
+    }
+
+    .node-card.hint-glow {
+      border-color: var(--gold-star);
+      box-shadow: 0 0 14px 2px var(--gold-surface);
+      animation: hintPulse 1.5s ease-in-out infinite;
+    }
+
+    .node-card.error-shake {
+      border-color: var(--link-error) !important;
+      background-color: var(--link-error-bg) !important;
+      animation: gentleShake 0.36s ease-in-out;
+    }
+
+    /* Circular Synaptic Ports on Card Edges */
+    .synaptic-port {
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      background-color: var(--card-elevated);
+      border: 2.5px solid var(--sage-bright);
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      z-index: 15;
+      transition: transform 0.2s ease, background-color 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .port-right {
+      right: -7px;
+    }
+
+    .port-left {
+      left: -7px;
+    }
+
+    .node-card.selected .synaptic-port {
+      background-color: var(--link-active);
+      border-color: var(--link-active);
+      transform: translateY(-50%) scale(1.22);
+      box-shadow: 0 0 10px var(--link-active);
+    }
+
+    .node-card.linked .synaptic-port {
+      background-color: var(--link-locked);
+      border-color: var(--link-locked);
+      box-shadow: 0 0 8px var(--link-locked);
+    }
+
+    /* SVG Wire Draw Animation */
+    @keyframes wireLockDraw {
+      0% { stroke-dashoffset: 320; }
+      100% { stroke-dashoffset: 0; }
+    }
+
+    .wire-locked-path {
+      stroke-dasharray: 320;
+      stroke-dashoffset: 0;
+      animation: wireLockDraw 0.32s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    @keyframes gentleShake {
+      0%, 100% { transform: translateX(0); }
+      22% { transform: translateX(-5px); }
+      44% { transform: translateX(5px); }
+      66% { transform: translateX(-4px); }
+      88% { transform: translateX(4px); }
+    }
+
+    @keyframes hintPulse {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.018); }
+    }
+
+    .custom-scroll::-webkit-scrollbar {
+      width: 4px;
+    }
+    .custom-scroll::-webkit-scrollbar-track {
+      background: transparent;
+    }
+    .custom-scroll::-webkit-scrollbar-thumb {
+      background: var(--sage-accent);
+      border-radius: 999px;
+    }
+  </style>
+
+<style id="pl-fullscreen-override">
+  html, body {
+    width: 100% !important;
+    height: 100dvh !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    overflow: hidden !important;
+  }
+  .app-shell {
+    width: 100% !important;
+    max-width: 100% !important;
+    height: 100dvh !important;
+    max-height: 100dvh !important;
+    border-radius: 0 !important;
+    border: none !important;
+    box-shadow: none !important;
+  }
+  .modal-overlay, #menuModal, #atlasModal, #resultModal, #breakdownModal, #codexModal, #gameOverModal, #recallModal, #decksModal, #summaryModal, #drawerModal, #boardModal, #arcadeDrawer {
+    overflow-y: auto !important;
+    -webkit-overflow-scrolling: touch !important;
+  }
+</style>
+
+</head>
+<body>
+
+  <div class="app-shell" id="appShell">
+    <!-- TOP HEADER: Psycholexicon Navigation, Light/Dark Switcher & Star Points -->
+    <header class="px-3.5 pt-3.5 pb-2.5 flex items-center justify-between border-b border-subtle bg-deep shrink-0 z-20 gap-1.5">
+      <button id="backBtn" class="flex items-center gap-1 text-xs sm:text-sm font-medium text-muted hover:opacity-80 active:scale-95 transition py-1 px-1 rounded-lg shrink-0" title="Levels 1–50 & Deck Selector">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M10.5 19.5L3 12m0 0l7.5-7.5M3 12h18" />
+        </svg>
+        <span>Back</span>
+      </button>
+
+      <h1 class="text-[15px] font-bold tracking-tight text-main truncate">Term Matching</h1>
+
+      <div class="flex items-center gap-1.5 shrink-0">
+        <!-- Segmented Light / Dark Theme Pill Switcher -->
+        <div class="theme-pill-group" role="group" aria-label="Theme Switcher">
+          <button id="lightThemeBtn" class="theme-pill-btn" title="Light Mode">Light</button>
+          <button id="darkThemeBtn" class="theme-pill-btn active" title="Dark Mode">Dark</button>
+        </div>
+
+        <div class="flex items-center gap-1 bg-card border border-subtle px-2 py-1 rounded-full">
+          <span class="text-gold text-[11px]">★</span>
+          <span id="scoreDisplay" class="text-[11px] font-bold text-gold tabular-nums">27 pts</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- SUB-BAR: Level Progress, Thematic Unit Badge, Streak Multiplier & SFX -->
+    <div class="px-3.5 py-2 bg-deep border-b border-subtle shrink-0 space-y-2 z-20">
+      <div class="flex items-center justify-between gap-1.5 text-xs">
+        <div class="flex items-center gap-1.5 min-w-0">
+          <span id="levelIndicator" class="font-bold text-main shrink-0">Level 1 <span class="text-muted font-normal">/ 50</span></span>
+          <span id="unitBadge" class="text-[10px] font-semibold px-2 py-0.5 rounded-full bg-sage-pill text-main truncate">
+            Behavioral & ABA
+          </span>
+        </div>
+
+        <div class="flex items-center gap-1.5 shrink-0">
+          <span id="streakPill" class="text-[10px] font-extrabold px-2 py-0.5 rounded-full bg-card border border-subtle text-gold tabular-nums">
+            1.0×
+          </span>
+          <button id="sfxToggleBtn" class="px-2 py-0.5 rounded-full bg-card border border-subtle text-[10px] font-bold text-muted hover:text-main transition flex items-center gap-1" title="Toggle Sound Effects">
+            <span id="sfxIcon">🔊</span>
+            <span>SFX</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Time-Attack Speed Mastery Bonus Bar (Non-punitive) -->
+      <div class="flex items-center gap-2">
+        <span id="speedBonusLabel" class="text-[10px] font-bold text-gold shrink-0 flex items-center gap-1">
+          <span>⚡ Speed Bonus</span>
+          <span class="opacity-80">(+15 pts)</span>
+        </span>
+        <div class="flex-1 h-1.5 bg-card border border-subtle rounded-full overflow-hidden">
+          <div id="speedBarFill" class="h-full rounded-full transition-all duration-200" style="width: 100%; background-color: var(--gold-star);"></div>
+        </div>
+        <span id="linkedProgressText" class="text-[10px] font-bold text-muted tabular-nums shrink-0">0/5</span>
+      </div>
+    </div>
+
+    <!-- CONCISE 1-LINE CLINICAL HINT / INSTRUCTION STRIP -->
+    <div class="px-3.5 pt-2 pb-1 shrink-0 z-10">
+      <div id="hintStrip" class="bg-card border border-subtle rounded-xl px-3 py-1.5 text-[11px] font-medium text-muted flex items-center justify-between gap-2 transition-colors">
+        <span id="hintStripText" class="truncate">Drag a synaptic wire or tap a Term → Definition to link.</span>
+        <span id="freeChargeBadge" class="text-[10px] font-bold text-gold shrink-0">1 Free Focus</span>
+      </div>
+    </div>
+
+    <!-- MAIN DUAL-COLUMN SYNAPTIC LINK BOARD + SVG OVERLAY -->
+    <main id="boardViewport" class="flex-1 px-3 py-1.5 overflow-y-auto custom-scroll relative">
+      <div id="boardStage" class="relative w-full min-h-full flex items-stretch justify-between gap-6 sm:gap-8 py-1">
+        <!-- Full-Board SVG Synaptic Wire Overlay -->
+        <svg id="wireSvg" class="absolute inset-0 w-full h-full pointer-events-none z-10 overflow-visible">
+          <defs>
+            <filter id="wireGlow" x="-20%" y="-20%" width="140%" height="140%">
+              <feGaussianBlur stdDeviation="2.5" result="blur" />
+              <feMerge>
+                <feMergeNode in="blur" />
+                <feMergeNode in="SourceGraphic" />
+              </feMerge>
+            </filter>
+          </defs>
+          <g id="lockedWiresGroup"></g>
+          <g id="activeWireGroup"></g>
+        </svg>
+
+        <!-- LEFT COLUMN: 5 Clinical Terms / Theorists / Paradigms -->
+        <div id="leftColumn" class="w-[43%] flex flex-col justify-between gap-2.5 z-20">
+          <!-- Populated dynamically -->
+        </div>
+
+        <!-- RIGHT COLUMN: 5 Shuffled Definitions / Mechanisms -->
+        <div id="rightColumn" class="w-[57%] flex flex-col justify-between gap-2.5 z-20">
+          <!-- Populated dynamically -->
+        </div>
+      </div>
+    </main>
+
+    <!-- BOTTOM ACTION BAR: Synaptic Focus Power-Up & Level Selector -->
+    <footer class="px-3.5 py-2.5 border-t border-subtle bg-deep shrink-0 flex items-center gap-2 z-20">
+      <button id="synapticFocusBtn" class="flex-1 py-2.5 px-3 rounded-xl bg-card hover:bg-elevated border border-gold text-xs font-bold text-gold transition active:scale-[0.99] flex items-center justify-center gap-1.5 shadow-sm">
+        <span>✨</span>
+        <span id="focusBtnLabel">Synaptic Focus (Free)</span>
+      </button>
+
+      <button id="openDecksBtn" class="py-2.5 px-3.5 rounded-xl bg-sage text-white text-xs font-bold transition active:scale-[0.99] flex items-center justify-center gap-1.5 shadow-sm">
+        <span>📚</span>
+        <span>Decks</span>
+      </button>
+    </footer>
+
+    <!-- MODAL 1: POST-ROUND "EXAM RECALL MATRIX" -->
+    <div id="recallModal" class="hidden absolute inset-0 bg-overlay backdrop-blur-md z-40 flex flex-col p-4 sm:p-5">
+      <div class="flex items-center justify-between pb-2.5 border-b border-subtle shrink-0">
+        <div>
+          <span class="text-[10px] font-extrabold uppercase tracking-wider text-gold">★ UGC NET / CUET-PG Exam Recall Matrix</span>
+          <h2 id="recallModalTitle" class="serif-brand text-xl font-bold text-main">Level 1 Synapses Forged</h2>
+        </div>
+        <div id="roundScoreSummary" class="text-right">
+          <div class="text-xs font-extrabold text-gold" id="roundEarnedPts">+65 pts</div>
+          <div class="text-[10px] text-muted" id="roundSpeedBonusNote">Includes +15 Speed Bonus</div>
+        </div>
+      </div>
+
+      <!-- Scannable 5-Pair Differentiation Matrix -->
+      <div id="recallMatrixList" class="flex-1 overflow-y-auto custom-scroll py-3 space-y-2.5 pr-1">
+        <!-- Populated dynamically -->
+      </div>
+
+      <div class="pt-2.5 border-t border-subtle flex items-center gap-2 shrink-0">
+        <button id="replayLevelBtn" class="py-3 px-4 rounded-xl bg-card border border-subtle text-xs font-bold text-muted hover:text-main transition">
+          Replay
+        </button>
+        <button id="nextLevelBtn" class="flex-1 py-3 rounded-xl bg-sage text-white text-xs sm:text-sm font-bold shadow-md transition active:scale-[0.99]">
+          Next Level →
+        </button>
+      </div>
+    </div>
+
+    <!-- MODAL 2: LEVELS 1–50 & THEMATIC DECK SELECTOR -->
+    <div id="decksModal" class="hidden absolute inset-0 bg-overlay backdrop-blur-md z-50 flex flex-col p-4 sm:p-5">
+      <div class="flex items-center justify-between pb-3 border-b border-subtle shrink-0">
+        <div>
+          <h3 class="text-base font-bold text-main">Term Matching • Levels 1–50</h3>
+          <p class="text-[11px] text-muted">Choose a Thematic Unit or jump to any Level</p>
+        </div>
+        <button id="closeDecksBtn" class="w-8 h-8 rounded-full bg-card border border-subtle text-main flex items-center justify-center">✕</button>
+      </div>
+
+      <!-- Tabs: Thematic Units vs All 50 Levels -->
+      <div class="grid grid-cols-2 gap-1.5 bg-card p-1 rounded-xl my-3 border border-subtle shrink-0">
+        <button id="tabUnitsBtn" class="py-1.5 rounded-lg bg-sage text-xs font-bold text-white">🧠 6 Thematic Units</button>
+        <button id="tabLevelsBtn" class="py-1.5 rounded-lg text-xs font-semibold text-muted">🎯 Levels 1–50</button>
+      </div>
+
+      <div id="decksModalBody" class="flex-1 overflow-y-auto custom-scroll space-y-2.5 pr-1">
+        <!-- Populated dynamically -->
+      </div>
+
+      <button id="resumeGameBtn" class="mt-3 w-full py-3 rounded-xl bg-sage text-white font-bold text-xs shadow-sm shrink-0">
+        Resume Level
+      </button>
+    </div>
+  </div>
+
+  <script>
+    /**
+     * TERM MATCHING — SYNAPTIC LINK NODE CONNECTOR
+     * Responsive mobile-first psychology terminology linker for Psycholexicon.
+     * Supports Drag-and-Drop SVG Bezier Wires AND Two-Tap Snap Linking,
+     * Dark & Light themes, 6 curated UGC NET / CUET-PG decks across Levels 1–50.
+     */
+
+    // =========================================================================
+    // 1. CURATED UGC NET / CUET-PG CURRICULUM DATASET (6 THEMATIC DECKS)
+    // =========================================================================
+    const CURRICULUM_DECKS = [
+      {
+        id: 'behavioral',
+        unitName: 'Behavioral & ABA',
+        subtitle: 'Selectionism, Latent Learning & Reinforcement Schedules',
+        pairs: [
+          {
+            id: 'b1',
+            term: 'Phylogenic Selection',
+            definition: 'Natural selection of innate species contingencies across evolutionary time',
+            examNote: 'Skinner’s 1st level of selection (genetic/evolutionary contingencies), contrasted with ontogenic lifetime operant conditioning.'
+          },
+          {
+            id: 'b2',
+            term: 'Ontogenic Selection',
+            definition: 'Operant conditioning of individual behavior via lifetime reinforcement',
+            examNote: 'Skinner’s 2nd level of selection: behaviors shaped within an organism’s own lifespan by environmental consequences.'
+          },
+          {
+            id: 'b3',
+            term: 'Cultural Selection',
+            definition: 'Transmission of verbal and social practices across group members',
+            examNote: 'Skinner’s 3rd level of selection (metacontingencies): behavior patterns passed across generations via imitation & verbal rules.'
+          },
+          {
+            id: 'b4',
+            term: 'Learning vs. Performance',
+            definition: 'Latent acquisition of competence vs. observable reinforced execution',
+            examNote: 'Tolman & Honzik’s latent learning maze experiment proved cognitive maps form without immediate reinforcement.'
+          },
+          {
+            id: 'b5',
+            term: 'Differential Reinforcement (DRA)',
+            definition: 'Reinforcing an adaptive alternative behavior while placing problem behavior on extinction',
+            examNote: 'Distinguish DRA (alternative response) from DRI (physically incompatible response) and DRO (omission of target behavior).'
+          }
+        ]
+      },
+      {
+        id: 'cognitive',
+        unitName: 'Cognitive & Memory',
+        subtitle: 'Working Memory, Sensory Registers & Processing Depth',
+        pairs: [
+          {
+            id: 'c1',
+            term: 'Episodic Buffer',
+            definition: "Baddeley's multimodal temporary store binding visual, spatial, and verbal data",
+            examNote: 'Added by Alan Baddeley (2000) to integrate phonological loop & visuospatial sketchpad info into chronological episodes.'
+          },
+          {
+            id: 'c2',
+            term: 'Proactive Interference',
+            definition: 'Previously learned material disrupting recall of newly encoded information',
+            examNote: 'Forward-acting interference (Old disrupts New); contrast with Retroactive Interference (New disrupts Old).'
+          },
+          {
+            id: 'c3',
+            term: 'Iconic Memory',
+            definition: 'High-capacity pre-categorical visual sensory register lasting ~250–500 ms',
+            examNote: 'Demonstrated by George Sperling’s partial-report paradigm; auditory counterpart is Echoic memory (~2–4 seconds).'
+          },
+          {
+            id: 'c4',
+            term: 'Levels of Processing',
+            definition: "Craik & Lockhart's framework linking semantic depth to durable memory traces",
+            examNote: 'Deep semantic encoding outperforms shallow structural (orthographic) and intermediate phonemic processing.'
+          },
+          {
+            id: 'c5',
+            term: 'Zeigarnik Effect',
+            definition: 'Superior recall for interrupted or uncompleted tasks over completed ones',
+            examNote: 'Discovered by Bluma Zeigarnik under Kurt Lewin; task interruption sustains quasi-need tension until closure.'
+          }
+        ]
+      },
+      {
+        id: 'clinical',
+        unitName: 'Psychopathology & Clinical',
+        subtitle: 'DSM-5 Phenomenology, Thought Form & Negative Symptoms',
+        pairs: [
+          {
+            id: 'p1',
+            term: 'Anhedonia',
+            definition: 'Markedly diminished interest or pleasure in nearly all daily activities',
+            examNote: 'Cardinal criterion for Major Depressive Disorder and a core negative symptom of Schizophrenia (consummatory vs. anticipatory).'
+          },
+          {
+            id: 'p2',
+            term: 'La Belle Indifférence',
+            definition: 'Paradoxical lack of concern regarding sudden functional neurological symptoms',
+            examNote: 'Historically linked to Conversion Disorder (Functional Neurological Symptom Disorder), though not required for DSM-5 diagnosis.'
+          },
+          {
+            id: 'p3',
+            term: 'Echolalia',
+            definition: 'Automatic, involuntary repetition of vocalizations spoken by another person',
+            examNote: 'Observed in Autism Spectrum Disorder, Catatonia, and Tourette’s; motor equivalent is Echopraxia.'
+          },
+          {
+            id: 'p4',
+            term: 'Tangentiality',
+            definition: 'Oblique replies that drift away from the original question without returning',
+            examNote: 'Contrast with Circumstantiality, where the speaker includes excessive detail but eventually returns to the original point.'
+          },
+          {
+            id: 'p5',
+            term: 'Avolition',
+            definition: 'Severe decrease in self-initiated, purposeful, goal-directed activities',
+            examNote: 'One of the key negative symptoms in Schizophrenia spectrum disorders, distinct from psychomotor retardation or laziness.'
+          }
+        ]
+      },
+      {
+        id: 'neuro',
+        unitName: 'Neurobiology & Sensation',
+        subtitle: 'Cortical Syndromes, Aphasias & Sensory Transduction',
+        pairs: [
+          {
+            id: 'n1',
+            term: 'Prosopagnosia',
+            definition: 'Inability to recognize familiar faces despite intact low-level visual acuity',
+            examNote: 'Associated with lesions to the Fusiform Face Area (FFA) in the right or bilateral inferior temporal lobe.'
+          },
+          {
+            id: 'n2',
+            term: 'Contralateral Neglect',
+            definition: 'Failure to attend to stimuli on the left side following right parietal damage',
+            examNote: 'Attentional spatial deficit (typically right posterior parietal cortex) rather than primary hemianopia blindness.'
+          },
+          {
+            id: 'n3',
+            term: "Wernicke's Aphasia",
+            definition: 'Fluent, grammatically intact speech lacking semantic meaning with poor comprehension',
+            examNote: 'Left posterior superior temporal gyrus lesion ("word salad"); contrast with non-fluent expressive Broca’s aphasia.'
+          },
+          {
+            id: 'n4',
+            term: 'Trichromatic Theory',
+            definition: 'Color vision mediated by three cone photopigments sensitive to S, M, and L wavelengths',
+            examNote: 'Young-Helmholtz theory explains receptor-level color mixing; Hering’s Opponent-Process theory explains afterimages.'
+          },
+          {
+            id: 'n5',
+            term: 'Gate Control Theory',
+            definition: 'Spinal dorsal horn modulation of nociceptive signals by non-painful tactile input',
+            examNote: 'Melzack & Wall (1965): large A-beta mechanoreceptor fibers excite substantia gelatinosa interneurons to inhibit pain.'
+          }
+        ]
+      },
+      {
+        id: 'research',
+        unitName: 'Research & Psychometrics',
+        subtitle: 'Reliability, Validity, Experimental Designs & Non-Parametrics',
+        pairs: [
+          {
+            id: 'r1',
+            term: "Cronbach's Alpha",
+            definition: 'Measure of internal consistency reliability across multi-item psychometric scales',
+            examNote: 'Equals the mean of all possible split-half reliability coefficients; values ≥ 0.70 generally indicate acceptable consistency.'
+          },
+          {
+            id: 'r2',
+            term: 'Construct Validity',
+            definition: 'Degree to which an instrument measures the theoretical trait it intends to assess',
+            examNote: 'Established via Campbell & Fiske’s Multitrait-Multimethod (MTMM) matrix showing convergent and discriminant validity.'
+          },
+          {
+            id: 'r3',
+            term: 'Type II Error (β)',
+            definition: 'Failing to reject a false null hypothesis when a true population effect exists',
+            examNote: 'Statistical Power equals 1 − β; increasing sample size (N) and effect size reduces Type II error probability.'
+          },
+          {
+            id: 'r4',
+            term: 'Solomon Four-Group Design',
+            definition: 'Experimental design isolating pretest sensitization from main treatment effects',
+            examNote: 'Combines two pretested groups and two unpretested groups to control external validity threats of pretest interaction.'
+          },
+          {
+            id: 'r5',
+            term: 'Kruskal-Wallis Test',
+            definition: 'Non-parametric rank-based alternative to one-way ANOVA for three or more groups',
+            examNote: 'Used when ordinal data or severe non-normality violate parametric ANOVA assumptions (extension of Mann-Whitney U).'
+          }
+        ]
+      },
+      {
+        id: 'social',
+        unitName: 'Social & Personality',
+        subtitle: 'Attribution Biases, Group Dynamics & Socio-Cognitive Theory',
+        pairs: [
+          {
+            id: 's1',
+            term: 'Fundamental Attribution Error',
+            definition: 'Overestimating dispositional traits while underestimating situational forces in others',
+            examNote: 'Coined by Lee Ross; interacts with the Actor-Observer Bias (attributing our own failures to situational factors).'
+          },
+          {
+            id: 's2',
+            term: 'Cognitive Dissonance',
+            definition: 'Psychological discomfort triggered by holding two contradictory cognitions simultaneously',
+            examNote: 'Leon Festinger’s classic $1 vs. $20 experiment showed insufficient external justification drives attitude change.'
+          },
+          {
+            id: 's3',
+            term: 'Groupthink',
+            definition: 'Deterioration of critical reality-testing in cohesive groups prioritizing unanimity',
+            examNote: 'Irving Janis identified symptoms like illusion of invulnerability, self-censorship, and mindguards.'
+          },
+          {
+            id: 's4',
+            term: 'Self-Efficacy',
+            definition: "Bandura's belief in one's capability to organize and execute actions for specific goals",
+            examNote: 'Shaped by 4 sources: mastery experiences (strongest), vicarious modeling, verbal persuasion, and physiological arousal.'
+          },
+          {
+            id: 's5',
+            term: 'Zone of Proximal Development',
+            definition: "Vygotsky's gap between independent problem-solving and potential under guided scaffolding",
+            examNote: 'Highlights sociocultural mediation and More Knowledgeable Other (MKO) scaffolding in cognitive development.'
+          }
+        ]
+      }
+    ];
+
+    // =========================================================================
+    // 2. THEME CONTROLLER (AUTOMATIC SYSTEM PREFERENCE + MANUAL PILL TOGGLE)
+    // =========================================================================
+    const themeState = { isLight: false };
+
+    function applyTheme(mode) {
+      themeState.isLight = mode === 'light';
+      document.documentElement.classList.toggle('light-theme', themeState.isLight);
+
+      const lightBtn = document.getElementById('lightThemeBtn');
+      const darkBtn = document.getElementById('darkThemeBtn');
+      if (lightBtn && darkBtn) {
+        lightBtn.classList.toggle('active', themeState.isLight);
+        darkBtn.classList.toggle('active', !themeState.isLight);
+      }
+
+      redrawLockedWires();
+    }
+
+    function initTheme() {
+      const prefersLight = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches;
+      applyTheme(prefersLight ? 'light' : 'dark');
+
+      if (window.matchMedia) {
+        window.matchMedia('(prefers-color-scheme: light)').addEventListener('change', (e) => {
+          applyTheme(e.matches ? 'light' : 'dark');
+        });
+      }
+    }
+
+    // =========================================================================
+    // 3. WEB AUDIO API HARMONIC SYNTHESIZER (NO EXTERNAL AUDIO URLS)
+    // =========================================================================
+    class SynapticAudio {
+      constructor() {
+        this.enabled = true;
+        this.ctx = null;
+      }
+
+      init() {
+        if (!this.ctx) {
+          const AudioCtx = window.AudioContext || window.webkitAudioContext;
+          if (AudioCtx) this.ctx = new AudioCtx();
+        }
+        if (this.ctx && this.ctx.state === 'suspended') {
+          this.ctx.resume();
+        }
+      }
+
+      playSelect() {
+        if (!this.enabled) return;
+        try {
+          this.init();
+          const t = this.ctx.currentTime;
+          const osc = this.ctx.createOscillator();
+          const g = this.ctx.createGain();
+          osc.type = 'sine';
+          osc.frequency.setValueAtTime(520, t);
+          osc.frequency.exponentialRampToValueAtTime(680, t + 0.08);
+          g.gain.setValueAtTime(0.08, t);
+          g.gain.exponentialRampToValueAtTime(0.001, t + 0.09);
+          osc.connect(g);
+          g.connect(this.ctx.destination);
+          osc.start(t);
+          osc.stop(t + 0.09);
+        } catch (e) {}
+      }
+
+      playLinkSuccess(streak = 1) {
+        if (!this.enabled) return;
+        try {
+          this.init();
+          const pitchBoost = Math.min(streak * 35, 220);
+          const notes = [523.25 + pitchBoost, 659.25 + pitchBoost, 783.99 + pitchBoost];
+          notes.forEach((f, i) => {
+            const t = this.ctx.currentTime + i * 0.045;
+            const osc = this.ctx.createOscillator();
+            const g = this.ctx.createGain();
+            osc.type = 'triangle';
+            osc.frequency.setValueAtTime(f, t);
+            g.gain.setValueAtTime(0.11, t);
+            g.gain.exponentialRampToValueAtTime(0.001, t + 0.2);
+            osc.connect(g);
+            g.connect(this.ctx.destination);
+            osc.start(t);
+            osc.stop(t + 0.2);
+          });
+        } catch (e) {}
+      }
+
+      playLinkError() {
+        if (!this.enabled) return;
+        try {
+          this.init();
+          const t = this.ctx.currentTime;
+          const osc = this.ctx.createOscillator();
+          const g = this.ctx.createGain();
+          osc.type = 'sawtooth';
+          osc.frequency.setValueAtTime(175, t);
+          osc.frequency.linearRampToValueAtTime(115, t + 0.22);
+          g.gain.setValueAtTime(0.11, t);
+          g.gain.exponentialRampToValueAtTime(0.001, t + 0.24);
+          osc.connect(g);
+          g.connect(this.ctx.destination);
+          osc.start(t);
+          osc.stop(t + 0.24);
+        } catch (e) {}
+      }
+
+      playRoundComplete() {
+        if (!this.enabled) return;
+        try {
+          this.init();
+          const chord = [523.25, 659.25, 783.99, 1046.5];
+          chord.forEach((f, i) => {
+            const t = this.ctx.currentTime + i * 0.065;
+            const osc = this.ctx.createOscillator();
+            const g = this.ctx.createGain();
+            osc.type = 'sine';
+            osc.frequency.setValueAtTime(f, t);
+            g.gain.setValueAtTime(0.12, t);
+            g.gain.exponentialRampToValueAtTime(0.001, t + 0.28);
+            osc.connect(g);
+            g.connect(this.ctx.destination);
+            osc.start(t);
+            osc.stop(t + 0.28);
+          });
+        } catch (e) {}
+      }
+    }
+
+    const audio = new SynapticAudio();
+
+    // =========================================================================
+    // 4. GAME STATE & SVG WIRE ENGINE
+    // =========================================================================
+    const state = {
+      level: 1,
+      score: 27, // Matches Psycholexicon mockup ★ 27 pts
+      streak: 0,
+      multiplier: 1.0,
+      freeFocusAvailable: true,
+      currentDeck: null,
+      leftItems: [],
+      rightItems: [],
+      linkedPairs: [], // [{ pairId, leftId, rightId }]
+      selectedLeftId: null,
+      selectedRightId: null,
+      isDragging: false,
+      dragOriginSide: null, // 'left' | 'right'
+      dragOriginId: null,
+      speedBarRemaining: 100, // 100 -> 0 over 40s
+      speedInterval: null,
+      roundPointsEarned: 0
+    };
+
+    const boardViewport = document.getElementById('boardViewport');
+    const boardStage = document.getElementById('boardStage');
+    const wireSvg = document.getElementById('wireSvg');
+    const lockedWiresGroup = document.getElementById('lockedWiresGroup');
+    const activeWireGroup = document.getElementById('activeWireGroup');
+    const leftColumn = document.getElementById('leftColumn');
+    const rightColumn = document.getElementById('rightColumn');
+
+    // =========================================================================
+    // 5. INITIALIZE LEVEL & SHUFFLE NODES
+    // =========================================================================
+    function initLevel(lvl) {
+      state.level = Math.max(1, Math.min(50, lvl));
+      state.linkedPairs = [];
+      state.selectedLeftId = null;
+      state.selectedRightId = null;
+      state.isDragging = false;
+      state.dragOriginSide = null;
+      state.dragOriginId = null;
+      state.freeFocusAvailable = true;
+      state.roundPointsEarned = 0;
+
+      // Cycle across the 6 curated decks across Levels 1–50
+      const deckIdx = (state.level - 1) % CURRICULUM_DECKS.length;
+      const deck = CURRICULUM_DECKS[deckIdx];
+      state.currentDeck = deck;
+
+      // Shuffle left terms and independently shuffle right definitions
+      state.leftItems = [...deck.pairs].sort(() => Math.random() - 0.5);
+      state.rightItems = [...deck.pairs].sort(() => Math.random() - 0.5);
+
+      // Ensure at least 3 rows are non-aligned horizontally so wires cross nicely
+      if (state.leftItems.every((item, idx) => item.id === state.rightItems[idx].id)) {
+        state.rightItems.push(state.rightItems.shift());
+      }
+
+      lockedWiresGroup.innerHTML = '';
+      activeWireGroup.innerHTML = '';
+
+      updateTopHUD();
+      renderBoardColumns();
+      startSpeedBonusTimer();
+      setHintMessage('Drag a synaptic wire or tap a Term → Definition to link.', 'neutral');
+
+      // Double-check SVG coordinates after DOM layout settles
+      requestAnimationFrame(() => redrawLockedWires());
+    }
+
+    function updateTopHUD() {
+      document.getElementById('scoreDisplay').textContent = `${state.score} pts`;
+      document.getElementById('levelIndicator').innerHTML = `Level ${state.level} <span class="text-muted font-normal">/ 50</span>`;
+      document.getElementById('unitBadge').textContent = state.currentDeck.unitName;
+
+      state.multiplier = Math.min(3.0, +(1.0 + state.streak * 0.25).toFixed(2));
+      document.getElementById('streakPill').textContent = `${state.multiplier.toFixed(1)}×`;
+      document.getElementById('linkedProgressText').textContent = `${state.linkedPairs.length}/5`;
+
+      const focusBtnLabel = document.getElementById('focusBtnLabel');
+      const freeBadge = document.getElementById('freeChargeBadge');
+      if (state.freeFocusAvailable) {
+        focusBtnLabel.textContent = 'Synaptic Focus (Free)';
+        freeBadge.textContent = '1 Free Focus';
+      } else {
+        focusBtnLabel.textContent = 'Synaptic Focus (-5 pts)';
+        freeBadge.textContent = '★ 5 pts';
+      }
+    }
+
+    function setHintMessage(text, tone = 'neutral') {
+      const strip = document.getElementById('hintStrip');
+      const label = document.getElementById('hintStripText');
+      label.textContent = text;
+
+      if (tone === 'error') {
+        strip.style.borderColor = 'var(--link-error)';
+        label.style.color = 'var(--link-error)';
+      } else if (tone === 'success') {
+        strip.style.borderColor = 'var(--link-locked)';
+        label.style.color = 'var(--link-locked)';
+      } else if (tone === 'gold') {
+        strip.style.borderColor = 'var(--gold-border)';
+        label.style.color = 'var(--gold-star)';
+      } else {
+        strip.style.borderColor = 'var(--border-subtle)';
+        label.style.color = 'var(--text-secondary)';
+      }
+    }
+
+    // =========================================================================
+    // 6. RENDER DUAL-COLUMN TERM & DEFINITION NODE CARDS
+    // =========================================================================
+    function renderBoardColumns() {
+      leftColumn.innerHTML = '';
+      rightColumn.innerHTML = '';
+
+      state.leftItems.forEach((item) => {
+        const card = document.createElement('div');
+        card.className = 'node-card px-2.5 py-2.5 sm:px-3 sm:py-3 flex items-center justify-between cursor-pointer';
+        card.dataset.side = 'left';
+        card.dataset.id = item.id;
+        card.id = `left-card-${item.id}`;
+
+        card.innerHTML = `
+          <span class="text-[11.5px] sm:text-xs font-bold text-main leading-snug pr-1.5 break-words">${item.term}</span>
+          <span class="synaptic-port port-right" id="left-port-${item.id}"></span>
+        `;
+
+        attachNodeInteractions(card, 'left', item.id);
+        leftColumn.appendChild(card);
+      });
+
+      state.rightItems.forEach((item) => {
+        const card = document.createElement('div');
+        card.className = 'node-card px-3 py-2.5 sm:px-3.5 sm:py-3 flex items-center cursor-pointer';
+        card.dataset.side = 'right';
+        card.dataset.id = item.id;
+        card.id = `right-card-${item.id}`;
+
+        card.innerHTML = `
+          <span class="synaptic-port port-left" id="right-port-${item.id}"></span>
+          <span class="text-[11px] sm:text-[11.5px] font-medium text-main leading-snug pl-1.5 break-words">${item.definition}</span>
+        `;
+
+        attachNodeInteractions(card, 'right', item.id);
+        rightColumn.appendChild(card);
+      });
+    }
+
+    // =========================================================================
+    // 7. DUAL INPUT INTERACTION: DRAG SYNAPTIC WIRE OR TWO-TAP SNAP
+    // =========================================================================
+    function isNodeLinked(side, id) {
+      return state.linkedPairs.some(p => (side === 'left' ? p.leftId === id : p.rightId === id));
+    }
+
+    function attachNodeInteractions(cardEl, side, id) {
+      cardEl.addEventListener('pointerdown', (e) => {
+        if (isNodeLinked(side, id)) return;
+        e.preventDefault();
+        audio.init();
+        audio.playSelect();
+
+        // Clear any hint glow
+        document.querySelectorAll('.hint-glow').forEach(el => el.classList.remove('hint-glow'));
+
+        state.isDragging = true;
+        state.dragOriginSide = side;
+        state.dragOriginId = id;
+
+        // Also update tap selection state seamlessly
+        if (side === 'left') {
+          if (state.selectedRightId) {
+            attemptMatch(id, state.selectedRightId);
+            state.isDragging = false;
+            return;
+          }
+          selectSingleNode('left', id);
+        } else {
+          if (state.selectedLeftId) {
+            attemptMatch(state.selectedLeftId, id);
+            state.isDragging = false;
+            return;
+          }
+          selectSingleNode('right', id);
+        }
+
+        const startPt = getPortCenter(side, id);
+        renderActiveDragWire(startPt, startPt);
+      });
+    }
+
+    window.addEventListener('pointermove', (e) => {
+      if (!state.isDragging || !state.dragOriginId) return;
+      const stageRect = boardStage.getBoundingClientRect();
+      const pointerPt = {
+        x: e.clientX - stageRect.left,
+        y: e.clientY - stageRect.top
+      };
+      const startPt = getPortCenter(state.dragOriginSide, state.dragOriginId);
+      renderActiveDragWire(startPt, pointerPt);
+    });
+
+    window.addEventListener('pointerup', (e) => {
+      if (!state.isDragging) return;
+      const originSide = state.dragOriginSide;
+      const originId = state.dragOriginId;
+
+      state.isDragging = false;
+      activeWireGroup.innerHTML = '';
+
+      // Detect if user released over an opposite-side card (with generous hit tolerance)
+      const targetSide = originSide === 'left' ? 'right' : 'left';
+      const targetId = findNodeUnderPoint(targetSide, e.clientX, e.clientY);
+
+      if (targetId && !isNodeLinked(targetSide, targetId)) {
+        const leftId = originSide === 'left' ? originId : targetId;
+        const rightId = originSide === 'right' ? originId : targetId;
+        attemptMatch(leftId, rightId);
+      }
+    });
+
+    window.addEventListener('pointercancel', () => {
+      state.isDragging = false;
+      activeWireGroup.innerHTML = '';
+    });
+
+    function findNodeUnderPoint(side, clientX, clientY) {
+      const cards = document.querySelectorAll(`.node-card[data-side="${side}"]`);
+      const pad = 12; // Generous mobile touch release padding
+      for (const card of cards) {
+        const rect = card.getBoundingClientRect();
+        if (
+          clientX >= rect.left - pad &&
+          clientX <= rect.right + pad &&
+          clientY >= rect.top - pad &&
+          clientY <= rect.bottom + pad
+        ) {
+          return card.dataset.id;
+        }
+      }
+      return null;
+    }
+
+    function selectSingleNode(side, id) {
+      document.querySelectorAll('.node-card.selected').forEach(el => el.classList.remove('selected'));
+      state.selectedLeftId = side === 'left' ? id : null;
+      state.selectedRightId = side === 'right' ? id : null;
+
+      const card = document.getElementById(`${side}-card-${id}`);
+      if (card) card.classList.add('selected');
+    }
+
+    function clearSelection() {
+      document.querySelectorAll('.node-card.selected').forEach(el => el.classList.remove('selected'));
+      state.selectedLeftId = null;
+      state.selectedRightId = null;
+    }
+
+    // =========================================================================
+    // 8. MATCH EVALUATION, STREAK & SVG BEZIER WIRE RENDERING
+    // =========================================================================
+    function attemptMatch(leftId, rightId) {
+      clearSelection();
+      activeWireGroup.innerHTML = '';
+
+      const leftCard = document.getElementById(`left-card-${leftId}`);
+      const rightCard = document.getElementById(`right-card-${rightId}`);
+
+      if (leftId === rightId) {
+        // CORRECT SYNAPTIC LINK!
+        state.linkedPairs.push({ pairId: leftId, leftId, rightId });
+        state.streak++;
+        updateTopHUD();
+
+        const earned = Math.round(10 * state.multiplier);
+        state.score += earned;
+        state.roundPointsEarned += earned;
+        updateTopHUD();
+
+        audio.playLinkSuccess(state.streak);
+
+        if (leftCard) leftCard.classList.add('linked');
+        if (rightCard) rightCard.classList.add('linked');
+
+        redrawLockedWires(leftId);
+
+        const pairObj = state.currentDeck.pairs.find(p => p.id === leftId);
+        setHintMessage(`✓ Linked: ${pairObj.term} (+${earned} pts • ${state.multiplier.toFixed(1)}×)`, 'success');
+
+        if (state.linkedPairs.length === 5) {
+          clearInterval(state.speedInterval);
+          setTimeout(() => openExamRecallMatrix(), 480);
+        }
+      } else {
+        // INCORRECT LINK — Gentle shake + concise 1-line clinical hint
+        audio.playLinkError();
+        state.streak = 0;
+        updateTopHUD();
+
+        if (leftCard) {
+          leftCard.classList.remove('error-shake');
+          void leftCard.offsetWidth;
+          leftCard.classList.add('error-shake');
+          setTimeout(() => leftCard.classList.remove('error-shake'), 420);
+        }
+        if (rightCard) {
+          rightCard.classList.remove('error-shake');
+          void rightCard.offsetWidth;
+          rightCard.classList.add('error-shake');
+          setTimeout(() => rightCard.classList.remove('error-shake'), 420);
+        }
+
+        const leftObj = state.currentDeck.pairs.find(p => p.id === leftId);
+        const firstClause = leftObj ? leftObj.definition.split(' ').slice(0, 6).join(' ') : 'key mechanism';
+        setHintMessage(`✕ Mismatch! Hint: "${leftObj.term}" relates to ${firstClause}…`, 'error');
+      }
+    }
+
+    function getPortCenter(side, id) {
+      const portEl = document.getElementById(`${side}-port-${id}`);
+      const stageRect = boardStage.getBoundingClientRect();
+      if (!portEl) return { x: 0, y: 0 };
+      const portRect = portEl.getBoundingClientRect();
+      return {
+        x: portRect.left - stageRect.left + portRect.width / 2,
+        y: portRect.top - stageRect.top + portRect.height / 2
+      };
+    }
+
+    function buildBezierPathD(p1, p2) {
+      const dx = Math.abs(p2.x - p1.x);
+      const controlOffset = Math.max(32, dx * 0.48);
+      const c1x = p1.x + (p2.x >= p1.x ? controlOffset : -controlOffset);
+      const c2x = p2.x - (p2.x >= p1.x ? controlOffset : -controlOffset);
+      return `M ${p1.x} ${p1.y} C ${c1x} ${p1.y}, ${c2x} ${p2.y}, ${p2.x} ${p2.y}`;
+    }
+
+    function renderActiveDragWire(p1, p2) {
+      const d = buildBezierPathD(p1, p2);
+      const strokeColor = themeState.isLight ? '#B8860B' : '#F3C64F';
+      activeWireGroup.innerHTML = `
+        <path d="${d}" fill="none" stroke="${strokeColor}" stroke-width="3" stroke-linecap="round" stroke-dasharray="6 4" filter="url(#wireGlow)" />
+        <circle cx="${p2.x}" cy="${p2.y}" r="5" fill="${strokeColor}" />
+      `;
+    }
+
+    function redrawLockedWires(newlyLinkedId = null) {
+      lockedWiresGroup.innerHTML = '';
+      const lockedColor = themeState.isLight ? '#2F5A45' : '#4ADE80';
+
+      state.linkedPairs.forEach((pair) => {
+        const p1 = getPortCenter('left', pair.leftId);
+        const p2 = getPortCenter('right', pair.rightId);
+        const d = buildBezierPathD(p1, p2);
+
+        const path = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+        path.setAttribute('d', d);
+        path.setAttribute('fill', 'none');
+        path.setAttribute('stroke', lockedColor);
+        path.setAttribute('stroke-width', '2.8');
+        path.setAttribute('stroke-linecap', 'round');
+        if (!themeState.isLight) {
+          path.setAttribute('filter', 'url(#wireGlow)');
+        }
+        if (pair.pairId === newlyLinkedId) {
+          path.classList.add('wire-locked-path');
+        }
+        lockedWiresGroup.appendChild(path);
+      });
+    }
+
+    // Recalculate SVG wire coordinates cleanly on resize or scroll
+    window.addEventListener('resize', () => redrawLockedWires());
+    boardViewport.addEventListener('scroll', () => redrawLockedWires());
+
+    // =========================================================================
+    // 9. SPEED MASTERY BONUS TIMER & SYNAPTIC FOCUS POWER-UP
+    // =========================================================================
+    function startSpeedBonusTimer() {
+      clearInterval(state.speedInterval);
+      state.speedBarRemaining = 100;
+      const bar = document.getElementById('speedBarFill');
+      const label = document.getElementById('speedBonusLabel');
+      bar.style.width = '100%';
+      bar.style.backgroundColor = 'var(--gold-star)';
+      label.innerHTML = `<span>⚡ Speed Bonus</span><span class="opacity-80">(+15 pts)</span>`;
+
+      state.speedInterval = setInterval(() => {
+        if (!document.getElementById('recallModal').classList.contains('hidden')) return;
+        if (!document.getElementById('decksModal').classList.contains('hidden')) return;
+
+        state.speedBarRemaining = Math.max(0, +(state.speedBarRemaining - 0.5).toFixed(1));
+        bar.style.width = `${state.speedBarRemaining}%`;
+
+        if (state.speedBarRemaining <= 0) {
+          clearInterval(state.speedInterval);
+          bar.style.backgroundColor = 'var(--sage-bright)';
+          label.innerHTML = `<span class="text-muted">Steady Mastery Mode</span>`;
+        }
+      }, 200);
+    }
+
+    document.getElementById('synapticFocusBtn').addEventListener('click', () => {
+      const unlinked = state.leftItems.filter(item => !isNodeLinked('left', item.id));
+      if (unlinked.length === 0) return;
+
+      if (!state.freeFocusAvailable) {
+        if (state.score < 5) {
+          setHintMessage('Need at least ★ 5 pts for Synaptic Focus!', 'error');
+          return;
+        }
+        state.score -= 5;
+      } else {
+        state.freeFocusAvailable = false;
+      }
+
+      audio.playSelect();
+      updateTopHUD();
+
+      const target = unlinked[Math.floor(Math.random() * unlinked.length)];
+      document.querySelectorAll('.hint-glow').forEach(el => el.classList.remove('hint-glow'));
+
+      const lCard = document.getElementById(`left-card-${target.id}`);
+      const rCard = document.getElementById(`right-card-${target.id}`);
+      if (lCard) lCard.classList.add('hint-glow');
+      if (rCard) rCard.classList.add('hint-glow');
+
+      setHintMessage(`✨ Synaptic Focus: Connect "${target.term}" to its highlighted match!`, 'gold');
+    });
+
+    // =========================================================================
+    // 10. POST-ROUND "EXAM RECALL MATRIX" & LEVEL/DECK SELECTOR MODALS
+    // =========================================================================
+    function openExamRecallMatrix() {
+      audio.playRoundComplete();
+
+      const gotSpeedBonus = state.speedBarRemaining > 0;
+      const speedPts = gotSpeedBonus ? 15 : 0;
+      if (gotSpeedBonus) {
+        state.score += speedPts;
+        state.roundPointsEarned += speedPts;
+        updateTopHUD();
+      }
+
+      document.getElementById('recallModalTitle').textContent = `Level ${state.level} • ${state.currentDeck.unitName}`;
+      document.getElementById('roundEarnedPts').textContent = `+${state.roundPointsEarned} pts`;
+      document.getElementById('roundSpeedBonusNote').textContent = gotSpeedBonus
+        ? 'Includes +15 Speed Bonus'
+        : 'All 5 Synapses Linked';
+
+      const list = document.getElementById('recallMatrixList');
+      list.innerHTML = '';
+
+      state.currentDeck.pairs.forEach((pair) => {
+        const card = document.createElement('div');
+        card.className = 'bg-card border border-subtle rounded-2xl p-3 space-y-1 shadow-sm';
+        card.innerHTML = `
+          <div class="flex items-center justify-between gap-2">
+            <span class="text-xs font-extrabold text-main">${pair.term}</span>
+            <span class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-sage-pill text-main">✓ Linked</span>
+          </div>
+          <p class="text-[11px] font-medium text-main leading-snug">${pair.definition}</p>
+          <p class="text-[10.5px] text-muted leading-relaxed pt-1 border-t border-subtle">
+            <strong class="text-gold">Exam Note:</strong> ${pair.examNote}
+          </p>
+        `;
+        list.appendChild(card);
+      });
+
+      document.getElementById('recallModal').classList.remove('hidden');
+    }
+
+    function renderDecksModal(tab = 'units') {
+      const body = document.getElementById('decksModalBody');
+      body.innerHTML = '';
+
+      if (tab === 'units') {
+        CURRICULUM_DECKS.forEach((deck, idx) => {
+          const isCurrent = state.currentDeck && state.currentDeck.id === deck.id;
+          const btn = document.createElement('button');
+          btn.className = `w-full text-left p-3.5 rounded-2xl border transition flex items-center justify-between gap-3 ${
+            isCurrent
+              ? 'bg-elevated border-gold shadow-sm'
+              : 'bg-card border-subtle hover:bg-elevated'
+          }`;
+          btn.innerHTML = `
+            <div class="min-w-0">
+              <div class="flex items-center gap-2">
+                <span class="text-xs font-extrabold text-main">${deck.unitName}</span>
+                <span class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-sage text-white">Level ${idx + 1}</span>
+              </div>
+              <p class="text-[11px] text-muted mt-0.5 truncate">${deck.subtitle}</p>
+            </div>
+            <span class="text-xs font-bold text-gold shrink-0">Play →</span>
+          `;
+          btn.addEventListener('click', () => {
+            document.getElementById('decksModal').classList.add('hidden');
+            initLevel(idx + 1);
+          });
+          body.appendChild(btn);
+        });
+      } else {
+        const grid = document.createElement('div');
+        grid.className = 'grid grid-cols-5 gap-2';
+        for (let lvl = 1; lvl <= 50; lvl++) {
+          const btn = document.createElement('button');
+          const active = lvl === state.level;
+          btn.className = `py-2.5 rounded-xl text-xs font-bold border transition ${
+            active
+              ? 'bg-sage border-gold text-white'
+              : 'bg-card border-subtle text-muted hover:text-main'
+          }`;
+          btn.textContent = lvl;
+          btn.addEventListener('click', () => {
+            document.getElementById('decksModal').classList.add('hidden');
+            initLevel(lvl);
+          });
+          grid.appendChild(btn);
+        }
+        body.appendChild(grid);
+      }
+    }
+
+    // =========================================================================
+    // 11. EVENT LISTENERS & BOOTSTRAP
+    // =========================================================================
+    document.getElementById('lightThemeBtn').addEventListener('click', () => applyTheme('light'));
+    document.getElementById('darkThemeBtn').addEventListener('click', () => applyTheme('dark'));
+
+    document.getElementById('sfxToggleBtn').addEventListener('click', () => {
+      audio.enabled = !audio.enabled;
+      document.getElementById('sfxIcon').textContent = audio.enabled ? '🔊' : '🔇';
+      if (audio.enabled) audio.playSelect();
+    });
+
+    document.getElementById('nextLevelBtn').addEventListener('click', () => {
+      document.getElementById('recallModal').classList.add('hidden');
+      const next = state.level < 50 ? state.level + 1 : 1;
+      initLevel(next);
+    });
+
+    document.getElementById('replayLevelBtn').addEventListener('click', () => {
+      document.getElementById('recallModal').classList.add('hidden');
+      initLevel(state.level);
+    });
+
+    function openDecksModal(tab = 'units') {
+      renderDecksModal(tab);
+      document.getElementById('decksModal').classList.remove('hidden');
+    }
+
+    document.getElementById('backBtn').addEventListener('click', () => openDecksModal('levels'));
+    document.getElementById('openDecksBtn').addEventListener('click', () => openDecksModal('units'));
+    document.getElementById('closeDecksBtn').addEventListener('click', () => {
+      document.getElementById('decksModal').classList.add('hidden');
+      redrawLockedWires();
+    });
+    document.getElementById('resumeGameBtn').addEventListener('click', () => {
+      document.getElementById('decksModal').classList.add('hidden');
+      redrawLockedWires();
+    });
+
+    document.getElementById('tabUnitsBtn').addEventListener('click', (e) => {
+      e.currentTarget.className = 'py-1.5 rounded-lg bg-sage text-xs font-bold text-white';
+      document.getElementById('tabLevelsBtn').className = 'py-1.5 rounded-lg text-xs font-semibold text-muted';
+      renderDecksModal('units');
+    });
+
+    document.getElementById('tabLevelsBtn').addEventListener('click', (e) => {
+      e.currentTarget.className = 'py-1.5 rounded-lg bg-sage text-xs font-bold text-white';
+      document.getElementById('tabUnitsBtn').className = 'py-1.5 rounded-lg text-xs font-semibold text-muted';
+      renderDecksModal('levels');
+    });
+
+    window.onload = function () {
+      initTheme();
+      initLevel(1);
+    };
+  </script>
+
+<script id="pl-arcade-bridge">
+(function() {
+  const GAME_ID = 'term_matching';
+  const params = new URLSearchParams(window.location.search);
+  const isEmbedded = params.get('embed') === '1' || window.parent !== window;
+  const urlTheme = params.get('theme');
+  const urlLevel = parseInt(params.get('level') || '0', 10);
+
+  function syncThemeFromUrl() {
+    if (urlTheme === 'light' || urlTheme === 'dark') {
+      if (typeof window.applyTheme === 'function') {
+        window.applyTheme(urlTheme);
+      } else {
+        document.documentElement.classList.toggle('light-theme', urlTheme === 'light');
+      }
+    }
+  }
+
+  function postProgress(scoreDelta, completed) {
+    if (!isEmbedded) return;
+    try {
+      window.parent.postMessage({
+        type: 'pl_arcade_progress',
+        gameId: GAME_ID,
+        level: urlLevel > 0 ? urlLevel : 1,
+        scoreDelta: scoreDelta || 0,
+        completed: !!completed
+      }, '*');
+    } catch (e) {}
+  }
+
+  window.addEventListener('DOMContentLoaded', function() {
+    setTimeout(syncThemeFromUrl, 30);
+    setTimeout(syncThemeFromUrl, 250);
+  });
+  window.addEventListener('load', function() {
+    setTimeout(syncThemeFromUrl, 60);
+
+    // Wire Back button to exit back to Psycholexicon Level Hub when embedded
+    if (isEmbedded) {
+      const backBtn = document.getElementById('backBtn');
+      if (backBtn) {
+        const clone = backBtn.cloneNode(true);
+        backBtn.parentNode.replaceChild(clone, backBtn);
+        clone.addEventListener('click', function(e) {
+          e.preventDefault();
+          e.stopPropagation();
+          try {
+            window.parent.postMessage({ type: 'pl_arcade_back', gameId: GAME_ID }, '*');
+          } catch (err) {}
+        });
+      }
+    }
+
+    // Watch scoreDisplay increases & completion modals to report progressive completion
+    let lastScore = null;
+    const scoreEl = document.getElementById('scoreDisplay');
+    if (scoreEl) {
+      const parsePts = (txt) => parseInt(String(txt || '').replace(/[^0-9-]/g, ''), 10) || 0;
+      lastScore = parsePts(scoreEl.textContent);
+      const obs = new MutationObserver(() => {
+        const cur = parsePts(scoreEl.textContent);
+        if (lastScore !== null && cur > lastScore) {
+          postProgress(cur - lastScore, false);
+        }
+        lastScore = cur;
+      });
+      obs.observe(scoreEl, { childList: true, characterData: true, subtree: true });
+    }
+
+    // Detect round/level completion modals becoming visible
+    const completionIds = ['resultModal', 'breakdownModal', 'recallModal', 'summaryModal', 'boardModal', 'epilogueModal'];
+    completionIds.forEach(id => {
+      const el = document.getElementById(id);
+      if (!el) return;
+      const mObs = new MutationObserver(() => {
+        const isOpen = !el.classList.contains('hidden') && (el.classList.contains('open') || getComputedStyle(el).display !== 'none');
+        if (isOpen) {
+          postProgress(0, true);
+        }
+      });
+      mObs.observe(el, { attributes: true, attributeFilter: ['class', 'style'] });
+    });
+  });
+})();
+</script>
+
+</body>
+</html>

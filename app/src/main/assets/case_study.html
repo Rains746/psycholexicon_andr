@@ -1,0 +1,2047 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Case Study — Psycholexicon Diagnostic Lab</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-deep: #141D19;
+      --bg-outer-start: #23352D;
+      --bg-outer-mid: #101814;
+      --bg-outer-end: #0A0E0C;
+      --card-surface: #1D2A24;
+      --card-elevated: #24352E;
+      --card-border: #283A31;
+      --sage-accent: #3D5A4C;
+      --sage-hover: #496B5B;
+      --sage-bright: #5B826E;
+      --sage-pill: #2B3F36;
+      --gold-star: #F3C64F;
+      --gold-surface: rgba(243, 198, 79, 0.14);
+      --gold-border: rgba(243, 198, 79, 0.55);
+      --text-primary: #F0F4F2;
+      --text-secondary: #97A89E;
+      --ok-color: #4ADE80;
+      --ok-bg: rgba(74, 222, 128, 0.14);
+      --ok-border: rgba(74, 222, 128, 0.65);
+      --err-color: #F87171;
+      --err-bg: rgba(248, 113, 113, 0.14);
+      --err-border: rgba(248, 113, 113, 0.65);
+      --border-subtle: rgba(151, 168, 158, 0.18);
+      --border-strong: rgba(151, 168, 158, 0.34);
+      --overlay-bg: rgba(20, 29, 25, 0.96);
+      --switch-bg: #283A31;
+      --switch-knob: #F0F4F2;
+      --shell-border: #2A3831;
+      --shell-shadow: rgba(0, 0, 0, 0.68);
+    }
+
+    html.light-theme {
+      --bg-deep: #F4F7F5;
+      --bg-outer-start: #E2ECE6;
+      --bg-outer-mid: #D3E0D9;
+      --bg-outer-end: #C5D4CC;
+      --card-surface: #FFFFFF;
+      --card-elevated: #EDF3EF;
+      --card-border: #D8E2DC;
+      --sage-accent: #3D5A4C;
+      --sage-hover: #2E463B;
+      --sage-bright: #4D705F;
+      --sage-pill: #DCE8E1;
+      --gold-star: #D99B16;
+      --gold-surface: rgba(217, 155, 22, 0.11);
+      --gold-border: rgba(217, 155, 22, 0.55);
+      --text-primary: #141D19;
+      --text-secondary: #52665B;
+      --ok-color: #15803D;
+      --ok-bg: rgba(21, 128, 61, 0.10);
+      --ok-border: rgba(21, 128, 61, 0.55);
+      --err-color: #DC2626;
+      --err-bg: rgba(220, 38, 38, 0.09);
+      --err-border: rgba(220, 38, 38, 0.55);
+      --border-subtle: #D8E2DC;
+      --border-strong: #B6C9BF;
+      --overlay-bg: rgba(244, 247, 245, 0.97);
+      --switch-bg: #D8E2DC;
+      --switch-knob: #FFFFFF;
+      --shell-border: #C2D3CA;
+      --shell-shadow: rgba(20, 29, 25, 0.16);
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+      user-select: none;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background: radial-gradient(circle at 50% 12%, var(--bg-outer-start) 0%, var(--bg-outer-mid) 72%, var(--bg-outer-end) 100%);
+      color: var(--text-primary);
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      min-height: 100dvh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      overflow: hidden;
+      transition: background 0.25s ease, color 0.25s ease;
+    }
+
+    .serif-brand {
+      font-family: 'Playfair Display', Georgia, serif;
+    }
+
+    /* Mobile-First Android WebView Container */
+    .app-shell {
+      width: 100%;
+      max-width: 460px;
+      height: 100dvh;
+      background-color: var(--bg-deep);
+      display: flex;
+      flex-direction: column;
+      position: relative;
+      overflow: hidden;
+      box-shadow: 0 25px 70px var(--shell-shadow), 0 0 0 1px var(--border-subtle);
+      transition: background-color 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+    }
+
+    @media (min-width: 500px) {
+      .app-shell {
+        height: 870px;
+        max-height: 94dvh;
+        border-radius: 36px;
+        border: 3px solid var(--shell-border);
+      }
+    }
+
+    /* Semantic Theme Classes */
+    .bg-deep { background-color: var(--bg-deep); }
+    .bg-card { background-color: var(--card-surface); }
+    .bg-elevated { background-color: var(--card-elevated); }
+    .bg-sage { background-color: var(--sage-accent); }
+    .bg-sage:hover { background-color: var(--sage-hover); }
+    .bg-sage-pill { background-color: var(--sage-pill); }
+    .bg-overlay { background-color: var(--overlay-bg); }
+    .text-main { color: var(--text-primary); }
+    .text-muted { color: var(--text-secondary); }
+    .text-gold { color: var(--gold-star); }
+    .border-card { border-color: var(--card-border); }
+    .border-subtle { border-color: var(--border-subtle); }
+    .border-strong { border-color: var(--border-strong); }
+    .border-gold { border-color: var(--gold-border); }
+
+    /* Light | Dark Segmented Pill Toggle */
+    .theme-pill-group {
+      display: inline-flex;
+      background-color: var(--card-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: 999px;
+      padding: 2px;
+      gap: 2px;
+    }
+    .theme-pill-btn {
+      font-size: 10px;
+      font-weight: 700;
+      padding: 3px 7px;
+      border-radius: 999px;
+      color: var(--text-secondary);
+      transition: all 0.2s ease;
+      line-height: 1.2;
+    }
+    .theme-pill-btn.active {
+      background-color: var(--sage-accent);
+      color: #FFFFFF;
+    }
+
+    /* Psycholexicon SFX Toggle Switch */
+    .sage-switch {
+      width: 34px;
+      height: 19px;
+      background: var(--switch-bg);
+      border-radius: 999px;
+      position: relative;
+      transition: background 0.2s ease;
+      border: 1px solid var(--border-subtle);
+    }
+    .sage-switch.active {
+      background: var(--sage-accent);
+    }
+    .sage-switch-knob {
+      width: 13px;
+      height: 13px;
+      background: var(--switch-knob);
+      border-radius: 50%;
+      position: absolute;
+      top: 2px;
+      left: 2px;
+      box-shadow: 0 1px 2px rgba(0,0,0,0.25);
+      transition: transform 0.2s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+    .sage-switch.active .sage-switch-knob {
+      transform: translateX(15px);
+    }
+
+    /* Horizontal Pill Strip */
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+    /* Diagnostic Clue Tabs */
+    .clue-tab {
+      background-color: var(--card-elevated);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-secondary);
+      transition: all 0.18s ease;
+    }
+    .clue-tab.active {
+      background-color: var(--sage-accent);
+      border-color: var(--sage-accent);
+      color: #FFFFFF;
+    }
+
+    /* Decision Option Cards */
+    .choice-btn {
+      background-color: var(--card-surface);
+      border: 1.5px solid var(--card-border);
+      border-radius: 13px;
+      transition: transform 0.14s ease, border-color 0.18s ease, background-color 0.18s ease, opacity 0.25s ease;
+    }
+    .choice-btn:active:not(:disabled) {
+      transform: scale(0.985);
+    }
+    .choice-btn:hover:not(:disabled) {
+      background-color: var(--card-elevated);
+      border-color: var(--border-strong);
+    }
+    .choice-btn.ruled-out {
+      opacity: 0.35;
+      pointer-events: none;
+      text-decoration: line-through;
+      border-color: var(--err-border);
+    }
+    .choice-btn.is-correct {
+      background-color: var(--ok-bg) !important;
+      border-color: var(--ok-border) !important;
+    }
+    .choice-btn.is-wrong {
+      background-color: var(--err-bg) !important;
+      border-color: var(--err-border) !important;
+      animation: softShake 0.35s ease-in-out;
+    }
+
+    @keyframes softShake {
+      0%, 100% { transform: translateX(0); }
+      25% { transform: translateX(-5px); }
+      50% { transform: translateX(5px); }
+      75% { transform: translateX(-4px); }
+    }
+
+    @keyframes panelSlideIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .slide-in {
+      animation: panelSlideIn 0.25s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    .custom-scroll::-webkit-scrollbar { width: 4px; }
+    .custom-scroll::-webkit-scrollbar-track { background: transparent; }
+    .custom-scroll::-webkit-scrollbar-thumb {
+      background: var(--sage-accent);
+      border-radius: 999px;
+    }
+  </style>
+
+<style id="pl-fullscreen-override">
+  html, body {
+    width: 100% !important;
+    height: 100dvh !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    overflow: hidden !important;
+  }
+  .app-shell {
+    width: 100% !important;
+    max-width: 100% !important;
+    height: 100dvh !important;
+    max-height: 100dvh !important;
+    border-radius: 0 !important;
+    border: none !important;
+    box-shadow: none !important;
+  }
+  .modal-overlay, #menuModal, #atlasModal, #resultModal, #breakdownModal, #codexModal, #gameOverModal, #recallModal, #decksModal, #summaryModal, #drawerModal, #boardModal, #arcadeDrawer {
+    overflow-y: auto !important;
+    -webkit-overflow-scrolling: touch !important;
+  }
+</style>
+
+</head>
+<body>
+
+  <div class="app-shell" id="appShell">
+    <!-- 1. TOP HEADER BAR -->
+    <header class="px-3.5 pt-3.5 pb-2.5 flex items-center justify-between border-b border-subtle bg-deep shrink-0 z-20 gap-1.5">
+      <button id="backBtn" class="flex items-center gap-1 text-xs sm:text-sm font-medium text-muted hover:opacity-80 active:scale-95 transition py-1 px-1 rounded-lg shrink-0" title="Games Arcade / Levels 1–50 & Clinical Specializations">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M10.5 19.5L3 12m0 0l7.5-7.5M3 12h18" />
+        </svg>
+        <span>Back</span>
+      </button>
+
+      <div class="flex items-center gap-1.5 min-w-0">
+        <h1 class="text-[15px] font-bold tracking-tight text-main truncate">Case Study</h1>
+        <span class="text-[8.5px] font-extrabold uppercase tracking-wider px-1.5 py-0.5 rounded bg-sage-pill text-muted border border-subtle shrink-0">
+          DIAGNOSTIC LAB
+        </span>
+      </div>
+
+      <div class="flex items-center gap-1.5 shrink-0">
+        <!-- Segmented Light | Dark Pill Toggle -->
+        <div class="theme-pill-group" role="group" aria-label="Theme Switcher">
+          <button id="lightThemeBtn" class="theme-pill-btn" title="Sage-Ivory Light Mode">Light</button>
+          <button id="darkThemeBtn" class="theme-pill-btn active" title="Deep Forest Sage Dark Mode">Dark</button>
+        </div>
+
+        <!-- Gold Star Points Pill -->
+        <div class="flex items-center gap-1 bg-card border border-subtle px-2 py-1 rounded-full">
+          <span class="text-gold text-[11px]">★</span>
+          <span id="scoreDisplay" class="text-[11px] font-bold text-gold tabular-nums">27 pts</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- 2. SUB-HEADER CONTROL STRIP -->
+    <div class="px-3.5 py-2 bg-deep border-b border-subtle shrink-0 space-y-2 z-15">
+      <div class="flex items-center justify-between gap-2 text-xs">
+        <div class="flex items-center gap-1.5 min-w-0">
+          <span id="caseProgressLabel" class="font-bold text-main">Case 1 / 5</span>
+          <span class="text-muted opacity-50">•</span>
+          <span id="levelBadge" class="text-[11px] font-semibold text-muted">Level 1 / 50</span>
+        </div>
+
+        <div class="flex items-center gap-2.5 shrink-0">
+          <!-- Clinical Rapport / Diagnostic Confidence Meter -->
+          <div class="flex items-center gap-1.5 bg-card border border-subtle px-2 py-0.5 rounded-full" title="Clinical Rapport & Diagnostic Confidence">
+            <span class="text-[10px] font-bold text-muted">Clinical Rap</span>
+            <span id="rapportText" class="text-[10.5px] font-extrabold text-gold tabular-nums">100%</span>
+          </div>
+
+          <!-- Web Audio SFX Switch -->
+          <button id="sfxToggleBtn" class="flex items-center gap-1 text-[10.5px] font-semibold text-muted hover:text-main transition" title="Toggle Web Audio SFX">
+            <span>SFX</span>
+            <div id="sfxSwitch" class="sage-switch active">
+              <div class="sage-switch-knob"></div>
+            </div>
+          </button>
+        </div>
+      </div>
+
+      <!-- Horizontal Specialization Filter Pill Bar -->
+      <div id="specFilterBar" class="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-0.5">
+        <button data-spec="all" class="spec-pill px-2.5 py-1 rounded-full text-[10.5px] font-bold bg-sage text-white shrink-0 transition">
+          All Cases (Mix)
+        </button>
+        <button data-spec="psychopathology" class="spec-pill px-2.5 py-1 rounded-full text-[10.5px] font-semibold bg-card border border-subtle text-muted hover:text-main shrink-0 transition">
+          Psychopathology & DSM-5-TR
+        </button>
+        <button data-spec="neuro" class="spec-pill px-2.5 py-1 rounded-full text-[10.5px] font-semibold bg-card border border-subtle text-muted hover:text-main shrink-0 transition">
+          Neuropsychology & Assessment
+        </button>
+        <button data-spec="behavioral" class="spec-pill px-2.5 py-1 rounded-full text-[10.5px] font-semibold bg-card border border-subtle text-muted hover:text-main shrink-0 transition">
+          Applied Behavioral & Interventions
+        </button>
+      </div>
+    </div>
+
+    <!-- 3. SCROLLABLE DIAGNOSTIC DETECTIVE LAB ARENA -->
+    <main id="labMain" class="flex-1 px-3.5 py-2.5 overflow-y-auto custom-scroll space-y-2.5">
+      <!-- A. INTERACTIVE PATIENT / CLIENT DOSSIER CARD -->
+      <section class="bg-card border border-card rounded-2xl p-3.5 shadow-sm space-y-2.5">
+        <!-- Structured Intake Header -->
+        <div class="flex items-start justify-between gap-2 pb-2 border-b border-subtle">
+          <div class="min-w-0">
+            <div class="flex items-center gap-1.5 flex-wrap">
+              <span id="clientInitialsAge" class="text-xs sm:text-[13px] font-extrabold text-main">Client R.M. (26 yrs)</span>
+              <span id="caseUnitPill" class="text-[9.5px] font-bold px-2 py-0.5 rounded-full bg-sage-pill text-main">
+                Unit 9 • Psychopathology
+              </span>
+            </div>
+            <div class="text-[10.5px] text-muted mt-0.5">
+              <strong class="text-main">Referral:</strong> <span id="referralSource">Outpatient Psychiatry Clinic</span>
+              <span class="mx-1">•</span>
+              <strong class="text-main">Onset:</strong> <span id="onsetDuration">14 months</span>
+            </div>
+          </div>
+
+          <!-- Thorough Intake Bonus Pill -->
+          <div id="intakeBonusPill" class="text-[9.5px] font-bold px-2 py-1 rounded-lg bg-elevated border border-subtle text-muted shrink-0 text-right tabular-nums" title="Inspect all 3 diagnostic tabs for +5 pts bonus">
+            <div>Tabs 1/3</div>
+            <div class="text-gold">+5 Bonus</div>
+          </div>
+        </div>
+
+        <!-- Presenting Chief Complaint -->
+        <div>
+          <div class="text-[9.5px] font-extrabold uppercase tracking-wider text-gold mb-0.5">
+            Presenting Chief Complaint
+          </div>
+          <p id="chiefComplaintText" class="text-xs sm:text-[12.5px] font-semibold text-main leading-relaxed">
+            Loading clinical intake summary...
+          </p>
+        </div>
+
+        <!-- 3 Expandable Diagnostic Investigation Tabs -->
+        <div class="space-y-2 pt-0.5">
+          <div class="grid grid-cols-3 gap-1.5" role="tablist">
+            <button data-tab="history" class="clue-tab active py-1.5 px-1.5 rounded-xl text-[10px] font-bold text-center flex items-center justify-center gap-1">
+              <span>📋</span>
+              <span class="truncate">History</span>
+              <span id="dot-history" class="w-1.5 h-1.5 rounded-full bg-amber-300"></span>
+            </button>
+            <button data-tab="mse" class="clue-tab py-1.5 px-1.5 rounded-xl text-[10px] font-bold text-center flex items-center justify-center gap-1">
+              <span>🧠</span>
+              <span class="truncate">MSE Signs</span>
+              <span id="dot-mse" class="w-1.5 h-1.5 rounded-full bg-current opacity-40"></span>
+            </button>
+            <button data-tab="psychometrics" class="clue-tab py-1.5 px-1.5 rounded-xl text-[10px] font-bold text-center flex items-center justify-center gap-1">
+              <span>📊</span>
+              <span class="truncate">Tests / Neuro</span>
+              <span id="dot-psychometrics" class="w-1.5 h-1.5 rounded-full bg-current opacity-40"></span>
+            </button>
+          </div>
+
+          <!-- Active Clue Panel Content -->
+          <div class="bg-elevated border border-subtle rounded-xl p-2.5 text-[11.5px] text-main leading-relaxed">
+            <div id="activeTabHeading" class="text-[10px] font-extrabold uppercase tracking-wider text-gold mb-1">
+              📋 History & Timeline
+            </div>
+            <p id="activeTabBody">Loading diagnostic findings...</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Rule-Out Rationale Toast (Shown when Differential Rule-Out lifeline is used) -->
+      <div id="ruleOutBanner" class="hidden bg-elevated border border-gold rounded-xl px-3 py-2 text-[11px] text-main leading-snug slide-in">
+        <div class="text-[10px] font-extrabold uppercase tracking-wider text-gold mb-0.5">🔍 Differential Rule-Out Applied</div>
+        <p id="ruleOutText"></p>
+      </div>
+
+      <!-- B. STAGE 1: PRIMARY DIAGNOSIS / THEORETICAL IDENTIFICATION -->
+      <section id="stage1Card" class="bg-card border border-card rounded-2xl p-3.5 shadow-sm space-y-2.5">
+        <div class="flex items-center justify-between gap-2">
+          <span class="text-[10px] font-extrabold uppercase tracking-wider text-gold">
+            STAGE 1 • PRIMARY DIAGNOSIS / CONSTRUCT
+          </span>
+          <span id="stage1StatusBadge" class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-elevated text-muted border border-subtle">
+            +15 pts
+          </span>
+        </div>
+
+        <p id="stage1Question" class="text-xs font-bold text-main leading-snug">
+          Select the primary DSM-5-TR / ICD-11 diagnosis best accounting for this presentation:
+        </p>
+
+        <div id="stage1Options" class="space-y-1.5">
+          <!-- 4 Differential Options populated dynamically -->
+        </div>
+      </section>
+
+      <!-- C. STAGE 2: FIRST-LINE EVIDENCE-BASED INTERVENTION / NEXT CLINICAL STEP -->
+      <section id="stage2Card" class="hidden bg-card border border-gold rounded-2xl p-3.5 shadow-sm space-y-2.5 slide-in">
+        <div class="flex items-center justify-between gap-2">
+          <span class="text-[10px] font-extrabold uppercase tracking-wider text-gold">
+            STAGE 2 • FIRST-LINE INTERVENTION / NEXT STEP
+          </span>
+          <span id="stage2StatusBadge" class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-elevated text-gold border border-subtle">
+            +15 pts
+          </span>
+        </div>
+
+        <p id="stage2Question" class="text-xs font-bold text-main leading-snug">
+          What is the gold-standard first-line intervention or immediate clinical protocol?
+        </p>
+
+        <div id="stage2Options" class="space-y-1.5">
+          <!-- 4 Intervention Options populated dynamically -->
+        </div>
+      </section>
+
+      <!-- D. INSTANT CLINICAL CASE FORMULATION CARD (Revealed after Stage 2) -->
+      <section id="formulationCard" class="hidden bg-card border border-strong rounded-2xl p-3.5 shadow-md space-y-2.5 slide-in">
+        <div class="flex items-center justify-between gap-2 pb-1.5 border-b border-subtle">
+          <span class="text-[10.5px] font-extrabold uppercase tracking-wider text-gold">
+            ★ DSM-5-TR / ICD-11 & UGC NET FORMULATION
+          </span>
+          <span id="caseTotalEarnedBadge" class="text-[11px] font-extrabold px-2.5 py-0.5 rounded-full bg-sage text-white">
+            +35 pts
+          </span>
+        </div>
+
+        <div class="space-y-2 text-[11.5px] leading-relaxed">
+          <div class="bg-elevated rounded-xl p-2.5 border border-subtle">
+            <div class="text-[10px] font-extrabold uppercase tracking-wider text-gold mb-0.5">1. Pathognomonic Markers</div>
+            <p id="formulationMarkers" class="text-main"></p>
+          </div>
+
+          <div class="bg-elevated rounded-xl p-2.5 border border-subtle">
+            <div class="text-[10px] font-extrabold uppercase tracking-wider text-muted mb-0.5">2. NTA Differential Trap</div>
+            <p id="formulationTrap" class="text-main"></p>
+          </div>
+
+          <div class="bg-elevated rounded-xl p-2.5 border border-subtle">
+            <div class="text-[10px] font-extrabold uppercase tracking-wider text-gold mb-0.5">3. Evidence-Based Protocol Mechanism</div>
+            <p id="formulationProtocol" class="text-main"></p>
+          </div>
+        </div>
+
+        <button id="nextCaseBtn" class="w-full py-3 rounded-xl bg-sage text-white font-bold text-xs sm:text-sm shadow-md transition active:scale-[0.99]">
+          Next Case →
+        </button>
+      </section>
+    </main>
+
+    <!-- 4. BOTTOM LIFELINE & SPECIALIZATION FOOTER -->
+    <footer class="px-3.5 py-2.5 border-t border-subtle bg-deep shrink-0 flex items-center justify-between gap-2 z-20">
+      <button id="ruleOutLifelineBtn" class="flex-1 py-2.5 px-3 rounded-xl bg-card hover:bg-elevated border border-gold text-xs font-bold text-gold transition active:scale-[0.99] flex items-center justify-center gap-1.5 shadow-sm disabled:opacity-35 disabled:pointer-events-none">
+        <span>🔍</span>
+        <span id="ruleOutBtnLabel">Differential Rule-Out (1 Left)</span>
+      </button>
+
+      <button id="openArcadeDrawerBtn" class="py-2.5 px-3.5 rounded-xl bg-sage text-white text-xs font-bold transition active:scale-[0.99] flex items-center justify-center gap-1.5 shadow-sm">
+        <span>🗂️</span>
+        <span>Cases</span>
+      </button>
+    </footer>
+
+    <!-- MODAL 1: POST-ROUND CLINICAL BOARD REVIEW MODAL -->
+    <div id="boardModal" class="hidden absolute inset-0 bg-overlay backdrop-blur-md z-40 flex flex-col p-4 sm:p-5">
+      <div class="flex items-center justify-between pb-2.5 border-b border-subtle shrink-0">
+        <div>
+          <span class="text-[10px] font-extrabold uppercase tracking-wider text-gold">★ Clinical Board Summary</span>
+          <h2 class="serif-brand text-xl font-bold text-main">5-Case Formulation Board</h2>
+        </div>
+        <div class="text-right">
+          <div id="boardTotalPts" class="text-xs font-extrabold text-gold">+165 pts</div>
+          <div id="boardLevelNote" class="text-[10px] text-muted">Level 1 Cleared</div>
+        </div>
+      </div>
+
+      <!-- KPI Metrics Grid -->
+      <div class="grid grid-cols-3 gap-2 my-2.5 shrink-0">
+        <div class="bg-card border border-subtle rounded-xl p-2 text-center">
+          <div id="kpiBoardPts" class="text-sm font-extrabold text-gold tabular-nums">+165</div>
+          <div class="text-[9.5px] font-semibold uppercase text-muted">Pts Earned</div>
+        </div>
+        <div class="bg-card border border-subtle rounded-xl p-2 text-center">
+          <div id="kpiBoardIntake" class="text-sm font-extrabold text-main tabular-nums">100%</div>
+          <div class="text-[9.5px] font-semibold uppercase text-muted">Intake Thoroughness</div>
+        </div>
+        <div class="bg-card border border-subtle rounded-xl p-2 text-center">
+          <div id="kpiBoardAccuracy" class="text-sm font-extrabold text-main tabular-nums">90%</div>
+          <div class="text-[9.5px] font-semibold uppercase text-muted">Diagnostic Accuracy</div>
+        </div>
+      </div>
+
+      <div class="text-[10px] font-extrabold uppercase tracking-wider text-muted mb-1.5 shrink-0">
+        Case Formulation Log (Diagnosis • Protocol • Rule-Out)
+      </div>
+
+      <div id="boardLogList" class="flex-1 overflow-y-auto custom-scroll space-y-2 pr-1">
+        <!-- Populated dynamically -->
+      </div>
+
+      <div class="pt-2.5 border-t border-subtle flex items-center gap-2 shrink-0">
+        <button id="switchSpecBoardBtn" class="py-3 px-3.5 rounded-xl bg-card border border-subtle text-xs font-bold text-muted hover:text-main transition">
+          Switch Specialization
+        </button>
+        <button id="newRotationBtn" class="flex-1 py-3 rounded-xl bg-sage text-white text-xs sm:text-sm font-bold shadow-md transition active:scale-[0.99]">
+          New Case Rotation →
+        </button>
+      </div>
+    </div>
+
+    <!-- MODAL 2: GAMES ARCADE / LEVELS 1–50 & CLINICAL SPECIALIZATIONS DRAWER -->
+    <div id="arcadeDrawer" class="hidden absolute inset-0 bg-overlay backdrop-blur-md z-50 flex flex-col p-4 sm:p-5">
+      <div class="flex items-center justify-between pb-3 border-b border-subtle shrink-0">
+        <div>
+          <h3 class="text-base font-bold text-main">Games Arcade • Levels 1–50</h3>
+          <p class="text-[11px] text-muted">Case Study Diagnostic Lab • Specializations & Levels</p>
+        </div>
+        <button id="closeDrawerBtn" class="w-8 h-8 rounded-full bg-card border border-subtle text-main flex items-center justify-center">✕</button>
+      </div>
+
+      <!-- Drawer Tabs -->
+      <div class="grid grid-cols-2 gap-1.5 bg-card p-1 rounded-xl my-3 border border-subtle shrink-0">
+        <button id="tabSpecsBtn" class="py-1.5 rounded-lg bg-sage text-xs font-bold text-white">🩺 Specializations & Cases</button>
+        <button id="tabLevelsBtn" class="py-1.5 rounded-lg text-xs font-semibold text-muted">🎯 Levels 1–50</button>
+      </div>
+
+      <div id="drawerBody" class="flex-1 overflow-y-auto custom-scroll space-y-2.5 pr-1">
+        <!-- Populated dynamically -->
+      </div>
+
+      <button id="resumeCaseBtn" class="mt-3 w-full py-3 rounded-xl bg-sage text-white font-bold text-xs shadow-sm shrink-0">
+        Resume Current Case
+      </button>
+    </div>
+  </div>
+
+  <script>
+    /**
+     * CASE STUDY — PSYCHOLEXICON DIAGNOSTIC LAB
+     * Two-Stage Clinical Decision Engine for UGC NET / JRF & CUET-PG Psychology.
+     * 15 rich clinical cases across 3 specializations, expandable intake tabs,
+     * Differential Rule-Out lifeline, localStorage persistent points, and Dark/Light themes.
+     */
+
+    // =========================================================================
+    // 1. 15 CURATED UGC NET / JRF & CUET-PG CLINICAL CASES (3 SPECIALIZATIONS)
+    // =========================================================================
+    const CLINICAL_CASES = [
+      // --- SPECIALIZATION 1: PSYCHOPATHOLOGY & DSM-5-TR / ICD-11 (6 CASES) ---
+      {
+        id: 'psy_1',
+        spec: 'psychopathology',
+        unitTag: 'Unit 9 • Mood Disorders',
+        client: 'Client A.K. (26 yrs)',
+        referral: 'Outpatient Psychiatry Clinic',
+        onset: '18 months',
+        complaint: 'Presents with severe anhedonia, hypersomnia, and psychomotor retardation for the past 3 weeks, following a 4-day period last month of decreased need for sleep (3 hrs/night), pressured speech, and launching three business plans simultaneously.',
+        tabs: {
+          history: 'Two prior major depressive episodes since age 21. Last month’s 4-day elevated/expansive episode noticeably changed her baseline functioning at work, but caused no marked occupational impairment, psychosis, or hospitalization. Thyroid panel and urine toxicology negative.',
+          mse: 'Alert, cooperative; psychomotor slowing; constricted, dysphoric affect; linear thought process; denies suicidal ideation; good insight into mood shifts.',
+          psychometrics: 'BDI-II = 31 (Severe Depression); Mood Disorder Questionnaire (MDQ) positive for discrete 4-day hypomanic clusters without psychotic features.'
+        },
+        stage1: {
+          question: 'Identify the primary DSM-5-TR / ICD-11 diagnosis:',
+          options: [
+            'Bipolar II Disorder (Current Episode Depressed)',
+            'Bipolar I Disorder',
+            'Cyclothymic Disorder',
+            'Major Depressive Disorder, Recurrent'
+          ],
+          answerIndex: 0,
+          ruleOutIndex: 1,
+          ruleOutReason: 'Ruled out Bipolar I Disorder: No lifetime history of a full Manic Episode (which requires ≥7 days, marked impairment, hospitalization, or psychotic features); elevated episode lasted 4 days without psychosis.'
+        },
+        stage2: {
+          question: 'Select the first-line evidence-based psychosocial & clinical step:',
+          options: [
+            'Mood Stabilizer Evaluation + Interpersonal and Social Rhythm Therapy (IPSRT)',
+            'Antidepressant Monotherapy (SSRI Alone)',
+            'Exposure and Response Prevention (ERP)',
+            'Aversion Conditioning Therapy'
+          ],
+          answerIndex: 0
+        },
+        formulation: {
+          markers: 'At least one lifetime Major Depressive Episode (≥2 weeks) plus at least one Hypomanic Episode (≥4 consecutive days with observable change but no psychosis/hospitalization).',
+          trap: 'Bipolar I requires only one lifetime Manic Episode (≥7 days or hospitalized) and does not require a depressive episode; Cyclothymia involves ≥2 years of subthreshold hypomanic and depressive symptoms never meeting full episode criteria.',
+          protocol: 'Interpersonal and Social Rhythm Therapy (IPSRT) stabilizes circadian sleep-wake zeitgebers alongside mood-stabilizing pharmacotherapy (avoiding unopposed SSRI monotherapy due to manic switch risk).'
+        }
+      },
+      {
+        id: 'psy_2',
+        spec: 'psychopathology',
+        unitTag: 'Unit 9 • Obsessive-Compulsive',
+        client: 'Client V.S. (29 yrs)',
+        referral: 'Clinical Psychology OPD',
+        onset: '4 years',
+        complaint: 'Spends 3.5 hours daily mentally repeating symmetrical prayer phrases and checking door locks 12 times before leaving home, distressed by intrusive blasphemous and harm images.',
+        tabs: {
+          history: 'Symptoms escalated after the birth of his first child. Recognizes his fears of causing catastrophic harm are irrational and ego-dystonic, yet feels overwhelming dread unless rituals are completed.',
+          mse: 'Anxious, tense posture; euthymic-to-anxious affect; obsessional intrusive thoughts recognized as products of his own mind; intact reality testing and high insight.',
+          psychometrics: 'Y-BOCS (Yale-Brown Obsessive Compulsive Scale) = 27 (Severe); MMPI-2 Pt (Psychasthenia, Scale 7) T-score = 78.'
+        },
+        stage1: {
+          question: 'Identify the primary DSM-5-TR diagnosis:',
+          options: [
+            'Obsessive-Compulsive Disorder (OCD) with Good Insight',
+            'Obsessive-Compulsive Personality Disorder (OCPD)',
+            'Delusional Disorder, Persecutory Type',
+            'Generalized Anxiety Disorder (GAD)'
+          ],
+          answerIndex: 0,
+          ruleOutIndex: 1,
+          ruleOutReason: 'Ruled out OCPD: OCPD is a pervasive, ego-syntonic characterological preoccupation with perfectionism and control without true intrusive obsessions or neutralizing compulsions.'
+        },
+        stage2: {
+          question: 'Select the gold-standard first-line psychological intervention:',
+          options: [
+            'Exposure and Response Prevention (ERP)',
+            'Thought Stopping & Distraction Training',
+            'Systematic Desensitization with Progressive Relaxation Only',
+            'Free Association Psychoanalysis'
+          ],
+          answerIndex: 0
+        },
+        formulation: {
+          markers: 'Recurrent, intrusive, ego-dystonic obsessions paired with repetitive behavioral/mental compulsions consuming >1 hour/day and temporarily neutralizing anxiety.',
+          trap: 'NTA frequently contrasts ego-dystonic OCD (distressing rituals recognized as excessive) with ego-syntonic OCPD (rigid perfectionism viewed as right and desirable).',
+          protocol: 'Exposure and Response Prevention (ERP) systematically exposes the client to feared obsession triggers while preventing compulsive rituals, driving inhibitory learning and anxiety habituation.'
+        }
+      },
+      {
+        id: 'psy_3',
+        spec: 'psychopathology',
+        unitTag: 'Unit 9 • Somatic & Functional',
+        client: 'Client M.D. (22 yrs)',
+        referral: 'Neurology Consultation-Liaison',
+        onset: '48 hours (Acute)',
+        complaint: 'Woke up with sudden bilateral lower-limb paralysis and "stocking-glove" sensory anesthesia extending sharply to the mid-calf immediately following a severe family confrontation over an arranged marriage.',
+        tabs: {
+          history: 'No history of physical trauma or spinal infection. Interestingly, Hoover’s sign is positive (involuntary hip extension occurs when testing contralateral hip flexion), and deep tendon reflexes remain brisk and symmetrical.',
+          mse: 'Strikingly calm, almost indifferent demeanor ("la belle indifférence") despite complete inability to walk; coherent speech; no formal thought disorder or malingering incentive.',
+          psychometrics: 'Lumbosacral MRI, nerve conduction velocity (NCV), and somatosensory evoked potentials are completely normal; anatomical sensory loss violates dermatomal innervation.'
+        },
+        stage1: {
+          question: 'Identify the primary DSM-5-TR diagnosis:',
+          options: [
+            'Functional Neurological Symptom Disorder (Conversion Disorder)',
+            'Somatic Symptom Disorder',
+            'Illness Anxiety Disorder',
+            'Factitious Disorder Imposed on Self'
+          ],
+          answerIndex: 0,
+          ruleOutIndex: 2,
+          ruleOutReason: 'Ruled out Illness Anxiety Disorder: Illness Anxiety involves preoccupation with acquiring a serious illness with minimal or absent somatic symptoms, whereas this client exhibits acute motor paralysis.'
+        },
+        stage2: {
+          question: 'Select the most appropriate initial therapeutic management step:',
+          options: [
+            'Non-judgmental Psychoeducation + Multidisciplinary Physical & CBT Rehabilitation',
+            'Confront the Patient for Faking Paralysis',
+            'Repeated Invasive Spinal Diagnostics to Reassure Patient',
+            'High-Dose Antipsychotic Initiation'
+          ],
+          answerIndex: 0
+        },
+        formulation: {
+          markers: 'Acute motor/sensory neurological deficit demonstrating positive clinical signs of incompatibility with recognized neuroanatomy (e.g., Hoover’s sign, non-dermatomal stocking-glove anesthesia).',
+          trap: 'Distinguish Conversion/FND (altered voluntary motor/sensory function incompatible with neurology) from Somatic Symptom Disorder (distressing somatic symptoms + excessive health-related thoughts/behaviors) and Factitious Disorder (intentional falsification).',
+          protocol: 'Validating symptoms as real functional brain-body disconnection combined with physical therapy and CBT restores normal motor pathways without reinforcing sick-role disability.'
+        }
+      },
+      {
+        id: 'psy_4',
+        spec: 'psychopathology',
+        unitTag: 'Unit 9 • Personality & Trauma',
+        client: 'Client N.P. (24 yrs)',
+        referral: 'University Counseling Center',
+        onset: 'Early Adulthood (Pervasive)',
+        complaint: 'Presents after a superficial wrist laceration triggered by a partner arriving 20 minutes late; reports chronic emptiness, rapid shifts from idealizing to devaluing therapists, and recurrent impulsive spending.',
+        tabs: {
+          history: 'History of unstable, intense interpersonal relationships since age 18, marked identity disturbance across career goals, and transient stress-related paranoid ideation lasting a few hours during perceived abandonment.',
+          mse: 'Affectively labile (shifting from tearfulness to anger within minutes); intact reality testing outside brief stress-linked dissociation; superficial self-harm scars.',
+          psychometrics: 'PAI (Personality Assessment Inventory) BOR (Borderline Features) T-score = 84; MSI-BPD score = 9/10.'
+        },
+        stage1: {
+          question: 'Identify the primary DSM-5-TR diagnosis:',
+          options: [
+            'Borderline Personality Disorder (BPD)',
+            'Bipolar II Disorder',
+            'Histrionic Personality Disorder',
+            'Schizotypal Personality Disorder'
+          ],
+          answerIndex: 0,
+          ruleOutIndex: 1,
+          ruleOutReason: 'Ruled out Bipolar II Disorder: Mood shifts in BPD are reactive, interpersonal-trigger-driven, and last hours rather than sustained 4+ day autonomous hypomanic episodes.'
+        },
+        stage2: {
+          question: 'Select the gold-standard evidence-based treatment developed specifically for this condition:',
+          options: [
+            'Dialectical Behavior Therapy (DBT — Linehan)',
+            'Systematic Desensitization',
+            'Electroconvulsive Therapy (ECT)',
+            'Token Economy Contingency Management Alone'
+          ],
+          answerIndex: 0
+        },
+        formulation: {
+          markers: 'Pervasive instability of interpersonal relationships, self-image, and affect, marked impulsivity, frantic efforts to avoid abandonment, and recurrent parasuicidal behavior.',
+          trap: 'NTA exams distinguish BPD (abandonment terror, chronic emptiness, non-suicidal self-injury, reactive affective instability) from Histrionic PD (attention-seeking without self-harm/emptiness) and Bipolar II (sustained episodic mood shifts).',
+          protocol: 'Marsha Linehan’s Dialectical Behavior Therapy (DBT) integrates mindfulness, distress tolerance, emotion regulation, and interpersonal effectiveness skills to reduce parasuicidal crises.'
+        }
+      },
+      {
+        id: 'psy_5',
+        spec: 'psychopathology',
+        unitTag: 'Unit 9 • Dissociative Disorders',
+        client: 'Client S.R. (34 yrs)',
+        referral: 'General Hospital Emergency Ward',
+        onset: '3 days (Sudden)',
+        complaint: 'Found wandering 400 km from his hometown unable to recall his name, occupation, or family history, carrying a newly purchased train ticket under an assumed name.',
+        tabs: {
+          history: 'Collateral family report confirms his small business collapsed due to sudden bankruptcy 4 days ago. No history of head trauma, epilepsy, alcohol withdrawal, or prior neurological illness.',
+          mse: 'Calm, perplexed about personal identity; intact procedural knowledge (knows how to use a smartphone, read, and buy tickets); no hallucinations or delusions.',
+          psychometrics: 'Brain MRI, EEG, and comprehensive metabolic/toxicology screens are entirely unremarkable; autobiographical memory recall shows selective retrograde gap.'
+        },
+        stage1: {
+          question: 'Identify the primary DSM-5-TR diagnosis:',
+          options: [
+            'Dissociative Amnesia with Dissociative Fugue',
+            'Transient Global Amnesia',
+            'Korsakoff’s Amnestic Syndrome',
+            'Schizophreniform Disorder'
+          ],
+          answerIndex: 0,
+          ruleOutIndex: 1,
+          ruleOutReason: 'Ruled out Transient Global Amnesia: TGA involves acute anterograde amnesia with repetitive questioning in older adults while personal self-identity remains completely intact.'
+        },
+        stage2: {
+          question: 'Select the recommended clinical approach for memory recovery:',
+          options: [
+            'Establish Safety & Supportive Psychotherapy (Gentle Autobiographical Cueing)',
+            'Immediate High-Dose Benzodiazepine Sedation',
+            'Aversive Confrontation Therapy',
+            'Bilateral Temporal Lobectomy Evaluation'
+          ],
+          answerIndex: 0
+        },
+        formulation: {
+          markers: 'Inability to recall important autobiographical information (usually traumatic/stressful) accompanied by purposeful travel or bewildered wandering (fugue) with loss of personal identity.',
+          trap: 'Unlike organic amnesias (Korsakoff’s or TGA), Dissociative Fugue spares procedural skills and general semantic knowledge while selectively erasing personal identity following severe psychological stress.',
+          protocol: 'Establishing physical safety, reducing acute psychosocial stressors, and supportive trauma-informed psychotherapy facilitate spontaneous reintegration of autobiographical memory.'
+        }
+      },
+      {
+        id: 'psy_6',
+        spec: 'psychopathology',
+        unitTag: 'Unit 9 • Psychotic Spectrum',
+        client: 'Client D.T. (21 yrs)',
+        referral: 'Family-Initiated Psychiatric Intake',
+        onset: '12 days (Abrupt)',
+        complaint: 'Developed abrupt auditory hallucinations of two voices arguing, bizarre delusions that radio broadcasts are inserting thoughts into his mind, and disorganized speech 2 days after the sudden accidental death of his brother.',
+        tabs: {
+          history: 'Previously high-functioning engineering student with zero prodromal decline prior to the bereavement trauma. Symptoms lasted 12 days and remitted completely by Day 14, returning him to premorbid baseline.',
+          mse: 'During acute phase: agitated, perplexed affect; thought insertion and auditory hallucinations; upon Day 14 follow-up: euthymic, coherent, full insight.',
+          psychometrics: 'Urine drug screen negative for stimulants/cannabis; MRI normal; total symptom duration strictly 12 days (<1 month).'
+        },
+        stage1: {
+          question: 'Identify the exact DSM-5-TR diagnosis based on symptom duration:',
+          options: [
+            'Brief Psychotic Disorder (with Marked Stressor)',
+            'Schizophreniform Disorder',
+            'Schizophrenia',
+            'Schizoaffective Disorder'
+          ],
+          answerIndex: 0,
+          ruleOutIndex: 1,
+          ruleOutReason: 'Ruled out Schizophreniform Disorder: Schizophreniform requires total duration of at least 1 month but less than 6 months; here full remission occurred within 12 days (<1 month).'
+        },
+        stage2: {
+          question: 'Select the appropriate clinical management & prognostic plan:',
+          options: [
+            'Short-Term Low-Dose Antipsychotic Stabilization + Grief-Focused Supportive Therapy',
+            'Lifelong Clozapine Maintenance Protocol',
+            'Diagnose Chronic Deteriorating Schizophrenia',
+            'Unstructured Hypnoanalysis'
+          ],
+          answerIndex: 0
+        },
+        formulation: {
+          markers: 'Presence of ≥1 positive psychotic symptom lasting at least 1 day but less than 1 month, with eventual full return to premorbid level of functioning.',
+          trap: 'NTA UGC NET routinely tests the DSM-5 psychosis timeline ladder: Brief Psychotic Disorder (<1 month) → Schizophreniform (1–6 months) → Schizophrenia (≥6 months total including ≥1 month active phase).',
+          protocol: 'Short-term atypical antipsychotic coverage combined with crisis-oriented supportive psychotherapy addressing the precipitating stressor yields an excellent prognosis.'
+        }
+      },
+
+      // --- SPECIALIZATION 2: NEUROPSYCHOLOGY & ASSESSMENT (5 CASES) ---
+      {
+        id: 'neu_1',
+        spec: 'neuro',
+        unitTag: 'Unit 4 • Language & Aphasia',
+        client: 'Client H.G. (63 yrs)',
+        referral: 'Stroke Rehabilitation Unit',
+        onset: '10 days post-CVA',
+        complaint: 'Speaks rapidly with effortless articulation and natural melodic prosody, yet produces frequent phonemic/verbal paraphasias ("word salad") and cannot follow simple spoken or written commands.',
+        tabs: {
+          history: 'Suffered an embolic infarct in the inferior division of the left middle cerebral artery (MCA). Completely unaware that his speech is incomprehensible to family members.',
+          mse: 'Fluent, hyper-verbal output; impaired auditory comprehension; severely impaired repetition; anosognosia (lack of awareness of language deficit).',
+          psychometrics: 'Boston Diagnostic Aphasia Examination (BDAE) shows high fluency score, severely impaired auditory comprehension, and poor repetition; MRI confirms lesion in left posterior superior temporal gyrus (BA 22).'
+        },
+        stage1: {
+          question: 'Identify the neurocognitive aphasia syndrome:',
+          options: [
+            "Wernicke's (Receptive) Aphasia",
+            "Broca's (Expressive) Aphasia",
+            'Conduction Aphasia',
+            'Transcortical Sensory Aphasia'
+          ],
+          answerIndex: 0,
+          ruleOutIndex: 2,
+          ruleOutReason: 'Ruled out Conduction Aphasia: Conduction aphasia (arcuate fasciculus lesion) preserves auditory comprehension while selectively impairing repetition; here auditory comprehension is severely impaired.'
+        },
+        stage2: {
+          question: 'Select the targeted speech-language neurorehabilitation strategy:',
+          options: [
+            'Semantic Feature Analysis & Multimodal Comprehension Training (Visual/Gesture Cues)',
+            'Melodic Intonation Therapy (MIT) for Non-Fluent Speech Initiation',
+            'Right-Hemisphere Surgical Resection',
+            'Pure Phonetic Articulation Drills'
+          ],
+          answerIndex: 0
+        },
+        formulation: {
+          markers: 'Left posterior superior temporal gyrus (BA 22) lesion yielding fluent, grammatically preserved speech contaminated by neologisms/paraphasias alongside impaired comprehension and repetition.',
+          trap: 'Contrast Wernicke’s Aphasia (fluent, poor comprehension, BA 22) with Broca’s Aphasia (non-fluent telegraphic speech, intact comprehension, BA 44/45) and Conduction Aphasia (intact comprehension, impaired repetition, arcuate fasciculus).',
+          protocol: 'Multimodal comprehension therapy leverages intact visual/gestural channels and semantic feature mapping to rebuild auditory-semantic decoding.'
+        }
+      },
+      {
+        id: 'neu_2',
+        spec: 'neuro',
+        unitTag: 'Unit 4 • Memory & Diencephalon',
+        client: 'Client P.B. (52 yrs)',
+        referral: 'Neurology & Internal Medicine',
+        onset: '3 weeks (Subacute)',
+        complaint: 'Unable to retain new information for more than 60 seconds and spontaneously invents detailed, plausible stories about attending business meetings yesterday despite being hospitalized all week.',
+        tabs: {
+          history: '15-year history of severe alcohol dependence and poor nutritional intake. Presented 3 weeks ago with acute confusion, ophthalmoplegia (nystagmus), and gait ataxia before partial stabilization.',
+          mse: 'Alert, pleasant; disoriented to date and place; vivid confabulation without intent to deceive; intact immediate digit span (working memory) and preserved childhood procedural skills.',
+          psychometrics: 'Wechsler Memory Scale (WMS-IV) Delayed Memory Index = 54 vs. WAIS-IV Working Memory Index = 98; MRI reveals bilateral atrophy of the mammillary bodies and dorsomedial thalamic nuclei.'
+        },
+        stage1: {
+          question: 'Identify the primary neurocognitive syndrome:',
+          options: [
+            "Korsakoff's Amnestic Syndrome (Thiamine Deficiency)",
+            'Semantic Dementia (Frontotemporal Degeneration)',
+            'Dissociative Fugue',
+            'Huntington’s Chorea'
+          ],
+          answerIndex: 0,
+          ruleOutIndex: 1,
+          ruleOutReason: 'Ruled out Semantic Dementia: Semantic dementia causes progressive loss of conceptual word/object knowledge from anterior temporal atrophy rather than acute thiamine-related mammillary body amnesia with confabulation.'
+        },
+        stage2: {
+          question: 'Select the immediate medical & neurorehabilitation priority:',
+          options: [
+            'Parenteral Thiamine (Vitamin B1) Replacement + External Memory Aids / Errorless Learning',
+            'High-Dose Glucose Infusion Prior to Thiamine',
+            'Deep Interpretive Insight Psychotherapy',
+            'Stimulant Pharmacotherapy'
+          ],
+          answerIndex: 0
+        },
+        formulation: {
+          markers: 'Severe anterograde and temporally graded retrograde amnesia, involuntary confabulation, and mammillary body/dorsomedial thalamic damage following Wernicke’s encephalopathy.',
+          trap: 'UGC NET emphasizes that Thiamine (Vitamin B1) must be administered BEFORE glucose in Wernicke-Korsakoff syndrome, and that immediate working memory (digit span) and procedural memory remain intact.',
+          protocol: 'Immediate thiamine repletion halts further diencephalic necrosis, while errorless learning and structured external memory logs compensate for episodic encoding failure.'
+        }
+      },
+      {
+        id: 'neu_3',
+        spec: 'neuro',
+        unitTag: 'Unit 4 • Spatial Attention',
+        client: 'Client L.C. (68 yrs)',
+        referral: 'Neuropsychology Assessment Lab',
+        onset: '2 weeks post-stroke',
+        complaint: 'Eats food only from the right half of his plate, shaves only the right side of his face, and copies only the right petals of a daisy—yet insists nothing is wrong with his vision.',
+        tabs: {
+          history: 'Right middle cerebral artery stroke affecting the right posterior parietal cortex (inferior parietal lobule). Goldmann perimetry confirms intact primary visual fields without hemianopia.',
+          mse: 'Alert; head and eyes tonically deviated slightly rightward; anosognosia for left-sided spatial neglect; extinction of left tactile stimulus during double simultaneous stimulation.',
+          psychometrics: 'Line Bisection Test shows marked rightward displacement of subjective midpoint; Albert’s Cancellation Test misses 92% of targets on the left half of the page.'
+        },
+        stage1: {
+          question: 'Identify the neuropsychological syndrome:',
+          options: [
+            'Contralateral Hemispatial Neglect (Right Parietal Lesion)',
+            'Left Homonymous Hemianopia Alone',
+            'Bálint’s Syndrome (Simultanagnosia)',
+            'Prosopagnosia'
+          ],
+          answerIndex: 0,
+          ruleOutIndex: 1,
+          ruleOutReason: 'Ruled out Left Homonymous Hemianopia Alone: Pure hemianopia patients quickly learn to turn their head/eyes to compensate and lack anosognosia or egocentric body-centered neglect.'
+        },
+        stage2: {
+          question: 'Select the evidence-based neurorehabilitation intervention:',
+          options: [
+            'Prism Adaptation Therapy & Visual Scanning Training Toward Left Hemispace',
+            'Monocular Right Eye Patching Only',
+            'Systematic Desensitization',
+            'Left Hemisphere Broca’s Speech Therapy'
+          ],
+          answerIndex: 0
+        },
+        formulation: {
+          markers: 'Right posterior parietal lesion causing failure to orient, report, or respond to stimuli in contralesional (left) space despite intact primary sensory pathways, demonstrated on Line Bisection and Cancellation tasks.',
+          trap: 'Right hemisphere specialization for bilateral spatial attention explains why left hemispatial neglect after right parietal damage is far more severe and persistent than right neglect after left parietal damage.',
+          protocol: 'Rightward-shifting Prism Adaptation recalibrates sensorimotor spatial coordinates leftward, restoring leftward exploratory scanning.'
+        }
+      },
+      {
+        id: 'neu_4',
+        spec: 'neuro',
+        unitTag: 'Unit 4 • Visual Agnosias',
+        client: 'Client E.V. (47 yrs)',
+        referral: 'Behavioral Neurology Clinic',
+        onset: '6 months post-ischemia',
+        complaint: 'Unable to recognize her husband, children, or her own reflection in a mirror by sight, though she identifies them instantaneously the moment they speak a single word.',
+        tabs: {
+          history: 'Bilateral posterior cerebral artery watershed ischemia affecting the ventral occipitotemporal cortex. Can read fine print, identify everyday objects (keys, watches), and describe facial components ("brown eyes, mustache").',
+          mse: 'Coherent, distressed by social embarrassment; intact visual acuity (20/20 corrected); intact color perception and object naming.',
+          psychometrics: 'Benton Facial Recognition Test severely impaired (<5th percentile); Boston Naming Test = 58/60 (Normal); MRI localizes focal lesion to the right/bilateral Fusiform Face Area (FFA).'
+        },
+        stage1: {
+          question: 'Identify the selective visual agnosia:',
+          options: [
+            'Prosopagnosia (Fusiform Face Area Deficit)',
+            'Associative Object Agnosia',
+            'Anton-Babinski Cortical Blindness',
+            'Achromatopsia'
+          ],
+          answerIndex: 0,
+          ruleOutIndex: 1,
+          ruleOutReason: 'Ruled out Associative Object Agnosia: Object recognition (Boston Naming Test 58/60) and reading are completely preserved; deficit is strictly selective to holistic facial identity.'
+        },
+        stage2: {
+          question: 'Select the optimal compensatory neurorehabilitation strategy:',
+          options: [
+            'Compensatory Cue Training (Voice, Gait, Hairline & Distinctive Accessory Recognition)',
+            'Surgical Optic Nerve Decompression',
+            'ECT for Visual Hallucinations',
+            'Aversive Extinction of Social Avoidance'
+          ],
+          answerIndex: 0
+        },
+        formulation: {
+          markers: 'Selective inability to recognize familiar faces despite intact low-level visual acuity, object naming, and cross-modal voice recognition, caused by Fusiform Face Area (FFA) lesions.',
+          trap: 'Contrast Prosopagnosia (damaged ventral FFA recognition with intact amygdala autonomic response in Capgras inverse) with Capgras Delusion (intact FFA recognition disconnected from amygdala emotional familiarity).',
+          protocol: 'Compensatory feature-based strategies train reliance on non-facial identity cues (voice timbre, gait kinematics, glasses, and contextual cues).'
+        }
+      },
+      {
+        id: 'neu_5',
+        spec: 'neuro',
+        unitTag: 'Unit 3 • Psychometric Assessment',
+        client: 'Client K.J. (31 yrs)',
+        referral: 'Forensic & Disability Evaluation Board',
+        onset: '4 months post-minor whiplash',
+        complaint: 'Claims total inability to recall basic biographical facts (his own birth month) or count backward from 10 after a minor low-speed rear-end collision with no loss of consciousness.',
+        tabs: {
+          history: 'Seeking substantial financial compensation via pending litigation. Observed by clinic staff smoothly navigating the hospital cafeteria and making exact change while claiming severe dementia during testing.',
+          mse: 'Exaggerated, effortful perplexity during formal cognitive tests; inconsistent performance across tasks of identical difficulty.',
+          psychometrics: 'Test of Memory Malingering (TOMM) Trial 2 score = 24/50 (significantly below 50% chance level!); MMPI-2 F (Infrequency) T-score = 104 and Fb = 102 with normal L and K scales.'
+        },
+        stage1: {
+          question: 'What is the primary psychometric & clinical interpretation of this profile?',
+          options: [
+            'Malingering / Non-Credible Effort (Below-Chance Forced-Choice Performance)',
+            'Severe Traumatic Brain Injury Dementia',
+            'Conversion Disorder (La Belle Indifférence)',
+            'Valid Severe Major Depressive Pseudodementia'
+          ],
+          answerIndex: 0,
+          ruleOutIndex: 2,
+          ruleOutReason: 'Ruled out Conversion Disorder: Below-chance performance (24/50 on a 2-alternative forced-choice test) statistically demonstrates intentional selection of wrong answers rather than unconscious functional deficit.'
+        },
+        stage2: {
+          question: 'Select the standard psychometric reporting protocol:',
+          options: [
+            'Document Symptom Validity Test (SVT) Failure Objectively Without Interpreting Impaired Cognitive Scores as Valid',
+            'Administer High-Dose Antidepressants Immediately',
+            'Diagnose Permanent Neurocognitive Disorder Based on Raw Scores',
+            'Ignore Validity Scales and Report Full-Scale IQ'
+          ],
+          answerIndex: 0
+        },
+        formulation: {
+          markers: 'Below-chance performance (<50%) on forced-choice Symptom Validity Tests (TOMM) paired with extreme MMPI-2 F/Fb infrequency elevation in an external compensation context.',
+          trap: 'In UGC NET Unit 3 (Psychological Testing), forced-choice performance significantly worse than random guessing (50%) proves the examinee knew the correct answer and deliberately avoided it.',
+          protocol: 'Ethical forensic assessment requires reporting SVT failure objectively and refraining from interpreting compromised neurocognitive scores as true brain dysfunction.'
+        }
+      },
+
+      // --- SPECIALIZATION 3: APPLIED BEHAVIORAL & INTERVENTIONS (4 CASES) ---
+      {
+        id: 'beh_1',
+        spec: 'behavioral',
+        unitTag: 'Unit 8 • Applied Behavior Analysis',
+        client: 'Client T.M. (8 yrs)',
+        referral: 'School Psychology & ABA Team',
+        onset: '9 months',
+        complaint: 'Throws worksheets off his desk and screams whenever presented with multi-digit subtraction tasks, consistently resulting in being sent to the hallway for 10 minutes.',
+        tabs: {
+          history: 'Behavior occurs exclusively during independent math seatwork (92% of episodes) and almost never during recess, art, or 1-on-1 peer play. Academic screening shows he struggles with carrying/borrowing.',
+          mse: 'Calm, cooperative during preferred tasks; escalates rapidly upon presentation of difficult academic demands; de-escalates immediately once removed from the classroom.',
+          psychometrics: 'Functional Behavior Assessment (FBA) Analogue Functional Analysis confirms highest rate of screaming/throwing in the Demand/Escape condition (Negative Reinforcement).'
+        },
+        stage1: {
+          question: 'Identify the maintaining operant function of this behavior:',
+          options: [
+            'Socially Mediated Negative Reinforcement (Escape from Aversive Task Demands)',
+            'Socially Mediated Positive Reinforcement (Peer Attention)',
+            'Automatic Sensory Reinforcement',
+            'Classical Respondent Fear Conditioning'
+          ],
+          answerIndex: 0,
+          ruleOutIndex: 1,
+          ruleOutReason: 'Ruled out Peer Attention: Functional analysis shows the behavior occurs selectively during difficult academic demands and terminates immediately when the worksheet is removed, independent of peer attention.'
+        },
+        stage2: {
+          question: 'Select the gold-standard function-based ABA intervention:',
+          options: [
+            'Functional Communication Training (FCT for "Break/Help") + Escape Extinction & Task Chunking',
+            'Time-Out in the Hallway Contingent on Screaming',
+            'Noncontingent Toy Access During Math Only',
+            'Unconditional Removal of All Math Instruction'
+          ],
+          answerIndex: 0
+        },
+        formulation: {
+          markers: 'Antecedent (difficult math demand) → Behavior (screaming/throwing) → Consequence (removal to hallway = termination of aversive demand), strengthening behavior via negative reinforcement.',
+          trap: 'Sending an escape-motivated child to "time-out" in the hallway inadvertently reinforces the problem behavior by granting immediate escape from task demands!',
+          protocol: 'Functional Communication Training (FCT) teaches an adaptive replacement mand ("Help please" or "Break card") combined with escape extinction and scaffolded task chunking.'
+        }
+      },
+      {
+        id: 'beh_2',
+        spec: 'behavioral',
+        unitTag: 'Unit 9 • Panic & Agoraphobia',
+        client: 'Client S.B. (30 yrs)',
+        referral: 'Behavioral Medicine Clinic',
+        onset: '11 months',
+        complaint: 'Experiences recurrent, unexpected surges of intense terror with palpitations, dizziness, and paresthesias peaking within 5 minutes, leading her to avoid crowded metro trains and shopping malls.',
+        tabs: {
+          history: 'First attack occurred unexpectedly while sitting at home watching television. Now avoids vigorous exercise, coffee, and enclosed transit out of catastrophic fear that a racing heart signals an imminent fatal heart attack.',
+          mse: 'Hypervigilant to bodily sensations; anxious affect; intact reality testing; avoids sitting far from exits.',
+          psychometrics: 'ECG, echocardiogram, and Holter monitor completely normal; Panic Disorder Severity Scale (PDSS) = 19 (Marked); Anxiety Sensitivity Index (ASI) = 48 (High).'
+        },
+        stage1: {
+          question: 'Identify the primary DSM-5-TR diagnosis:',
+          options: [
+            'Panic Disorder with Agoraphobia',
+            'Specific Phobia, Situational Type Only',
+            'Illness Anxiety Disorder',
+            'Post-Traumatic Stress Disorder (PTSD)'
+          ],
+          answerIndex: 0,
+          ruleOutIndex: 1,
+          ruleOutReason: 'Ruled out Specific Phobia Alone: Specific phobia fear is cued exclusively by a specific external object/situation, whereas Panic Disorder is defined by recurrent unexpected panic attacks and fear of internal autonomic sensations.'
+        },
+        stage2: {
+          question: 'Select the core CBT technique targeting catastrophic misinterpretation of bodily sensations:',
+          options: [
+            'Interoceptive Exposure (Hyperventilation / Chair Spinning) + In-Vivo Agoraphobic Exposure',
+            'Thought Suppression & Safety-Behavior Carry (Always Carrying Water/Exits)',
+            'Progressive Muscle Relaxation Alone During Panic Peaks',
+            'Long-Term Benzodiazepine Monotherapy'
+          ],
+          answerIndex: 0
+        },
+        formulation: {
+          markers: 'Recurrent unexpected panic attacks followed by ≥1 month of persistent worry/maladaptive avoidance of places where escape might be difficult (Clark’s cognitive vicious cycle of catastrophic misinterpretation).',
+          trap: 'NTA exams distinguish Panic Disorder (unexpected attacks + fear of internal somatic sensations) from Specific Phobia (cued strictly by external stimulus) and Agoraphobia (diagnosed separately in DSM-5 when criteria for both are met).',
+          protocol: 'Barlow’s Panic Control Treatment uses Interoceptive Exposure (deliberately inducing benign dizziness/tachycardia) to disconfirm catastrophic beliefs alongside in-vivo situational exposure.'
+        }
+      },
+      {
+        id: 'beh_3',
+        spec: 'behavioral',
+        unitTag: 'Unit 9 • Trauma & CBT',
+        client: 'Client R.V. (36 yrs)',
+        referral: 'Trauma & Stress Recovery Unit',
+        onset: '7 months',
+        complaint: 'Suffers daily intrusive flashbacks, nightmares, hypervigilance, and persistent self-blame ("It was my fault my colleague died") 7 months after surviving a severe highway bus crash.',
+        tabs: {
+          history: 'Avoids all highways, news reports, and conversations about driving; exhibits emotional numbing, exaggerated startle response, and insomnia lasting well beyond 1 month post-trauma.',
+          mse: 'Guarded, hyper-alert scanning of room; constricted, guilt-laden affect; over-accommodated negative beliefs about self and safety; no psychosis.',
+          psychometrics: 'CAPS-5 (Clinician-Administered PTSD Scale) score = 44 (Severe PTSD); PCL-5 = 62.'
+        },
+        stage1: {
+          question: 'Identify the primary DSM-5-TR diagnosis:',
+          options: [
+            'Post-Traumatic Stress Disorder (PTSD)',
+            'Acute Stress Disorder (ASD)',
+            'Adjustment Disorder with Anxiety',
+            'Persistent Complex Bereavement Disorder Alone'
+          ],
+          answerIndex: 0,
+          ruleOutIndex: 1,
+          ruleOutReason: 'Ruled out Acute Stress Disorder: ASD is diagnosed exclusively between 3 days and 1 month post-trauma; symptoms persisting beyond 1 month (here 7 months) meet criteria for PTSD.'
+        },
+        stage2: {
+          question: 'Select the first-line trauma-focused evidence-based psychotherapy:',
+          options: [
+            'Cognitive Processing Therapy (CPT) or Prolonged Exposure (PE)',
+            'Single-Session Critical Incident Stress Debriefing (CISD)',
+            'Non-Directive Supportive Listening Only',
+            'Benzodiazepine Monotherapy'
+          ],
+          answerIndex: 0
+        },
+        formulation: {
+          markers: 'Exposure to life-threatening trauma followed for >1 month by all four DSM-5 symptom clusters: Intrusion, Avoidance, Negative Alterations in Cognitions/Mood ("stuck points"), and Hyperarousal.',
+          trap: 'Critical Incident Stress Debriefing (CISD) is contraindicated/ineffective in modern guidelines, and ASD applies strictly within 3 days to 1 month post-trauma.',
+          protocol: 'Cognitive Processing Therapy (CPT) challenges trauma-related "stuck points" (self-blame, hindsight bias), while Prolonged Exposure (PE) drives emotional processing via imaginal and in-vivo exposure.'
+        }
+      },
+      {
+        id: 'beh_4',
+        spec: 'behavioral',
+        unitTag: 'Unit 5 & 9 • Depression & Learning',
+        client: 'Client G.S. (28 yrs)',
+        referral: 'Outpatient Behavioral Health',
+        onset: '8 months',
+        complaint: 'After failing two competitive civil-service exams, he stopped applying for jobs entirely, stating "I am inherently stupid, nothing I ever do matters, and my entire future is ruined."',
+        tabs: {
+          history: 'Previously energetic graduate who gradually withdrew from study groups, hobbies, and social contact. Believes a single exam failure reflects a permanent, global personal defect.',
+          mse: 'Sad, hopeless affect; slowed speech; pervasive negative cognitive triad (self, world, future); no suicidal plan or psychotic features.',
+          psychometrics: 'BDI-II = 26 (Moderate-Severe Depression); Attributional Style Questionnaire (ASQ) demonstrates an Internal, Stable, and Global pessimistic explanatory style.'
+        },
+        stage1: {
+          question: 'Identify the cognitive-behavioral mechanism underlying his passivity:',
+          options: [
+            'Learned Helplessness with Internal, Stable, Global Attributional Style (Seligman & Abramson)',
+            'Kamin Blocking Effect',
+            'Premack High-Probability Reinforcement',
+            'Zeigarnik Task Tension'
+          ],
+          answerIndex: 0,
+          ruleOutIndex: 2,
+          ruleOutReason: 'Ruled out Premack Principle: The Premack principle uses high-probability behaviors to reinforce low-probability behaviors, whereas this client exhibits motivational paralysis from perceived non-contingency.'
+        },
+        stage2: {
+          question: 'Select the targeted cognitive-behavioral intervention:',
+          options: [
+            'Behavioral Activation (Graded Mastery Scheduling) + Attributional Retraining (Beck/Seligman CBT)',
+            'Unconditional Reinforcement Regardless of Effort',
+            'Flooding Exposure to Exam Hall',
+            'Systematic Desensitization Hierarchy Only'
+          ],
+          answerIndex: 0
+        },
+        formulation: {
+          markers: 'Motivational, cognitive, and emotional deficits triggered by uncontrollable failure and maintained by an Internal ("I am stupid"), Stable ("forever"), and Global ("ruins everything") explanatory style.',
+          trap: 'Abramson, Seligman & Teasdale’s Reformulated Learned Helplessness / Hopelessness Theory specifies that internal-stable-global attributions for negative events drive depressive hopelessness and low self-esteem.',
+          protocol: 'Behavioral Activation restores response-contingent positive reinforcement through graded mastery tasks, while Cognitive/Attributional Retraining shifts explanations toward specific, modifiable effort/strategy factors.'
+        }
+      }
+    ];
+
+    // =========================================================================
+    // 2. THEME & LOCALSTORAGE PERSISTENCE CONTROLLER
+    // =========================================================================
+    const PTS_STORAGE_KEY = 'psycholexicon_pts';
+
+    function loadPersistedPoints() {
+      try {
+        const raw = localStorage.getItem(PTS_STORAGE_KEY);
+        const val = parseInt(raw, 10);
+        return !isNaN(val) && val >= 27 ? val : 27;
+      } catch (e) {
+        return 27;
+      }
+    }
+
+    function savePersistedPoints(pts) {
+      try {
+        localStorage.setItem(PTS_STORAGE_KEY, String(pts));
+      } catch (e) {}
+    }
+
+    const themeState = { isLight: false };
+
+    function applyTheme(mode) {
+      themeState.isLight = mode === 'light';
+      document.documentElement.classList.toggle('light-theme', themeState.isLight);
+
+      const lightBtn = document.getElementById('lightThemeBtn');
+      const darkBtn = document.getElementById('darkThemeBtn');
+      if (lightBtn && darkBtn) {
+        lightBtn.classList.toggle('active', themeState.isLight);
+        darkBtn.classList.toggle('active', !themeState.isLight);
+      }
+    }
+
+    function initTheme() {
+      const prefersLight = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches;
+      applyTheme(prefersLight ? 'light' : 'dark');
+
+      if (window.matchMedia) {
+        window.matchMedia('(prefers-color-scheme: light)').addEventListener('change', (e) => {
+          applyTheme(e.matches ? 'light' : 'dark');
+        });
+      }
+    }
+
+    // =========================================================================
+    // 3. WEB AUDIO API SYNTHESIZER (NO EXTERNAL AUDIO URLS)
+    // =========================================================================
+    class DiagnosticAudio {
+      constructor() {
+        this.enabled = true;
+        this.ctx = null;
+      }
+
+      init() {
+        if (!this.ctx) {
+          const AudioCtx = window.AudioContext || window.webkitAudioContext;
+          if (AudioCtx) this.ctx = new AudioCtx();
+        }
+        if (this.ctx && this.ctx.state === 'suspended') {
+          this.ctx.resume();
+        }
+      }
+
+      playTabInspect() {
+        if (!this.enabled) return;
+        try {
+          this.init();
+          const t = this.ctx.currentTime;
+          const osc = this.ctx.createOscillator();
+          const g = this.ctx.createGain();
+          osc.type = 'sine';
+          osc.frequency.setValueAtTime(520, t);
+          osc.frequency.exponentialRampToValueAtTime(660, t + 0.08);
+          g.gain.setValueAtTime(0.07, t);
+          g.gain.exponentialRampToValueAtTime(0.001, t + 0.09);
+          osc.connect(g);
+          g.connect(this.ctx.destination);
+          osc.start(t);
+          osc.stop(t + 0.09);
+        } catch (e) {}
+      }
+
+      playStageLock() {
+        if (!this.enabled) return;
+        try {
+          this.init();
+          const notes = [523.25, 659.25, 783.99];
+          notes.forEach((f, i) => {
+            const t = this.ctx.currentTime + i * 0.05;
+            const osc = this.ctx.createOscillator();
+            const g = this.ctx.createGain();
+            osc.type = 'triangle';
+            osc.frequency.setValueAtTime(f, t);
+            g.gain.setValueAtTime(0.10, t);
+            g.gain.exponentialRampToValueAtTime(0.001, t + 0.18);
+            osc.connect(g);
+            g.connect(this.ctx.destination);
+            osc.start(t);
+            osc.stop(t + 0.18);
+          });
+        } catch (e) {}
+      }
+
+      playCaseCompleteFanfare() {
+        if (!this.enabled) return;
+        try {
+          this.init();
+          const chord = [523.25, 659.25, 783.99, 1046.5];
+          chord.forEach((f, i) => {
+            const t = this.ctx.currentTime + i * 0.06;
+            const osc = this.ctx.createOscillator();
+            const g = this.ctx.createGain();
+            osc.type = 'sine';
+            osc.frequency.setValueAtTime(f, t);
+            g.gain.setValueAtTime(0.12, t);
+            g.gain.exponentialRampToValueAtTime(0.001, t + 0.28);
+            osc.connect(g);
+            g.connect(this.ctx.destination);
+            osc.start(t);
+            osc.stop(t + 0.28);
+          });
+        } catch (e) {}
+      }
+
+      playErrorBuzz() {
+        if (!this.enabled) return;
+        try {
+          this.init();
+          const t = this.ctx.currentTime;
+          const osc = this.ctx.createOscillator();
+          const g = this.ctx.createGain();
+          osc.type = 'sawtooth';
+          osc.frequency.setValueAtTime(175, t);
+          osc.frequency.linearRampToValueAtTime(110, t + 0.24);
+          g.gain.setValueAtTime(0.11, t);
+          g.gain.exponentialRampToValueAtTime(0.001, t + 0.25);
+          osc.connect(g);
+          g.connect(this.ctx.destination);
+          osc.start(t);
+          osc.stop(t + 0.25);
+        } catch (e) {}
+      }
+    }
+
+    const sfx = new DiagnosticAudio();
+
+    // =========================================================================
+    // 4. GAME STATE
+    // =========================================================================
+    const state = {
+      level: 1,
+      totalPoints: loadPersistedPoints(),
+      activeSpec: 'all', // 'all' | 'psychopathology' | 'neuro' | 'behavioral'
+      roundCases: [],
+      caseIndex: 0,
+      inspectedTabs: new Set(['history']),
+      activeTab: 'history',
+      ruleOutUsed: false,
+      stage1Solved: false,
+      stage2Solved: false,
+      stage1FirstTry: true,
+      stage2FirstTry: true,
+      stage1Shuffled: [],
+      stage2Shuffled: [],
+      rapport: 100,
+      roundHistory: [] // [{ caseData, earnedPts, allTabsInspected, stage1FirstTry, stage2FirstTry }]
+    };
+
+    // =========================================================================
+    // 5. ROUND & CASE INITIALIZATION
+    // =========================================================================
+    function startNewRound(levelNum = state.level, spec = state.activeSpec, pinnedCaseId = null) {
+      state.level = Math.max(1, Math.min(50, levelNum));
+      state.activeSpec = spec;
+      state.caseIndex = 0;
+      state.rapport = 100;
+      state.roundHistory = [];
+
+      let pool = spec === 'all'
+        ? [...CLINICAL_CASES]
+        : CLINICAL_CASES.filter(c => c.spec === spec);
+
+      // Shuffle pool
+      for (let i = pool.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [pool[i], pool[j]] = [pool[j], pool[i]];
+      }
+
+      // If user clicked a specific case from the drawer, place it first
+      if (pinnedCaseId) {
+        const targetCase = CLINICAL_CASES.find(c => c.id === pinnedCaseId);
+        if (targetCase) {
+          pool = [targetCase, ...pool.filter(c => c.id !== pinnedCaseId)];
+        }
+      }
+
+      // Build 5-case rotation (pad from full database if filtered pool < 5)
+      while (pool.length < 5) {
+        const extra = CLINICAL_CASES[pool.length % CLINICAL_CASES.length];
+        if (!pool.some(p => p.id === extra.id)) pool.push(extra);
+      }
+      state.roundCases = pool.slice(0, 5);
+
+      updateSpecPillsUI();
+      loadCase(0);
+    }
+
+    function loadCase(idx) {
+      state.caseIndex = idx;
+      state.inspectedTabs = new Set(['history']);
+      state.activeTab = 'history';
+      state.ruleOutUsed = false;
+      state.stage1Solved = false;
+      state.stage2Solved = false;
+      state.stage1FirstTry = true;
+      state.stage2FirstTry = true;
+
+      const c = state.roundCases[idx];
+
+      // Shuffle Stage 1 options while tracking answerIndex & ruleOutIndex
+      state.stage1Shuffled = c.stage1.options
+        .map((label, origIdx) => ({
+          label,
+          isCorrect: origIdx === c.stage1.answerIndex,
+          isRuleOutTarget: origIdx === c.stage1.ruleOutIndex
+        }))
+        .sort(() => Math.random() - 0.5);
+
+      // Shuffle Stage 2 options while tracking answerIndex
+      state.stage2Shuffled = c.stage2.options
+        .map((label, origIdx) => ({
+          label,
+          isCorrect: origIdx === c.stage2.answerIndex
+        }))
+        .sort(() => Math.random() - 0.5);
+
+      // Populate Dossier Card
+      document.getElementById('clientInitialsAge').textContent = c.client;
+      document.getElementById('caseUnitPill').textContent = c.unitTag;
+      document.getElementById('referralSource').textContent = c.referral;
+      document.getElementById('onsetDuration').textContent = c.onset;
+      document.getElementById('chiefComplaintText').textContent = c.complaint;
+
+      // Reset Rule-Out & Stage Cards
+      document.getElementById('ruleOutBanner').classList.add('hidden');
+      document.getElementById('stage2Card').classList.add('hidden');
+      document.getElementById('formulationCard').classList.add('hidden');
+
+      document.getElementById('stage1Question').textContent = c.stage1.question;
+      document.getElementById('stage1StatusBadge').textContent = '+15 pts';
+      document.getElementById('stage1StatusBadge').style.color = '';
+      document.getElementById('stage1StatusBadge').style.backgroundColor = '';
+
+      document.getElementById('stage2Question').textContent = c.stage2.question;
+      document.getElementById('stage2StatusBadge').textContent = '+15 pts';
+      document.getElementById('stage2StatusBadge').style.color = '';
+      document.getElementById('stage2StatusBadge').style.backgroundColor = '';
+
+      const ruleBtn = document.getElementById('ruleOutLifelineBtn');
+      ruleBtn.disabled = false;
+      document.getElementById('ruleOutBtnLabel').textContent = 'Differential Rule-Out (1 Left)';
+
+      updateTopHUD();
+      renderClueTab('history');
+      renderStage1Options();
+      renderStage2Options();
+
+      document.getElementById('labMain').scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function updateTopHUD() {
+      document.getElementById('scoreDisplay').textContent = `${state.totalPoints} pts`;
+      document.getElementById('caseProgressLabel').textContent = `Case ${state.caseIndex + 1} / ${state.roundCases.length}`;
+      document.getElementById('levelBadge').textContent = `Level ${state.level} / 50`;
+      document.getElementById('rapportText').textContent = `${state.rapport}%`;
+
+      // Update Intake Bonus Pill
+      const count = state.inspectedTabs.size;
+      const intakePill = document.getElementById('intakeBonusPill');
+      if (count >= 3) {
+        intakePill.className = 'text-[9.5px] font-bold px-2 py-1 rounded-lg bg-sage-pill border border-gold text-main shrink-0 text-right tabular-nums';
+        intakePill.innerHTML = `<div>Tabs 3/3 ✓</div><div class="text-gold">+5 Ready</div>`;
+      } else {
+        intakePill.className = 'text-[9.5px] font-bold px-2 py-1 rounded-lg bg-elevated border border-subtle text-muted shrink-0 text-right tabular-nums';
+        intakePill.innerHTML = `<div>Tabs ${count}/3</div><div class="text-gold">+5 Bonus</div>`;
+      }
+    }
+
+    function updateSpecPillsUI() {
+      document.querySelectorAll('#specFilterBar .spec-pill').forEach(btn => {
+        const isActive = btn.dataset.spec === state.activeSpec;
+        if (isActive) {
+          btn.className = 'spec-pill px-2.5 py-1 rounded-full text-[10.5px] font-bold bg-sage text-white shrink-0 transition';
+        } else {
+          btn.className = 'spec-pill px-2.5 py-1 rounded-full text-[10.5px] font-semibold bg-card border border-subtle text-muted hover:text-main shrink-0 transition';
+        }
+      });
+    }
+
+    // =========================================================================
+    // 6. EXPANDABLE DIAGNOSTIC CLUE TABS
+    // =========================================================================
+    function renderClueTab(tabKey) {
+      state.activeTab = tabKey;
+      state.inspectedTabs.add(tabKey);
+
+      const c = state.roundCases[state.caseIndex];
+      const titles = {
+        history: '📋 History & Timeline',
+        mse: '🧠 Mental Status Examination (MSE) & Behavioral Signs',
+        psychometrics: '📊 Psychometrics & Neurodiagnostic Markers'
+      };
+
+      document.getElementById('activeTabHeading').textContent = titles[tabKey];
+      document.getElementById('activeTabBody').textContent = c.tabs[tabKey];
+
+      document.querySelectorAll('.clue-tab').forEach(btn => {
+        const key = btn.dataset.tab;
+        btn.classList.toggle('active', key === tabKey);
+        const dot = document.getElementById(`dot-${key}`);
+        if (dot) {
+          if (state.inspectedTabs.has(key)) {
+            dot.style.backgroundColor = 'var(--gold-star)';
+            dot.style.opacity = '1';
+          } else {
+            dot.style.backgroundColor = 'currentColor';
+            dot.style.opacity = '0.35';
+          }
+        }
+      });
+
+      updateTopHUD();
+    }
+
+    document.querySelectorAll('.clue-tab').forEach(btn => {
+      btn.addEventListener('click', () => {
+        sfx.playTabInspect();
+        renderClueTab(btn.dataset.tab);
+      });
+    });
+
+    // =========================================================================
+    // 7. TWO-STAGE CLINICAL DECISION ENGINE
+    // =========================================================================
+    function renderStage1Options() {
+      const container = document.getElementById('stage1Options');
+      container.innerHTML = '';
+      const letters = ['A', 'B', 'C', 'D'];
+
+      state.stage1Shuffled.forEach((opt, idx) => {
+        const btn = document.createElement('button');
+        btn.className = 'choice-btn w-full p-2.5 text-left flex items-center gap-2.5 shadow-sm';
+        btn.dataset.idx = idx;
+        btn.innerHTML = `
+          <span class="w-6 h-6 rounded-lg bg-elevated border border-subtle flex items-center justify-center text-[11px] font-extrabold text-gold shrink-0 badge-slot">
+            ${letters[idx]}
+          </span>
+          <span class="text-xs font-bold text-main leading-snug flex-1">${opt.label}</span>
+        `;
+        btn.addEventListener('click', () => handleStage1Choice(idx, btn));
+        container.appendChild(btn);
+      });
+    }
+
+    function handleStage1Choice(idx, btnEl) {
+      if (state.stage1Solved) return;
+      const opt = state.stage1Shuffled[idx];
+      const badgeSlot = btnEl.querySelector('.badge-slot');
+
+      if (opt.isCorrect) {
+        state.stage1Solved = true;
+        sfx.playStageLock();
+
+        // Lock all Stage 1 buttons
+        document.querySelectorAll('#stage1Options .choice-btn').forEach(b => {
+          b.disabled = true;
+        });
+        btnEl.classList.add('is-correct');
+        badgeSlot.textContent = '✓';
+
+        const earned = state.stage1FirstTry ? 15 : 10;
+        state.totalPoints += earned;
+        savePersistedPoints(state.totalPoints);
+
+        const statusBadge = document.getElementById('stage1StatusBadge');
+        statusBadge.textContent = `✓ Solved (+${earned} pts)`;
+        statusBadge.style.backgroundColor = 'var(--ok-bg)';
+        statusBadge.style.color = 'var(--ok-color)';
+
+        // Disable Differential Rule-Out button since Stage 1 is solved
+        document.getElementById('ruleOutLifelineBtn').disabled = true;
+
+        updateTopHUD();
+
+        // Reveal Stage 2 Intervention Card
+        const stage2Card = document.getElementById('stage2Card');
+        stage2Card.classList.remove('hidden');
+        requestAnimationFrame(() => {
+          const main = document.getElementById('labMain');
+          main.scrollTo({ top: main.scrollHeight, behavior: 'smooth' });
+        });
+      } else {
+        state.stage1FirstTry = false;
+        state.rapport = Math.max(40, state.rapport - 10);
+        sfx.playErrorBuzz();
+
+        btnEl.disabled = true;
+        btnEl.classList.add('is-wrong');
+        badgeSlot.textContent = '✕';
+        updateTopHUD();
+      }
+    }
+
+    function renderStage2Options() {
+      const container = document.getElementById('stage2Options');
+      container.innerHTML = '';
+      const letters = ['A', 'B', 'C', 'D'];
+
+      state.stage2Shuffled.forEach((opt, idx) => {
+        const btn = document.createElement('button');
+        btn.className = 'choice-btn w-full p-2.5 text-left flex items-center gap-2.5 shadow-sm';
+        btn.dataset.idx = idx;
+        btn.innerHTML = `
+          <span class="w-6 h-6 rounded-lg bg-elevated border border-subtle flex items-center justify-center text-[11px] font-extrabold text-gold shrink-0 badge-slot">
+            ${letters[idx]}
+          </span>
+          <span class="text-xs font-bold text-main leading-snug flex-1">${opt.label}</span>
+        `;
+        btn.addEventListener('click', () => handleStage2Choice(idx, btn));
+        container.appendChild(btn);
+      });
+    }
+
+    function handleStage2Choice(idx, btnEl) {
+      if (!state.stage1Solved || state.stage2Solved) return;
+      const opt = state.stage2Shuffled[idx];
+      const badgeSlot = btnEl.querySelector('.badge-slot');
+
+      if (opt.isCorrect) {
+        state.stage2Solved = true;
+        sfx.playCaseCompleteFanfare();
+
+        document.querySelectorAll('#stage2Options .choice-btn').forEach(b => {
+          b.disabled = true;
+        });
+        btnEl.classList.add('is-correct');
+        badgeSlot.textContent = '✓';
+
+        const stage1Earned = state.stage1FirstTry ? 15 : 10;
+        const stage2Earned = state.stage2FirstTry ? 15 : 10;
+        const allTabsInspected = state.inspectedTabs.size >= 3;
+        const intakeBonus = allTabsInspected ? 5 : 0;
+
+        state.totalPoints += stage2Earned + intakeBonus;
+        savePersistedPoints(state.totalPoints);
+
+        const totalCaseEarned = stage1Earned + stage2Earned + intakeBonus;
+
+        const statusBadge = document.getElementById('stage2StatusBadge');
+        statusBadge.textContent = `✓ Protocol Locked (+${stage2Earned} pts)`;
+        statusBadge.style.backgroundColor = 'var(--ok-bg)';
+        statusBadge.style.color = 'var(--ok-color)';
+
+        updateTopHUD();
+
+        const c = state.roundCases[state.caseIndex];
+        state.roundHistory.push({
+          caseData: c,
+          earnedPts: totalCaseEarned,
+          allTabsInspected,
+          stage1FirstTry: state.stage1FirstTry,
+          stage2FirstTry: state.stage2FirstTry
+        });
+
+        revealFormulationCard(c, totalCaseEarned, intakeBonus);
+      } else {
+        state.stage2FirstTry = false;
+        state.rapport = Math.max(40, state.rapport - 10);
+        sfx.playErrorBuzz();
+
+        btnEl.disabled = true;
+        btnEl.classList.add('is-wrong');
+        badgeSlot.textContent = '✕';
+        updateTopHUD();
+      }
+    }
+
+    function revealFormulationCard(c, totalCaseEarned, intakeBonus) {
+      document.getElementById('caseTotalEarnedBadge').textContent =
+        intakeBonus > 0 ? `+${totalCaseEarned} pts (incl. +5 Intake)` : `+${totalCaseEarned} pts`;
+
+      document.getElementById('formulationMarkers').textContent = c.formulation.markers;
+      document.getElementById('formulationTrap').textContent = c.formulation.trap;
+      document.getElementById('formulationProtocol').textContent = c.formulation.protocol;
+
+      const nextBtn = document.getElementById('nextCaseBtn');
+      nextBtn.textContent = state.caseIndex >= state.roundCases.length - 1
+        ? 'Open Clinical Board Review →'
+        : 'Next Case →';
+
+      const card = document.getElementById('formulationCard');
+      card.classList.remove('hidden');
+
+      requestAnimationFrame(() => {
+        const main = document.getElementById('labMain');
+        main.scrollTo({ top: main.scrollHeight, behavior: 'smooth' });
+      });
+    }
+
+    // =========================================================================
+    // 8. DIFFERENTIAL RULE-OUT LIFELINE
+    // =========================================================================
+    document.getElementById('ruleOutLifelineBtn').addEventListener('click', () => {
+      if (state.ruleOutUsed || state.stage1Solved) return;
+      state.ruleOutUsed = true;
+      sfx.playTabInspect();
+
+      const c = state.roundCases[state.caseIndex];
+      const buttons = document.querySelectorAll('#stage1Options .choice-btn');
+
+      state.stage1Shuffled.forEach((opt, idx) => {
+        if (opt.isRuleOutTarget && buttons[idx]) {
+          buttons[idx].classList.add('ruled-out');
+          buttons[idx].disabled = true;
+        }
+      });
+
+      document.getElementById('ruleOutText').textContent = c.stage1.ruleOutReason;
+      document.getElementById('ruleOutBanner').classList.remove('hidden');
+
+      const btn = document.getElementById('ruleOutLifelineBtn');
+      btn.disabled = true;
+      document.getElementById('ruleOutBtnLabel').textContent = 'Differential Rule-Out Used';
+    });
+
+    // =========================================================================
+    // 9. POST-ROUND CLINICAL BOARD REVIEW MODAL
+    // =========================================================================
+    function openClinicalBoardModal() {
+      sfx.playCaseCompleteFanfare();
+
+      const totalEarned = state.roundHistory.reduce((sum, item) => sum + item.earnedPts, 0);
+      const thoroughCount = state.roundHistory.filter(item => item.allTabsInspected).length;
+      const intakePct = Math.round((thoroughCount / state.roundHistory.length) * 100);
+
+      let firstTrySteps = 0;
+      state.roundHistory.forEach(item => {
+        if (item.stage1FirstTry) firstTrySteps++;
+        if (item.stage2FirstTry) firstTrySteps++;
+      });
+      const accuracyPct = Math.round((firstTrySteps / (state.roundHistory.length * 2)) * 100);
+
+      document.getElementById('boardTotalPts').textContent = `+${totalEarned} pts`;
+      document.getElementById('boardLevelNote').textContent = `Level ${state.level} Cleared`;
+      document.getElementById('kpiBoardPts').textContent = `+${totalEarned}`;
+      document.getElementById('kpiBoardIntake').textContent = `${intakePct}%`;
+      document.getElementById('kpiBoardAccuracy').textContent = `${accuracyPct}%`;
+
+      const listEl = document.getElementById('boardLogList');
+      listEl.innerHTML = '';
+
+      state.roundHistory.forEach((entry, idx) => {
+        const c = entry.caseData;
+        const diag = c.stage1.options[c.stage1.answerIndex];
+        const proto = c.stage2.options[c.stage2.answerIndex];
+
+        const card = document.createElement('div');
+        card.className = 'bg-card border border-subtle rounded-2xl p-3 space-y-1.5 shadow-sm';
+        card.innerHTML = `
+          <div class="flex items-center justify-between gap-2">
+            <span class="text-xs font-extrabold text-main">Case ${idx + 1}: ${c.client}</span>
+            <span class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-sage-pill text-gold">+${entry.earnedPts} pts</span>
+          </div>
+          <div class="text-[11px] font-bold text-main">Diagnosis: <span style="color: var(--ok-color);">${diag}</span></div>
+          <div class="text-[11px] text-muted">Protocol: <strong class="text-main">${proto}</strong></div>
+          <div class="text-[10.5px] text-muted pt-1 border-t border-subtle leading-snug">
+            <strong class="text-gold">Key Rule-Out:</strong> ${c.stage1.ruleOutReason}
+          </div>
+        `;
+        listEl.appendChild(card);
+      });
+
+      document.getElementById('boardModal').classList.remove('hidden');
+    }
+
+    // =========================================================================
+    // 10. GAMES ARCADE / LEVELS 1–50 & CLINICAL SPECIALIZATIONS DRAWER
+    // =========================================================================
+    function renderArcadeDrawer(tab = 'specs') {
+      const body = document.getElementById('drawerBody');
+      body.innerHTML = '';
+
+      if (tab === 'specs') {
+        const specs = [
+          { id: 'all', title: '🌐 All Cases (Mixed Diagnostic Lab)', sub: 'All 15 UGC NET & CUET-PG clinical cases across all units' },
+          { id: 'psychopathology', title: '🧠 Psychopathology & DSM-5-TR / ICD-11', sub: 'Bipolar II, OCD vs OCPD, Conversion/FND, BPD, Dissociative Fugue, Brief Psychotic' },
+          { id: 'neuro', title: '🔬 Neuropsychology & Assessment', sub: "Wernicke's Aphasia, Korsakoff's, Hemispatial Neglect, Prosopagnosia, TOMM/MMPI-2" },
+          { id: 'behavioral', title: '⚡ Applied Behavioral & Interventions', sub: 'ABA Escape FCT, Panic with Agoraphobia, PTSD CPT/PE, Learned Helplessness' }
+        ];
+
+        specs.forEach(sp => {
+          const active = state.activeSpec === sp.id;
+          const btn = document.createElement('button');
+          btn.className = `w-full text-left p-3 rounded-2xl border transition flex items-center justify-between gap-2 ${
+            active ? 'bg-elevated border-gold' : 'bg-card border-subtle hover:bg-elevated'
+          }`;
+          btn.innerHTML = `
+            <div class="min-w-0">
+              <div class="text-xs font-extrabold text-main">${sp.title}</div>
+              <div class="text-[10.5px] text-muted mt-0.5 leading-snug">${sp.sub}</div>
+            </div>
+            <span class="text-xs font-bold text-gold shrink-0">Load →</span>
+          `;
+          btn.addEventListener('click', () => {
+            document.getElementById('arcadeDrawer').classList.add('hidden');
+            document.getElementById('boardModal').classList.add('hidden');
+            startNewRound(state.level, sp.id);
+          });
+          body.appendChild(btn);
+        });
+
+        const heading = document.createElement('div');
+        heading.className = 'text-[10px] font-extrabold uppercase tracking-wider text-muted pt-2';
+        heading.textContent = 'Direct Case Roster (15 Cases)';
+        body.appendChild(heading);
+
+        CLINICAL_CASES.forEach((c, i) => {
+          const itemBtn = document.createElement('button');
+          itemBtn.className = 'w-full text-left p-2.5 rounded-xl bg-card hover:bg-elevated border border-subtle transition flex items-center justify-between gap-2';
+          itemBtn.innerHTML = `
+            <div class="min-w-0">
+              <div class="text-[11.5px] font-bold text-main truncate">#${i + 1} • ${c.client} — ${c.unitTag}</div>
+              <div class="text-[10.5px] text-muted truncate">${c.complaint}</div>
+            </div>
+            <span class="text-[10px] font-bold text-gold shrink-0">Open</span>
+          `;
+          itemBtn.addEventListener('click', () => {
+            document.getElementById('arcadeDrawer').classList.add('hidden');
+            document.getElementById('boardModal').classList.add('hidden');
+            startNewRound(state.level, 'all', c.id);
+          });
+          body.appendChild(itemBtn);
+        });
+      } else {
+        const grid = document.createElement('div');
+        grid.className = 'grid grid-cols-5 gap-2';
+        for (let lvl = 1; lvl <= 50; lvl++) {
+          const cell = document.createElement('button');
+          const active = lvl === state.level;
+          cell.className = `py-2.5 rounded-xl text-xs font-bold border transition ${
+            active ? 'bg-sage border-gold text-white' : 'bg-card border-subtle text-muted hover:text-main'
+          }`;
+          cell.textContent = lvl;
+          cell.addEventListener('click', () => {
+            document.getElementById('arcadeDrawer').classList.add('hidden');
+            document.getElementById('boardModal').classList.add('hidden');
+            startNewRound(lvl, state.activeSpec);
+          });
+          grid.appendChild(cell);
+        }
+        body.appendChild(grid);
+      }
+    }
+
+    function openArcadeDrawer(tab = 'specs') {
+      document.getElementById('tabSpecsBtn').className =
+        tab === 'specs' ? 'py-1.5 rounded-lg bg-sage text-xs font-bold text-white' : 'py-1.5 rounded-lg text-xs font-semibold text-muted';
+      document.getElementById('tabLevelsBtn').className =
+        tab === 'levels' ? 'py-1.5 rounded-lg bg-sage text-xs font-bold text-white' : 'py-1.5 rounded-lg text-xs font-semibold text-muted';
+      renderArcadeDrawer(tab);
+      document.getElementById('arcadeDrawer').classList.remove('hidden');
+    }
+
+    // =========================================================================
+    // 11. EVENT WIRING & BOOTSTRAP
+    // =========================================================================
+    document.getElementById('lightThemeBtn').addEventListener('click', () => applyTheme('light'));
+    document.getElementById('darkThemeBtn').addEventListener('click', () => applyTheme('dark'));
+
+    document.getElementById('sfxToggleBtn').addEventListener('click', () => {
+      sfx.enabled = !sfx.enabled;
+      document.getElementById('sfxSwitch').classList.toggle('active', sfx.enabled);
+      if (sfx.enabled) sfx.playTabInspect();
+    });
+
+    document.querySelectorAll('#specFilterBar .spec-pill').forEach(btn => {
+      btn.addEventListener('click', () => {
+        sfx.playTabInspect();
+        startNewRound(state.level, btn.dataset.spec);
+      });
+    });
+
+    document.getElementById('nextCaseBtn').addEventListener('click', () => {
+      if (state.caseIndex >= state.roundCases.length - 1) {
+        openClinicalBoardModal();
+      } else {
+        loadCase(state.caseIndex + 1);
+      }
+    });
+
+    document.getElementById('newRotationBtn').addEventListener('click', () => {
+      document.getElementById('boardModal').classList.add('hidden');
+      const nextLvl = state.level < 50 ? state.level + 1 : 1;
+      startNewRound(nextLvl, state.activeSpec);
+    });
+
+    document.getElementById('switchSpecBoardBtn').addEventListener('click', () => {
+      document.getElementById('boardModal').classList.add('hidden');
+      openArcadeDrawer('specs');
+    });
+
+    document.getElementById('backBtn').addEventListener('click', () => openArcadeDrawer('levels'));
+    document.getElementById('openArcadeDrawerBtn').addEventListener('click', () => openArcadeDrawer('specs'));
+    document.getElementById('closeDrawerBtn').addEventListener('click', () => {
+      document.getElementById('arcadeDrawer').classList.add('hidden');
+    });
+    document.getElementById('resumeCaseBtn').addEventListener('click', () => {
+      document.getElementById('arcadeDrawer').classList.add('hidden');
+    });
+
+    document.getElementById('tabSpecsBtn').addEventListener('click', () => openArcadeDrawer('specs'));
+    document.getElementById('tabLevelsBtn').addEventListener('click', () => openArcadeDrawer('levels'));
+
+    window.onload = function () {
+      initTheme();
+      startNewRound(1, 'all');
+    };
+  </script>
+
+<script id="pl-arcade-bridge">
+(function() {
+  const GAME_ID = 'case_study';
+  const params = new URLSearchParams(window.location.search);
+  const isEmbedded = params.get('embed') === '1' || window.parent !== window;
+  const urlTheme = params.get('theme');
+  const urlLevel = parseInt(params.get('level') || '0', 10);
+
+  function syncThemeFromUrl() {
+    if (urlTheme === 'light' || urlTheme === 'dark') {
+      if (typeof window.applyTheme === 'function') {
+        window.applyTheme(urlTheme);
+      } else {
+        document.documentElement.classList.toggle('light-theme', urlTheme === 'light');
+      }
+    }
+  }
+
+  function postProgress(scoreDelta, completed) {
+    if (!isEmbedded) return;
+    try {
+      window.parent.postMessage({
+        type: 'pl_arcade_progress',
+        gameId: GAME_ID,
+        level: urlLevel > 0 ? urlLevel : 1,
+        scoreDelta: scoreDelta || 0,
+        completed: !!completed
+      }, '*');
+    } catch (e) {}
+  }
+
+  window.addEventListener('DOMContentLoaded', function() {
+    setTimeout(syncThemeFromUrl, 30);
+    setTimeout(syncThemeFromUrl, 250);
+  });
+  window.addEventListener('load', function() {
+    setTimeout(syncThemeFromUrl, 60);
+
+    // Wire Back button to exit back to Psycholexicon Level Hub when embedded
+    if (isEmbedded) {
+      const backBtn = document.getElementById('backBtn');
+      if (backBtn) {
+        const clone = backBtn.cloneNode(true);
+        backBtn.parentNode.replaceChild(clone, backBtn);
+        clone.addEventListener('click', function(e) {
+          e.preventDefault();
+          e.stopPropagation();
+          try {
+            window.parent.postMessage({ type: 'pl_arcade_back', gameId: GAME_ID }, '*');
+          } catch (err) {}
+        });
+      }
+    }
+
+    // Watch scoreDisplay increases & completion modals to report progressive completion
+    let lastScore = null;
+    const scoreEl = document.getElementById('scoreDisplay');
+    if (scoreEl) {
+      const parsePts = (txt) => parseInt(String(txt || '').replace(/[^0-9-]/g, ''), 10) || 0;
+      lastScore = parsePts(scoreEl.textContent);
+      const obs = new MutationObserver(() => {
+        const cur = parsePts(scoreEl.textContent);
+        if (lastScore !== null && cur > lastScore) {
+          postProgress(cur - lastScore, false);
+        }
+        lastScore = cur;
+      });
+      obs.observe(scoreEl, { childList: true, characterData: true, subtree: true });
+    }
+
+    // Detect round/level completion modals becoming visible
+    const completionIds = ['resultModal', 'breakdownModal', 'recallModal', 'summaryModal', 'boardModal', 'epilogueModal'];
+    completionIds.forEach(id => {
+      const el = document.getElementById(id);
+      if (!el) return;
+      const mObs = new MutationObserver(() => {
+        const isOpen = !el.classList.contains('hidden') && (el.classList.contains('open') || getComputedStyle(el).display !== 'none');
+        if (isOpen) {
+          postProgress(0, true);
+        }
+      });
+      mObs.observe(el, { attributes: true, attributeFilter: ['class', 'style'] });
+    });
+  });
+})();
+</script>
+
+</body>
+</html>

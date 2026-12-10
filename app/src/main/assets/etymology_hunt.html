@@ -208,31 +208,38 @@
       background: var(--sage-accent);
       border-radius: 999px;
     }
-
-    html, body { width: 100%; height: 100%; overflow: hidden; }
-    .app-shell {
-      width: 100% !important;
-      max-width: 100% !important;
-      height: 100dvh !important;
-      max-height: 100dvh !important;
-      border-radius: 0 !important;
-      border: none !important;
-    }
-    #arenaMain {
-      overflow-y: auto !important;
-    }
-    #breakdownModal, #codexModal, #gameOverModal {
-      overflow-y: auto !important;
-    }
-
   </style>
+
+<style id="pl-fullscreen-override">
+  html, body {
+    width: 100% !important;
+    height: 100dvh !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    overflow: hidden !important;
+  }
+  .app-shell {
+    width: 100% !important;
+    max-width: 100% !important;
+    height: 100dvh !important;
+    max-height: 100dvh !important;
+    border-radius: 0 !important;
+    border: none !important;
+    box-shadow: none !important;
+  }
+  .modal-overlay, #menuModal, #atlasModal, #resultModal, #breakdownModal, #codexModal, #gameOverModal, #recallModal, #decksModal, #summaryModal, #drawerModal, #boardModal, #arcadeDrawer {
+    overflow-y: auto !important;
+    -webkit-overflow-scrolling: touch !important;
+  }
+</style>
+
 </head>
 <body>
 
   <div class="app-shell" id="appShell">
     <!-- TOP HEADER: Psycholexicon Navigation, Light/Dark Switcher & Star Points -->
     <header class="px-3.5 pt-3.5 pb-2.5 flex items-center justify-between border-b border-subtle bg-deep shrink-0 z-20 gap-1.5">
-      <button id="backBtn" class="flex items-center gap-1 text-xs sm:text-sm font-medium text-muted hover:opacity-80 active:scale-95 transition py-1 px-1 rounded-lg shrink-0" title="Levels 1–120 & Root Codex">
+      <button id="backBtn" class="flex items-center gap-1 text-xs sm:text-sm font-medium text-muted hover:opacity-80 active:scale-95 transition py-1 px-1 rounded-lg shrink-0" title="Levels 1–50 & Root Codex">
         <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
           <path stroke-linecap="round" stroke-linejoin="round" d="M10.5 19.5L3 12m0 0l7.5-7.5M3 12h18" />
         </svg>
@@ -343,7 +350,7 @@
           </button>
         </div>
 
-        <div id="morphemeGrid" class="grid grid-cols-2 gap-2 my-auto">
+        <div id="morphemeGrid" class="grid grid-cols-2 gap-2.5 my-auto">
           <!-- Evenly spaced, non-overlapping Greek/Latin morpheme tiles -->
         </div>
 
@@ -423,7 +430,7 @@
       <div class="flex items-center justify-between pb-3 border-b border-subtle">
         <div>
           <h3 class="text-base font-bold text-main">Root Tree Codex & Levels</h3>
-          <p class="text-[11px] text-muted">Psycholexicon Etymology Hunt • Levels 1–120</p>
+          <p class="text-[11px] text-muted">Psycholexicon Etymology Hunt • Levels 1–50</p>
         </div>
         <button id="closeCodexBtn" class="w-8 h-8 rounded-full bg-card border border-subtle text-main flex items-center justify-center">✕</button>
       </div>
@@ -431,7 +438,7 @@
       <!-- Tabs: Root Tree vs Level Select -->
       <div class="grid grid-cols-2 gap-1.5 bg-card p-1 rounded-xl my-3 border border-subtle">
         <button id="tabRootsBtn" class="py-1.5 rounded-lg bg-sage text-xs font-bold text-white">🌳 Root Tree</button>
-        <button id="tabLevelsBtn" class="py-1.5 rounded-lg text-xs font-semibold text-muted">🎯 Levels 1–120</button>
+        <button id="tabLevelsBtn" class="py-1.5 rounded-lg text-xs font-semibold text-muted">🎯 Levels 1–50</button>
       </div>
 
       <div id="codexContent" class="flex-1 overflow-y-auto custom-scroll space-y-2.5 pr-1">
@@ -682,7 +689,7 @@
     }
 
     function initTheme() {
-      const urlP = new URLSearchParams(window.location.search); const savedTh = urlP.get('theme') || (function(){try{return localStorage.getItem('pl_theme_v1')}catch(e){return ''}})(); const prefersLight = savedTh ? (savedTh === 'light') : (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches);
+      const prefersLight = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches;
       applyTheme(prefersLight ? 'light' : 'dark');
 
       if (window.matchMedia) {
@@ -1088,7 +1095,6 @@
       const data = TERMS_DB[state.termIndex];
       const bonus = 20;
       state.score += bonus;
-      try { if (window.parent && window.parent !== window) window.parent.postMessage({ type: 'pl_arcade_progress', gameId: 'etymology', level: state.level, scoreDelta: bonus }, '*'); } catch (e) {}
       state.masteryMeter = Math.min(3, state.masteryMeter + 1);
       if (state.masteryMeter >= 3) {
         state.pendingBlitz = true;
@@ -1293,7 +1299,7 @@
       } else {
         const grid = document.createElement('div');
         grid.className = 'grid grid-cols-5 gap-2';
-        for (let lvl = 1; lvl <= 120; lvl++) {
+        for (let lvl = 1; lvl <= 50; lvl++) {
           const btn = document.createElement('button');
           const active = lvl === state.level;
           btn.className = `py-2.5 rounded-xl text-xs font-bold border transition ${
@@ -1363,7 +1369,7 @@
 
     document.getElementById('nextTermBtn').addEventListener('click', () => {
       document.getElementById('breakdownModal').classList.add('hidden');
-      state.level = Math.min(120, state.level + 1);
+      state.level = Math.min(50, state.level + 1);
       loadTerm(state.termIndex + 1);
       if (state.pendingBlitz) {
         state.pendingBlitz = false;
@@ -1388,10 +1394,7 @@
       document.getElementById('codexModal').classList.remove('hidden');
     }
 
-    document.getElementById('backBtn').addEventListener('click', () => {
-      try { if (window.parent && window.parent !== window) { window.parent.postMessage({ type: 'pl_arcade_back' }, '*'); return; } } catch (e) {}
-      openCodex('levels');
-    });
+    document.getElementById('backBtn').addEventListener('click', () => openCodex('levels'));
     document.getElementById('openCodexQuickBtn').addEventListener('click', () => openCodex('roots'));
     document.getElementById('codexFooterBtn').addEventListener('click', () => openCodex('roots'));
     document.getElementById('closeCodexBtn').addEventListener('click', () => {
@@ -1415,8 +1418,96 @@
 
     window.onload = function () {
       initTheme();
-      const pLvl = parseInt(new URLSearchParams(window.location.search).get('level') || '1', 10) || 1; const pScore = parseInt(new URLSearchParams(window.location.search).get('score') || '27', 10); if (!isNaN(pScore)) state.score = pScore; state.level = Math.min(120, Math.max(1, pLvl)); loadTerm(state.level - 1);
+      loadTerm(0);
     };
   </script>
+
+<script id="pl-arcade-bridge">
+(function() {
+  const GAME_ID = 'etymology_hunt';
+  const params = new URLSearchParams(window.location.search);
+  const isEmbedded = params.get('embed') === '1' || window.parent !== window;
+  const urlTheme = params.get('theme');
+  const urlLevel = parseInt(params.get('level') || '0', 10);
+
+  function syncThemeFromUrl() {
+    if (urlTheme === 'light' || urlTheme === 'dark') {
+      if (typeof window.applyTheme === 'function') {
+        window.applyTheme(urlTheme);
+      } else {
+        document.documentElement.classList.toggle('light-theme', urlTheme === 'light');
+      }
+    }
+  }
+
+  function postProgress(scoreDelta, completed) {
+    if (!isEmbedded) return;
+    try {
+      window.parent.postMessage({
+        type: 'pl_arcade_progress',
+        gameId: GAME_ID,
+        level: urlLevel > 0 ? urlLevel : 1,
+        scoreDelta: scoreDelta || 0,
+        completed: !!completed
+      }, '*');
+    } catch (e) {}
+  }
+
+  window.addEventListener('DOMContentLoaded', function() {
+    setTimeout(syncThemeFromUrl, 30);
+    setTimeout(syncThemeFromUrl, 250);
+  });
+  window.addEventListener('load', function() {
+    setTimeout(syncThemeFromUrl, 60);
+
+    // Wire Back button to exit back to Psycholexicon Level Hub when embedded
+    if (isEmbedded) {
+      const backBtn = document.getElementById('backBtn');
+      if (backBtn) {
+        const clone = backBtn.cloneNode(true);
+        backBtn.parentNode.replaceChild(clone, backBtn);
+        clone.addEventListener('click', function(e) {
+          e.preventDefault();
+          e.stopPropagation();
+          try {
+            window.parent.postMessage({ type: 'pl_arcade_back', gameId: GAME_ID }, '*');
+          } catch (err) {}
+        });
+      }
+    }
+
+    // Watch scoreDisplay increases & completion modals to report progressive completion
+    let lastScore = null;
+    const scoreEl = document.getElementById('scoreDisplay');
+    if (scoreEl) {
+      const parsePts = (txt) => parseInt(String(txt || '').replace(/[^0-9-]/g, ''), 10) || 0;
+      lastScore = parsePts(scoreEl.textContent);
+      const obs = new MutationObserver(() => {
+        const cur = parsePts(scoreEl.textContent);
+        if (lastScore !== null && cur > lastScore) {
+          postProgress(cur - lastScore, false);
+        }
+        lastScore = cur;
+      });
+      obs.observe(scoreEl, { childList: true, characterData: true, subtree: true });
+    }
+
+    // Detect round/level completion modals becoming visible
+    const completionIds = ['resultModal', 'breakdownModal', 'recallModal', 'summaryModal', 'boardModal', 'epilogueModal'];
+    completionIds.forEach(id => {
+      const el = document.getElementById(id);
+      if (!el) return;
+      const mObs = new MutationObserver(() => {
+        const isOpen = !el.classList.contains('hidden') && (el.classList.contains('open') || getComputedStyle(el).display !== 'none');
+        if (isOpen) {
+          postProgress(0, true);
+        }
+      });
+      mObs.observe(el, { attributes: true, attributeFilter: ['class', 'style'] });
+    });
+  });
+})();
+</script>
+
 </body>
 </html>

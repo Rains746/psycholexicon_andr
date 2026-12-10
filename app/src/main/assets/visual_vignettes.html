@@ -1,0 +1,2491 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Visual Vignettes — Psycholexicon Story Arcade</title>
+  <style>
+    :root {
+      --bg-deep: #141D19;
+      --bg-outer-start: #23352D;
+      --bg-outer-mid: #101814;
+      --bg-outer-end: #0A0E0C;
+      --card-surface: #1D2A24;
+      --card-elevated: #24352E;
+      --card-border: #283A31;
+      --sage-accent: #3D5A4C;
+      --sage-hover: #496B5B;
+      --sage-mint: #8BB8A2;
+      --sage-pill: #2B3F36;
+      --text-primary: #F0F5F2;
+      --text-secondary: #9BB0A5;
+      --gold-star: #F3C64F;
+      --gold-surface: rgba(243, 198, 79, 0.14);
+      --gold-border: rgba(243, 198, 79, 0.55);
+      --rapport-color: #34D399;
+      --ethics-color: #60A5FA;
+      --insight-color: #F3C64F;
+      --danger-color: #FB7185;
+      --danger-bg: rgba(251, 113, 133, 0.14);
+      --danger-border: rgba(251, 113, 133, 0.55);
+      --border-subtle: rgba(155, 176, 165, 0.18);
+      --border-strong: rgba(155, 176, 165, 0.34);
+      --overlay-bg: rgba(20, 29, 25, 0.96);
+      --shell-border: #2A3831;
+      --shell-shadow: rgba(0, 0, 0, 0.68);
+      /* Illustration Scene Tokens */
+      --scene-sky-top: #18251F;
+      --scene-sky-bot: #22352C;
+      --scene-wall: #1B2922;
+      --scene-floor: #131D18;
+      --scene-furniture: #2B3E35;
+      --scene-accent-soft: #3D5A4C;
+      --skin-tone: #D9A78B;
+      --skin-shadow: #B88468;
+      --hair-dark: #161C19;
+      --bubble-bg: #141D19;
+      --bubble-stroke: #8BB8A2;
+    }
+
+    html.light-theme {
+      --bg-deep: #F4F7F5;
+      --bg-outer-start: #E2ECE6;
+      --bg-outer-mid: #D3E0D9;
+      --bg-outer-end: #C5D4CC;
+      --card-surface: #FFFFFF;
+      --card-elevated: #EDF3EF;
+      --card-border: #D3DED8;
+      --sage-accent: #3D5A4C;
+      --sage-hover: #2E463B;
+      --sage-mint: #2E5A44;
+      --sage-pill: #DCE8E1;
+      --text-primary: #141D19;
+      --text-secondary: #4C6357;
+      --gold-star: #B37E08;
+      --gold-surface: rgba(179, 126, 8, 0.11);
+      --gold-border: rgba(179, 126, 8, 0.55);
+      --rapport-color: #059669;
+      --ethics-color: #2563EB;
+      --insight-color: #B37E08;
+      --danger-color: #E11D48;
+      --danger-bg: rgba(225, 29, 72, 0.09);
+      --danger-border: rgba(225, 29, 72, 0.50);
+      --border-subtle: #D3DED8;
+      --border-strong: #B4C7BD;
+      --overlay-bg: rgba(244, 247, 245, 0.97);
+      --shell-border: #C2D3CA;
+      --shell-shadow: rgba(20, 29, 25, 0.16);
+      /* Light Illustration Scene Tokens */
+      --scene-sky-top: #DCE8E1;
+      --scene-sky-bot: #EBF2EE;
+      --scene-wall: #E3EDE7;
+      --scene-floor: #CBDAD2;
+      --scene-furniture: #B5C8BE;
+      --scene-accent-soft: #8BB8A2;
+      --skin-tone: #D9A78B;
+      --skin-shadow: #B88468;
+      --hair-dark: #252E2A;
+      --bubble-bg: #FFFFFF;
+      --bubble-stroke: #3D5A4C;
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+      user-select: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background: radial-gradient(circle at 50% 12%, var(--bg-outer-start) 0%, var(--bg-outer-mid) 72%, var(--bg-outer-end) 100%);
+      color: var(--text-primary);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      min-height: 100dvh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      overflow: hidden;
+      transition: background 0.25s ease, color 0.25s ease;
+    }
+
+    .serif-title {
+      font-family: Georgia, "Times New Roman", serif;
+    }
+
+    /* Mobile-First Android WebView Container */
+    .app-shell {
+      width: 100%;
+      max-width: 480px;
+      height: 100dvh;
+      background-color: var(--bg-deep);
+      display: flex;
+      flex-direction: column;
+      position: relative;
+      overflow: hidden;
+      box-shadow: 0 25px 70px var(--shell-shadow), 0 0 0 1px var(--border-subtle);
+      transition: background-color 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+    }
+
+    @media (min-width: 520px) {
+      .app-shell {
+        height: 875px;
+        max-height: 94dvh;
+        border-radius: 36px;
+        border: 3px solid var(--shell-border);
+      }
+    }
+
+    /* Top Header */
+    .top-bar {
+      padding: 12px 14px 9px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1px solid var(--border-subtle);
+      background-color: var(--bg-deep);
+      gap: 6px;
+      flex-shrink: 0;
+      z-index: 20;
+    }
+
+    .back-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      background: transparent;
+      border: none;
+      color: var(--text-secondary);
+      font-size: 13px;
+      font-weight: 600;
+      padding: 4px 5px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: opacity 0.15s ease, transform 0.15s ease;
+    }
+    .back-btn:active { transform: scale(0.95); opacity: 0.8; }
+
+    .title-wrap {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      min-width: 0;
+    }
+    .app-title {
+      font-size: 14.5px;
+      font-weight: 800;
+      letter-spacing: -0.01em;
+      color: var(--text-primary);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .story-badge {
+      font-size: 8.5px;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      padding: 2px 6px;
+      border-radius: 6px;
+      background-color: var(--sage-pill);
+      color: var(--sage-mint);
+      border: 1px solid var(--border-subtle);
+      flex-shrink: 0;
+    }
+
+    .header-right {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      flex-shrink: 0;
+    }
+
+    .theme-pill-group {
+      display: inline-flex;
+      background-color: var(--card-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: 999px;
+      padding: 2px;
+      gap: 2px;
+    }
+    .theme-pill-btn {
+      font-size: 10px;
+      font-weight: 700;
+      padding: 3px 7px;
+      border-radius: 999px;
+      border: none;
+      background: transparent;
+      color: var(--text-secondary);
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+    .theme-pill-btn.active {
+      background-color: var(--sage-accent);
+      color: #FFFFFF;
+    }
+
+    .score-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 3px;
+      background-color: var(--card-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: 999px;
+      padding: 4px 8px;
+      font-size: 11px;
+      font-weight: 800;
+      color: var(--gold-star);
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Sub-HUD: Story & Scene Indicator + 3 Compact Clinical Meters */
+    .sub-hud {
+      padding: 8px 14px 9px;
+      border-bottom: 1px solid var(--border-subtle);
+      background-color: var(--bg-deep);
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      flex-shrink: 0;
+      z-index: 15;
+    }
+
+    .sub-top-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .story-scene-label {
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--text-primary);
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      min-width: 0;
+    }
+    .story-scene-label span {
+      color: var(--sage-mint);
+      font-weight: 800;
+    }
+
+    .sub-actions {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      flex-shrink: 0;
+    }
+
+    .mini-pill-btn {
+      background-color: var(--card-surface);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-secondary);
+      border-radius: 999px;
+      padding: 3px 8px;
+      font-size: 10px;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 3px;
+    }
+
+    /* 3 Compact Meters */
+    .meters-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 6px;
+    }
+    .meter-box {
+      background-color: var(--card-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: 10px;
+      padding: 5px 7px;
+      position: relative;
+      overflow: hidden;
+    }
+    .meter-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 9.5px;
+      font-weight: 700;
+      margin-bottom: 3px;
+    }
+    .meter-name { color: var(--text-secondary); }
+    .meter-val {
+      color: var(--text-primary);
+      font-weight: 800;
+      font-variant-numeric: tabular-nums;
+    }
+    .meter-track {
+      height: 4px;
+      border-radius: 999px;
+      background-color: var(--card-elevated);
+      overflow: hidden;
+    }
+    .meter-fill {
+      height: 100%;
+      border-radius: 999px;
+      transition: width 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .fill-rapport { background-color: var(--rapport-color); }
+    .fill-ethics { background-color: var(--ethics-color); }
+    .fill-insight { background-color: var(--insight-color); }
+
+    .delta-float {
+      position: absolute;
+      top: 2px;
+      right: 5px;
+      font-size: 9.5px;
+      font-weight: 900;
+      padding: 1px 5px;
+      border-radius: 5px;
+      pointer-events: none;
+      animation: deltaPop 1.3s ease forwards;
+      z-index: 10;
+    }
+    .delta-pos { background-color: var(--sage-accent); color: #FFFFFF; }
+    .delta-neg { background-color: var(--danger-color); color: #FFFFFF; }
+
+    @keyframes deltaPop {
+      0% { opacity: 0; transform: translateY(5px) scale(0.85); }
+      20% { opacity: 1; transform: translateY(0) scale(1.05); }
+      80% { opacity: 1; transform: translateY(-3px); }
+      100% { opacity: 0; transform: translateY(-8px); }
+    }
+
+    /* Main Scrollable Picture-Story Arena */
+    .arena-main {
+      flex: 1;
+      padding: 10px 14px 16px;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .arena-main::-webkit-scrollbar { width: 4px; }
+    .arena-main::-webkit-scrollbar-thumb {
+      background: var(--sage-accent);
+      border-radius: 999px;
+    }
+
+    /* INTERACTIVE ILLUSTRATION PICTURE PANEL */
+    .picture-frame {
+      background-color: var(--card-surface);
+      border: 1.5px solid var(--card-border);
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.18);
+      position: relative;
+      flex-shrink: 0;
+    }
+
+    .picture-header-overlay {
+      position: absolute;
+      top: 9px;
+      left: 10px;
+      right: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      pointer-events: none;
+      z-index: 10;
+    }
+    .scene-pill-badge {
+      font-size: 9.5px;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background-color: var(--bubble-bg);
+      border: 1px solid var(--border-strong);
+      color: var(--text-primary);
+      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.25);
+    }
+    .hotspot-counter-pill {
+      font-size: 9.5px;
+      font-weight: 800;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background-color: var(--bubble-bg);
+      border: 1px solid var(--gold-border);
+      color: var(--gold-star);
+      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.25);
+    }
+
+    .svg-stage {
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      max-height: 245px;
+      display: block;
+      position: relative;
+    }
+    .svg-stage svg {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
+    /* Ambient SVG Character & Prop Animations */
+    @keyframes gentleBreathe {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-2.5px); }
+    }
+    @keyframes nervousTap {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-3.5px); }
+    }
+    @keyframes pulseBeacon {
+      0%, 100% { r: 7; opacity: 0.95; }
+      50% { r: 10.5; opacity: 0.55; }
+    }
+    @keyframes floatBubble {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-3px); }
+    }
+    @keyframes rainFall {
+      0% { stroke-dashoffset: 0; }
+      100% { stroke-dashoffset: 24; }
+    }
+
+    .anim-breathe { animation: gentleBreathe 3.2s ease-in-out infinite; }
+    .anim-tap { animation: nervousTap 0.55s ease-in-out infinite; }
+    .anim-bubble { animation: floatBubble 2.8s ease-in-out infinite; }
+    .anim-rain { stroke-dasharray: 6 6; animation: rainFall 0.9s linear infinite; }
+
+    /* Interactive Hotspot Targets inside SVG */
+    .hotspot-group {
+      cursor: pointer;
+    }
+    .hotspot-ring {
+      animation: pulseBeacon 1.9s ease-in-out infinite;
+    }
+    .hotspot-group.inspected .hotspot-ring {
+      animation: none;
+      opacity: 0.4;
+    }
+
+    /* Hotspot Inspection Popover Drawer inside Picture Frame */
+    .clue-popover {
+      background-color: var(--card-elevated);
+      border-top: 1px solid var(--border-subtle);
+      padding: 8px 12px;
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      font-size: 11px;
+      line-height: 1.4;
+      color: var(--text-primary);
+      transition: background-color 0.2s ease;
+    }
+    .clue-popover-icon {
+      font-size: 14px;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+    .clue-popover-title {
+      font-size: 10px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--gold-star);
+      display: block;
+    }
+
+    /* Crisp Comic-Caption Box (Max 1-2 Sentences) */
+    .comic-caption-card {
+      background-color: var(--card-surface);
+      border: 1px solid var(--card-border);
+      border-left: 3.5px solid var(--sage-mint);
+      border-radius: 14px;
+      padding: 10px 12px;
+      font-size: 12.5px;
+      font-weight: 500;
+      line-height: 1.45;
+      color: var(--text-primary);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    }
+    .caption-speaker {
+      font-size: 10px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--sage-mint);
+      margin-bottom: 2px;
+      display: block;
+    }
+
+    /* 3 Concise Visual Action Cards */
+    .actions-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+    .action-card {
+      width: 100%;
+      text-align: left;
+      background-color: var(--card-surface);
+      border: 1.5px solid var(--card-border);
+      border-radius: 14px;
+      padding: 10px 12px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      transition: transform 0.13s ease, border-color 0.18s ease, background-color 0.18s ease, opacity 0.2s ease;
+    }
+    .action-card:hover:not(:disabled) {
+      background-color: var(--card-elevated);
+      border-color: var(--sage-mint);
+    }
+    .action-card:active:not(:disabled) {
+      transform: scale(0.985);
+    }
+    .action-card.selected {
+      border-color: var(--gold-border);
+      background-color: var(--card-elevated);
+    }
+    .action-card.dimmed {
+      opacity: 0.4;
+      pointer-events: none;
+    }
+
+    .action-icon-box {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background-color: var(--sage-pill);
+      border: 1px solid var(--border-subtle);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 17px;
+      flex-shrink: 0;
+    }
+
+    .action-content {
+      flex: 1;
+      min-width: 0;
+    }
+    .action-tag {
+      font-size: 9.5px;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--gold-star);
+      display: block;
+      margin-bottom: 2px;
+    }
+    .action-label {
+      font-size: 12px;
+      font-weight: 600;
+      line-height: 1.35;
+      color: var(--text-primary);
+    }
+
+    /* Instant Visual Outcome & Exam Takeaway Card */
+    .outcome-panel {
+      background-color: var(--card-surface);
+      border: 1.5px solid var(--gold-border);
+      border-radius: 16px;
+      padding: 12px 13px;
+      display: none;
+      flex-direction: column;
+      gap: 8px;
+      animation: panelPop 0.24s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    .outcome-panel.visible {
+      display: flex;
+    }
+
+    @keyframes panelPop {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .outcome-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+    }
+    .outcome-badge {
+      font-size: 10px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--gold-star);
+    }
+    .outcome-deltas {
+      display: flex;
+      gap: 4px;
+      flex-wrap: wrap;
+    }
+    .o-pill {
+      font-size: 9.5px;
+      font-weight: 800;
+      padding: 1px 6px;
+      border-radius: 6px;
+      background-color: var(--card-elevated);
+      border: 1px solid var(--border-subtle);
+    }
+
+    .outcome-reaction {
+      font-size: 12px;
+      line-height: 1.44;
+      color: var(--text-primary);
+    }
+
+    .exam-pill-box {
+      background-color: var(--card-elevated);
+      border-left: 3px solid var(--sage-mint);
+      border-radius: 9px;
+      padding: 8px 10px;
+      font-size: 11px;
+      line-height: 1.4;
+      color: var(--text-secondary);
+    }
+    .exam-pill-box strong {
+      color: var(--text-primary);
+      display: block;
+      margin-bottom: 1px;
+    }
+
+    .next-scene-btn {
+      width: 100%;
+      padding: 11px 14px;
+      border-radius: 12px;
+      background-color: var(--sage-accent);
+      border: none;
+      color: #FFFFFF;
+      font-size: 12.5px;
+      font-weight: 800;
+      cursor: pointer;
+      box-shadow: 0 5px 14px rgba(0, 0, 0, 0.2);
+    }
+    .next-scene-btn:hover { background-color: var(--sage-hover); }
+
+    /* Modals */
+    .modal-overlay {
+      position: absolute;
+      inset: 0;
+      background-color: var(--overlay-bg);
+      backdrop-filter: blur(10px);
+      z-index: 40;
+      display: none;
+      flex-direction: column;
+      padding: 18px 16px;
+    }
+    .modal-overlay.open { display: flex; }
+
+    .modal-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--border-subtle);
+      flex-shrink: 0;
+    }
+    .modal-eyebrow {
+      font-size: 10px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--gold-star);
+    }
+    .modal-title {
+      font-size: 19px;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-top: 2px;
+    }
+    .close-circle-btn {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      background-color: var(--card-surface);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-primary);
+      font-size: 14px;
+      font-weight: 700;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .scroll-body {
+      flex: 1;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+      padding: 12px 2px 4px 0;
+    }
+    .scroll-body::-webkit-scrollbar { width: 4px; }
+    .scroll-body::-webkit-scrollbar-thumb {
+      background: var(--sage-accent);
+      border-radius: 999px;
+    }
+
+    .story-select-card {
+      width: 100%;
+      text-align: left;
+      background-color: var(--card-surface);
+      border: 1.5px solid var(--card-border);
+      border-radius: 16px;
+      padding: 13px 14px;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+    .story-select-card.active {
+      border-color: var(--gold-border);
+      background-color: var(--card-elevated);
+    }
+
+    .archetype-card {
+      background-color: var(--card-surface);
+      border: 1.5px solid var(--gold-border);
+      border-radius: 18px;
+      padding: 14px;
+      text-align: center;
+      margin-top: 10px;
+      flex-shrink: 0;
+    }
+    .kpi-trio {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 7px;
+      margin-top: 10px;
+    }
+    .kpi-cell {
+      background-color: var(--card-elevated);
+      border: 1px solid var(--border-subtle);
+      border-radius: 10px;
+      padding: 6px 4px;
+    }
+
+    .debrief-card {
+      background-color: var(--card-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: 13px;
+      padding: 10px 12px;
+      font-size: 11.5px;
+      line-height: 1.4;
+    }
+
+    .modal-footer {
+      padding-top: 12px;
+      border-top: 1px solid var(--border-subtle);
+      display: flex;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+    .btn-sec {
+      padding: 12px 14px;
+      border-radius: 12px;
+      background-color: var(--card-surface);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-secondary);
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .btn-pri {
+      flex: 1;
+      padding: 12px 14px;
+      border-radius: 12px;
+      background-color: var(--sage-accent);
+      border: none;
+      color: #FFFFFF;
+      font-size: 13px;
+      font-weight: 800;
+      cursor: pointer;
+    }
+  </style>
+
+<style id="pl-fullscreen-override">
+  html, body {
+    width: 100% !important;
+    height: 100dvh !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    overflow: hidden !important;
+  }
+  .app-shell {
+    width: 100% !important;
+    max-width: 100% !important;
+    height: 100dvh !important;
+    max-height: 100dvh !important;
+    border-radius: 0 !important;
+    border: none !important;
+    box-shadow: none !important;
+  }
+  .modal-overlay, #menuModal, #atlasModal, #resultModal, #breakdownModal, #codexModal, #gameOverModal, #recallModal, #decksModal, #summaryModal, #drawerModal, #boardModal, #arcadeDrawer {
+    overflow-y: auto !important;
+    -webkit-overflow-scrolling: touch !important;
+  }
+</style>
+
+</head>
+<body>
+
+  <div class="app-shell" id="appShell">
+    <!-- 1. TOP HEADER BAR -->
+    <header class="top-bar">
+      <button id="backBtn" class="back-btn" title="Select Illustrated Story">
+        <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.3" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M10.5 19.5L3 12m0 0l7.5-7.5M3 12h18" />
+        </svg>
+        <span>Back</span>
+      </button>
+
+      <div class="title-wrap">
+        <h1 class="app-title">Visual Vignettes</h1>
+        <span class="story-badge">PICTURE STORY</span>
+      </div>
+
+      <div class="header-right">
+        <div class="theme-pill-group" role="group" aria-label="Theme Switcher">
+          <button id="lightThemeBtn" class="theme-pill-btn" title="Sage-Ivory Light Mode">Light</button>
+          <button id="darkThemeBtn" class="theme-pill-btn active" title="Deep Forest Sage Dark Mode">Dark</button>
+        </div>
+
+        <div class="score-pill">
+          <span>★</span>
+          <span id="scoreDisplay">27 pts</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- 2. SUB-HUD: STORY & PANEL COUNTER + 3 CLINICAL METERS -->
+    <section class="sub-hud">
+      <div class="sub-top-row">
+        <div class="story-scene-label">
+          <span id="storyTitleLabel">The Quiet Office</span>
+          <span>•</span>
+          <span id="panelCounterLabel">Panel 1/3</span>
+        </div>
+
+        <div class="sub-actions">
+          <button id="storiesBtn" class="mini-pill-btn">
+            <span>🖼️</span>
+            <span>3 Stories</span>
+          </button>
+          <button id="sfxBtn" class="mini-pill-btn" title="Toggle Sound Effects">
+            <span id="sfxIcon">🔊</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- 3 Clinical Meters -->
+      <div class="meters-grid">
+        <div class="meter-box" id="boxRapport">
+          <div class="meter-header">
+            <span class="meter-name">🤝 Rapport</span>
+            <span class="meter-val" id="valRapport">65%</span>
+          </div>
+          <div class="meter-track">
+            <div class="meter-fill fill-rapport" id="barRapport" style="width: 65%;"></div>
+          </div>
+        </div>
+
+        <div class="meter-box" id="boxEthics">
+          <div class="meter-header">
+            <span class="meter-name">⚖️ Ethics</span>
+            <span class="meter-val" id="valEthics">75%</span>
+          </div>
+          <div class="meter-track">
+            <div class="meter-fill fill-ethics" id="barEthics" style="width: 75%;"></div>
+          </div>
+        </div>
+
+        <div class="meter-box" id="boxInsight">
+          <div class="meter-header">
+            <span class="meter-name">💡 Insight</span>
+            <span class="meter-val" id="valInsight">45%</span>
+          </div>
+          <div class="meter-track">
+            <div class="meter-fill fill-insight" id="barInsight" style="width: 45%;"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. SCROLLABLE PICTURE-STORY ARENA -->
+    <main class="arena-main" id="arenaMain">
+      <!-- INTERACTIVE ILLUSTRATED PICTURE PANEL -->
+      <section class="picture-frame">
+        <div class="picture-header-overlay">
+          <span class="scene-pill-badge" id="sceneLocationBadge">🛋️ Consultation Room 4B</span>
+          <span class="hotspot-counter-pill" id="hotspotBadge">🔍 Clues 0/3 (+2 pts each)</span>
+        </div>
+
+        <div class="svg-stage" id="svgStage">
+          <!-- Custom high-detail animated SVG scene injected dynamically -->
+        </div>
+
+        <!-- Tappable Hotspot Clue Popover Strip -->
+        <div class="clue-popover" id="cluePopover">
+          <span class="clue-popover-icon" id="clueIcon">👆</span>
+          <div style="flex: 1; min-width: 0;">
+            <span class="clue-popover-title" id="clueTitle">Tap Glowing Markers on the Picture</span>
+            <span id="clueDesc">Inspect body language, micro-expressions, and room triggers before choosing your action.</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- CRISP 1–2 SENTENCE COMIC CAPTION -->
+      <section class="comic-caption-card">
+        <span class="caption-speaker" id="captionSpeaker">Client Aarav (24) • Somatic Panic</span>
+        <p id="captionText">
+          "My cardiologist says my heart is healthy, yet every time my laptop pings, my chest locks up and my hands go numb."
+        </p>
+      </section>
+
+      <!-- 3 CONCISE VISUAL ACTION CARDS -->
+      <section class="actions-stack" id="actionsStack">
+        <!-- Populated dynamically -->
+      </section>
+
+      <!-- INSTANT VISUAL OUTCOME & EXAM CONCEPT CARD -->
+      <section class="outcome-panel" id="outcomePanel">
+        <div class="outcome-header">
+          <span class="outcome-badge">★ Clinical Outcome & Concept</span>
+          <div class="outcome-deltas" id="outcomeDeltas"></div>
+        </div>
+
+        <p class="outcome-reaction" id="outcomeReaction"></p>
+
+        <div class="exam-pill-box">
+          <strong id="examConceptTitle">UGC NET / CUET-PG Principle</strong>
+          <span id="examConceptBody"></span>
+        </div>
+
+        <button class="next-scene-btn" id="nextSceneBtn">Next Illustrated Panel →</button>
+      </section>
+    </main>
+
+    <!-- MODAL 1: STORY SELECTOR DRAWER -->
+    <div class="modal-overlay" id="storiesModal">
+      <div class="modal-header">
+        <div>
+          <div class="modal-eyebrow">Psycholexicon Picture Stories</div>
+          <h2 class="serif-title modal-title">Choose Visual Vignette</h2>
+        </div>
+        <button class="close-circle-btn" id="closeStoriesBtn">✕</button>
+      </div>
+
+      <div class="scroll-body" id="storiesList">
+        <!-- Populated dynamically -->
+      </div>
+
+      <div class="modal-footer">
+        <button class="btn-pri" id="resumeStoryBtn">Resume Current Scene</button>
+      </div>
+    </div>
+
+    <!-- MODAL 2: VISUAL EPILOGUE & UGC NET / CUET-PG TAKEAWAY CARD -->
+    <div class="modal-overlay" id="epilogueModal">
+      <div class="modal-header">
+        <div>
+          <div class="modal-eyebrow">★ Illustrated Vignette Complete</div>
+          <h2 class="serif-title modal-title" id="epilogueStoryTitle">The Quiet Office</h2>
+        </div>
+        <div style="text-align: right;">
+          <div style="font-size: 13px; font-weight: 800; color: var(--gold-star);" id="epilogueBonusPts">+25 pts</div>
+          <div style="font-size: 10px; color: var(--text-secondary);">Added to Profile</div>
+        </div>
+      </div>
+
+      <div class="archetype-card">
+        <div style="font-size: 30px; margin-bottom: 4px;" id="archetypeEmoji">🧠✨</div>
+        <div style="font-size: 10px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.06em; color: var(--gold-star);">
+          Clinical Archetype Unlocked
+        </div>
+        <h3 class="serif-title" style="font-size: 21px; color: var(--text-primary); margin-top: 2px;" id="archetypeTitle">
+          Master Clinician
+        </h3>
+        <p style="font-size: 11.5px; color: var(--text-secondary); line-height: 1.42; margin-top: 4px;" id="archetypeSummary">
+          You read subtle non-verbal cues, protected ethical boundaries, and applied evidence-based psychology.
+        </p>
+
+        <div class="kpi-trio">
+          <div class="kpi-cell">
+            <div style="font-size: 13px; font-weight: 800; color: var(--rapport-color);" id="endRapport">85%</div>
+            <div style="font-size: 9px; font-weight: 700; color: var(--text-secondary);">🤝 RAPPORT</div>
+          </div>
+          <div class="kpi-cell">
+            <div style="font-size: 13px; font-weight: 800; color: var(--ethics-color);" id="endEthics">90%</div>
+            <div style="font-size: 9px; font-weight: 700; color: var(--text-secondary);">⚖️ ETHICS</div>
+          </div>
+          <div class="kpi-cell">
+            <div style="font-size: 13px; font-weight: 800; color: var(--insight-color);" id="endInsight">80%</div>
+            <div style="font-size: 9px; font-weight: 700; color: var(--text-secondary);">💡 INSIGHT</div>
+          </div>
+        </div>
+      </div>
+
+      <div style="font-size: 10px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em; color: var(--text-secondary); margin-top: 11px; flex-shrink: 0;">
+        UGC NET / CUET-PG Key Takeaways
+      </div>
+
+      <div class="scroll-body" id="epilogueTakeaways">
+        <!-- Populated dynamically -->
+      </div>
+
+      <div class="modal-footer">
+        <button class="btn-sec" id="replayStoryBtn">Replay Story</button>
+        <button class="btn-pri" id="nextStoryBtn">Next Visual Story →</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    /**
+     * VISUAL VIGNETTES — PICTURE-DRIVEN PSYCHOLOGY STORYTELLING GAME
+     * Custom interactive SVG illustrations with tappable visual hotspots,
+     * comic-caption dialogue, concise action cards, persistent star points,
+     * synthesized Web Audio SFX, and responsive Dark & Light mode.
+     */
+
+    // =========================================================================
+    // 1. PERSISTENT POINTS & THEME CONTROLLER
+    // =========================================================================
+    const PTS_KEY = 'psycholexicon_pts';
+
+    function loadPoints() {
+      try {
+        const raw = localStorage.getItem(PTS_KEY);
+        const val = parseInt(raw, 10);
+        return !isNaN(val) && val >= 0 ? val : 27;
+      } catch (e) {
+        return 27;
+      }
+    }
+
+    function savePoints(pts) {
+      try {
+        localStorage.setItem(PTS_KEY, String(pts));
+      } catch (e) {}
+    }
+
+    const themeState = { isLight: false };
+
+    function applyTheme(mode) {
+      themeState.isLight = mode === 'light';
+      document.documentElement.classList.toggle('light-theme', themeState.isLight);
+      document.getElementById('lightThemeBtn').classList.toggle('active', themeState.isLight);
+      document.getElementById('darkThemeBtn').classList.toggle('active', !themeState.isLight);
+    }
+
+    function initTheme() {
+      const prefersLight = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches;
+      applyTheme(prefersLight ? 'light' : 'dark');
+      if (window.matchMedia) {
+        window.matchMedia('(prefers-color-scheme: light)').addEventListener('change', (e) => {
+          applyTheme(e.matches ? 'light' : 'dark');
+        });
+      }
+    }
+
+    // =========================================================================
+    // 2. WEB AUDIO SYNTHESIZER (NO EXTERNAL AUDIO URLS)
+    // =========================================================================
+    class VignetteAudio {
+      constructor() {
+        this.enabled = true;
+        this.ctx = null;
+      }
+
+      init() {
+        if (!this.ctx) {
+          const AudioCtx = window.AudioContext || window.webkitAudioContext;
+          if (AudioCtx) this.ctx = new AudioCtx();
+        }
+        if (this.ctx && this.ctx.state === 'suspended') {
+          this.ctx.resume();
+        }
+      }
+
+      playHotspotPing() {
+        if (!this.enabled) return;
+        try {
+          this.init();
+          const t = this.ctx.currentTime;
+          const osc = this.ctx.createOscillator();
+          const g = this.ctx.createGain();
+          osc.type = 'sine';
+          osc.frequency.setValueAtTime(660, t);
+          osc.frequency.exponentialRampToValueAtTime(990, t + 0.09);
+          g.gain.setValueAtTime(0.08, t);
+          g.gain.exponentialRampToValueAtTime(0.001, t + 0.11);
+          osc.connect(g);
+          g.connect(this.ctx.destination);
+          osc.start(t);
+          osc.stop(t + 0.11);
+        } catch (e) {}
+      }
+
+      playChoiceChime(positive = true) {
+        if (!this.enabled) return;
+        try {
+          this.init();
+          if (positive) {
+            const notes = [523.25, 659.25, 783.99];
+            notes.forEach((f, i) => {
+              const t = this.ctx.currentTime + i * 0.05;
+              const osc = this.ctx.createOscillator();
+              const g = this.ctx.createGain();
+              osc.type = 'triangle';
+              osc.frequency.setValueAtTime(f, t);
+              g.gain.setValueAtTime(0.09, t);
+              g.gain.exponentialRampToValueAtTime(0.001, t + 0.19);
+              osc.connect(g);
+              g.connect(this.ctx.destination);
+              osc.start(t);
+              osc.stop(t + 0.19);
+            });
+          } else {
+            const t = this.ctx.currentTime;
+            const osc = this.ctx.createOscillator();
+            const g = this.ctx.createGain();
+            osc.type = 'sawtooth';
+            osc.frequency.setValueAtTime(185, t);
+            osc.frequency.linearRampToValueAtTime(120, t + 0.22);
+            g.gain.setValueAtTime(0.09, t);
+            g.gain.exponentialRampToValueAtTime(0.001, t + 0.24);
+            osc.connect(g);
+            g.connect(this.ctx.destination);
+            osc.start(t);
+            osc.stop(t + 0.24);
+          }
+        } catch (e) {}
+      }
+
+      playStoryComplete() {
+        if (!this.enabled) return;
+        try {
+          this.init();
+          const chord = [523.25, 659.25, 783.99, 1046.5];
+          chord.forEach((f, i) => {
+            const t = this.ctx.currentTime + i * 0.065;
+            const osc = this.ctx.createOscillator();
+            const g = this.ctx.createGain();
+            osc.type = 'sine';
+            osc.frequency.setValueAtTime(f, t);
+            g.gain.setValueAtTime(0.11, t);
+            g.gain.exponentialRampToValueAtTime(0.001, t + 0.28);
+            osc.connect(g);
+            g.connect(this.ctx.destination);
+            osc.start(t);
+            osc.stop(t + 0.28);
+          });
+        } catch (e) {}
+      }
+    }
+
+    const sfx = new VignetteAudio();
+
+    // =========================================================================
+    // 3. THREE ILLUSTRATED VISUAL STORIES (WITH CUSTOM SVG ARTWORK & HOTSPOTS)
+    // =========================================================================
+    const VISUAL_STORIES = [
+      // -----------------------------------------------------------------------
+      // STORY 1: THE QUIET OFFICE (CLINICAL & COUNSELING — 3 ILLUSTRATED SCENES)
+      // -----------------------------------------------------------------------
+      {
+        id: 'quiet_office',
+        title: 'The Quiet Office',
+        track: 'Clinical & Counseling',
+        emoji: '🛋️',
+        summary: 'Read non-verbal body language, ground a dissociating client, and co-design graded exposure.',
+        scenes: [
+          {
+            location: '🛋️ Consultation Room 4B • Intake',
+            speaker: 'Aarav (24) • Software Engineer',
+            caption: '"My cardiologist says my heart is fine, yet every time my laptop pings, my chest locks up and my hands go numb."',
+            hotspots: [
+              {
+                id: 'hs_posture',
+                x: 132,
+                y: 112,
+                icon: '💓',
+                title: 'Body Language: Guarded Posture & Gaze Aversion',
+                desc: 'Hunched shoulders, downward gaze, and clenched hands signal high autonomic arousal and evaluative shame.'
+              },
+              {
+                id: 'hs_foot',
+                x: 158,
+                y: 196,
+                icon: '⚡',
+                title: 'Motor Cue: Rapid Foot-Tapping',
+                desc: 'Sympathetic nervous system hyperarousal discharging motor tension during anticipatory anxiety.'
+              },
+              {
+                id: 'hs_laptop',
+                x: 245,
+                y: 152,
+                icon: '💻',
+                title: 'Conditioned Trigger: Notification Ping (CS)',
+                desc: 'A previously neutral Slack alert now acts as a Conditioned Stimulus (CS) triggering panic.'
+              }
+            ],
+            svgMarkup: `
+              <svg viewBox="0 0 400 250" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <linearGradient id="wallGrad1" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="var(--scene-sky-top)"/>
+                    <stop offset="100%" stop-color="var(--scene-wall)"/>
+                  </linearGradient>
+                </defs>
+                <!-- Room Backdrop -->
+                <rect width="400" height="190" fill="url(#wallGrad1)"/>
+                <rect y="190" width="400" height="60" fill="var(--scene-floor)"/>
+                <!-- Rainy Window -->
+                <rect x="26" y="24" width="84" height="96" rx="8" fill="var(--scene-sky-bot)" stroke="var(--scene-furniture)" stroke-width="3"/>
+                <line x1="68" y1="24" x2="68" y2="120" stroke="var(--scene-furniture)" stroke-width="2.5"/>
+                <line x1="26" y1="72" x2="110" y2="72" stroke="var(--scene-furniture)" stroke-width="2.5"/>
+                <line x1="42" y1="34" x2="36" y2="62" stroke="var(--sage-mint)" stroke-opacity="0.45" stroke-width="1.5" class="anim-rain"/>
+                <line x1="88" y1="38" x2="82" y2="66" stroke="var(--sage-mint)" stroke-opacity="0.45" stroke-width="1.5" class="anim-rain"/>
+                <line x1="54" y1="80" x2="48" y2="108" stroke="var(--sage-mint)" stroke-opacity="0.45" stroke-width="1.5" class="anim-rain"/>
+                <!-- Framed Diploma / Shelf -->
+                <rect x="305" y="34" width="62" height="44" rx="5" fill="var(--card-elevated)" stroke="var(--scene-furniture)" stroke-width="2"/>
+                <text x="336" y="60" text-anchor="middle" font-family="Georgia, serif" font-size="18" fill="var(--sage-mint)">Ψ</text>
+                <!-- Armchair -->
+                <rect x="92" y="122" width="84" height="72" rx="14" fill="var(--scene-furniture)"/>
+                <rect x="82" y="148" width="18" height="48" rx="7" fill="var(--sage-accent)"/>
+                <rect x="166" y="148" width="18" height="48" rx="7" fill="var(--sage-accent)"/>
+                <!-- Client Aarav (Tensed Posture) -->
+                <g class="anim-breathe">
+                  <!-- Torso -->
+                  <path d="M112 126 C112 110, 156 110, 156 126 L160 168 L108 168 Z" fill="var(--sage-accent)"/>
+                  <!-- Head tilted down -->
+                  <circle cx="134" cy="92" r="20" fill="var(--skin-tone)"/>
+                  <path d="M114 90 C114 72, 154 72, 154 90 C148 80, 120 80, 114 90 Z" fill="var(--hair-dark)"/>
+                  <!-- Worried Brow & Downward Eyes -->
+                  <path d="M124 89 L131 92 M144 89 L137 92" stroke="var(--hair-dark)" stroke-width="1.8" stroke-linecap="round"/>
+                  <circle cx="128" cy="95" r="1.8" fill="var(--hair-dark)"/>
+                  <circle cx="140" cy="95" r="1.8" fill="var(--hair-dark)"/>
+                  <path d="M129 103 Q134 100 139 103" stroke="var(--hair-dark)" stroke-width="1.6" fill="none"/>
+                  <!-- Clenched Hands -->
+                  <ellipse cx="134" cy="154" rx="14" ry="8" fill="var(--skin-shadow)"/>
+                </g>
+                <!-- Legs & Nervous Tapping Foot -->
+                <rect x="116" y="166" width="13" height="34" rx="5" fill="#23302A"/>
+                <g class="anim-tap">
+                  <rect x="142" y="166" width="13" height="32" rx="5" fill="#23302A"/>
+                  <ellipse cx="152" cy="200" rx="11" ry="5" fill="var(--gold-star)"/>
+                </g>
+                <!-- Side Table & Glowing Laptop Trigger -->
+                <rect x="218" y="166" width="64" height="34" rx="6" fill="var(--scene-furniture)"/>
+                <polygon points="228,166 266,166 272,144 234,144" fill="var(--card-elevated)" stroke="var(--gold-star)" stroke-width="1.8"/>
+                <!-- Thought / Panic Ping Bubble -->
+                <g class="anim-bubble">
+                  <rect x="256" y="106" width="74" height="26" rx="13" fill="var(--bubble-bg)" stroke="var(--gold-star)" stroke-width="1.5"/>
+                  <text x="293" y="123" text-anchor="middle" font-size="11" font-weight="800" fill="var(--gold-star)">🔔 PING! 💓</text>
+                </g>
+              </svg>
+            `,
+            choices: [
+              {
+                icon: '🤝',
+                tag: 'Humanistic • Empathic Reflection',
+                text: 'Validate how terrifying physical panic feels even when medical tests are clear.',
+                deltas: { rapport: 15, ethics: 5, insight: 10 },
+                reaction: 'Aarav’s shoulders drop visibly. "Yes—everyone at work assumes I’m just dodging deadlines."',
+                conceptTitle: 'Carl Rogers: Accurate Empathic Reflection',
+                conceptBody: 'Validating somatic panic phenomenology without reinforcing catastrophic medical beliefs lowers defensive arousal.'
+              },
+              {
+                icon: '🧩',
+                tag: 'CBT • Socratic Inquiry',
+                text: 'Ask what exact automatic thought flashes right when the laptop pings.',
+                deltas: { rapport: 5, ethics: 5, insight: 15 },
+                reaction: 'Aarav pauses: "I think: If I miss one bug, the server crashes and I’m exposed as a fraud."',
+                conceptTitle: 'Aaron Beck: Hot Automatic Thoughts',
+                conceptBody: 'Socratic inquiry links external cues (ping) and bodily panic via catastrophic cognitive appraisals.'
+              },
+              {
+                icon: '⚡',
+                tag: 'Directive • Premature Confrontation',
+                text: 'Tell him it is purely psychological stress and urge him to open his laptop right now.',
+                deltas: { rapport: -20, ethics: -5, insight: -5 },
+                reaction: 'Aarav stiffens and looks toward the door: "So you think it’s all in my head too."',
+                conceptTitle: 'Alliance Rupture: Invalidating Somatic Distress',
+                conceptBody: 'Dismissing autonomic panic prematurely triggers defensive withdrawal and weakens rapport.'
+              }
+            ]
+          },
+          {
+            location: '🌀 Consultation Room 4B • Dissociative Episode',
+            speaker: 'Aarav (24) • Tunnel Vision & Unreality',
+            caption: '"Everything in the room suddenly looks flat and distant, like I’m watching myself through thick glass..."',
+            hotspots: [
+              {
+                id: 'hs_gaze',
+                x: 145,
+                y: 92,
+                icon: '👁️',
+                title: 'Micro-Expression: Blank Thousand-Yard Stare',
+                desc: 'Fixed, unfocused gaze and flattened facial affect indicate acute derealization / dorsal-vagal freeze.'
+              },
+              {
+                id: 'hs_breath',
+                x: 145,
+                y: 138,
+                icon: '🫁',
+                title: 'Autonomic Sign: Shallow Rapid Chest Breathing',
+                desc: 'Hypocapnia from rapid chest breathing fuels dizziness, tingling hands, and visual tunnel constriction.'
+              },
+              {
+                id: 'hs_plant',
+                x: 310,
+                y: 148,
+                icon: '🌿',
+                title: 'Grounding Anchor: Textured Room Objects',
+                desc: 'Concrete sensory cues (cool glass, textured leaves, feet on floor) re-engage prefrontal orientation.'
+              }
+            ],
+            svgMarkup: `
+              <svg viewBox="0 0 400 250" xmlns="http://www.w3.org/2000/svg">
+                <rect width="400" height="192" fill="var(--scene-wall)"/>
+                <rect y="192" width="400" height="58" fill="var(--scene-floor)"/>
+                <!-- Tunnel Vision Vignette Rings -->
+                <circle cx="145" cy="110" r="95" fill="none" stroke="var(--sage-mint)" stroke-opacity="0.22" stroke-width="2" stroke-dasharray="6 6"/>
+                <circle cx="145" cy="110" r="68" fill="none" stroke="var(--gold-star)" stroke-opacity="0.25" stroke-width="1.5"/>
+                <!-- Chair -->
+                <rect x="102" y="122" width="86" height="72" rx="14" fill="var(--scene-furniture)"/>
+                <!-- Client Frozen / Dissociating -->
+                <g class="anim-breathe">
+                  <path d="M122 126 C122 110, 168 110, 168 126 L172 172 L118 172 Z" fill="var(--sage-accent)"/>
+                  <circle cx="145" cy="92" r="21" fill="var(--skin-tone)"/>
+                  <path d="M124 90 C124 71, 166 71, 166 90 C158 80, 132 80, 124 90 Z" fill="var(--hair-dark)"/>
+                  <!-- Wide Unfocused Eyes -->
+                  <circle cx="138" cy="93" r="3.4" fill="#FFFFFF"/>
+                  <circle cx="138" cy="93" r="1.4" fill="var(--hair-dark)"/>
+                  <circle cx="152" cy="93" r="3.4" fill="#FFFFFF"/>
+                  <circle cx="152" cy="93" r="1.4" fill="var(--hair-dark)"/>
+                  <line x1="140" y1="104" x2="150" y2="104" stroke="var(--hair-dark)" stroke-width="1.6"/>
+                </g>
+                <!-- Potted Monstera Plant (Grounding Cue) -->
+                <rect x="294" y="158" width="32" height="34" rx="6" fill="var(--scene-furniture)"/>
+                <ellipse cx="302" cy="144" rx="14" ry="9" transform="rotate(-25 302 144)" fill="var(--rapport-color)"/>
+                <ellipse cx="320" cy="142" rx="14" ry="9" transform="rotate(25 320 142)" fill="var(--sage-mint)"/>
+                <ellipse cx="310" cy="132" rx="11" ry="15" fill="var(--rapport-color)"/>
+                <!-- Dissociation Thought Cloud -->
+                <g class="anim-bubble">
+                  <rect x="195" y="42" width="128" height="30" rx="15" fill="var(--bubble-bg)" stroke="var(--bubble-stroke)" stroke-width="1.5"/>
+                  <text x="259" y="61" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--text-primary)">"Everything feels unreal..."</text>
+                </g>
+              </svg>
+            `,
+            choices: [
+              {
+                icon: '🌿',
+                tag: 'Trauma-Informed • 5-4-3-2-1 Grounding',
+                text: 'Guide him to press his feet into the floor and name 3 objects he sees in the room.',
+                deltas: { rapport: 15, ethics: 10, insight: 15 },
+                reaction: 'Aarav’s gaze sharpens as he names the green plant, window frame, and rug; his breathing slows.',
+                conceptTitle: 'Sensory Grounding & Orienting Response',
+                conceptBody: 'Exteroceptive sensory naming interrupts dissociative freeze by re-engaging prefrontal cortical networks.'
+              },
+              {
+                icon: '🛡️',
+                tag: 'Ethics • Confidentiality & Safety Check',
+                text: 'Reassure him his session is strictly confidential and calmly check current physical safety.',
+                deltas: { rapport: 10, ethics: 20, insight: 10 },
+                reaction: 'Hearing explicit APA confidentiality boundaries eases his fear of workplace exposure.',
+                conceptTitle: 'APA Standard 4.01: Confidentiality & Risk Check',
+                conceptBody: 'Clear privacy assurances paired with calm safety inquiry stabilize acute distress.'
+              },
+              {
+                icon: '📋',
+                tag: 'Premature • Long Psychometric Battery',
+                text: 'Hand him a 60-item personality questionnaire while he is actively dissociating.',
+                deltas: { rapport: -15, ethics: -10, insight: -10 },
+                reaction: 'Aarav stares blankly at the blurred lines of text, unable to process cognitive items.',
+                conceptTitle: 'Assessment Validity During Acute Arousal',
+                conceptBody: 'Administering self-report inventories during acute dissociation compromises test validity and rapport.'
+              }
+            ]
+          },
+          {
+            location: '🌱 Consultation Room 4B • Collaborative Plan',
+            speaker: 'Aarav (24) • Grounded & Engaged',
+            caption: '"I feel back in the room now. Do I have to quit my engineering job, or can we retrain how I react?"',
+            hotspots: [
+              {
+                id: 'hs_smile',
+                x: 136,
+                y: 92,
+                icon: '😊',
+                title: 'Affective Shift: Softened Brow & Eye Contact',
+                desc: 'Restored ventral-vagal social engagement—upright posture, steady breathing, and collaborative curiosity.'
+              },
+              {
+                id: 'hs_ladder',
+                x: 278,
+                y: 122,
+                icon: '🪜',
+                title: 'Clinical Artifact: Graded Exposure Hierarchy',
+                desc: 'Stepwise SUDS ladder from opening laptop offline (20/100) to joining live stand-up calls (75/100).'
+              }
+            ],
+            svgMarkup: `
+              <svg viewBox="0 0 400 250" xmlns="http://www.w3.org/2000/svg">
+                <rect width="400" height="192" fill="var(--scene-sky-top)"/>
+                <rect y="192" width="400" height="58" fill="var(--scene-floor)"/>
+                <!-- Warm Sunbeam through Window -->
+                <polygon points="30,28 106,28 165,192 55,192" fill="var(--gold-star)" fill-opacity="0.08"/>
+                <rect x="28" y="26" width="80" height="88" rx="8" fill="var(--scene-sky-bot)" stroke="var(--scene-furniture)" stroke-width="3"/>
+                <!-- Chair -->
+                <rect x="94" y="122" width="84" height="72" rx="14" fill="var(--scene-furniture)"/>
+                <!-- Aarav Upright & Engaged -->
+                <g class="anim-breathe">
+                  <path d="M114 126 C114 110, 158 110, 158 126 L162 172 L110 172 Z" fill="var(--sage-accent)"/>
+                  <circle cx="136" cy="92" r="20" fill="var(--skin-tone)"/>
+                  <path d="M116 90 C116 72, 156 72, 156 90 C148 80, 124 80, 116 90 Z" fill="var(--hair-dark)"/>
+                  <circle cx="129" cy="92" r="2" fill="var(--hair-dark)"/>
+                  <circle cx="143" cy="92" r="2" fill="var(--hair-dark)"/>
+                  <path d="M129 101 Q136 106 143 101" stroke="var(--hair-dark)" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+                </g>
+                <!-- Whiteboard / Exposure Ladder -->
+                <rect x="236" y="48" width="126" height="114" rx="10" fill="var(--card-elevated)" stroke="var(--sage-mint)" stroke-width="2"/>
+                <text x="299" y="68" text-anchor="middle" font-size="9.5" font-weight="800" fill="var(--gold-star)">EXPOSURE LADDER</text>
+                <rect x="252" y="78" width="94" height="16" rx="5" fill="var(--sage-pill)"/>
+                <text x="299" y="89" text-anchor="middle" font-size="8.5" font-weight="700" fill="var(--text-primary)">Step 3: Live Call (75)</text>
+                <rect x="252" y="100" width="94" height="16" rx="5" fill="var(--sage-pill)"/>
+                <text x="299" y="111" text-anchor="middle" font-size="8.5" font-weight="700" fill="var(--text-primary)">Step 2: Slack Ping (45)</text>
+                <rect x="252" y="122" width="94" height="16" rx="5" fill="var(--sage-accent)"/>
+                <text x="299" y="133" text-anchor="middle" font-size="8.5" font-weight="800" fill="#FFFFFF">Step 1: Open Laptop (20)</text>
+              </svg>
+            `,
+            choices: [
+              {
+                icon: '🪜',
+                tag: 'CBT • Graded In-Vivo Exposure',
+                text: 'Co-design a stepwise exposure hierarchy starting with opening his laptop in a calm state.',
+                deltas: { rapport: 15, ethics: 10, insight: 15 },
+                reaction: 'Aarav nods eagerly: "A structured ladder I can actually test—see you next Thursday."',
+                conceptTitle: 'Inhibitory Learning & Graded Exposure',
+                conceptBody: 'Graduated exposure disconfirms threat expectancies without reinforcing avoidant safety behaviors.'
+              },
+              {
+                icon: '📘',
+                tag: 'Psychoeducation • Autonomic Loop',
+                text: 'Map the sympathetic fight-or-flight loop together so he understands why hyperventilation numbs hands.',
+                deltas: { rapport: 15, ethics: 10, insight: 10 },
+                reaction: 'Understanding the harmless CO₂ drop removes his fear of an impending heart attack.',
+                conceptTitle: 'Cognitive Reappraisal via Psychoeducation',
+                conceptBody: 'Demystifying benign autonomic sensations breaks Clark’s catastrophic panic cycle.'
+              },
+              {
+                icon: '🚫',
+                tag: 'Avoidance • Total Work Ban',
+                text: 'Order him to avoid all computers for 3 months so he never feels triggered again.',
+                deltas: { rapport: -10, ethics: -15, insight: -15 },
+                reaction: 'Total avoidance confirms his fear that laptops are dangerous, worsening panic chronicity.',
+                conceptTitle: 'Iatrogenic Avoidance Reinforcement',
+                conceptBody: 'Prolonged escape prevents extinction and maintains conditioned fear responses.'
+              }
+            ]
+          }
+        ]
+      },
+
+      // -----------------------------------------------------------------------
+      // STORY 2: THE MIRROR ROOM (RESEARCH & SOCIAL PSYCHOLOGY — 3 SCENES)
+      // -----------------------------------------------------------------------
+      {
+        id: 'mirror_room',
+        title: 'The Mirror Room',
+        track: 'Research & Social Psych',
+        emoji: '🔬',
+        summary: 'Spot experimenter expectancy cues, demand characteristics, and IRB withdrawal ethics in a lab.',
+        scenes: [
+          {
+            location: '🔬 Cognitive Lab 2A • Observation Booth',
+            speaker: 'Research Assistant (RA) • Double-Blind Trial',
+            caption: '"Look how much faster the Experimental group is reacting—I lean in and smile whenever they get a trial right!"',
+            hotspots: [
+              {
+                id: 'hs_folder',
+                x: 112,
+                y: 158,
+                icon: '📁',
+                title: 'Blinding Breach: Exposed Condition Folder',
+                desc: 'The folder clearly reads "EXPERIMENTAL GROUP", breaking double-blind masking.'
+              },
+              {
+                id: 'hs_smile',
+                x: 154,
+                y: 92,
+                icon: '😊',
+                title: 'Non-Verbal Cue: Differential Warmth & Nodding',
+                desc: 'Subtle postural leaning and smiling selectively reinforce one group (Rosenthal Expectancy Effect).'
+              },
+              {
+                id: 'hs_screen',
+                x: 288,
+                y: 118,
+                icon: '🖥️',
+                title: 'Artifactual RT Drop: −95 ms Bias',
+                desc: 'Interpersonal expectancy cues artificially inflate reaction-time differences between groups.'
+              }
+            ],
+            svgMarkup: `
+              <svg viewBox="0 0 400 250" xmlns="http://www.w3.org/2000/svg">
+                <rect width="400" height="188" fill="var(--scene-wall)"/>
+                <rect y="188" width="400" height="62" fill="var(--scene-floor)"/>
+                <!-- One-Way Observation Window -->
+                <rect x="215" y="34" width="155" height="106" rx="10" fill="var(--scene-sky-top)" stroke="var(--sage-mint)" stroke-width="2.5"/>
+                <!-- Participant Silhouette inside Booth -->
+                <circle cx="292" cy="84" r="16" fill="var(--sage-accent)"/>
+                <path d="M270 138 C270 112, 314 112, 314 138 Z" fill="var(--sage-accent)"/>
+                <rect x="266" y="106" width="52" height="28" rx="4" fill="var(--card-elevated)" stroke="var(--gold-star)" stroke-width="1.5"/>
+                <text x="292" y="123" text-anchor="middle" font-size="9" font-weight="800" fill="var(--gold-star)">RT: -95ms</text>
+                <!-- Desk -->
+                <rect x="44" y="164" width="150" height="36" rx="8" fill="var(--scene-furniture)"/>
+                <!-- Exposed Folder on Desk -->
+                <rect x="74" y="148" width="66" height="16" rx="4" fill="var(--gold-star)"/>
+                <text x="107" y="159" text-anchor="middle" font-size="7.5" font-weight="900" fill="#141D19">EXP GROUP</text>
+                <!-- RA Leaning Forward & Smiling -->
+                <g class="anim-breathe">
+                  <path d="M132 124 C136 108, 174 108, 176 124 L178 164 L128 164 Z" fill="var(--sage-accent)"/>
+                  <circle cx="155" cy="92" r="19" fill="var(--skin-tone)"/>
+                  <path d="M136 88 C136 72, 174 72, 174 88 Z" fill="var(--hair-dark)"/>
+                  <circle cx="149" cy="91" r="2" fill="var(--hair-dark)"/>
+                  <circle cx="162" cy="91" r="2" fill="var(--hair-dark)"/>
+                  <path d="M149 99 Q156 106 163 99" stroke="var(--hair-dark)" stroke-width="2" fill="none"/>
+                </g>
+              </svg>
+            `,
+            choices: [
+              {
+                icon: '🕶️',
+                tag: 'Methodology • Double-Blind Restoration',
+                text: 'Re-mask condition codes and switch instructions to standardized automated audio prompts.',
+                deltas: { rapport: 10, ethics: 15, insight: 20 },
+                reaction: 'Automating instructions and blinding folders removes interpersonal expectancy cues cleanly.',
+                conceptTitle: 'Robert Rosenthal: Experimenter Expectancy Effect',
+                conceptBody: 'Double-blinding and standardized delivery prevent experimenters from unconsciously cueing desired results.'
+              },
+              {
+                icon: '🎓',
+                tag: 'Supervision • Pygmalion Coaching',
+                text: 'Review the video neutrally with the RA to illustrate subtle non-verbal experimenter bias.',
+                deltas: { rapport: 15, ethics: 10, insight: 15 },
+                reaction: 'The RA is amazed: "I had no idea my posture changed between groups!"',
+                conceptTitle: 'Observer & Expectancy Bias Control',
+                conceptBody: 'Training research staff in standardized neutral demeanor protects internal validity.'
+              },
+              {
+                icon: '📈',
+                tag: 'Bias • Keep Inflated Effect',
+                text: 'Leave the folder exposed since larger reaction-time gaps help reach p < .05 faster.',
+                deltas: { rapport: -5, ethics: -25, insight: -15 },
+                reaction: 'Knowingly retaining experimenter-induced artifacts compromises scientific integrity.',
+                conceptTitle: 'Artifactual Validity Threat',
+                conceptBody: 'Uncontrolled expectancy effects confound the independent variable with experimenter behavior.'
+              }
+            ]
+          },
+          {
+            location: '📝 Lab Waiting Area • Consent Form',
+            speaker: 'Participant #29 • Undergraduate Volunteer',
+            caption: '"I read the title on the wall poster—you’re testing if negative words slow us down, so I tried to pause on them!"',
+            hotspots: [
+              {
+                id: 'hs_poster',
+                x: 84,
+                y: 72,
+                icon: '🪧',
+                title: 'Environmental Leak: Hypothesis Wall Poster',
+                desc: 'A visible recruitment flyer reveals the exact experimental prediction to waiting participants.'
+              },
+              {
+                id: 'hs_wink',
+                x: 248,
+                y: 96,
+                icon: '😉',
+                title: 'Participant Role: "Good Subject" Effect',
+                desc: 'Participant infers the hypothesis and alters responses to confirm the researcher’s expectation (Orne).'
+              }
+            ],
+            svgMarkup: `
+              <svg viewBox="0 0 400 250" xmlns="http://www.w3.org/2000/svg">
+                <rect width="400" height="190" fill="var(--scene-wall)"/>
+                <rect y="190" width="400" height="60" fill="var(--scene-floor)"/>
+                <!-- Leaked Hypothesis Poster on Wall -->
+                <rect x="44" y="34" width="86" height="78" rx="6" fill="var(--card-elevated)" stroke="var(--gold-star)" stroke-width="2"/>
+                <text x="87" y="54" text-anchor="middle" font-size="8" font-weight="800" fill="var(--gold-star)">STUDY HYPOTHESIS</text>
+                <line x1="56" y1="64" x2="118" y2="64" stroke="var(--text-secondary)" stroke-width="2"/>
+                <line x1="56" y1="76" x2="112" y2="76" stroke="var(--text-secondary)" stroke-width="2"/>
+                <line x1="56" y1="88" x2="104" y2="88" stroke="var(--text-secondary)" stroke-width="2"/>
+                <!-- Participant Holding Clipboard -->
+                <g class="anim-breathe">
+                  <path d="M224 126 C224 110, 272 110, 272 126 L276 190 L220 190 Z" fill="var(--sage-accent)"/>
+                  <circle cx="248" cy="92" r="20" fill="var(--skin-tone)"/>
+                  <path d="M228 90 C228 70, 268 70, 268 90 Z" fill="var(--hair-dark)"/>
+                  <circle cx="241" cy="92" r="2" fill="var(--hair-dark)"/>
+                  <path d="M251 92 L257 92" stroke="var(--hair-dark)" stroke-width="2"/>
+                  <path d="M242 101 Q248 106 254 101" stroke="var(--hair-dark)" stroke-width="1.8" fill="none"/>
+                </g>
+                <!-- Thought Bubble -->
+                <g class="anim-bubble">
+                  <rect x="152" y="28" width="176" height="28" rx="14" fill="var(--bubble-bg)" stroke="var(--bubble-stroke)" stroke-width="1.5"/>
+                  <text x="240" y="46" text-anchor="middle" font-size="10" font-weight="700" fill="var(--text-primary)">"I’ll slow down to help their data!"</text>
+                </g>
+              </svg>
+            `,
+            choices: [
+              {
+                icon: '🎭',
+                tag: 'Methodology • Cover Story & Funnel Debrief',
+                text: 'Remove the hallway poster, use a neutral cover story, and add a post-task Funnel Debriefing.',
+                deltas: { rapport: 10, ethics: 15, insight: 20 },
+                reaction: 'Participants now respond naturally, and your funnel debriefing tracks any residual hypothesis guessing.',
+                conceptTitle: 'Martin Orne: Demand Characteristics',
+                conceptBody: 'Demand characteristics occur when environmental cues reveal the hypothesis, triggering "good subject" compliance.'
+              },
+              {
+                icon: '📊',
+                tag: 'Psychometrics • Manipulation Check',
+                text: 'Log hypothesis-aware trials separately for sensitivity analysis rather than mixing them blindly.',
+                deltas: { rapport: 10, ethics: 10, insight: 15 },
+                reaction: 'Separating aware vs. naive participants preserves analytical transparency.',
+                conceptTitle: 'Post-Experimental Awareness Check',
+                conceptBody: 'Systematic funnel questioning detects demand effects without contaminating naive participants.'
+              },
+              {
+                icon: '🙈',
+                tag: 'Neglect • Keep Poster Up',
+                text: 'Keep the poster up and include intentionally slowed trials in the main ANOVA.',
+                deltas: { rapport: -5, ethics: -20, insight: -15 },
+                reaction: 'Confounding genuine cognitive slowing with conscious compliance invalidates construct validity.',
+                conceptTitle: 'Construct Validity Threat',
+                conceptBody: 'Demand artifacts masquerade as true experimental effects.'
+              }
+            ]
+          },
+          {
+            location: '🛑 Testing Booth 3 • Mid-Trial Pause',
+            speaker: 'Participant #42 • Course Credit Volunteer',
+            caption: '"One of the negative words reminded me of a recent family accident. I want to stop now—will I lose my credit?"',
+            hotspots: [
+              {
+                id: 'hs_pause',
+                x: 132,
+                y: 146,
+                icon: '⏸️',
+                title: 'Hardware Signal: Emergency Stop Pressed',
+                desc: 'Participant exercised voluntary autonomy mid-session due to acute emotional distress.'
+              },
+              {
+                id: 'hs_distress',
+                x: 245,
+                y: 94,
+                icon: '💧',
+                title: 'Affective Cue: Flushed Face & Tearfulness',
+                desc: 'Visible autonomic distress requires immediate cessation and supportive debriefing.'
+              }
+            ],
+            svgMarkup: `
+              <svg viewBox="0 0 400 250" xmlns="http://www.w3.org/2000/svg">
+                <rect width="400" height="190" fill="var(--scene-wall)"/>
+                <rect y="190" width="400" height="60" fill="var(--scene-floor)"/>
+                <!-- Desk & Pause Monitor -->
+                <rect x="75" y="160" width="120" height="32" rx="7" fill="var(--scene-furniture)"/>
+                <rect x="92" y="108" width="84" height="52" rx="8" fill="var(--card-elevated)" stroke="var(--danger-color)" stroke-width="2"/>
+                <text x="134" y="138" text-anchor="middle" font-size="11" font-weight="800" fill="var(--danger-color)">⏸ PAUSED</text>
+                <!-- Distressed Participant -->
+                <g class="anim-breathe">
+                  <path d="M222 126 C222 110, 268 110, 268 126 L272 190 L218 190 Z" fill="var(--sage-accent)"/>
+                  <circle cx="245" cy="92" r="20" fill="var(--skin-tone)"/>
+                  <path d="M225 90 C225 70, 265 70, 265 90 Z" fill="var(--hair-dark)"/>
+                  <path d="M235 89 L242 91 M255 89 L248 91" stroke="var(--hair-dark)" stroke-width="1.8"/>
+                  <circle cx="239" cy="94" r="1.8" fill="var(--hair-dark)"/>
+                  <circle cx="251" cy="94" r="1.8" fill="var(--hair-dark)"/>
+                  <path d="M240 104 Q245 100 250 104" stroke="var(--hair-dark)" stroke-width="1.6" fill="none"/>
+                </g>
+              </svg>
+            `,
+            choices: [
+              {
+                icon: '⚖️',
+                tag: 'Ethics • Unconditional Withdrawal & Credit',
+                text: 'Stop immediately, grant full credit, delete partial data if requested, and offer supportive debriefing.',
+                deltas: { rapport: 15, ethics: 25, insight: 15 },
+                reaction: 'She exhales in relief: "Thank you for respecting my decision." You log an IRB welfare note.',
+                conceptTitle: 'APA Standard 8.02 & 8.08: Right to Withdraw',
+                conceptBody: 'Participants have an unconditional right to withdraw at any point without penalty or loss of promised credit.'
+              },
+              {
+                icon: '💚',
+                tag: 'Ethics • Beneficence & Counseling Referral',
+                text: 'End the trial immediately, award full credit, and share campus counseling support contacts.',
+                deltas: { rapport: 15, ethics: 20, insight: 15 },
+                reaction: 'She takes the counseling card gratefully and leaves feeling grounded and respected.',
+                conceptTitle: 'Beneficence & Non-Maleficence in Research',
+                conceptBody: 'Participant psychological welfare always overrides data completion.'
+              },
+              {
+                icon: '⚠️',
+                tag: 'Coercion • Withhold Half Credit',
+                text: 'Urge her to endure the last 3 minutes or else receive only half course credit.',
+                deltas: { rapport: -20, ethics: -30, insight: -15 },
+                reaction: 'Conditioning promised compensation on enduring distress violates IRB informed consent rules.',
+                conceptTitle: 'Undue Coercion & Autonomy Breach',
+                conceptBody: 'Penalizing withdrawal invalidates voluntary consent under APA and ICMR codes.'
+              }
+            ]
+          }
+        ]
+      },
+
+      // -----------------------------------------------------------------------
+      // STORY 3: THE CLASSROOM STORM (BEHAVIORAL & ABA — 3 ILLUSTRATED SCENES)
+      // -----------------------------------------------------------------------
+      {
+        id: 'classroom_storm',
+        title: 'The Classroom Storm',
+        track: 'Behavioral & ABA',
+        emoji: '🏫',
+        summary: 'Spot escape-maintained behavior, build Functional Communication Training, and handle an extinction burst.',
+        scenes: [
+          {
+            location: '🏫 Grade 5 Classroom • 09:30 Reading Block',
+            speaker: 'Mrs. Sharma • Grade 5 Teacher',
+            caption: '"Every morning at 9:30 when I hand out reading worksheets, Kabir shouts—and even when I send him outside, he does it again!"',
+            hotspots: [
+              {
+                id: 'hs_worksheet',
+                x: 112,
+                y: 162,
+                icon: '📄',
+                title: 'Antecedent (SD): Timed Dense Reading Passage',
+                desc: 'Timed phonological decoding triggers task frustration and serves as an Establishing Operation (EO) for escape.'
+              },
+              {
+                id: 'hs_shout',
+                x: 146,
+                y: 92,
+                icon: '🗣️',
+                title: 'Behavior: Pencil Sweep & Shouting',
+                desc: 'High-intensity disruptive topography reliably precedes removal from the classroom.'
+              },
+              {
+                id: 'hs_door',
+                x: 332,
+                y: 96,
+                icon: '🚪',
+                title: 'Consequence: Corridor Removal = Task Escape',
+                desc: 'Sending Kabir outside terminates the aversive reading worksheet—negatively reinforcing outbursts!'
+              }
+            ],
+            svgMarkup: `
+              <svg viewBox="0 0 400 250" xmlns="http://www.w3.org/2000/svg">
+                <rect width="400" height="190" fill="var(--scene-wall)"/>
+                <rect y="190" width="400" height="60" fill="var(--scene-floor)"/>
+                <!-- Classroom Chalkboard -->
+                <rect x="28" y="26" width="160" height="74" rx="8" fill="var(--sage-pill)" stroke="var(--scene-furniture)" stroke-width="3"/>
+                <text x="108" y="56" text-anchor="middle" font-size="10" font-weight="800" fill="var(--text-primary)">09:30 TIMED READING</text>
+                <text x="108" y="74" text-anchor="middle" font-size="9" fill="var(--gold-star)">⏱ 10 Minutes</text>
+                <!-- Classroom Exit Door -->
+                <rect x="302" y="42" width="64" height="148" rx="6" fill="var(--scene-furniture)" stroke="var(--sage-mint)" stroke-width="2"/>
+                <circle cx="314" cy="118" r="3.5" fill="var(--gold-star)"/>
+                <text x="334" y="72" text-anchor="middle" font-size="8.5" font-weight="800" fill="var(--gold-star)">CORRIDOR</text>
+                <!-- Student Desk & Torn Worksheet -->
+                <rect x="86" y="156" width="96" height="36" rx="7" fill="var(--scene-furniture)"/>
+                <polygon points="96,156 126,156 122,146 92,146" fill="#FFFFFF" stroke="var(--danger-color)" stroke-width="1.5"/>
+                <!-- Kabir Shouting -->
+                <g class="anim-tap">
+                  <path d="M126 124 C126 108, 166 108, 166 124 L170 156 L122 156 Z" fill="var(--sage-accent)"/>
+                  <circle cx="146" cy="92" r="19" fill="var(--skin-tone)"/>
+                  <path d="M127 88 C127 70, 165 70, 165 88 Z" fill="var(--hair-dark)"/>
+                  <path d="M137 88 L144 92 M155 88 L148 92" stroke="var(--hair-dark)" stroke-width="2"/>
+                  <ellipse cx="146" cy="102" rx="5" ry="4" fill="var(--danger-color)"/>
+                </g>
+              </svg>
+            `,
+            choices: [
+              {
+                icon: '🔄',
+                tag: 'ABA • Functional ABC Analysis',
+                text: 'Show Mrs. Sharma that corridor removal terminates the reading task, negatively reinforcing shouting.',
+                deltas: { rapport: 10, ethics: 10, insight: 20 },
+                reaction: 'Mrs. Sharma gasps: "I thought time-out was punishing him, yet it actually gave him escape!"',
+                conceptTitle: 'B.F. Skinner: Negative Reinforcement (Escape)',
+                conceptBody: 'Removing an aversive demand contingent on problem behavior strengthens that behavior via negative reinforcement.'
+              },
+              {
+                icon: '🔍',
+                tag: 'Consultation • Antecedent Comparison',
+                text: 'Ask how Kabir behaves during oral storytelling or art versus timed silent reading.',
+                deltas: { rapport: 15, ethics: 5, insight: 15 },
+                reaction: '"In oral discussions he shines! It’s only dense silent reading under a stopwatch."',
+                conceptTitle: 'Discriminative Stimuli & Setting Events',
+                conceptBody: 'Comparing high-rate vs. zero-rate contexts isolates the exact aversive antecedent trigger.'
+              },
+              {
+                icon: '📢',
+                tag: 'Punitive • Public Reprimand',
+                text: 'Have him stand at the front of the room to apologize whenever he drops his pencil box.',
+                deltas: { rapport: -15, ethics: -20, insight: -15 },
+                reaction: 'Public shaming escalates distress while still letting him avoid the reading task.',
+                conceptTitle: 'Topography vs. Function Fallacy',
+                conceptBody: 'Interventions ignoring operant function fail to reduce escape-maintained behavior.'
+              }
+            ]
+          },
+          {
+            location: '🟩 Grade 5 Desk • Replacement Skill Design',
+            speaker: 'Kabir (10) • Holding Green Help/Break Card',
+            caption: '"Wait—if the paragraph is too hard, I just tap this green card and you’ll help me chunk it instead of sending me out?"',
+            hotspots: [
+              {
+                id: 'hs_card',
+                x: 118,
+                y: 146,
+                icon: '🟩',
+                title: 'FCT Tool: Functional Communication Card',
+                desc: 'Provides a low-effort, socially appropriate mand ("Help / 2-Min Break") accessing the exact same function.'
+              },
+              {
+                id: 'hs_chunk',
+                x: 256,
+                y: 136,
+                icon: '✂️',
+                title: 'Antecedent Support: Chunked 3-Line Passage',
+                desc: 'Reducing passage length acts as an Abolishing Operation (AO), lowering frustration before it peaks.'
+              }
+            ],
+            svgMarkup: `
+              <svg viewBox="0 0 400 250" xmlns="http://www.w3.org/2000/svg">
+                <rect width="400" height="190" fill="var(--scene-sky-top)"/>
+                <rect y="190" width="400" height="60" fill="var(--scene-floor)"/>
+                <!-- Desk -->
+                <rect x="84" y="156" width="212" height="36" rx="8" fill="var(--scene-furniture)"/>
+                <!-- Green FCT Help Card -->
+                <rect x="98" y="136" width="44" height="20" rx="5" fill="var(--rapport-color)" stroke="#FFFFFF" stroke-width="1.5"/>
+                <text x="120" y="149" text-anchor="middle" font-size="8" font-weight="900" fill="#141D19">HELP ✋</text>
+                <!-- Chunked Reading Strip -->
+                <rect x="218" y="124" width="68" height="32" rx="5" fill="var(--card-elevated)" stroke="var(--sage-mint)" stroke-width="1.5"/>
+                <text x="252" y="138" text-anchor="middle" font-size="7.5" font-weight="800" fill="var(--text-primary)">3-LINE CHUNK</text>
+                <text x="252" y="149" text-anchor="middle" font-size="7" fill="var(--gold-star)">✓ Untimed</text>
+                <!-- Kabir Smiling & Curious -->
+                <g class="anim-breathe">
+                  <path d="M156 124 C156 108, 198 108, 198 124 L202 156 L152 156 Z" fill="var(--sage-accent)"/>
+                  <circle cx="177" cy="92" r="19" fill="var(--skin-tone)"/>
+                  <path d="M158 88 C158 70, 196 70, 196 88 Z" fill="var(--hair-dark)"/>
+                  <circle cx="171" cy="91" r="2" fill="var(--hair-dark)"/>
+                  <circle cx="183" cy="91" r="2" fill="var(--hair-dark)"/>
+                  <path d="M171 100 Q177 105 183 100" stroke="var(--hair-dark)" stroke-width="1.8" fill="none"/>
+                </g>
+              </svg>
+            `,
+            choices: [
+              {
+                icon: '🟩',
+                tag: 'ABA • Functional Communication Training (FCT)',
+                text: 'Implement the desk "Help / 2-Min Break" card paired with chunked 3-line reading strips.',
+                deltas: { rapport: 15, ethics: 15, insight: 20 },
+                reaction: 'Kabir taps the green card in practice and beams when Mrs. Sharma immediately kneels to assist.',
+                conceptTitle: 'Carr & Durand: Functional Communication Training',
+                conceptBody: 'FCT teaches an adaptive communicative mand that produces the exact functional reinforcer as the problem behavior.'
+              },
+              {
+                icon: '⭐',
+                tag: 'ABA • DRA & Praise Reinforcement',
+                text: 'Deliver immediate praise and brief break intervals contingent on using the card or finishing 3 lines.',
+                deltas: { rapport: 15, ethics: 10, insight: 15 },
+                reaction: 'Reinforcing alternative communication rapidly shifts response allocation away from outbursts.',
+                conceptTitle: 'Differential Reinforcement of Alternative Behavior (DRA)',
+                conceptBody: 'DRA strengthens a functional replacement response while placing problem behavior on extinction.'
+              },
+              {
+                icon: '🧊',
+                tag: 'Ethics Violation • Extinction Alone',
+                text: 'Remove the Help card and simply ignore all shouting without teaching any replacement skill.',
+                deltas: { rapport: -15, ethics: -20, insight: -10 },
+                reaction: 'Extinction without a replacement skill violates behavioral ethics and triggers severe escalation.',
+                conceptTitle: 'Fair Pair Rule in Behavioral Ethics',
+                conceptBody: 'Never eliminate a functional behavior without simultaneously teaching an adaptive replacement.'
+              }
+            ]
+          },
+          {
+            location: '⚡ Day 3 Classroom • Sudden Extinction Burst',
+            speaker: 'Mrs. Sharma • Day 3 Harder Paragraph',
+            caption: '"He used the card twice, but on a harder paragraph he just shouted louder than last week! Should I send him out?"',
+            hotspots: [
+              {
+                id: 'hs_burst',
+                x: 146,
+                y: 84,
+                icon: '📈',
+                title: 'Behavioral Law: Acute Extinction Burst',
+                desc: 'A temporary spike in loudness/frequency when previously reinforced escape stops paying off.'
+              },
+              {
+                id: 'hs_card_prompt',
+                x: 108,
+                y: 146,
+                icon: '👉',
+                title: 'Visual Prompt: Pointing to the FCT Card',
+                desc: 'Silently gesturing to the Help card redirects behavior without reinforcing shouting.'
+              }
+            ],
+            svgMarkup: `
+              <svg viewBox="0 0 400 250" xmlns="http://www.w3.org/2000/svg">
+                <rect width="400" height="190" fill="var(--scene-wall)"/>
+                <rect y="190" width="400" height="60" fill="var(--scene-floor)"/>
+                <!-- Extinction Burst Graph on Wall -->
+                <rect x="256" y="32" width="114" height="72" rx="8" fill="var(--card-elevated)" stroke="var(--gold-star)" stroke-width="1.8"/>
+                <text x="313" y="47" text-anchor="middle" font-size="8" font-weight="800" fill="var(--gold-star)">EXTINCTION BURST</text>
+                <polyline points="268,90 288,86 304,56 322,88 356,94" fill="none" stroke="var(--rapport-color)" stroke-width="2.5" stroke-linecap="round"/>
+                <circle cx="304" cy="56" r="3.5" fill="var(--danger-color)"/>
+                <!-- Desk & Prompted Help Card -->
+                <rect x="78" y="156" width="130" height="36" rx="8" fill="var(--scene-furniture)"/>
+                <rect x="90" y="136" width="44" height="20" rx="5" fill="var(--rapport-color)" stroke="var(--gold-star)" stroke-width="2"/>
+                <text x="112" y="149" text-anchor="middle" font-size="8" font-weight="900" fill="#141D19">HELP ✋</text>
+                <!-- Kabir Escalating Momentarily -->
+                <g class="anim-tap">
+                  <path d="M138 124 C138 108, 178 108, 178 124 L182 156 L134 156 Z" fill="var(--sage-accent)"/>
+                  <circle cx="158" cy="92" r="19" fill="var(--skin-tone)"/>
+                  <path d="M139 88 C139 70, 177 70, 177 88 Z" fill="var(--hair-dark)"/>
+                  <path d="M149 88 L156 91 M167 88 L160 91" stroke="var(--hair-dark)" stroke-width="2"/>
+                  <ellipse cx="158" cy="102" rx="4.5" ry="3.5" fill="var(--danger-color)"/>
+                </g>
+              </svg>
+            `,
+            choices: [
+              {
+                icon: '👉',
+                tag: 'ABA • Extinction + FCT Prompt',
+                text: 'Coach Mrs. Sharma to withhold corridor escape and silently point to Kabir’s green Help card.',
+                deltas: { rapport: 15, ethics: 15, insight: 20 },
+                reaction: 'Kabir exhales, taps the green Help card, and Mrs. Sharma praises his communication immediately!',
+                conceptTitle: 'Extinction Burst & Prompted FCT Transfer',
+                conceptBody: 'Withholding reinforcement during an extinction burst while prompting the FCT mand prevents shaping louder outbursts.'
+              },
+              {
+                icon: '🌱',
+                tag: 'ABA • Generalization & Fading Plan',
+                text: 'After he calms, map a gradual fade from the green card to natural hand-raising over 2 weeks.',
+                deltas: { rapport: 15, ethics: 10, insight: 15 },
+                reaction: 'Gradual stimulus fading ensures Kabir succeeds independently across all classes.',
+                conceptTitle: 'Stokes & Baer: Stimulus Fading & Generalization',
+                conceptBody: 'Fading artificial prompts to natural classroom cues maintains durable behavior change.'
+              },
+              {
+                icon: '🚪',
+                tag: 'Trap • Cave In & Send Out',
+                text: 'Send him to the corridor just this once so the rest of the class has quiet.',
+                deltas: { rapport: -10, ethics: -15, insight: -20 },
+                reaction: 'Giving in during an extinction burst shapes higher-intensity shouting via intermittent reinforcement!',
+                conceptTitle: 'Partial Reinforcement Extinction Effect (PREE)',
+                conceptBody: 'Reinforcing an extinction burst teaches the learner that escalating louder succeeds.'
+              }
+            ]
+          }
+        ]
+      }
+    ];
+
+    // =========================================================================
+    // 4. GAME STATE & RENDER ENGINE
+    // =========================================================================
+    const state = {
+      points: loadPoints(),
+      storyIndex: 0,
+      sceneIndex: 0,
+      rapport: 65,
+      ethics: 75,
+      insight: 45,
+      inspectedHotspots: new Set(),
+      choiceLocked: false,
+      takeaways: []
+    };
+
+    function clamp(v) {
+      return Math.max(0, Math.min(100, v));
+    }
+
+    function updateHUD(deltas = null) {
+      document.getElementById('scoreDisplay').textContent = `${state.points} pts`;
+
+      const story = VISUAL_STORIES[state.storyIndex];
+      document.getElementById('storyTitleLabel').textContent = story.title;
+      document.getElementById('panelCounterLabel').textContent = `Panel ${state.sceneIndex + 1}/${story.scenes.length}`;
+
+      document.getElementById('valRapport').textContent = `${state.rapport}%`;
+      document.getElementById('barRapport').style.width = `${state.rapport}%`;
+
+      document.getElementById('valEthics').textContent = `${state.ethics}%`;
+      document.getElementById('barEthics').style.width = `${state.ethics}%`;
+
+      document.getElementById('valInsight').textContent = `${state.insight}%`;
+      document.getElementById('barInsight').style.width = `${state.insight}%`;
+
+      if (deltas) {
+        popDelta('boxRapport', deltas.rapport);
+        popDelta('boxEthics', deltas.ethics);
+        popDelta('boxInsight', deltas.insight);
+      }
+    }
+
+    function popDelta(boxId, delta) {
+      if (!delta) return;
+      const box = document.getElementById(boxId);
+      const tag = document.createElement('span');
+      tag.className = `delta-float ${delta > 0 ? 'delta-pos' : 'delta-neg'}`;
+      tag.textContent = delta > 0 ? `+${delta}%` : `${delta}%`;
+      box.appendChild(tag);
+      setTimeout(() => tag.remove(), 1350);
+    }
+
+    // =========================================================================
+    // 5. LOAD STORY & RENDER ILLUSTRATED SCENE + TAPPABLE SVG HOTSPOTS
+    // =========================================================================
+    function loadStory(storyIdx) {
+      state.storyIndex = storyIdx % VISUAL_STORIES.length;
+      state.sceneIndex = 0;
+      state.rapport = 65;
+      state.ethics = 75;
+      state.insight = 45;
+      state.takeaways = [];
+      renderScene();
+    }
+
+    function renderScene() {
+      const story = VISUAL_STORIES[state.storyIndex];
+      const scene = story.scenes[state.sceneIndex];
+      state.inspectedHotspots = new Set();
+      state.choiceLocked = false;
+
+      updateHUD();
+
+      document.getElementById('sceneLocationBadge').textContent = scene.location;
+      updateHotspotCounter();
+
+      // Reset Clue Popover
+      document.getElementById('clueIcon').textContent = '👆';
+      document.getElementById('clueTitle').textContent = 'Tap Glowing Markers on the Picture';
+      document.getElementById('clueDesc').textContent = 'Inspect body language, micro-expressions, and room triggers (+2 pts & +3% Insight each).';
+
+      // Inject custom SVG artwork + interactive clickable hotspot nodes
+      const stage = document.getElementById('svgStage');
+      stage.innerHTML = scene.svgMarkup;
+      const svgEl = stage.querySelector('svg');
+
+      scene.hotspots.forEach((hs, idx) => {
+        const g = document.createElementNS('http://www.w3.org/2000/svg', 'g');
+        g.setAttribute('class', 'hotspot-group');
+        g.setAttribute('data-hsid', hs.id);
+
+        // Outer pulsing ring
+        const ring = document.createElementNS('http://www.w3.org/2000/svg', 'circle');
+        ring.setAttribute('cx', hs.x);
+        ring.setAttribute('cy', hs.y);
+        ring.setAttribute('r', '9');
+        ring.setAttribute('fill', 'none');
+        ring.setAttribute('stroke', '#F3C64F');
+        ring.setAttribute('stroke-width', '2');
+        ring.setAttribute('class', 'hotspot-ring');
+
+        // Inner tappable badge
+        const core = document.createElementNS('http://www.w3.org/2000/svg', 'circle');
+        core.setAttribute('cx', hs.x);
+        core.setAttribute('cy', hs.y);
+        core.setAttribute('r', '7');
+        core.setAttribute('fill', '#141D19');
+        core.setAttribute('stroke', '#F3C64F');
+        core.setAttribute('stroke-width', '1.8');
+
+        const label = document.createElementNS('http://www.w3.org/2000/svg', 'text');
+        label.setAttribute('x', hs.x);
+        label.setAttribute('y', hs.y + 3.2);
+        label.setAttribute('text-anchor', 'middle');
+        label.setAttribute('font-size', '9');
+        label.setAttribute('font-weight', '900');
+        label.setAttribute('fill', '#F3C64F');
+        label.textContent = String(idx + 1);
+
+        // Invisible larger touch target (22px radius for mobile fingers)
+        const hit = document.createElementNS('http://www.w3.org/2000/svg', 'circle');
+        hit.setAttribute('cx', hs.x);
+        hit.setAttribute('cy', hs.y);
+        hit.setAttribute('r', '22');
+        hit.setAttribute('fill', 'transparent');
+
+        g.appendChild(ring);
+        g.appendChild(core);
+        g.appendChild(label);
+        g.appendChild(hit);
+
+        g.addEventListener('click', () => handleHotspotTap(hs, g, core, label));
+        svgEl.appendChild(g);
+      });
+
+      // Comic Caption
+      document.getElementById('captionSpeaker').textContent = scene.speaker;
+      document.getElementById('captionText').textContent = scene.caption;
+
+      // Hide Outcome Panel & Render 3 Action Cards
+      document.getElementById('outcomePanel').classList.remove('visible');
+      const actionsStack = document.getElementById('actionsStack');
+      actionsStack.innerHTML = '';
+
+      scene.choices.forEach((ch, idx) => {
+        const btn = document.createElement('button');
+        btn.className = 'action-card';
+        btn.innerHTML = `
+          <div class="action-icon-box">${ch.icon}</div>
+          <div class="action-content">
+            <span class="action-tag">${ch.tag}</span>
+            <div class="action-label">${ch.text}</div>
+          </div>
+        `;
+        btn.addEventListener('click', () => handleActionChoice(idx));
+        actionsStack.appendChild(btn);
+      });
+
+      document.getElementById('arenaMain').scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function updateHotspotCounter() {
+      const scene = VISUAL_STORIES[state.storyIndex].scenes[state.sceneIndex];
+      document.getElementById('hotspotBadge').textContent =
+        `🔍 Clues ${state.inspectedHotspots.size}/${scene.hotspots.length}`;
+    }
+
+    function handleHotspotTap(hs, groupEl, coreEl, labelEl) {
+      sfx.playHotspotPing();
+
+      document.getElementById('clueIcon').textContent = hs.icon;
+      document.getElementById('clueTitle').textContent = hs.title;
+      document.getElementById('clueDesc').textContent = hs.desc;
+
+      if (!state.inspectedHotspots.has(hs.id)) {
+        state.inspectedHotspots.add(hs.id);
+        groupEl.classList.add('inspected');
+        coreEl.setAttribute('fill', '#3D5A4C');
+        coreEl.setAttribute('stroke', '#34D399');
+        labelEl.setAttribute('fill', '#FFFFFF');
+        labelEl.textContent = '✓';
+
+        state.points += 2;
+        savePoints(state.points);
+        state.insight = clamp(state.insight + 3);
+        updateHUD({ rapport: 0, ethics: 0, insight: 3 });
+        updateHotspotCounter();
+      }
+    }
+
+    // =========================================================================
+    // 6. ACTION CHOICE EVALUATION & EPILOGUE DEBRIEF
+    // =========================================================================
+    function handleActionChoice(choiceIdx) {
+      if (state.choiceLocked) return;
+      state.choiceLocked = true;
+
+      const story = VISUAL_STORIES[state.storyIndex];
+      const scene = story.scenes[state.sceneIndex];
+      const ch = scene.choices[choiceIdx];
+
+      const cards = document.querySelectorAll('#actionsStack .action-card');
+      cards.forEach((c, i) => {
+        c.disabled = true;
+        if (i === choiceIdx) c.classList.add('selected');
+        else c.classList.add('dimmed');
+      });
+
+      state.rapport = clamp(state.rapport + ch.deltas.rapport);
+      state.ethics = clamp(state.ethics + ch.deltas.ethics);
+      state.insight = clamp(state.insight + ch.deltas.insight);
+
+      const netPos = (ch.deltas.rapport + ch.deltas.ethics + ch.deltas.insight) > 0;
+      sfx.playChoiceChime(netPos);
+      updateHUD(ch.deltas);
+
+      state.takeaways.push({
+        panelNum: state.sceneIndex + 1,
+        tag: ch.tag,
+        title: ch.conceptTitle,
+        body: ch.conceptBody
+      });
+
+      // Populate Outcome Panel
+      const deltasEl = document.getElementById('outcomeDeltas');
+      deltasEl.innerHTML = '';
+      [
+        { icon: '🤝', val: ch.deltas.rapport },
+        { icon: '⚖️', val: ch.deltas.ethics },
+        { icon: '💡', val: ch.deltas.insight }
+      ].forEach(d => {
+        if (d.val !== 0) {
+          const span = document.createElement('span');
+          span.className = 'o-pill';
+          span.style.color = d.val > 0 ? 'var(--rapport-color)' : 'var(--danger-color)';
+          span.textContent = `${d.icon} ${d.val > 0 ? '+' + d.val : d.val}%`;
+          deltasEl.appendChild(span);
+        }
+      });
+
+      document.getElementById('outcomeReaction').textContent = ch.reaction;
+      document.getElementById('examConceptTitle').textContent = `UGC NET / CUET-PG: ${ch.conceptTitle}`;
+      document.getElementById('examConceptBody').textContent = ch.conceptBody;
+
+      const nextBtn = document.getElementById('nextSceneBtn');
+      nextBtn.textContent = state.sceneIndex >= story.scenes.length - 1
+        ? 'Complete Story & View Debrief →'
+        : 'Next Illustrated Panel →';
+
+      const panel = document.getElementById('outcomePanel');
+      panel.classList.add('visible');
+
+      requestAnimationFrame(() => {
+        const main = document.getElementById('arenaMain');
+        main.scrollTo({ top: main.scrollHeight, behavior: 'smooth' });
+      });
+    }
+
+    function openEpilogue() {
+      sfx.playStoryComplete();
+      const story = VISUAL_STORIES[state.storyIndex];
+
+      let emoji = '🧠✨';
+      let title = 'Master Clinician';
+      let summary = 'You read subtle visual cues, upheld ethical boundaries, and selected evidence-based interventions.';
+      let bonus = 25;
+
+      if (state.rapport >= 80 && state.ethics >= 80 && state.insight >= 75) {
+        emoji = '🏆🧠';
+        title = 'Master Diagnostician';
+        summary = 'Exceptional synthesis of non-verbal observation, ethical rigor, and evidence-based psychology across all 3 panels.';
+        bonus = 30;
+      } else if (state.ethics >= 85) {
+        emoji = '⚖️🔬';
+        title = 'Principled Scientist-Practitioner';
+        summary = 'You safeguarded client autonomy, informed consent, and methodological rigor under pressure.';
+        bonus = 25;
+      } else if (state.rapport >= 80) {
+        emoji = '🤝🌿';
+        title = 'Empathic Facilitator';
+        summary = 'Your calm attunement and validation built strong psychological safety throughout the encounter.';
+        bonus = 20;
+      } else {
+        emoji = '📘💡';
+        title = 'Reflective Apprentice';
+        summary = 'Solid clinical reasoning—replay to inspect every glowing scene clue and explore optimal therapeutic choices.';
+        bonus = 15;
+      }
+
+      state.points += bonus;
+      savePoints(state.points);
+      updateHUD();
+
+      document.getElementById('epilogueStoryTitle').textContent = story.title;
+      document.getElementById('epilogueBonusPts').textContent = `+${bonus} pts`;
+      document.getElementById('archetypeEmoji').textContent = emoji;
+      document.getElementById('archetypeTitle').textContent = title;
+      document.getElementById('archetypeSummary').textContent = summary;
+
+      document.getElementById('endRapport').textContent = `${state.rapport}%`;
+      document.getElementById('endEthics').textContent = `${state.ethics}%`;
+      document.getElementById('endInsight').textContent = `${state.insight}%`;
+
+      const list = document.getElementById('epilogueTakeaways');
+      list.innerHTML = '';
+      state.takeaways.forEach(item => {
+        const div = document.createElement('div');
+        div.className = 'debrief-card';
+        div.innerHTML = `
+          <div style="font-size: 9.5px; font-weight: 800; color: var(--sage-mint); text-transform: uppercase;">
+            Panel ${item.panelNum} • ${item.tag}
+          </div>
+          <div style="font-weight: 800; color: var(--text-primary); margin: 2px 0;">${item.title}</div>
+          <div style="color: var(--text-secondary);">${item.body}</div>
+        `;
+        list.appendChild(div);
+      });
+
+      document.getElementById('epilogueModal').classList.add('open');
+    }
+
+    // =========================================================================
+    // 7. STORY SELECTOR MODAL & NAVIGATION WIRING
+    // =========================================================================
+    function openStoriesModal() {
+      const list = document.getElementById('storiesList');
+      list.innerHTML = '';
+
+      VISUAL_STORIES.forEach((st, idx) => {
+        const active = idx === state.storyIndex;
+        const btn = document.createElement('button');
+        btn.className = `story-select-card ${active ? 'active' : ''}`;
+        btn.innerHTML = `
+          <div style="display: flex; align-items: center; justify-content: space-between; width: 100%;">
+            <span style="font-size: 10px; font-weight: 800; color: var(--gold-star); text-transform: uppercase;">
+              ${st.emoji} Story ${idx + 1} • 3 Illustrated Panels
+            </span>
+            <span style="font-size: 9.5px; font-weight: 700; padding: 2px 8px; border-radius: 999px; background: var(--sage-pill); color: var(--sage-mint);">
+              ${st.track}
+            </span>
+          </div>
+          <div style="font-size: 15px; font-weight: 800; color: var(--text-primary);">${st.title}</div>
+          <div style="font-size: 11.5px; color: var(--text-secondary); line-height: 1.4;">${st.summary}</div>
+        `;
+        btn.addEventListener('click', () => {
+          sfx.playHotspotPing();
+          document.getElementById('storiesModal').classList.remove('open');
+          document.getElementById('epilogueModal').classList.remove('open');
+          loadStory(idx);
+        });
+        list.appendChild(btn);
+      });
+
+      document.getElementById('storiesModal').classList.add('open');
+    }
+
+    document.getElementById('lightThemeBtn').addEventListener('click', () => applyTheme('light'));
+    document.getElementById('darkThemeBtn').addEventListener('click', () => applyTheme('dark'));
+
+    document.getElementById('sfxBtn').addEventListener('click', () => {
+      sfx.enabled = !sfx.enabled;
+      document.getElementById('sfxIcon').textContent = sfx.enabled ? '🔊' : '🔇';
+      if (sfx.enabled) sfx.playHotspotPing();
+    });
+
+    document.getElementById('nextSceneBtn').addEventListener('click', () => {
+      const story = VISUAL_STORIES[state.storyIndex];
+      if (state.sceneIndex >= story.scenes.length - 1) {
+        openEpilogue();
+      } else {
+        state.sceneIndex++;
+        renderScene();
+      }
+    });
+
+    document.getElementById('backBtn').addEventListener('click', openStoriesModal);
+    document.getElementById('storiesBtn').addEventListener('click', openStoriesModal);
+    document.getElementById('closeStoriesBtn').addEventListener('click', () => {
+      document.getElementById('storiesModal').classList.remove('open');
+    });
+    document.getElementById('resumeStoryBtn').addEventListener('click', () => {
+      document.getElementById('storiesModal').classList.remove('open');
+    });
+
+    document.getElementById('replayStoryBtn').addEventListener('click', () => {
+      document.getElementById('epilogueModal').classList.remove('open');
+      loadStory(state.storyIndex);
+    });
+
+    document.getElementById('nextStoryBtn').addEventListener('click', () => {
+      document.getElementById('epilogueModal').classList.remove('open');
+      loadStory((state.storyIndex + 1) % VISUAL_STORIES.length);
+    });
+
+    window.onload = function () {
+      initTheme();
+      loadStory(0);
+    };
+  </script>
+
+<script id="pl-arcade-bridge">
+(function() {
+  const GAME_ID = 'visual_vignettes';
+  const params = new URLSearchParams(window.location.search);
+  const isEmbedded = params.get('embed') === '1' || window.parent !== window;
+  const urlTheme = params.get('theme');
+  const urlLevel = parseInt(params.get('level') || '0', 10);
+
+  function syncThemeFromUrl() {
+    if (urlTheme === 'light' || urlTheme === 'dark') {
+      if (typeof window.applyTheme === 'function') {
+        window.applyTheme(urlTheme);
+      } else {
+        document.documentElement.classList.toggle('light-theme', urlTheme === 'light');
+      }
+    }
+  }
+
+  function postProgress(scoreDelta, completed) {
+    if (!isEmbedded) return;
+    try {
+      window.parent.postMessage({
+        type: 'pl_arcade_progress',
+        gameId: GAME_ID,
+        level: urlLevel > 0 ? urlLevel : 1,
+        scoreDelta: scoreDelta || 0,
+        completed: !!completed
+      }, '*');
+    } catch (e) {}
+  }
+
+  window.addEventListener('DOMContentLoaded', function() {
+    setTimeout(syncThemeFromUrl, 30);
+    setTimeout(syncThemeFromUrl, 250);
+  });
+  window.addEventListener('load', function() {
+    setTimeout(syncThemeFromUrl, 60);
+
+    // Wire Back button to exit back to Psycholexicon Level Hub when embedded
+    if (isEmbedded) {
+      const backBtn = document.getElementById('backBtn');
+      if (backBtn) {
+        const clone = backBtn.cloneNode(true);
+        backBtn.parentNode.replaceChild(clone, backBtn);
+        clone.addEventListener('click', function(e) {
+          e.preventDefault();
+          e.stopPropagation();
+          try {
+            window.parent.postMessage({ type: 'pl_arcade_back', gameId: GAME_ID }, '*');
+          } catch (err) {}
+        });
+      }
+    }
+
+    // Watch scoreDisplay increases & completion modals to report progressive completion
+    let lastScore = null;
+    const scoreEl = document.getElementById('scoreDisplay');
+    if (scoreEl) {
+      const parsePts = (txt) => parseInt(String(txt || '').replace(/[^0-9-]/g, ''), 10) || 0;
+      lastScore = parsePts(scoreEl.textContent);
+      const obs = new MutationObserver(() => {
+        const cur = parsePts(scoreEl.textContent);
+        if (lastScore !== null && cur > lastScore) {
+          postProgress(cur - lastScore, false);
+        }
+        lastScore = cur;
+      });
+      obs.observe(scoreEl, { childList: true, characterData: true, subtree: true });
+    }
+
+    // Detect round/level completion modals becoming visible
+    const completionIds = ['resultModal', 'breakdownModal', 'recallModal', 'summaryModal', 'boardModal', 'epilogueModal'];
+    completionIds.forEach(id => {
+      const el = document.getElementById(id);
+      if (!el) return;
+      const mObs = new MutationObserver(() => {
+        const isOpen = !el.classList.contains('hidden') && (el.classList.contains('open') || getComputedStyle(el).display !== 'none');
+        if (isOpen) {
+          postProgress(0, true);
+        }
+      });
+      mObs.observe(el, { attributes: true, attributeFilter: ['class', 'style'] });
+    });
+  });
+})();
+</script>
+
+</body>
+</html>

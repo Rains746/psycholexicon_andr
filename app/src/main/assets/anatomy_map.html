@@ -234,24 +234,31 @@
       background: var(--sage-accent);
       border-radius: 999px;
     }
-
-    html, body { width: 100%; height: 100%; overflow: hidden; }
-    .app-shell {
-      width: 100% !important;
-      max-width: 100% !important;
-      height: 100dvh !important;
-      max-height: 100dvh !important;
-      border-radius: 0 !important;
-      border: none !important;
-    }
-    #menuModal, #atlasModal, #resultModal {
-      overflow-y: auto !important;
-    }
-    .arena-container {
-      min-height: 220px;
-    }
-
   </style>
+
+<style id="pl-fullscreen-override">
+  html, body {
+    width: 100% !important;
+    height: 100dvh !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    overflow: hidden !important;
+  }
+  .app-shell {
+    width: 100% !important;
+    max-width: 100% !important;
+    height: 100dvh !important;
+    max-height: 100dvh !important;
+    border-radius: 0 !important;
+    border: none !important;
+    box-shadow: none !important;
+  }
+  .modal-overlay, #menuModal, #atlasModal, #resultModal, #breakdownModal, #codexModal, #gameOverModal, #recallModal, #decksModal, #summaryModal, #drawerModal, #boardModal, #arcadeDrawer {
+    overflow-y: auto !important;
+    -webkit-overflow-scrolling: touch !important;
+  }
+</style>
+
 </head>
 <body>
 
@@ -289,7 +296,7 @@
     <!-- Sub-header: Level Selector, Synaptic Integrity Hearts & SFX Toggle -->
     <div class="px-4 py-2 flex items-center justify-between text-xs text-muted border-b border-subtle bg-deep shrink-0">
       <div class="flex items-center gap-2">
-        <span class="font-semibold text-main">Level <span id="levelNum">1</span><span class="text-muted"> / 120</span></span>
+        <span class="font-semibold text-main">Level <span id="levelNum">1</span><span class="text-muted"> / 50</span></span>
         <span class="opacity-30">|</span>
         <button id="atlasBtn" class="inline-flex items-center gap-1 text-muted hover:opacity-80 bg-card border border-subtle px-2 py-0.5 rounded-full transition">
           <span class="font-bold" style="color: var(--sage-bright);">?</span>
@@ -350,14 +357,14 @@
     </main>
 
     <!-- MODAL 1: Start / Arcade Menu (Matches Psycholexicon UI) -->
-    <div id="menuModal" class="absolute inset-0 bg-overlay backdrop-blur-md z-40 flex flex-col justify-between p-4 gap-3">
+    <div id="menuModal" class="absolute inset-0 bg-overlay backdrop-blur-md z-40 flex flex-col justify-between p-6">
       <div class="flex items-center justify-between">
         <span class="text-xs font-semibold tracking-wider uppercase text-muted">Psycholexicon Arcade</span>
         <span class="text-xs font-bold text-gold bg-card px-2.5 py-1 rounded-full border border-subtle">★ <span id="menuScore">27</span> pts</span>
       </div>
 
       <div class="flex flex-col items-center text-center my-auto">
-        <div class="w-16 h-16 rounded-2xl bg-sage-pill border border-strong flex items-center justify-center shadow-md mb-2 relative">
+        <div class="w-20 h-20 rounded-2xl bg-sage-pill border border-strong flex items-center justify-center shadow-md mb-3.5 relative">
           <span class="serif-brand text-4xl text-main font-bold">Ψ</span>
           <span class="absolute -bottom-2 -right-2 text-2xl drop-shadow">⚔️</span>
         </div>
@@ -366,7 +373,7 @@
         <p class="text-xs italic text-muted mt-1">Read the Clinical Clue. Swipe to Slice the Brain Region.</p>
 
         <!-- How to Play Card -->
-        <div class="w-full bg-card border border-subtle rounded-2xl p-3 mt-3 text-left space-y-2 shadow-sm">
+        <div class="w-full bg-card border border-subtle rounded-2xl p-4 mt-5 text-left space-y-2.5 shadow-sm">
           <div class="text-xs font-bold text-main flex items-center justify-between">
             <span>How Neural Slicer Works</span>
             <span class="text-[10px] px-2 py-0.5 rounded-full bg-sage text-white">Swipe Blade</span>
@@ -642,7 +649,7 @@
     }
 
     function initTheme() {
-      const urlP = new URLSearchParams(window.location.search); const savedTh = urlP.get('theme') || (function(){try{return localStorage.getItem('pl_theme_v1')}catch(e){return ''}})(); const prefersLight = savedTh ? (savedTh === 'light') : (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches);
+      const prefersLight = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches;
       applyTheme(prefersLight ? 'light' : 'dark');
 
       if (window.matchMedia) {
@@ -1714,7 +1721,7 @@
         summaryList.appendChild(row);
       });
 
-      if (won) { try { if (window.parent && window.parent !== window) window.parent.postMessage({ type: 'pl_arcade_progress', gameId: 'anatomy', level: game.level, scoreDelta: 15 + game.lives * 5 }, '*'); } catch (e) {}
+      if (won) {
         sfx.sliceSurge();
         const bonus = 15 + game.lives * 5;
         game.score += bonus;
@@ -1773,10 +1780,6 @@
     });
 
     document.getElementById('backBtn').addEventListener('click', () => {
-      if (!document.getElementById('menuModal').classList.contains('hidden')) {
-        try { if (window.parent && window.parent !== window) window.parent.postMessage({ type: 'pl_arcade_back' }, '*'); } catch (e) {}
-        return;
-      }
       game.paused = true;
       document.getElementById('menuModal').classList.remove('hidden');
     });
@@ -1812,7 +1815,7 @@
 
     document.getElementById('nextLevelBtn').addEventListener('click', () => {
       document.getElementById('resultModal').classList.add('hidden');
-      const nextLvl = game.level < 120 ? game.level + 1 : 1;
+      const nextLvl = game.level < 50 ? game.level + 1 : 1;
       initLevel(nextLvl);
       game.running = true;
       game.paused = false;
@@ -1829,9 +1832,97 @@
       initTheme();
       populateAtlasModal();
       resizeCanvas();
-      const pLvl = parseInt(new URLSearchParams(window.location.search).get('level') || '1', 10) || 1; const pScore = parseInt(new URLSearchParams(window.location.search).get('score') || '27', 10); if (!isNaN(pScore)) game.score = pScore; initLevel(Math.min(120, Math.max(1, pLvl)));
+      initLevel(1);
       requestAnimationFrame(gameLoop);
     };
   </script>
+
+<script id="pl-arcade-bridge">
+(function() {
+  const GAME_ID = 'anatomy_map';
+  const params = new URLSearchParams(window.location.search);
+  const isEmbedded = params.get('embed') === '1' || window.parent !== window;
+  const urlTheme = params.get('theme');
+  const urlLevel = parseInt(params.get('level') || '0', 10);
+
+  function syncThemeFromUrl() {
+    if (urlTheme === 'light' || urlTheme === 'dark') {
+      if (typeof window.applyTheme === 'function') {
+        window.applyTheme(urlTheme);
+      } else {
+        document.documentElement.classList.toggle('light-theme', urlTheme === 'light');
+      }
+    }
+  }
+
+  function postProgress(scoreDelta, completed) {
+    if (!isEmbedded) return;
+    try {
+      window.parent.postMessage({
+        type: 'pl_arcade_progress',
+        gameId: GAME_ID,
+        level: urlLevel > 0 ? urlLevel : 1,
+        scoreDelta: scoreDelta || 0,
+        completed: !!completed
+      }, '*');
+    } catch (e) {}
+  }
+
+  window.addEventListener('DOMContentLoaded', function() {
+    setTimeout(syncThemeFromUrl, 30);
+    setTimeout(syncThemeFromUrl, 250);
+  });
+  window.addEventListener('load', function() {
+    setTimeout(syncThemeFromUrl, 60);
+
+    // Wire Back button to exit back to Psycholexicon Level Hub when embedded
+    if (isEmbedded) {
+      const backBtn = document.getElementById('backBtn');
+      if (backBtn) {
+        const clone = backBtn.cloneNode(true);
+        backBtn.parentNode.replaceChild(clone, backBtn);
+        clone.addEventListener('click', function(e) {
+          e.preventDefault();
+          e.stopPropagation();
+          try {
+            window.parent.postMessage({ type: 'pl_arcade_back', gameId: GAME_ID }, '*');
+          } catch (err) {}
+        });
+      }
+    }
+
+    // Watch scoreDisplay increases & completion modals to report progressive completion
+    let lastScore = null;
+    const scoreEl = document.getElementById('scoreDisplay');
+    if (scoreEl) {
+      const parsePts = (txt) => parseInt(String(txt || '').replace(/[^0-9-]/g, ''), 10) || 0;
+      lastScore = parsePts(scoreEl.textContent);
+      const obs = new MutationObserver(() => {
+        const cur = parsePts(scoreEl.textContent);
+        if (lastScore !== null && cur > lastScore) {
+          postProgress(cur - lastScore, false);
+        }
+        lastScore = cur;
+      });
+      obs.observe(scoreEl, { childList: true, characterData: true, subtree: true });
+    }
+
+    // Detect round/level completion modals becoming visible
+    const completionIds = ['resultModal', 'breakdownModal', 'recallModal', 'summaryModal', 'boardModal', 'epilogueModal'];
+    completionIds.forEach(id => {
+      const el = document.getElementById(id);
+      if (!el) return;
+      const mObs = new MutationObserver(() => {
+        const isOpen = !el.classList.contains('hidden') && (el.classList.contains('open') || getComputedStyle(el).display !== 'none');
+        if (isOpen) {
+          postProgress(0, true);
+        }
+      });
+      mObs.observe(el, { attributes: true, attributeFilter: ['class', 'style'] });
+    });
+  });
+})();
+</script>
+
 </body>
 </html>
