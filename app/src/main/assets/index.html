@@ -288,6 +288,7 @@
       .sm\:flex-row { flex-direction: row; }
       .sm\:items-center { align-items: center; }
       .sm\:grid-cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .sm\:grid-cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
       .sm\:grid-cols-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
       .sm\:p-6 { padding: 1.5rem; }
       .sm\:text-sm { font-size: 0.875rem; line-height: 1.25rem; }
@@ -295,9 +296,196 @@
       .sm\:text-lg { font-size: 1.125rem; line-height: 1.75rem; }
       .sm\:text-2xl { font-size: 1.5rem; line-height: 2rem; }
     }
+
+    /* Cinematic Game Entry */
+    #cinematic-intro {
+      position: fixed;
+      inset: 0;
+      z-index: 90;
+      background: radial-gradient(circle at 50% 45%, rgba(107, 142, 35, 0.16) 0%, rgba(7, 8, 7, 0.98) 58%, #040504 100%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 1.5rem;
+      overflow: hidden;
+      transition: opacity 0.45s ease, visibility 0.45s ease;
+    }
+    #cinematic-intro.intro-done {
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+    }
+    .intro-stage {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 1.5rem;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.45s ease;
+    }
+    .intro-stage.active {
+      opacity: 1;
+    }
+    .pl-emblem {
+      position: relative;
+      width: 118px;
+      height: 118px;
+      border-radius: 1.5rem;
+      background: linear-gradient(145deg, #161d12 0%, #0b0e09 100%);
+      border: 1.5px solid rgba(132, 204, 22, 0.55);
+      box-shadow: 0 0 40px rgba(107, 142, 35, 0.35), inset 0 0 24px rgba(132, 204, 22, 0.12);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      animation: plZoom 1.6s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    .pl-emblem::after {
+      content: "";
+      position: absolute;
+      top: -40%;
+      left: -120%;
+      width: 70%;
+      height: 180%;
+      background: linear-gradient(110deg, transparent 20%, rgba(255, 255, 255, 0.28) 50%, transparent 80%);
+      transform: rotate(18deg);
+      animation: plSheen 1.4s 0.25s ease-out forwards;
+    }
+    .pl-monogram {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 3.1rem;
+      font-weight: 700;
+      letter-spacing: -0.04em;
+      background: linear-gradient(135deg, #f4f5f0 15%, #a3e635 65%, #6b8e23 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      user-select: none;
+    }
+    .pl-studio-label {
+      margin-top: 1.15rem;
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 0.9rem;
+      font-weight: 700;
+      letter-spacing: 0.42em;
+      text-transform: uppercase;
+      color: #cbd5c0;
+      text-indent: 0.42em;
+    }
+    .intro-title {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: clamp(1.85rem, 6.5vw, 3.1rem);
+      font-weight: 700;
+      text-transform: uppercase;
+      color: #f4f5f0;
+      text-align: center;
+      text-shadow: 0 0 28px rgba(132, 204, 22, 0.35);
+      animation: titleSettle 1.1s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+    .intro-slash {
+      height: 3px;
+      width: 0;
+      max-width: 240px;
+      margin: 0.85rem auto;
+      border-radius: 9999px;
+      background: linear-gradient(90deg, transparent, #84cc16, #34d399, transparent);
+      box-shadow: 0 0 14px rgba(132, 204, 22, 0.75);
+      animation: slashExpand 0.9s 0.2s ease-out forwards;
+    }
+    .intro-tagline {
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.3em;
+      text-transform: uppercase;
+      color: #a3b18a;
+      text-align: center;
+      text-indent: 0.3em;
+    }
+    .intro-boot-wrap {
+      position: absolute;
+      bottom: 2.5rem;
+      left: 50%;
+      transform: translateX(-50%);
+      width: min(260px, 78vw);
+      text-align: center;
+    }
+    .intro-boot-track {
+      width: 100%;
+      height: 4px;
+      border-radius: 9999px;
+      background: rgba(255, 255, 255, 0.1);
+      overflow: hidden;
+    }
+    .intro-boot-fill {
+      width: 0%;
+      height: 100%;
+      border-radius: 9999px;
+      background: linear-gradient(90deg, #6b8e23, #84cc16, #34d399);
+      transition: width 1.65s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    #btn-intro-skip {
+      position: absolute;
+      top: 1.15rem;
+      right: 1.15rem;
+      z-index: 95;
+      padding: 0.4rem 0.85rem;
+      border-radius: 9999px;
+      background: rgba(15, 23, 42, 0.65);
+      border: 1px solid rgba(148, 163, 184, 0.28);
+      color: #cbd5e1;
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+    }
+    @keyframes plZoom {
+      0% { transform: scale(0.82); opacity: 0.2; }
+      100% { transform: scale(1.03); opacity: 1; }
+    }
+    @keyframes plSheen {
+      0% { left: -120%; }
+      100% { left: 160%; }
+    }
+    @keyframes titleSettle {
+      0% { letter-spacing: 0.36em; transform: scale(1.06); opacity: 0; }
+      100% { letter-spacing: 0.14em; transform: scale(1); opacity: 1; }
+    }
+    @keyframes slashExpand {
+      0% { width: 0; opacity: 0.2; }
+      100% { width: 220px; opacity: 1; }
+    }
   </style>
 </head>
 <body>
+
+  <!-- CINEMATIC GAME ENTRY -->
+  <div id="cinematic-intro" aria-label="Game Intro">
+    <button id="btn-intro-skip" type="button">Skip ›</button>
+
+    <!-- Stage 1: PL Studio -->
+    <div id="intro-stage-1" class="intro-stage active">
+      <div class="pl-emblem">
+        <span class="pl-monogram">PL</span>
+      </div>
+      <div class="pl-studio-label">PL STUDIO</div>
+    </div>
+
+    <!-- Stage 2: Psycholexicon -->
+    <div id="intro-stage-2" class="intro-stage">
+      <div class="intro-title">PSYCHOLEXICON</div>
+      <div class="intro-slash"></div>
+      <div class="intro-tagline">PSYCHOLOGY MASTERY ARENA</div>
+      <div class="intro-boot-wrap">
+        <div class="intro-boot-track">
+          <div id="intro-boot-fill" class="intro-boot-fill"></div>
+        </div>
+        <p id="intro-boot-text" class="text-xs text-slate-400 mt-2">Entering Arena...</p>
+      </div>
+    </div>
+  </div>
 
   <!-- Top Header -->
   <header id="setup-header" class="hidden w-full border-b bg-slate-950/70 sticky top-0 z-30">
@@ -473,8 +661,8 @@
 
         <!-- Mode Selector (Subscription Only; Free is MCQ) -->
         <div id="mode-section" class="hidden mb-5">
-          <label class="block text-xs font-semibold uppercase tracking-wider text-slate-400 mb-2">Quiz Format</label>
-          <div class="grid grid-cols-2 gap-2.5" id="mode-grid">
+          <label class="block text-xs font-semibold uppercase tracking-wider text-slate-400 mb-2">Study &amp; Quiz Format</label>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5" id="mode-grid">
             <button type="button" data-mode="mcq" class="mode-btn p-3 rounded-xl border text-left bg-olive-600/20 border-olive-500 text-white">
               <div class="text-sm font-bold">UGC NET MCQ</div>
               <div class="text-xs text-slate-300 mt-0.5">4 smart domain-matched options</div>
@@ -482,6 +670,29 @@
             <button type="button" data-mode="recall" class="mode-btn p-3 rounded-xl border text-left bg-slate-900/90 border-slate-800 text-slate-300">
               <div class="text-sm font-bold">Active Recall</div>
               <div class="text-xs text-slate-400 mt-0.5">Type the term + 3 hints</div>
+            </button>
+            <button type="button" data-mode="study" class="mode-btn p-3 rounded-xl border text-left bg-slate-900/90 border-slate-800 text-slate-300">
+              <div class="text-sm font-bold">📖 Study + Quiz</div>
+              <div class="text-xs text-slate-400 mt-0.5">UG &amp; UGC NET reading → 5m MCQ</div>
+            </button>
+          </div>
+        </div>
+
+        <!-- Study + Quiz Cycle Selector (Shown when Study + Quiz mode is active) -->
+        <div id="study-cycle-section" class="hidden mb-5">
+          <label class="block text-xs font-semibold uppercase tracking-wider text-slate-400 mb-2">Daily Study Cycle (Reading → MCQ)</label>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-2" id="study-cycle-grid">
+            <button type="button" data-read="5" data-quiz="5" class="study-cycle-btn p-2.5 rounded-xl border text-left bg-olive-600 border-olive-400 text-white shadow-md">
+              <div class="text-sm font-bold">5m Read + 5m Quiz</div>
+              <div class="text-xs text-slate-200 mt-0.5">Quick daily UG focus sprint</div>
+            </button>
+            <button type="button" data-read="10" data-quiz="5" class="study-cycle-btn p-2.5 rounded-xl border text-left bg-slate-900/90 border-slate-800 text-slate-300">
+              <div class="text-sm font-bold">10m Read + 5m Quiz</div>
+              <div class="text-xs text-slate-400 mt-0.5">Deep UGC NET unit study</div>
+            </button>
+            <button type="button" data-read="15" data-quiz="5" class="study-cycle-btn p-2.5 rounded-xl border text-left bg-slate-900/90 border-slate-800 text-slate-300">
+              <div class="text-sm font-bold">15m Read + 5m Quiz</div>
+              <div class="text-xs text-slate-400 mt-0.5">Full unit mastery block</div>
             </button>
           </div>
         </div>
@@ -595,6 +806,56 @@
             </div>
           </div>
         </div>
+      </div>
+    </section>
+
+    <!-- VIEW 1D: DAILY STUDY READING ROOM (UG / UGC NET) -->
+    <section id="view-study" class="hidden flex-1 flex flex-col justify-between gap-4">
+      <div class="flex items-center justify-between gap-2 bg-slate-900/90 border border-slate-800 rounded-2xl px-4 py-2.5">
+        <div class="flex items-center gap-3 min-w-0">
+          <div id="study-timer-badge" class="px-3 py-1 rounded-lg bg-olive-500/15 border border-olive-500/30 text-olive-300 font-bold text-base sm:text-lg tabular-nums shrink-0">
+            05:00
+          </div>
+          <div class="text-xs text-slate-400 truncate">
+            <div class="font-semibold text-slate-200 truncate" id="study-phase-text">📖 Reading Phase → 5m Quiz</div>
+            <div class="truncate" id="study-unit-sub">UGC NET &amp; UG Daily Focus</div>
+          </div>
+        </div>
+        <div class="flex items-center gap-2 shrink-0">
+          <button id="btn-study-music" type="button" class="p-2 rounded-lg bg-slate-800/80 text-slate-300 text-xs">
+            Music
+          </button>
+          <button id="btn-study-start-quiz" type="button" class="px-3 py-1.5 rounded-lg bg-olive-600 text-white text-xs font-bold">
+            Start Quiz →
+          </button>
+        </div>
+      </div>
+
+      <div class="glass-card rounded-2xl p-5 sm:p-6 flex-1 flex flex-col gap-4 overflow-y-auto">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <span id="study-cat-badge" class="px-2.5 py-1 rounded-md text-xs font-semibold bg-slate-800 text-olive-300 border border-slate-700/70">Category</span>
+          <span id="study-unit-tag" class="px-2.5 py-1 rounded-md text-xs font-medium bg-emerald-500/15 text-emerald-300 border border-emerald-500/30">UGC NET Core</span>
+        </div>
+
+        <div class="rounded-xl bg-slate-950/60 border border-slate-800 p-4 space-y-2.5">
+          <h3 class="text-sm font-bold text-white uppercase tracking-wider">High-Yield Study Notes</h3>
+          <ul id="study-focus-list" class="space-y-2 text-xs sm:text-sm text-slate-200 leading-relaxed"></ul>
+          <p id="study-daily-tip" class="text-xs text-amber-300 bg-amber-500/10 border border-amber-500/20 rounded-lg px-3 py-2 mt-2"></p>
+        </div>
+
+        <div class="space-y-2.5">
+          <div class="flex items-center justify-between gap-2">
+            <h3 class="text-xs font-bold uppercase tracking-wider text-slate-400">Category Lexicon &amp; Concept Cards (<span id="study-card-range">1-6</span>)</h3>
+            <button id="btn-study-more-terms" type="button" class="px-3 py-1 rounded-lg bg-slate-800 border border-slate-700 text-olive-300 text-xs font-semibold">
+              Next Concepts →
+            </button>
+          </div>
+          <div id="study-terms-list" class="grid grid-cols-1 sm:grid-cols-2 gap-2.5"></div>
+        </div>
+      </div>
+
+      <div class="w-full h-1.5 bg-slate-900 rounded-full overflow-hidden">
+        <div id="study-time-bar" class="h-full bg-gradient-to-r" style="width: 100%"></div>
       </div>
     </section>
 
@@ -864,6 +1125,11 @@
         selectedPlan: '1m',
         durationMins: 10,
         mode: 'mcq',
+        studyReadMins: 5,
+        studyQuizMins: 5,
+        inStudyPhase: false,
+        studyTermsPool: [],
+        studyTermsPage: 0,
         category: 'ALL',
         difficulty: 'ALL',
         soundOn: true,
@@ -1056,6 +1322,7 @@
         landing: $('view-landing'),
         setup: $('view-setup'),
         agreement: $('view-agreement'),
+        study: $('view-study'),
         sprint: $('view-sprint'),
         summary: $('view-summary'),
         stats: $('view-stats')
@@ -1083,6 +1350,8 @@
         store.saved = {
           durationMins: state.durationMins,
           mode: state.mode,
+          studyReadMins: state.studyReadMins,
+          studyQuizMins: state.studyQuizMins,
           category: catSelect.value,
           difficulty: diffSelect.value
         };
@@ -1092,6 +1361,8 @@
       if (store.saved) {
         if (typeof store.saved.durationMins === 'number') state.durationMins = store.saved.durationMins;
         if (store.saved.mode) state.mode = store.saved.mode;
+        if (typeof store.saved.studyReadMins === 'number') state.studyReadMins = store.saved.studyReadMins;
+        if (typeof store.saved.studyQuizMins === 'number') state.studyQuizMins = store.saved.studyQuizMins;
         if (store.saved.category) catSelect.value = store.saved.category;
         if (store.saved.difficulty) diffSelect.value = store.saved.difficulty;
       }
@@ -1111,6 +1382,18 @@
             ? 'mode-btn p-3 rounded-xl border text-left bg-olive-600/20 border-olive-500 text-white'
             : 'mode-btn p-3 rounded-xl border text-left bg-slate-900/90 border-slate-800 text-slate-300';
         });
+        document.querySelectorAll('.study-cycle-btn').forEach(b => {
+          const r = parseInt(b.dataset.read, 10);
+          const q = parseInt(b.dataset.quiz, 10);
+          const active = r === state.studyReadMins && q === state.studyQuizMins;
+          b.className = active
+            ? 'study-cycle-btn p-2.5 rounded-xl border text-left bg-olive-600 border-olive-400 text-white shadow-md'
+            : 'study-cycle-btn p-2.5 rounded-xl border text-left bg-slate-900/90 border-slate-800 text-slate-300';
+        });
+        if (state.tier === 'pro' && store.isPro) {
+          $('duration-section').classList.toggle('hidden', state.mode === 'study');
+          $('study-cycle-section').classList.toggle('hidden', state.mode !== 'study');
+        }
       }
       syncDurationAndModeButtons();
 
@@ -1249,15 +1532,16 @@
           $('pro-plan-pill').textContent = PLAN_LABELS[store.proPlan || '1m'] || '1 Month';
           $('pro-plan-pill').classList.remove('hidden');
           $('btn-view-agreement').classList.remove('hidden');
-          $('duration-section').classList.remove('hidden');
           $('mode-section').classList.remove('hidden');
           $('pro-focus-section').classList.remove('hidden');
+          syncDurationAndModeButtons();
         } else {
           $('setup-heading').textContent = 'Free Game';
           $('setup-tier-note').textContent = `Free Trial: ${FREE_ITEMS.length} questions • Subscribe for all ${ITEMS.length.toLocaleString()}`;
           $('pro-plan-pill').classList.add('hidden');
           $('btn-view-agreement').classList.add('hidden');
           $('duration-section').classList.add('hidden');
+          $('study-cycle-section').classList.add('hidden');
           $('mode-section').classList.add('hidden');
           $('pro-focus-section').classList.add('hidden');
         }
@@ -1510,6 +1794,25 @@
         });
       });
 
+      document.querySelectorAll('.study-cycle-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.studyReadMins = parseInt(btn.dataset.read, 10);
+          state.studyQuizMins = parseInt(btn.dataset.quiz, 10);
+          syncDurationAndModeButtons();
+          saveCurrentSettings();
+        });
+      });
+
+      $('btn-study-more-terms').addEventListener('click', () => {
+        state.studyTermsPage++;
+        renderStudyTermsPage();
+      });
+      $('btn-study-start-quiz').addEventListener('click', () => {
+        ensureAudioReady();
+        transitionStudyToQuiz();
+      });
+      $('btn-study-music').addEventListener('click', toggleMusic);
+
       // Audio Toggles (Desktop + Mobile + Sprint)
       function toggleSound() {
         state.soundOn = !state.soundOn;
@@ -1526,6 +1829,7 @@
         $('music-icon').textContent = icon; $('music-label').textContent = label;
         $('music-icon-mobile').textContent = icon; $('music-label-mobile').textContent = label;
         $('btn-sprint-music').textContent = state.musicOn ? 'Music: On' : 'Music: Off';
+        $('btn-study-music').textContent = state.musicOn ? 'Music: On' : 'Music: Off';
         $('btn-landing-music').textContent = `Music: ${state.musicOn ? 'On' : 'Off'}`;
         $('btn-setup-music').textContent = `Music: ${state.musicOn ? 'On' : 'Off'}`;
         $('btn-agreement-music').textContent = `Music: ${state.musicOn ? 'On' : 'Off'}`;
@@ -1648,6 +1952,297 @@
         if (state.difficulty !== 'ALL') pushTier(sourceItems.filter(q => q.difficulty === state.difficulty));
         pushTier(sourceItems);
         return state.tier === 'free' ? orderedPool.slice(0, FREE_TRIAL_LIMIT) : orderedPool;
+      }
+
+      const STUDY_GUIDES = {
+        'Abnormal Psychology': {
+          unit: 'UGC NET Unit 9 & UG Clinical',
+          points: [
+            'Diagnostic Frameworks: Compare DSM-5-TR categorical criteria with ICD-11 dimensional/lifespan specifiers.',
+            'Mood & Anxiety Disorders: Distinguish Major Depressive Disorder, Bipolar I vs II, GAD, Panic Disorder, and OCD.',
+            'Schizophrenia Spectrum: Positive symptoms (hallucinations, delusions) vs Negative symptoms (avolition, alogia, flat affect).',
+            'Personality & Dissociative Disorders: Clusters A (odd), B (dramatic), C (anxious) and dissociative amnesia/fugue.'
+          ],
+          tip: 'Exam Focus: Memorize minimum duration thresholds (e.g., 2 weeks MDE, 6 months GAD/Schizophrenia, 1 week Mania).'
+        },
+        'Applied Behaviour Analysis': {
+          unit: 'UGC NET Unit 4 & UG Applied',
+          points: [
+            'ABC Contingency: Antecedent → Behaviour → Consequence drives functional behaviour assessment (FBA).',
+            'Reinforcement & Punishment: Positive/Negative reinforcement increases behaviour; extinction bursts occur when reinforcement stops.',
+            'Verbal Operants (Skinner): Mand, Tact, Echoic, Intraverbal, and Autoclitic.',
+            'Shaping & Chaining: Differential reinforcement of successive approximations; forward vs backward chaining.'
+          ],
+          tip: 'Exam Focus: Always identify whether the target behaviour increases or decreases before picking reinforcement vs punishment.'
+        },
+        'Behaviourism': {
+          unit: 'UGC NET Unit 1, 4 & UG Foundations',
+          points: [
+            'Classical Conditioning (Pavlov): Acquisition, extinction, spontaneous recovery, generalization, and discrimination.',
+            'Operant Conditioning (Thorndike & Skinner): Law of Effect and schedules of reinforcement (FR, VR, FI, VI).',
+            'Watson & Hull: Methodological behaviourism vs Hull’s drive-reduction formula (sEr = sHr × D).',
+            'Tolman: Purposive behaviourism, cognitive maps, and latent learning.'
+          ],
+          tip: 'Exam Focus: Variable Ratio (VR) produces the highest steady response rate and highest resistance to extinction.'
+        },
+        'Biological Psychology': {
+          unit: 'UGC NET Unit 3 & UG Neuropsychology',
+          points: [
+            'Neurotransmission: Action potential (all-or-none, -70mV resting, +40mV peak), synaptic cleft, and reuptake.',
+            'Major Neurotransmitters: ACh (memory/muscle), Dopamine (reward/motor), Serotonin (mood/sleep), GABA (inhibitory), Glutamate (excitatory).',
+            'Brain Localization: Limbic system (amygdala, hippocampus), Basal Ganglia, Broca’s vs Wernicke’s areas.',
+            'Endocrine & Sleep: HPA axis (cortisol), sleep stages (NREM 1–3, REM paradox), and circadian SCN regulation.'
+          ],
+          tip: 'Exam Focus: Contrast Broca’s aphasia (non-fluent speech, intact comprehension) with Wernicke’s aphasia (fluent, poor comprehension).'
+        },
+        'Clinical Psychology': {
+          unit: 'UGC NET Unit 9 & UG Clinical',
+          points: [
+            'Assessment Batteries: MMPI-2 validity scales (L, F, K), Rorschach, TAT, and Wechsler (WAIS/WISC) index scores.',
+            'Case Formulation: Integrating predisposing, precipitating, perpetuating, and protective factors (4 Ps).',
+            'Neuropsychological Screening: Bender-Gestalt, Stroop, Trail Making, and Wisconsin Card Sorting Test (frontal lobe).',
+            'Ethics & Informed Consent: Confidentiality limits (duty to warn), competence, and cultural formulation.'
+          ],
+          tip: 'Exam Focus: Know which test measures which construct (e.g., WCST = cognitive flexibility / prefrontal executive function).'
+        },
+        'Cognitive Psychology': {
+          unit: 'UGC NET Unit 5 & UG Cognitive',
+          points: [
+            'Attention Models: Broadbent’s early filter, Treisman’s attenuation, Deutsch & Deutsch late selection, Kahneman capacity.',
+            'Memory Systems: Atkinson-Shiffrin, Baddeley’s Working Memory (phonological loop, visuospatial sketchpad, central executive).',
+            'Thinking & Heuristics: Availability, representativeness, anchoring, confirmation bias, and functional fixedness.',
+            'Language & Problem Solving: Chomsky’s LAD, Sapir-Whorf hypothesis, algorithms vs heuristics, insight.'
+          ],
+          tip: 'Exam Focus: Distinguish explicit (episodic/semantic) from implicit (procedural/priming) long-term memory systems.'
+        },
+        'Developmental Psychology': {
+          unit: 'UGC NET Unit 8 & UG Lifespan',
+          points: [
+            'Piaget’s Cognitive Stages: Sensorimotor (object permanence), Preoperational (egocentrism), Concrete, Formal Operational.',
+            'Vygotsky’s Sociocultural Theory: Zone of Proximal Development (ZPD), scaffolding, and private speech.',
+            'Erikson & Kohlberg: 8 psychosocial crises across the lifespan; Preconventional, Conventional, Postconventional morality.',
+            'Attachment (Bowlby & Ainsworth): Secure, anxious-avoidant, anxious-ambivalent, and disorganized patterns.'
+          ],
+          tip: 'Exam Focus: Match each Piagetian milestone (conservation, reversibility, hypothetico-deductive reasoning) to its exact stage.'
+        },
+        'History of Psychology': {
+          unit: 'UGC NET Unit 1 & UG History',
+          points: [
+            'Schools of Thought: Structuralism (Wundt/Titchener), Functionalism (James/Dewey), Gestalt (Wertheimer/Köhler).',
+            'Indian Psychology Traditions: Yoga, Vedanta, Buddhism (Abhidhamma), Samkhya trigunas (Sattva, Rajas, Tamas), and Panchakosha.',
+            'Psychodynamic & Humanistic Waves: Freud, Jung, Adler, Horney; Maslow & Rogers (third force).',
+            'Cognitive Revolution (1950s): Chomsky’s critique of Skinner, Miller’s magical number 7±2, and information processing.'
+          ],
+          tip: 'Exam Focus: Indian psychology (Panchakosha, Triguna, Ashtanga Yoga) is a high-frequency UGC NET Unit 1 topic.'
+        },
+        'Industrial and Organizational Psychology': {
+          unit: 'UGC NET Unit 10 & UG Applied OB',
+          points: [
+            'Work Motivation: Maslow, Herzberg Two-Factor (hygiene vs motivators), Vroom Expectancy (V×I×E), Adams Equity, Locke Goal-Setting.',
+            'Leadership Models: Fiedler Contingency (LPC), Hersey-Blanchard Situational, Transformational vs Transactional.',
+            'Personnel Selection: Job analysis (KSAOs), structured interviews, assessment centres, and criterion-related validity.',
+            'Group & Culture: Tuckman stages, groupthink, organizational citizenship behaviour (OCB), and burnout.'
+          ],
+          tip: 'Exam Focus: In Herzberg’s theory, salary and working conditions are hygiene factors (prevent dissatisfaction), not motivators.'
+        },
+        'Intelligence': {
+          unit: 'UGC NET Unit 6 & UG Individual Differences',
+          points: [
+            'Factor Theories: Spearman’s g & s, Thurstone’s 7 Primary Mental Abilities, Cattell-Horn Gf-Gc, Carroll Three-Stratum.',
+            'Contemporary Models: Guilford’s Structure of Intellect (180 cells), Gardner’s Multiple Intelligences, Sternberg’s Triarchic.',
+            'Information Processing: PASS theory (Das, Naglieri & Kirby: Planning, Attention, Simultaneous, Successive).',
+            'Emotional & Creativity: Mayer-Salovey-Caruso ability EI, Goleman, Torrance Tests of Creative Thinking.'
+          ],
+          tip: 'Exam Focus: Fluid intelligence (Gf) peaks in early adulthood and declines with age; Crystallized (Gc) remains stable or grows.'
+        },
+        'Learning and Memory': {
+          unit: 'UGC NET Unit 4 & 5 Core',
+          points: [
+            'Forgetting Theories: Ebbinghaus curve, proactive vs retroactive interference, decay, and retrieval failure.',
+            'Levels of Processing (Craik & Lockhart): Structural < Phonemic < Semantic encoding depth.',
+            'Serial Position Effect: Primacy (LTM transfer) vs Recency (working memory) effects.',
+            'Biological Basis: Long-term potentiation (LTP), NMDA receptors, and hippocampal consolidation.'
+          ],
+          tip: 'Exam Focus: Proactive = old disrupts new; Retroactive = new disrupts old.'
+        },
+        'Motivation and Emotion': {
+          unit: 'UGC NET Unit 6 & UG Core',
+          points: [
+            'Emotion Theories: James-Lange (arousal → emotion), Cannon-Bard (simultaneous), Schachter-Singer (arousal + cognitive label).',
+            'Cognitive Appraisal: Lazarus primary/secondary appraisal and Zajonc’s affective primacy.',
+            'Motivation Constructs: Homeostasis, Yerkes-Dodson inverted-U, McClelland (nAch, nAff, nPow), Deci & Ryan Self-Determination.',
+            'Biological Drives: Lateral vs Ventromedial hypothalamus in hunger, leptin/ghrelin, and intrinsic vs extrinsic motivation.'
+          ],
+          tip: 'Exam Focus: Know the exact causal sequence of James-Lange vs Cannon-Bard vs Schachter-Singer Two-Factor theory.'
+        },
+        'Personality Psychology': {
+          unit: 'UGC NET Unit 6 & UG Core',
+          points: [
+            'Trait Approaches: Allport (cardinal, central, secondary), Cattell (16PF), Eysenck (PEN), Costa & McCrae Big Five (OCEAN).',
+            'Psychodynamic & Neo-Freudian: Id/Ego/Superego, defence mechanisms, Jungian archetypes, Adlerian inferiority/superiority.',
+            'Social-Cognitive: Bandura (reciprocal determinism, self-efficacy), Rotter (locus of control), Mischel (CAPS).',
+            'Humanistic & Existential: Rogers (self-concept, unconditional positive regard), Maslow (self-actualization), Kelly (personal constructs).'
+          ],
+          tip: 'Exam Focus: Distinguish Eysenck’s 3 superfactors (PEN) from Cattell’s 16 source traits and Big Five’s 5 dimensions.'
+        },
+        'Psychological Statistics': {
+          unit: 'UGC NET Unit 2 & UG Quantitative',
+          points: [
+            'Scales & Distributions: NOIR (Nominal, Ordinal, Interval, Ratio); skewness, kurtosis, and normal probability curve (NPC) z-scores.',
+            'Hypothesis Testing: Type I error (α, false positive) vs Type II error (β, false negative); statistical power (1 - β).',
+            'Parametric Tests: t-test, One-way/Factorial ANOVA (F-ratio), Pearson r, and multiple regression.',
+            'Non-Parametric Tests: Chi-square, Mann-Whitney U, Wilcoxon signed-rank, Kruskal-Wallis, Spearman rho.'
+          ],
+          tip: 'Exam Focus: Match each parametric test to its exact non-parametric counterpart (e.g., Independent t ↔ Mann-Whitney U).'
+        },
+        'Psychological Theories': {
+          unit: 'UGC NET Cross-Unit Synthesis',
+          points: [
+            'Attribution Theories: Heider, Jones & Davis (correspondent inference), Kelley’s covariation model (consistency, distinctiveness, consensus).',
+            'Consistency & Attitude: Festinger’s Cognitive Dissonance, Heider’s Balance Theory, Petty & Cacioppo ELM (central vs peripheral).',
+            'Perceptual Organization: Gestalt laws (proximity, similarity, closure, continuity), Gibson’s direct perception, signal detection theory.',
+            'Stress & Coping: Selye’s GAS (Alarm, Resistance, Exhaustion) and Lazarus transactional model.'
+          ],
+          tip: 'Exam Focus: In Kelley’s model, High Consistency + High Distinctiveness + High Consensus leads to External attribution.'
+        },
+        'Psychometrics': {
+          unit: 'UGC NET Unit 2 & UG Testing',
+          points: [
+            'Reliability: Test-retest (stability), parallel forms, split-half (Spearman-Brown), KR-20, and Cronbach’s alpha.',
+            'Validity: Content, Criterion (concurrent & predictive), Construct (convergent & discriminant via MTMM).',
+            'Item Analysis & IRT: Item difficulty (p-value), discrimination index (D), and 1PL/2PL/3PL Item Characteristic Curves.',
+            'Standardization & Norms: Percentile ranks, T-scores (M=50, SD=10), Stanines, and Standard Error of Measurement (SEM).'
+          ],
+          tip: 'Exam Focus: Reliability is a necessary but NOT sufficient condition for validity (max validity ≤ √reliability).'
+        },
+        'Psychotherapy': {
+          unit: 'UGC NET Unit 9 & UG Counseling',
+          points: [
+            'CBT & REBT: Beck’s cognitive triad & distortions; Ellis’s ABCDE model; exposure & response prevention (ERP).',
+            'Third-Wave Therapies: ACT (psychological flexibility), DBT (distress tolerance, mindfulness), MBCT.',
+            'Humanistic & Gestalt: Client-centered therapy (empathy, congruence, UPR) and Perls’ empty-chair technique.',
+            'Psychodynamic & Family: Free association, transference/countertransference, systematic desensitization (Wolpe).'
+          ],
+          tip: 'Exam Focus: Wolpe’s Systematic Desensitization relies on reciprocal inhibition (anxiety hierarchy + relaxation).'
+        },
+        'Research Methodology': {
+          unit: 'UGC NET Unit 2 & UG Research',
+          points: [
+            'Research Designs: True experimental, quasi-experimental (non-equivalent control), ex-post facto, longitudinal vs cross-sectional.',
+            'Validity Threats: Internal (history, maturation, testing, instrumentation, regression, attrition) vs External validity.',
+            'Sampling Methods: Probability (simple random, stratified, cluster) vs Non-probability (purposive, snowball, quota).',
+            'Qualitative Methods: Grounded theory, phenomenology, ethnography, thematic analysis, and triangulation.'
+          ],
+          tip: 'Exam Focus: Random assignment controls internal validity threats; random sampling supports external generalizability.'
+        },
+        'Social Psychology': {
+          unit: 'UGC NET Unit 7 & UG Social',
+          points: [
+            'Social Influence: Asch conformity, Milgram obedience, Sherif autokinetic norm formation, Zimbardo prison study.',
+            'Group Dynamics: Social facilitation (Zajonc), social loafing, deindividuation, group polarization, and bystander effect.',
+            'Prejudice & Intergroup: Tajfel’s Social Identity Theory, Allport’s Contact Hypothesis, Sherif’s Robbers Cave (superordinate goals).',
+            'Prosocial & Aggression: Empathy-altruism (Batson), frustration-aggression (Dollard), social learning (Bandura).'
+          ],
+          tip: 'Exam Focus: Distinguish normative influence (desire to fit in) from informational influence (desire to be accurate).'
+        },
+        'UGC NET Psychology': {
+          unit: 'All 10 NTA UGC NET Units',
+          points: [
+            'Units 1–3: Emergence & Indian Psychology; Research Methodology & Statistics; Biological Bases of Behaviour.',
+            'Units 4–6: Attention, Perception, Learning & Memory; Thinking, Intelligence & Creativity; Personality, Motivation & Emotion.',
+            'Units 7–8: Social Psychology (attitudes, group dynamics, intergroup relations); Human Development & Interventions.',
+            'Units 9–10: Psychopathology, Psychodiagnostics & Psychotherapy; Organizational Behaviour, Health & Positive Psychology.'
+          ],
+          tip: 'Daily 1-Year Strategy: Read one unit’s notes for 10 min, drill 5 min MCQs immediately, and review mistakes in Mistake Bank.'
+        }
+      };
+
+      function getStudyGuideForCategory(cat) {
+        if (cat && cat !== 'ALL' && STUDY_GUIDES[cat]) return STUDY_GUIDES[cat];
+        return STUDY_GUIDES['UGC NET Psychology'];
+      }
+
+      function renderStudyTermsPage() {
+        const list = $('study-terms-list');
+        const pool = state.studyTermsPool || [];
+        if (!pool.length) { list.innerHTML = ''; return; }
+        const pageSize = 6;
+        const totalPages = Math.max(1, Math.ceil(pool.length / pageSize));
+        state.studyTermsPage = state.studyTermsPage % totalPages;
+        const start = state.studyTermsPage * pageSize;
+        const slice = pool.slice(start, start + pageSize);
+        $('study-card-range').textContent = `${start + 1}-${start + slice.length} of ${pool.length}`;
+        list.innerHTML = slice.map(q => `
+          <div class="p-3 rounded-xl bg-slate-900/90 border border-slate-800 space-y-1">
+            <div class="flex items-center justify-between gap-2">
+              <span class="font-bold text-olive-300 text-sm">${escapeHtml(q.answer)}</span>
+              <span class="text-xs text-slate-500">${escapeHtml(q.difficulty)}</span>
+            </div>
+            <p class="text-xs text-slate-200 leading-relaxed">${escapeHtml(q.definition)}</p>
+            <p class="text-xs text-slate-400 leading-relaxed">${escapeHtml(q.explanation)}</p>
+          </div>
+        `).join('');
+      }
+
+      function startStudySession() {
+        if (state.tier === 'pro' && !isPreSprintGateReady()) {
+          $('gate-deny-msg').classList.remove('hidden');
+          playTone('bad');
+          showView('setup');
+          return;
+        }
+        clearTimers();
+        state.category = catSelect.value;
+        state.difficulty = diffSelect.value;
+        state.inStudyPhase = true;
+        state.active = true;
+        state.pausedForDistraction = false;
+        state.totalSprintSec = state.studyReadMins * 60;
+        state.timeLeftSec = state.totalSprintSec;
+
+        const guide = getStudyGuideForCategory(state.category);
+        $('study-cat-badge').textContent = state.category === 'ALL' ? 'All 20 Categories (UGC NET)' : state.category;
+        $('study-unit-tag').textContent = guide.unit;
+        $('study-phase-text').textContent = `📖 ${state.studyReadMins}m Reading → ${state.studyQuizMins}m MCQ`;
+        $('study-unit-sub').textContent = state.category === 'ALL' ? 'Full UGC NET & UG Daily Focus' : `${state.category} Focus`;
+        $('study-focus-list').innerHTML = guide.points.map(p => `<li class="flex items-start gap-2"><span class="text-olive-300 font-bold">•</span><span>${escapeHtml(p)}</span></li>`).join('');
+        $('study-daily-tip').textContent = guide.tip;
+
+        const catFiltered = ITEMS.filter(q => (state.category === 'ALL' || q.category === state.category) && (state.difficulty === 'ALL' || q.difficulty === state.difficulty));
+        state.studyTermsPool = shuffle(catFiltered.length >= 6 ? catFiltered : ITEMS.filter(q => state.category === 'ALL' || q.category === state.category));
+        state.studyTermsPage = 0;
+        renderStudyTermsPage();
+
+        if (state.tier === 'pro' && hasNativeBridge) {
+          try { window.AndroidFocusBridge.setSprintLocked(true); } catch (e) {}
+        }
+
+        const updateStudyHud = () => {
+          $('study-timer-badge').textContent = formatTime(state.timeLeftSec);
+          const pct = state.totalSprintSec > 0 ? Math.max(0, (state.timeLeftSec / state.totalSprintSec) * 100) : 100;
+          $('study-time-bar').style.width = `${pct}%`;
+        };
+
+        showView('study');
+        updateStudyHud();
+        if (state.musicOn) startBgMusic();
+
+        state.timerInterval = setInterval(() => {
+          if (!state.active || !state.inStudyPhase || state.pausedForDistraction) return;
+          state.timeLeftSec--;
+          updateStudyHud();
+          if (state.timeLeftSec <= 0) {
+            transitionStudyToQuiz();
+          }
+        }, 1000);
+      }
+
+      function transitionStudyToQuiz() {
+        clearTimers();
+        state.inStudyPhase = false;
+        state.mode = 'mcq';
+        state.durationMins = state.studyQuizMins;
+        startSprint(false, null);
       }
 
       function saveProGameAndExit() {
@@ -2048,7 +2643,11 @@
 
       $('btn-start-sprint').addEventListener('click', () => {
         ensureAudioReady();
-        startSprint(false, null);
+        if (state.tier === 'pro' && state.mode === 'study') {
+          startStudySession();
+        } else {
+          startSprint(false, null);
+        }
       });
       $('btn-resume-saved').addEventListener('click', () => {
         ensureAudioReady();
@@ -2103,7 +2702,12 @@
           score: state.score
         });
       });
-      $('btn-summary-home').addEventListener('click', () => { renderTierUI(); showView('setup'); });
+      $('btn-summary-home').addEventListener('click', () => {
+        if (store.saved && store.saved.mode) state.mode = store.saved.mode;
+        if (store.saved && typeof store.saved.durationMins === 'number') state.durationMins = store.saved.durationMins;
+        renderTierUI();
+        showView('setup');
+      });
       $('btn-stats-nav').addEventListener('click', () => { renderStatsView(); showView('stats'); });
       $('btn-stats-nav-mobile').addEventListener('click', () => { closeMobileMenu(); renderStatsView(); showView('stats'); });
       $('btn-stats-back').addEventListener('click', () => showView('landing'));
@@ -2117,6 +2721,48 @@
       });
 
       renderTierUI();
+
+      // ========================
+      // CINEMATIC GAME ENTRY SEQUENCE
+      // 1. PL Studio -> 2. Psycholexicon -> 3. Real Interface
+      // ========================
+      (function runCinematicIntro() {
+        const overlay = $('cinematic-intro');
+        const stage1 = $('intro-stage-1');
+        const stage2 = $('intro-stage-2');
+        const bootFill = $('intro-boot-fill');
+        const bootText = $('intro-boot-text');
+        const skipBtn = $('btn-intro-skip');
+        if (!overlay || !stage1 || !stage2) return;
+
+        let finished = false;
+        const timers = [];
+        function finishIntro() {
+          if (finished) return;
+          finished = true;
+          timers.forEach(t => clearTimeout(t));
+          overlay.classList.add('intro-done');
+          setTimeout(() => { overlay.style.display = 'none'; }, 480);
+        }
+
+        skipBtn.addEventListener('click', finishIntro);
+
+        // Stage 1 (PL Studio) -> Stage 2 (Psycholexicon)
+        timers.push(setTimeout(() => {
+          stage1.classList.remove('active');
+          stage2.classList.add('active');
+          setTimeout(() => {
+            if (bootFill) bootFill.style.width = '100%';
+          }, 60);
+        }, 1600));
+
+        timers.push(setTimeout(() => {
+          if (bootText) bootText.textContent = 'Ready';
+        }, 3100));
+
+        // Stage 3: Real interface starts
+        timers.push(setTimeout(finishIntro, 3650));
+      })();
     })();
   </script>
 </body>

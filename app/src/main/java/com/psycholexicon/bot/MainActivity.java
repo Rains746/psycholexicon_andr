@@ -101,6 +101,7 @@ public class MainActivity extends AppCompatActivity {
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
 
+        getWindow().getDecorView().setBackgroundColor(Color.parseColor("#070807"));
         webView = new WebView(this);
         webView.setBackgroundColor(Color.parseColor("#070807"));
 
