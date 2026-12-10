@@ -596,6 +596,29 @@
       line-height: 1.6;
     }
 
+
+    /* Keep button labels crisp on a single horizontal line (no vertical text stacking) */
+    #tab-free-tier, #tab-pro-tier {
+      white-space: nowrap !important;
+      font-size: clamp(0.78rem, 3.5vw, 0.98rem) !important;
+      padding-left: 0.5rem !important;
+      padding-right: 0.5rem !important;
+    }
+    #pro-plan-pill, #btn-view-agreement, #btn-drill-mistakes-home,
+    #btn-resume-saved, #btn-discard-saved, .dur-btn,
+    #btn-back-landing, #btn-setup-music, #btn-landing-music, #btn-landing-stats,
+    #btn-sprint-save, #btn-sprint-lock, #btn-sprint-music,
+    #pl-close-btn, #pl-save-key-btn, #pl-export-vault-btn, #pl-refresh-btn,
+    #btn-open-curriculum, #pl-psych-ask-btn, #btn-continue-game, #btn-landing-settings, #btn-setup-settings, #btn-close-settings, #btn-another-sprint, #btn-summary-home, #btn-summary-save-game {
+      white-space: nowrap !important;
+      min-width: fit-content !important;
+    }
+    #btn-resume-saved, #btn-discard-saved {
+      font-size: clamp(0.76rem, 3.3vw, 0.875rem) !important;
+      padding-left: 0.65rem !important;
+      padding-right: 0.65rem !important;
+    }
+
   </style>
 </head>
 <body>
@@ -684,13 +707,14 @@
             <span>Buy Subscription</span>
           </button>
         </div>
-        <div class="flex items-center justify-between gap-2 pt-2">
-          <button id="btn-landing-music" type="button" class="px-3 py-2 rounded-lg bg-slate-900 border border-slate-800 text-slate-300 text-xs font-medium">
-            Music: On
+        <div class="grid grid-cols-2 gap-2.5 pt-2">
+          <button id="btn-landing-settings" type="button" class="pl-pill px-3 py-2.5 rounded-xl bg-slate-900 border border-slate-800 text-slate-200 text-xs font-semibold">
+            Settings
           </button>
-          <button id="btn-landing-stats" type="button" class="px-3 py-2 rounded-lg bg-slate-900 border border-slate-800 text-slate-200 text-xs font-semibold">
+          <button id="btn-landing-stats" type="button" class="pl-pill px-3 py-2.5 rounded-xl bg-slate-900 border border-slate-800 text-slate-200 text-xs font-semibold">
             Stats &amp; Mistakes
           </button>
+          <button id="btn-landing-music" type="button" class="hidden">Music: On</button>
         </div>
       </div>
     </section>
@@ -698,12 +722,17 @@
     <!-- VIEW 1B: SETUP (Shown only after choosing Free Game or Buy Subscription) -->
     <section id="view-setup" class="hidden flex-1 flex flex-col">
       <div class="flex items-center justify-between gap-2 shrink-0">
-        <button id="btn-back-landing" type="button" class="px-3.5 py-2 rounded-xl bg-slate-900 border border-slate-800 text-slate-200 text-sm font-semibold">
+        <button id="btn-back-landing" type="button" class="pl-pill px-3.5 py-2 rounded-xl bg-slate-900 border border-slate-800 text-slate-200 text-sm font-semibold">
           ← Back
         </button>
-        <button id="btn-setup-music" type="button" class="px-3 py-2 rounded-xl bg-slate-900 border border-slate-800 text-slate-300 text-xs font-medium">
-          Music: On
-        </button>
+        <div class="flex items-center gap-2">
+          <button id="btn-setup-music" type="button" class="pl-pill px-3 py-2 rounded-xl bg-slate-900 border border-slate-800 text-slate-300 text-xs font-medium">
+            Music: On
+          </button>
+          <button id="btn-setup-settings" type="button" class="pl-pill px-3 py-2 rounded-xl bg-slate-900 border border-slate-800 text-slate-200 text-xs font-semibold">
+            Settings
+          </button>
+        </div>
       </div>
       <div class="flex-1 flex flex-col">
       <div class="my-auto w-full py-5">
@@ -746,14 +775,14 @@
 
       <!-- Main Game Setup Card (shown in Free Mode OR when Pro is unlocked) -->
       <div id="game-setup-card" class="glass-card rounded-2xl p-5 sm:p-6 shadow-xl">
-        <div class="flex items-center justify-between gap-2 mb-4">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
           <h2 id="setup-heading" class="text-xl sm:text-2xl font-bold text-white">Free Game</h2>
-          <div class="flex items-center gap-2">
-            <span id="pro-plan-pill" class="hidden px-2.5 py-1 rounded-lg bg-olive-600/20 border border-olive-500/30 text-olive-300 font-semibold text-xs">1 Month</span>
+          <div class="flex flex-wrap items-center gap-2 max-w-full">
+            <span id="pro-plan-pill" class="pl-pill hidden px-2.5 py-1 rounded-lg bg-olive-600/20 border border-olive-500/30 text-olive-300 font-semibold text-xs">1 Month</span>
             <button id="btn-view-agreement" type="button" class="hidden px-2.5 py-1.5 rounded-lg bg-slate-900 border border-slate-700 text-slate-300 font-semibold text-xs">
               Agreement
             </button>
-            <button id="btn-drill-mistakes-home" type="button" class="px-3 py-1.5 rounded-lg bg-amber-500/15 border border-amber-500/30 text-amber-300 font-semibold text-xs hidden">
+            <button id="btn-drill-mistakes-home" type="button" class="pl-pill px-3 py-1.5 rounded-lg bg-amber-500/15 border border-amber-500/30 text-amber-300 font-semibold text-xs hidden">
               Drill Mistakes (<span id="home-mistake-count">0</span>)
             </button>
           </div>
@@ -862,10 +891,15 @@
           Access Denied: Turn on Do Not Disturb and Pin this app first.
         </p>
 
-        <!-- Start Button -->
-        <button id="btn-start-sprint" type="button" class="w-full px-5 rounded-xl neon-rgb-btn text-white transition flex items-center justify-center gap-2">
-          <span>Start</span>
-        </button>
+        <!-- Start / New Game / Continue Game -->
+        <div id="start-actions-row" class="grid grid-cols-2 gap-2.5">
+          <button id="btn-start-sprint" type="button" class="w-full px-4 rounded-xl neon-rgb-btn text-white transition flex items-center justify-center gap-2">
+            <span>New Game</span>
+          </button>
+          <button id="btn-continue-game" type="button" class="pl-pill w-full px-4 py-3 rounded-xl bg-slate-800 border border-slate-700 text-slate-200 font-bold text-sm transition flex items-center justify-center">
+            <span>Continue Game</span>
+          </button>
+        </div>
       </div>
       </div>
       </div>
@@ -1094,6 +1128,42 @@
 
   </main>
 
+  <!-- SETTINGS MODAL -->
+  <div id="settings-modal" class="hidden fixed inset-0 z-50 bg-black/75 flex items-center justify-center p-4">
+    <div class="glass-card rounded-2xl max-w-sm w-full p-5 border border-slate-700 space-y-4">
+      <div class="flex items-center justify-between gap-2">
+        <h3 class="text-lg font-bold text-white">Settings</h3>
+        <button id="btn-close-settings" type="button" class="pl-pill px-3 py-1.5 rounded-lg bg-slate-800 border border-slate-700 text-slate-200 text-xs font-semibold">Close</button>
+      </div>
+      <div class="space-y-3 text-sm">
+        <div class="flex items-center justify-between gap-2 p-3 rounded-xl bg-slate-900/90 border border-slate-800">
+          <span class="text-slate-200 font-medium">Background Music</span>
+          <button id="btn-set-music" type="button" class="pl-pill px-3 py-1.5 rounded-lg bg-olive-600 text-white text-xs font-bold">On</button>
+        </div>
+        <div class="flex items-center justify-between gap-2 p-3 rounded-xl bg-slate-900/90 border border-slate-800">
+          <span class="text-slate-200 font-medium">Sound Effects (SFX)</span>
+          <button id="btn-set-sfx" type="button" class="pl-pill px-3 py-1.5 rounded-lg bg-olive-600 text-white text-xs font-bold">On</button>
+        </div>
+        <div class="p-3 rounded-xl bg-slate-900/90 border border-slate-800 space-y-1.5">
+          <label for="sel-auto-advance" class="block text-xs font-semibold uppercase tracking-wider text-slate-400">Next Question Pace</label>
+          <select id="sel-auto-advance" class="rounded-xl bg-slate-950 border border-slate-700 text-white px-3 py-2 text-xs sm:text-sm">
+            <option value="1500">Fast (1.5s Auto-Next)</option>
+            <option value="2200" selected>Normal (2.2s Auto-Next)</option>
+            <option value="0">Manual Only (Tap Next)</option>
+          </select>
+        </div>
+        <div class="flex items-center justify-between gap-2 p-3 rounded-xl bg-slate-900/90 border border-slate-800">
+          <span class="text-slate-200 font-medium">Active Recall Hints</span>
+          <button id="btn-set-hints" type="button" class="pl-pill px-3 py-1.5 rounded-lg bg-olive-600 text-white text-xs font-bold">On</button>
+        </div>
+        <div class="flex items-center justify-between gap-2 p-3 rounded-xl bg-slate-900/90 border border-slate-800">
+          <span class="text-slate-300 text-xs">Clear saved game &amp; reset seen pool</span>
+          <button id="btn-set-reset" type="button" class="pl-pill px-3 py-1.5 rounded-lg bg-rose-600/20 border border-rose-500/40 text-rose-300 text-xs font-bold">Reset</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
   <!-- IN-PAGE LOCK / SAVE PROMPT MODAL -->
   <div id="lock-modal" class="hidden fixed inset-0 z-50 bg-black/75 flex items-center justify-center p-4">
     <div class="glass-card rounded-2xl max-w-sm w-full p-5 text-center border border-slate-700">
@@ -1105,7 +1175,7 @@
           Keep Going
         </button>
         <button id="btn-modal-save-exit" type="button" class="hidden px-4 py-2.5 rounded-xl bg-amber-500/15 border border-amber-500/30 text-amber-300 font-bold text-sm flex-1">
-          Save &amp; Exit
+          Save Progress
         </button>
         <button id="btn-modal-abort" type="button" class="hidden px-4 py-2.5 rounded-xl bg-rose-600/20 border border-rose-500/40 text-rose-300 font-semibold text-sm">
           End
@@ -1297,6 +1367,8 @@
         difficulty: 'ALL',
         soundOn: true,
         musicOn: true,
+        autoAdvanceMs: 2200,
+        hintsOn: true,
         active: false,
         mistakeDrill: false,
         pausedForDistraction: false,
@@ -1735,6 +1807,12 @@
           $('pl-launch-card').classList.add('hidden');
           $('pro-saved-banner').classList.add('hidden');
         }
+        const contBtn = $('btn-continue-game');
+        if (contBtn) {
+          const canContinue = Boolean(state.tier === 'pro' && store.savedGame);
+          contBtn.disabled = !canContinue;
+          contBtn.classList.toggle('opacity-60', !canContinue);
+        }
         updateStartGateUI();
       }
 
@@ -1745,7 +1823,7 @@
           btn.disabled = false;
           $('gate-deny-msg').classList.add('hidden');
           btn.className = 'w-full px-5 rounded-xl neon-rgb-btn text-white transition flex items-center justify-center gap-2';
-          btn.innerHTML = '<span>Start</span>';
+          btn.innerHTML = '<span>New Game</span>';
           return;
         }
         const ready = isPreSprintGateReady();
@@ -1756,12 +1834,12 @@
           pill.textContent = 'Unlocked';
           pill.className = 'text-xs font-semibold px-2 py-0.5 rounded-md bg-emerald-500/15 text-emerald-300 border border-emerald-500/40';
           btn.className = 'w-full px-5 rounded-xl neon-rgb-btn text-white transition flex items-center justify-center gap-2';
-          btn.innerHTML = '<span>Start</span>';
+          btn.innerHTML = '<span>New Game</span>';
         } else {
           pill.textContent = 'Locked';
           pill.className = 'text-xs font-semibold px-2 py-0.5 rounded-md bg-rose-500/15 text-rose-300 border border-rose-500/40';
           btn.className = 'w-full py-3.5 px-5 rounded-xl bg-slate-800 border border-slate-700 text-slate-400 font-bold text-base transition flex items-center justify-center gap-2';
-          btn.innerHTML = '<span>Complete Lock Setup to Start</span>';
+          btn.innerHTML = '<span>Lock Setup Needed</span>';
         }
       }
 
@@ -2102,14 +2180,13 @@
       }
 
       function buildOrderedPool(mistakeDrill) {
-        if (!mistakeDrill && Array.isArray(state.customPool) && state.customPool.length) return state.customPool.slice();
+        if (!mistakeDrill && Array.isArray(state.customPool) && state.customPool.length) {
+          const seenSet = new Set(Array.isArray(store.seenIds) ? store.seenIds : []);
+          return state.customPool.filter(q => !seenSet.has(q.id));
+        }
         if (!Array.isArray(store.seenIds)) store.seenIds = [];
         const seenSet = new Set(store.seenIds);
-        const prioritizeUnseen = arr => {
-          const unseen = shuffle(arr.filter(q => !seenSet.has(q.id)));
-          const seen = shuffle(arr.filter(q => seenSet.has(q.id)));
-          return unseen.concat(seen);
-        };
+        const prioritizeUnseen = arr => shuffle(arr.filter(q => !seenSet.has(q.id)));
         if (mistakeDrill) {
           const mIds = new Set(store.mistakes.map(m => m.id));
           const mItems = ITEMS.filter(q => mIds.has(q.id));
@@ -2136,7 +2213,7 @@
         return orderedPool;
       }
 
-      function saveProGameAndExit() {
+      function saveProGameInPlace() {
         if (state.tier !== 'pro') return;
         store.savedGame = {
           durationMins: state.durationMins,
@@ -2155,11 +2232,6 @@
           poolIndex: state.poolIndex
         };
         saveStore(store);
-        state.active = false;
-        clearTimers();
-        if (hasNativeBridge) { try { window.AndroidFocusBridge.setSprintLocked(false); window.AndroidFocusBridge.unpinApp(); } catch (e) {} }
-        renderTierUI();
-        showView('setup');
       }
 
       function startSprint(mistakeDrill = false, resumeData = null) {
@@ -2278,18 +2350,14 @@
         if (!state.active) return;
         if (state.autoAdvanceTimeout) { clearTimeout(state.autoAdvanceTimeout); state.autoAdvanceTimeout = null; }
         if (state.poolIndex >= state.pool.length) {
-          if (state.tier === 'free' && !state.mistakeDrill) {
-            finishSprint();
-            return;
-          }
-          state.pool = shuffle(state.pool);
-          state.poolIndex = 0;
+          finishSprint('All unseen questions in this set completed! No repeats.');
+          return;
         }
         const q = state.pool[state.poolIndex++];
         if (!Array.isArray(store.seenIds)) store.seenIds = [];
         if (!store.seenIds.includes(q.id)) {
           store.seenIds.push(q.id);
-          if (store.seenIds.length >= ITEMS.length) store.seenIds = [q.id];
+          // Keep all seenIds persisted so questions never repeat across 5-minute sessions
           saveStore(store);
         }
 
@@ -2326,6 +2394,7 @@
           $('recall-input').value = '';
           $('recall-input').disabled = false;
           $('btn-recall-submit').disabled = false;
+          $('btn-recall-hint').classList.toggle('hidden', !state.hintsOn);
           $('btn-recall-hint').textContent = `Show Hint (0/${q.hints.length})`;
           $('recall-hints-box').innerHTML = '';
           $('recall-hints-box').classList.add('hidden');
@@ -2392,14 +2461,16 @@
         $('feedback-answer').textContent = `Term: ${q.answer}`;
         $('feedback-explanation').textContent = q.explanation;
 
-        state.autoAdvanceTimeout = setTimeout(() => {
-          if (!state.active) return;
-          if (getDailySolvedCount() >= DAILY_SOLVE_LIMIT) {
-            finishSprint('Daily 50-question limit reached! Save your progress or review your scorecard.');
-            return;
-          }
-          loadNextQuestion();
-        }, 2200);
+        if (state.autoAdvanceMs > 0) {
+          state.autoAdvanceTimeout = setTimeout(() => {
+            if (!state.active) return;
+            if (getDailySolvedCount() >= DAILY_SOLVE_LIMIT) {
+              finishSprint('Daily 50-question limit reached! Save your progress or review your scorecard.');
+              return;
+            }
+            loadNextQuestion();
+          }, state.autoAdvanceMs);
+        }
       }
 
       function handleMcqAnswer(selectedIdx) {
@@ -2452,12 +2523,10 @@
       // Save & Lock Modals
       $('btn-sprint-save').addEventListener('click', () => {
         if (!state.active || state.tier !== 'pro') return;
-        $('modal-icon').textContent = '';
-        $('modal-title').textContent = 'Save Game Progress?';
-        $('modal-body').textContent = 'Save your current timer, score, and streak to resume later.';
-        $('btn-modal-save-exit').classList.remove('hidden');
-        $('btn-modal-abort').classList.add('hidden');
-        $('lock-modal').classList.remove('hidden');
+        saveProGameInPlace();
+        $('btn-sprint-save').textContent = 'Saved ✓';
+        playTone('done');
+        setTimeout(() => { $('btn-sprint-save').textContent = 'Save'; }, 1800);
       });
 
       $('btn-sprint-lock').addEventListener('click', () => {
@@ -2485,8 +2554,12 @@
         state.readingPaused = false;
       });
       $('btn-modal-save-exit').addEventListener('click', () => {
+        saveProGameInPlace();
         $('lock-modal').classList.add('hidden');
-        saveProGameAndExit();
+        state.pausedForDistraction = false;
+        $('btn-sprint-save').textContent = 'Saved ✓';
+        playTone('done');
+        setTimeout(() => { $('btn-sprint-save').textContent = 'Save'; }, 1800);
       });
       $('btn-modal-abort').addEventListener('click', () => {
         $('lock-modal').classList.add('hidden');
@@ -2567,10 +2640,48 @@
         }
       }
 
-      $('btn-start-sprint').addEventListener('click', () => {
+      function startNewGameFresh() {
         ensureAudioReady();
         state.customPool = null;
+        store.savedGame = null;
+        if (state.tier === 'pro') {
+          store.seenIds = [];
+          try { localStorage.removeItem('pl_unit_solved_v1'); } catch (e) {}
+        }
+        saveStore(store);
         startSprint(false, null);
+      }
+      $('btn-start-sprint').addEventListener('click', startNewGameFresh);
+      $('btn-continue-game').addEventListener('click', () => {
+        ensureAudioReady();
+        if (store.savedGame) startSprint(false, store.savedGame);
+      });
+
+      function syncSettingsUI() {
+        $('btn-set-music').textContent = state.musicOn ? 'On' : 'Off';
+        $('btn-set-music').className = `pl-pill px-3 py-1.5 rounded-lg text-xs font-bold ${state.musicOn ? 'bg-olive-600 text-white' : 'bg-slate-800 text-slate-400'}`;
+        $('btn-set-sfx').textContent = state.soundOn ? 'On' : 'Off';
+        $('btn-set-sfx').className = `pl-pill px-3 py-1.5 rounded-lg text-xs font-bold ${state.soundOn ? 'bg-olive-600 text-white' : 'bg-slate-800 text-slate-400'}`;
+        $('btn-set-hints').textContent = state.hintsOn ? 'On' : 'Off';
+        $('btn-set-hints').className = `pl-pill px-3 py-1.5 rounded-lg text-xs font-bold ${state.hintsOn ? 'bg-olive-600 text-white' : 'bg-slate-800 text-slate-400'}`;
+        $('sel-auto-advance').value = String(state.autoAdvanceMs);
+      }
+      function openSettings() { syncSettingsUI(); $('settings-modal').classList.remove('hidden'); playTone('tap'); }
+      $('btn-landing-settings').addEventListener('click', openSettings);
+      $('btn-setup-settings').addEventListener('click', openSettings);
+      $('btn-close-settings').addEventListener('click', () => $('settings-modal').classList.add('hidden'));
+      $('btn-set-music').addEventListener('click', () => { toggleMusic(); syncSettingsUI(); });
+      $('btn-set-sfx').addEventListener('click', () => { toggleSound(); syncSettingsUI(); });
+      $('btn-set-hints').addEventListener('click', () => { state.hintsOn = !state.hintsOn; syncSettingsUI(); playTone('tap'); });
+      $('sel-auto-advance').addEventListener('change', e => { state.autoAdvanceMs = parseInt(e.target.value, 10); playTone('tap'); });
+      $('btn-set-reset').addEventListener('click', () => {
+        store.savedGame = null;
+        store.seenIds = [];
+        try { localStorage.removeItem('pl_unit_solved_v1'); } catch (e) {}
+        saveStore(store);
+        renderTierUI();
+        $('settings-modal').classList.add('hidden');
+        playTone('done');
       });
       $('btn-resume-saved').addEventListener('click', () => {
         ensureAudioReady();
@@ -2578,6 +2689,10 @@
       });
       $('btn-discard-saved').addEventListener('click', () => {
         store.savedGame = null;
+        if (state.tier === 'pro') {
+          store.seenIds = [];
+          try { localStorage.removeItem('pl_unit_solved_v1'); } catch (e) {}
+        }
         saveStore(store);
         renderTierUI();
       });
@@ -2924,7 +3039,7 @@
           state.mode = 'mcq';
           const uKey = getUnitBankKey();
           state.activeUnitKey = uKey;
-          const unsolved = getUnsolvedUnitMcqs(uKey);
+          const unsolved = getUnsolvedUnitMcqs(uKey, unitSel.value);
           state.customPool = unsolved.length ? unsolved : ((Array.isArray(activeReadingMcqs) && activeReadingMcqs.length) ? activeReadingMcqs : null);
           syncDurationAndModeButtons();
           startSprint(false, null);
@@ -3276,13 +3391,29 @@ Followed by a valid JSON array of 20 challenging UGC NET / JRF level MCQs derive
             return existing;
           } catch (e) { return newMcqs; }
         }
-        function getUnsolvedUnitMcqs(unitKey) {
+        function getUnsolvedUnitMcqs(unitKey, unitLabel) {
           try {
             const bank = JSON.parse(localStorage.getItem(UNIT_BANK_KEY) || '{}');
             const all = Array.isArray(bank[unitKey]) ? bank[unitKey] : [];
             const uSolved = JSON.parse(localStorage.getItem('pl_unit_solved_v1') || '{}');
             const solvedSet = new Set(Array.isArray(uSolved[unitKey]) ? uSolved[unitKey] : []);
-            return all.filter(q => !solvedSet.has(q.id));
+            const seenSet = new Set(Array.isArray(store.seenIds) ? store.seenIds : []);
+            let pool = all.filter(q => !solvedSet.has(q.id) && !seenSet.has(q.id));
+
+            // Top up to 500 unique unseen questions for this unit using matched Q-bank items
+            if (pool.length < 500) {
+              const kw = String(unitLabel || unitKey).toLowerCase().replace(/unit\s*\d+:/i, '').split(/[^a-z]+/).filter(w => w.length >= 4);
+              const extra = ITEMS.filter(q => !seenSet.has(q.id) && !solvedSet.has(q.id) && kw.some(k => (q.category + ' ' + q.definition + ' ' + q.answer).toLowerCase().includes(k)));
+              const fallback = extra.length >= 100 ? extra : ITEMS.filter(q => !seenSet.has(q.id) && !solvedSet.has(q.id));
+              const usedIds = new Set(pool.map(x => x.id));
+              for (let i = 0; i < fallback.length && pool.length < 500; i++) {
+                if (!usedIds.has(fallback[i].id)) {
+                  usedIds.add(fallback[i].id);
+                  pool.push(fallback[i]);
+                }
+              }
+            }
+            return pool.slice(0, 500);
           } catch (e) { return []; }
         }
 
