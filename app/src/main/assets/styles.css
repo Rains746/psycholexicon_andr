@@ -844,3 +844,39 @@
     .wd-key.correct { background: #54796A; border-color: #54796A; color: #FFFFFF; }
     .wd-key.present { background: #D9A86C; border-color: #D9A86C; color: #FFFFFF; }
     .wd-key.absent  { background: #4A5952; border-color: #4A5952; color: #FFFFFF; }
+
+.app-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding: 0 0 0.75rem 0;
+  margin-bottom: 1rem;
+  border-bottom: 1px solid #A8B5AC;
+  flex-shrink: 0;
+  width: 100%;
+}
+.dark-theme .app-header {
+  border-bottom-color: rgba(168, 181, 172, 0.25);
+}
+.app-header-title {
+  font-family: 'Merriweather', Georgia, serif;
+  font-weight: 700;
+  font-size: 1.05rem;
+  color: #293D35;
+  line-height: 1.2;
+}
+.dark-theme .app-header-title {
+  color: #F5F3EE;
+}
+.landing-primary-btn {
+  background: #293D35 !important;
+  color: #FFFFFF !important;
+  border: 1px solid #293D35 !important;
+  box-shadow: 0 2px 6px rgba(41, 61, 53, 0.14) !important;
+}
+.landing-secondary-btn {
+  background: #DCE8DF !important;
+  color: #293D35 !important;
+  border: 1px solid #A8B5AC !important;
+}
