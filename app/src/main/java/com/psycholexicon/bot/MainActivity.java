@@ -126,11 +126,19 @@ public class MainActivity extends AppCompatActivity {
                     webView.evaluateJavascript("if(window.onNativeBackPressed)window.onNativeBackPressed();", null);
                     return;
                 }
-                if (webView.canGoBack()) {
-                    webView.goBack();
-                } else {
-                    finish();
-                }
+                webView.evaluateJavascript(
+                    "(function(){ if(window.onNativeBackPressed) return window.onNativeBackPressed(); return 'exit'; })()",
+                    value -> {
+                        if ("\"handled\"".equals(value)) {
+                            return;
+                        }
+                        if (webView.canGoBack()) {
+                            webView.goBack();
+                        } else {
+                            finish();
+                        }
+                    }
+                );
             }
         });
     }
