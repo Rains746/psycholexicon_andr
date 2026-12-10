@@ -6,7 +6,6 @@ import android.app.NotificationManager;
 import android.content.Context;
 import android.content.Intent;
 import android.graphics.Color;
-import android.os.Build;
 import android.os.Bundle;
 import android.provider.Settings;
 import android.webkit.JavascriptInterface;
@@ -43,6 +42,16 @@ public class MainActivity extends AppCompatActivity {
                 }
             } catch (Exception ignored) {}
             return "{\"dndOn\":" + dndOn + ",\"dndPermission\":" + dndPermission + ",\"pinned\":" + pinned + "}";
+        }
+
+        @JavascriptInterface
+        public String getDeviceId() {
+            try {
+                String id = Settings.Secure.getString(getContentResolver(), Settings.Secure.ANDROID_ID);
+                return id != null ? id : "android-unknown";
+            } catch (Exception e) {
+                return "android-unknown";
+            }
         }
 
         @JavascriptInterface
@@ -83,17 +92,6 @@ public class MainActivity extends AppCompatActivity {
         public void setSprintLocked(boolean locked) {
             sprintLocked = locked;
         }
-
-        @SuppressLint("HardwareIds")
-        @JavascriptInterface
-        public String getDeviceId() {
-            try {
-                String id = Settings.Secure.getString(getContentResolver(), Settings.Secure.ANDROID_ID);
-                return id != null ? id : "";
-            } catch (Exception ignored) {
-                return "";
-            }
-        }
     }
 
     @SuppressLint("SetJavaScriptEnabled")
@@ -101,7 +99,6 @@ public class MainActivity extends AppCompatActivity {
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
 
-        getWindow().getDecorView().setBackgroundColor(Color.parseColor("#070807"));
         webView = new WebView(this);
         webView.setBackgroundColor(Color.parseColor("#070807"));
 
