@@ -1483,6 +1483,38 @@
       color: #FFFFFF !important;
     }
 
+  
+    #arcade-stage {
+      position: fixed !important;
+      inset: 0 !important;
+      z-index: 48 !important;
+      background: #F5F3EE !important;
+      overflow-y: auto !important;
+      padding: 0.9rem 1rem 1.25rem 1rem !important;
+      display: flex !important;
+      flex-direction: column !important;
+      margin: 0 !important;
+    }
+    html.dark-theme #arcade-stage {
+      background: #141C18 !important;
+    }
+    #arcade-stage.hidden {
+      display: none !important;
+    }
+    #arc-fullscreen-wrap {
+      position: fixed !important;
+      inset: 0 !important;
+      z-index: 55 !important;
+      width: 100vw !important;
+      height: 100dvh !important;
+      background: #141D19 !important;
+      margin: 0 !important;
+      padding: 0 !important;
+    }
+    #arc-fullscreen-wrap.hidden {
+      display: none !important;
+    }
+
   </style>
 </head>
 <body>
@@ -2067,6 +2099,7 @@
         </div>
       </div>
 
+      <div id="arc-fullscreen-wrap" class="hidden"></div>
       <!-- Active Arcade Game Stage -->
       <div id="arcade-stage" class="hidden flex-1 flex flex-col space-y-4">
         <header class="app-header">
@@ -2081,7 +2114,7 @@
             </button>
           </div>
         </header>
-        <div class="glass-card rounded-2xl p-4 sm:p-5 flex-1 flex flex-col justify-between space-y-4">
+        <div class="flex-1 flex flex-col justify-between space-y-4 py-1">
 
         <div id="arc-game-title" class="text-base font-bold text-olive-300"></div>
         <div id="arc-game-body" class="space-y-3"></div>
@@ -3787,6 +3820,10 @@
             const d = ev && ev.data;
             if (!d || typeof d !== 'object') return;
             if (d.type === 'pl_arcade_back') {
+              if ($('arc-fullscreen-wrap')) {
+                $('arc-fullscreen-wrap').classList.add('hidden');
+                $('arc-fullscreen-wrap').innerHTML = '';
+              }
               if ($('btn-arcade-hub')) $('btn-arcade-hub').click();
             } else if (d.type === 'pl_arcade_progress') {
               const arc = loadArcade();
@@ -3819,13 +3856,12 @@
           body.innerHTML = '';
 
           if (gameId === 'anatomy' || gameId === 'etymology') {
+            $('arcade-stage').classList.add('hidden');
+            const fs = $('arc-fullscreen-wrap');
             const th = localStorage.getItem('pl_theme_v1') || 'light';
             const srcFile = gameId === 'anatomy' ? 'anatomy_map.html' : 'etymology_hunt.html';
-            const ifr = document.createElement('iframe');
-            ifr.src = `${srcFile}?level=${curLevel}&theme=${encodeURIComponent(th)}&score=${arc.score}`;
-            ifr.style.cssText = 'width:100%;height:78vh;min-height:560px;border:0;border-radius:16px;display:block;';
-            ifr.setAttribute('title', gm.name);
-            body.appendChild(ifr);
+            fs.innerHTML = `<iframe src="${srcFile}?level=${curLevel}&theme=${encodeURIComponent(th)}&score=${arc.score}" title="${gm.name}" style="width:100%;height:100%;border:0;display:block;"></iframe>`;
+            fs.classList.remove('hidden');
             return;
           }
 

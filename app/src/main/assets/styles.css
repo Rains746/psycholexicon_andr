@@ -1268,3 +1268,34 @@
       border-color: #9ED0B6 !important;
       color: #FFFFFF !important;
     }
+
+    #arcade-stage {
+      position: fixed !important;
+      inset: 0 !important;
+      z-index: 48 !important;
+      background: #F5F3EE !important;
+      overflow-y: auto !important;
+      padding: 0.9rem 1rem 1.25rem 1rem !important;
+      display: flex !important;
+      flex-direction: column !important;
+      margin: 0 !important;
+    }
+    html.dark-theme #arcade-stage {
+      background: #141C18 !important;
+    }
+    #arcade-stage.hidden {
+      display: none !important;
+    }
+    #arc-fullscreen-wrap {
+      position: fixed !important;
+      inset: 0 !important;
+      z-index: 55 !important;
+      width: 100vw !important;
+      height: 100dvh !important;
+      background: #141D19 !important;
+      margin: 0 !important;
+      padding: 0 !important;
+    }
+    #arc-fullscreen-wrap.hidden {
+      display: none !important;
+    }
