@@ -411,3 +411,23 @@
     .pl-lesson-body p { margin-bottom: 0.55rem; }
     .pl-lesson-body ul { padding-left: 1.25rem; margin-bottom: 0.6rem; }
     .pl-lesson-body li { margin-bottom: 0.25rem; }
+.pl-lesson-body h2, .pl-lesson-body h3, .pl-lesson-body h4 {
+      color: #d9f99d;
+      margin-top: 1rem;
+      margin-bottom: 0.45rem;
+      font-weight: 700;
+      line-height: 1.3;
+    }
+    .pl-lesson-body h2 { font-size: 1.1rem; border-bottom: 1px solid rgba(163, 230, 53, 0.25); padding-bottom: 0.25rem; }
+    .pl-lesson-body h3 { font-size: 1rem; }
+    .pl-lesson-body h4 { font-size: 0.92rem; color: #bef264; }
+    .pl-lesson-body p { margin-bottom: 0.65rem; }
+    .pl-lesson-body ul, .pl-lesson-body ol { padding-left: 1.3rem; margin-bottom: 0.7rem; }
+    .pl-lesson-body li { margin-bottom: 0.3rem; }
+    .pl-lesson-body hr { border: 0; border-top: 1px solid rgba(132, 148, 92, 0.28); margin: 0.9rem 0; }
+    .pl-lesson-body code { background: rgba(163, 230, 53, 0.12); color: #d9f99d; padding: 0.1rem 0.35rem; border-radius: 0.25rem; font-size: 0.82em; }
+    .pl-table-wrap { width: 100%; overflow-x: auto; margin: 0.75rem 0; border-radius: 0.6rem; border: 1px solid rgba(132, 148, 92, 0.3); }
+    .pl-lesson-body table { width: 100%; border-collapse: collapse; font-size: 0.8rem; text-align: left; }
+    .pl-lesson-body th { background: rgba(85, 107, 47, 0.32); color: #d9f99d; font-weight: 700; padding: 0.5rem 0.65rem; border-bottom: 1px solid rgba(132, 148, 92, 0.35); }
+    .pl-lesson-body td { padding: 0.45rem 0.65rem; border-bottom: 1px solid rgba(47, 54, 38, 0.65); vertical-align: top; color: #e2e5dc; }
+    .pl-lesson-body tr:last-child td { border-bottom: none; }

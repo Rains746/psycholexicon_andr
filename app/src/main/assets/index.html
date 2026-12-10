@@ -423,6 +423,28 @@
     .pl-lesson-body ul { padding-left: 1.25rem; margin-bottom: 0.6rem; }
     .pl-lesson-body li { margin-bottom: 0.25rem; }
 
+
+    .pl-lesson-body h2, .pl-lesson-body h3, .pl-lesson-body h4 {
+      color: #d9f99d;
+      margin-top: 1rem;
+      margin-bottom: 0.45rem;
+      font-weight: 700;
+      line-height: 1.3;
+    }
+    .pl-lesson-body h2 { font-size: 1.1rem; border-bottom: 1px solid rgba(163, 230, 53, 0.25); padding-bottom: 0.25rem; }
+    .pl-lesson-body h3 { font-size: 1rem; }
+    .pl-lesson-body h4 { font-size: 0.92rem; color: #bef264; }
+    .pl-lesson-body p { margin-bottom: 0.65rem; }
+    .pl-lesson-body ul, .pl-lesson-body ol { padding-left: 1.3rem; margin-bottom: 0.7rem; }
+    .pl-lesson-body li { margin-bottom: 0.3rem; }
+    .pl-lesson-body hr { border: 0; border-top: 1px solid rgba(132, 148, 92, 0.28); margin: 0.9rem 0; }
+    .pl-lesson-body code { background: rgba(163, 230, 53, 0.12); color: #d9f99d; padding: 0.1rem 0.35rem; border-radius: 0.25rem; font-size: 0.82em; }
+    .pl-table-wrap { width: 100%; overflow-x: auto; margin: 0.75rem 0; border-radius: 0.6rem; border: 1px solid rgba(132, 148, 92, 0.3); }
+    .pl-lesson-body table { width: 100%; border-collapse: collapse; font-size: 0.8rem; text-align: left; }
+    .pl-lesson-body th { background: rgba(85, 107, 47, 0.32); color: #d9f99d; font-weight: 700; padding: 0.5rem 0.65rem; border-bottom: 1px solid rgba(132, 148, 92, 0.35); }
+    .pl-lesson-body td { padding: 0.45rem 0.65rem; border-bottom: 1px solid rgba(47, 54, 38, 0.65); vertical-align: top; color: #e2e5dc; }
+    .pl-lesson-body tr:last-child td { border-bottom: none; }
+
   </style>
 </head>
 <body>
@@ -1093,6 +1115,8 @@
         active: false,
         mistakeDrill: false,
         pausedForDistraction: false,
+        readingLocked: false,
+        readingPaused: false,
         fiveMinPromptShown: false,
         elapsedSec: 0,
         pool: [],
@@ -1681,6 +1705,14 @@
         };
         window.onNativeBackPressed = () => {
           if (state.active && state.tier === 'pro') $('btn-sprint-lock').click();
+          else if (state.readingLocked) {
+            $('modal-icon').textContent = '🔒';
+            $('modal-title').textContent = 'Focused Reading Active';
+            $('modal-body').textContent = 'Finish your reading timer or use Save before exiting.';
+            $('btn-modal-save-exit').classList.add('hidden');
+            $('btn-modal-abort').classList.add('hidden');
+            $('lock-modal').classList.remove('hidden');
+          }
         };
         $('btn-native-dnd').addEventListener('click', () => {
           window.AndroidFocusBridge.enableDnd();
@@ -1691,14 +1723,15 @@
           setTimeout(updateStartGateUI, 350);
         });
         setInterval(() => {
-          if (!state.active && state.tier === 'pro' && store.isPro) {
+          if (!state.active && !state.readingLocked && state.tier === 'pro' && store.isPro) {
             updateStartGateUI();
-          } else if (state.active && state.tier === 'pro') {
+          } else if ((state.active && state.tier === 'pro') || state.readingLocked) {
             try {
               const st = JSON.parse(window.AndroidFocusBridge.getStatusJson());
               if (!st.pinned || !st.dndOn) {
-                state.pausedForDistraction = true;
-                $('modal-icon').textContent = '';
+                if (state.active) state.pausedForDistraction = true;
+                if (state.readingLocked) state.readingPaused = true;
+                $('modal-icon').textContent = '🔒';
                 $('modal-title').textContent = 'Lock Requirement Broken';
                 $('modal-body').textContent = 'DND or App Pinning was turned off. Re-enable both to resume.';
                 $('btn-modal-save-exit').classList.add('hidden');
@@ -2180,6 +2213,7 @@
       $('btn-modal-resume').addEventListener('click', () => {
         $('lock-modal').classList.add('hidden');
         state.pausedForDistraction = false;
+        state.readingPaused = false;
       });
       $('btn-modal-save-exit').addEventListener('click', () => {
         $('lock-modal').classList.add('hidden');
@@ -2427,13 +2461,31 @@
           });
         });
 
+        function setReadingFocusLock(locked) {
+          state.readingLocked = locked;
+          state.readingPaused = false;
+          if (hasNativeBridge) {
+            try { window.AndroidFocusBridge.setSprintLocked(locked); } catch (e) {}
+          }
+          const closeBtn = $('pl-close-btn');
+          if (locked) {
+            closeBtn.disabled = true;
+            closeBtn.textContent = '🔒 Locked';
+          } else {
+            closeBtn.disabled = false;
+            closeBtn.textContent = 'Close';
+          }
+        }
+
         function stopStudyTimer() {
           if (plStudyTimer) { clearInterval(plStudyTimer); plStudyTimer = null; }
         }
 
         function startStudyCountdown(seconds) {
           stopStudyTimer();
+          setReadingFocusLock(true);
           plStudyLeft = seconds;
+          $('pl-study-phase-label').textContent = 'Focused Reading Phase';
           $('pl-study-timer-bar').classList.remove('hidden');
           const updateClock = () => {
             const m = Math.floor(plStudyLeft / 60);
@@ -2442,10 +2494,12 @@
           };
           updateClock();
           plStudyTimer = setInterval(() => {
+            if (state.readingPaused) return;
             plStudyLeft--;
             updateClock();
             if (plStudyLeft <= 0) {
               stopStudyTimer();
+              setReadingFocusLock(false);
               playTone('done');
               $('pl-study-phase-label').textContent = 'Reading Complete — Ready for 5m MCQ Sprint';
             }
@@ -2464,11 +2518,18 @@
             }));
             $('pl-resume-study-btn').classList.remove('hidden');
             keyStatus.textContent = 'Study session saved locally.';
+            stopStudyTimer();
+            setReadingFocusLock(false);
             playTone('done');
           } catch (e) {}
         });
 
         $('pl-resume-study-btn').addEventListener('click', () => {
+          if (!isPreSprintGateReady()) {
+            $('gate-deny-msg').classList.remove('hidden');
+            playTone('bad');
+            return;
+          }
           try {
             const raw = localStorage.getItem('pl_saved_study_v1');
             if (!raw) return;
@@ -2484,6 +2545,7 @@
 
         $('pl-launch-quiz-btn').addEventListener('click', () => {
           stopStudyTimer();
+          setReadingFocusLock(false);
           $('pl-m-box').classList.add('hidden');
           state.durationMins = 5;
           state.mode = 'mcq';
@@ -2492,27 +2554,113 @@
         });
 
         $('btn-open-curriculum').addEventListener('click', () => {
+          if (!isPreSprintGateReady()) {
+            $('gate-deny-msg').classList.remove('hidden');
+            playTone('bad');
+            return;
+          }
+          $('gate-deny-msg').classList.add('hidden');
           $('pl-m-box').classList.remove('hidden');
           playTone('tap');
         });
         $('pl-close-btn').addEventListener('click', () => {
+          if (state.readingLocked) return;
           stopStudyTimer();
+          setReadingFocusLock(false);
           $('pl-m-box').classList.add('hidden');
         });
 
+        function inlineMd(s) {
+          return escapeHtml(s)
+            .replace(/`([^`]+)`/g, '<code>$1</code>')
+            .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')
+            .replace(/\*([^*]+)\*/g, '<em>$1</em>');
+        }
+
         function mdToSafeHtml(md) {
-          return escapeHtml(md)
-            .replace(/^### (.*)$/gm, '<h4>$1</h4>')
-            .replace(/^## (.*)$/gm, '<h3>$1</h3>')
-            .replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>')
-            .replace(/^- (.*)$/gm, '<li>$1</li>')
-            .replace(/(<li>.*<\/li>)/gs, '<ul>$1</ul>')
-            .replace(/\n\n+/g, '</p><p>')
-            .replace(/^/, '<p>')
-            .replace(/$/, '</p>');
+          const lines = String(md || '').replace(/\r\n/g, '\n').split('\n');
+          const out = [];
+          let i = 0;
+          const isTableSep = l => /^\|?\s*:?-{2,}:?\s*(\|\s*:?-{2,}:?\s*)+\|?$/.test(l.trim());
+          const splitRow = l => l.trim().replace(/^\|/, '').replace(/\|$/, '').split('|').map(c => c.trim());
+
+          while (i < lines.length) {
+            const line = lines[i];
+            const trimmed = line.trim();
+            if (!trimmed) { i++; continue; }
+            if (/^---+$/.test(trimmed)) { out.push('<hr>'); i++; continue; }
+
+            if (trimmed.startsWith('#### ')) { out.push(`<h4>${inlineMd(trimmed.slice(5))}</h4>`); i++; continue; }
+            if (trimmed.startsWith('### '))  { out.push(`<h3>${inlineMd(trimmed.slice(4))}</h3>`); i++; continue; }
+            if (trimmed.startsWith('## '))   { out.push(`<h2>${inlineMd(trimmed.slice(3))}</h2>`); i++; continue; }
+            if (trimmed.startsWith('# '))    { out.push(`<h2>${inlineMd(trimmed.slice(2))}</h2>`); i++; continue; }
+
+            // Markdown table
+            if (trimmed.includes('|') && i + 1 < lines.length && isTableSep(lines[i + 1])) {
+              const headers = splitRow(trimmed);
+              i += 2;
+              const rows = [];
+              while (i < lines.length && lines[i].trim().includes('|') && !/^\s*$/.test(lines[i])) {
+                rows.push(splitRow(lines[i]));
+                i++;
+              }
+              let tHtml = '<div class="pl-table-wrap"><table><thead><tr>';
+              headers.forEach(h => { tHtml += `<th>${inlineMd(h)}</th>`; });
+              tHtml += '</tr></thead><tbody>';
+              rows.forEach(r => {
+                tHtml += '<tr>';
+                headers.forEach((_, idx) => { tHtml += `<td>${inlineMd(r[idx] || '')}</td>`; });
+                tHtml += '</tr>';
+              });
+              tHtml += '</tbody></table></div>';
+              out.push(tHtml);
+              continue;
+            }
+
+            // Unordered list
+            if (/^[-*]\s+/.test(trimmed)) {
+              let ul = '<ul>';
+              while (i < lines.length && /^\s*[-*]\s+/.test(lines[i])) {
+                ul += `<li>${inlineMd(lines[i].trim().replace(/^[-*]\s+/, ''))}</li>`;
+                i++;
+              }
+              ul += '</ul>';
+              out.push(ul);
+              continue;
+            }
+
+            // Ordered list
+            if (/^\d+\.\s+/.test(trimmed)) {
+              let ol = '<ol>';
+              while (i < lines.length && /^\s*\d+\.\s+/.test(lines[i])) {
+                ol += `<li>${inlineMd(lines[i].trim().replace(/^\d+\.\s+/, ''))}</li>`;
+                i++;
+              }
+              ol += '</ol>';
+              out.push(ol);
+              continue;
+            }
+
+            // Paragraph
+            const pLines = [];
+            while (i < lines.length) {
+              const t = lines[i].trim();
+              if (!t || /^#{1,4}\s/.test(t) || /^---+$/.test(t) || /^[-*]\s+/.test(t) || /^\d+\.\s+/.test(t) || (t.includes('|') && i + 1 < lines.length && isTableSep(lines[i + 1]))) break;
+              pLines.push(inlineMd(t));
+              i++;
+            }
+            out.push(`<p>${pLines.join('<br>')}</p>`);
+          }
+          return out.join('');
         }
 
         $('pl-gen-btn').addEventListener('click', async () => {
+          if (!isPreSprintGateReady()) {
+            outBox.classList.remove('hidden');
+            outBox.innerHTML = '<p class="text-rose-300">Access Denied: Turn on Do Not Disturb and Pin this app first.</p>';
+            playTone('bad');
+            return;
+          }
           const apiKey = keyInput.value.trim() || (localStorage.getItem('pl_groq_api_key') || '');
           const trackName = plTrack === 'UGC_NET' ? 'UGC NET / JRF Psychology' : 'CUET-PG Psychology';
           const unit = unitSel.value;
@@ -2523,10 +2671,10 @@
             return;
           }
           const promptMap = {
-            lesson: `Write a rigorous, textbook-style Deep Lesson for ${trackName} — ${unit}. Include core definitions, seminal theorists/dates, empirical mechanisms, and exam traps.`,
-            readquiz: `Write a focused ${plReadMins}-minute high-yield reading brief for ${trackName} — ${unit} followed by 3 quick self-check recall prompts.`,
-            compare: `Create a structured Theory Comparison for ${trackName} — ${unit}, contrasting major competing models, assumptions, key researchers, and exam distinctions.`,
-            schedule: `Build a practical Daily Study Schedule for mastering ${trackName} — ${unit} using ultradian blocks, active recall, and spaced review.`
+            lesson: `Write a rigorous, textbook-style Deep Lesson for ${trackName} — ${unit}. Use clear ## headings, concise bullet points, and a structured Markdown table for key theorists/dates and exam traps.`,
+            readquiz: `Write a focused ${plReadMins}-minute high-yield reading brief for ${trackName} — ${unit} using ## headings, crisp bullet points, and a summary table, followed by 3 quick self-check recall prompts.`,
+            compare: `Create a structured Theory Comparison for ${trackName} — ${unit} with ## headings and a clean Markdown comparison table contrasting major competing models, assumptions, key researchers, and exam distinctions.`,
+            schedule: `Build a practical Daily Study Schedule for mastering ${trackName} — ${unit} using ## headings and a Markdown schedule table with ultradian blocks, active recall, and spaced review.`
           };
           $('pl-gen-btn').disabled = true;
           $('pl-gen-btn').textContent = 'Generating...';
@@ -2545,7 +2693,7 @@
                   temperature: 0.35,
                   max_tokens: 2400,
                   messages: [
-                    { role: 'system', content: 'You are an academic psychology curriculum author for UGC NET / JRF and CUET-PG. Use precise terminology, clear headings, and concise exam-ready structure.' },
+                    { role: 'system', content: 'You are an academic psychology curriculum author for UGC NET / JRF and CUET-PG. Format cleanly with standard Markdown headings (##, ###), bullet lists, and well-formed Markdown tables with one row per line.' },
                     { role: 'user', content: promptMap[plMode] }
                   ]
                 })
@@ -2577,7 +2725,11 @@
             const text = (data.choices && data.choices[0] && data.choices[0].message && data.choices[0].message.content) || '';
             outBox.innerHTML = mdToSafeHtml(text);
             if (plMode === 'readquiz') startStudyCountdown(plReadMins * 60);
-            else $('pl-study-timer-bar').classList.add('hidden');
+            else {
+              stopStudyTimer();
+              setReadingFocusLock(false);
+              $('pl-study-timer-bar').classList.add('hidden');
+            }
             playTone('done');
           } catch (err) {
             outBox.innerHTML = `<p class="text-rose-300">Request failed: ${escapeHtml(err.message || 'Network error')}</p>`;
