@@ -2533,24 +2533,47 @@
           outBox.classList.remove('hidden');
           outBox.innerHTML = '<p class="text-slate-400">Loading module...</p>';
           try {
-            const res = await fetch('https://api.groq.com/openai/v1/chat/completions', {
-              method: 'POST',
-              headers: {
-                'Content-Type': 'application/json',
-                'Authorization': `Bearer ${apiKey}`
-              },
-              body: JSON.stringify({
-                model: 'llama-3.3-70b-versatile',
-                temperature: 0.35,
-                max_tokens: 1600,
-                messages: [
-                  { role: 'system', content: 'You are an academic psychology curriculum author for UGC NET / JRF and CUET-PG. Use precise terminology, clear headings, and concise exam-ready structure.' },
-                  { role: 'user', content: promptMap[plMode] }
-                ]
-              })
-            });
-            const data = await res.json();
-            if (!res.ok) throw new Error((data.error && data.error.message) || `HTTP ${res.status}`);
+            const callGroq = async (modelId) => {
+              const r = await fetch('https://api.groq.com/openai/v1/chat/completions', {
+                method: 'POST',
+                headers: {
+                  'Content-Type': 'application/json',
+                  'Authorization': `Bearer ${apiKey}`
+                },
+                body: JSON.stringify({
+                  model: modelId,
+                  temperature: 0.35,
+                  max_tokens: 2400,
+                  messages: [
+                    { role: 'system', content: 'You are an academic psychology curriculum author for UGC NET / JRF and CUET-PG. Use precise terminology, clear headings, and concise exam-ready structure.' },
+                    { role: 'user', content: promptMap[plMode] }
+                  ]
+                })
+              });
+              const d = await r.json();
+              return { ok: r.ok, status: r.status, data: d };
+            };
+
+            const candidates = ['openai/gpt-oss-120b', 'openai/gpt-oss-20b'];
+            let result = null;
+            for (const mId of candidates) {
+              result = await callGroq(mId);
+              if (result.ok) break;
+              const code = (result.data && result.data.error && result.data.error.code) || '';
+              if (result.status !== 404 && code !== 'model_not_found') break;
+            }
+            if (!result.ok && (result.status === 404 || ((result.data && result.data.error && result.data.error.code) === 'model_not_found'))) {
+              const mr = await fetch('https://api.groq.com/openai/v1/models', {
+                headers: { 'Authorization': `Bearer ${apiKey}` }
+              });
+              if (mr.ok) {
+                const md = await mr.json();
+                const liveModel = (md.data || []).find(m => m.id && !/whisper|guard|tts|safeguard/i.test(m.id));
+                if (liveModel) result = await callGroq(liveModel.id);
+              }
+            }
+            const data = result.data;
+            if (!result.ok) throw new Error((data.error && data.error.message) || `HTTP ${result.status}`);
             const text = (data.choices && data.choices[0] && data.choices[0].message && data.choices[0].message.content) || '';
             outBox.innerHTML = mdToSafeHtml(text);
             if (plMode === 'readquiz') startStudyCountdown(plReadMins * 60);
