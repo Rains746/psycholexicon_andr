@@ -5,6 +5,7 @@ import android.app.ActivityManager;
 import android.app.NotificationManager;
 import android.content.Context;
 import android.content.Intent;
+import android.content.pm.ActivityInfo;
 import android.graphics.Color;
 import android.os.Bundle;
 import android.provider.Settings;
@@ -84,6 +85,17 @@ public class MainActivity extends AppCompatActivity {
             runOnUiThread(() -> {
                 try {
                     stopLockTask();
+                } catch (Exception ignored) {}
+            });
+        }
+
+        @JavascriptInterface
+        public void setLandscape(boolean landscape) {
+            runOnUiThread(() -> {
+                try {
+                    setRequestedOrientation(landscape
+                        ? ActivityInfo.SCREEN_ORIENTATION_SENSOR_LANDSCAPE
+                        : ActivityInfo.SCREEN_ORIENTATION_UNSPECIFIED);
                 } catch (Exception ignored) {}
             });
         }

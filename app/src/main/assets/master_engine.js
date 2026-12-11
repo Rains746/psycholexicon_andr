@@ -8,6 +8,7 @@
 
   const STORAGE = {
     PROGRESS: 'pl_master_progress_v1',
+    EPISODES: 'pl_master_episodes_v1',
     STATS: 'pl_master_stats_v1',
     CONTENT_CACHE: 'pl_master_content_v1',
     ARCH_CACHE: 'pl_master_arch_v1',
@@ -83,11 +84,15 @@
     tab: 'home', // home | read | play | arena | profile
     subView: 'main', // main | category | unit | reader | assessment | game
     catId: null,
+    playCatId: null,
     unitIdx: 0,
     partIdx: 0,
     unrestrictedPlay: false,
     readerSearch: '',
     activeSectionIdx: 0,
+    readMinutes: 10,
+    readingSecondsLeft: 600,
+    readingTimerId: null,
     activeGame: null,
     activeAssessment: null,
   };
@@ -484,10 +489,12 @@
 
     // Default to Dark Theme for Deep Purple/Navy gaming identity if user hasn't picked light
     if (!localStorage.getItem(STORAGE.THEME)) {
-      localStorage.setItem(STORAGE.THEME, 'dark');
+      localStorage.setItem(STORAGE.THEME, 'light');
     }
     if (localStorage.getItem(STORAGE.THEME) === 'dark') {
       document.documentElement.classList.add('dark-theme');
+    } else {
+      document.documentElement.classList.remove('dark-theme');
     }
 
     const root = document.createElement('div');
@@ -656,6 +663,7 @@
   function renderRead(body) {
     if (appState.subView === 'category') return renderCategoryUnits(body);
     if (appState.subView === 'unit') return renderUnitParts(body);
+    if (appState.subView === 'focus_gate') return renderFocusGate(body);
     if (appState.subView === 'reader') return renderReader(body);
     if (appState.subView === 'assessment') return renderAssessment(body);
 
@@ -791,9 +799,128 @@
         appState.partIdx = Number(btn.getAttribute('data-pm-part'));
         appState.activeSectionIdx = 0;
         appState.readerSearch = '';
-        appState.subView = 'reader';
+        appState.subView = 'focus_gate';
         render();
       });
+    });
+  }
+
+  function stopReadingTimer() {
+    if (appState.readingTimerId) {
+      clearInterval(appState.readingTimerId);
+      appState.readingTimerId = null;
+    }
+    try {
+      if (window.AndroidFocusBridge && typeof window.AndroidFocusBridge.setSprintLocked === 'function') {
+        window.AndroidFocusBridge.setSprintLocked(false);
+      }
+    } catch (_) {}
+  }
+
+  function renderFocusGate(body) {
+    stopReadingTimer();
+    const cat = CATEGORIES.find((c) => c.id === appState.catId) || CATEGORIES[0];
+    const units = getCategoryUnits(cat);
+    const unit = units[appState.unitIdx];
+    const part = unit.parts[appState.partIdx];
+
+    let hasBridge = false;
+    let dndOn = false;
+    let dndPerm = false;
+    let pinned = false;
+    if (window.AndroidFocusBridge && typeof window.AndroidFocusBridge.getStatusJson === 'function') {
+      hasBridge = true;
+      try {
+        const st = JSON.parse(window.AndroidFocusBridge.getStatusJson());
+        dndOn = !!st.dndOn;
+        dndPerm = !!st.dndPermission;
+        pinned = !!st.pinned;
+      } catch (_) {}
+    }
+
+    const ready = !hasBridge || (dndOn && pinned);
+
+    body.innerHTML = `
+      <div class="pm-screen">
+        <div class="pm-card-row">
+          <button id="pm-fg-back" type="button" class="pm-btn pm-btn-secondary pm-btn-sm">← Parts</button>
+          <span class="pm-badge ${ready ? 'is-mastered' : 'is-revision'}">${ready ? 'Focus Ready' : 'Locked'}</span>
+        </div>
+
+        <div class="pm-card">
+          <div class="pm-section-title">${esc(cat.title)}</div>
+          <div style="font-weight:700;font-size:1rem">${esc(part.title)}</div>
+          <div style="font-size:0.78rem;color:var(--pm-muted)">Select your Reading Time Limit and enable Focus Lock before starting.</div>
+        </div>
+
+        <div class="pm-card">
+          <div class="pm-section-title">Reading Time Limit</div>
+          <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:0.45rem">
+            ${[5, 10, 15, 25].map((m) => `
+              <button type="button" class="pm-btn ${appState.readMinutes === m ? 'pm-btn-primary' : 'pm-btn-secondary'} pm-btn-sm" data-pm-rmin="${m}">${m}m</button>
+            `).join('')}
+          </div>
+        </div>
+
+        <div class="pm-focus-box">
+          <div class="pm-card-row">
+            <span class="pm-section-title">Focus Mode Lock Requirements</span>
+            <span class="pm-badge ${ready ? 'is-mastered' : 'is-revision'}">${ready ? 'Unlocked' : 'Required'}</span>
+          </div>
+
+          <div class="pm-focus-row">
+            <div style="font-size:0.82rem;font-weight:600">
+              Do Not Disturb: <span style="color:${dndOn ? 'var(--pm-success)' : 'var(--pm-danger)'}">${dndOn ? 'ON' : dndPerm ? 'OFF' : 'Permission Needed'}</span>
+            </div>
+            <button id="pm-fg-dnd" type="button" class="pm-btn pm-btn-primary pm-btn-sm">${dndOn ? 'DND On ✓' : 'Turn On DND'}</button>
+          </div>
+
+          <div class="pm-focus-row">
+            <div style="font-size:0.82rem;font-weight:600">
+              App Pinning: <span style="color:${pinned ? 'var(--pm-success)' : 'var(--pm-danger)'}">${pinned ? 'PINNED' : 'NOT PINNED'}</span>
+            </div>
+            <button id="pm-fg-pin" type="button" class="pm-btn pm-btn-primary pm-btn-sm">${pinned ? 'Pinned ✓' : 'Pin App Now'}</button>
+          </div>
+        </div>
+
+        <button id="pm-fg-start" type="button" class="pm-btn pm-btn-primary" ${ready ? '' : 'disabled style="opacity:0.5"'}>
+          Start ${appState.readMinutes}-Min Focused Reading →
+        </button>
+      </div>
+    `;
+
+    document.getElementById('pm-fg-back').addEventListener('click', () => {
+      appState.subView = 'unit';
+      render();
+    });
+
+    body.querySelectorAll('[data-pm-rmin]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        appState.readMinutes = Number(btn.getAttribute('data-pm-rmin'));
+        render();
+      });
+    });
+
+    document.getElementById('pm-fg-dnd').addEventListener('click', () => {
+      if (window.AndroidFocusBridge) window.AndroidFocusBridge.enableDnd();
+      setTimeout(() => { if (appState.subView === 'focus_gate') render(); }, 600);
+    });
+
+    document.getElementById('pm-fg-pin').addEventListener('click', () => {
+      if (window.AndroidFocusBridge) window.AndroidFocusBridge.pinApp();
+      setTimeout(() => { if (appState.subView === 'focus_gate') render(); }, 600);
+    });
+
+    document.getElementById('pm-fg-start').addEventListener('click', () => {
+      if (!ready) return;
+      appState.readingSecondsLeft = appState.readMinutes * 60;
+      try {
+        if (window.AndroidFocusBridge && typeof window.AndroidFocusBridge.setSprintLocked === 'function') {
+          window.AndroidFocusBridge.setSprintLocked(true);
+        }
+      } catch (_) {}
+      appState.subView = 'reader';
+      render();
     });
   }
 
@@ -823,7 +950,27 @@
     const isBookmarked = !!bookmarks[part.partId];
 
     // Native DND / App Pinning status
-    let focusBadge = 'Focus: Optional';
+    if (!appState.readingTimerId) {
+      appState.readingTimerId = setInterval(() => {
+        if (appState.subView !== 'reader') {
+          stopReadingTimer();
+          return;
+        }
+        appState.readingSecondsLeft = Math.max(0, appState.readingSecondsLeft - 1);
+        const tEl = document.getElementById('pm-read-timer');
+        if (tEl) {
+          const m = String(Math.floor(appState.readingSecondsLeft / 60)).padStart(2, '0');
+          const s = String(appState.readingSecondsLeft % 60).padStart(2, '0');
+          tEl.textContent = `⏱ ${m}:${s}`;
+        }
+        if (appState.readingSecondsLeft <= 0) {
+          stopReadingTimer();
+        }
+      }, 1000);
+    }
+    const rMin = String(Math.floor(appState.readingSecondsLeft / 60)).padStart(2, '0');
+    const rSec = String(appState.readingSecondsLeft % 60).padStart(2, '0');
+    let focusBadge = 'Focus Active';
     if (window.AndroidFocusBridge) {
       try {
         const fs = JSON.parse(window.AndroidFocusBridge.getStatusJson());
@@ -835,7 +982,7 @@
       <div class="pm-screen">
         <div class="pm-card-row">
           <button id="pm-back-parts" type="button" class="pm-btn pm-btn-secondary pm-btn-sm">← Parts</button>
-          <span class="pm-badge">⏱ ~${resource.estimatedMinutes} min • ${focusBadge}</span>
+          <span id="pm-read-timer" class="pm-badge is-progress">⏱ ${rMin}:${rSec}</span>
         </div>
 
         <div class="pm-reader-toolbar">
@@ -885,6 +1032,7 @@
     `;
 
     document.getElementById('pm-back-parts').addEventListener('click', () => {
+      stopReadingTimer();
       appState.subView = 'unit';
       render();
     });
@@ -1075,190 +1223,416 @@
     });
   }
 
-  // ---------- PLAY TAB (Synchronized Reading-to-Game Engine) ----------
+  // ---------- PLAY TAB (Landscape Animated Story Mind Quest, Reading-Boundary Synced) ----------
+  const CATEGORY_HEROES = {
+    cat_01: { hero: 'Dr. Kabir', role: 'Behavioral Investigator', setting: 'Foundation Archives', accent: '#A78BFA' },
+    cat_02: { hero: 'Maya', role: 'Neuro-Lab Intern', setting: 'Sector 7 Cognitive Lab', accent: '#22D3EE' },
+    cat_03: { hero: 'Dr. Elena', role: 'Synaptic Specialist', setting: 'Neural Telemetry Bay', accent: '#34D399' },
+    cat_04: { hero: 'Ananya', role: 'Child & Lifespan Fellow', setting: 'Milestone Observatory', accent: '#FBBF24' },
+    cat_05: { hero: 'Rhea', role: 'Crisis Mediator', setting: 'Metro Townhall Arena', accent: '#F472B6' },
+    cat_06: { hero: 'Vikram', role: 'Trait Profiler', setting: 'Case Dossier Vault', accent: '#C084FC' },
+    cat_07: { hero: 'Dr. Aarav', role: 'On-Call Resident', setting: 'Ward 4 Triage Suite', accent: '#FB7185' },
+    cat_08: { hero: 'Dr. Meera', role: 'Clinical Supervisor', setting: 'Diagnostic Consult Room', accent: '#60A5FA' },
+    cat_09: { hero: 'Prof. Dev', role: 'Instructional Designer', setting: 'Adaptive Classroom Lab', accent: '#FBBF24' },
+    cat_10: { hero: 'Zoya', role: 'Experimentalist', setting: 'Psychophysics Chamber', accent: '#22D3EE' },
+    cat_11: { hero: 'Arjun', role: 'Field Methodologist', setting: 'Research Ethics Board', accent: '#A78BFA' },
+    cat_12: { hero: 'Neha', role: 'Quantitative Analyst', setting: 'Inference Command Deck', accent: '#34D399' },
+    cat_13: { hero: 'Rohan', role: 'Conditioning Trainer', setting: 'Skinner Lab Wing B', accent: '#FBBF24' },
+    cat_14: { hero: 'Sanya', role: 'Org Strategist', setting: 'Executive Operations Hub', accent: '#60A5FA' },
+    cat_15: { hero: 'Dr. Tara', role: 'Health Psychologist', setting: 'Stress Recovery Clinic', accent: '#FB7185' },
+    cat_16: { hero: 'Ishaan', role: 'Well-Being Coach', setting: 'Flow & Resilience Studio', accent: '#34D399' },
+    cat_17: { hero: 'Kavya', role: 'Counseling Therapist', setting: 'Empathy Sanctuary', accent: '#C084FC' },
+    cat_18: { hero: 'Samir', role: 'Community Advocate', setting: 'Civic Action Center', accent: '#22D3EE' },
+    cat_19: { hero: 'Dr. Priya', role: 'Psychometric Architect', setting: 'Norm Calibration Lab', accent: '#A78BFA' },
+    cat_20: { hero: 'Prof. Sen', role: 'Systems Historian', setting: 'Leipzig & Nalanda Hall', accent: '#FBBF24' },
+  };
+
+  function getHeroAvatarSvg(heroObj, happy) {
+    const c = heroObj.accent || '#A78BFA';
+    const mouth = happy
+      ? '<path d="M26 42 Q34 49 42 42" stroke="#141026" stroke-width="2.6" fill="none" stroke-linecap="round"/>'
+      : '<path d="M27 43 Q34 40 41 43" stroke="#141026" stroke-width="2.4" fill="none" stroke-linecap="round"/>';
+    return `<svg viewBox="0 0 68 68" width="56" height="56" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="34" cy="34" r="30" fill="${c}" opacity="0.22"/>
+      <path d="M16 62 C18 49 50 49 52 62" fill="#EDE9FE"/>
+      <circle cx="34" cy="31" r="15" fill="#FDE68A"/>
+      <path d="M19 28 C20 14 48 14 49 28 C44 21 24 21 19 28 Z" fill="#312E81"/>
+      <circle cx="28" cy="32" r="2.2" fill="#141026"/>
+      <circle cx="40" cy="32" r="2.2" fill="#141026"/>
+      ${mouth}
+    </svg>`;
+  }
+
+  function getQuestStarsMap() {
+    return readJson(STORAGE.EPISODES, {});
+  }
+
+  function isPartReadForQuest(partId) {
+    const st = getPartState(partId);
+    return st === 'reading_completed' || st === 'mastered';
+  }
+
+  function getCategoryQuests(catObj) {
+    const units = getCategoryUnits(catObj);
+    const quests = [];
+    let qNum = 1;
+    units.forEach((u, uIdx) => {
+      u.parts.forEach((p, pIdx) => {
+        quests.push({
+          epNum: qNum++,
+          cat: catObj,
+          unit: u,
+          unitIdx: uIdx,
+          part: p,
+          partIdx: pIdx,
+          unlocked: isPartReadForQuest(p.partId),
+        });
+      });
+    });
+    return quests;
+  }
+
+  function setNativeLandscape(on) {
+    try {
+      if (window.AndroidFocusBridge && typeof window.AndroidFocusBridge.setLandscape === 'function') {
+        window.AndroidFocusBridge.setLandscape(!!on);
+      }
+    } catch (_) {}
+  }
+
+  function closeQuestOverlay() {
+    if (appState.questTimerId) {
+      clearInterval(appState.questTimerId);
+      appState.questTimerId = null;
+    }
+    const el = document.getElementById('pm-quest-overlay');
+    if (el) el.remove();
+    setNativeLandscape(false);
+  }
+
   function renderPlay(body) {
-    if (appState.subView === 'game') return renderGameSession(body);
+    if (appState.subView === 'episode_map') return renderCategoryQuests(body);
 
-    const completed = getCompletedPartEntries();
     const diff = computeAdaptiveDifficulty();
-    const canPlay = completed.length > 0 || appState.unrestrictedPlay;
-
-    const modes = [
-      { id: 'my_reading', title: 'My Reading Challenges', desc: 'Questions strictly from your completed Parts' },
-      { id: 'revision', title: 'Revision Arena', desc: 'Mixed spaced-repetition across studied Parts' },
-      { id: 'concept_battle', title: 'Concept Battle', desc: 'Terminology guessing, definitions & matching' },
-      { id: 'theory_challenge', title: 'Theory Challenge', desc: 'Theories, researchers & concept differentiation' },
-      { id: 'mastery_challenge', title: 'Mastery Challenge', desc: 'Scenario reasoning & critical thinking' },
-    ];
+    const cardsHtml = CATEGORIES.map((cat) => {
+      const qs = getCategoryQuests(cat);
+      const hero = CATEGORY_HEROES[cat.id] || CATEGORY_HEROES.cat_01;
+      const unlockedCount = qs.filter((e) => e.unlocked).length;
+      const pct = qs.length ? Math.round((unlockedCount / qs.length) * 100) : 0;
+      return `
+        <button type="button" class="pm-cat-card" data-pm-playcat="${cat.id}">
+          <div class="pm-card-row" style="width:100%">
+            <span class="pm-cat-icon">${cat.icon}</span>
+            <span class="pm-badge ${unlockedCount > 0 ? 'is-mastered' : ''}">${unlockedCount}/${qs.length} Quests</span>
+          </div>
+          <div class="pm-cat-title">${esc(cat.title)}</div>
+          <div style="font-size:0.68rem;color:var(--pm-accent-2);font-weight:600">Hero: ${esc(hero.hero)}</div>
+          <div style="width:100%">
+            <div class="pm-cat-meta"><span>${unlockedCount > 0 ? 'Story Ready' : 'Read Part 1'}</span><span>${pct}%</span></div>
+            <div class="pm-progress-track" style="margin-top:0.25rem"><div class="pm-progress-fill" style="width:${pct}%"></div></div>
+          </div>
+        </button>
+      `;
+    }).join('');
 
     body.innerHTML = `
       <div class="pm-screen">
-        <div class="pm-card">
-          <div class="pm-card-row">
-            <span class="pm-section-title">Reading-to-Game Sync</span>
-            <span class="pm-badge ${completed.length ? 'is-mastered' : 'is-revision'}">${completed.length} Parts Synced • ${diff}</span>
+        <div class="pm-hero">
+          <div class="pm-hero-tag">Landscape Story Adventure • Reading-Boundary Synced</div>
+          <h2>Mind Quests</h2>
+          <p>Step into a timed horizontal story adventure with each category's protagonist. Reading Part 1 unlocks Quest 1—unread parts stay locked.</p>
+          <div class="pm-card-row" style="margin-top:0.2rem">
+            <span class="pm-badge">⏱ 02:30 Solo Missions</span>
+            <span class="pm-badge">🎯 Tier: ${diff}</span>
           </div>
-          <p style="font-size:0.8rem;color:var(--pm-muted)">
-            ${completed.length
-              ? `Synced to: ${completed.slice(0, 3).map((e) => esc(e.cat.title)).join(', ')}${completed.length > 3 ? '…' : ''}`
-              : 'No completed Parts yet. Complete a Reading Assessment in READ, or enable Unrestricted Challenge below.'}
-          </p>
-          <label style="display:flex;align-items:center;gap:0.5rem;font-size:0.78rem;font-weight:600;cursor:pointer">
-            <input id="pm-unrestricted-chk" type="checkbox" ${appState.unrestrictedPlay ? 'checked' : ''} />
-            Allow Unrestricted Challenge (include unstudied psychology pool)
-          </label>
         </div>
-
-        <div class="pm-section-title">5 Synchronized Game Modes</div>
-        ${modes.map((m) => `
-          <div class="pm-card">
-            <div class="pm-card-row">
-              <div style="min-width:0">
-                <div style="font-weight:700;font-size:0.94rem">${m.title}</div>
-                <div style="font-size:0.76rem;color:var(--pm-muted)">${m.desc}</div>
-              </div>
-              <button type="button" class="pm-btn pm-btn-primary pm-btn-sm" data-pm-mode="${m.id}" ${canPlay ? '' : 'disabled style="opacity:0.5"'}>Play →</button>
-            </div>
-          </div>
-        `).join('')}
-
-        <div class="pm-section-title">7 Full-Screen Arcades (Synced to Studied Material)</div>
-        <div class="pm-cat-grid">
-          ${ARCADES.map((a) => `
-            <button type="button" class="pm-cat-card" data-pm-arcade="${a.id}" ${canPlay ? '' : 'disabled style="opacity:0.5"'}>
-              <div class="pm-cat-icon">${a.icon}</div>
-              <div class="pm-cat-title">${a.name}</div>
-              <div class="pm-cat-meta"><span>${a.desc}</span></div>
-            </button>
-          `).join('')}
-        </div>
+        <div class="pm-cat-grid">${cardsHtml}</div>
       </div>
     `;
 
-    document.getElementById('pm-unrestricted-chk').addEventListener('change', (e) => {
-      appState.unrestrictedPlay = e.target.checked;
-      render();
-    });
-
-    body.querySelectorAll('[data-pm-mode]').forEach((btn) => {
+    body.querySelectorAll('[data-pm-playcat]').forEach((btn) => {
       btn.addEventListener('click', () => {
-        const modeId = btn.getAttribute('data-pm-mode');
-        const qs = generateQuestionsFromEntries(completed, modeId, diff, 8);
-        if (!qs.length) return;
-        appState.activeGame = { modeId, questions: qs, idx: 0, correct: 0, answered: false };
-        appState.subView = 'game';
+        appState.playCatId = btn.getAttribute('data-pm-playcat');
+        appState.subView = 'episode_map';
         render();
-      });
-    });
-
-    body.querySelectorAll('[data-pm-arcade]').forEach((btn) => {
-      btn.addEventListener('click', () => {
-        const arcId = btn.getAttribute('data-pm-arcade');
-        const arc = ARCADES.find((x) => x.id === arcId);
-        if (!arc) return;
-        launchSyncedArcade(arc, completed);
       });
     });
   }
 
-  function launchSyncedArcade(arc, completedEntries) {
-    const terms = [];
-    completedEntries.forEach((e) => {
-      const res = getPartResource(e.cat, e.unitIdx, e.partIdx);
-      (res.terms || []).forEach((t) => terms.push({ term: t[3], def: t[4], exp: t[5], cat: e.cat.title, partId: e.part.partId }));
-    });
-    const payload = {
-      arcadeId: arc.id,
-      syncedCount: completedEntries.length,
-      terms: terms.slice(0, 30),
-    };
-    writeJson('pl_active_module_payload', payload);
+  function renderCategoryQuests(body) {
+    const cat = CATEGORIES.find((c) => c.id === appState.playCatId) || CATEGORIES[0];
+    const hero = CATEGORY_HEROES[cat.id] || CATEGORY_HEROES.cat_01;
+    const quests = getCategoryQuests(cat);
+    const starsMap = getQuestStarsMap();
+    const unlockedCount = quests.filter((e) => e.unlocked).length;
 
-    const wrap = document.getElementById('arc-fullscreen-wrap');
-    const frame = document.getElementById('arc-fullscreen-frame');
-    if (wrap && frame) {
-      const theme = document.documentElement.classList.contains('dark-theme') ? 'dark' : 'light';
-      frame.src = `${arc.file}?theme=${theme}&level=1&embed=1`;
-      wrap.classList.remove('hidden');
-      frame.onload = () => {
-        try { frame.contentWindow.postMessage({ type: 'pl_module_payload', payload }, '*'); } catch (_) {}
-      };
-    }
-  }
-
-  function renderGameSession(body) {
-    const g = appState.activeGame;
-    if (!g || !g.questions.length) {
-      appState.subView = 'main';
-      return render();
-    }
-
-    if (g.idx >= g.questions.length) {
-      const pct = Math.round((g.correct / g.questions.length) * 100);
-      const xp = g.correct * 10 + 15;
-      awardProgressXP(xp, pct, `Game: ${g.modeId.replace(/_/g, ' ')}`);
-
-      body.innerHTML = `
-        <div class="pm-screen">
-          <div class="pm-hero">
-            <div class="pm-hero-tag">Challenge Complete</div>
-            <h2>${g.correct} / ${g.questions.length} Correct (${pct}%)</h2>
-            <p>+${xp} XP added • Adaptive Difficulty is now ${computeAdaptiveDifficulty()}</p>
-          </div>
-          <button id="pm-game-done" type="button" class="pm-btn pm-btn-primary">Back to PLAY Hub</button>
-        </div>
-      `;
-      document.getElementById('pm-game-done').addEventListener('click', () => {
-        appState.subView = 'main';
-        render();
-      });
-      return;
-    }
-
-    const q = g.questions[g.idx];
     body.innerHTML = `
       <div class="pm-screen">
         <div class="pm-card-row">
-          <button id="pm-game-quit" type="button" class="pm-btn pm-btn-secondary pm-btn-sm">← Exit Game</button>
-          <span class="pm-badge">Q ${g.idx + 1}/${g.questions.length} • ${q.difficulty}</span>
+          <button id="pm-ep-back" type="button" class="pm-btn pm-btn-secondary pm-btn-sm">← All Categories</button>
+          <span class="pm-badge">${unlockedCount}/${quests.length} Unlocked</span>
         </div>
-        <div class="pm-card">
-          <div style="font-size:0.7rem;color:var(--pm-neon);font-weight:700">Source: ${esc(q.sourceTitle)}</div>
-          <div style="font-weight:700;font-size:0.94rem;line-height:1.45">${esc(q.prompt)}</div>
-          <div style="display:flex;flex-direction:column;gap:0.5rem">
-            ${q.options.map((o, i) => `<button type="button" class="pm-option-btn" data-pm-gopt="${i}">${esc(o)}</button>`).join('')}
+
+        <div class="pm-hero">
+          <div class="pm-card-row">
+            <div class="pm-char-avatar">${getHeroAvatarSvg(hero, true)}</div>
+            <div style="min-width:0;flex:1">
+              <div class="pm-hero-tag">${esc(hero.setting)}</div>
+              <h2>${esc(hero.hero)} — ${esc(hero.role)}</h2>
+              <p>${unlockedCount === 0 ? 'Read Part 1 to start Quest 1.' : `${unlockedCount} Story Quest(s) unlocked.`}</p>
+            </div>
           </div>
-          <div id="pm-game-fb" style="font-size:0.82rem;color:var(--pm-muted)"></div>
-          <button id="pm-game-next" type="button" class="pm-btn pm-btn-primary hidden">Next Challenge →</button>
         </div>
+
+        ${quests.map((ep) => {
+          const stars = starsMap[ep.part.partId] || 0;
+          const starStr = stars > 0 ? '★'.repeat(stars) + '☆'.repeat(3 - stars) : '☆☆☆';
+          return `
+            <div class="pm-episode-card ${ep.unlocked ? 'is-unlocked' : 'is-locked'}">
+              <div class="pm-card-row">
+                <span class="pm-badge ${ep.unlocked ? 'is-mastered' : 'is-locked'}">
+                  ${ep.unlocked ? `UNLOCKED (Part ${ep.partIdx + 1} Read) • ⏱ 02:30` : `🔒 LOCKED`}
+                </span>
+                <span class="pm-stars">${starStr}</span>
+              </div>
+              <div style="font-weight:700;font-size:0.94rem">Quest ${ep.epNum}: ${esc(ep.part.title)}</div>
+              <div style="font-size:0.75rem;color:var(--pm-muted)">${esc(ep.unit.title)}</div>
+              <div class="pm-card-row" style="margin-top:0.2rem">
+                ${ep.unlocked
+                  ? `<button type="button" class="pm-btn pm-btn-primary pm-btn-sm" style="flex:1" data-pm-startep="${ep.epNum}">▶ Launch Landscape Story Quest ${ep.epNum}</button>`
+                  : `<button type="button" class="pm-btn pm-btn-secondary pm-btn-sm" style="flex:1" data-pm-goread="${ep.unitIdx}:${ep.partIdx}">📖 Read Part ${ep.partIdx + 1} to Unlock →</button>`
+                }
+              </div>
+            </div>
+          `;
+        }).join('')}
       </div>
     `;
 
-    document.getElementById('pm-game-quit').addEventListener('click', () => {
+    document.getElementById('pm-ep-back').addEventListener('click', () => {
       appState.subView = 'main';
       render();
     });
-    body.querySelectorAll('[data-pm-gopt]').forEach((btn) => {
+
+    body.querySelectorAll('[data-pm-startep]').forEach((btn) => {
       btn.addEventListener('click', () => {
-        if (g.answered) return;
-        g.answered = true;
-        const chosen = q.options[Number(btn.getAttribute('data-pm-gopt'))];
-        const ok = chosen === q.correctAnswer;
-        if (ok) g.correct++;
-        body.querySelectorAll('[data-pm-gopt]').forEach((b) => {
-          const val = q.options[Number(b.getAttribute('data-pm-gopt'))];
-          if (val === q.correctAnswer) b.classList.add('is-correct');
-          else if (b === btn && !ok) b.classList.add('is-wrong');
-        });
-        document.getElementById('pm-game-fb').innerHTML = `<strong>${ok ? 'Correct!' : 'Incorrect.'}</strong> ${esc(q.explanation)}`;
-        document.getElementById('pm-game-next').classList.remove('hidden');
+        const epNum = Number(btn.getAttribute('data-pm-startep'));
+        const ep = quests.find((e) => e.epNum === epNum);
+        if (!ep || !ep.unlocked) return;
+        launchLandscapeStoryQuest(ep, hero);
       });
     });
-    document.getElementById('pm-game-next').addEventListener('click', () => {
-      g.idx++;
-      g.answered = false;
-      render();
+
+    body.querySelectorAll('[data-pm-goread]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const [uIdx, pIdx] = btn.getAttribute('data-pm-goread').split(':').map(Number);
+        appState.tab = 'read';
+        appState.catId = cat.id;
+        appState.unitIdx = uIdx;
+        appState.partIdx = pIdx;
+        appState.activeSectionIdx = 0;
+        appState.subView = 'reader';
+        render();
+      });
     });
+  }
+
+  function launchLandscapeStoryQuest(ep, hero) {
+    closeQuestOverlay();
+    setNativeLandscape(true);
+
+    const diff = computeAdaptiveDifficulty();
+    const storyBeats = [
+      {
+        chapter: 'Chapter 1 • The Opening Crisis',
+        narration: `${hero.hero} steps into ${hero.setting}. The containment console locks down—only a concept from ${ep.part.title} can open the first gate.`,
+        speech: `"System alert! Help me apply the exact principle from ${ep.part.title} before we lose time!"`,
+      },
+      {
+        chapter: 'Chapter 2 • The Escalation',
+        narration: `The first gate slides open, revealing a secondary anomaly. ${hero.hero} spots a colleague struggling with conflicting data.`,
+        speech: `"Wait—look at this pattern! Which concept explains what's happening here?"`,
+      },
+      {
+        chapter: 'Chapter 3 • Under Pressure',
+        narration: `Alarms pulse across ${hero.setting}. One wrong move costs 15 seconds on the mission clock!`,
+        speech: `"We're running out of time—verify the core mechanism right now!"`,
+      },
+      {
+        chapter: 'Chapter 4 • Final Breakthrough',
+        narration: `One final override stands between ${hero.hero} and mission success. Synthesize what you studied to stabilize ${hero.setting}!`,
+        speech: `"Last lock! Choose the decisive concept to clear Quest ${ep.epNum}!"`,
+      },
+    ];
+
+    const qs = generateQuestionsFromEntries([ep], 'mastery_challenge', diff, 4).map((q, i) => ({
+      ...q,
+      beat: storyBeats[i] || storyBeats[0],
+    }));
+
+    const qState = {
+      ep,
+      hero,
+      questions: qs,
+      idx: 0,
+      correct: 0,
+      lives: 3,
+      timeLeft: 150,
+      answered: false,
+      shake: false,
+    };
+
+    const overlay = document.createElement('div');
+    overlay.id = 'pm-quest-overlay';
+    overlay.className = 'pm-quest-overlay';
+    document.body.appendChild(overlay);
+
+    appState.questTimerId = setInterval(() => {
+      qState.timeLeft = Math.max(0, qState.timeLeft - 1);
+      const tEl = document.getElementById('pm-q-timer');
+      if (tEl) {
+        const m = String(Math.floor(qState.timeLeft / 60)).padStart(2, '0');
+        const s = String(qState.timeLeft % 60).padStart(2, '0');
+        tEl.textContent = `⏱ ${m}:${s}`;
+        tEl.classList.toggle('is-urgent', qState.timeLeft <= 30);
+      }
+      if (qState.timeLeft <= 0) {
+        clearInterval(appState.questTimerId);
+        appState.questTimerId = null;
+        renderQuestOutcome();
+      }
+    }, 1000);
+
+    function formatClock(sec) {
+      return `${String(Math.floor(sec / 60)).padStart(2, '0')}:${String(sec % 60).padStart(2, '0')}`;
+    }
+
+    function renderQuestOutcome() {
+      if (appState.questTimerId) {
+        clearInterval(appState.questTimerId);
+        appState.questTimerId = null;
+      }
+      const cleared = qState.timeLeft > 0 && qState.lives > 0 && qState.correct >= 2;
+      const pct = Math.round((qState.correct / qState.questions.length) * 100);
+      const stars = !cleared ? 0 : pct >= 90 && qState.timeLeft >= 45 ? 3 : pct >= 70 ? 2 : 1;
+      const xp = cleared ? qState.correct * 15 + Math.round(qState.timeLeft / 5) : 10;
+
+      if (stars > 0) {
+        const sMap = getQuestStarsMap();
+        sMap[ep.part.partId] = Math.max(sMap[ep.part.partId] || 0, stars);
+        writeJson(STORAGE.EPISODES, sMap);
+      }
+      awardProgressXP(xp, pct, `Mind Quest ${ep.epNum}: ${ep.cat.title}`);
+
+      overlay.innerHTML = `
+        <div class="pm-quest-hud">
+          <span class="pm-badge">Quest ${ep.epNum} • ${esc(ep.cat.title)}</span>
+          <span class="pm-quest-timer">⏱ ${formatClock(qState.timeLeft)} Left</span>
+          <button id="pm-q-exit" type="button" class="pm-btn pm-btn-secondary pm-btn-sm">Exit to Portrait</button>
+        </div>
+        <div class="pm-quest-stage">
+          <div class="pm-story-scene">
+            <div class="pm-char-row">
+              <div class="pm-char-avatar">${getHeroAvatarSvg(hero, cleared)}</div>
+              <div class="pm-speech-bubble">
+                ${cleared
+                  ? `"We made it! Using ${esc(ep.part.title)}, ${esc(hero.setting)} is completely stabilized!"`
+                  : `"Time ran out in ${esc(hero.setting)}! Let's review ${esc(ep.part.title)} and try again."`}
+              </div>
+            </div>
+            <div class="pm-story-narration">
+              <strong>Story Epilogue:</strong> ${esc(hero.hero)} (${esc(hero.role)}) resolved ${qState.correct}/${qState.questions.length} story encounters strictly using concepts from <em>${esc(ep.part.title)}</em>.
+            </div>
+          </div>
+          <div class="pm-quest-choices" style="align-items:center;text-align:center">
+            <div style="font-size:1.35rem;font-weight:800;font-family:'Space Grotesk',sans-serif">${cleared ? 'QUEST CLEARED!' : 'MISSION TIMED OUT'}</div>
+            <div class="pm-stars" style="font-size:1.7rem">${'★'.repeat(stars)}${'☆'.repeat(3 - stars)}</div>
+            <div class="pm-badge is-mastered">+${xp} Time-Bonus XP • ${pct}% Accuracy</div>
+            <button id="pm-q-finish-btn" type="button" class="pm-btn pm-btn-primary" style="width:100%;margin-top:0.35rem">Return to Quest Map</button>
+          </div>
+        </div>
+      `;
+
+      const exitFn = () => { closeQuestOverlay(); render(); };
+      document.getElementById('pm-q-exit').addEventListener('click', exitFn);
+      document.getElementById('pm-q-finish-btn').addEventListener('click', exitFn);
+    }
+
+    function renderQuestStage() {
+      if (qState.lives <= 0 || qState.timeLeft <= 0 || qState.idx >= qState.questions.length) {
+        return renderQuestOutcome();
+      }
+      const q = qState.questions[qState.idx];
+      overlay.innerHTML = `
+        <div class="pm-quest-hud">
+          <button id="pm-q-quit" type="button" class="pm-btn pm-btn-secondary pm-btn-sm">✕ Exit</button>
+          <span class="pm-badge">Quest ${ep.epNum} • ${qState.idx + 1}/${qState.questions.length}</span>
+          <span id="pm-q-timer" class="pm-quest-timer ${qState.timeLeft <= 30 ? 'is-urgent' : ''}">⏱ ${formatClock(qState.timeLeft)}</span>
+          <span class="pm-badge">${'❤️'.repeat(qState.lives)}${'🖤'.repeat(3 - qState.lives)}</span>
+        </div>
+
+        <div class="pm-quest-stage">
+          <div class="pm-story-scene ${qState.shake ? 'is-shake' : ''}">
+            <div>
+              <div style="font-size:0.7rem;font-weight:700;text-transform:uppercase;letter-spacing:0.06em;color:#22D3EE;margin-bottom:0.4rem">
+                ${esc(q.beat.chapter)} • ${esc(hero.setting)}
+              </div>
+              <div class="pm-char-row">
+                <div class="pm-char-avatar">${getHeroAvatarSvg(hero, false)}</div>
+                <div class="pm-speech-bubble">${esc(q.beat.speech)}</div>
+              </div>
+            </div>
+            <div class="pm-story-narration">
+              <div>${esc(q.beat.narration)}</div>
+              <div style="margin-top:0.35rem;font-weight:700;color:#F8FAFC">${esc(q.prompt)}</div>
+            </div>
+          </div>
+
+          <div class="pm-quest-choices">
+            ${q.options.map((o, i) => `<button type="button" class="pm-quest-opt" data-pm-qopt="${i}">${esc(o)}</button>`).join('')}
+            <div id="pm-q-fb" style="font-size:0.75rem;color:#A5A1C2;min-height:1.1rem">⚠ Wrong choice: -15s & -1 life</div>
+            <button id="pm-q-next" type="button" class="pm-btn pm-btn-primary pm-btn-sm hidden">Advance Story →</button>
+          </div>
+        </div>
+      `;
+      qState.shake = false;
+
+      document.getElementById('pm-q-quit').addEventListener('click', () => {
+        closeQuestOverlay();
+        render();
+      });
+
+      overlay.querySelectorAll('[data-pm-qopt]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          if (qState.answered) return;
+          qState.answered = true;
+          const chosen = q.options[Number(btn.getAttribute('data-pm-qopt'))];
+          const ok = chosen === q.correctAnswer;
+          if (ok) {
+            qState.correct++;
+          } else {
+            qState.lives = Math.max(0, qState.lives - 1);
+            qState.timeLeft = Math.max(0, qState.timeLeft - 15);
+            qState.shake = true;
+          }
+          overlay.querySelectorAll('[data-pm-qopt]').forEach((b) => {
+            const val = q.options[Number(b.getAttribute('data-pm-qopt'))];
+            if (val === q.correctAnswer) b.classList.add('is-correct');
+            else if (b === btn && !ok) b.classList.add('is-wrong');
+          });
+          document.getElementById('pm-q-fb').innerHTML = `<strong style="color:${ok ? '#34D399' : '#F87171'}">${ok ? 'Gate Unlocked!' : '-15s Penalty!'}</strong> ${esc(q.explanation)}`;
+          document.getElementById('pm-q-next').classList.remove('hidden');
+        });
+      });
+
+      document.getElementById('pm-q-next').addEventListener('click', () => {
+        qState.idx++;
+        qState.answered = false;
+        renderQuestStage();
+      });
+    }
+
+    renderQuestStage();
   }
 
   // ---------- ARENA TAB ----------
@@ -1377,13 +1751,16 @@
       return 'handled';
     }
 
+    if (document.getElementById('pm-quest-overlay')) { closeQuestOverlay(); render(); return 'handled'; }
     const root = document.getElementById('pm-root');
     if (root && !root.classList.contains('hidden')) {
       if (appState.subView === 'assessment') { appState.subView = 'reader'; render(); return 'handled'; }
-      if (appState.subView === 'reader') { appState.subView = 'unit'; render(); return 'handled'; }
+      if (appState.subView === 'focus_gate') { appState.subView = 'unit'; render(); return 'handled'; }
+      if (appState.subView === 'reader') { stopReadingTimer(); appState.subView = 'unit'; render(); return 'handled'; }
       if (appState.subView === 'unit') { appState.subView = 'category'; render(); return 'handled'; }
       if (appState.subView === 'category') { appState.subView = 'main'; render(); return 'handled'; }
-      if (appState.subView === 'game') { appState.subView = 'main'; render(); return 'handled'; }
+      if (appState.subView === 'game') { appState.subView = 'episode_map'; render(); return 'handled'; }
+      if (appState.subView === 'episode_map') { appState.subView = 'main'; render(); return 'handled'; }
       if (appState.tab !== 'home') { appState.tab = 'home'; appState.subView = 'main'; render(); return 'handled'; }
       return 'exit';
     }
