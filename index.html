@@ -4765,6 +4765,42 @@
       });
     }
 
+    function computeReceiptChecksum(str) {
+      let h = 2166136261;
+      for (let i = 0; i < str.length; i++) {
+        h ^= str.charCodeAt(i);
+        h = Math.imul(h, 16777619);
+      }
+      return (h >>> 0).toString(36).toUpperCase().padStart(6, '0').slice(0, 6);
+    }
+
+    function generateUnlockReceipt(ent) {
+      const e = ent || getEntitlements();
+      const flags = [
+        e.intermediate ? 'I' : '',
+        e.advanced ? 'A' : '',
+        e.complimentary ? 'C' : '',
+      ].filter(Boolean).join('') || 'FREE';
+      if (flags === 'FREE') return '';
+      const raw = `PL1-${flags}-LIFE`;
+      return `${raw}-${computeReceiptChecksum(raw)}`;
+    }
+
+    function restoreUnlockReceipt(codeRaw) {
+      const code = String(codeRaw || '').trim().toUpperCase();
+      const m = code.match(/^PL1-([IAC]+)-LIFE-([A-Z0-9]{6})$/);
+      if (!m) return false;
+      const expected = computeReceiptChecksum(`PL1-${m[1]}-LIFE`);
+      if (m[2] !== expected) return false;
+      const ent = getEntitlements();
+      if (m[1].includes('I')) ent.intermediate = true;
+      if (m[1].includes('A')) ent.advanced = true;
+      if (m[1].includes('C')) ent.complimentary = true;
+      ent.updatedAt = new Date().toISOString();
+      writeJson(K.ENTITLEMENTS, ent);
+      return true;
+    }
+
     function getEntitlements() {
       return readJson(K.ENTITLEMENTS, {
         beginner: true,
@@ -6371,14 +6407,64 @@
         if (ta) ta.placeholder = `Ask a question about ${part.title}...`;
       }
 
-      async function handleReaderQuestion(questionText, passageText = '') {
+      function buildSmartLocalTutorReply(qClean, passageText, actionType) {
+        const qb = getQbank();
+        const allItems = qb.items || [];
+        const hay = `${qClean} ${passageText || ''}`.toLowerCase();
+        const words = hay.replace(/[^a-z0-9\s]/g, ' ').split(/\s+/).filter((w) => w.length > 3);
+        const scored = [];
+        const pool = [...(resource.terms || []), ...allItems.slice(0, 600)];
+        const seenIds = new Set();
+        for (const it of pool) {
+          if (!it || seenIds.has(it[3])) continue;
+          seenIds.add(it[3]);
+          const termLow = String(it[3] || '').toLowerCase();
+          const defLow = String(it[4] || '').toLowerCase();
+          let score = 0;
+          if (termLow && hay.includes(termLow)) score += 12;
+          for (const w of words) {
+            if (termLow.includes(w)) score += 4;
+            else if (defLow.includes(w)) score += 1;
+          }
+          if (score > 0) scored.push({ it, score });
+        }
+        scored.sort((a, b) => b.score - a.score);
+        const m0 = scored[0]?.it || resource.terms[0] || ['', 0, 0, cat.title, 'Core psychological construct in this unit.', ''];
+        const m1 = scored[1]?.it || resource.terms[1] || m0;
+        const focusSnippet = passageText ? passageText.replace(/\s+/g, ' ').trim().slice(0, 150) : '';
+
+        if (actionType === 'simplify') {
+          return `<p><strong>Plain-language breakdown:</strong> Think of <strong>${esc(m0[3])}</strong> simply as: <em>${esc(m0[4])}</em>.</p>` +
+            (focusSnippet ? `<p>In that paragraph (<em>"${esc(focusSnippet)}..."</em>), the core takeaway is how <strong>${esc(m0[3])}</strong> shows up in everyday behavior rather than abstract jargon.</p>` : '');
+        }
+        if (actionType === 'example') {
+          const ex = m0[5] ? esc(m0[5]) : `A researcher or clinician observes <strong>${esc(m0[3])}</strong> when a participant's response shifts under controlled conditions compared to baseline.`;
+          return `<p><strong>Applied Example (${esc(m0[3])}):</strong> ${ex}</p>` +
+            `<p><strong>Why it matters for ${esc(cat.title)}:</strong> Notice how ${esc(m0[4]).toLowerCase()} translates directly into measurable behavior here.</p>`;
+        }
+        if (actionType === 'compare') {
+          return `<p><strong>${esc(m0[3])} vs. ${esc(m1[3])}:</strong></p>` +
+            `<ul><li><strong>${esc(m0[3])}:</strong> ${esc(m0[4])}</li>` +
+            `<li><strong>${esc(m1[3])}:</strong> ${esc(m1[4])}</li></ul>` +
+            `<p><em>Exam distinction:</em> Focus on the primary mechanism—<strong>${esc(m0[3])}</strong> operates via its specific trigger, whereas <strong>${esc(m1[3])}</strong> explains the contrasting pathway.</p>`;
+        }
+        if (actionType === 'explain') {
+          return `<p><strong>Deep Explanation — ${esc(m0[3])}:</strong> ${esc(m0[4])}</p>` +
+            (focusSnippet ? `<p>In the selected passage, this connects to <strong>${esc(m1[3])}</strong> (${esc(m1[4])})—together they establish how ${esc(cat.title)} tests cause, boundary conditions, and operational criteria.</p>` : '');
+        }
+        return `<p><strong>Answer (${esc(m0[3])}):</strong> ${esc(m0[4])}</p>` +
+          (m0[5] ? `<p><strong>Example:</strong> ${esc(m0[5])}</p>` : '') +
+          (m1 && m1[3] !== m0[3] ? `<p><strong>Related construct:</strong> <em>${esc(m1[3])}</em> — ${esc(m1[4])}</p>` : '');
+      }
+
+      async function handleReaderQuestion(questionText, passageText = '', passageKey = null, actionType = 'chat') {
         const qClean = (questionText || '').trim();
         if (!qClean || appState.composerBusy) return;
         appState.composerBusy = true;
 
         const savedChats = readJson(K.READER_CHATS, {});
         const list = savedChats[part.partId] || [];
-        list.push({ role: 'user', text: qClean, ts: Date.now() });
+        list.push({ role: 'user', text: qClean, passageKey: passageKey || null, ts: Date.now() });
         savedChats[part.partId] = list;
         writeJson(K.READER_CHATS, savedChats);
         render();
@@ -6386,7 +6472,9 @@
         let answerHtml = '';
         try {
           const sys = `You are Psycholexicon's academic psychology tutor. Answer clearly and concisely at university/UGC-NET level based on ${cat.title} — ${part.title}.`;
-          const usr = passageText ? `Passage: "${passageText}"\n\nStudent request: ${qClean}` : qClean;
+          const usr = passageText ? `Passage: "${passageText}"
+
+Student request: ${qClean}` : qClean;
           const aiReply = await callGroqChat(sys, usr, false);
           if (aiReply) {
             answerHtml = `<p>${esc(aiReply).replace(/\n\n+/g, '</p><p>').replace(/\n/g, '<br>')}</p>`;
@@ -6394,21 +6482,21 @@
         } catch (_) {}
 
         if (!answerHtml) {
-          const t0 = resource.terms[0] || ['', 0, 0, cat.title, '', ''];
-          const t1 = resource.terms[1] || t0;
-          answerHtml = `<p><strong>In the context of ${esc(part.title)}:</strong> ${esc(t0[3])} refers to ${esc(t0[4])}.</p><p>${passageText ? `<em>Regarding the selected passage:</em> ` : ''}Connect this directly to <strong>${esc(t1[3])}</strong> (${esc(t1[4])})—exam questions often test how these two mechanisms differ under controlled conditions.</p>`;
+          answerHtml = buildSmartLocalTutorReply(qClean, passageText, actionType);
         }
 
         const updatedChats = readJson(K.READER_CHATS, {});
         const list2 = updatedChats[part.partId] || [];
-        list2.push({ role: 'assistant', html: answerHtml, ts: Date.now() });
+        list2.push({ role: 'assistant', html: answerHtml, passageKey: passageKey || null, ts: Date.now() });
         updatedChats[part.partId] = list2;
         writeJson(K.READER_CHATS, updatedChats);
         appState.composerBusy = false;
         render();
-        setTimeout(() => {
-          document.getElementById('pm-chat-thread')?.scrollIntoView({ behavior: 'smooth', block: 'end' });
-        }, 60);
+        if (!passageKey) {
+          setTimeout(() => {
+            document.getElementById('pm-chat-thread')?.scrollIntoView({ behavior: 'smooth', block: 'end' });
+          }, 60);
+        }
       }
 
       const compIn = document.getElementById('pm-composer-in');
@@ -7955,6 +8043,22 @@
             <button id="pm-prof-pay" type="button" class="pm-btn pm-btn-primary">${ico("gem")} View Paid Tiers / Status</button>
           </div>
           <div class="pm-card">
+            <span class="pm-section-title">Lifetime Access Backup &amp; Restore</span>
+            ${(ent.intermediate || ent.advanced || ent.complimentary) ? `
+              <p style="font-size:0.78rem;color:var(--pm-muted)">Save this receipt code. If you ever reinstall or switch devices, paste it below to restore paid access without paying again:</p>
+              <div class="pm-card-row" style="background:var(--pm-surface-2);padding:0.55rem 0.7rem;border-radius:10px">
+                <code id="pm-receipt-code" style="font-weight:800;font-size:0.84rem;color:var(--pm-accent)">${esc(generateUnlockReceipt(ent))}</code>
+                <button id="pm-copy-receipt" type="button" class="pm-btn pm-btn-secondary pm-btn-sm">Copy Code</button>
+              </div>
+            ` : `
+              <p style="font-size:0.78rem;color:var(--pm-muted)">Already paid before an app update or device change? Enter your saved <code>PL1-...</code> receipt code to restore access:</p>
+              <div style="display:flex;gap:0.45rem">
+                <input id="pm-restore-in" class="pm-input" placeholder="PL1-IA-LIFE-XXXXXX" style="flex:1" />
+                <button id="pm-restore-btn" type="button" class="pm-btn pm-btn-primary pm-btn-sm">Restore</button>
+              </div>
+            `}
+          </div>
+          <div class="pm-card">
             <div class="pm-card-row">
               <span class="pm-section-title">Offline Reading &amp; Sync</span>
               <button id="pm-prof-offline" type="button" class="pm-btn pm-btn-secondary pm-btn-sm">${readJson(K.OFFLINE_SIM, false) ? "Offline Mode (Go Online)" : "Online (Test Offline)"}</button>
@@ -7971,6 +8075,20 @@
       });
       document.getElementById('pm-prof-adm').addEventListener('click', () => { openAdminKeyGate(); });
       document.getElementById('pm-prof-pay').addEventListener('click', () => { appState.subView = 'paywall'; render(); });
+      document.getElementById('pm-copy-receipt')?.addEventListener('click', () => {
+        const txt = document.getElementById('pm-receipt-code')?.textContent || '';
+        try { navigator.clipboard.writeText(txt); } catch (_) {}
+        showToast('Unlock receipt copied! Save it safely.');
+      });
+      document.getElementById('pm-restore-btn')?.addEventListener('click', () => {
+        const val = document.getElementById('pm-restore-in')?.value || '';
+        if (restoreUnlockReceipt(val)) {
+          showToast('Paid access restored! No second payment needed.');
+          render();
+        } else {
+          showToast('Invalid receipt code. Check format PL1-...-LIFE-XXXXXX');
+        }
+      });
       document.getElementById('pm-prof-offline').addEventListener('click', () => { document.getElementById('pm-offline-pill').click(); });
     }
 
