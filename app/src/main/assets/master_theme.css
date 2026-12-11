@@ -467,7 +467,7 @@ html.dark-theme {
 
 
 .pm-focus-box {
-  background: #FFFFFF;
+  background: var(--pm-surface);
   border: 1.5px solid #D97706;
   border-radius: 14px;
   padding: 0.85rem;
@@ -643,4 +643,15 @@ html.dark-theme {
   background: rgba(239, 68, 68, 0.24);
   border-color: #F87171;
   color: #FCA5A5;
+}
+
+html.dark-theme body,
+html.dark-theme #pm-root {
+  background: var(--pm-bg) !important;
+  color: var(--pm-text) !important;
+}
+html:not(.dark-theme) body,
+html:not(.dark-theme) #pm-root {
+  background: #FFFFFF !important;
+  color: #111827 !important;
 }

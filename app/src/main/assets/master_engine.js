@@ -9,6 +9,7 @@
   const STORAGE = {
     PROGRESS: 'pl_master_progress_v1',
     EPISODES: 'pl_master_episodes_v1',
+    PREMIUM: 'pl_master_premium_v1',
     STATS: 'pl_master_stats_v1',
     CONTENT_CACHE: 'pl_master_content_v1',
     ARCH_CACHE: 'pl_master_arch_v1',
@@ -484,6 +485,20 @@
   }
 
   // ---------- Shell Mounting & Rendering ----------
+  function isPremiumUser() {
+    return localStorage.getItem(STORAGE.PREMIUM) !== 'free';
+  }
+
+  function applyTheme(isDark) {
+    document.documentElement.classList.toggle('dark-theme', !!isDark);
+    document.documentElement.classList.toggle('dark', !!isDark);
+    localStorage.setItem(STORAGE.THEME, isDark ? 'dark' : 'light');
+    const meta = document.querySelector('meta[name="theme-color"]');
+    if (meta) meta.setAttribute('content', isDark ? '#0B0E1D' : '#FFFFFF');
+    const btn = document.getElementById('pm-theme-btn');
+    if (btn) btn.textContent = isDark ? '☀️' : '🌙';
+  }
+
   function ensureShell() {
     if (document.getElementById('pm-root')) return;
 
@@ -491,11 +506,7 @@
     if (!localStorage.getItem(STORAGE.THEME)) {
       localStorage.setItem(STORAGE.THEME, 'light');
     }
-    if (localStorage.getItem(STORAGE.THEME) === 'dark') {
-      document.documentElement.classList.add('dark-theme');
-    } else {
-      document.documentElement.classList.remove('dark-theme');
-    }
+    applyTheme(localStorage.getItem(STORAGE.THEME) === 'dark');
 
     const root = document.createElement('div');
     root.id = 'pm-root';
@@ -534,9 +545,10 @@
       });
     });
 
+    applyTheme(localStorage.getItem(STORAGE.THEME) === 'dark');
     document.getElementById('pm-theme-btn').addEventListener('click', () => {
-      const isDark = document.documentElement.classList.toggle('dark-theme');
-      localStorage.setItem(STORAGE.THEME, isDark ? 'dark' : 'light');
+      const nextDark = !document.documentElement.classList.contains('dark-theme');
+      applyTheme(nextDark);
     });
   }
 
@@ -613,10 +625,17 @@
 
         <div class="pm-card">
           <div class="pm-card-row">
-            <span class="pm-section-title">Classic Exam & Arcade Mode</span>
-            <button id="pm-open-legacy" type="button" class="pm-btn pm-btn-secondary pm-btn-sm">Open UGC NET / CUET Hub →</button>
+            <span class="pm-section-title">Free Game vs. Premium Mode</span>
+            <span class="pm-badge ${isPremiumUser() ? 'is-mastered' : 'is-progress'}">${isPremiumUser() ? '👑 Premium Active' : '🆓 Free Plan'}</span>
           </div>
-          <p style="font-size:0.78rem;color:var(--pm-muted)">Access the existing 11+11 UGC NET / CUET-PG curriculum and Free Game mode anytime.</p>
+          <p style="font-size:0.78rem;color:var(--pm-muted)">
+            <strong>Free Game:</strong> Instant 10-question psychology quiz with zero focus lock. <strong>Premium:</strong> Full 20 categories, Focus Mode &amp; Landscape Story Quests.
+          </p>
+          <div class="pm-card-row">
+            <button id="pm-launch-free-game" type="button" class="pm-btn pm-btn-secondary" style="flex:1">🆓 Play Free Game</button>
+            <button id="pm-toggle-plan" type="button" class="pm-btn pm-btn-primary" style="flex:1">${isPremiumUser() ? 'Switch to Free' : '👑 Unlock Premium'}</button>
+          </div>
+          <button id="pm-open-legacy" type="button" class="pm-btn pm-btn-secondary pm-btn-sm" style="margin-top:0.2rem">Open UGC NET / CUET-PG Hub →</button>
         </div>
       </div>
     `;
@@ -639,10 +658,104 @@
       appState.subView = 'main';
       render();
     });
+    document.getElementById('pm-launch-free-game').addEventListener('click', () => {
+      launchFreeQuickGame();
+    });
+    document.getElementById('pm-toggle-plan').addEventListener('click', () => {
+      const next = isPremiumUser() ? 'free' : 'premium';
+      localStorage.setItem(STORAGE.PREMIUM, next);
+      render();
+    });
     document.getElementById('pm-open-legacy').addEventListener('click', () => {
       document.getElementById('pm-root').classList.add('hidden');
       if (typeof window.openSubCategoryHub === 'function') window.openSubCategoryHub();
     });
+  }
+
+  function launchFreeQuickGame() {
+    const qb = getQbank();
+    const items = (qb.items || []).slice().sort(() => Math.random() - 0.5).slice(0, 10);
+    if (!items.length) return;
+    const allItems = qb.items || [];
+    const qs = items.map((t, idx) => {
+      const dist = allItems.filter((x) => x[0] !== t[0]).sort(() => Math.random() - 0.5).slice(0, 3);
+      const opts = [t[3], ...dist.map((d) => d[3])].sort(() => Math.random() - 0.5);
+      return {
+        prompt: `Free Game Q${idx + 1}/10: Which psychological term matches "${t[4]}"?`,
+        options: opts,
+        correctAnswer: t[3],
+        explanation: t[5] || t[4],
+      };
+    });
+
+    const body = document.getElementById('pm-body');
+    let idx = 0;
+    let score = 0;
+    let answered = false;
+
+    function drawFreeQ() {
+      if (idx >= qs.length) {
+        const pct = Math.round((score / qs.length) * 100);
+        awardProgressXP(score * 5 + 10, pct, 'Free Game Quick Quiz');
+        body.innerHTML = `
+          <div class="pm-screen">
+            <div class="pm-hero">
+              <div class="pm-hero-tag">Free Game Complete</div>
+              <h2>${score} / ${qs.length} Correct (${pct}%)</h2>
+              <p>Upgrade to Premium anytime for 20-Category 16-Section Reading, Focus Lock & Landscape Story Mind Quests.</p>
+            </div>
+            <div class="pm-card-row">
+              <button id="pm-fg-again" type="button" class="pm-btn pm-btn-secondary" style="flex:1">Play Again</button>
+              <button id="pm-fg-home" type="button" class="pm-btn pm-btn-primary" style="flex:1">Back to Home</button>
+            </div>
+          </div>
+        `;
+        document.getElementById('pm-fg-again').addEventListener('click', launchFreeQuickGame);
+        document.getElementById('pm-fg-home').addEventListener('click', () => { appState.tab = 'home'; render(); });
+        return;
+      }
+
+      const q = qs[idx];
+      body.innerHTML = `
+        <div class="pm-screen">
+          <div class="pm-card-row">
+            <button id="pm-free-exit" type="button" class="pm-btn pm-btn-secondary pm-btn-sm">← Home</button>
+            <span class="pm-badge is-progress">🆓 Free Game • ${idx + 1}/${qs.length}</span>
+          </div>
+          <div class="pm-card">
+            <div style="font-weight:700;font-size:0.94rem;line-height:1.45">${esc(q.prompt)}</div>
+            <div style="display:flex;flex-direction:column;gap:0.5rem">
+              ${q.options.map((o, i) => `<button type="button" class="pm-option-btn" data-pm-fopt="${i}">${esc(o)}</button>`).join('')}
+            </div>
+            <div id="pm-free-fb" style="font-size:0.82rem;color:var(--pm-muted)"></div>
+            <button id="pm-free-next" type="button" class="pm-btn pm-btn-primary hidden">Next Question →</button>
+          </div>
+        </div>
+      `;
+      document.getElementById('pm-free-exit').addEventListener('click', () => { appState.tab = 'home'; render(); });
+      body.querySelectorAll('[data-pm-fopt]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          if (answered) return;
+          answered = true;
+          const chosen = q.options[Number(btn.getAttribute('data-pm-fopt'))];
+          const ok = chosen === q.correctAnswer;
+          if (ok) score++;
+          body.querySelectorAll('[data-pm-fopt]').forEach((b) => {
+            const val = q.options[Number(b.getAttribute('data-pm-fopt'))];
+            if (val === q.correctAnswer) b.classList.add('is-correct');
+            else if (b === btn && !ok) b.classList.add('is-wrong');
+          });
+          document.getElementById('pm-free-fb').innerHTML = `<strong>${ok ? 'Correct!' : 'Incorrect.'}</strong> ${esc(q.explanation)}`;
+          document.getElementById('pm-free-next').classList.remove('hidden');
+        });
+      });
+      document.getElementById('pm-free-next').addEventListener('click', () => {
+        idx++;
+        answered = false;
+        drawFreeQ();
+      });
+    }
+    drawFreeQ();
   }
 
   function findPartById(partId) {
@@ -854,10 +967,10 @@
         </div>
 
         <div class="pm-card">
-          <div class="pm-section-title">Reading Time Limit</div>
+          <div class="pm-section-title">Focus Reading Duration</div>
           <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:0.45rem">
-            ${[5, 10, 15, 25].map((m) => `
-              <button type="button" class="pm-btn ${appState.readMinutes === m ? 'pm-btn-primary' : 'pm-btn-secondary'} pm-btn-sm" data-pm-rmin="${m}">${m}m</button>
+            ${[5, 10, 25, 0].map((m) => `
+              <button type="button" class="pm-btn ${appState.readMinutes === m ? 'pm-btn-primary' : 'pm-btn-secondary'} pm-btn-sm" data-pm-rmin="${m}">${m === 0 ? '∞ Endless' : m + 'm'}</button>
             `).join('')}
           </div>
         </div>
@@ -884,7 +997,7 @@
         </div>
 
         <button id="pm-fg-start" type="button" class="pm-btn pm-btn-primary" ${ready ? '' : 'disabled style="opacity:0.5"'}>
-          Start ${appState.readMinutes}-Min Focused Reading →
+          Start ${appState.readMinutes === 0 ? 'Endless' : appState.readMinutes + '-Min'} Focused Reading →
         </button>
       </div>
     `;
@@ -950,20 +1063,25 @@
     const isBookmarked = !!bookmarks[part.partId];
 
     // Native DND / App Pinning status
+    const isEndless = appState.readMinutes === 0;
     if (!appState.readingTimerId) {
       appState.readingTimerId = setInterval(() => {
         if (appState.subView !== 'reader') {
           stopReadingTimer();
           return;
         }
-        appState.readingSecondsLeft = Math.max(0, appState.readingSecondsLeft - 1);
+        if (isEndless) {
+          appState.readingSecondsLeft = (appState.readingSecondsLeft || 0) + 1;
+        } else {
+          appState.readingSecondsLeft = Math.max(0, appState.readingSecondsLeft - 1);
+        }
         const tEl = document.getElementById('pm-read-timer');
         if (tEl) {
           const m = String(Math.floor(appState.readingSecondsLeft / 60)).padStart(2, '0');
           const s = String(appState.readingSecondsLeft % 60).padStart(2, '0');
-          tEl.textContent = `⏱ ${m}:${s}`;
+          tEl.textContent = isEndless ? `⏱ ∞ ${m}:${s}` : `⏱ ${m}:${s}`;
         }
-        if (appState.readingSecondsLeft <= 0) {
+        if (!isEndless && appState.readingSecondsLeft <= 0) {
           stopReadingTimer();
         }
       }, 1000);
@@ -982,7 +1100,7 @@
       <div class="pm-screen">
         <div class="pm-card-row">
           <button id="pm-back-parts" type="button" class="pm-btn pm-btn-secondary pm-btn-sm">← Parts</button>
-          <span id="pm-read-timer" class="pm-badge is-progress">⏱ ${rMin}:${rSec}</span>
+          <span id="pm-read-timer" class="pm-badge is-progress">${isEndless ? `⏱ ∞ ${rMin}:${rSec}` : `⏱ ${rMin}:${rSec}`}</span>
         </div>
 
         <div class="pm-reader-toolbar">
@@ -1026,7 +1144,10 @@
               <div style="font-size:0.75rem;color:var(--pm-muted)">Pass the Knowledge-Check Assessment (60%+) to master this part and sync it to PLAY.</div>
             </div>
           </div>
-          <button id="pm-start-assessment" type="button" class="pm-btn pm-btn-primary">Start Knowledge-Check Assessment →</button>
+          <div class="pm-card-row" style="flex-wrap:wrap">
+            <button id="pm-mark-read-done" type="button" class="pm-btn pm-btn-neon" style="flex:1">✓ Complete Reading &amp; Unlock Quest</button>
+            <button id="pm-start-assessment" type="button" class="pm-btn pm-btn-primary" style="flex:1">Knowledge Check →</button>
+          </div>
         </div>
       </div>
     `;
@@ -1113,6 +1234,21 @@
       } catch (err) {
         statusEl.textContent = err.message;
       }
+    });
+
+    document.getElementById('pm-mark-read-done').addEventListener('click', () => {
+      stopReadingTimer();
+      const pMap = getProgressMap();
+      const prev = pMap[part.partId]?.state;
+      if (prev !== 'mastered') {
+        pMap[part.partId] = { state: 'reading_completed', updatedAt: Date.now() };
+        saveProgressMap(pMap);
+      }
+      awardProgressXP(20, 100, `Read: ${part.title}`);
+      appState.tab = 'play';
+      appState.playCatId = cat.id;
+      appState.subView = 'episode_map';
+      render();
     });
 
     document.getElementById('pm-start-assessment').addEventListener('click', () => {
