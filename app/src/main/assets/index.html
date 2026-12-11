@@ -11,7 +11,7 @@
   <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-    button { cursor: pointer; font: inherit; border: none; background: none; color: inherit; }
+    button { cursor: pointer; font: inherit; border: none; background: none; color: inherit; touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
     input, textarea, select { font: inherit; }
     .hidden { display: none !important; }
 
@@ -240,7 +240,7 @@
       .pm-brand-title { font-size: 0.88rem; letter-spacing: 0.03em; }
       .pm-xp-pill { padding: 0.22rem 0.48rem; font-size: 0.72rem; }
       .pm-icon-btn { width: 32px; height: 32px; border-radius: 9px; }
-      .pm-body { padding: 0.75rem 0.65rem 5.4rem 0.65rem; }
+      .pm-body { padding: 0.75rem 0.65rem 1.25rem 0.65rem; }
       .pm-nav-btn { font-size: 0.6rem; padding: 0.32rem 0.1rem; }
       .pm-hero h2 { font-size: 1.08rem; }
       .pm-card { padding: 0.75rem; }
@@ -333,11 +333,12 @@
 
     /* Bottom Navigation */
     .pm-bottom-nav {
-      position: fixed; left: 0; right: 0; bottom: 0; z-index: 30;
+      position: relative; flex-shrink: 0; width: 100%; z-index: 30;
       background: var(--pm-nav-bg); backdrop-filter: blur(12px);
       border-top: 1px solid var(--pm-border);
       display: grid; grid-template-columns: repeat(5, 1fr);
       padding: 0.32rem 0.25rem calc(0.38rem + env(safe-area-inset-bottom, 0px));
+      pointer-events: auto;
     }
     .pm-nav-btn {
       display: flex; flex-direction: column; align-items: center; justify-content: center;
@@ -517,6 +518,59 @@
     .pm-table { width: 100%; border-collapse: collapse; font-size: 0.78rem; }
     .pm-table th, .pm-table td { padding: 0.5rem 0.55rem; border-bottom: 1px solid var(--pm-border); text-align: left; }
     .pm-table th { color: var(--pm-muted); font-weight: 700; text-transform: uppercase; font-size: 0.68rem; }
+  
+    /* PL Studio App Launch Intro Overlay */
+    #pm-app-intro {
+      position: fixed; inset: 0; z-index: 90;
+      background-color: #090D1C;
+      background-image: radial-gradient(circle at 50% 35%, #1E1646 0%, #090D1C 78%);
+      color: #F8FAFC;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      padding: clamp(1rem, 3vw, 2rem); text-align: center;
+      transition: opacity 0.4s ease, transform 0.4s ease;
+    }
+    #pm-app-intro.is-leaving { opacity: 0; transform: scale(1.02); pointer-events: none; }
+    .pm-pl-intro-skip {
+      position: absolute; top: calc(0.9rem + env(safe-area-inset-top, 0px)); right: 1rem;
+      padding: 0.38rem 0.8rem; border-radius: 999px;
+      background: rgba(255, 255, 255, 0.08); border: 1px solid rgba(255, 255, 255, 0.18);
+      color: #CBD5E1; font-size: 0.74rem; font-weight: 700;
+    }
+    .pm-pl-intro-stage {
+      width: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center;
+      text-align: center; gap: 0.85rem;
+      animation: pmIntroFadeUp 0.5s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    .pm-pl-intro-emblem {
+      width: 74px; height: 74px; border-radius: 22px;
+      background: linear-gradient(135deg, #7C3AED, #0891B2);
+      display: flex; align-items: center; justify-content: center;
+      color: #FFFFFF; box-shadow: 0 12px 32px rgba(124, 58, 237, 0.45);
+      animation: pmIntroPulse 2.4s ease-in-out infinite;
+    }
+    .pm-pl-intro-badge {
+      display: inline-flex; align-items: center; gap: 0.35rem;
+      padding: 0.3rem 0.85rem; border-radius: 999px;
+      font-size: 0.74rem; font-weight: 800; letter-spacing: 0.05em;
+      background: rgba(16, 185, 129, 0.16); border: 1px solid #34D399; color: #34D399;
+    }
+    .pm-pl-intro-bar-wrap {
+      width: min(260px, 68%); height: 4px; border-radius: 999px;
+      background: rgba(148, 163, 184, 0.22); overflow: hidden; margin-top: 0.25rem;
+    }
+    .pm-pl-intro-bar-fill {
+      height: 100%; border-radius: 999px;
+      background: linear-gradient(90deg, #7C3AED, #22D3EE);
+    }
+    .pm-reader-section p + p { margin-top: 0.72rem; }
+    .pm-reader-section ul { padding-left: 1.2rem; display: flex; flex-direction: column; gap: 0.35rem; }
+    .pm-ai-banner {
+      display: flex; align-items: center; justify-content: space-between; gap: 0.6rem; flex-wrap: wrap;
+      padding: 0.65rem 0.85rem; border-radius: 12px;
+      background: var(--pm-surface-2); border: 1px solid var(--pm-border);
+      font-size: 0.76rem;
+    }
+
   </style>
 </head>
 <body>
@@ -4267,6 +4321,9 @@
       REPORTS: 'pl_v2_content_reports',
       SYNC_QUEUE: 'pl_v2_offline_queue',
       OFFLINE_SIM: 'pl_v2_offline_sim',
+      AI_PARTS_CACHE: 'pl_v2_ai_parts_cache',
+      GROQ_API_KEY: 'pl_v2_groq_api_key',
+      GROQ_PROXY_URL: 'pl_v2_groq_proxy_url',
       DAILY_LIMIT: 'pl_v2_daily_read_limit',
     };
 
@@ -4739,42 +4796,207 @@
       const cIdx = cats.indexOf(catObj.qbankMatch);
       let pool = cIdx >= 0 ? items.filter((it) => it[1] === cIdx) : items;
       if (!pool.length) pool = items;
-      const seed = (CATEGORIES.indexOf(catObj) * 31 + unitIdx * 7 + partIdx * 3) * 5;
+      const slot = unitIdx * 4 + partIdx;
+      const startOffset = (slot * count) % pool.length;
       const out = [];
       for (let i = 0; i < Math.min(count, pool.length); i++) {
-        out.push(pool[(seed + i) % pool.length]);
+        out.push(pool[(startOffset + i) % pool.length]);
       }
       return out;
+    }
+
+    function getAiPartsCache() {
+      return readJson(K.AI_PARTS_CACHE, {});
+    }
+
+    function saveAiPartToCache(partId, sections, sourceLabel) {
+      const cache = getAiPartsCache();
+      cache[partId] = {
+        partId,
+        sections,
+        source: sourceLabel || 'groq',
+        savedAt: new Date().toISOString(),
+      };
+      writeJson(K.AI_PARTS_CACHE, cache);
+    }
+
+    function openGroqConfigModal(onSaved) {
+      const curKey = localStorage.getItem(K.GROQ_API_KEY) || '';
+      const curProxy = localStorage.getItem(K.GROQ_PROXY_URL) || '';
+      openModal('Groq AI Textbook Engine', `
+        <p style="font-size:0.8rem;color:var(--pm-muted);line-height:1.45">
+          Connect your Groq API key (or deployed <code>groqProxy.js</code> endpoint) once on this device. Whenever you open any part in any of the 20 categories, Psycholexicon will automatically generate an elaborated 16-section university/UGC-NET textbook chapter and save it permanently offline.
+        </p>
+        <div style="display:flex;flex-direction:column;gap:0.55rem">
+          <label class="pm-label">Groq API Key (stored locally on device)</label>
+          <input id="pm-groq-key-inp" type="password" class="pm-input" placeholder="gsk_..." value="${esc(curKey)}" />
+          <label class="pm-label">Optional Proxy URL (if using backend/groqProxy.js)</label>
+          <input id="pm-groq-proxy-inp" type="url" class="pm-input" placeholder="https://your-region-project.cloudfunctions.net/psycholexiconGroq" value="${esc(curProxy)}" />
+        </div>
+        <div class="pm-card-row" style="margin-top:0.4rem">
+          <button id="pm-groq-clear" type="button" class="pm-btn pm-btn-secondary pm-btn-sm">Clear</button>
+          <button id="pm-groq-save" type="button" class="pm-btn pm-btn-primary pm-btn-sm">Save &amp; Generate</button>
+        </div>
+      `, () => {
+        document.getElementById('pm-groq-clear')?.addEventListener('click', () => {
+          localStorage.removeItem(K.GROQ_API_KEY);
+          localStorage.removeItem(K.GROQ_PROXY_URL);
+          closeModal();
+          showToast('Groq AI settings cleared.');
+          render();
+        });
+        document.getElementById('pm-groq-save')?.addEventListener('click', () => {
+          const k = (document.getElementById('pm-groq-key-inp')?.value || '').trim();
+          const p = (document.getElementById('pm-groq-proxy-inp')?.value || '').trim();
+          if (k) localStorage.setItem(K.GROQ_API_KEY, k); else localStorage.removeItem(K.GROQ_API_KEY);
+          if (p) localStorage.setItem(K.GROQ_PROXY_URL, p); else localStorage.removeItem(K.GROQ_PROXY_URL);
+          closeModal();
+          showToast(k || p ? 'Groq AI connected! Generating chapter...' : 'Groq AI disabled.');
+          if (typeof onSaved === 'function' && (k || p)) onSaved();
+          else render();
+        });
+      });
+    }
+
+    async function generatePartWithGroq(catObj, unitIdx, partIdx, forceRegenerate = false) {
+      const unit = getCategoryUnits(catObj)[unitIdx];
+      const part = unit.parts[partIdx];
+      const cache = getAiPartsCache();
+      if (!forceRegenerate && cache[part.partId]?.sections?.length) return cache[part.partId];
+
+      const proxyUrl = (localStorage.getItem(K.GROQ_PROXY_URL) || '').trim();
+      const apiKey = (localStorage.getItem(K.GROQ_API_KEY) || '').trim();
+      if (!proxyUrl && !apiKey) return null;
+      if (readJson(K.OFFLINE_SIM, false)) return null;
+      if (appState.aiGeneratingPartId === part.partId) return null;
+
+      appState.aiGeneratingPartId = part.partId;
+      render();
+
+      const terms = getCategoryTerms(catObj, unitIdx, partIdx, 6);
+      const partFocus = PART_TOPICS[partIdx] || PART_TOPICS[0];
+      const termList = terms.map((t) => `${t[3]}: ${t[4]}`).join('; ');
+      const promptPayload = {
+        category: catObj.title,
+        unit: unit.title,
+        part: part.title,
+        partIndex: partIdx + 1,
+        partFocus,
+        tier: unit.level,
+        targetTerms: termList,
+        requiredSections: SECTION_TITLES,
+      };
+
+      try {
+        let parsed = null;
+        if (proxyUrl) {
+          const resp = await fetch(proxyUrl, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ operation: 'PART_CONTENT', payload: { categoryTitle: catObj.title, ...promptPayload } }),
+          });
+          if (!resp.ok) throw new Error(`Proxy HTTP ${resp.status}`);
+          const json = await resp.json();
+          parsed = json.data || json;
+        } else {
+          const systemMsg = [
+            'You are the Psycholexicon university-level psychology textbook author.',
+            'Write deeply elaborated, non-repetitive, engaging academic reading prose (undergraduate/PG/UGC-NET rigor).',
+            'Never use generic boilerplate like "is part of the curriculum" or repeat the same introduction across parts.',
+            `Focus strictly on Part ${partIdx + 1} (${partFocus}) within ${unit.title} of ${catObj.title}.`,
+            'Return ONLY valid JSON: {"sections":[{"title":"1. Introduction","html":"<p>...</p><p>...</p>"}, ...]} with all 16 sections.',
+          ].join(' ');
+          const resp = await fetch('https://api.groq.com/openai/v1/chat/completions', {
+            method: 'POST',
+            headers: {
+              'Content-Type': 'application/json',
+              'Authorization': `Bearer ${apiKey}`,
+            },
+            body: JSON.stringify({
+              model: 'llama-3.3-70b-versatile',
+              temperature: 0.45,
+              max_tokens: 3800,
+              response_format: { type: 'json_object' },
+              messages: [
+                { role: 'system', content: systemMsg },
+                { role: 'user', content: JSON.stringify(promptPayload) },
+              ],
+            }),
+          });
+          if (!resp.ok) throw new Error(`Groq HTTP ${resp.status}`);
+          const data = await resp.json();
+          const raw = data?.choices?.[0]?.message?.content || '{}';
+          parsed = JSON.parse(raw);
+        }
+
+        if (parsed && Array.isArray(parsed.sections) && parsed.sections.length >= 6) {
+          const normalized = parsed.sections.map((s, i) => ({
+            title: s.title || SECTION_TITLES[i] || `Section ${i + 1}`,
+            html: s.html || `<p>${esc(s.text || s.content || '')}</p>`,
+          }));
+          saveAiPartToCache(part.partId, normalized, 'Groq AI (llama-3.3-70b)');
+          showToast(`Saved Groq AI chapter for Part ${partIdx + 1}!`);
+        }
+      } catch (err) {
+        showToast(`Groq generation failed: ${err.message || 'Check key/network'}`);
+      } finally {
+        appState.aiGeneratingPartId = null;
+        render();
+      }
+      return getAiPartsCache()[part.partId] || null;
     }
 
     function buildPartResource(catObj, unitIdx, partIdx) {
       const unit = getCategoryUnits(catObj)[unitIdx];
       const part = unit.parts[partIdx];
       const terms = getCategoryTerms(catObj, unitIdx, partIdx, 6);
+      const cached = getAiPartsCache()[part.partId];
+      if (cached && Array.isArray(cached.sections) && cached.sections.length) {
+        return { partId: part.partId, version: '2.1-ai', source: cached.source || 'Groq AI', isAi: true, sections: cached.sections, terms };
+      }
+
       const primary = terms.slice(0, 3);
       const secondary = terms.slice(3, 6);
-      const termBullets = primary.map((t) => `<li><strong>${esc(t[3])}</strong>: ${esc(t[4])}</li>`).join('');
-      const deepExplain = terms.map((t) => `<p><strong>${esc(t[3])}</strong> — ${esc(t[4])} ${esc(t[5] || '')}</p>`).join('');
+      const p0 = primary[0] || ['', 0, 0, catObj.title, '', ''];
+      const p1 = primary[1] || p0;
+      const p2 = primary[2] || p1;
+      const unitClean = unit.title.replace(/^Unit\s+\d+:\s*/, '');
+      const partFocus = PART_TOPICS[partIdx] || PART_TOPICS[0];
+
+      const introsByPart = [
+        `<p>Every rigorous inquiry into <strong>${esc(unitClean)}</strong> begins with precise conceptual boundaries. In everyday speech, phenomena such as <em>${esc(p0[3])}</em> and <em>${esc(p1[3])}</em> are often conflated; within <strong>${esc(catObj.title)}</strong>, however, each term carries strict operational criteria that separate observable indicators from subjective folk psychology.</p><p>In this opening part, you will unpack the definitional architecture of <strong>${esc(p0[3])}</strong> (${esc(p0[4])}) alongside <strong>${esc(p1[3])}</strong> and <strong>${esc(p2[3])}</strong>, establishing the exact vocabulary needed before examining historical shifts or competing models.</p>`,
+        `<p>How did <strong>${esc(unitClean)}</strong> transform from philosophical speculation into testable psychological science? Tracing the historical trajectory of <strong>${esc(p0[3])}</strong> reveals why early descriptive accounts gave way to controlled experimental paradigms and standardized measurement.</p><p>Rather than treating modern <strong>${esc(catObj.title)}</strong> as static dogma, this chapter examines the paradigm debates, methodological breakthroughs, and key turning points that shaped how researchers today conceptualize <strong>${esc(p0[3])}</strong> and <strong>${esc(p1[3])}</strong>.</p>`,
+        `<p>Definitions tell us <em>what</em> a phenomenon is; theoretical frameworks explain <em>how</em> and <em>why</em> it operates. Within <strong>${esc(unitClean)}</strong>, competing models propose distinct causal pathways linking <strong>${esc(p0[3])}</strong>, <strong>${esc(p1[3])}</strong>, and <strong>${esc(p2[3])}</strong> under varying cognitive, biological, and environmental constraints.</p><p>This section dissects those explanatory mechanisms side by side—clarifying boundary conditions, mediating processes, and where rival theories generate opposing falsifiable predictions.</p>`,
+        `<p>Psychological theory earns its value when tested under real-world complexity. Moving from laboratory constructs to applied practice, this final part of <strong>${esc(unitClean)}</strong> evaluates empirical replication, psychometric validity, and translational interventions centered on <strong>${esc(p0[3])}</strong>.</p><p>You will examine how clinicians, researchers, and practitioners deploy <strong>${esc(p0[3])}</strong> and <strong>${esc(p1[3])}</strong> in assessment, intervention design, and ecological decision-making—and where current evidence still leaves open questions.</p>`,
+      ];
+
+      const deepExplain = terms.map((t, idx) => {
+        const clue = (t[6] && t[6].length) ? ` <em>Key distinction:</em> ${esc(t[6][0])}.` : '';
+        return `<p><strong>${idx + 1}. ${esc(t[3])}:</strong> ${esc(t[4])} ${esc(t[5] || '')}${clue}</p>`;
+      }).join('');
+
+      const termBullets = primary.map((t) => `<li><strong>${esc(t[3])}</strong> — ${esc(t[4])}</li>`).join('');
+      const secondaryBullets = secondary.map((t) => `<li><strong>${esc(t[3])}</strong> — ${esc(t[4])}</li>`).join('');
 
       const sections = [
-        { title: SECTION_TITLES[0], html: `<p><strong>${esc(part.title)}</strong> is part of the <strong>${esc(unit.level)}</strong> curriculum in <em>${esc(catObj.title)}</em>. Mastering these concepts builds a rigorous foundation for academic exams and applied practice.</p>` },
-        { title: SECTION_TITLES[1], html: `<ul><li>Define ${primary.map((t) => esc(t[3])).join(', ')} accurately.</li><li>Differentiate related mechanisms within ${esc(unit.title)}.</li><li>Apply concepts to structured assessment scenarios.</li></ul>` },
-        { title: SECTION_TITLES[2], html: `<p>Within ${esc(catObj.title)}, ${esc(unit.title)} examines how core processes organize behavior, cognition, and measurement using operational definitions.</p>` },
+        { title: SECTION_TITLES[0], html: introsByPart[partIdx % 4] },
+        { title: SECTION_TITLES[1], html: `<ul><li>Analyze <strong>${esc(p0[3])}</strong> through the lens of <em>${esc(partFocus)}</em> in ${esc(unitClean)}.</li><li>Contrast <strong>${esc(p1[3])}</strong> and <strong>${esc(p2[3])}</strong> using operational criteria rather than surface similarity.</li><li>Synthesize empirical examples and exam-grade distinctions across all ${terms.length} focal constructs.</li></ul>` },
+        { title: SECTION_TITLES[2], html: `<p>In <strong>${esc(catObj.title)}</strong>, <em>${esc(partFocus)}</em> anchors how researchers operationalize <strong>${esc(p0[3])}</strong>: ${esc(p0[4])}</p><p>Crucially, ${esc(p0[3])} interacts dynamically with <strong>${esc(p1[3])}</strong> (${esc(p1[4])}), creating measurable behavioral and cognitive signatures across development and context.</p>` },
         { title: SECTION_TITLES[3], html: deepExplain },
-        { title: SECTION_TITLES[4], html: `<ul>${termBullets}</ul>` },
-        { title: SECTION_TITLES[5], html: `<p>Theoretical models link empirical observation to falsifiable predictions across ${primary.map((t) => esc(t[3])).join(' and ')}.</p>` },
-        { title: SECTION_TITLES[6], html: `<p>Foundational researchers established experimental and psychometric benchmarks still central to modern psychology.</p>` },
-        { title: SECTION_TITLES[7], html: `<p>Historically, ${esc(unit.title)} evolved from early descriptive philosophy into controlled empirical and neurocognitive science.</p>` },
-        { title: SECTION_TITLES[8], html: `<p>Empirical replication emphasizes effect sizes, control conditions, and ecological validity for constructs such as <strong>${esc(primary[0]?.[3] || catObj.title)}</strong>.</p>` },
-        { title: SECTION_TITLES[9], html: `<p><strong>Applied Vignette:</strong> ${esc(primary[0]?.[5] || primary[0]?.[4] || '')}</p>` },
-        { title: SECTION_TITLES[10], html: `<p>Applied across clinical formulation, educational scaffolding, organizational assessment, and public policy.</p>` },
-        { title: SECTION_TITLES[11], html: `<p><strong>Critical Evaluation:</strong> Classical models offer parsimony, though cross-cultural generalizability and measurement constraints require triangulation.</p>` },
-        { title: SECTION_TITLES[12], html: `<p>Related concepts for revision: <strong>${secondary.map((t) => esc(t[3])).join(' • ') || esc(catObj.title)}</strong>.</p>` },
-        { title: SECTION_TITLES[13], html: `<p>Summary: This part covers ${terms.length} core constructs in ${esc(catObj.title)} (${esc(unit.level)} tier).</p>` },
-        { title: SECTION_TITLES[14], html: `<ul><li>Core Textbook Reference: ${esc(catObj.title)} — ${esc(unit.title)}.</li><li>Recommended Exam Alignment: Undergraduate, PG &amp; UGC NET Paper II.</li></ul>` },
-        { title: SECTION_TITLES[15], html: `<p>Complete this reading and pass the <strong>Knowledge Check (60%+)</strong> to mark this part <em>Mastered</em> and unlock it in the Game Engine.</p>` },
+        { title: SECTION_TITLES[4], html: `<ul>${termBullets}${secondaryBullets}</ul>` },
+        { title: SECTION_TITLES[5], html: `<p>Explanatory models in <strong>${esc(unitClean)}</strong> specify how <strong>${esc(p0[3])}</strong> operates as either an antecedent, mediator, or regulatory mechanism alongside <strong>${esc(p1[3])}</strong>. ${esc(p0[5] || '')}</p><p>When evaluating competing frameworks, examine whether the model accounts for both normative baseline functioning and individual differences observed in <strong>${esc(p2[3])}</strong>.</p>` },
+        { title: SECTION_TITLES[6], html: `<p>Pioneering investigators in <strong>${esc(catObj.title)}</strong> established the experimental controls and psychometric benchmarks used to study <strong>${esc(p0[3])}</strong> and <strong>${esc(p1[3])}</strong>. Their shift from anecdotal observation to systematic manipulation laid the groundwork for modern replication standards.</p>` },
+        { title: SECTION_TITLES[7], html: `<p>Historically, the study of <strong>${esc(unitClean)}</strong> progressed through three waves: early structural/descriptive classification, mid-century behaviorist and psychometric operationalism, and contemporary integrative cognitive-neurobiological modeling of <strong>${esc(p0[3])}</strong>.</p>` },
+        { title: SECTION_TITLES[8], html: `<p>Empirical studies testing <strong>${esc(p0[3])}</strong> rely on converging evidence—behavioral reaction times, longitudinal cohorts, standardized scales, and controlled experimental contrasts against <strong>${esc(p1[3])}</strong>.</p><p>${esc(p1[5] || p0[5] || '')}</p>` },
+        { title: SECTION_TITLES[9], html: `<p><strong>Case &amp; Practical Vignette (${esc(p0[3])}):</strong> ${esc(p0[5] || p0[4])}</p><p><strong>Secondary Contrast (${esc(p2[3])}):</strong> ${esc(p2[5] || p2[4])}</p>` },
+        { title: SECTION_TITLES[10], html: `<p>In applied <strong>${esc(catObj.title)}</strong>, practitioners translate <strong>${esc(p0[3])}</strong> and <strong>${esc(p1[3])}</strong> into structured clinical formulation, educational scaffolding, diagnostic differentiation, and evidence-based intervention planning.</p>` },
+        { title: SECTION_TITLES[11], html: `<p><strong>Critical Evaluation:</strong> While classical accounts of <strong>${esc(p0[3])}</strong> offer high explanatory parsimony, contemporary critiques highlight cultural boundary conditions, measurement invariance, and ecological validity gaps when laboratory tasks are generalized to real-world settings.</p>` },
+        { title: SECTION_TITLES[12], html: `<p>Connect this part to adjacent constructs in ${esc(catObj.title)}: <strong>${secondary.map((t) => esc(t[3])).join(' • ') || esc(p2[3])}</strong>.</p>` },
+        { title: SECTION_TITLES[13], html: `<p><strong>Chapter Synthesis:</strong> Part ${partIdx + 1} (${esc(partFocus)}) integrated ${terms.length} core concepts—led by <strong>${esc(p0[3])}</strong>, <strong>${esc(p1[3])}</strong>, and <strong>${esc(p2[3])}</strong>—within ${esc(unitClean)} (${esc(unit.level)} tier).</p>` },
+        { title: SECTION_TITLES[14], html: `<ul><li>Primary Curriculum Module: ${esc(catObj.title)} — ${esc(unit.title)} (Part ${partIdx + 1}).</li><li>Exam Alignment: Undergraduate, Postgraduate &amp; NTA UGC-NET Psychology Paper II.</li></ul>` },
+        { title: SECTION_TITLES[15], html: `<p>Proceed to the <strong>Knowledge Check (60%+ pass)</strong> to lock in mastery of <strong>${esc(p0[3])}</strong> and unlock these concepts inside the Game Engine.</p>` },
       ];
-      return { partId: part.partId, version: '2.0', sections, terms };
+      return { partId: part.partId, version: '2.1-local', source: 'Built-in Textbook', isAi: false, sections, terms };
     }
 
     /* ======================================================================
@@ -5018,6 +5240,8 @@
       studyLocked: false,
       activeSectionIdx: 0,
       readerSearch: '',
+      readerToolsOpen: false,
+      aiGeneratingPartId: null,
       activeAssessment: null,
       activeGame: null,
       cbtLevel: null,
@@ -5814,6 +6038,12 @@
       const resource = buildPartResource(cat, appState.unitIdx, appState.partIdx);
       const rec = getPartRecord(part.partId);
 
+      // Auto-generate with Groq AI on first open if configured & not yet cached
+      const hasGroqCreds = !!((localStorage.getItem(K.GROQ_API_KEY) || '').trim() || (localStorage.getItem(K.GROQ_PROXY_URL) || '').trim());
+      if (!resource.isAi && hasGroqCreds && !readJson(K.OFFLINE_SIM, false) && appState.aiGeneratingPartId !== part.partId) {
+        setTimeout(() => generatePartWithGroq(cat, appState.unitIdx, appState.partIdx, false), 50);
+      }
+
       if (rec.state === 'not_started') {
         updatePartRecord(part.partId, { state: 'in_progress', activeSection: appState.activeSectionIdx }, { title: part.title, catTitle: cat.title });
       } else {
@@ -5833,6 +6063,7 @@
 
       const fMin = String(Math.floor(appState.focusSecondsLeft / 60)).padStart(2, '0');
       const fSec = String(appState.focusSecondsLeft % 60).padStart(2, '0');
+      const isGenerating = appState.aiGeneratingPartId === part.partId;
 
       body.innerHTML = `
         <div class="pm-screen pm-reader-wrap pm-width-${prefs.width}">
@@ -5840,45 +6071,57 @@
             <button id="pm-back-parts" type="button" class="pm-btn pm-btn-secondary pm-btn-sm">
               ${appState.studyLocked ? ico("lock") + " Locked" : "← Parts"}
             </button>
-            <div style="display:flex;gap:0.4rem;flex-wrap:wrap">
+            <div style="display:flex;gap:0.35rem;flex-wrap:wrap;align-items:center">
               ${appState.focusActive ? `
                 <span id="pm-focus-clock" class="pm-badge ${appState.focusSecondsLeft > 0 ? 'is-revision' : 'is-mastered'}">${ico("timer")} ${fMin}:${fSec}</span>
-                ${!hasPaidSubscription() ? `<span id="pm-daily-badge" class="pm-badge is-progress">Daily Free: ${formatMinSec(getDailyRemainingSec())}</span>` : ''}
+                ${!hasPaidSubscription() ? `<span id="pm-daily-badge" class="pm-badge is-progress">Free: ${formatMinSec(getDailyRemainingSec())}</span>` : ''}
                 <button id="pm-focus-end" type="button" class="pm-btn ${appState.focusSecondsLeft > 0 ? 'pm-btn-secondary' : 'pm-btn-success'} pm-btn-sm" ${appState.focusSecondsLeft > 0 ? 'disabled' : ''}>
-                  ${appState.focusSecondsLeft > 0 ? (ico("lock") + ' Locked Until 00:00') : '✓ Finish & Exit'}
+                  ${appState.focusSecondsLeft > 0 ? ico("lock") : '✓ Finish'}
                 </button>
-              ` : `
-                <button id="pm-focus-open" type="button" class="pm-btn pm-btn-neon pm-btn-sm">${ico("focus")} Focus Mode</button>
-              `}
-              <button id="pm-report-btn" type="button" class="pm-btn pm-btn-secondary pm-btn-sm">${ico("flag")} Report Error</button>
+              ` : ''}
+              <button id="pm-bm-btn" type="button" class="pm-btn pm-btn-secondary pm-btn-sm" title="Bookmark">${ico("bookmark")}${isBookmarked ? " Saved" : ""}</button>
+              <button id="pm-aa-toggle" type="button" class="pm-btn ${appState.readerToolsOpen ? 'pm-btn-primary' : 'pm-btn-secondary'} pm-btn-sm">Aa</button>
+              <button id="pm-ai-gen-btn" type="button" class="pm-btn pm-btn-neon pm-btn-sm" ${isGenerating ? 'disabled' : ''}>${ico("sparkles")} ${isGenerating ? 'Generating...' : (resource.isAi ? 'Regenerate' : 'AI Elaborate')}</button>
             </div>
           </div>
 
-          <div class="pm-reader-toolbar">
-            <div class="pm-card-row">
-              <div style="min-width:0;flex:1">
-                <div style="font-size:0.7rem;color:var(--pm-muted)">${esc(cat.title)} • ${esc(unit.level)}</div>
-                <div style="font-weight:800;font-size:0.9rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${esc(part.title)}</div>
-              </div>
-              <div style="display:flex;gap:0.3rem;flex-wrap:wrap">
-                <button id="pm-font-cycle" type="button" class="pm-btn pm-btn-secondary pm-btn-sm">Size: ${prefs.font.toUpperCase()}</button>
-                <button id="pm-lh-cycle" type="button" class="pm-btn pm-btn-secondary pm-btn-sm">Spacing: ${prefs.lh}</button>
-                <button id="pm-width-cycle" type="button" class="pm-btn pm-btn-secondary pm-btn-sm">Width: ${prefs.width}</button>
-                <button id="pm-bm-btn" type="button" class="pm-btn pm-btn-secondary pm-btn-sm">${ico("bookmark")} ${isBookmarked ? "Saved" : ""}</button>
-              </div>
+          <div style="padding:0.15rem 0.1rem">
+            <div style="font-size:0.72rem;color:var(--pm-muted);display:flex;align-items:center;gap:0.4rem;flex-wrap:wrap">
+              <span>${esc(cat.title)} • ${esc(unit.level)}</span>
+              <span class="pm-badge ${resource.isAi ? 'is-mastered' : ''}">${resource.isAi ? 'Groq AI Saved' : 'Built-in Textbook'}</span>
             </div>
-            <div class="pm-card-row">
-              <input id="pm-reader-search" type="search" class="pm-input" placeholder="Search 16 textbook sections..." value="${esc(appState.readerSearch)}" />
-              <button id="pm-add-note-btn" type="button" class="pm-btn pm-btn-primary pm-btn-sm">+ Note</button>
-            </div>
-            <div class="pm-pill-scroll">
-              ${resource.sections.map((s, i) => `<button type="button" class="pm-pill-tab ${i === appState.activeSectionIdx ? 'active' : ''}" data-pm-secjump="${i}">${i + 1}</button>`).join('')}
-            </div>
+            <h2 style="font-family:var(--pm-font-serif);font-size:1.22rem;line-height:1.28;margin-top:0.2rem">${esc(part.title)}</h2>
           </div>
+
+          ${isGenerating ? `
+            <div class="pm-ai-banner">
+              <span><strong>Groq AI</strong> is generating an elaborated 16-section textbook chapter and saving it offline...</span>
+            </div>
+          ` : ''}
+
+          ${appState.readerToolsOpen ? `
+            <div class="pm-reader-toolbar">
+              <div class="pm-card-row">
+                <div style="display:flex;gap:0.3rem;flex-wrap:wrap">
+                  <button id="pm-font-cycle" type="button" class="pm-btn pm-btn-secondary pm-btn-sm">Size: ${prefs.font.toUpperCase()}</button>
+                  <button id="pm-lh-cycle" type="button" class="pm-btn pm-btn-secondary pm-btn-sm">Spacing: ${prefs.lh}</button>
+                  <button id="pm-width-cycle" type="button" class="pm-btn pm-btn-secondary pm-btn-sm">Width: ${prefs.width}</button>
+                </div>
+                <button id="pm-report-btn" type="button" class="pm-btn pm-btn-secondary pm-btn-sm">${ico("flag")} Report</button>
+              </div>
+              <div class="pm-card-row">
+                <input id="pm-reader-search" type="search" class="pm-input" placeholder="Search 16 textbook sections..." value="${esc(appState.readerSearch)}" />
+                <button id="pm-add-note-btn" type="button" class="pm-btn pm-btn-primary pm-btn-sm">+ Note</button>
+              </div>
+              <div class="pm-pill-scroll">
+                ${resource.sections.map((s, i) => `<button type="button" class="pm-pill-tab ${i === appState.activeSectionIdx ? 'active' : ''}" data-pm-secjump="${i}">${i + 1}</button>`).join('')}
+              </div>
+            </div>
+          ` : ''}
 
           ${notes.length ? `
             <div class="pm-card">
-              <span class="pm-section-title">Your Personal Notes for This Part (${notes.length})</span>
+              <span class="pm-section-title">Your Personal Notes (${notes.length})</span>
               ${notes.map((n) => `<div style="font-size:0.8rem;border-left:3px solid var(--pm-accent);padding-left:0.6rem"><strong>${esc(n.term || 'Note')}:</strong> ${esc(n.note)} ${n.example ? `<br><em>Example: ${esc(n.example)}</em>` : ''}</div>`).join('')}
             </div>
           ` : ''}
@@ -5890,7 +6133,7 @@
               <article id="pm-sec-${idx}" class="pm-reader-section pm-font-${prefs.font} pm-lh-${prefs.lh} ${isHl ? 'is-highlighted' : ''}">
                 <div class="pm-card-row">
                   <h3>${esc(sec.title)}</h3>
-                  <button type="button" class="pm-btn pm-btn-secondary pm-btn-sm" data-pm-hl="${hlKey}">${isHl ? '★ Highlighted' : '☆ Highlight'}</button>
+                  <button type="button" class="pm-btn pm-btn-secondary pm-btn-sm" data-pm-hl="${hlKey}">${isHl ? '★' : '☆'}</button>
                 </div>
                 <div>${sec.html}</div>
               </article>
@@ -5901,43 +6144,93 @@
             <div style="font-weight:800;font-size:0.94rem">Complete Reading &amp; Sync to Game Engine</div>
             <p style="font-size:0.78rem;color:var(--pm-muted)">Marking reading completed or passing the Knowledge Check (60%+) permanently records your mastery and authorizes this part's concepts in PLAY.</p>
             <div class="pm-card-row">
-              <button id="pm-mark-read-done" type="button" class="pm-btn pm-btn-neon" style="flex:1">✓ Mark Reading Completed</button>
-              <button id="pm-start-assessment" type="button" class="pm-btn pm-btn-primary" style="flex:1">Take 10-Question Knowledge Check →</button>
+              <button id="pm-mark-read-done" type="button" class="pm-btn pm-btn-neon" style="flex:1">✓ Mark Completed</button>
+              <button id="pm-start-assessment" type="button" class="pm-btn pm-btn-primary" style="flex:1">Knowledge Check →</button>
             </div>
+            ${appState.partIdx < unit.parts.length - 1 ? `<button id="pm-next-part-btn" type="button" class="pm-btn pm-btn-secondary" style="width:100%">Next: Part ${appState.partIdx + 2} →</button>` : ''}
           </div>
         </div>
       `;
 
       document.getElementById('pm-back-parts').addEventListener('click', () => {
-        if (appState.focusSecondsLeft > 0 || appState.studyLocked) { promptUnlockStudyLock(); return; }
+        if (appState.studyLocked) { promptUnlockStudyLock(); return; }
         stopFocusTimer(true);
-        appState.focusActive = false;
         appState.subView = 'unit';
         render();
       });
 
-      if (appState.focusActive) {
-        document.getElementById('pm-focus-end').addEventListener('click', () => {
-          if (appState.focusSecondsLeft > 0 || appState.studyLocked) { promptUnlockStudyLock(); return; }
-          endFocusSession(true);
-        });
-      } else {
-        document.getElementById('pm-focus-open').addEventListener('click', openFocusConfigModal);
-      }
+      document.getElementById('pm-aa-toggle')?.addEventListener('click', () => {
+        appState.readerToolsOpen = !appState.readerToolsOpen;
+        render();
+      });
 
-      document.getElementById('pm-font-cycle').addEventListener('click', () => {
+      document.getElementById('pm-ai-gen-btn')?.addEventListener('click', () => {
+        const hasCreds = !!((localStorage.getItem(K.GROQ_API_KEY) || '').trim() || (localStorage.getItem(K.GROQ_PROXY_URL) || '').trim());
+        if (!hasCreds) {
+          openGroqConfigModal(() => generatePartWithGroq(cat, appState.unitIdx, appState.partIdx, true));
+        } else {
+          generatePartWithGroq(cat, appState.unitIdx, appState.partIdx, true);
+        }
+      });
+
+      document.getElementById('pm-next-part-btn')?.addEventListener('click', () => {
+        appState.partIdx = Math.min(unit.parts.length - 1, appState.partIdx + 1);
+        appState.activeSectionIdx = 0;
+        appState.readerSearch = '';
+        render();
+      });
+
+      document.getElementById('pm-focus-end')?.addEventListener('click', () => {
+        if (appState.focusSecondsLeft > 0) { showToast('Wait until Focus timer reaches 00:00.'); return; }
+        stopFocusTimer(true);
+        showToast('Focus session completed!');
+        render();
+      });
+
+      document.getElementById('pm-report-btn')?.addEventListener('click', () => {
+        openModal('Report Content Quality Issue', `
+          <label class="pm-label">Issue Type</label>
+          <select id="pm-rep-type" class="pm-select">
+            <option>Incorrect definition</option>
+            <option>Ambiguous explanation</option>
+            <option>Typographical error</option>
+            <option>Outdated information</option>
+          </select>
+          <label class="pm-label">Details</label>
+          <textarea id="pm-rep-desc" class="pm-textarea" placeholder="Describe the issue for the Admin Content-Review Queue..."></textarea>
+          <button id="pm-rep-send" type="button" class="pm-btn pm-btn-primary">Submit to Review Queue</button>
+        `, () => {
+          document.getElementById('pm-rep-send').addEventListener('click', () => {
+            const reps = readJson(K.REPORTS, []);
+            reps.unshift({
+              id: 'rep_' + Date.now(),
+              partId: part.partId,
+              partTitle: part.title,
+              type: document.getElementById('pm-rep-type').value,
+              details: document.getElementById('pm-rep-desc').value.trim() || 'Flagged by student',
+              status: 'Pending Review',
+              createdAt: new Date().toLocaleString(),
+            });
+            writeJson(K.REPORTS, reps);
+            closeModal();
+            showToast('Submitted to Admin Content-Review Queue');
+          });
+        });
+      });
+
+      document.getElementById('pm-font-cycle')?.addEventListener('click', () => {
         const o = ['sm', 'md', 'lg', 'xl'];
         prefs.font = o[(o.indexOf(prefs.font) + 1) % o.length];
         writeJson(K.READER_PREFS, prefs);
         render();
       });
-      document.getElementById('pm-lh-cycle').addEventListener('click', () => {
+      document.getElementById('pm-lh-cycle')?.addEventListener('click', () => {
         const o = ['compact', 'normal', 'relaxed'];
         prefs.lh = o[(o.indexOf(prefs.lh) + 1) % o.length];
         writeJson(K.READER_PREFS, prefs);
         render();
       });
-      document.getElementById('pm-width-cycle').addEventListener('click', () => {
+      document.getElementById('pm-width-cycle')?.addEventListener('click', () => {
         const o = ['narrow', 'medium', 'wide'];
         prefs.width = o[(o.indexOf(prefs.width) + 1) % o.length];
         writeJson(K.READER_PREFS, prefs);
@@ -5951,7 +6244,7 @@
         render();
       });
 
-      document.getElementById('pm-reader-search').addEventListener('input', (e) => {
+      document.getElementById('pm-reader-search')?.addEventListener('input', (e) => {
         appState.readerSearch = e.target.value;
         render();
       });
@@ -5977,7 +6270,7 @@
         });
       });
 
-      document.getElementById('pm-add-note-btn').addEventListener('click', () => {
+      document.getElementById('pm-add-note-btn')?.addEventListener('click', () => {
         openModal('Add Personal Psychology Note', `
           <label class="pm-label">Concept / Term</label>
           <input id="pm-note-term" type="text" class="pm-input" placeholder="e.g., Working Memory" />
@@ -6007,37 +6300,6 @@
             closeModal();
             showToast('Note saved to Personal Notebook');
             render();
-          });
-        });
-      });
-
-      document.getElementById('pm-report-btn').addEventListener('click', () => {
-        openModal('Report Content Quality Issue', `
-          <label class="pm-label">Issue Type</label>
-          <select id="pm-rep-type" class="pm-select">
-            <option>Incorrect definition</option>
-            <option>Ambiguous explanation</option>
-            <option>Typographical error</option>
-            <option>Outdated information</option>
-          </select>
-          <label class="pm-label">Details</label>
-          <textarea id="pm-rep-desc" class="pm-textarea" placeholder="Describe the issue for the Admin Content-Review Queue..."></textarea>
-          <button id="pm-rep-send" type="button" class="pm-btn pm-btn-primary">Submit to Review Queue</button>
-        `, () => {
-          document.getElementById('pm-rep-send').addEventListener('click', () => {
-            const reps = readJson(K.REPORTS, []);
-            reps.unshift({
-              id: 'rep_' + Date.now(),
-              partId: part.partId,
-              partTitle: part.title,
-              type: document.getElementById('pm-rep-type').value,
-              details: document.getElementById('pm-rep-desc').value.trim() || 'Flagged by student',
-              status: 'Pending Review',
-              createdAt: new Date().toLocaleString(),
-            });
-            writeJson(K.REPORTS, reps);
-            closeModal();
-            showToast('Submitted to Admin Content-Review Queue');
           });
         });
       });
@@ -7402,46 +7664,120 @@
       });
     }
 
-    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', render);
-    else render();
-  })();
-  
+    function showAppIntro() {
+      if (document.getElementById('pm-app-intro')) return;
+      const overlay = document.createElement('div');
+      overlay.id = 'pm-app-intro';
+      document.body.appendChild(overlay);
+
+      let closed = false;
+      let introTimers = [];
+      const clearIntroTimers = () => {
+        introTimers.forEach((id) => clearTimeout(id));
+        introTimers = [];
+      };
+      const dismiss = () => {
+        if (closed) return;
+        closed = true;
+        clearIntroTimers();
+        overlay.classList.add('is-leaving');
+        setTimeout(() => { if (overlay.parentNode) overlay.remove(); }, 400);
+      };
+
+      function renderStep1() {
+        if (closed) return;
+        overlay.innerHTML = `
+          <button id="pm-app-intro-skip" type="button" class="pm-pl-intro-skip">Skip Intro</button>
+          <div class="pm-pl-intro-stage">
+            <div class="pm-pl-intro-emblem">
+              <svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18"/><path d="M6 7c0 4.5 2.5 7 6 7s6-2.5 6-7"/><circle cx="12" cy="3" r="1.5" fill="currentColor" stroke="none"/><path d="M8.5 20.5h7"/></svg>
+            </div>
+            <div style="font-family:var(--pm-font-display);font-size:clamp(1.5rem,4.5vw,2.1rem);font-weight:800;letter-spacing:0.16em;color:#FDE68A">PL STUDIO</div>
+            <div style="font-size:0.82rem;color:#CBD5E1;letter-spacing:0.06em;text-transform:uppercase">Presents &bull; Psychology Education Platform</div>
+            <div class="pm-pl-intro-bar-wrap"><div class="pm-pl-intro-bar-fill" style="animation:pmIntroBar 7s linear forwards"></div></div>
+          </div>
+        `;
+        document.getElementById('pm-app-intro-skip')?.addEventListener('click', () => {
+          try { soundEngine.play('tap'); } catch (_) {}
+          dismiss();
+        });
+        try { soundEngine.play('intro1'); } catch (_) {}
+        haptic(20);
+        refreshIcons();
+      }
+
+      function renderStep2() {
+        if (closed) return;
+        overlay.innerHTML = `
+          <button id="pm-app-intro-skip2" type="button" class="pm-pl-intro-skip">Enter App</button>
+          <div class="pm-pl-intro-stage">
+            <span class="pm-pl-intro-badge">PSYCHOLOGY EDUCATION PLATFORM</span>
+            <div style="font-family:var(--pm-font-display);font-size:clamp(1.4rem,4.2vw,1.9rem);font-weight:800;letter-spacing:0.08em;color:#FDE68A">PSYCHOLEXICON</div>
+            <div style="font-size:0.86rem;color:#F8FAFC;max-width:420px;line-height:1.45">Focus-Locked Reading &bull; 10-Question Mastery Checks &bull; 100-Level CBT Clinical Quest</div>
+            <div class="pm-pl-intro-bar-wrap"><div class="pm-pl-intro-bar-fill" style="animation:pmIntroBar 3s linear forwards"></div></div>
+          </div>
+        `;
+        document.getElementById('pm-app-intro-skip2')?.addEventListener('click', () => {
+          try { soundEngine.play('tap'); } catch (_) {}
+          dismiss();
+        });
+        try { soundEngine.play('intro2'); } catch (_) {}
+        haptic(25);
+        refreshIcons();
+      }
+
+      renderStep1();
+      introTimers.push(setTimeout(renderStep2, 7000));
+      introTimers.push(setTimeout(dismiss, 10050));
+    }
+
     window.refreshNativeFocusStatus = function() {
-      if (typeof render === 'function') render();
+      try { if (typeof render === 'function') render(); } catch (_) {}
     };
 
     window.onNativeBackPressed = function() {
       try {
-        if (typeof appState !== 'undefined' && (appState.focusActive || appState.studyLocked)) {
-          if (typeof showToast === 'function') showToast('Focus Lock active — complete or stop your timer first.');
+        const intro = document.getElementById('pm-app-intro');
+        if (intro) {
+          intro.remove();
+          return 'handled';
+        }
+        if (appState.focusActive || appState.studyLocked) {
+          showToast('Focus Lock active — complete or stop your timer first.');
           return 'handled';
         }
         if (document.getElementById('pm-quest-overlay')) {
-          if (typeof closeQuestOverlay === 'function') closeQuestOverlay();
+          closeQuestOverlay();
           return 'handled';
         }
         if (document.getElementById('pm-modal-bd')) {
-          if (typeof closeModal === 'function') closeModal();
+          closeModal();
           return 'handled';
         }
-        if (typeof appState !== 'undefined') {
-          if (appState.subView && appState.subView !== 'main') {
-            appState.subView = 'main';
-            appState.activeAssessment = null;
-            appState.activeGame = null;
-            if (typeof render === 'function') render();
-            return 'handled';
-          }
-          if (appState.tab && appState.tab !== 'home') {
-            appState.tab = 'home';
-            if (typeof render === 'function') render();
-            return 'handled';
-          }
+        if (appState.subView && appState.subView !== 'main') {
+          appState.subView = 'main';
+          appState.activeAssessment = null;
+          appState.activeGame = null;
+          render();
+          return 'handled';
+        }
+        if (appState.tab && appState.tab !== 'home') {
+          appState.tab = 'home';
+          render();
+          return 'handled';
         }
       } catch (e) {}
       return 'exit';
     };
 
+    function bootApp() {
+      render();
+      showAppIntro();
+    }
+
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', bootApp);
+    else bootApp();
+  })();
   </script>
 </body>
 </html>
