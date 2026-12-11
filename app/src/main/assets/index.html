@@ -618,9 +618,17 @@
       height: 100%; border-radius: 999px; background: var(--pm-grad); transition: width 0.2s ease;
     }
     .pm-toc-drawer {
+      position: fixed; top: 58px; left: 50%; transform: translateX(-50%);
+      width: min(94vw, 700px); max-height: 68vh; overflow-y: auto; z-index: 28;
       background: var(--pm-surface); border: 1px solid var(--pm-border);
       border-radius: 16px; padding: 0.9rem; display: flex; flex-direction: column; gap: 0.5rem;
-      box-shadow: var(--pm-shadow);
+      box-shadow: 0 14px 36px rgba(0, 0, 0, 0.18);
+    }
+    .pm-inline-reply {
+      margin: 0.35rem 0 0.5rem 0; padding: 0.7rem 0.85rem; border-radius: 12px;
+      background: var(--pm-surface); border: 1px solid var(--pm-border);
+      border-left: 3px solid var(--pm-accent); font-family: var(--pm-font-sans);
+      font-size: 0.85rem; line-height: 1.55; color: var(--pm-text);
     }
     .pm-toc-item {
       display: flex; align-items: center; justify-content: space-between; gap: 0.5rem;
@@ -5505,7 +5513,8 @@
       ensureShell();
       const root = document.getElementById('pm-root');
       root.classList.toggle('pm-focus-active', !!appState.focusActive);
-      root.classList.toggle('pm-reader-active', appState.tab === 'read' && appState.subView === 'reader');
+      const inReader = appState.tab === 'read' && appState.subView === 'reader';
+      root.classList.toggle('pm-reader-active', inReader);
       const comp = document.getElementById('pm-composer-bar');
       if (comp && !(appState.tab === 'read' && appState.subView === 'reader')) comp.remove();
 
@@ -5521,7 +5530,11 @@
       });
 
       const body = document.getElementById('pm-body');
-      body.scrollTop = 0;
+      const curReaderKey = (appState.tab === 'read' && appState.subView === 'reader') ? getPartId(appState.catId, appState.unitIdx, appState.partIdx) : null;
+      const keepScroll = curReaderKey && curReaderKey === lastRenderedReaderPart;
+      appState.readerScrollTop = keepScroll ? body.scrollTop : 0;
+      lastRenderedReaderPart = curReaderKey;
+      if (!keepScroll) body.scrollTop = 0;
 
       if (appState.subView === 'admin') {
         if (!appState.adminAuthed) { appState.subView = 'main'; openAdminKeyGate(); return; }
@@ -6180,6 +6193,7 @@
       const notes = readJson(K.NOTES, []).filter((n) => n.partId === part.partId);
       const allChats = readJson(K.READER_CHATS, {});
       const chatMsgs = allChats[part.partId] || [];
+      const generalMsgs = chatMsgs.filter((m) => !m.passageKey);
       const isBookmarked = !!bookmarks[part.partId];
 
       const totalSec = resource.sections.length;
@@ -6196,6 +6210,8 @@
           const pKey = `${part.partId}_s${secIdx}_p${pCount++}`;
           const isSel = appState.selectedPassageKey === pKey;
           const isHl = !!highlights[pKey];
+          const inlineMsgs = chatMsgs.filter((m) => m.passageKey === pKey && m.role === 'assistant');
+          const inlineHtml = inlineMsgs.map((m) => `<div class="pm-inline-reply"><div class="pm-chat-ai-lbl" style="margin-bottom:0.2rem">Ψ Psycholexicon Tutor</div><div>${m.html}</div></div>`).join('');
           const toolbar = isSel ? `
             <div class="pm-passage-toolbar" data-pm-ptoolbar="${pKey}">
               <button type="button" data-pm-pact="explain:${pKey}">Explain</button>
@@ -6207,7 +6223,7 @@
               <button type="button" data-pm-pact="copy:${pKey}">Copy</button>
             </div>
           ` : '';
-          return `<${tag} class="pm-passage ${isSel ? 'is-selected' : ''} ${isHl ? 'is-highlighted' : ''}" data-pm-passage="${pKey}">${inner}</${tag}>${toolbar}`;
+          return `<${tag} class="pm-passage ${isSel ? 'is-selected' : ''} ${isHl ? 'is-highlighted' : ''}" data-pm-passage="${pKey}">${inner}</${tag}>${toolbar}${inlineHtml}`;
         });
       }
 
@@ -6297,10 +6313,10 @@
             `).join('')}
           </div>
 
-          ${chatMsgs.length ? `
+          ${generalMsgs.length ? `
             <div id="pm-chat-thread" class="pm-chat-thread">
               <span class="pm-section-title">Contextual Study Thread</span>
-              ${chatMsgs.map((m) => m.role === 'user'
+              ${generalMsgs.map((m) => m.role === 'user'
                 ? `<div class="pm-chat-user">${esc(m.text)}</div>`
                 : `<div class="pm-chat-ai"><div class="pm-ai-avatar">Ψ</div><div class="pm-ai-body"><strong>Psycholexicon Tutor:</strong> ${m.html || esc(m.text)}</div></div>`
               ).join('')}
@@ -6329,7 +6345,7 @@
         comp.className = 'pm-composer-bar';
         comp.innerHTML = `
           <div class="pm-composer-pill">
-            <textarea id="pm-composer-in" class="pm-composer-input" rows="1" placeholder="Ask a question about ${esc(part.title)}..."></textarea>
+            <textarea id="pm-composer-in" class="pm-composer-input" rows="1" placeholder="Ask about this part..."></textarea>
             <button id="pm-composer-send" type="button" class="pm-composer-send" aria-label="Send question">↑</button>
           </div>
         `;
@@ -6392,10 +6408,17 @@
           if (!val) return;
           compIn.value = '';
           compIn.style.height = 'auto';
-          handleReaderQuestion(val);
+          handleReaderQuestion(val, '', null, 'ask');
+        };
+        compIn.onkeydown = (ev) => {
+          if (ev.key === 'Enter' && !ev.shiftKey) {
+            ev.preventDefault();
+            compSend.click();
+          }
         };
       }
 
+      if (appState.readerScrollTop > 0) body.scrollTop = appState.readerScrollTop;
       // Scroll-based reading position persistence without full rerender
       let scrollSaveTimer = null;
       body.onscroll = () => {
@@ -6504,7 +6527,7 @@
             compare: `Compare the key concept in this passage with a closely related psychology construct: "${pText.slice(0, 280)}"`,
           };
           appState.selectedPassageKey = null;
-          handleReaderQuestion(promptMap[act] || pText, pText);
+          handleReaderQuestion(promptMap[act] || pText, pText, pKey, act);
         });
       });
 
