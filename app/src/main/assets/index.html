@@ -5022,9 +5022,13 @@
       if (!proxyUrl && !apiKey) return null;
       if (readJson(K.OFFLINE_SIM, false)) return null;
       if (appState.aiGeneratingPartId === part.partId) return null;
+      if (!appState.aiAttemptedParts) appState.aiAttemptedParts = {};
+      if (appState.aiAttemptedParts[part.partId]) return null;
+      appState.aiAttemptedParts[part.partId] = true;
 
       appState.aiGeneratingPartId = part.partId;
-      render();
+      const pctLbl = document.getElementById('pm-read-pct-lbl');
+      if (pctLbl) pctLbl.textContent = 'Elaborating via AI...';
 
       const terms = getCategoryTerms(catObj, unitIdx, partIdx, 6);
       const partFocus = PART_TOPICS[partIdx] || PART_TOPICS[0];
@@ -5057,8 +5061,15 @@
       } catch (err) {
         console.warn('Groq generation skipped:', err);
       } finally {
+        const hadSaved = !!(getAiPartsCache()[part.partId]?.sections?.length);
         appState.aiGeneratingPartId = null;
-        render();
+        if (hadSaved && appState.subView === 'reader' && getPartId(appState.catId, appState.unitIdx, appState.partIdx) === part.partId) {
+          render();
+        } else {
+          const lbl = document.getElementById('pm-read-pct-lbl');
+          const r = getPartRecord(part.partId);
+          if (lbl) lbl.textContent = `${r ? r.scrollPct : 6}% • Saved`;
+        }
       }
       return getAiPartsCache()[part.partId] || null;
     }
@@ -5370,6 +5381,7 @@
       readerMoreOpen: false,
       selectedPassageKey: null,
       aiGeneratingPartId: null,
+      aiAttemptedParts: {},
       composerBusy: false,
       activeAssessment: null,
       activeGame: null,
@@ -6262,7 +6274,7 @@
               <div class="pm-read-progress-bar"><div id="pm-read-pfill" class="pm-read-progress-fill" style="width:${pct}%"></div></div>
             </div>
 
-          ${isGenerating ? `<div class="pm-ai-banner"><span>Elaborating chapter &amp; saving offline...</span></div>` : ''}
+          
 
           ${appState.readerTocOpen ? `
             <div class="pm-toc-drawer">
