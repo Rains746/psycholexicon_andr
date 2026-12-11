@@ -5536,21 +5536,24 @@
       appState.lastRenderedReaderPart = curReaderKey;
       if (!keepScroll) body.scrollTop = 0;
 
-      if (appState.subView === 'admin') {
-        if (!appState.adminAuthed) { appState.subView = 'main'; openAdminKeyGate(); return; }
-        return renderAdminDashboard(body);
+      try {
+        if (appState.subView === 'admin') {
+          if (!appState.adminAuthed) { appState.subView = 'main'; openAdminKeyGate(); return; }
+          renderAdminDashboard(body);
+        } else if (appState.subView === 'paywall') renderPaywallScreen(body);
+        else if (appState.subView === 'payment') renderPaymentScreen(body);
+        else if (appState.subView === 'history') renderLearningHistory(body);
+        else if (appState.subView === 'notebook') renderNotebook(body);
+        else if (appState.subView === 'goals') renderLearningGoals(body);
+        else if (appState.tab === 'home') renderHome(body);
+        else if (appState.tab === 'read') renderRead(body);
+        else if (appState.tab === 'play') renderPlay(body);
+        else if (appState.tab === 'arena') renderArena(body);
+        else if (appState.tab === 'profile') renderProfile(body);
+      } catch (renderErr) {
+        console.error('Render error:', renderErr);
+        body.innerHTML = `<div class="pm-screen"><div class="pm-card" style="border-color:rgba(248,113,113,0.45)"><h3 style="color:#f87171">Screen Render Error</h3><p style="font-size:0.85rem;color:var(--pm-muted)">${esc(renderErr && (renderErr.message || String(renderErr)))}</p><button type="button" class="pm-btn pm-btn-primary" onclick="location.reload()">Reload App</button></div></div>`;
       }
-      if (appState.subView === 'paywall') return renderPaywallScreen(body);
-      if (appState.subView === 'payment') return renderPaymentScreen(body);
-      if (appState.subView === 'history') return renderLearningHistory(body);
-      if (appState.subView === 'notebook') return renderNotebook(body);
-      if (appState.subView === 'goals') return renderLearningGoals(body);
-
-      if (appState.tab === 'home') renderHome(body);
-      else if (appState.tab === 'read') renderRead(body);
-      else if (appState.tab === 'play') renderPlay(body);
-      else if (appState.tab === 'arena') renderArena(body);
-      else if (appState.tab === 'profile') renderProfile(body);
       refreshIcons();
     }
 
@@ -6440,7 +6443,7 @@
         }, 250);
       };
 
-      document.getElementById('pm-back-parts').addEventListener('click', () => {
+      document.getElementById('pm-back-parts')?.addEventListener('click', () => {
         if (appState.studyLocked) { promptUnlockStudyLock(); return; }
         body.onscroll = null;
         stopFocusTimer(true);
@@ -6558,7 +6561,7 @@
           <textarea id="pm-rep-desc" class="pm-textarea" placeholder="Describe the issue for the Admin Content-Review Queue..."></textarea>
           <button id="pm-rep-send" type="button" class="pm-btn pm-btn-primary">Submit to Review Queue</button>
         `, () => {
-          document.getElementById('pm-rep-send').addEventListener('click', () => {
+          document.getElementById('pm-rep-send')?.addEventListener('click', () => {
             const reps = readJson(K.REPORTS, []);
             reps.unshift({
               id: 'rep_' + Date.now(),
@@ -6594,7 +6597,7 @@
         writeJson(K.READER_PREFS, prefs);
         render();
       });
-      document.getElementById('pm-bm-btn').addEventListener('click', () => {
+      document.getElementById('pm-bm-btn')?.addEventListener('click', () => {
         const bm = readJson(K.BOOKMARKS, {});
         if (bm[part.partId]) delete bm[part.partId];
         else bm[part.partId] = { title: part.title, catTitle: cat.title, savedAt: Date.now() };
@@ -6626,7 +6629,7 @@
           <input id="pm-note-ex" type="text" class="pm-input" placeholder="Real-world example..." />
           <button id="pm-note-save" type="button" class="pm-btn pm-btn-primary">Save to Notebook</button>
         `, () => {
-          document.getElementById('pm-note-save').addEventListener('click', () => {
+          document.getElementById('pm-note-save')?.addEventListener('click', () => {
             const text = document.getElementById('pm-note-body').value.trim();
             if (!text) { showToast('Please enter note text'); return; }
             const all = readJson(K.NOTES, []);
@@ -6650,7 +6653,7 @@
         });
       });
 
-      document.getElementById('pm-mark-read-done').addEventListener('click', () => {
+      document.getElementById('pm-mark-read-done')?.addEventListener('click', () => {
         const prev = getPartRecord(part.partId).state;
         updatePartRecord(part.partId, { state: prev === 'mastered' ? 'mastered' : 'reading_completed', scrollPct: 100 }, { title: part.title, catTitle: cat.title });
         awardXP(20, 100, `Completed Reading: ${part.title}`);
@@ -6658,7 +6661,7 @@
         render();
       });
 
-      document.getElementById('pm-start-assessment').addEventListener('click', () => {
+      document.getElementById('pm-start-assessment')?.addEventListener('click', () => {
         body.onscroll = null;
         const entry = { cat, unit, unitIdx: appState.unitIdx, part, partIdx: appState.partIdx };
         updatePartRecord(part.partId, { state: 'reading_completed' }, { title: part.title, catTitle: cat.title });
