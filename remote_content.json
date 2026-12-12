@@ -1,5 +1,5 @@
 {
-  "version": "2026.12.12.12.36",
+  "version": "2026.12.12.12.46",
   "announcement": "",
   "pricing": {},
   "articles": {
@@ -8,7 +8,7 @@
       "unitTitle": "Nature, Scope, and Evolution of Psychology",
       "tier": "Beginner",
       "source": "PL Studio OTA",
-      "savedAt": "2026-12-12T12:36:44.533Z",
+      "savedAt": "2026-12-12T12:46:11.690Z",
       "sections": [
         {
           "title": "Core Definition",
@@ -58,5 +58,5 @@
     }
   },
   "terms": [],
-  "updatedAt": "2026-12-12T12:36:44.533Z"
+  "updatedAt": "2026-12-12T12:46:11.702Z"
 }
