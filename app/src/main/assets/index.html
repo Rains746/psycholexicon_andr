@@ -247,7 +247,7 @@
     }
     @media (max-height: 430px) {
       .pm-quest-overlay { padding: 0.35rem 0.55rem; gap: 0.35rem; }
-      .pm-quest-hud { padding: 0.25rem 0.55rem; }
+      .pm-quest-hud { padding: 0.2rem 0.45rem !important; min-height: 36px !important; background: var(--pm-q-hud) !important; backdrop-filter: blur(6px); border-bottom: 1px solid var(--pm-q-hud-border) !important; }
       .pm-quest-stage { grid-template-columns: 1.25fr 1fr; gap: 0.45rem; }
       .pm-vn-scene { min-height: 150px; }
       .pm-quest-opt { min-height: 36px !important; padding: 0.38rem 0.55rem; font-size: 0.72rem; }
@@ -4479,6 +4479,11 @@
       REMOTE_TERMS: 'pl_v2_remote_terms',
       REMOTE_MCQS: 'pl_v2_remote_mcqs',
       REMOTE_ANNOUNCEMENT: 'pl_v2_remote_announcement',
+      ANNOUNCEMENTS: 'pl_v2_announcements',
+      ANNOUNCEMENTS_DISMISSED: 'pl_v2_announcements_dismissed',
+      CBT_SAVED_RUN: 'pl_v2_cbt_saved_run',
+      REMOTE_PREMIUM_MCQS: 'pl_v2_remote_premium_mcqs',
+      PREMIUM_MCQ_HISTORY: 'pl_v2_premium_mcq_history',
       SEEN_Q_IDS: 'pl_v2_seen_q_ids',
       READER_CHATS: 'pl_v2_reader_chats',
       DAILY_LIMIT: 'pl_v2_daily_read_limit',
@@ -4721,30 +4726,33 @@
         packages: [
           {
             id: 'pkg_intermediate',
-            name: 'Intermediate Level Unlock',
+            name: 'Intermediate Monthly Plan',
             unlocks: ['intermediate'],
-            price: 249,
-            promoPrice: 199,
+            price: 99,
+            promoPrice: 79,
             promoActive: true,
-            desc: 'Permanent one-time unlock for all Intermediate units, assessments, and Intermediate-tier games across all 20 categories.',
+            billingCycle: 'month',
+            desc: 'Monthly access to all Intermediate units, assessments, and Intermediate-tier games across all 20 categories.',
           },
           {
             id: 'pkg_advanced',
-            name: 'Advanced Level Unlock',
+            name: 'Advanced Monthly Plan',
             unlocks: ['advanced'],
-            price: 349,
-            promoPrice: 299,
-            promoActive: false,
-            desc: 'Permanent one-time unlock for all Advanced units, theoretical distinctions, and complex scenario games.',
+            price: 149,
+            promoPrice: 119,
+            promoActive: true,
+            billingCycle: 'month',
+            desc: 'Monthly access to all Advanced units, theoretical distinctions, and complex scenario games.',
           },
           {
             id: 'pkg_complete',
-            name: 'Complete Intermediate + Advanced Bundle',
+            name: 'Complete All-Access Monthly',
             unlocks: ['intermediate', 'advanced'],
-            price: 499,
-            promoPrice: 399,
+            price: 249,
+            promoPrice: 199,
             promoActive: true,
-            desc: 'Best value: permanent one-time access to both Intermediate and Advanced levels across all 20 psychology categories.',
+            billingCycle: 'month',
+            desc: 'Best value: monthly access to both Intermediate and Advanced levels across all 20 psychology categories.',
           },
         ],
       });
@@ -4948,6 +4956,121 @@
     
 const DEFAULT_REMOTE_SYNC_URL = 'https://raw.githubusercontent.com/Rains746/psycholexicon-ota/main/remote_content.json';
 
+
+    const DEFAULT_ANNOUNCEMENTS = [
+      {
+        id: 'ann_curriculum_v2',
+        tag: 'New',
+        date: '2026-12-12',
+        title: '6-Stage Curriculum & Syllabus Architecture Live',
+        body: 'All 20 psychology categories now include 6 progressive stages (602 units, 10,038 parts) with Unit Syllabus Architecture and per-part Lesson Blueprints.'
+      },
+      {
+        id: 'ann_mcq_sync',
+        tag: 'Study',
+        date: '2026-12-12',
+        title: '10-Question Post-Reading MCQs & Game Sync',
+        body: 'Complete any part to unlock its 10-question diagnostic MCQ and sync mastered topics directly into the Game Engine.'
+      }
+    ];
+
+    function getAnnouncementsList() {
+      const otaList = readJson(K.ANNOUNCEMENTS, null);
+      const base = Array.isArray(otaList) && otaList.length ? otaList : DEFAULT_ANNOUNCEMENTS;
+      const legacy = (localStorage.getItem(K.REMOTE_ANNOUNCEMENT) || '').trim();
+      const merged = [...base];
+      if (legacy && !merged.some(a => a && a.body === legacy)) {
+        merged.unshift({
+          id: 'ann_ota_legacy',
+          tag: 'Update',
+          date: localStorage.getItem(K.REMOTE_VERSION) ? `v${localStorage.getItem(K.REMOTE_VERSION)}` : 'OTA',
+          title: 'Remote Update Notice',
+          body: legacy
+        });
+      }
+      return merged;
+    }
+
+    function getDismissedAnnouncementIds() {
+      const arr = readJson(K.ANNOUNCEMENTS_DISMISSED, []);
+      return Array.isArray(arr) ? arr : [];
+    }
+
+    function dismissAnnouncement(id) {
+      const dismissed = getDismissedAnnouncementIds();
+      if (!dismissed.includes(id)) {
+        dismissed.push(id);
+        writeJson(K.ANNOUNCEMENTS_DISMISSED, dismissed);
+      }
+      render();
+    }
+
+    function restoreDismissedAnnouncements() {
+      writeJson(K.ANNOUNCEMENTS_DISMISSED, []);
+      render();
+    }
+
+    function renderAnnouncementsSectionHtml(compact = false) {
+      const all = getAnnouncementsList();
+      const dismissed = getDismissedAnnouncementIds();
+      const active = all.filter(a => a && a.id && !dismissed.includes(a.id));
+      if (!active.length) {
+        return `
+          <div class="pm-card" style="padding:0.65rem 0.85rem;border:1px solid var(--pm-border);background:var(--pm-surface-2);display:flex;align-items:center;justify-content:space-between;gap:0.5rem;flex-wrap:wrap">
+            <span style="font-size:0.78rem;color:var(--pm-muted)">All announcements dismissed.</span>
+            <button type="button" class="pm-btn pm-btn-secondary pm-btn-sm" data-ann-restore="1">Show Announcements (${all.length})</button>
+          </div>
+        `;
+      }
+      const badgeCls = (tag) => {
+        const t = String(tag || '').toLowerCase();
+        if (t === 'new' || t === 'exam') return 'is-mastered';
+        if (t === 'alert' || t === 'important') return 'is-revision';
+        return 'is-progress';
+      };
+      return `
+        <details class="pm-card" ${compact ? '' : 'open'} style="border:1px solid var(--pm-border);background:var(--pm-surface-2);padding:0.75rem 0.9rem">
+          <summary style="cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:0.5rem;list-style:none">
+            <span style="font-weight:800;font-size:0.88rem;color:var(--pm-accent)">Announcements</span>
+            <span class="pm-badge is-progress">${active.length} Active</span>
+          </summary>
+          <div style="margin-top:0.65rem;display:grid;gap:0.55rem">
+            ${active.map(a => `
+              <div style="padding:0.6rem 0.7rem;border-radius:10px;background:var(--pm-surface);border:1px solid var(--pm-border)">
+                <div style="display:flex;align-items:center;justify-content:space-between;gap:0.4rem;flex-wrap:wrap">
+                  <div style="display:flex;align-items:center;gap:0.4rem;flex-wrap:wrap">
+                    <span class="pm-badge ${badgeCls(a.tag)}">${esc(a.tag || 'Notice')}</span>
+                    <strong style="font-size:0.82rem;color:var(--pm-text)">${esc(a.title || 'Announcement')}</strong>
+                  </div>
+                  <div style="display:flex;align-items:center;gap:0.4rem">
+                    ${a.date ? `<span style="font-size:0.7rem;color:var(--pm-muted)">${esc(a.date)}</span>` : ''}
+                    <button type="button" class="pm-btn pm-btn-secondary pm-btn-sm" data-ann-dismiss="${esc(a.id)}" title="Dismiss" style="padding:0.12rem 0.42rem;font-size:0.72rem">&times;</button>
+                  </div>
+                </div>
+                <p style="font-size:0.78rem;margin:0.32rem 0 0;color:var(--pm-muted);line-height:1.42">${esc(a.body || '')}</p>
+              </div>
+            `).join('')}
+          </div>
+        </details>
+      `;
+    }
+
+    function bindAnnouncementHandlers(container) {
+      if (!container) return;
+      container.querySelectorAll('[data-ann-dismiss]').forEach((btn) => {
+        btn.addEventListener('click', (e) => {
+          e.stopPropagation();
+          dismissAnnouncement(btn.getAttribute('data-ann-dismiss'));
+        });
+      });
+      container.querySelectorAll('[data-ann-restore]').forEach((btn) => {
+        btn.addEventListener('click', (e) => {
+          e.stopPropagation();
+          restoreDismissedAnnouncements();
+        });
+      });
+    }
+
     function getRemoteSyncUrl() {
       return (localStorage.getItem(K.REMOTE_SYNC_URL) || DEFAULT_REMOTE_SYNC_URL).trim();
     }
@@ -4989,6 +5112,18 @@ const DEFAULT_REMOTE_SYNC_URL = 'https://raw.githubusercontent.com/Rains746/psyc
           }
           writeJson(K.AI_PARTS_CACHE, cache);
         }
+        if (Array.isArray(data.premiumMcqs) && data.premiumMcqs.length) {
+          writeJson(K.REMOTE_PREMIUM_MCQS, data.premiumMcqs);
+          changed = true;
+        }
+        if (Array.isArray(data.premiumMcqs) && data.premiumMcqs.length) {
+          writeJson(K.REMOTE_PREMIUM_MCQS, data.premiumMcqs);
+          changed = true;
+        }
+        if (Array.isArray(data.premiumMcqs) && data.premiumMcqs.length) {
+          writeJson(K.REMOTE_PREMIUM_MCQS, data.premiumMcqs);
+          changed = true;
+        }
         if (Array.isArray(data.mcqs) && data.mcqs.length) {
           writeJson(K.REMOTE_MCQS, data.mcqs);
           changed = true;
@@ -5001,6 +5136,10 @@ const DEFAULT_REMOTE_SYNC_URL = 'https://raw.githubusercontent.com/Rains746/psyc
         if (data.pricing && typeof data.pricing === 'object' && Object.keys(data.pricing).length) {
           const curP = getPricingConfig();
           writeJson(K.PRICING, { ...curP, ...data.pricing });
+          changed = true;
+        }
+        if (Array.isArray(data.announcements)) {
+          writeJson(K.ANNOUNCEMENTS, data.announcements);
           changed = true;
         }
         if (typeof data.announcement === 'string') {
@@ -5795,10 +5934,12 @@ const DEFAULT_REMOTE_SYNC_URL = 'https://raw.githubusercontent.com/Rains746/psyc
     }
 
     function renderHome(body) {
+      if (appState.subView === 'premium_mcq') return renderPremiumMcq(body);
       const st = getStats();
       const ent = getEntitlements();
       const eligible = getEligibleStudiedEntries();
-      const resume = st.lastStudiedPartId ? findPartById(st.lastStudiedPartId) : { cat: CATEGORIES[1], unitIdx: 0, partIdx: 0 };
+      const hasStudiedAny = !!st.lastStudiedPartId;
+      const resume = hasStudiedAny ? findPartById(st.lastStudiedPartId) : { cat: CATEGORIES[0], unitIdx: 0, partIdx: 0 };
       const resumePart = getCategoryUnits(resume.cat)[resume.unitIdx].parts[resume.partIdx];
       const resumeRec = getPartRecord(resumePart.partId);
       const missedList = Object.values(st.missedTerms || {}).sort((a, b) => b.misses - a.misses);
@@ -5806,19 +5947,11 @@ const DEFAULT_REMOTE_SYNC_URL = 'https://raw.githubusercontent.com/Rains746/psyc
 
       body.innerHTML = `
         <div class="pm-screen">
-          ${(localStorage.getItem(K.REMOTE_ANNOUNCEMENT) || '').trim() ? `
-            <div class="pm-card" style="border-color:rgba(167,139,250,0.45);background:var(--pm-surface-3)">
-              <div class="pm-card-row">
-                <strong style="font-size:0.84rem;color:var(--pm-accent)">Update Notice</strong>
-                <span class="pm-badge">v${esc(localStorage.getItem(K.REMOTE_VERSION) || 'OTA')}</span>
-              </div>
-              <p style="font-size:0.8rem;margin-top:0.25rem">${esc(localStorage.getItem(K.REMOTE_ANNOUNCEMENT) || '')}</p>
-            </div>
-          ` : ''}
+          ${renderAnnouncementsSectionHtml(false)}
           <div class="pm-hero">
             <div class="pm-hero-tag">Permanent Free Beginner Tier • Strict Reading-to-Game Boundary</div>
             <h2>Learn Psychology Deeply.<br>Play Strictly What You've Studied.</h2>
-            <p>Complete Beginner units across all 20 categories for free. Track permanent progress, study in distraction-free Focus Mode, and unlock Intermediate &amp; Advanced tiers via transparent one-time access.</p>
+            <p>Track permanent progress, study in distraction-free Focus Mode, and unlock Intermediate &amp; Advanced tiers with flexible monthly access.</p>
             <div class="pm-card-row" style="margin-top:0.25rem">
               <span class="pm-badge">${ico("flame")} Streak: ${st.streak || 1}d</span>
               <span class="pm-badge">${ico("book-check")} Studied Parts: ${eligible.length}</span>
@@ -5829,14 +5962,19 @@ const DEFAULT_REMOTE_SYNC_URL = 'https://raw.githubusercontent.com/Rains746/psyc
           <div class="pm-grid-2">
             <div class="pm-card">
               <div class="pm-card-row">
-                <span class="pm-section-title">Continue Reading</span>
+                <span class="pm-section-title">${hasStudiedAny ? 'Continue Reading' : 'Start Learning'}</span>
                 <span class="pm-badge is-progress">${esc(resume.cat.title)}</span>
               </div>
               <div style="font-weight:700;font-size:0.9rem">${esc(resumePart.title)}</div>
               <div style="font-size:0.75rem;color:var(--pm-muted)">
-                Last position: Section ${resumeRec.activeSection + 1}/16 • ${Math.round(resumeRec.timeSpentSec / 60)}m spent
+                ${hasStudiedAny
+                  ? `Last position: Section ${resumeRec.activeSection + 1}/16 • ${Math.round(resumeRec.timeSpentSec / 60)}m spent`
+                  : 'Begin with Stage 1 Foundations or pick any of the 20 psychology categories.'}
               </div>
-              <button id="pm-home-resume" type="button" class="pm-btn pm-btn-primary">Resume Reading →</button>
+              <div style="display:flex;gap:0.5rem;flex-wrap:wrap">
+                <button id="pm-home-resume" type="button" class="pm-btn pm-btn-primary" style="flex:1">${hasStudiedAny ? 'Resume Reading →' : 'Start Lesson 1 →'}</button>
+                ${!hasStudiedAny ? `<button id="pm-home-browse-cats" type="button" class="pm-btn pm-btn-secondary">Browse Categories</button>` : ''}
+              </div>
             </div>
 
             <div class="pm-card">
@@ -5884,13 +6022,31 @@ const DEFAULT_REMOTE_SYNC_URL = 'https://raw.githubusercontent.com/Rains746/psyc
             <div class="pm-card-row">
               <button id="pm-home-rev" type="button" class="pm-btn pm-btn-secondary pm-btn-sm">Open Revision Arena</button>
               <button id="pm-home-access" type="button" class="pm-btn pm-btn-gold pm-btn-sm">
-                ${ent.intermediate && ent.advanced ? '✓ Full Access Active' : 'View Paid Tiers & One-Time Unlock'}
+                ${ent.intermediate && ent.advanced ? '✓ Full Access Active' : 'View Paid Tiers & Monthly Access'}
               </button>
             </div>
           </div>
-        </div>
+        
+            <div class="pm-card" style="border-color:rgba(217,119,6,0.45)">
+              <div class="pm-card-row">
+                <span class="pm-section-title">Premium 100+ MCQ Exam Bank</span>
+                <span class="pm-badge ${hasPaidSubscription() ? 'is-mastered' : 'is-revision'}">${getPremiumMcqBank().length} Questions ${hasPaidSubscription() ? '• Unlocked' : '• Premium'}</span>
+              </div>
+              <p style="font-size:0.78rem;color:var(--pm-muted);margin:0.25rem 0 0.5rem">Full-length 100-question mock exam across all psychology topics.</p>
+              <div style="display:flex;gap:0.45rem;flex-wrap:wrap;align-items:center">
+                <button id="pm-pmq-start-100" type="button" class="pm-btn pm-btn-primary pm-btn-sm">${hasPaidSubscription() ? 'Start 100-Q Exam' : 'Try 5-Q Free Sample'}</button>
+                ${hasPaidSubscription() ? `<button id="pm-pmq-start-25" type="button" class="pm-btn pm-btn-secondary pm-btn-sm">25-Q Quick Drill</button>` : `<button id="pm-pmq-go-pay" type="button" class="pm-btn pm-btn-success pm-btn-sm">Unlock All</button>`}
+              </div>
+            </div>
+</div>
       `;
 
+      bindAnnouncementHandlers(body);
+      document.getElementById('pm-home-browse-cats')?.addEventListener('click', () => {
+        appState.tab = 'read';
+        appState.subView = 'main';
+        render();
+      });
       document.getElementById('pm-home-resume').addEventListener('click', () => {
         appState.tab = 'read';
         appState.catId = resume.cat.id;
@@ -5919,11 +6075,169 @@ const DEFAULT_REMOTE_SYNC_URL = 'https://raw.githubusercontent.com/Rains746/psyc
       document.getElementById('pm-home-goals').addEventListener('click', () => { appState.subView = 'goals'; render(); });
       document.getElementById('pm-home-rev').addEventListener('click', () => { appState.tab = 'arena'; appState.arenaSub = 'revision'; render(); });
       document.getElementById('pm-home-access').addEventListener('click', () => { appState.subView = 'paywall'; render(); });
+      document.getElementById('pm-pmq-start-100')?.addEventListener('click', () => {
+        const catVal = document.getElementById('pm-pmq-cat-sel')?.value || 'ALL';
+        startPremiumMcqSession(100, catVal);
+      });
+      document.getElementById('pm-pmq-start-25')?.addEventListener('click', () => {
+        const catVal = document.getElementById('pm-pmq-cat-sel')?.value || 'ALL';
+        startPremiumMcqSession(25, catVal);
+      });
+      document.getElementById('pm-pmq-go-pay')?.addEventListener('click', () => { appState.subView = 'paywall'; render(); });
     }
 
     /* ======================================================================
        10. READ TAB
        ====================================================================== */
+
+    const DEFAULT_PREMIUM_MCQS = [{"id": "PMQ-001", "cat": "General Psychology", "diff": "Beginner", "q": "Who established the first formal experimental psychology laboratory in Leipzig in 1879?", "opts": ["William James", "Wilhelm Wundt", "Edward Titchener", "Hermann Ebbinghaus"], "ans": 1, "exp": "Wilhelm Wundt founded the Leipzig laboratory in 1879, marking psychology's emergence as an independent experimental science."}, {"id": "PMQ-002", "cat": "General Psychology", "diff": "Beginner", "q": "Which early school of psychology emphasized the adaptive purpose of consciousness rather than its static elements?", "opts": ["Structuralism", "Functionalism", "Psychoanalysis", "Gestaltism"], "ans": 1, "exp": "Functionalism, championed by William James and John Dewey, focused on how mental processes help organisms adapt."}, {"id": "PMQ-003", "cat": "General Psychology", "diff": "Intermediate", "q": "In scientific psychology, which goal focuses on identifying the underlying mechanisms or causes of a behavior?", "opts": ["Description", "Explanation", "Prediction", "Control"], "ans": 1, "exp": "Description records what happens, whereas explanation identifies why and under what causal conditions it occurs."}, {"id": "PMQ-004", "cat": "General Psychology", "diff": "Intermediate", "q": "Which perspective argues that behavior is shaped primarily by unconscious conflicts and early childhood experiences?", "opts": ["Humanistic", "Cognitive", "Psychodynamic", "Evolutionary"], "ans": 2, "exp": "The psychodynamic perspective emphasizes unconscious drives, defense mechanisms, and early relational templates."}, {"id": "PMQ-005", "cat": "General Psychology", "diff": "Advanced", "q": "Which philosophical stance holds that mind and body are two aspects of a single underlying substance?", "opts": ["Cartesian dualism", "Double-aspect monism", "Epiphenomenalism", "Radical behaviorism"], "ans": 1, "exp": "Spinoza's double-aspect monism treats mental and physical phenomena as two perspectives on one reality."}, {"id": "PMQ-006", "cat": "Cognitive Psychology", "diff": "Beginner", "q": "George Miller's classic 1956 paper argued that immediate short-term memory capacity is roughly:", "opts": ["3 ± 1 items", "7 ± 2 chunks", "12 ± 3 words", "Unlimited for 30 seconds"], "ans": 1, "exp": "Miller demonstrated that working span holds roughly 7 ± 2 meaningful chunks."}, {"id": "PMQ-007", "cat": "Cognitive Psychology", "diff": "Intermediate", "q": "In Baddeley and Hitch's working memory model, which component integrates multimodal information with long-term memory?", "opts": ["Phonological loop", "Visuospatial sketchpad", "Episodic buffer", "Sensory register"], "ans": 2, "exp": "The episodic buffer (added in 2000) binds visual, verbal, and temporal info into coherent episodes."}, {"id": "PMQ-008", "cat": "Cognitive Psychology", "diff": "Intermediate", "q": "Judging an event's probability by how easily examples come to mind reflects which heuristic?", "opts": ["Representativeness heuristic", "Availability heuristic", "Anchoring bias", "Base-rate fallacy"], "ans": 1, "exp": "Tversky and Kahneman's availability heuristic equates retrieval ease with frequency."}, {"id": "PMQ-009", "cat": "Cognitive Psychology", "diff": "Advanced", "q": "Which phenomenon demonstrates that reading is automatic and interferes with naming incongruent ink colors?", "opts": ["Posner cueing", "Stroop effect", "Simon effect", "Attentional blink"], "ans": 1, "exp": "The Stroop effect shows involuntary word reading slows color naming when word and ink conflict."}, {"id": "PMQ-010", "cat": "Cognitive Psychology", "diff": "Advanced", "q": "Which 4E cognition claim argues that external tools like notebooks can be constitutive parts of a cognitive process?", "opts": ["Embodied cognition", "Enactive cognition", "Extended mind", "Embedded cognition"], "ans": 2, "exp": "Clark and Chalmers's Extended Mind thesis argues cognition can span brain, body, and external artifacts."}, {"id": "PMQ-011", "cat": "Biological Psychology", "diff": "Beginner", "q": "Which glial cells form the myelin sheath around axons in the central nervous system?", "opts": ["Schwann cells", "Oligodendrocytes", "Astrocytes", "Microglia"], "ans": 1, "exp": "Oligodendrocytes myelinate CNS axons; Schwann cells myelinate peripheral axons."}, {"id": "PMQ-012", "cat": "Biological Psychology", "diff": "Intermediate", "q": "During an action potential, rapid depolarization is driven primarily by the influx of which ion?", "opts": ["Potassium (K+)", "Chloride (Cl-)", "Sodium (Na+)", "Magnesium (Mg2+)"], "ans": 2, "exp": "Voltage-gated Na+ channels open at threshold, causing rapid Na+ influx and membrane depolarization."}, {"id": "PMQ-013", "cat": "Biological Psychology", "diff": "Intermediate", "q": "Damage to Wernicke's area in the left posterior superior temporal gyrus typically produces:", "opts": ["Nonfluent, telegraphic speech with intact comprehension", "Fluent speech with impaired comprehension and paraphasias", "Pure word blindness without speech deficits", "Inability to repeat words despite intact comprehension"], "ans": 1, "exp": "Wernicke's aphasia features fluent, grammatical output that lacks meaning alongside poor comprehension."}, {"id": "PMQ-014", "cat": "Biological Psychology", "diff": "Advanced", "q": "Which receptor acts as a molecular coincidence detector essential for hippocampal Long-Term Potentiation (LTP)?", "opts": ["GABA-A receptor", "NMDA glutamate receptor", "D2 dopamine receptor", "5-HT1A serotonin receptor"], "ans": 1, "exp": "NMDA receptors require both presynaptic glutamate binding and postsynaptic depolarization to expel the Mg2+ block."}, {"id": "PMQ-015", "cat": "Biological Psychology", "diff": "Advanced", "q": "In the HPA stress axis, the anterior pituitary releases which hormone to stimulate adrenal cortisol secretion?", "opts": ["CRH", "ACTH", "Epinephrine", "Oxytocin"], "ans": 1, "exp": "Hypothalamic CRH triggers pituitary ACTH release, which stimulates cortisol from the adrenal cortex."}, {"id": "PMQ-016", "cat": "Developmental Psychology", "diff": "Beginner", "q": "In Piaget's theory, understanding that quantity remains unchanged despite shape alterations is called:", "opts": ["Object permanence", "Conservation", "Egocentrism", "Animism"], "ans": 1, "exp": "Conservation emerges in the concrete operational stage (~7-11 years) via decentration and reversibility."}, {"id": "PMQ-017", "cat": "Developmental Psychology", "diff": "Intermediate", "q": "Vygotsky's Zone of Proximal Development (ZPD) refers to:", "opts": ["Age-normed biological milestones", "The gap between independent performance and assisted potential", "Innate linguistic grammar modules", "Peer-conformity pressures in adolescence"], "ans": 1, "exp": "ZPD defines what a learner can do with scaffolding from a more knowledgeable partner."}, {"id": "PMQ-018", "cat": "Developmental Psychology", "diff": "Intermediate", "q": "In Ainsworth's Strange Situation, an infant who avoids the caregiver upon reunion and shows little distress at separation exhibits:", "opts": ["Secure attachment", "Insecure-avoidant attachment", "Insecure-resistant/ambivalent attachment", "Disorganized attachment"], "ans": 1, "exp": "Avoidant infants minimize overt attachment bids and ignore or turn away from the caregiver on reunion."}, {"id": "PMQ-019", "cat": "Developmental Psychology", "diff": "Advanced", "q": "In James Marcia's identity statuses, high exploration paired with no firm commitment yet is termed:", "opts": ["Identity diffusion", "Identity foreclosure", "Identity moratorium", "Identity achievement"], "ans": 2, "exp": "Moratorium reflects active questioning and exploration prior to settling on commitments."}, {"id": "PMQ-020", "cat": "Developmental Psychology", "diff": "Advanced", "q": "The principle that a single early risk factor can lead to diverse developmental outcomes is called:", "opts": ["Equifinality", "Multifinality", "Canalization", "Epigenesis"], "ans": 1, "exp": "Multifinality means one starting point branches into varied outcomes depending on moderators."}, {"id": "PMQ-021", "cat": "Social Psychology", "diff": "Beginner", "q": "Overestimating dispositional factors while underestimating situational constraints when explaining others' behavior is:", "opts": ["Actor-observer bias", "Fundamental attribution error", "Self-serving bias", "False consensus effect"], "ans": 1, "exp": "Ross's fundamental attribution error (correspondence bias) favors personality over situation."}, {"id": "PMQ-022", "cat": "Social Psychology", "diff": "Intermediate", "q": "In Festinger and Carlsmith's $1 vs $20 study, participants paid $1 rated the boring task more enjoyable because of:", "opts": ["Positive reinforcement", "Insufficient justification / cognitive dissonance", "Social loafing", "Informational conformity"], "ans": 1, "exp": "With $1 offering insufficient external justification, participants reduced dissonance by shifting their attitude."}, {"id": "PMQ-023", "cat": "Social Psychology", "diff": "Intermediate", "q": "In the Elaboration Likelihood Model (Petty & Cacioppo), persuasion via argument quality operates through the:", "opts": ["Peripheral route", "Central route", "Heuristic route", "Normative route"], "ans": 1, "exp": "Central-route processing requires motivation and ability to scrutinize argument strength."}, {"id": "PMQ-024", "cat": "Social Psychology", "diff": "Advanced", "q": "Muzafer Sherif's Robbers Cave study demonstrated that intergroup hostility was best reduced by:", "opts": ["Mere physical contact", "Superordinate goals requiring cooperation", "Competitive tournaments", "Individual self-esteem training"], "ans": 1, "exp": "Superordinate goals that neither group could achieve alone bridged the divide."}, {"id": "PMQ-025", "cat": "Social Psychology", "diff": "Advanced", "q": "Tajfel and Turner's Social Identity Theory predicts that ingroup favoritism arises even in minimal groups to:", "opts": ["Maximize absolute economic payoff", "Achieve positive distinctiveness", "Reduce cognitive load", "Obey authority"], "ans": 1, "exp": "People favor their ingroup to maintain positive self-esteem via favorable social comparisons."}, {"id": "PMQ-026", "cat": "Personality Psychology", "diff": "Beginner", "q": "Which of the following is NOT one of the Big Five (OCEAN) personality dimensions?", "opts": ["Conscientiousness", "Agreeableness", "Psychoticism", "Neuroticism"], "ans": 2, "exp": "Psychoticism belongs to Eysenck's PEN model, not the Big Five."}, {"id": "PMQ-027", "cat": "Personality Psychology", "diff": "Intermediate", "q": "The HEXACO model adds which sixth major factor to the Big Five taxonomy?", "opts": ["Self-Monitoring", "Honesty-Humility", "Sensation Seeking", "Locus of Control"], "ans": 1, "exp": "Ashton and Lee's HEXACO model incorporates Honesty-Humility (sincerity, fairness, modesty)."}, {"id": "PMQ-028", "cat": "Personality Psychology", "diff": "Intermediate", "q": "Walter Mischel's 1968 critique sparked the person-situation debate by noting typical trait-behavior correlations were around:", "opts": [".05", ".30", ".70", ".90"], "ans": 1, "exp": "Mischel noted single-occasion behavioral correlations rarely exceeded r = .30, prompting interactionism."}, {"id": "PMQ-029", "cat": "Personality Psychology", "diff": "Advanced", "q": "In Bandura's theory, triadic reciprocal determinism links:", "opts": ["Id, ego, and superego", "Person, behavior, and environment", "Traits, states, and situations", "Genes, hormones, and culture"], "ans": 1, "exp": "Personal factors, behavioral patterns, and environmental events mutually influence one another."}, {"id": "PMQ-030", "cat": "Personality Psychology", "diff": "Advanced", "q": "Dan McAdams's three-level framework organizes personality into dispositional traits, characteristic adaptations, and:", "opts": ["Defense mechanisms", "Integrative life stories (narrative identity)", "Somatotypes", "Archetypes"], "ans": 1, "exp": "Level 3 captures internalized, evolving life narratives providing unity and purpose."}, {"id": "PMQ-031", "cat": "Abnormal Psychology", "diff": "Beginner", "q": "A false sensory perception occurring without any external stimulus is a(n):", "opts": ["Illusion", "Delusion", "Hallucination", "Obsession"], "ans": 2, "exp": "Hallucinations occur without external stimulation; illusions misperceive a real stimulus."}, {"id": "PMQ-032", "cat": "Abnormal Psychology", "diff": "Intermediate", "q": "Which model proposes that psychopathology emerges when genetic/biological vulnerability interacts with life stress?", "opts": ["Biomedical model", "Diathesis-stress model", "Moral model", "Behavioral activation model"], "ans": 1, "exp": "Diathesis (predisposition) combines with environmental stressors to cross threshold."}, {"id": "PMQ-033", "cat": "Abnormal Psychology", "diff": "Intermediate", "q": "A distinct period of abnormally elevated or irritable mood lasting >= 7 days with severe impairment defines:", "opts": ["Hypomania", "Mania", "Cyclothymia", "Dysthymia"], "ans": 1, "exp": "Mania (>=7 days or hospitalization/psychosis) distinguishes Bipolar I from Bipolar II."}, {"id": "PMQ-034", "cat": "Abnormal Psychology", "diff": "Advanced", "q": "Which hierarchical dimensional taxonomy empirically reorganizes psychopathology from symptoms up to spectra?", "opts": ["DSM-I", "HiTOP", "ICD-9", "MMPI-1"], "ans": 1, "exp": "The Hierarchical Taxonomy of Psychopathology (HiTOP) models dimensional spectra over categorical silos."}, {"id": "PMQ-035", "cat": "Abnormal Psychology", "diff": "Advanced", "q": "In NIMH's RDoC framework, disorders are studied across units of analysis (genes to self-report) within:", "opts": ["Categorical DSM chapters", "Transdiagnostic functional domains", "Psychoanalytic stages", "Legal competency tiers"], "ans": 1, "exp": "RDoC maps transdiagnostic constructs like Negative Valence, Positive Valence, and Cognitive Systems."}, {"id": "PMQ-036", "cat": "Clinical Psychology", "diff": "Beginner", "q": "According to Bordin (1979), the therapeutic alliance consists of bond, agreement on goals, and:", "opts": ["Transference", "Agreement on tasks", "Diagnostic accuracy", "Medication adherence"], "ans": 1, "exp": "Bordin defined the working alliance via emotional bond, shared goals, and agreed-upon tasks."}, {"id": "PMQ-037", "cat": "Clinical Psychology", "diff": "Intermediate", "q": "Which therapy uses Exposure and Response Prevention (ERP) as its first-line behavioral intervention?", "opts": ["Obsessive-Compulsive Disorder", "Bipolar I Mania", "Schizoid Personality Disorder", "Narcolepsy"], "ans": 0, "exp": "ERP blocks compulsive neutralizing rituals during anxiety-provoking exposure in OCD."}, {"id": "PMQ-038", "cat": "Clinical Psychology", "diff": "Intermediate", "q": "In Dialectical Behavior Therapy (DBT), the core dialectic balances:", "opts": ["Medication and hypnosis", "Acceptance/validation and behavioral change", "Free association and dream work", "Punishment and reward"], "ans": 1, "exp": "DBT pairs radical validation with active skills training to reduce dysregulation."}, {"id": "PMQ-039", "cat": "Clinical Psychology", "diff": "Advanced", "q": "Craske's inhibitory learning model of exposure emphasizes:", "opts": ["Complete within-session fear habituation", "Expectancy violation and deepened extinction", "Avoiding all safety cues permanently before session 1", "Relaxation paired with hierarchy"], "ans": 1, "exp": "Maximizing mismatch between feared expectations and actual outcomes strengthens inhibitory learning."}, {"id": "PMQ-040", "cat": "Clinical Psychology", "diff": "Advanced", "q": "Jacobson and Truax's Reliable Change Index (RCI) determines whether:", "opts": ["A patient's score change exceeds measurement error", "A therapist has high empathy", "An RCT is double-blind", "A drug is cost-effective"], "ans": 0, "exp": "RCI divides pre-post change by the standard error of difference to verify true change."}, {"id": "PMQ-041", "cat": "Educational Psychology", "diff": "Beginner", "q": "In Cognitive Load Theory (Sweller), mental effort caused by poorly designed instructions is called:", "opts": ["Intrinsic load", "Extraneous load", "Germane load", "Working span"], "ans": 1, "exp": "Extraneous load stems from suboptimal presentation; reducing it frees capacity for germane schema building."}, {"id": "PMQ-042", "cat": "Educational Psychology", "diff": "Intermediate", "q": "Actively recalling studied material strengthens long-term retention more than rereading; this is the:", "opts": ["Zeigarnik effect", "Testing (retrieval practice) effect", "Overjustification effect", "Pygmalion effect"], "ans": 1, "exp": "Roediger and Karpicke showed retrieval practice produces superior delayed retention."}, {"id": "PMQ-043", "cat": "Educational Psychology", "diff": "Intermediate", "q": "In Self-Determination Theory, which three basic needs sustain autonomous student motivation?", "opts": ["Power, achievement, affiliation", "Autonomy, competence, relatedness", "Grades, praise, competition", "Curiosity, grit, IQ"], "ans": 1, "exp": "Satisfying autonomy, competence, and relatedness fosters intrinsic and identified motivation."}, {"id": "PMQ-044", "cat": "Educational Psychology", "diff": "Advanced", "q": "The expertise reversal effect occurs when:", "opts": ["Novices outperform experts on transfer tasks", "Instructional scaffolds that help novices hinder experienced learners", "Spaced practice fails in adults", "Teachers forget foundational content"], "ans": 1, "exp": "Redundant guidance creates extraneous load for experts who already possess schemas."}, {"id": "PMQ-045", "cat": "Educational Psychology", "diff": "Advanced", "q": "Response to Intervention (RTI) / MTSS organizes school support into:", "opts": ["Three progressive tiers (universal, targeted, intensive)", "IQ-based tracking streams", "Zero-tolerance discipline levels", "Annual standardized percentiles only"], "ans": 0, "exp": "MTSS provides Tier 1 universal instruction, Tier 2 targeted small-group, and Tier 3 intensive care."}, {"id": "PMQ-046", "cat": "Experimental Psychology", "diff": "Beginner", "q": "Random assignment in an experiment primarily controls for:", "opts": ["External validity", "Pre-existing group differences (selection confounds)", "Demand characteristics", "Measurement error"], "ans": 1, "exp": "Random assignment probabilistically equates groups on both measured and unmeasured confounders."}, {"id": "PMQ-047", "cat": "Experimental Psychology", "diff": "Intermediate", "q": "In Signal Detection Theory, reporting a stimulus is present when only noise occurred is a:", "opts": ["Hit", "Miss", "False alarm", "Correct rejection"], "ans": 2, "exp": "Saying 'yes' on a noise-only trial is a false alarm."}, {"id": "PMQ-048", "cat": "Experimental Psychology", "diff": "Intermediate", "q": "Which counterbalancing scheme ensures every condition precedes and follows every other condition equally often?", "opts": ["Simple randomization", "Balanced Latin square", "Matched pairs", "ABAB reversal"], "ans": 1, "exp": "A balanced Latin square controls both ordinal position and immediate carryover."}, {"id": "PMQ-049", "cat": "Experimental Psychology", "diff": "Advanced", "q": "Donders's subtraction method estimates the duration of a mental stage by:", "opts": ["Dividing reaction time by accuracy", "Subtracting simple RT from choice/discrimination RT", "Averaging galvanic skin responses", "Correlating trial numbers with errors"], "ans": 1, "exp": "Mental chronometry isolates processing stages assuming pure insertion."}, {"id": "PMQ-050", "cat": "Experimental Psychology", "diff": "Advanced", "q": "In a 2x2 factorial design, a disordinal (crossover) interaction means:", "opts": ["Lines are parallel", "The direction of one IV's effect reverses across levels of the other IV", "Only main effects are significant", "Sample sizes are unequal"], "ans": 1, "exp": "Crossover interactions reverse rank ordering, qualifying main-effect interpretations."}, {"id": "PMQ-051", "cat": "Research Methodology", "diff": "Beginner", "q": "Karl Popper proposed that scientific theories are distinguished from pseudoscience by:", "opts": ["Consensus popularity", "Falsifiability", "Statistical significance", "Inductive certainty"], "ans": 1, "exp": "A scientific claim must make risky predictions capable of empirical refutation."}, {"id": "PMQ-052", "cat": "Research Methodology", "diff": "Intermediate", "q": "In Campbell and Stanley's validity framework, maturation and history are threats to:", "opts": ["Internal validity", "External validity", "Construct validity", "Face validity"], "ans": 0, "exp": "History and maturation offer rival explanations for pre-post change inside a study."}, {"id": "PMQ-053", "cat": "Research Methodology", "diff": "Intermediate", "q": "Snowball sampling is most appropriate when studying:", "opts": ["Nationally representative voters", "Hidden or hard-to-reach populations", "Randomized clinical trial arms", "Census-stratified cohorts"], "ans": 1, "exp": "Chain-referral sampling accesses stigmatized or unlisted networks when frames do not exist."}, {"id": "PMQ-054", "cat": "Research Methodology", "diff": "Advanced", "q": "Presenting an exploratory post-hoc finding as if it had been hypothesized a priori is called:", "opts": ["P-hacking", "HARKing", "Blinding", "Pre-registration"], "ans": 1, "exp": "Hypothesizing After the Results are Known (HARKing) inflates apparent confirmatory support."}, {"id": "PMQ-055", "cat": "Research Methodology", "diff": "Advanced", "q": "In a Registered Report, peer review and in-principle acceptance occur:", "opts": ["After data collection and final discussion", "Before data collection, based on Stage 1 intro and methods", "Only during meta-analysis", "Post-publication"], "ans": 1, "exp": "Stage 1 review locks in the protocol before results are known, eliminating publication bias."}, {"id": "PMQ-056", "cat": "Psychological Statistics", "diff": "Beginner", "q": "Which scale of measurement has equal intervals AND a true absolute zero?", "opts": ["Nominal", "Ordinal", "Interval", "Ratio"], "ans": 3, "exp": "Ratio scales (e.g., reaction time in ms) allow meaningful ratios due to a true zero."}, {"id": "PMQ-057", "cat": "Psychological Statistics", "diff": "Intermediate", "q": "Why does Welch's t-test often outperform Student's independent t-test as a default?", "opts": ["It requires no normality assumption at all", "It remains valid when group variances and sample sizes are unequal", "It always yields smaller p-values", "It handles paired data"], "ans": 1, "exp": "Welch's t-test adjusts degrees of freedom without assuming equal population variances."}, {"id": "PMQ-058", "cat": "Psychological Statistics", "diff": "Intermediate", "q": "In a one-way repeated-measures ANOVA, Mauchly's test checks the assumption of:", "opts": ["Homoscedasticity", "Sphericity", "Multicollinearity", "Linearity"], "ans": 1, "exp": "Sphericity requires equal variances of all pairwise condition difference scores."}, {"id": "PMQ-059", "cat": "Psychological Statistics", "diff": "Advanced", "q": "In modern mediation analysis, why is bootstrapping preferred over the Sobel test?", "opts": ["Sobel assumes normality of the product term ab, which is typically skewed", "Bootstrapping requires smaller N than 10", "Sobel cannot run in regression", "Bootstrapping proves temporal causality"], "ans": 0, "exp": "The sampling distribution of ab is asymmetric; bootstrapping builds empirical confidence intervals."}, {"id": "PMQ-060", "cat": "Psychological Statistics", "diff": "Advanced", "q": "Controlling for a common effect (collider) of two variables in a DAG:", "opts": ["Removes confounding bias", "Induces spurious collider bias", "Increases statistical power", "Guarantees MAR missingness"], "ans": 1, "exp": "Conditioning on a collider opens a non-causal backdoor path between its parents."}, {"id": "PMQ-061", "cat": "Learning & Behavioural Psychology", "diff": "Beginner", "q": "Removing an aversive stimulus immediately after a behavior, thereby strengthening it, is:", "opts": ["Positive punishment", "Negative punishment", "Negative reinforcement", "Extinction"], "ans": 2, "exp": "Negative reinforcement increases future response rate by terminating/avoiding an aversive event."}, {"id": "PMQ-062", "cat": "Learning & Behavioural Psychology", "diff": "Intermediate", "q": "Which schedule of reinforcement produces a characteristic post-reinforcement pause followed by steady responding?", "opts": ["Variable Ratio", "Fixed Ratio", "Variable Interval", "Continuous"], "ans": 1, "exp": "Fixed Ratio (FR) schedules show a break-and-run pattern with a pause after each reinforcer."}, {"id": "PMQ-063", "cat": "Learning & Behavioural Psychology", "diff": "Intermediate", "q": "Kamin's blocking effect demonstrates that conditioning requires:", "opts": ["Mere temporal contiguity", "Prediction error / surprise rather than contiguity alone", "Genetic preparedness", "Operant shaping"], "ans": 1, "exp": "When an existing CS already predicts the US, a newly added redundant cue fails to condition."}, {"id": "PMQ-064", "cat": "Learning & Behavioural Psychology", "diff": "Advanced", "q": "In Behavioral Momentum Theory, resistance to change is governed primarily by:", "opts": ["Baseline response rate", "The Pavlovian stimulus-reinforcer contingency", "Response topography", "Delay discounting"], "ans": 1, "exp": "Nevin showed higher reinforcer rates in a context increase behavioral mass (resistance to disruption)."}, {"id": "PMQ-065", "cat": "Learning & Behavioural Psychology", "diff": "Advanced", "q": "In Relational Frame Theory (RFT), deriving A=C from trained A=B and B=C exemplifies:", "opts": ["Mutual entailment", "Combinatorial entailment", "Autoclitic framing", "Resurgence"], "ans": 1, "exp": "Combinatorial entailment integrates two or more trained relations into a novel derived relation."}, {"id": "PMQ-066", "cat": "Industrial & Organizational Psychology", "diff": "Beginner", "q": "Discretionary, extra-role helping behaviors that support organizational effectiveness are termed:", "opts": ["Task performance", "Organizational Citizenship Behavior (OCB)", "Counterproductive work behavior", "Presenteeism"], "ans": 1, "exp": "Organ's OCB captures altruistic, conscientious actions beyond formal job descriptions."}, {"id": "PMQ-067", "cat": "Industrial & Organizational Psychology", "diff": "Intermediate", "q": "Under US Uniform Guidelines, adverse impact is initially flagged when a minority group's selection rate is below what fraction of the highest group?", "opts": ["One-half (50%)", "Four-fifths (80%)", "Two-thirds (67%)", "Ninety percent"], "ans": 1, "exp": "The 4/5ths (80%) rule serves as a practical threshold for adverse impact screening."}, {"id": "PMQ-068", "cat": "Industrial & Organizational Psychology", "diff": "Intermediate", "q": "In Hackman and Oldham's Job Characteristics Model, which three dimensions foster experienced meaningfulness?", "opts": ["Autonomy, feedback, pay", "Skill variety, task identity, task significance", "Role clarity, safety, status", "LMX, tenure, span"], "ans": 1, "exp": "Skill variety, task identity, and task significance jointly drive meaningfulness of work."}, {"id": "PMQ-069", "cat": "Industrial & Organizational Psychology", "diff": "Advanced", "q": "Edmondson's team psychological safety refers to:", "opts": ["Physical ergonomics", "Shared belief that the team is safe for interpersonal risk-taking and error reporting", "Job security against layoffs", "Absence of task conflict"], "ans": 1, "exp": "Psychological safety enables speaking up with ideas, questions, and mistakes without fear of humiliation."}, {"id": "PMQ-070", "cat": "Industrial & Organizational Psychology", "diff": "Advanced", "q": "In the Job Demands-Resources (JD-R) model, chronic high demands paired with low resources primarily trigger:", "opts": ["Work engagement", "The health-impairment / burnout pathway", "Procedural justice", "Job crafting"], "ans": 1, "exp": "Excessive demands deplete energy and drive exhaustion/burnout when resources are scarce."}, {"id": "PMQ-071", "cat": "Health Psychology", "diff": "Beginner", "q": "George Engel's 1977 Biopsychosocial Model argues that health and illness reflect interactions among:", "opts": ["Diet, sleep, and exercise only", "Biological, psychological, and social factors", "Genes and pathogens only", "Personality types A, B, and D"], "ans": 1, "exp": "Engel integrated cellular, psychological, and social-environmental systems in medicine."}, {"id": "PMQ-072", "cat": "Health Psychology", "diff": "Intermediate", "q": "In Lazarus and Folkman's Transactional Model, evaluating whether a stressor is a harm, threat, or challenge is:", "opts": ["Primary appraisal", "Secondary appraisal", "Allostatic load", "Problem-focused coping"], "ans": 0, "exp": "Primary appraisal evaluates the stakes of an event; secondary appraisal evaluates coping resources."}, {"id": "PMQ-073", "cat": "Health Psychology", "diff": "Intermediate", "q": "Which behavioral intervention is the first-line recommended treatment for chronic insomnia?", "opts": ["Sleep hygiene handout alone", "CBT for Insomnia (CBT-I)", "Long-term benzodiazepines", "Progressive muscle relaxation alone"], "ans": 1, "exp": "CBT-I (sleep restriction, stimulus control, cognitive therapy) outperforms sleep hygiene alone."}, {"id": "PMQ-074", "cat": "Health Psychology", "diff": "Advanced", "q": "In Vlaeyen and Linton's Fear-Avoidance Model of chronic pain, pain catastrophizing leads to:", "opts": ["Rapid recovery", "Pain-related fear, avoidance, disuse, and disability", "Endogenous opioid surges", "Reduced central sensitization"], "ans": 1, "exp": "Catastrophic appraisal fuels fear of movement, deconditioning, and persistent disability."}, {"id": "PMQ-075", "cat": "Health Psychology", "diff": "Advanced", "q": "Ader and Cohen's classic saccharin-cyclophosphamide experiment founded which field?", "opts": ["Behavioral genetics", "Psychoneuroimmunology (PNI)", "Epidemiology", "Psycho-oncology"], "ans": 1, "exp": "They proved immune suppression could be classically conditioned, linking CNS and immune function."}, {"id": "PMQ-076", "cat": "Positive Psychology", "diff": "Beginner", "q": "Corey Keyes's Two-Continua Model demonstrates that:", "opts": ["Absence of mental illness guarantees flourishing", "Mental health (flourishing/languishing) and mental illness are distinct, correlated continua", "Happiness equals high arousal excitement", "Traits cannot change"], "ans": 1, "exp": "A person can be free of disorder yet languishing, or manage symptoms while flourishing."}, {"id": "PMQ-077", "cat": "Positive Psychology", "diff": "Intermediate", "q": "Fredrickson's Broaden-and-Build Theory posits that positive emotions:", "opts": ["Narrow attention to fight-or-flight", "Broaden thought-action repertoires and build durable resources", "Eliminate all negative emotions", "Prevent flow states"], "ans": 1, "exp": "Positive emotions expand momentary cognition/creativity, building lasting social and cognitive assets."}, {"id": "PMQ-078", "cat": "Positive Psychology", "diff": "Intermediate", "q": "In Csikszentmihalyi's flow model, optimal flow occurs when:", "opts": ["Skill is high and challenge is low", "Both perceived challenge and personal skill are high and balanced", "Extrinsic rewards are maximized", "Attention is divided"], "ans": 1, "exp": "High challenge matched with high skill produces deep absorption (flow)."}, {"id": "PMQ-079", "cat": "Positive Psychology", "diff": "Advanced", "q": "Gabriele Oettingen's WOOP (Mental Contrasting) outperforms pure positive fantasizing because:", "opts": ["Fantasizing alone lowers systolic BP and effort unless paired with obstacle planning", "It suppresses negative thoughts", "It relies on extrinsic rewards", "It eliminates goal commitment"], "ans": 0, "exp": "Contrasting desired futures against real obstacles energizes action and if-then plans."}, {"id": "PMQ-080", "cat": "Positive Psychology", "diff": "Advanced", "q": "Second Wave Positive Psychology (PP 2.0) emphasizes:", "opts": ["Eliminating all negative affect", "Dialectical integration of suffering, meaning, and flourishing", "Focusing solely on hedonic pleasure", "Excluding cultural context"], "ans": 1, "exp": "PP 2.0 (Paul Wong) recognizes mature well-being grows through navigating adversity and shadow."}, {"id": "PMQ-081", "cat": "Counseling Psychology", "diff": "Beginner", "q": "Which of Carl Rogers's core conditions refers to therapist genuineness and transparency?", "opts": ["Unconditional positive regard", "Congruence", "Empathic reflection", "Immediacy"], "ans": 1, "exp": "Congruence means the therapist is authentic and integrated within the relationship."}, {"id": "PMQ-082", "cat": "Counseling Psychology", "diff": "Intermediate", "q": "In Motivational Interviewing, OARS stands for:", "opts": ["Observe, Assess, Refer, Summarize", "Open questions, Affirmations, Reflections, Summaries", "Objective, Action, Review, Support", "Outcome, Alliance, Rapport, Structure"], "ans": 1, "exp": "OARS represents the four foundational microskills of Motivational Interviewing."}, {"id": "PMQ-083", "cat": "Counseling Psychology", "diff": "Intermediate", "q": "In Solution-Focused Brief Therapy, asking 'If a miracle happened overnight and your problem vanished...' is used to:", "opts": ["Uncover childhood trauma", "Co-construct concrete, observable preferred-future goals", "Diagnose personality disorders", "Challenge irrational beliefs"], "ans": 1, "exp": "The Miracle Question shifts focus from problem-talk to observable behavioral solutions."}, {"id": "PMQ-084", "cat": "Counseling Psychology", "diff": "Advanced", "q": "Safran and Muran categorize therapeutic alliance ruptures into:", "opts": ["Acute and chronic", "Withdrawal ruptures and confrontation ruptures", "Cognitive and somatic", "Transferential and real"], "ans": 1, "exp": "Clients either pull away/appease (withdrawal) or express anger/dissatisfaction (confrontation)."}, {"id": "PMQ-085", "cat": "Counseling Psychology", "diff": "Advanced", "q": "In Bernard's Discrimination Model of supervision, the three supervisor roles are:", "opts": ["Director, evaluator, friend", "Teacher, counselor, consultant", "Expert, peer, gatekeeper", "Coach, therapist, researcher"], "ans": 1, "exp": "Supervisors shift across teacher, counselor, and consultant roles depending on trainee focus."}, {"id": "PMQ-086", "cat": "Community Psychology", "diff": "Beginner", "q": "Which 1965 conference is recognized as the formal birthplace of US Community Psychology?", "opts": ["Boulder Conference", "Swampscott Conference", "Vail Conference", "Old Saybrook Conference"], "ans": 1, "exp": "The 1965 Swampscott Conference coined 'community psychology' and shifted focus toward prevention and systems."}, {"id": "PMQ-087", "cat": "Community Psychology", "diff": "Intermediate", "q": "Watzlawick's distinction between first-order and second-order change means second-order change:", "opts": ["Fixes symptoms inside an unchanged system", "Transforms the underlying rules, power, and structure of the system itself", "Costs less money", "Targets only individuals"], "ans": 1, "exp": "Second-order change alters systemic structures rather than merely offering individual relief."}, {"id": "PMQ-088", "cat": "Community Psychology", "diff": "Intermediate", "q": "In McMillan and Chavis's model, Psychological Sense of Community comprises membership, influence, shared emotional connection, and:", "opts": ["Social capital", "Integration and fulfillment of needs", "Collective efficacy", "Empowerment"], "ans": 1, "exp": "Those four dimensions define PSOC."}, {"id": "PMQ-089", "cat": "Community Psychology", "diff": "Advanced", "q": "In Arnstein's Ladder of Citizen Participation, informing and consultation without shared power represent:", "opts": ["Citizen control", "Tokenism", "Delegated power", "Partnership"], "ans": 1, "exp": "Arnstein classified informing, consultation, and placation as degrees of tokenism."}, {"id": "PMQ-090", "cat": "Community Psychology", "diff": "Advanced", "q": "Ignacio Martin-Baro's Liberation Psychology emphasizes:", "opts": ["Value-neutral lab isolation", "De-ideologizing reality, conscientization, and solidarity with the oppressed", "Biological psychiatry", "Corporate consulting"], "ans": 1, "exp": "Martin-Baro urged psychology to confront structural oppression and center marginalized perspectives."}, {"id": "PMQ-091", "cat": "Psychometrics & Assessment", "diff": "Beginner", "q": "In Classical Test Theory (X = T + E), the Standard Error of Measurement (SEM) equals:", "opts": ["SD * (1 - r_xx)", "SD * sqrt(1 - r_xx)", "Var(T) / Var(X)", "r_xx / SD"], "ans": 1, "exp": "SEM = SD * sqrt(1 - reliability), quantifying expected error around an observed score."}, {"id": "PMQ-092", "cat": "Psychometrics & Assessment", "diff": "Intermediate", "q": "Why is McDonald's omega generally preferred over Cronbach's alpha for Likert scales?", "opts": ["Omega assumes tau-equivalence", "Omega does not require equal factor loadings (congeneric models)", "Alpha cannot exceed .70", "Omega measures test-retest stability"], "ans": 1, "exp": "Alpha underestimates reliability when factor loadings vary; omega handles congeneric items accurately."}, {"id": "PMQ-093", "cat": "Psychometrics & Assessment", "diff": "Intermediate", "q": "To validly compare latent means across two cultural groups in CFA, you must establish at least:", "opts": ["Configural invariance", "Metric (weak) invariance", "Scalar (strong) invariance", "Face validity"], "ans": 2, "exp": "Scalar invariance (equal loadings AND equal intercepts/thresholds) is required for latent mean comparisons."}, {"id": "PMQ-094", "cat": "Psychometrics & Assessment", "diff": "Advanced", "q": "In a 2PL Item Response Theory model, parameter 'a' represents:", "opts": ["Item difficulty", "Item discrimination (slope at inflection)", "Pseudo-guessing", "Carelessness"], "ans": 1, "exp": "The 'a' parameter determines how sharply an item differentiates test-takers around difficulty 'b'."}, {"id": "PMQ-095", "cat": "Psychometrics & Assessment", "diff": "Advanced", "q": "Uniform Differential Item Functioning (DIF) occurs when:", "opts": ["Groups differ in overall true ability (impact)", "One group has a consistently lower probability of endorsement across all trait levels", "Item discrimination differs across groups", "Test length is too short"], "ans": 1, "exp": "Uniform DIF is a constant shift in item difficulty 'b' favoring one group after matching on theta."}, {"id": "PMQ-096", "cat": "History & Systems of Psychology", "diff": "Beginner", "q": "Which pioneer invented the paired-associates learning method and became the first female APA president in 1905?", "opts": ["Margaret Floy Washburn", "Mary Whiton Calkins", "Leta Hollingworth", "Christine Ladd-Franklin"], "ans": 1, "exp": "Mary Whiton Calkins completed Harvard's PhD requirements under William James and led the APA in 1905."}, {"id": "PMQ-097", "cat": "History & Systems of Psychology", "diff": "Intermediate", "q": "John Dewey's 1896 'Reflex Arc Concept' paper critiqued:", "opts": ["Psychoanalytic dream work", "Artificial reduction of behavior into isolated S-R elements", "Mental testing", "Evolutionary theory"], "ans": 1, "exp": "Dewey argued perception, processing, and action form a continuous adaptive coordination."}, {"id": "PMQ-098", "cat": "History & Systems of Psychology", "diff": "Intermediate", "q": "Kurt Koffka's famous Gestalt motto is most accurately translated as:", "opts": ["The whole is greater than the sum of its parts", "The whole is other than (different from) the sum of the parts", "Parts determine the whole", "Behavior is strictly S-R"], "ans": 1, "exp": "Koffka emphasized qualitative novelty ('other than'), not mere quantitative addition."}, {"id": "PMQ-099", "cat": "History & Systems of Psychology", "diff": "Advanced", "q": "Which 1959 critique by Noam Chomsky accelerated the Cognitive Revolution against radical behaviorism?", "opts": ["Critique of Pavlov's reflexes", "Review of B.F. Skinner's Verbal Behavior", "Analysis of Tolman's maps", "Critique of Hull's postulates"], "ans": 1, "exp": "Chomsky argued stimulus-response reinforcement could not explain generative human grammar."}, {"id": "PMQ-100", "cat": "History & Systems of Psychology", "diff": "Advanced", "q": "Who was the first African American to earn a PhD in psychology (1920, Clark University) and chaired Howard's department?", "opts": ["Kenneth Clark", "Francis Cecil Sumner", "Robert Guthrie", "Inez Beverly Prosser"], "ans": 1, "exp": "Francis Cecil Sumner earned his PhD under G. Stanley Hall in 1920 and trained a generation of Black psychologists."}];
+
+    function getPremiumMcqBank() {
+      const remote = readJson(K.REMOTE_PREMIUM_MCQS, null);
+      if (Array.isArray(remote) && remote.length) {
+        return remote.map((item, i) => ({
+          id: item.id || ('R-PMQ-' + (i + 1)),
+          cat: item.cat || item.category || 'General Psychology',
+          diff: item.diff || item.difficulty || 'Intermediate',
+          q: item.q || item.question || '',
+          opts: Array.isArray(item.opts) ? item.opts : (Array.isArray(item.options) ? item.options : []),
+          ans: typeof item.ans === 'number' ? item.ans : (typeof item.correctIdx === 'number' ? item.correctIdx : 0),
+          exp: item.exp || item.explanation || ''
+        })).filter(x => x.q && x.opts.length >= 2);
+      }
+      return DEFAULT_PREMIUM_MCQS;
+    }
+
+    function startPremiumMcqSession(count = 100, catFilter = 'ALL') {
+      const bank = getPremiumMcqBank();
+      const isPaid = hasPaidSubscription();
+      let pool = catFilter === 'ALL' ? [...bank] : bank.filter(q => q.cat === catFilter);
+      if (!isPaid) pool = pool.slice(0, 5);
+      // Shuffle
+      for (let i = pool.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [pool[i], pool[j]] = [pool[j], pool[i]];
+      }
+      const chosen = pool.slice(0, Math.min(count, pool.length));
+      appState.premiumMcqSession = {
+        questions: chosen,
+        idx: 0,
+        score: 0,
+        selected: null,
+        submitted: false,
+        catFilter,
+        isSample: !isPaid,
+        answers: []
+      };
+      appState.subView = 'premium_mcq';
+      render();
+    }
+
+    function renderPremiumMcq(body) {
+      const sess = appState.premiumMcqSession;
+      if (!sess || !sess.questions || !sess.questions.length) {
+        appState.subView = 'main';
+        return renderHome(body);
+      }
+      if (sess.idx >= sess.questions.length) {
+        const total = sess.questions.length;
+        const pct = Math.round((sess.score / total) * 100);
+        const hist = readJson(K.PREMIUM_MCQ_HISTORY, []);
+        if (!sess.saved) {
+          hist.unshift({ date: new Date().toISOString(), score: sess.score, total, pct, cat: sess.catFilter });
+          writeJson(K.PREMIUM_MCQ_HISTORY, hist.slice(0, 20));
+          sess.saved = true;
+        }
+        body.innerHTML = `
+          <div style="position:fixed;inset:0;z-index:950;background:var(--pm-bg);overflow-y:auto;display:flex;flex-direction:column;justify-content:center;padding:max(1rem,env(safe-area-inset-top)) 1rem max(1.25rem,env(safe-area-inset-bottom))">
+            <div class="pm-card" style="width:100%;max-width:540px;margin:0 auto">
+              <div class="pm-card-row">
+                <span class="pm-section-title">Premium MCQ Result</span>
+                <span class="pm-badge ${pct >= 75 ? 'is-mastered' : 'is-progress'}">${pct}%</span>
+              </div>
+              <div style="font-size:1.35rem;font-weight:800;margin:0.35rem 0">${sess.score} / ${total} Correct</div>
+              <p style="font-size:0.82rem;color:var(--pm-muted)">${sess.isSample ? 'Free 5-question sample completed. Unlock Monthly Access for the full 100+ MCQ Exam Bank.' : 'Attempt saved to your Premium Exam history.'}</p>
+              <div style="display:flex;gap:0.5rem;flex-wrap:wrap;margin-top:0.5rem">
+                <button id="pm-pmq-retry" type="button" class="pm-btn pm-btn-primary">Retake</button>
+                ${sess.isSample ? `<button id="pm-pmq-unlock" type="button" class="pm-btn pm-btn-success">Unlock 100+ MCQs</button>` : ''}
+                <button id="pm-pmq-home" type="button" class="pm-btn pm-btn-secondary">Back to Home</button>
+              </div>
+            </div>
+          </div>
+        `;
+        document.getElementById('pm-pmq-retry')?.addEventListener('click', () => startPremiumMcqSession(total, sess.catFilter));
+        document.getElementById('pm-pmq-unlock')?.addEventListener('click', () => { appState.subView = 'paywall'; render(); });
+        document.getElementById('pm-pmq-home')?.addEventListener('click', () => { appState.subView = 'main'; render(); });
+        return;
+      }
+
+      const qObj = sess.questions[sess.idx];
+      const pctDone = Math.round(((sess.idx + (sess.submitted ? 1 : 0)) / sess.questions.length) * 100);
+      body.innerHTML = `
+        <div style="position:fixed;inset:0;z-index:950;background:var(--pm-bg);overflow-y:auto;display:flex;flex-direction:column;padding:max(0.9rem,env(safe-area-inset-top)) 1rem max(1.25rem,env(safe-area-inset-bottom))">
+          <div style="width:100%;max-width:540px;margin:0 auto">
+            <div class="pm-card-row">
+              <button id="pm-pmq-exit" type="button" class="pm-btn pm-btn-secondary pm-btn-sm">&larr; Exit</button>
+              <span class="pm-badge is-progress">${sess.idx + 1} / ${sess.questions.length} &bull; Score: ${sess.score}</span>
+            </div>
+            <div style="height:5px;border-radius:999px;background:rgba(148,163,184,0.2);overflow:hidden;margin-top:0.55rem">
+              <div style="height:100%;width:${pctDone}%;background:linear-gradient(90deg,#7c3aed,#10b981);transition:width 0.25s ease"></div>
+            </div>
+          </div>
+          <div style="flex:1;display:flex;flex-direction:column;justify-content:center;width:100%;max-width:540px;margin:0 auto;padding:0.75rem 0">
+            <div class="pm-card" style="width:100%;margin:0">
+            <div class="pm-card-row" style="margin-bottom:0.4rem">
+              <span class="pm-badge">${esc(qObj.cat)}</span>
+              <span class="pm-badge is-mastered">${esc(qObj.diff)}</span>
+            </div>
+            <div style="font-weight:700;font-size:0.95rem;line-height:1.45;margin-bottom:0.75rem">${esc(qObj.q)}</div>
+            <div style="display:grid;gap:0.45rem">
+              ${qObj.opts.map((opt, oi) => {
+                let cls = 'pm-list-item';
+                let style = 'text-align:left;justify-content:flex-start;padding:0.65rem 0.8rem;';
+                if (sess.submitted) {
+                  if (oi === qObj.ans) style += 'border-color:var(--pm-success);background:rgba(16,185,129,0.14);';
+                  else if (oi === sess.selected) style += 'border-color:var(--pm-danger);background:rgba(239,68,68,0.12);';
+                } else if (sess.selected === oi) {
+                  style += 'border-color:var(--pm-accent);background:var(--pm-surface-3);';
+                }
+                return `<button type="button" class="${cls}" style="${style}" data-pmq-opt="${oi}" ${sess.submitted ? 'disabled' : ''}>${String.fromCharCode(65 + oi)}. ${esc(opt)}</button>`;
+              }).join('')}
+            </div>
+            ${sess.submitted ? `
+              <div style="margin-top:0.75rem;padding:0.6rem 0.75rem;border-radius:10px;background:var(--pm-surface-2);font-size:0.8rem;line-height:1.42;color:var(--pm-muted)">
+                <strong style="color:var(--pm-text)">Explanation:</strong> ${esc(qObj.exp)}
+              </div>
+              <button id="pm-pmq-next" type="button" class="pm-btn pm-btn-primary" style="margin-top:0.75rem;width:100%">${sess.idx + 1 >= sess.questions.length ? 'Finish Exam &rarr;' : 'Next Question &rarr;'}</button>
+            ` : `
+              <button id="pm-pmq-submit" type="button" class="pm-btn pm-btn-primary" style="margin-top:0.75rem;width:100%" ${sess.selected === null ? 'disabled' : ''}>Check Answer</button>
+            `}
+            </div>
+          </div>
+        </div>
+      `;
+      document.getElementById('pm-pmq-exit')?.addEventListener('click', () => { appState.subView = 'main'; render(); });
+      body.querySelectorAll('[data-pmq-opt]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          if (sess.submitted) return;
+          sess.selected = Number(btn.getAttribute('data-pmq-opt'));
+          render();
+        });
+      });
+      document.getElementById('pm-pmq-submit')?.addEventListener('click', () => {
+        if (sess.selected === null || sess.submitted) return;
+        sess.submitted = true;
+        if (sess.selected === qObj.ans) sess.score++;
+        render();
+      });
+      document.getElementById('pm-pmq-next')?.addEventListener('click', () => {
+        sess.idx++;
+        sess.selected = null;
+        sess.submitted = false;
+        render();
+      });
+    }
+
     function renderRead(body) {
       if (appState.subView === 'category') return renderCategoryUnits(body);
       if (appState.subView === 'unit') return renderUnitParts(body);
@@ -5933,10 +6247,11 @@ const DEFAULT_REMOTE_SYNC_URL = 'https://raw.githubusercontent.com/Rains746/psyc
 
       body.innerHTML = `
         <div class="pm-screen">
+          ${renderAnnouncementsSectionHtml(true)}
           <div class="pm-card-row">
             <div>
               <div class="pm-section-title">20 Psychology Categories</div>
-              <div style="font-size:0.78rem;color:var(--pm-muted)">Beginner units are permanently free • Intermediate &amp; Advanced require one-time unlock</div>
+              <div style="font-size:0.78rem;color:var(--pm-muted)">Beginner units are permanently free • Intermediate &amp; Advanced require monthly access</div>
             </div>
             <span class="pm-badge">20 Categories</span>
           </div>
@@ -5968,6 +6283,7 @@ const DEFAULT_REMOTE_SYNC_URL = 'https://raw.githubusercontent.com/Rains746/psyc
         </div>
       `;
 
+      bindAnnouncementHandlers(body);
       body.querySelectorAll('[data-pm-cat]').forEach((btn) => {
         btn.addEventListener('click', () => {
           appState.catId = btn.getAttribute('data-pm-cat');
@@ -7411,24 +7727,47 @@ Student request: ${qClean}` : qClean;
         }, 1000);
       }
 
-      function enterQuestContent() {
+      function saveQuestRun() {
+        writeJson(K.CBT_SAVED_RUN, {
+          level: qState.sc.level,
+          idx: qState.idx,
+          correct: qState.correct,
+          lives: qState.lives,
+          timeLeft: qState.timeLeft,
+          dialogueStep: qState.dialogueStep,
+          log: qState.log || [],
+          savedAt: new Date().toISOString()
+        });
+      }
+
+      function enterQuestContent(restoreSaved = false) {
         if (appState.questIntroTimers) {
           appState.questIntroTimers.forEach((id) => clearTimeout(id));
           appState.questIntroTimers = [];
         }
+        if (restoreSaved) {
+          const saved = readJson(K.CBT_SAVED_RUN, null);
+          if (saved && saved.level === qState.sc.level) {
+            qState.idx = saved.idx || 0;
+            qState.correct = saved.correct || 0;
+            qState.lives = saved.lives ?? 3;
+            qState.timeLeft = saved.timeLeft ?? 112;
+            qState.dialogueStep = saved.dialogueStep || 0;
+            qState.log = Array.isArray(saved.log) ? saved.log : [];
+          }
+        }
+        saveQuestRun();
         startQuestClock();
         renderQuestStage();
       }
 
       function renderIntroStep1() {
+        const saved = readJson(K.CBT_SAVED_RUN, null);
+        const hasSavedForLevel = !!(saved && saved.level === sc.level);
         overlay.innerHTML = `
-          <div class="pm-quest-hud">
-            <button id="pm-q-intro-quit" type="button" class="pm-btn pm-btn-secondary pm-btn-sm">${ico("x")}</button>
-            <span class="pm-badge">INTRO 1/3 • PL STUDIO</span>
-            <div style="display:flex;justify-content:flex-end;gap:0.35rem">
-              <button id="pm-q-sound" type="button" class="pm-btn pm-btn-secondary pm-btn-sm" title="Toggle Sound">${ico(isSoundMuted() ? "volume-x" : "volume-2")}</button>
-              <button id="pm-q-intro-skip" type="button" class="pm-btn pm-btn-secondary pm-btn-sm">Skip Intro ${ico("skip-forward")}</button>
-            </div>
+          <div style="position:absolute;top:0.65rem;right:0.65rem;display:flex;gap:0.35rem;z-index:5">
+            <button id="pm-q-sound" type="button" class="pm-btn pm-btn-secondary pm-btn-sm" title="Toggle Sound">${ico(isSoundMuted() ? "volume-x" : "volume-2")}</button>
+            <button id="pm-q-intro-quit" type="button" class="pm-btn pm-btn-secondary pm-btn-sm" title="Close">${ico("x")}</button>
           </div>
           <div class="pm-intro-stage">
             <div class="pm-intro-emblem">
@@ -7437,15 +7776,18 @@ Student request: ${qClean}` : qClean;
                 <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18"/><path d="M6 7c0 4.5 2.5 7 6 7s6-2.5 6-7"/><circle cx="12" cy="3" r="1.5" fill="currentColor" stroke="none"/><path d="M8.5 20.5h7"/></svg>
               </div>
             </div>
-            <div style="font-family:'Space Grotesk',sans-serif;font-size:1.75rem;font-weight:800;letter-spacing:0.16em;color:var(--pm-q-title)">PL STUDIO</div>
-            <div style="font-size:0.82rem;color:var(--pm-q-muted);letter-spacing:0.06em;text-transform:uppercase">Presents • Clinical Simulation Engine</div>
-            <div class="pm-intro-bar-wrap"><div class="pm-intro-bar-fill" style="animation:pmIntroBar 7s linear forwards"></div></div>
+            <div style="font-family:'Space Grotesk',sans-serif;font-size:1.6rem;font-weight:800;letter-spacing:0.12em;color:var(--pm-q-title)">LEVEL ${sc.level}: ${esc(sc.clientName)}</div>
+            <div style="font-size:0.82rem;color:var(--pm-q-muted);max-width:340px;line-height:1.4">CBT Clinical Simulation &bull; Auto-saves your progress</div>
+            <div style="display:flex;flex-direction:column;gap:0.5rem;width:min(260px,85%);margin-top:0.5rem">
+              <button id="pm-q-play-start" type="button" class="pm-btn pm-btn-primary" style="padding:0.75rem 1.25rem;font-size:0.95rem;justify-content:center">${hasSavedForLevel ? '&#9654; Resume Saved Game' : '&#9654; Play'}</button>
+              ${hasSavedForLevel ? `<button id="pm-q-play-fresh" type="button" class="pm-btn pm-btn-secondary pm-btn-sm" style="justify-content:center">Start Fresh</button>` : ''}
+            </div>
           </div>
         `;
         document.getElementById('pm-q-intro-quit')?.addEventListener('click', () => { closeQuestOverlay(); render(); });
-        document.getElementById('pm-q-sound')?.addEventListener('click', () => { setSoundMuted(!isSoundMuted()); const b = document.getElementById('pm-q-sound'); if (b) { b.innerHTML = ico(isSoundMuted() ? 'volume-x' : 'volume-2'); refreshIcons(); } });
-        document.getElementById('pm-q-intro-skip')?.addEventListener('click', () => { soundEngine.play('tap'); haptic(15); enterQuestContent(); });
-        soundEngine.play('intro1');
+        document.getElementById('pm-q-sound')?.addEventListener('click', () => { setSoundMuted(!isSoundMuted()); renderIntroStep1(); });
+        document.getElementById('pm-q-play-start')?.addEventListener('click', () => { soundEngine.play('tap'); enterQuestContent(hasSavedForLevel); });
+        document.getElementById('pm-q-play-fresh')?.addEventListener('click', () => { soundEngine.play('tap'); localStorage.removeItem(K.CBT_SAVED_RUN); enterQuestContent(false); });
         refreshIcons();
       }
 
@@ -7487,6 +7829,7 @@ Student request: ${qClean}` : qClean;
       }
 
       function renderQuestOutcome() {
+        localStorage.removeItem(K.CBT_SAVED_RUN);
         if (appState.questTimerId) {
           clearInterval(appState.questTimerId);
           appState.questTimerId = null;
@@ -7590,14 +7933,15 @@ Student request: ${qClean}` : qClean;
 
         overlay.innerHTML = `
           <div class="pm-quest-hud">
-            <div style="display:flex;align-items:center;gap:0.4rem">
-              <button id="pm-q-quit" type="button" class="pm-btn pm-btn-secondary pm-btn-sm">${ico("x")}</button>
-              <span class="pm-badge">LVL ${sc.level}/100 • ${esc(r.label)}</span>
+            <div style="display:flex;align-items:center;gap:0.28rem">
+              <button id="pm-q-quit" type="button" class="pm-btn pm-btn-secondary pm-btn-sm" style="padding:0.2rem 0.42rem" title="Exit">${ico("x")}</button>
+              <button id="pm-q-save-exit" type="button" class="pm-btn pm-btn-secondary pm-btn-sm" style="padding:0.2rem 0.48rem;font-size:0.7rem" title="Save & Exit">Save</button>
+              <span class="pm-badge" style="font-size:0.68rem;padding:0.15rem 0.45rem">L${sc.level} • R${qState.idx + 1}/2</span>
             </div>
-            <span id="pm-q-timer" class="pm-quest-timer ${qState.timeLeft <= 25 ? 'is-urgent' : ''}">${ico("timer")} ${formatClock(qState.timeLeft)}</span>
-            <div style="display:flex;justify-content:flex-end;align-items:center;gap:0.35rem">
-              <button id="pm-q-stage-sound" type="button" class="pm-btn pm-btn-secondary pm-btn-sm" title="Toggle Sound">${ico(isSoundMuted() ? "volume-x" : "volume-2")}</button>
-              <button id="pm-q-theme" type="button" class="pm-btn pm-btn-secondary pm-btn-sm" title="Toggle Theme">${ico("sun-moon")}</button>
+            <span id="pm-q-timer" class="pm-quest-timer ${qState.timeLeft <= 25 ? 'is-urgent' : ''}" style="font-size:0.74rem;padding:0.15rem 0.45rem">${ico("timer")} ${formatClock(qState.timeLeft)}</span>
+            <div style="display:flex;justify-content:flex-end;align-items:center;gap:0.25rem">
+              <button id="pm-q-stage-sound" type="button" class="pm-btn pm-btn-secondary pm-btn-sm" style="padding:0.2rem 0.4rem" title="Toggle Sound">${ico(isSoundMuted() ? "volume-x" : "volume-2")}</button>
+              <button id="pm-q-theme" type="button" class="pm-btn pm-btn-secondary pm-btn-sm" style="padding:0.2rem 0.4rem" title="Toggle Theme">${ico("sun-moon")}</button>
               <span class="pm-badge" style="color:var(--pm-danger)">${ico("heart")} ${qState.lives}/3</span>
             </div>
           </div>
@@ -7651,6 +7995,12 @@ Student request: ${qClean}` : qClean;
         });
         document.getElementById('pm-q-theme')?.addEventListener('click', () => {
           applyThemeMode(document.documentElement.classList.contains('dark-theme') ? 'light' : 'dark');
+        });
+        document.getElementById('pm-q-save-exit')?.addEventListener('click', () => {
+          saveQuestRun();
+          showToast('Game progress saved!');
+          closeQuestOverlay();
+          render();
         });
         document.getElementById('pm-q-quit').addEventListener('click', () => { closeQuestOverlay(); render(); });
         document.getElementById('pm-q-log')?.addEventListener('click', () => {
@@ -7707,8 +8057,6 @@ Student request: ${qClean}` : qClean;
       }
 
       renderIntroStep1();
-      appState.questIntroTimers.push(setTimeout(renderIntroStep2, 7000));
-      appState.questIntroTimers.push(setTimeout(enterQuestContent, 10000));
     }
 
     /* ======================================================================
@@ -7841,12 +8189,12 @@ Student request: ${qClean}` : qClean;
               </ul>
             </div>
             <div style="font-size:0.75rem;color:var(--pm-muted);border-top:1px solid var(--pm-border);padding-top:0.5rem">
-              One-time payment model — no compulsory monthly subscriptions. Introductory pricing is admin-configurable and should be validated with students.
+              Flexible monthly subscription model — cancel anytime, covering all 20 categories and 10,038 parts. Pricing is admin-configurable.
             </div>
           </div>
 
           <div class="pm-card">
-            <span class="pm-section-title">Select One-Time Unlock Package</span>
+            <span class="pm-section-title">Select Monthly Access Plan</span>
             ${cfg.packages.map((pkg) => {
               const effPrice = pkg.promoActive ? pkg.promoPrice : pkg.price;
               const alreadyOwned = pkg.unlocks.every((u) => ent[u]);
@@ -7859,7 +8207,7 @@ Student request: ${qClean}` : qClean;
                     </div>
                     <div style="text-align:right">
                       ${pkg.promoActive ? `<div style="font-size:0.72rem;text-decoration:line-through;color:var(--pm-muted)">${cfg.currency}${pkg.price}</div>` : ''}
-                      <div style="font-weight:800;font-size:1.1rem;color:var(--pm-accent-2)">${cfg.currency}${effPrice}</div>
+                      <div style="font-weight:800;font-size:1.1rem;color:var(--pm-accent-2)">${cfg.currency}${effPrice}/mo</div>
                     </div>
                   </div>
                   <button type="button" class="pm-btn ${alreadyOwned ? 'pm-btn-success' : 'pm-btn-primary'} pm-btn-sm" data-pm-selpkg="${pkg.id}" ${alreadyOwned ? 'disabled' : ''}>
@@ -7902,7 +8250,7 @@ Student request: ${qClean}` : qClean;
                 <div style="font-weight:800;font-size:1rem">${esc(pkg.name)}</div>
                 <div style="font-size:0.78rem;color:var(--pm-muted)">One-time payment • Unlocks: ${pkg.unlocks.join(' & ').toUpperCase()}</div>
               </div>
-              <div style="font-weight:800;font-size:1.3rem;color:var(--pm-accent-2)">${cfg.currency}${effPrice}</div>
+              <div style="font-weight:800;font-size:1.3rem;color:var(--pm-accent-2)">${cfg.currency}${effPrice}/mo</div>
             </div>
             <div class="pm-card-row" style="background:var(--pm-surface-2);padding:0.75rem;border-radius:12px;border:1px solid var(--pm-border)">
               <div>
@@ -8232,7 +8580,7 @@ Student request: ${qClean}` : qClean;
       function renderStep1() {
         if (closed) return;
         overlay.innerHTML = `
-          <button id="pm-app-intro-skip" type="button" class="pm-pl-intro-skip">Skip Intro</button>
+          
           <div class="pm-pl-intro-stage">
             <div class="pm-pl-intro-emblem">
               <svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18"/><path d="M6 7c0 4.5 2.5 7 6 7s6-2.5 6-7"/><circle cx="12" cy="3" r="1.5" fill="currentColor" stroke="none"/><path d="M8.5 20.5h7"/></svg>
@@ -8254,7 +8602,7 @@ Student request: ${qClean}` : qClean;
       function renderStep2() {
         if (closed) return;
         overlay.innerHTML = `
-          <button id="pm-app-intro-skip2" type="button" class="pm-pl-intro-skip">Enter App</button>
+          
           <div class="pm-pl-intro-stage">
             <span class="pm-pl-intro-badge">PSYCHOLOGY EDUCATION PLATFORM</span>
             <div style="font-family:var(--pm-font-display);font-size:clamp(1.4rem,4.2vw,1.9rem);font-weight:800;letter-spacing:0.08em;color:#FDE68A">PSYCHOLEXICON</div>
@@ -8271,6 +8619,19 @@ Student request: ${qClean}` : qClean;
         refreshIcons();
       }
 
+      let lastTapTime = 0;
+      overlay.addEventListener('dblclick', () => {
+        try { soundEngine.play('tap'); } catch (_) {}
+        dismiss();
+      });
+      overlay.addEventListener('touchend', () => {
+        const now = Date.now();
+        if (now - lastTapTime < 350) {
+          try { soundEngine.play('tap'); } catch (_) {}
+          dismiss();
+        }
+        lastTapTime = now;
+      }, { passive: true });
       renderStep1();
       introTimers.push(setTimeout(renderStep2, 7000));
       introTimers.push(setTimeout(dismiss, 10050));
