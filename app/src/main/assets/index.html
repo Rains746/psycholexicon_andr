@@ -5024,7 +5024,7 @@
        5. Q-BANK & RESOURCE BUILDER
        ====================================================================== */
     
-const DEFAULT_REMOTE_SYNC_URL = 'https://raw.githubusercontent.com/Rains746/psycholexicon-ota/main/remote_content.json';
+const DEFAULT_REMOTE_SYNC_URL = 'https://raw.githubusercontent.com/Rains746/Psycholexicon-OTA/main/remote_content.json';
 
 
     const DEFAULT_ANNOUNCEMENTS = [
@@ -5049,7 +5049,7 @@ const DEFAULT_REMOTE_SYNC_URL = 'https://raw.githubusercontent.com/Rains746/psyc
       const base = Array.isArray(otaList) && otaList.length ? otaList : DEFAULT_ANNOUNCEMENTS;
       const legacy = (localStorage.getItem(K.REMOTE_ANNOUNCEMENT) || '').trim();
       const merged = [...base];
-      if (legacy && !merged.some(a => a && a.body === legacy)) {
+      if (legacy && !merged.some(a => a && (a.body === legacy || `${a.title} — ${a.body}` === legacy || `${a.title}: ${a.body}` === legacy))) {
         merged.unshift({
           id: 'ann_ota_legacy',
           tag: 'Update',
