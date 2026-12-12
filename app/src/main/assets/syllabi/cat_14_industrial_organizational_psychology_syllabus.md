@@ -1,0 +1,2548 @@
+# Industrial & Organizational Psychology — Master Academic Syllabus
+
+## A. Curriculum Overview
+- **Subject Name:** Industrial & Organizational Psychology
+- **Academic Scope:** Job analysis, selection, validation, performance management, motivation, leadership, teams, OHP, people analytics, and org change.
+- **Intended Learner Level:** Undergraduate to I/O Practitioner / Consultant (progressive 6-stage mastery)
+- **Overall Purpose:** Build progressive mastery in Industrial & Organizational Psychology from foundational definitions and historical roots through theoretical frameworks, technical/methodological competence, advanced specialization, critical evaluation, and independent research or professional application.
+- **Prerequisites:** Stage 1 requires no prior specialist background beyond general academic literacy; Stages 2–6 sequentially require mastery of preceding stages.
+- **Learning Philosophy:** Spiral, mastery-oriented progression pairing conceptual depth, technical operationalization, critical debate analysis, and 10-question active-recall verification after every part.
+- **Total Stages and Units:** 6 Stages | 30 Units | 510 Parts
+
+## B. Curriculum Roadmap
+### Stage 1: Foundations of I/O Psychology, Job Analysis, and Organizational Structure (Beginner | Foundations)
+*Definitions, historical evolution, core terminology, scope, and foundational principles.*
+- **Unit 1:** History, Scope, and Scientist-Practitioner Model (17 parts)
+- **Unit 2:** Job Analysis, Competency Modeling, and Work Design (17 parts)
+- **Unit 3:** Criterion Theory and Performance Management (17 parts)
+- **Unit 4:** Work Motivation Theories and Reward Systems (17 parts)
+- **Unit 5:** Job Attitudes, Emotions, and Work Stress (17 parts)
+
+### Stage 2: Personnel Selection, Recruitment, and Legal Foundations (Beginner to intermediate | Conceptual Understanding)
+*Core theories, classifications, mechanisms, and foundational analytical frameworks.*
+- **Unit 6:** Recruitment, Realistic Job Previews, and Candidate Experience (17 parts)
+- **Unit 7:** Personnel Selection Predictors and Validity (17 parts)
+- **Unit 8:** Selection Decision Models, Utility, and Adverse Impact (17 parts)
+- **Unit 9:** Training Needs Analysis, Design, and Delivery (17 parts)
+- **Unit 10:** Training Evaluation and Experimental Field Designs (17 parts)
+
+### Stage 3: Leadership, Teams, Power, and Organizational Culture (Intermediate | Technical Competence)
+*Research/clinical/applied methods, measurement tools, procedures, and structured applications.*
+- **Unit 11:** Leadership Theories: Traits, Behaviors, and Contingencies (17 parts)
+- **Unit 12:** Transformational, Authentic, Ethical, and Servant Leadership (17 parts)
+- **Unit 13:** Group Dynamics, Teams, and Team Effectiveness (17 parts)
+- **Unit 14:** Organizational Power, Politics, Conflict, and Negotiation (17 parts)
+- **Unit 15:** Organizational Culture, Climate, and Change Management (17 parts)
+
+### Stage 4: People Analytics, Psychometrics in HR, and Occupational Health (Intermediate to advanced | Advanced Knowledge)
+*Specialized models, complex interactions, contemporary empirical developments, and advanced methods.*
+- **Unit 16:** Applied Psychometrics and Validation in Organizations (17 parts)
+- **Unit 17:** People Analytics, HR Metrics, and Predictive Modeling (17 parts)
+- **Unit 18:** Occupational Health Psychology (OHP) and Workplace Well-Being (17 parts)
+- **Unit 19:** Human Factors, Engineering Psychology, and Socio-Technical Systems (17 parts)
+- **Unit 20:** Diversity, Equity, Inclusion, and Belonging (DEIB) at Work (17 parts)
+
+### Stage 5: Strategic HRM, Organizational Design, and Global Consulting (Advanced | Critical Understanding)
+*Theoretical debates, methodological limitations, replication/validity controversies, and competing paradigms.*
+- **Unit 21:** Strategic Human Resource Management and High-Performance Work Systems (17 parts)
+- **Unit 22:** Organizational Design, Structure, and Inter-Organizational Networks (17 parts)
+- **Unit 23:** Executive Coaching, Assessment Centers, and Career Development (17 parts)
+- **Unit 24:** Consulting Process, Client Management, and Intervention Ethics (17 parts)
+- **Unit 25:** Future of Work, AI Integration, and Cross-Cultural I/O (17 parts)
+
+### Stage 6: Mastery Synthesis, End-to-End People Systems, and Research Leadership (Expert development | Independent Competence)
+*Original research design, professional/clinical execution, synthesis, and capstone problem-solving.*
+- **Unit 26:** End-to-End Selection & Validation System Architecture (17 parts)
+- **Unit 27:** Enterprise Performance, Motivation, and Total Rewards Design (17 parts)
+- **Unit 28:** Large-Scale Organizational Change and Culture Transformation (17 parts)
+- **Unit 29:** Advanced Research Methods & Publication in I/O Psychology (17 parts)
+- **Unit 30:** Executive I/O Capstone: Chief People Scientist Integration (17 parts)
+
+## C. Detailed Syllabus
+### Unit 1: History, Scope, and Scientist-Practitioner Model
+- **Stage & Progression:** Stage 1 (Foundations of I/O Psychology, Job Analysis, and Organizational Structure — Beginner / Foundations)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *History, Scope, and Scientist-Practitioner Model* within Industrial & Organizational Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** None (entry-level foundational unit).
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *History, Scope, and Scientist-Practitioner Model* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world industrial & organizational psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 1 (where applicable). Feeds directly into Unit 2.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Definition and dual focus: Industrial (personnel) vs Organizational**
+    - *Topics:* Definition and dual focus; Applied & methodological implications of definition and dual focus
+    - *Subtopics:* Industrial (personnel); Organizational
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Definition and dual focus: Industrial (personnel) vs Organizational* (verified via 10-item post-reading MCQ).
+  - **Part 02: Munsterberg's Psychology and Industrial Efficiency (1913)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Munsterberg's Psychology and Industrial Efficiency (1913); Empirical evidence, operationalization, and real-world application of Munsterberg's Psychology and Industrial Efficiency (1913)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Munsterberg's Psychology and Industrial Efficiency (1913)* (verified via 10-item post-reading MCQ).
+  - **Part 03: Frederick Taylor's Scientific Management and time-motion studies**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Frederick Taylor's Scientific Management and time-motion studies; Empirical evidence, operationalization, and real-world application of Frederick Taylor's Scientific Management and time-motion studies
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Frederick Taylor's Scientific Management and time-motion studies* (verified via 10-item post-reading MCQ).
+  - **Part 04: Lillian Gilbreth's human factors and ergonomics contributions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Lillian Gilbreth's human factors and ergonomics contributions; Empirical evidence, operationalization, and real-world application of Lillian Gilbreth's human factors and ergonomics contributions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Lillian Gilbreth's human factors and ergonomics contributions* (verified via 10-item post-reading MCQ).
+  - **Part 05: World War I Army Alpha/Beta testing and large-scale selection**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of World War I Army Alpha/Beta testing and large-scale selection; Empirical evidence, operationalization, and real-world application of World War I Army Alpha/Beta testing and large-scale selection
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *World War I Army Alpha/Beta testing and large-scale selection* (verified via 10-item post-reading MCQ).
+  - **Part 06: Hawthorne Studies (Mayo) and human relations movement**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Hawthorne Studies (Mayo) and human relations movement; Empirical evidence, operationalization, and real-world application of Hawthorne Studies (Mayo) and human relations movement
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Hawthorne Studies (Mayo) and human relations movement* (verified via 10-item post-reading MCQ).
+  - **Part 07: World War II Aviation Psychology Program and assessment centers**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of World War II Aviation Psychology Program and assessment centers; Empirical evidence, operationalization, and real-world application of World War II Aviation Psychology Program and assessment centers
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *World War II Aviation Psychology Program and assessment centers* (verified via 10-item post-reading MCQ).
+  - **Part 08: Civil Rights Act of 1964 (Title VII) and legal compliance era**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Civil Rights Act of 1964 (Title VII) and legal compliance era; Empirical evidence, operationalization, and real-world application of Civil Rights Act of 1964 (Title VII) and legal compliance era
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Civil Rights Act of 1964 (Title VII) and legal compliance era* (verified via 10-item post-reading MCQ).
+  - **Part 09: SIOP scientist-practitioner model and evidence-based HR**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of SIOP scientist-practitioner model and evidence-based HR; Empirical evidence, operationalization, and real-world application of SIOP scientist-practitioner model and evidence-based HR
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *SIOP scientist-practitioner model and evidence-based HR* (verified via 10-item post-reading MCQ).
+  - **Part 10: Workforce trends: remote/hybrid work, gig economy, AI automation**
+    - *Topics:* Workforce trends; Applied & methodological implications of workforce trends
+    - *Subtopics:* remote/hybrid work; gig economy; AI automation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Workforce trends: remote/hybrid work, gig economy, AI automation* (verified via 10-item post-reading MCQ).
+  - **Part 11: Globalized teams and cross-cultural I/O considerations**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Globalized teams and cross-cultural I/O considerations; Empirical evidence, operationalization, and real-world application of Globalized teams and cross-cultural I/O considerations
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Globalized teams and cross-cultural I/O considerations* (verified via 10-item post-reading MCQ).
+  - **Part 12: Ethical principles in workplace assessment and consulting**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ethical principles in workplace assessment and consulting; Empirical evidence, operationalization, and real-world application of Ethical principles in workplace assessment and consulting
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ethical principles in workplace assessment and consulting* (verified via 10-item post-reading MCQ).
+  - **Part 13: Distinguishing I/O psychology from general HR management**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Distinguishing I/O psychology from general HR management; Empirical evidence, operationalization, and real-world application of Distinguishing I/O psychology from general HR management
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Distinguishing I/O psychology from general HR management* (verified via 10-item post-reading MCQ).
+  - **Part 14: Research methods in organizations: field experiments vs surveys**
+    - *Topics:* Research methods in organizations; Applied & methodological implications of research methods in organizations
+    - *Subtopics:* field experiments; surveys
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Research methods in organizations: field experiments vs surveys* (verified via 10-item post-reading MCQ).
+  - **Part 15: Common method bias and longitudinal designs in organizational research**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Common method bias and longitudinal designs in organizational research; Empirical evidence, operationalization, and real-world application of Common method bias and longitudinal designs in organizational research
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Common method bias and longitudinal designs in organizational research* (verified via 10-item post-reading MCQ).
+  - **Part 16: Levels of analysis: individual, dyad, team, organization**
+    - *Topics:* Levels of analysis; Applied & methodological implications of levels of analysis
+    - *Subtopics:* individual; dyad; team; organization
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Levels of analysis: individual, dyad, team, organization* (verified via 10-item post-reading MCQ).
+  - **Part 17: Career paths in academia, internal people analytics, and consulting**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Career paths in academia, internal people analytics, and consulting; Empirical evidence, operationalization, and real-world application of Career paths in academia, internal people analytics, and consulting
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Career paths in academia, internal people analytics, and consulting* (verified via 10-item post-reading MCQ).
+
+### Unit 2: Job Analysis, Competency Modeling, and Work Design
+- **Stage & Progression:** Stage 1 (Foundations of I/O Psychology, Job Analysis, and Organizational Structure — Beginner / Foundations)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Job Analysis, Competency Modeling, and Work Design* within Industrial & Organizational Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 1 and mastery of earlier Stage 1–1 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Job Analysis, Competency Modeling, and Work Design* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world industrial & organizational psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 1 (where applicable). Feeds directly into Unit 3.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Distinction between job description, job specification, and job evaluation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Distinction between job description, job specification, and job evaluation; Empirical evidence, operationalization, and real-world application of Distinction between job description, job specification, and job evaluation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Distinction between job description, job specification, and job evaluation* (verified via 10-item post-reading MCQ).
+  - **Part 02: Task-oriented versus worker-oriented job analysis**
+    - *Topics:* Conceptual definition and assumptions of Task-oriented; Conceptual definition and assumptions of worker-oriented job analysis; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Task-oriented; Core mechanisms of worker-oriented job analysis; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Task-oriented versus worker-oriented job analysis* (verified via 10-item post-reading MCQ).
+  - **Part 03: O*NET content model and occupational classification**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of O*NET content model and occupational classification; Empirical evidence, operationalization, and real-world application of O*NET content model and occupational classification
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *O*NET content model and occupational classification* (verified via 10-item post-reading MCQ).
+  - **Part 04: Subject Matter Experts (SMEs) selection and focus groups**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Subject Matter Experts (SMEs) selection and focus groups; Empirical evidence, operationalization, and real-world application of Subject Matter Experts (SMEs) selection and focus groups
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Subject Matter Experts (SMEs) selection and focus groups* (verified via 10-item post-reading MCQ).
+  - **Part 05: Critical Incident Technique (Flanagan) for behavioral anchors**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Critical Incident Technique (Flanagan) for behavioral anchors; Empirical evidence, operationalization, and real-world application of Critical Incident Technique (Flanagan) for behavioral anchors
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Critical Incident Technique (Flanagan) for behavioral anchors* (verified via 10-item post-reading MCQ).
+  - **Part 06: Position Analysis Questionnaire (PAQ) and structured inventories**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Position Analysis Questionnaire (PAQ) and structured inventories; Empirical evidence, operationalization, and real-world application of Position Analysis Questionnaire (PAQ) and structured inventories
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Position Analysis Questionnaire (PAQ) and structured inventories* (verified via 10-item post-reading MCQ).
+  - **Part 07: Functional Job Analysis (FJA): data, people, things**
+    - *Topics:* Functional Job Analysis (FJA); Applied & methodological implications of functional job analysis (fja)
+    - *Subtopics:* data; people; things
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Functional Job Analysis (FJA): data, people, things* (verified via 10-item post-reading MCQ).
+  - **Part 08: Cognitive Task Analysis (CTA) for complex knowledge work**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cognitive Task Analysis (CTA) for complex knowledge work; Empirical evidence, operationalization, and real-world application of Cognitive Task Analysis (CTA) for complex knowledge work
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cognitive Task Analysis (CTA) for complex knowledge work* (verified via 10-item post-reading MCQ).
+  - **Part 09: Competency modeling: aligning KSAOs with strategic goals**
+    - *Topics:* Competency modeling; Applied & methodological implications of competency modeling
+    - *Subtopics:* aligning KSAOs with strategic goals; Empirical evidence and boundary conditions of competency modeling
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Competency modeling: aligning KSAOs with strategic goals* (verified via 10-item post-reading MCQ).
+  - **Part 10: Job evaluation methods for internal pay equity (point-factor)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Job evaluation methods for internal pay equity (point-factor); Empirical evidence, operationalization, and real-world application of Job evaluation methods for internal pay equity (point-factor)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Job evaluation methods for internal pay equity (point-factor)* (verified via 10-item post-reading MCQ).
+  - **Part 11: Comparable worth and gender pay gap analysis**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Comparable worth and gender pay gap analysis; Empirical evidence, operationalization, and real-world application of Comparable worth and gender pay gap analysis
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Comparable worth and gender pay gap analysis* (verified via 10-item post-reading MCQ).
+  - **Part 12: Hackman and Oldham's Job Characteristics Model (JCM)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Hackman and Oldham's Job Characteristics Model (JCM); Empirical evidence, operationalization, and real-world application of Hackman and Oldham's Job Characteristics Model (JCM)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Hackman and Oldham's Job Characteristics Model (JCM)* (verified via 10-item post-reading MCQ).
+  - **Part 13: Five core job dimensions and critical psychological states**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Five core job dimensions and critical psychological states; Empirical evidence, operationalization, and real-world application of Five core job dimensions and critical psychological states
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Five core job dimensions and critical psychological states* (verified via 10-item post-reading MCQ).
+  - **Part 14: Motivating Potential Score (MPS) and Growth Need Strength**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Motivating Potential Score (MPS) and Growth Need Strength; Empirical evidence, operationalization, and real-world application of Motivating Potential Score (MPS) and Growth Need Strength
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Motivating Potential Score (MPS) and Growth Need Strength* (verified via 10-item post-reading MCQ).
+  - **Part 15: Job crafting: task, relational, and cognitive crafting by employees**
+    - *Topics:* Job crafting; Applied & methodological implications of job crafting
+    - *Subtopics:* task; relational; cognitive crafting by employees
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Job crafting: task, relational, and cognitive crafting by employees* (verified via 10-item post-reading MCQ).
+  - **Part 16: Ergonomics, physical workspace design, and shift-work scheduling**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ergonomics, physical workspace design, and shift-work scheduling; Empirical evidence, operationalization, and real-world application of Ergonomics, physical workspace design, and shift-work scheduling
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ergonomics, physical workspace design, and shift-work scheduling* (verified via 10-item post-reading MCQ).
+  - **Part 17: Updating job analyses in rapidly evolving tech roles**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Updating job analyses in rapidly evolving tech roles; Empirical evidence, operationalization, and real-world application of Updating job analyses in rapidly evolving tech roles
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Updating job analyses in rapidly evolving tech roles* (verified via 10-item post-reading MCQ).
+
+### Unit 3: Criterion Theory and Performance Management
+- **Stage & Progression:** Stage 1 (Foundations of I/O Psychology, Job Analysis, and Organizational Structure — Beginner / Foundations)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Criterion Theory and Performance Management* within Industrial & Organizational Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 2 and mastery of earlier Stage 1–1 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Criterion Theory and Performance Management* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world industrial & organizational psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 2 (where applicable). Feeds directly into Unit 4.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Distinction between ultimate, actual, and conceptual criteria**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Distinction between ultimate, actual, and conceptual criteria; Empirical evidence, operationalization, and real-world application of Distinction between ultimate, actual, and conceptual criteria
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Distinction between ultimate, actual, and conceptual criteria* (verified via 10-item post-reading MCQ).
+  - **Part 02: Criterion deficiency, criterion relevance, and criterion contamination**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Criterion deficiency, criterion relevance, and criterion contamination; Empirical evidence, operationalization, and real-world application of Criterion deficiency, criterion relevance, and criterion contamination
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Criterion deficiency, criterion relevance, and criterion contamination* (verified via 10-item post-reading MCQ).
+  - **Part 03: Campbell's multidimensional model of job performance**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Campbell's multidimensional model of job performance; Empirical evidence, operationalization, and real-world application of Campbell's multidimensional model of job performance
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Campbell's multidimensional model of job performance* (verified via 10-item post-reading MCQ).
+  - **Part 04: Task performance versus Organizational Citizenship Behavior (OCB)**
+    - *Topics:* Conceptual definition and assumptions of Task performance; Conceptual definition and assumptions of Organizational Citizenship Behavior (OCB); Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Task performance; Core mechanisms of Organizational Citizenship Behavior (OCB); Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Task performance versus Organizational Citizenship Behavior (OCB)* (verified via 10-item post-reading MCQ).
+  - **Part 05: Counterproductive Work Behavior (CWB) and workplace deviance**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Counterproductive Work Behavior (CWB) and workplace deviance; Empirical evidence, operationalization, and real-world application of Counterproductive Work Behavior (CWB) and workplace deviance
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Counterproductive Work Behavior (CWB) and workplace deviance* (verified via 10-item post-reading MCQ).
+  - **Part 06: Adaptive performance and proactive performance dimensions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Adaptive performance and proactive performance dimensions; Empirical evidence, operationalization, and real-world application of Adaptive performance and proactive performance dimensions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Adaptive performance and proactive performance dimensions* (verified via 10-item post-reading MCQ).
+  - **Part 07: Objective performance metrics: output, sales, absenteeism, turnover**
+    - *Topics:* Objective performance metrics; Applied & methodological implications of objective performance metrics
+    - *Subtopics:* output; sales; absenteeism; turnover
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Objective performance metrics: output, sales, absenteeism, turnover* (verified via 10-item post-reading MCQ).
+  - **Part 08: Subjective ratings: Graphic Rating Scales and Behavioral Checklists**
+    - *Topics:* Subjective ratings; Applied & methodological implications of subjective ratings
+    - *Subtopics:* Graphic Rating Scales; Behavioral Checklists
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Subjective ratings: Graphic Rating Scales and Behavioral Checklists* (verified via 10-item post-reading MCQ).
+  - **Part 09: Behaviorally Anchored Rating Scales (BARS) development**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Behaviorally Anchored Rating Scales (BARS) development; Empirical evidence, operationalization, and real-world application of Behaviorally Anchored Rating Scales (BARS) development
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Behaviorally Anchored Rating Scales (BARS) development* (verified via 10-item post-reading MCQ).
+  - **Part 10: Behavioral Observation Scales (BOS) and forced-distribution systems**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Behavioral Observation Scales (BOS) and forced-distribution systems; Empirical evidence, operationalization, and real-world application of Behavioral Observation Scales (BOS) and forced-distribution systems
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Behavioral Observation Scales (BOS) and forced-distribution systems* (verified via 10-item post-reading MCQ).
+  - **Part 11: Rater cognitive biases: halo, leniency, severity, central tendency**
+    - *Topics:* Rater cognitive biases; Applied & methodological implications of rater cognitive biases
+    - *Subtopics:* halo; leniency; severity; central tendency
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Rater cognitive biases: halo, leniency, severity, central tendency* (verified via 10-item post-reading MCQ).
+  - **Part 12: Frame-of-reference (FOR) rater training to improve accuracy**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Frame-of-reference (FOR) rater training to improve accuracy; Empirical evidence, operationalization, and real-world application of Frame-of-reference (FOR) rater training to improve accuracy
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Frame-of-reference (FOR) rater training to improve accuracy* (verified via 10-item post-reading MCQ).
+  - **Part 13: 360-degree (multisource) feedback: self, peer, supervisor, subordinate**
+    - *Topics:* 360-degree (multisource) feedback; Applied & methodological implications of 360-degree (multisource) feedback
+    - *Subtopics:* self; peer; supervisor; subordinate
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *360-degree (multisource) feedback: self, peer, supervisor, subordinate* (verified via 10-item post-reading MCQ).
+  - **Part 14: Purpose conflict: administrative (pay/promotion) vs developmental**
+    - *Topics:* Purpose conflict; Applied & methodological implications of purpose conflict
+    - *Subtopics:* administrative (pay/promotion); developmental
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Purpose conflict: administrative (pay/promotion) vs developmental* (verified via 10-item post-reading MCQ).
+  - **Part 15: Ongoing performance coaching versus annual appraisal critiques**
+    - *Topics:* Conceptual definition and assumptions of Ongoing performance coaching; Conceptual definition and assumptions of annual appraisal critiques; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Ongoing performance coaching; Core mechanisms of annual appraisal critiques; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ongoing performance coaching versus annual appraisal critiques* (verified via 10-item post-reading MCQ).
+  - **Part 16: Electronic performance monitoring (EPM) and employee trust**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Electronic performance monitoring (EPM) and employee trust; Empirical evidence, operationalization, and real-world application of Electronic performance monitoring (EPM) and employee trust
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Electronic performance monitoring (EPM) and employee trust* (verified via 10-item post-reading MCQ).
+  - **Part 17: Legal defensibility of performance appraisal systems**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Legal defensibility of performance appraisal systems; Empirical evidence, operationalization, and real-world application of Legal defensibility of performance appraisal systems
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Legal defensibility of performance appraisal systems* (verified via 10-item post-reading MCQ).
+
+### Unit 4: Work Motivation Theories and Reward Systems
+- **Stage & Progression:** Stage 1 (Foundations of I/O Psychology, Job Analysis, and Organizational Structure — Beginner / Foundations)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Work Motivation Theories and Reward Systems* within Industrial & Organizational Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 3 and mastery of earlier Stage 1–1 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Work Motivation Theories and Reward Systems* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world industrial & organizational psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 3 (where applicable). Feeds directly into Unit 5.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Maslow's need hierarchy and Alderfer's ERG empirical limitations**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Maslow's need hierarchy and Alderfer's ERG empirical limitations; Empirical evidence, operationalization, and real-world application of Maslow's need hierarchy and Alderfer's ERG empirical limitations
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Maslow's need hierarchy and Alderfer's ERG empirical limitations* (verified via 10-item post-reading MCQ).
+  - **Part 02: McClelland's acquired needs (nAch, nAff, nPow) and leadership**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of McClelland's acquired needs (nAch, nAff, nPow) and leadership; Empirical evidence, operationalization, and real-world application of McClelland's acquired needs (nAch, nAff, nPow) and leadership
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *McClelland's acquired needs (nAch, nAff, nPow) and leadership* (verified via 10-item post-reading MCQ).
+  - **Part 03: Herzberg's two-factor (motivator-hygiene) theory and job enrichment**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Herzberg's two-factor (motivator-hygiene) theory and job enrichment; Empirical evidence, operationalization, and real-world application of Herzberg's two-factor (motivator-hygiene) theory and job enrichment
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Herzberg's two-factor (motivator-hygiene) theory and job enrichment* (verified via 10-item post-reading MCQ).
+  - **Part 04: Self-Determination Theory (SDT): autonomy, competence, relatedness**
+    - *Topics:* Self-Determination Theory (SDT); Applied & methodological implications of self-determination theory (sdt)
+    - *Subtopics:* autonomy; competence; relatedness
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Self-Determination Theory (SDT): autonomy, competence, relatedness* (verified via 10-item post-reading MCQ).
+  - **Part 05: Cognitive evaluation theory and extrinsic rewards undermining intrinsic interest**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cognitive evaluation theory and extrinsic rewards undermining intrinsic interest; Empirical evidence, operationalization, and real-world application of Cognitive evaluation theory and extrinsic rewards undermining intrinsic interest
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cognitive evaluation theory and extrinsic rewards undermining intrinsic interest* (verified via 10-item post-reading MCQ).
+  - **Part 06: Adams's Equity Theory: input-outcome ratios and inequity tension**
+    - *Topics:* Adams's Equity Theory; Applied & methodological implications of adams's equity theory
+    - *Subtopics:* input-outcome ratios; inequity tension
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Adams's Equity Theory: input-outcome ratios and inequity tension* (verified via 10-item post-reading MCQ).
+  - **Part 07: Organizational justice: distributive, procedural, interpersonal, informational**
+    - *Topics:* Organizational justice; Applied & methodological implications of organizational justice
+    - *Subtopics:* distributive; procedural; interpersonal; informational
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Organizational justice: distributive, procedural, interpersonal, informational* (verified via 10-item post-reading MCQ).
+  - **Part 08: Vroom's Expectancy Theory (VIE): Valence, Instrumentality, Expectancy**
+    - *Topics:* Vroom's Expectancy Theory (VIE); Applied & methodological implications of vroom's expectancy theory (vie)
+    - *Subtopics:* Valence; Instrumentality; Expectancy
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Vroom's Expectancy Theory (VIE): Valence, Instrumentality, Expectancy* (verified via 10-item post-reading MCQ).
+  - **Part 09: Locke and Latham's Goal-Setting Theory: specificity and difficulty**
+    - *Topics:* Locke and Latham's Goal-Setting Theory; Applied & methodological implications of locke and latham's goal-setting theory
+    - *Subtopics:* specificity; difficulty
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Locke and Latham's Goal-Setting Theory: specificity and difficulty* (verified via 10-item post-reading MCQ).
+  - **Part 10: Goal commitment, feedback, task complexity, and learning vs performance goals**
+    - *Topics:* Conceptual definition and assumptions of Goal commitment, feedback, task complexity, and learning; Conceptual definition and assumptions of performance goals; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Goal commitment, feedback, task complexity, and learning; Core mechanisms of performance goals; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Goal commitment, feedback, task complexity, and learning vs performance goals* (verified via 10-item post-reading MCQ).
+  - **Part 11: Control theory (Carver & Scheier) and discrepancy reduction loops**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Control theory (Carver & Scheier) and discrepancy reduction loops; Empirical evidence, operationalization, and real-world application of Control theory (Carver & Scheier) and discrepancy reduction loops
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Control theory (Carver & Scheier) and discrepancy reduction loops* (verified via 10-item post-reading MCQ).
+  - **Part 12: Bandura's self-efficacy and Pygmalion/Galatea effects at work**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Bandura's self-efficacy and Pygmalion/Galatea effects at work; Empirical evidence, operationalization, and real-world application of Bandura's self-efficacy and Pygmalion/Galatea effects at work
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Bandura's self-efficacy and Pygmalion/Galatea effects at work* (verified via 10-item post-reading MCQ).
+  - **Part 13: Prosocial motivation and perceived task significance (Grant)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Prosocial motivation and perceived task significance (Grant); Empirical evidence, operationalization, and real-world application of Prosocial motivation and perceived task significance (Grant)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Prosocial motivation and perceived task significance (Grant)* (verified via 10-item post-reading MCQ).
+  - **Part 14: Compensation design: base pay, merit pay, bonuses, profit sharing**
+    - *Topics:* Compensation design; Applied & methodological implications of compensation design
+    - *Subtopics:* base pay; merit pay; bonuses; profit sharing
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Compensation design: base pay, merit pay, bonuses, profit sharing* (verified via 10-item post-reading MCQ).
+  - **Part 15: Skill-based pay and executive stock-option alignment issues**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Skill-based pay and executive stock-option alignment issues; Empirical evidence, operationalization, and real-world application of Skill-based pay and executive stock-option alignment issues
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Skill-based pay and executive stock-option alignment issues* (verified via 10-item post-reading MCQ).
+  - **Part 16: Total rewards strategy and non-monetary recognition**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Total rewards strategy and non-monetary recognition; Empirical evidence, operationalization, and real-world application of Total rewards strategy and non-monetary recognition
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Total rewards strategy and non-monetary recognition* (verified via 10-item post-reading MCQ).
+  - **Part 17: Motivating remote and autonomous knowledge workers**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Motivating remote and autonomous knowledge workers; Empirical evidence, operationalization, and real-world application of Motivating remote and autonomous knowledge workers
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Motivating remote and autonomous knowledge workers* (verified via 10-item post-reading MCQ).
+
+### Unit 5: Job Attitudes, Emotions, and Work Stress
+- **Stage & Progression:** Stage 1 (Foundations of I/O Psychology, Job Analysis, and Organizational Structure — Beginner / Foundations)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Job Attitudes, Emotions, and Work Stress* within Industrial & Organizational Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 4 and mastery of earlier Stage 1–1 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Job Attitudes, Emotions, and Work Stress* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world industrial & organizational psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 4 (where applicable). Feeds directly into Unit 6.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Job satisfaction facets (pay, promotion, supervision, coworkers, work)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Job satisfaction facets (pay, promotion, supervision, coworkers, work); Empirical evidence, operationalization, and real-world application of Job satisfaction facets (pay, promotion, supervision, coworkers, work)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Job satisfaction facets (pay, promotion, supervision, coworkers, work)* (verified via 10-item post-reading MCQ).
+  - **Part 02: Measurement of job satisfaction: JDI, MSQ, and single-item validity**
+    - *Topics:* Measurement of job satisfaction; Applied & methodological implications of measurement of job satisfaction
+    - *Subtopics:* JDI; MSQ; single-item validity
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Measurement of job satisfaction: JDI, MSQ, and single-item validity* (verified via 10-item post-reading MCQ).
+  - **Part 03: Dispositional affectivity (core self-evaluations) vs situational job factors**
+    - *Topics:* Conceptual definition and assumptions of Dispositional affectivity (core self-evaluations); Conceptual definition and assumptions of situational job factors; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Dispositional affectivity (core self-evaluations); Core mechanisms of situational job factors; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Dispositional affectivity (core self-evaluations) vs situational job factors* (verified via 10-item post-reading MCQ).
+  - **Part 04: Satisfaction-performance relationship (Judge et al. ~.30 meta-analysis)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Satisfaction-performance relationship (Judge et al. ~.30 meta-analysis); Empirical evidence, operationalization, and real-world application of Satisfaction-performance relationship (Judge et al. ~.30 meta-analysis)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Satisfaction-performance relationship (Judge et al. ~.30 meta-analysis)* (verified via 10-item post-reading MCQ).
+  - **Part 05: Organizational commitment: affective, continuance, normative (Meyer & Allen)**
+    - *Topics:* Organizational commitment; Applied & methodological implications of organizational commitment
+    - *Subtopics:* affective; continuance; normative (Meyer & Allen)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Organizational commitment: affective, continuance, normative (Meyer & Allen)* (verified via 10-item post-reading MCQ).
+  - **Part 06: Work engagement: vigor, dedication, absorption (UWES)**
+    - *Topics:* Work engagement; Applied & methodological implications of work engagement
+    - *Subtopics:* vigor; dedication; absorption (UWES)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Work engagement: vigor, dedication, absorption (UWES)* (verified via 10-item post-reading MCQ).
+  - **Part 07: Psychological empowerment (meaning, competence, self-determination, impact)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Psychological empowerment (meaning, competence, self-determination, impact); Empirical evidence, operationalization, and real-world application of Psychological empowerment (meaning, competence, self-determination, impact)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Psychological empowerment (meaning, competence, self-determination, impact)* (verified via 10-item post-reading MCQ).
+  - **Part 08: Psychological contract breach and violation reactions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Psychological contract breach and violation reactions; Empirical evidence, operationalization, and real-world application of Psychological contract breach and violation reactions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Psychological contract breach and violation reactions* (verified via 10-item post-reading MCQ).
+  - **Part 09: Turnover intentions versus actual voluntary turnover (Mobley, Lee & Mitchell)**
+    - *Topics:* Conceptual definition and assumptions of Turnover intentions; Conceptual definition and assumptions of actual voluntary turnover (Mobley, Lee & Mitchell); Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Turnover intentions; Core mechanisms of actual voluntary turnover (Mobley, Lee & Mitchell); Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Turnover intentions versus actual voluntary turnover (Mobley, Lee & Mitchell)* (verified via 10-item post-reading MCQ).
+  - **Part 10: Absenteeism, presenteeism, and withdrawal progression**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Absenteeism, presenteeism, and withdrawal progression; Empirical evidence, operationalization, and real-world application of Absenteeism, presenteeism, and withdrawal progression
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Absenteeism, presenteeism, and withdrawal progression* (verified via 10-item post-reading MCQ).
+  - **Part 11: Affective Events Theory (Weiss & Cropanzano) and daily mood fluctuations**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Affective Events Theory (Weiss & Cropanzano) and daily mood fluctuations; Empirical evidence, operationalization, and real-world application of Affective Events Theory (Weiss & Cropanzano) and daily mood fluctuations
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Affective Events Theory (Weiss & Cropanzano) and daily mood fluctuations* (verified via 10-item post-reading MCQ).
+  - **Part 12: Emotional labor: surface acting versus deep acting (Hochschild)**
+    - *Topics:* Emotional labor; Applied & methodological implications of emotional labor
+    - *Subtopics:* surface acting; deep acting (Hochschild)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Emotional labor: surface acting versus deep acting (Hochschild)* (verified via 10-item post-reading MCQ).
+  - **Part 13: Karasek's Job Demand-Control-Support model of occupational strain**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Karasek's Job Demand-Control-Support model of occupational strain; Empirical evidence, operationalization, and real-world application of Karasek's Job Demand-Control-Support model of occupational strain
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Karasek's Job Demand-Control-Support model of occupational strain* (verified via 10-item post-reading MCQ).
+  - **Part 14: Job Demands-Resources (JD-R) model: health impairment vs motivation**
+    - *Topics:* Job Demands-Resources (JD-R) model; Applied & methodological implications of job demands-resources (jd-r) model
+    - *Subtopics:* health impairment; motivation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Job Demands-Resources (JD-R) model: health impairment vs motivation* (verified via 10-item post-reading MCQ).
+  - **Part 15: Burnout triad: emotional exhaustion, cynicism, reduced efficacy**
+    - *Topics:* Burnout triad; Applied & methodological implications of burnout triad
+    - *Subtopics:* emotional exhaustion; cynicism; reduced efficacy
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Burnout triad: emotional exhaustion, cynicism, reduced efficacy* (verified via 10-item post-reading MCQ).
+  - **Part 16: Work-family conflict versus work-family enrichment**
+    - *Topics:* Conceptual definition and assumptions of Work-family conflict; Conceptual definition and assumptions of work-family enrichment; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Work-family conflict; Core mechanisms of work-family enrichment; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Work-family conflict versus work-family enrichment* (verified via 10-item post-reading MCQ).
+  - **Part 17: Organizational interventions for burnout and psychological recovery**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Organizational interventions for burnout and psychological recovery; Empirical evidence, operationalization, and real-world application of Organizational interventions for burnout and psychological recovery
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Organizational interventions for burnout and psychological recovery* (verified via 10-item post-reading MCQ).
+
+### Unit 6: Recruitment, Realistic Job Previews, and Candidate Experience
+- **Stage & Progression:** Stage 2 (Personnel Selection, Recruitment, and Legal Foundations — Beginner to intermediate / Conceptual Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Recruitment, Realistic Job Previews, and Candidate Experience* within Industrial & Organizational Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 5 and mastery of earlier Stage 1–2 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Recruitment, Realistic Job Previews, and Candidate Experience* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world industrial & organizational psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 5 (where applicable). Feeds directly into Unit 7.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Internal versus external recruitment sourcing channels**
+    - *Topics:* Conceptual definition and assumptions of Internal; Conceptual definition and assumptions of external recruitment sourcing channels; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Internal; Core mechanisms of external recruitment sourcing channels; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Internal versus external recruitment sourcing channels* (verified via 10-item post-reading MCQ).
+  - **Part 02: Employee referrals, social media, and algorithmic job matching**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Employee referrals, social media, and algorithmic job matching; Empirical evidence, operationalization, and real-world application of Employee referrals, social media, and algorithmic job matching
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Employee referrals, social media, and algorithmic job matching* (verified via 10-item post-reading MCQ).
+  - **Part 03: Employer branding and person-organization (P-O) fit signaling**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Employer branding and person-organization (P-O) fit signaling; Empirical evidence, operationalization, and real-world application of Employer branding and person-organization (P-O) fit signaling
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Employer branding and person-organization (P-O) fit signaling* (verified via 10-item post-reading MCQ).
+  - **Part 04: Realistic Job Previews (RJPs): inoculating expectations to cut turnover**
+    - *Topics:* Realistic Job Previews (RJPs); Applied & methodological implications of realistic job previews (rjps)
+    - *Subtopics:* inoculating expectations to cut turnover; Empirical evidence and boundary conditions of realistic job previews (rjps)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Realistic Job Previews (RJPs): inoculating expectations to cut turnover* (verified via 10-item post-reading MCQ).
+  - **Part 05: Applicant reactions theory (Gilliland): procedural justice in hiring**
+    - *Topics:* Applicant reactions theory (Gilliland); Applied & methodological implications of applicant reactions theory (gilliland)
+    - *Subtopics:* procedural justice in hiring; Empirical evidence and boundary conditions of applicant reactions theory (gilliland)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Applicant reactions theory (Gilliland): procedural justice in hiring* (verified via 10-item post-reading MCQ).
+  - **Part 06: Face validity, opportunity to perform, and timely feedback**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Face validity, opportunity to perform, and timely feedback; Empirical evidence, operationalization, and real-world application of Face validity, opportunity to perform, and timely feedback
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Face validity, opportunity to perform, and timely feedback* (verified via 10-item post-reading MCQ).
+  - **Part 07: Candidate withdrawal from overly long or invasive selection hurdles**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Candidate withdrawal from overly long or invasive selection hurdles; Empirical evidence, operationalization, and real-world application of Candidate withdrawal from overly long or invasive selection hurdles
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Candidate withdrawal from overly long or invasive selection hurdles* (verified via 10-item post-reading MCQ).
+  - **Part 08: Attracting diverse applicant pools and inclusive job postings**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Attracting diverse applicant pools and inclusive job postings; Empirical evidence, operationalization, and real-world application of Attracting diverse applicant pools and inclusive job postings
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Attracting diverse applicant pools and inclusive job postings* (verified via 10-item post-reading MCQ).
+  - **Part 09: Debiasing job advertisements (gendered language removal)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Debiasing job advertisements (gendered language removal); Empirical evidence, operationalization, and real-world application of Debiasing job advertisements (gendered language removal)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Debiasing job advertisements (gendered language removal)* (verified via 10-item post-reading MCQ).
+  - **Part 10: Structured resume screening and blind application reviews**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Structured resume screening and blind application reviews; Empirical evidence, operationalization, and real-world application of Structured resume screening and blind application reviews
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Structured resume screening and blind application reviews* (verified via 10-item post-reading MCQ).
+  - **Part 11: Recruitment metrics: yield ratios, time-to-fill, cost-per-hire**
+    - *Topics:* Recruitment metrics; Applied & methodological implications of recruitment metrics
+    - *Subtopics:* yield ratios; time-to-fill; cost-per-hire
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Recruitment metrics: yield ratios, time-to-fill, cost-per-hire* (verified via 10-item post-reading MCQ).
+  - **Part 12: Quality of hire longitudinal tracking**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Quality of hire longitudinal tracking; Empirical evidence, operationalization, and real-world application of Quality of hire longitudinal tracking
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Quality of hire longitudinal tracking* (verified via 10-item post-reading MCQ).
+  - **Part 13: Onboarding and organizational socialization tactics (Van Maanen & Schein)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Onboarding and organizational socialization tactics (Van Maanen & Schein); Empirical evidence, operationalization, and real-world application of Onboarding and organizational socialization tactics (Van Maanen & Schein)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Onboarding and organizational socialization tactics (Van Maanen & Schein)* (verified via 10-item post-reading MCQ).
+  - **Part 14: Proactive newcomer information-seeking and mentor pairing**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Proactive newcomer information-seeking and mentor pairing; Empirical evidence, operationalization, and real-world application of Proactive newcomer information-seeking and mentor pairing
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Proactive newcomer information-seeking and mentor pairing* (verified via 10-item post-reading MCQ).
+  - **Part 15: Pre-boarding engagement and early 90-day turnover prevention**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Pre-boarding engagement and early 90-day turnover prevention; Empirical evidence, operationalization, and real-world application of Pre-boarding engagement and early 90-day turnover prevention
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Pre-boarding engagement and early 90-day turnover prevention* (verified via 10-item post-reading MCQ).
+  - **Part 16: Managing rejected applicants to protect brand reputation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Managing rejected applicants to protect brand reputation; Empirical evidence, operationalization, and real-world application of Managing rejected applicants to protect brand reputation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Managing rejected applicants to protect brand reputation* (verified via 10-item post-reading MCQ).
+  - **Part 17: Global and remote recruitment compliance challenges**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Global and remote recruitment compliance challenges; Empirical evidence, operationalization, and real-world application of Global and remote recruitment compliance challenges
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Global and remote recruitment compliance challenges* (verified via 10-item post-reading MCQ).
+
+### Unit 7: Personnel Selection Predictors and Validity
+- **Stage & Progression:** Stage 2 (Personnel Selection, Recruitment, and Legal Foundations — Beginner to intermediate / Conceptual Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Personnel Selection Predictors and Validity* within Industrial & Organizational Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 6 and mastery of earlier Stage 1–2 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Personnel Selection Predictors and Validity* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world industrial & organizational psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 6 (where applicable). Feeds directly into Unit 8.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: General Mental Ability (g) as a top predictor of training and job performance**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of General Mental Ability (g) as a top predictor of training and job performance; Empirical evidence, operationalization, and real-world application of General Mental Ability (g) as a top predictor of training and job performance
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *General Mental Ability (g) as a top predictor of training and job performance* (verified via 10-item post-reading MCQ).
+  - **Part 02: Specific cognitive abilities versus g debate**
+    - *Topics:* Conceptual definition and assumptions of Specific cognitive abilities; Conceptual definition and assumptions of g debate; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Specific cognitive abilities; Core mechanisms of g debate; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Specific cognitive abilities versus g debate* (verified via 10-item post-reading MCQ).
+  - **Part 03: Big Five personality traits in selection (Conscientiousness generalizability)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Big Five personality traits in selection (Conscientiousness generalizability); Empirical evidence, operationalization, and real-world application of Big Five personality traits in selection (Conscientiousness generalizability)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Big Five personality traits in selection (Conscientiousness generalizability)* (verified via 10-item post-reading MCQ).
+  - **Part 04: Emotional intelligence and integrity tests (overt vs personality-based)**
+    - *Topics:* Conceptual definition and assumptions of Emotional intelligence and integrity tests (overt; Conceptual definition and assumptions of personality-based); Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Emotional intelligence and integrity tests (overt; Core mechanisms of personality-based); Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Emotional intelligence and integrity tests (overt vs personality-based)* (verified via 10-item post-reading MCQ).
+  - **Part 05: Faking and impression management on non-cognitive self-reports**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Faking and impression management on non-cognitive self-reports; Empirical evidence, operationalization, and real-world application of Faking and impression management on non-cognitive self-reports
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Faking and impression management on non-cognitive self-reports* (verified via 10-item post-reading MCQ).
+  - **Part 06: Biodata (biographical information blanks) empirical keying**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Biodata (biographical information blanks) empirical keying; Empirical evidence, operationalization, and real-world application of Biodata (biographical information blanks) empirical keying
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Biodata (biographical information blanks) empirical keying* (verified via 10-item post-reading MCQ).
+  - **Part 07: Structured versus unstructured employment interviews**
+    - *Topics:* Conceptual definition and assumptions of Structured; Conceptual definition and assumptions of unstructured employment interviews; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Structured; Core mechanisms of unstructured employment interviews; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Structured versus unstructured employment interviews* (verified via 10-item post-reading MCQ).
+  - **Part 08: Behavioral (past-oriented) vs situational (future-oriented) interview questions**
+    - *Topics:* Conceptual definition and assumptions of Behavioral (past-oriented); Conceptual definition and assumptions of situational (future-oriented) interview questions; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Behavioral (past-oriented); Core mechanisms of situational (future-oriented) interview questions; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Behavioral (past-oriented) vs situational (future-oriented) interview questions* (verified via 10-item post-reading MCQ).
+  - **Part 09: Standardized scoring rubrics and panel calibration in interviews**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Standardized scoring rubrics and panel calibration in interviews; Empirical evidence, operationalization, and real-world application of Standardized scoring rubrics and panel calibration in interviews
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Standardized scoring rubrics and panel calibration in interviews* (verified via 10-item post-reading MCQ).
+  - **Part 10: Work sample tests and high-fidelity job simulations**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Work sample tests and high-fidelity job simulations; Empirical evidence, operationalization, and real-world application of Work sample tests and high-fidelity job simulations
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Work sample tests and high-fidelity job simulations* (verified via 10-item post-reading MCQ).
+  - **Part 11: Situational Judgment Tests (SJTs) for interpersonal/managerial judgment**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Situational Judgment Tests (SJTs) for interpersonal/managerial judgment; Empirical evidence, operationalization, and real-world application of Situational Judgment Tests (SJTs) for interpersonal/managerial judgment
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Situational Judgment Tests (SJTs) for interpersonal/managerial judgment* (verified via 10-item post-reading MCQ).
+  - **Part 12: Assessment Centers: in-basket, leaderless group discussion, role-play**
+    - *Topics:* Assessment Centers; Applied & methodological implications of assessment centers
+    - *Subtopics:* in-basket; leaderless group discussion; role-play
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Assessment Centers: in-basket, leaderless group discussion, role-play* (verified via 10-item post-reading MCQ).
+  - **Part 13: Physical ability tests and job-relatedness requirements**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Physical ability tests and job-relatedness requirements; Empirical evidence, operationalization, and real-world application of Physical ability tests and job-relatedness requirements
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Physical ability tests and job-relatedness requirements* (verified via 10-item post-reading MCQ).
+  - **Part 14: Reference checks, background checks, and social media screening risks**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Reference checks, background checks, and social media screening risks; Empirical evidence, operationalization, and real-world application of Reference checks, background checks, and social media screening risks
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Reference checks, background checks, and social media screening risks* (verified via 10-item post-reading MCQ).
+  - **Part 15: Graphology, astrology, and debunked pseudoscientific selection tools**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Graphology, astrology, and debunked pseudoscientific selection tools; Empirical evidence, operationalization, and real-world application of Graphology, astrology, and debunked pseudoscientific selection tools
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Graphology, astrology, and debunked pseudoscientific selection tools* (verified via 10-item post-reading MCQ).
+  - **Part 16: Incremental validity: combining cognitive ability with structured interviews**
+    - *Topics:* Incremental validity; Applied & methodological implications of incremental validity
+    - *Subtopics:* combining cognitive ability with structured interviews; Empirical evidence and boundary conditions of incremental validity
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Incremental validity: combining cognitive ability with structured interviews* (verified via 10-item post-reading MCQ).
+  - **Part 17: Schmidt and Hunter meta-analytic validity summaries**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Schmidt and Hunter meta-analytic validity summaries; Empirical evidence, operationalization, and real-world application of Schmidt and Hunter meta-analytic validity summaries
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Schmidt and Hunter meta-analytic validity summaries* (verified via 10-item post-reading MCQ).
+
+### Unit 8: Selection Decision Models, Utility, and Adverse Impact
+- **Stage & Progression:** Stage 2 (Personnel Selection, Recruitment, and Legal Foundations — Beginner to intermediate / Conceptual Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Selection Decision Models, Utility, and Adverse Impact* within Industrial & Organizational Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 7 and mastery of earlier Stage 1–2 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Selection Decision Models, Utility, and Adverse Impact* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world industrial & organizational psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 7 (where applicable). Feeds directly into Unit 9.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Multiple regression (compensatory) versus multiple hurdles (non-compensatory)**
+    - *Topics:* Conceptual definition and assumptions of Multiple regression (compensatory); Conceptual definition and assumptions of multiple hurdles (non-compensatory); Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Multiple regression (compensatory); Core mechanisms of multiple hurdles (non-compensatory); Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Multiple regression (compensatory) versus multiple hurdles (non-compensatory)* (verified via 10-item post-reading MCQ).
+  - **Part 02: Hybrid selection systems and minimum competency cutoffs**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Hybrid selection systems and minimum competency cutoffs; Empirical evidence, operationalization, and real-world application of Hybrid selection systems and minimum competency cutoffs
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Hybrid selection systems and minimum competency cutoffs* (verified via 10-item post-reading MCQ).
+  - **Part 03: Top-down ranking versus banding (fixed and sliding bands)**
+    - *Topics:* Conceptual definition and assumptions of Top-down ranking; Conceptual definition and assumptions of banding (fixed and sliding bands); Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Top-down ranking; Core mechanisms of banding (fixed and sliding bands); Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Top-down ranking versus banding (fixed and sliding bands)* (verified via 10-item post-reading MCQ).
+  - **Part 04: Taylor-Russell tables: base rate, selection ratio, and validity**
+    - *Topics:* Taylor-Russell tables; Applied & methodological implications of taylor-russell tables
+    - *Subtopics:* base rate; selection ratio; validity
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Taylor-Russell tables: base rate, selection ratio, and validity* (verified via 10-item post-reading MCQ).
+  - **Part 05: Brogden-Cronbach-Gleser utility analysis formula (dollar value of selection)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Brogden-Cronbach-Gleser utility analysis formula (dollar value of selection); Empirical evidence, operationalization, and real-world application of Brogden-Cronbach-Gleser utility analysis formula (dollar value of selection)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Brogden-Cronbach-Gleser utility analysis formula (dollar value of selection)* (verified via 10-item post-reading MCQ).
+  - **Part 06: Estimating SDy (standard deviation of job performance in dollars)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Estimating SDy (standard deviation of job performance in dollars); Empirical evidence, operationalization, and real-world application of Estimating SDy (standard deviation of job performance in dollars)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Estimating SDy (standard deviation of job performance in dollars)* (verified via 10-item post-reading MCQ).
+  - **Part 07: False positives versus false negatives in hiring decisions**
+    - *Topics:* Conceptual definition and assumptions of False positives; Conceptual definition and assumptions of false negatives in hiring decisions; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of False positives; Core mechanisms of false negatives in hiring decisions; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *False positives versus false negatives in hiring decisions* (verified via 10-item post-reading MCQ).
+  - **Part 08: Cross-validation and shrinkage of empirical selection weights**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cross-validation and shrinkage of empirical selection weights; Empirical evidence, operationalization, and real-world application of Cross-validation and shrinkage of empirical selection weights
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cross-validation and shrinkage of empirical selection weights* (verified via 10-item post-reading MCQ).
+  - **Part 09: Synthetic validity and validity generalization (meta-analytic transportability)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Synthetic validity and validity generalization (meta-analytic transportability); Empirical evidence, operationalization, and real-world application of Synthetic validity and validity generalization (meta-analytic transportability)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Synthetic validity and validity generalization (meta-analytic transportability)* (verified via 10-item post-reading MCQ).
+  - **Part 10: Protected classes under US Title VII, ADA, and ADEA**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Protected classes under US Title VII, ADA, and ADEA; Empirical evidence, operationalization, and real-world application of Protected classes under US Title VII, ADA, and ADEA
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Protected classes under US Title VII, ADA, and ADEA* (verified via 10-item post-reading MCQ).
+  - **Part 11: Disparate treatment (intentional) versus disparate impact (adverse impact)**
+    - *Topics:* Conceptual definition and assumptions of Disparate treatment (intentional); Conceptual definition and assumptions of disparate impact (adverse impact); Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Disparate treatment (intentional); Core mechanisms of disparate impact (adverse impact); Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Disparate treatment (intentional) versus disparate impact (adverse impact)* (verified via 10-item post-reading MCQ).
+  - **Part 12: Four-fifths (80%) rule for detecting adverse impact**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Four-fifths (80%) rule for detecting adverse impact; Empirical evidence, operationalization, and real-world application of Four-fifths (80%) rule for detecting adverse impact
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Four-fifths (80%) rule for detecting adverse impact* (verified via 10-item post-reading MCQ).
+  - **Part 13: Statistical significance tests of adverse impact (Fisher's exact, Z-test)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Statistical significance tests of adverse impact (Fisher's exact, Z-test); Empirical evidence, operationalization, and real-world application of Statistical significance tests of adverse impact (Fisher's exact, Z-test)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Statistical significance tests of adverse impact (Fisher's exact, Z-test)* (verified via 10-item post-reading MCQ).
+  - **Part 14: Uniform Guidelines on Employee Selection Procedures (1978)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Uniform Guidelines on Employee Selection Procedures (1978); Empirical evidence, operationalization, and real-world application of Uniform Guidelines on Employee Selection Procedures (1978)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Uniform Guidelines on Employee Selection Procedures (1978)* (verified via 10-item post-reading MCQ).
+  - **Part 15: Differential validity and differential prediction (Cleary model)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Differential validity and differential prediction (Cleary model); Empirical evidence, operationalization, and real-world application of Differential validity and differential prediction (Cleary model)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Differential validity and differential prediction (Cleary model)* (verified via 10-item post-reading MCQ).
+  - **Part 16: Diversity-validity dilemma and strategies to reduce subgroup differences**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Diversity-validity dilemma and strategies to reduce subgroup differences; Empirical evidence, operationalization, and real-world application of Diversity-validity dilemma and strategies to reduce subgroup differences
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Diversity-validity dilemma and strategies to reduce subgroup differences* (verified via 10-item post-reading MCQ).
+  - **Part 17: Reasonable accommodations under ADA in selection testing**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Reasonable accommodations under ADA in selection testing; Empirical evidence, operationalization, and real-world application of Reasonable accommodations under ADA in selection testing
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Reasonable accommodations under ADA in selection testing* (verified via 10-item post-reading MCQ).
+
+### Unit 9: Training Needs Analysis, Design, and Delivery
+- **Stage & Progression:** Stage 2 (Personnel Selection, Recruitment, and Legal Foundations — Beginner to intermediate / Conceptual Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Training Needs Analysis, Design, and Delivery* within Industrial & Organizational Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 8 and mastery of earlier Stage 1–2 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Training Needs Analysis, Design, and Delivery* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world industrial & organizational psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 8 (where applicable). Feeds directly into Unit 10.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Instructional Systems Design (ADDIE) framework in organizations**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Instructional Systems Design (ADDIE) framework in organizations; Empirical evidence, operationalization, and real-world application of Instructional Systems Design (ADDIE) framework in organizations
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Instructional Systems Design (ADDIE) framework in organizations* (verified via 10-item post-reading MCQ).
+  - **Part 02: Needs assessment: organizational, task, and person analysis**
+    - *Topics:* Needs assessment; Applied & methodological implications of needs assessment
+    - *Subtopics:* organizational; task; person analysis
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Needs assessment: organizational, task, and person analysis* (verified via 10-item post-reading MCQ).
+  - **Part 03: Demographic and readiness assessment of adult trainees**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Demographic and readiness assessment of adult trainees; Empirical evidence, operationalization, and real-world application of Demographic and readiness assessment of adult trainees
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Demographic and readiness assessment of adult trainees* (verified via 10-item post-reading MCQ).
+  - **Part 04: Writing behavioral learning objectives (condition, behavior, standard)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Writing behavioral learning objectives (condition, behavior, standard); Empirical evidence, operationalization, and real-world application of Writing behavioral learning objectives (condition, behavior, standard)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Writing behavioral learning objectives (condition, behavior, standard)* (verified via 10-item post-reading MCQ).
+  - **Part 05: Whole versus part practice and massed versus spaced training**
+    - *Topics:* Conceptual definition and assumptions of Whole; Conceptual definition and assumptions of part practice and massed; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Whole; Core mechanisms of part practice and massed; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Whole versus part practice and massed versus spaced training* (verified via 10-item post-reading MCQ).
+  - **Part 06: Active learning, error-management training, and guided discovery**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Active learning, error-management training, and guided discovery; Empirical evidence, operationalization, and real-world application of Active learning, error-management training, and guided discovery
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Active learning, error-management training, and guided discovery* (verified via 10-item post-reading MCQ).
+  - **Part 07: Overlearning and cognitive load principles in technical training**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Overlearning and cognitive load principles in technical training; Empirical evidence, operationalization, and real-world application of Overlearning and cognitive load principles in technical training
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Overlearning and cognitive load principles in technical training* (verified via 10-item post-reading MCQ).
+  - **Part 08: Behavioral modeling training (observation, rehearsal, feedback)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Behavioral modeling training (observation, rehearsal, feedback); Empirical evidence, operationalization, and real-world application of Behavioral modeling training (observation, rehearsal, feedback)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Behavioral modeling training (observation, rehearsal, feedback)* (verified via 10-item post-reading MCQ).
+  - **Part 09: On-the-job training (OJT), apprenticeships, and job rotation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of On-the-job training (OJT), apprenticeships, and job rotation; Empirical evidence, operationalization, and real-world application of On-the-job training (OJT), apprenticeships, and job rotation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *On-the-job training (OJT), apprenticeships, and job rotation* (verified via 10-item post-reading MCQ).
+  - **Part 10: Simulation, VR/AR, and gamified corporate training**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Simulation, VR/AR, and gamified corporate training; Empirical evidence, operationalization, and real-world application of Simulation, VR/AR, and gamified corporate training
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Simulation, VR/AR, and gamified corporate training* (verified via 10-item post-reading MCQ).
+  - **Part 11: E-learning, microlearning, and self-paced LMS effectiveness**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of E-learning, microlearning, and self-paced LMS effectiveness; Empirical evidence, operationalization, and real-world application of E-learning, microlearning, and self-paced LMS effectiveness
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *E-learning, microlearning, and self-paced LMS effectiveness* (verified via 10-item post-reading MCQ).
+  - **Part 12: Cross-cultural and expatriate pre-departure training**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cross-cultural and expatriate pre-departure training; Empirical evidence, operationalization, and real-world application of Cross-cultural and expatriate pre-departure training
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cross-cultural and expatriate pre-departure training* (verified via 10-item post-reading MCQ).
+  - **Part 13: Diversity, equity, and inclusion (DEI) training evidence and pitfalls**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Diversity, equity, and inclusion (DEI) training evidence and pitfalls; Empirical evidence, operationalization, and real-world application of Diversity, equity, and inclusion (DEI) training evidence and pitfalls
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Diversity, equity, and inclusion (DEI) training evidence and pitfalls* (verified via 10-item post-reading MCQ).
+  - **Part 14: Leadership development programs and executive coaching**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Leadership development programs and executive coaching; Empirical evidence, operationalization, and real-world application of Leadership development programs and executive coaching
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Leadership development programs and executive coaching* (verified via 10-item post-reading MCQ).
+  - **Part 15: Transfer of training: near transfer vs far transfer**
+    - *Topics:* Transfer of training; Applied & methodological implications of transfer of training
+    - *Subtopics:* near transfer; far transfer
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Transfer of training: near transfer vs far transfer* (verified via 10-item post-reading MCQ).
+  - **Part 16: Transfer climate: supervisor support, peer support, opportunity to perform**
+    - *Topics:* Transfer climate; Applied & methodological implications of transfer climate
+    - *Subtopics:* supervisor support; peer support; opportunity to perform
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Transfer climate: supervisor support, peer support, opportunity to perform* (verified via 10-item post-reading MCQ).
+  - **Part 17: Relapse prevention and post-training goal setting**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Relapse prevention and post-training goal setting; Empirical evidence, operationalization, and real-world application of Relapse prevention and post-training goal setting
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Relapse prevention and post-training goal setting* (verified via 10-item post-reading MCQ).
+
+### Unit 10: Training Evaluation and Experimental Field Designs
+- **Stage & Progression:** Stage 2 (Personnel Selection, Recruitment, and Legal Foundations — Beginner to intermediate / Conceptual Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Training Evaluation and Experimental Field Designs* within Industrial & Organizational Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 9 and mastery of earlier Stage 1–2 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Training Evaluation and Experimental Field Designs* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world industrial & organizational psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 9 (where applicable). Feeds directly into Unit 11.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Kirkpatrick's four-level taxonomy: Reaction, Learning, Behavior, Results**
+    - *Topics:* Kirkpatrick's four-level taxonomy; Applied & methodological implications of kirkpatrick's four-level taxonomy
+    - *Subtopics:* Reaction; Learning; Behavior; Results
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Kirkpatrick's four-level taxonomy: Reaction, Learning, Behavior, Results* (verified via 10-item post-reading MCQ).
+  - **Part 02: Utility versus affective trainee reactions (weak link to learning)**
+    - *Topics:* Conceptual definition and assumptions of Utility; Conceptual definition and assumptions of affective trainee reactions (weak link to learning); Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Utility; Core mechanisms of affective trainee reactions (weak link to learning); Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Utility versus affective trainee reactions (weak link to learning)* (verified via 10-item post-reading MCQ).
+  - **Part 03: Assessing declarative, procedural, and strategic knowledge gains**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Assessing declarative, procedural, and strategic knowledge gains; Empirical evidence, operationalization, and real-world application of Assessing declarative, procedural, and strategic knowledge gains
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Assessing declarative, procedural, and strategic knowledge gains* (verified via 10-item post-reading MCQ).
+  - **Part 04: Measuring on-the-job behavioral transfer via supervisor/peer ratings**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Measuring on-the-job behavioral transfer via supervisor/peer ratings; Empirical evidence, operationalization, and real-world application of Measuring on-the-job behavioral transfer via supervisor/peer ratings
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Measuring on-the-job behavioral transfer via supervisor/peer ratings* (verified via 10-item post-reading MCQ).
+  - **Part 05: Phillips's Level 5: Return on Investment (ROI) in training**
+    - *Topics:* Phillips's Level 5; Applied & methodological implications of phillips's level 5
+    - *Subtopics:* Return on Investment (ROI) in training; Empirical evidence and boundary conditions of phillips's level 5
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Phillips's Level 5: Return on Investment (ROI) in training* (verified via 10-item post-reading MCQ).
+  - **Part 06: Post-test only vs pretest-posttest control group field designs**
+    - *Topics:* Conceptual definition and assumptions of Post-test only; Conceptual definition and assumptions of pretest-posttest control group field designs; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Post-test only; Core mechanisms of pretest-posttest control group field designs; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Post-test only vs pretest-posttest control group field designs* (verified via 10-item post-reading MCQ).
+  - **Part 07: Solomon four-group design for controlling pretest sensitization**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Solomon four-group design for controlling pretest sensitization; Empirical evidence, operationalization, and real-world application of Solomon four-group design for controlling pretest sensitization
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Solomon four-group design for controlling pretest sensitization* (verified via 10-item post-reading MCQ).
+  - **Part 08: Quasi-experimental interrupted time-series in organizations**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Quasi-experimental interrupted time-series in organizations; Empirical evidence, operationalization, and real-world application of Quasi-experimental interrupted time-series in organizations
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Quasi-experimental interrupted time-series in organizations* (verified via 10-item post-reading MCQ).
+  - **Part 09: Addressing contamination and diffusion of treatment across teams**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Addressing contamination and diffusion of treatment across teams; Empirical evidence, operationalization, and real-world application of Addressing contamination and diffusion of treatment across teams
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Addressing contamination and diffusion of treatment across teams* (verified via 10-item post-reading MCQ).
+  - **Part 10: Reaction-shift bias (alpha, beta, gamma change) in self-reports**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Reaction-shift bias (alpha, beta, gamma change) in self-reports; Empirical evidence, operationalization, and real-world application of Reaction-shift bias (alpha, beta, gamma change) in self-reports
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Reaction-shift bias (alpha, beta, gamma change) in self-reports* (verified via 10-item post-reading MCQ).
+  - **Part 11: Utility analysis of training interventions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Utility analysis of training interventions; Empirical evidence, operationalization, and real-world application of Utility analysis of training interventions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Utility analysis of training interventions* (verified via 10-item post-reading MCQ).
+  - **Part 12: Cost-benefit analysis and break-even calculations**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cost-benefit analysis and break-even calculations; Empirical evidence, operationalization, and real-world application of Cost-benefit analysis and break-even calculations
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cost-benefit analysis and break-even calculations* (verified via 10-item post-reading MCQ).
+  - **Part 13: Dashboarding learning analytics for executive stakeholders**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Dashboarding learning analytics for executive stakeholders; Empirical evidence, operationalization, and real-world application of Dashboarding learning analytics for executive stakeholders
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Dashboarding learning analytics for executive stakeholders* (verified via 10-item post-reading MCQ).
+  - **Part 14: Evaluating informal learning and communities of practice**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Evaluating informal learning and communities of practice; Empirical evidence, operationalization, and real-world application of Evaluating informal learning and communities of practice
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evaluating informal learning and communities of practice* (verified via 10-item post-reading MCQ).
+  - **Part 15: Longitudinal decay of untrained skills**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Longitudinal decay of untrained skills; Empirical evidence, operationalization, and real-world application of Longitudinal decay of untrained skills
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Longitudinal decay of untrained skills* (verified via 10-item post-reading MCQ).
+  - **Part 16: Continuous learning cultures and psychological safety for errors**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Continuous learning cultures and psychological safety for errors; Empirical evidence, operationalization, and real-world application of Continuous learning cultures and psychological safety for errors
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Continuous learning cultures and psychological safety for errors* (verified via 10-item post-reading MCQ).
+  - **Part 17: Reporting training evaluation outcomes transparently**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Reporting training evaluation outcomes transparently; Empirical evidence, operationalization, and real-world application of Reporting training evaluation outcomes transparently
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Reporting training evaluation outcomes transparently* (verified via 10-item post-reading MCQ).
+
+### Unit 11: Leadership Theories: Traits, Behaviors, and Contingencies
+- **Stage & Progression:** Stage 3 (Leadership, Teams, Power, and Organizational Culture — Intermediate / Technical Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Leadership Theories: Traits, Behaviors, and Contingencies* within Industrial & Organizational Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 10 and mastery of earlier Stage 2–3 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Leadership Theories: Traits, Behaviors, and Contingencies* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world industrial & organizational psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 10 (where applicable). Feeds directly into Unit 12.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Distinguishing formal management from emergent leadership**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Distinguishing formal management from emergent leadership; Empirical evidence, operationalization, and real-world application of Distinguishing formal management from emergent leadership
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Distinguishing formal management from emergent leadership* (verified via 10-item post-reading MCQ).
+  - **Part 02: Trait approaches: Big Five, intelligence, dominance, self-monitoring**
+    - *Topics:* Trait approaches; Applied & methodological implications of trait approaches
+    - *Subtopics:* Big Five; intelligence; dominance; self-monitoring
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Trait approaches: Big Five, intelligence, dominance, self-monitoring* (verified via 10-item post-reading MCQ).
+  - **Part 03: Ohio State (Initiating Structure, Consideration) and Michigan studies**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ohio State (Initiating Structure, Consideration) and Michigan studies; Empirical evidence, operationalization, and real-world application of Ohio State (Initiating Structure, Consideration) and Michigan studies
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ohio State (Initiating Structure, Consideration) and Michigan studies* (verified via 10-item post-reading MCQ).
+  - **Part 04: Blake and Mouton's Managerial Grid critiques**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Blake and Mouton's Managerial Grid critiques; Empirical evidence, operationalization, and real-world application of Blake and Mouton's Managerial Grid critiques
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Blake and Mouton's Managerial Grid critiques* (verified via 10-item post-reading MCQ).
+  - **Part 05: Fiedler's Contingency Model (LPC score and situational favorableness)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Fiedler's Contingency Model (LPC score and situational favorableness); Empirical evidence, operationalization, and real-world application of Fiedler's Contingency Model (LPC score and situational favorableness)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Fiedler's Contingency Model (LPC score and situational favorableness)* (verified via 10-item post-reading MCQ).
+  - **Part 06: House's Path-Goal Theory (directive, supportive, participative, achievement)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of House's Path-Goal Theory (directive, supportive, participative, achievement); Empirical evidence, operationalization, and real-world application of House's Path-Goal Theory (directive, supportive, participative, achievement)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *House's Path-Goal Theory (directive, supportive, participative, achievement)* (verified via 10-item post-reading MCQ).
+  - **Part 07: Hersey and Blanchard's Situational Leadership empirical gaps**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Hersey and Blanchard's Situational Leadership empirical gaps; Empirical evidence, operationalization, and real-world application of Hersey and Blanchard's Situational Leadership empirical gaps
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Hersey and Blanchard's Situational Leadership empirical gaps* (verified via 10-item post-reading MCQ).
+  - **Part 08: Vroom-Yetton-Jago normative decision-making model**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Vroom-Yetton-Jago normative decision-making model; Empirical evidence, operationalization, and real-world application of Vroom-Yetton-Jago normative decision-making model
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Vroom-Yetton-Jago normative decision-making model* (verified via 10-item post-reading MCQ).
+  - **Part 09: Leader-Member Exchange (LMX) theory: in-group vs out-group dyads**
+    - *Topics:* Leader-Member Exchange (LMX) theory; Applied & methodological implications of leader-member exchange (lmx) theory
+    - *Subtopics:* in-group; out-group dyads
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Leader-Member Exchange (LMX) theory: in-group vs out-group dyads* (verified via 10-item post-reading MCQ).
+  - **Part 10: LMX differentiation effects on team fairness and performance**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of LMX differentiation effects on team fairness and performance; Empirical evidence, operationalization, and real-world application of LMX differentiation effects on team fairness and performance
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *LMX differentiation effects on team fairness and performance* (verified via 10-item post-reading MCQ).
+  - **Part 11: Implicit leadership theories and romance of leadership**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Implicit leadership theories and romance of leadership; Empirical evidence, operationalization, and real-world application of Implicit leadership theories and romance of leadership
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Implicit leadership theories and romance of leadership* (verified via 10-item post-reading MCQ).
+  - **Part 12: Gender and leadership: role congruity theory and glass cliff**
+    - *Topics:* Gender and leadership; Applied & methodological implications of gender and leadership
+    - *Subtopics:* role congruity theory; glass cliff
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Gender and leadership: role congruity theory and glass cliff* (verified via 10-item post-reading MCQ).
+  - **Part 13: Substitutes for leadership (Kerr & Jermier) neutralizing formal leaders**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Substitutes for leadership (Kerr & Jermier) neutralizing formal leaders; Empirical evidence, operationalization, and real-world application of Substitutes for leadership (Kerr & Jermier) neutralizing formal leaders
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Substitutes for leadership (Kerr & Jermier) neutralizing formal leaders* (verified via 10-item post-reading MCQ).
+  - **Part 14: Shared and distributed leadership in flat organizations**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Shared and distributed leadership in flat organizations; Empirical evidence, operationalization, and real-world application of Shared and distributed leadership in flat organizations
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Shared and distributed leadership in flat organizations* (verified via 10-item post-reading MCQ).
+  - **Part 15: Cross-cultural leadership (GLOBE project dimensions)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cross-cultural leadership (GLOBE project dimensions); Empirical evidence, operationalization, and real-world application of Cross-cultural leadership (GLOBE project dimensions)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cross-cultural leadership (GLOBE project dimensions)* (verified via 10-item post-reading MCQ).
+  - **Part 16: Destructive leadership, abusive supervision, and dark triad leaders**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Destructive leadership, abusive supervision, and dark triad leaders; Empirical evidence, operationalization, and real-world application of Destructive leadership, abusive supervision, and dark triad leaders
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Destructive leadership, abusive supervision, and dark triad leaders* (verified via 10-item post-reading MCQ).
+  - **Part 17: Meta-analytic evidence comparing leadership styles**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Meta-analytic evidence comparing leadership styles; Empirical evidence, operationalization, and real-world application of Meta-analytic evidence comparing leadership styles
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Meta-analytic evidence comparing leadership styles* (verified via 10-item post-reading MCQ).
+
+### Unit 12: Transformational, Authentic, Ethical, and Servant Leadership
+- **Stage & Progression:** Stage 3 (Leadership, Teams, Power, and Organizational Culture — Intermediate / Technical Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Transformational, Authentic, Ethical, and Servant Leadership* within Industrial & Organizational Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 11 and mastery of earlier Stage 2–3 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Transformational, Authentic, Ethical, and Servant Leadership* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world industrial & organizational psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 11 (where applicable). Feeds directly into Unit 13.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Burns and Bass: transactional (contingent reward, MBE) vs transformational**
+    - *Topics:* Burns and Bass; Applied & methodological implications of burns and bass
+    - *Subtopics:* transactional (contingent reward; MBE); transformational
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Burns and Bass: transactional (contingent reward, MBE) vs transformational* (verified via 10-item post-reading MCQ).
+  - **Part 02: Four I's: idealized influence, inspirational motivation, intellectual stimulation, individualized consideration**
+    - *Topics:* Four I's; Applied & methodological implications of four i's
+    - *Subtopics:* idealized influence; inspirational motivation; intellectual stimulation; individualized consideration
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Four I's: idealized influence, inspirational motivation, intellectual stimulation, individualized consideration* (verified via 10-item post-reading MCQ).
+  - **Part 03: Multifactor Leadership Questionnaire (MLQ) and construct overlap critiques**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Multifactor Leadership Questionnaire (MLQ) and construct overlap critiques; Empirical evidence, operationalization, and real-world application of Multifactor Leadership Questionnaire (MLQ) and construct overlap critiques
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Multifactor Leadership Questionnaire (MLQ) and construct overlap critiques* (verified via 10-item post-reading MCQ).
+  - **Part 04: Augmentation effect of transformational leadership over transactional**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Augmentation effect of transformational leadership over transactional; Empirical evidence, operationalization, and real-world application of Augmentation effect of transformational leadership over transactional
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Augmentation effect of transformational leadership over transactional* (verified via 10-item post-reading MCQ).
+  - **Part 05: Charismatic leadership (House, Conger & Kanungo) and crisis contexts**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Charismatic leadership (House, Conger & Kanungo) and crisis contexts; Empirical evidence, operationalization, and real-world application of Charismatic leadership (House, Conger & Kanungo) and crisis contexts
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Charismatic leadership (House, Conger & Kanungo) and crisis contexts* (verified via 10-item post-reading MCQ).
+  - **Part 06: Authentic leadership: self-awareness, relational transparency, balanced processing**
+    - *Topics:* Authentic leadership; Applied & methodological implications of authentic leadership
+    - *Subtopics:* self-awareness; relational transparency; balanced processing
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Authentic leadership: self-awareness, relational transparency, balanced processing* (verified via 10-item post-reading MCQ).
+  - **Part 07: Ethical leadership: moral person + moral manager (Brown & Trevino)**
+    - *Topics:* Ethical leadership; Applied & methodological implications of ethical leadership
+    - *Subtopics:* moral person + moral manager (Brown & Trevino); Empirical evidence and boundary conditions of ethical leadership
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ethical leadership: moral person + moral manager (Brown & Trevino)* (verified via 10-item post-reading MCQ).
+  - **Part 08: Servant leadership: prioritizing follower growth and community**
+    - *Topics:* Servant leadership; Applied & methodological implications of servant leadership
+    - *Subtopics:* prioritizing follower growth; community
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Servant leadership: prioritizing follower growth and community* (verified via 10-item post-reading MCQ).
+  - **Part 09: Humble leadership and empowering leadership**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Humble leadership and empowering leadership; Empirical evidence, operationalization, and real-world application of Humble leadership and empowering leadership
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Humble leadership and empowering leadership* (verified via 10-item post-reading MCQ).
+  - **Part 10: Van Knippenberg and Sitkin's critique of transformational leadership measurement**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Van Knippenberg and Sitkin's critique of transformational leadership measurement; Empirical evidence, operationalization, and real-world application of Van Knippenberg and Sitkin's critique of transformational leadership measurement
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Van Knippenberg and Sitkin's critique of transformational leadership measurement* (verified via 10-item post-reading MCQ).
+  - **Part 11: Trickle-down effects of ethical and abusive leadership across hierarchy**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Trickle-down effects of ethical and abusive leadership across hierarchy; Empirical evidence, operationalization, and real-world application of Trickle-down effects of ethical and abusive leadership across hierarchy
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Trickle-down effects of ethical and abusive leadership across hierarchy* (verified via 10-item post-reading MCQ).
+  - **Part 12: Leader identity development and transitions to management**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Leader identity development and transitions to management; Empirical evidence, operationalization, and real-world application of Leader identity development and transitions to management
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Leader identity development and transitions to management* (verified via 10-item post-reading MCQ).
+  - **Part 13: Executive succession planning and C-suite derailment factors**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Executive succession planning and C-suite derailment factors; Empirical evidence, operationalization, and real-world application of Executive succession planning and C-suite derailment factors
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Executive succession planning and C-suite derailment factors* (verified via 10-item post-reading MCQ).
+  - **Part 14: Crisis leadership and sensemaking under ambiguity**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Crisis leadership and sensemaking under ambiguity; Empirical evidence, operationalization, and real-world application of Crisis leadership and sensemaking under ambiguity
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Crisis leadership and sensemaking under ambiguity* (verified via 10-item post-reading MCQ).
+  - **Part 15: Leading virtual and hybrid teams across time zones**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Leading virtual and hybrid teams across time zones; Empirical evidence, operationalization, and real-world application of Leading virtual and hybrid teams across time zones
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Leading virtual and hybrid teams across time zones* (verified via 10-item post-reading MCQ).
+  - **Part 16: Measuring leadership effectiveness without single-source bias**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Measuring leadership effectiveness without single-source bias; Empirical evidence, operationalization, and real-world application of Measuring leadership effectiveness without single-source bias
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Measuring leadership effectiveness without single-source bias* (verified via 10-item post-reading MCQ).
+  - **Part 17: Designing evidence-based leadership interventions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Designing evidence-based leadership interventions; Empirical evidence, operationalization, and real-world application of Designing evidence-based leadership interventions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Designing evidence-based leadership interventions* (verified via 10-item post-reading MCQ).
+
+### Unit 13: Group Dynamics, Teams, and Team Effectiveness
+- **Stage & Progression:** Stage 3 (Leadership, Teams, Power, and Organizational Culture — Intermediate / Technical Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Group Dynamics, Teams, and Team Effectiveness* within Industrial & Organizational Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 12 and mastery of earlier Stage 2–3 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Group Dynamics, Teams, and Team Effectiveness* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world industrial & organizational psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 12 (where applicable). Feeds directly into Unit 14.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Distinguishing working groups from interdependent teams**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Distinguishing working groups from interdependent teams; Empirical evidence, operationalization, and real-world application of Distinguishing working groups from interdependent teams
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Distinguishing working groups from interdependent teams* (verified via 10-item post-reading MCQ).
+  - **Part 02: Tuckman's stages vs Gersick's punctuated equilibrium model**
+    - *Topics:* Conceptual definition and assumptions of Tuckman's stages; Conceptual definition and assumptions of Gersick's punctuated equilibrium model; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Tuckman's stages; Core mechanisms of Gersick's punctuated equilibrium model; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Tuckman's stages vs Gersick's punctuated equilibrium model* (verified via 10-item post-reading MCQ).
+  - **Part 03: Input-Process-Output (IPO) and IMOI models of team effectiveness**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Input-Process-Output (IPO) and IMOI models of team effectiveness; Empirical evidence, operationalization, and real-world application of Input-Process-Output (IPO) and IMOI models of team effectiveness
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Input-Process-Output (IPO) and IMOI models of team effectiveness* (verified via 10-item post-reading MCQ).
+  - **Part 04: Team composition: surface-level vs deep-level diversity**
+    - *Topics:* Team composition; Applied & methodological implications of team composition
+    - *Subtopics:* surface-level; deep-level diversity
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Team composition: surface-level vs deep-level diversity* (verified via 10-item post-reading MCQ).
+  - **Part 05: Faultlines (Lau & Murnighan) splitting teams into subgroups**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Faultlines (Lau & Murnighan) splitting teams into subgroups; Empirical evidence, operationalization, and real-world application of Faultlines (Lau & Murnighan) splitting teams into subgroups
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Faultlines (Lau & Murnighan) splitting teams into subgroups* (verified via 10-item post-reading MCQ).
+  - **Part 06: Team mental models (shared task and team representations)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Team mental models (shared task and team representations); Empirical evidence, operationalization, and real-world application of Team mental models (shared task and team representations)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Team mental models (shared task and team representations)* (verified via 10-item post-reading MCQ).
+  - **Part 07: Transactive memory systems (knowing who knows what)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Transactive memory systems (knowing who knows what); Empirical evidence, operationalization, and real-world application of Transactive memory systems (knowing who knows what)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Transactive memory systems (knowing who knows what)* (verified via 10-item post-reading MCQ).
+  - **Part 08: Team psychological safety (Edmondson) and error reporting**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Team psychological safety (Edmondson) and error reporting; Empirical evidence, operationalization, and real-world application of Team psychological safety (Edmondson) and error reporting
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Team psychological safety (Edmondson) and error reporting* (verified via 10-item post-reading MCQ).
+  - **Part 09: Team cohesion (task vs social) and performance reciprocity**
+    - *Topics:* Conceptual definition and assumptions of Team cohesion (task; Conceptual definition and assumptions of social) and performance reciprocity; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Team cohesion (task; Core mechanisms of social) and performance reciprocity; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Team cohesion (task vs social) and performance reciprocity* (verified via 10-item post-reading MCQ).
+  - **Part 10: Team efficacy and collective potency**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Team efficacy and collective potency; Empirical evidence, operationalization, and real-world application of Team efficacy and collective potency
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Team efficacy and collective potency* (verified via 10-item post-reading MCQ).
+  - **Part 11: Process loss (Steiner): coordination loss and social loafing**
+    - *Topics:* Process loss (Steiner); Applied & methodological implications of process loss (steiner)
+    - *Subtopics:* coordination loss; social loafing
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Process loss (Steiner): coordination loss and social loafing* (verified via 10-item post-reading MCQ).
+  - **Part 12: Groupthink (Janis) and group polarization in strategic decisions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Groupthink (Janis) and group polarization in strategic decisions; Empirical evidence, operationalization, and real-world application of Groupthink (Janis) and group polarization in strategic decisions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Groupthink (Janis) and group polarization in strategic decisions* (verified via 10-item post-reading MCQ).
+  - **Part 13: Team building versus team training (crew resource management)**
+    - *Topics:* Conceptual definition and assumptions of Team building; Conceptual definition and assumptions of team training (crew resource management); Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Team building; Core mechanisms of team training (crew resource management); Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Team building versus team training (crew resource management)* (verified via 10-item post-reading MCQ).
+  - **Part 14: Team charters and debriefing (after-action reviews)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Team charters and debriefing (after-action reviews); Empirical evidence, operationalization, and real-world application of Team charters and debriefing (after-action reviews)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Team charters and debriefing (after-action reviews)* (verified via 10-item post-reading MCQ).
+  - **Part 15: Virtual teams: media richness, swift trust, and asynchronous friction**
+    - *Topics:* Virtual teams; Applied & methodological implications of virtual teams
+    - *Subtopics:* media richness; swift trust; asynchronous friction
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Virtual teams: media richness, swift trust, and asynchronous friction* (verified via 10-item post-reading MCQ).
+  - **Part 16: Multiteam systems (MTS) coordinating across interdependent units**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Multiteam systems (MTS) coordinating across interdependent units; Empirical evidence, operationalization, and real-world application of Multiteam systems (MTS) coordinating across interdependent units
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Multiteam systems (MTS) coordinating across interdependent units* (verified via 10-item post-reading MCQ).
+  - **Part 17: Evaluating team-level performance vs individual rewards**
+    - *Topics:* Conceptual definition and assumptions of Evaluating team-level performance; Conceptual definition and assumptions of individual rewards; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Evaluating team-level performance; Core mechanisms of individual rewards; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evaluating team-level performance vs individual rewards* (verified via 10-item post-reading MCQ).
+
+### Unit 14: Organizational Power, Politics, Conflict, and Negotiation
+- **Stage & Progression:** Stage 3 (Leadership, Teams, Power, and Organizational Culture — Intermediate / Technical Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Organizational Power, Politics, Conflict, and Negotiation* within Industrial & Organizational Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 13 and mastery of earlier Stage 2–3 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Organizational Power, Politics, Conflict, and Negotiation* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world industrial & organizational psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 13 (where applicable). Feeds directly into Unit 15.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: French and Raven's bases of power: legitimate, reward, coercive, expert, referent**
+    - *Topics:* French and Raven's bases of power; Applied & methodological implications of french and raven's bases of power
+    - *Subtopics:* legitimate; reward; coercive; expert; referent
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *French and Raven's bases of power: legitimate, reward, coercive, expert, referent* (verified via 10-item post-reading MCQ).
+  - **Part 02: Upward influence tactics (rational persuasion, ingratiation, coalition)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Upward influence tactics (rational persuasion, ingratiation, coalition); Empirical evidence, operationalization, and real-world application of Upward influence tactics (rational persuasion, ingratiation, coalition)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Upward influence tactics (rational persuasion, ingratiation, coalition)* (verified via 10-item post-reading MCQ).
+  - **Part 03: Organizational politics perceptions and ambiguity triggers**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Organizational politics perceptions and ambiguity triggers; Empirical evidence, operationalization, and real-world application of Organizational politics perceptions and ambiguity triggers
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Organizational politics perceptions and ambiguity triggers* (verified via 10-item post-reading MCQ).
+  - **Part 04: Impression management at work: self-promotion vs exemplification**
+    - *Topics:* Impression management at work; Applied & methodological implications of impression management at work
+    - *Subtopics:* self-promotion; exemplification
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Impression management at work: self-promotion vs exemplification* (verified via 10-item post-reading MCQ).
+  - **Part 05: Task conflict, relationship conflict, and process conflict (Jehn)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Task conflict, relationship conflict, and process conflict (Jehn); Empirical evidence, operationalization, and real-world application of Task conflict, relationship conflict, and process conflict (Jehn)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Task conflict, relationship conflict, and process conflict (Jehn)* (verified via 10-item post-reading MCQ).
+  - **Part 06: When task conflict helps vs hurts team innovation**
+    - *Topics:* Conceptual definition and assumptions of When task conflict helps; Conceptual definition and assumptions of hurts team innovation; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of When task conflict helps; Core mechanisms of hurts team innovation; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *When task conflict helps vs hurts team innovation* (verified via 10-item post-reading MCQ).
+  - **Part 07: Thomas-Kilmann conflict modes (competing, collaborating, compromising, avoiding, accommodating)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Thomas-Kilmann conflict modes (competing, collaborating, compromising, avoiding, accommodating); Empirical evidence, operationalization, and real-world application of Thomas-Kilmann conflict modes (competing, collaborating, compromising, avoiding, accommodating)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Thomas-Kilmann conflict modes (competing, collaborating, compromising, avoiding, accommodating)* (verified via 10-item post-reading MCQ).
+  - **Part 08: Distributive bargaining (fixed-pie) vs integrative negotiation (expanding pie)**
+    - *Topics:* Conceptual definition and assumptions of Distributive bargaining (fixed-pie); Conceptual definition and assumptions of integrative negotiation (expanding pie); Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Distributive bargaining (fixed-pie); Core mechanisms of integrative negotiation (expanding pie); Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Distributive bargaining (fixed-pie) vs integrative negotiation (expanding pie)* (verified via 10-item post-reading MCQ).
+  - **Part 09: BATNA, reservation point, and ZOPA in workplace negotiations**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of BATNA, reservation point, and ZOPA in workplace negotiations; Empirical evidence, operationalization, and real-world application of BATNA, reservation point, and ZOPA in workplace negotiations
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *BATNA, reservation point, and ZOPA in workplace negotiations* (verified via 10-item post-reading MCQ).
+  - **Part 10: Cognitive biases in negotiation: anchoring, framing, reactive devaluation**
+    - *Topics:* Cognitive biases in negotiation; Applied & methodological implications of cognitive biases in negotiation
+    - *Subtopics:* anchoring; framing; reactive devaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cognitive biases in negotiation: anchoring, framing, reactive devaluation* (verified via 10-item post-reading MCQ).
+  - **Part 11: Third-party dispute resolution: mediation, arbitration, ombudspersons**
+    - *Topics:* Third-party dispute resolution; Applied & methodological implications of third-party dispute resolution
+    - *Subtopics:* mediation; arbitration; ombudspersons
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Third-party dispute resolution: mediation, arbitration, ombudspersons* (verified via 10-item post-reading MCQ).
+  - **Part 12: Workplace bullying, incivility spirals, and bystander intervention**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Workplace bullying, incivility spirals, and bystander intervention; Empirical evidence, operationalization, and real-world application of Workplace bullying, incivility spirals, and bystander intervention
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Workplace bullying, incivility spirals, and bystander intervention* (verified via 10-item post-reading MCQ).
+  - **Part 13: Sexual harassment: quid pro quo vs hostile environment prevention**
+    - *Topics:* Sexual harassment; Applied & methodological implications of sexual harassment
+    - *Subtopics:* quid pro quo; hostile environment prevention
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sexual harassment: quid pro quo vs hostile environment prevention* (verified via 10-item post-reading MCQ).
+  - **Part 14: Whistleblowing motivations, retaliation, and psychological safety**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Whistleblowing motivations, retaliation, and psychological safety; Empirical evidence, operationalization, and real-world application of Whistleblowing motivations, retaliation, and psychological safety
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Whistleblowing motivations, retaliation, and psychological safety* (verified via 10-item post-reading MCQ).
+  - **Part 15: Union-management relations and collective bargaining psychology**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Union-management relations and collective bargaining psychology; Empirical evidence, operationalization, and real-world application of Union-management relations and collective bargaining psychology
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Union-management relations and collective bargaining psychology* (verified via 10-item post-reading MCQ).
+  - **Part 16: Power dynamics in hybrid and algorithmic workplaces**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Power dynamics in hybrid and algorithmic workplaces; Empirical evidence, operationalization, and real-world application of Power dynamics in hybrid and algorithmic workplaces
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Power dynamics in hybrid and algorithmic workplaces* (verified via 10-item post-reading MCQ).
+  - **Part 17: Building constructive conflict norms in leadership teams**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Building constructive conflict norms in leadership teams; Empirical evidence, operationalization, and real-world application of Building constructive conflict norms in leadership teams
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Building constructive conflict norms in leadership teams* (verified via 10-item post-reading MCQ).
+
+### Unit 15: Organizational Culture, Climate, and Change Management
+- **Stage & Progression:** Stage 3 (Leadership, Teams, Power, and Organizational Culture — Intermediate / Technical Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Organizational Culture, Climate, and Change Management* within Industrial & Organizational Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 14 and mastery of earlier Stage 2–3 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Organizational Culture, Climate, and Change Management* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world industrial & organizational psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 14 (where applicable). Feeds directly into Unit 16.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Schein's three levels of culture: artifacts, espoused values, basic assumptions**
+    - *Topics:* Schein's three levels of culture; Applied & methodological implications of schein's three levels of culture
+    - *Subtopics:* artifacts; espoused values; basic assumptions
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Schein's three levels of culture: artifacts, espoused values, basic assumptions* (verified via 10-item post-reading MCQ).
+  - **Part 02: Organizational culture versus organizational climate**
+    - *Topics:* Conceptual definition and assumptions of Organizational culture; Conceptual definition and assumptions of organizational climate; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Organizational culture; Core mechanisms of organizational climate; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Organizational culture versus organizational climate* (verified via 10-item post-reading MCQ).
+  - **Part 03: Molar climate vs focused strategic climates (safety, service, diversity)**
+    - *Topics:* Conceptual definition and assumptions of Molar climate; Conceptual definition and assumptions of focused strategic climates (safety, service, diversity); Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Molar climate; Core mechanisms of focused strategic climates (safety, service, diversity); Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Molar climate vs focused strategic climates (safety, service, diversity)* (verified via 10-item post-reading MCQ).
+  - **Part 04: Schneider's Attraction-Selection-Attrition (ASA) cycle**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Schneider's Attraction-Selection-Attrition (ASA) cycle; Empirical evidence, operationalization, and real-world application of Schneider's Attraction-Selection-Attrition (ASA) cycle
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Schneider's Attraction-Selection-Attrition (ASA) cycle* (verified via 10-item post-reading MCQ).
+  - **Part 05: Competing Values Framework (clan, adhocracy, market, hierarchy)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Competing Values Framework (clan, adhocracy, market, hierarchy); Empirical evidence, operationalization, and real-world application of Competing Values Framework (clan, adhocracy, market, hierarchy)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Competing Values Framework (clan, adhocracy, market, hierarchy)* (verified via 10-item post-reading MCQ).
+  - **Part 06: Measuring culture qualitatively and quantitatively (OCAI, OCP)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Measuring culture qualitatively and quantitatively (OCAI, OCP); Empirical evidence, operationalization, and real-world application of Measuring culture qualitatively and quantitatively (OCAI, OCP)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Measuring culture qualitatively and quantitatively (OCAI, OCP)* (verified via 10-item post-reading MCQ).
+  - **Part 07: Subcultures and countercultures within large enterprises**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Subcultures and countercultures within large enterprises; Empirical evidence, operationalization, and real-world application of Subcultures and countercultures within large enterprises
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Subcultures and countercultures within large enterprises* (verified via 10-item post-reading MCQ).
+  - **Part 08: Safety climate (Zohar) predicting workplace accidents and compliance**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Safety climate (Zohar) predicting workplace accidents and compliance; Empirical evidence, operationalization, and real-world application of Safety climate (Zohar) predicting workplace accidents and compliance
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Safety climate (Zohar) predicting workplace accidents and compliance* (verified via 10-item post-reading MCQ).
+  - **Part 09: Diversity climate and inclusion beyond demographic representation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Diversity climate and inclusion beyond demographic representation; Empirical evidence, operationalization, and real-world application of Diversity climate and inclusion beyond demographic representation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Diversity climate and inclusion beyond demographic representation* (verified via 10-item post-reading MCQ).
+  - **Part 10: Lewin's three-step change model: unfreeze, change, refreeze**
+    - *Topics:* Lewin's three-step change model; Applied & methodological implications of lewin's three-step change model
+    - *Subtopics:* unfreeze; change; refreeze
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Lewin's three-step change model: unfreeze, change, refreeze* (verified via 10-item post-reading MCQ).
+  - **Part 11: Kotter's 8-step change model and organizational readiness**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Kotter's 8-step change model and organizational readiness; Empirical evidence, operationalization, and real-world application of Kotter's 8-step change model and organizational readiness
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Kotter's 8-step change model and organizational readiness* (verified via 10-item post-reading MCQ).
+  - **Part 12: Resistance to change: dispositional, cognitive, and structural sources**
+    - *Topics:* Resistance to change; Applied & methodological implications of resistance to change
+    - *Subtopics:* dispositional; cognitive; structural sources
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Resistance to change: dispositional, cognitive, and structural sources* (verified via 10-item post-reading MCQ).
+  - **Part 13: Organizational Development (OD): survey feedback and appreciative inquiry**
+    - *Topics:* Organizational Development (OD); Applied & methodological implications of organizational development (od)
+    - *Subtopics:* survey feedback; appreciative inquiry
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Organizational Development (OD): survey feedback and appreciative inquiry* (verified via 10-item post-reading MCQ).
+  - **Part 14: Mergers and acquisitions (M&A) cultural integration failures**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Mergers and acquisitions (M&A) cultural integration failures; Empirical evidence, operationalization, and real-world application of Mergers and acquisitions (M&A) cultural integration failures
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mergers and acquisitions (M&A) cultural integration failures* (verified via 10-item post-reading MCQ).
+  - **Part 15: Downsizing, survivor syndrome, and procedural fairness**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Downsizing, survivor syndrome, and procedural fairness; Empirical evidence, operationalization, and real-world application of Downsizing, survivor syndrome, and procedural fairness
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Downsizing, survivor syndrome, and procedural fairness* (verified via 10-item post-reading MCQ).
+  - **Part 16: Evaluating longitudinal impact of OD interventions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Evaluating longitudinal impact of OD interventions; Empirical evidence, operationalization, and real-world application of Evaluating longitudinal impact of OD interventions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evaluating longitudinal impact of OD interventions* (verified via 10-item post-reading MCQ).
+  - **Part 17: Sustaining cultural change through aligned HR systems**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Sustaining cultural change through aligned HR systems; Empirical evidence, operationalization, and real-world application of Sustaining cultural change through aligned HR systems
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sustaining cultural change through aligned HR systems* (verified via 10-item post-reading MCQ).
+
+### Unit 16: Applied Psychometrics and Validation in Organizations
+- **Stage & Progression:** Stage 4 (People Analytics, Psychometrics in HR, and Occupational Health — Intermediate to advanced / Advanced Knowledge)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Applied Psychometrics and Validation in Organizations* within Industrial & Organizational Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 15 and mastery of earlier Stage 3–4 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Applied Psychometrics and Validation in Organizations* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world industrial & organizational psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 15 (where applicable). Feeds directly into Unit 17.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Classical Test Theory (CTT) reliability estimates in HR assessments**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Classical Test Theory (CTT) reliability estimates in HR assessments; Empirical evidence, operationalization, and real-world application of Classical Test Theory (CTT) reliability estimates in HR assessments
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Classical Test Theory (CTT) reliability estimates in HR assessments* (verified via 10-item post-reading MCQ).
+  - **Part 02: Standard Error of Measurement (SEM) for setting selection cutoffs**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Standard Error of Measurement (SEM) for setting selection cutoffs; Empirical evidence, operationalization, and real-world application of Standard Error of Measurement (SEM) for setting selection cutoffs
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Standard Error of Measurement (SEM) for setting selection cutoffs* (verified via 10-item post-reading MCQ).
+  - **Part 03: Content validation via SME linkage matrices (job tasks to KSAOs)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Content validation via SME linkage matrices (job tasks to KSAOs); Empirical evidence, operationalization, and real-world application of Content validation via SME linkage matrices (job tasks to KSAOs)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Content validation via SME linkage matrices (job tasks to KSAOs)* (verified via 10-item post-reading MCQ).
+  - **Part 04: Criterion-related validation: concurrent vs predictive designs**
+    - *Topics:* Criterion-related validation; Applied & methodological implications of criterion-related validation
+    - *Subtopics:* concurrent; predictive designs
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Criterion-related validation: concurrent vs predictive designs* (verified via 10-item post-reading MCQ).
+  - **Part 05: Range restriction (direct and indirect) corrections in validation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Range restriction (direct and indirect) corrections in validation; Empirical evidence, operationalization, and real-world application of Range restriction (direct and indirect) corrections in validation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Range restriction (direct and indirect) corrections in validation* (verified via 10-item post-reading MCQ).
+  - **Part 06: Correcting validity coefficients for criterion unreliability**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Correcting validity coefficients for criterion unreliability; Empirical evidence, operationalization, and real-world application of Correcting validity coefficients for criterion unreliability
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Correcting validity coefficients for criterion unreliability* (verified via 10-item post-reading MCQ).
+  - **Part 07: Construct validation using multitrait-multimethod (MTMM) matrices**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Construct validation using multitrait-multimethod (MTMM) matrices; Empirical evidence, operationalization, and real-world application of Construct validation using multitrait-multimethod (MTMM) matrices
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Construct validation using multitrait-multimethod (MTMM) matrices* (verified via 10-item post-reading MCQ).
+  - **Part 08: Item Response Theory (IRT) and Computerized Adaptive Testing (CAT) in hiring**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Item Response Theory (IRT) and Computerized Adaptive Testing (CAT) in hiring; Empirical evidence, operationalization, and real-world application of Item Response Theory (IRT) and Computerized Adaptive Testing (CAT) in hiring
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Item Response Theory (IRT) and Computerized Adaptive Testing (CAT) in hiring* (verified via 10-item post-reading MCQ).
+  - **Part 09: Differential Item Functioning (DIF) across gender and racial subgroups**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Differential Item Functioning (DIF) across gender and racial subgroups; Empirical evidence, operationalization, and real-world application of Differential Item Functioning (DIF) across gender and racial subgroups
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Differential Item Functioning (DIF) across gender and racial subgroups* (verified via 10-item post-reading MCQ).
+  - **Part 10: Measurement invariance of employee engagement and climate surveys**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Measurement invariance of employee engagement and climate surveys; Empirical evidence, operationalization, and real-world application of Measurement invariance of employee engagement and climate surveys
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Measurement invariance of employee engagement and climate surveys* (verified via 10-item post-reading MCQ).
+  - **Part 11: Local validation versus transportability and validity generalization**
+    - *Topics:* Conceptual definition and assumptions of Local validation; Conceptual definition and assumptions of transportability and validity generalization; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Local validation; Core mechanisms of transportability and validity generalization; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Local validation versus transportability and validity generalization* (verified via 10-item post-reading MCQ).
+  - **Part 12: Testing accommodations and non-standardized administration impacts**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Testing accommodations and non-standardized administration impacts; Empirical evidence, operationalization, and real-world application of Testing accommodations and non-standardized administration impacts
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Testing accommodations and non-standardized administration impacts* (verified via 10-item post-reading MCQ).
+  - **Part 13: Evaluating vendor-provided 'black-box' assessment tools**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Evaluating vendor-provided 'black-box' assessment tools; Empirical evidence, operationalization, and real-world application of Evaluating vendor-provided 'black-box' assessment tools
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evaluating vendor-provided 'black-box' assessment tools* (verified via 10-item post-reading MCQ).
+  - **Part 14: Protecting test security and item exposure in online unproctored testing**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Protecting test security and item exposure in online unproctored testing; Empirical evidence, operationalization, and real-world application of Protecting test security and item exposure in online unproctored testing
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Protecting test security and item exposure in online unproctored testing* (verified via 10-item post-reading MCQ).
+  - **Part 15: Cheating detection and proctoring ethics in remote selection**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cheating detection and proctoring ethics in remote selection; Empirical evidence, operationalization, and real-world application of Cheating detection and proctoring ethics in remote selection
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cheating detection and proctoring ethics in remote selection* (verified via 10-item post-reading MCQ).
+  - **Part 16: Documenting technical validation reports per SIOP Principles**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Documenting technical validation reports per SIOP Principles; Empirical evidence, operationalization, and real-world application of Documenting technical validation reports per SIOP Principles
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Documenting technical validation reports per SIOP Principles* (verified via 10-item post-reading MCQ).
+  - **Part 17: Periodic re-validation as job requirements evolve**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Periodic re-validation as job requirements evolve; Empirical evidence, operationalization, and real-world application of Periodic re-validation as job requirements evolve
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Periodic re-validation as job requirements evolve* (verified via 10-item post-reading MCQ).
+
+### Unit 17: People Analytics, HR Metrics, and Predictive Modeling
+- **Stage & Progression:** Stage 4 (People Analytics, Psychometrics in HR, and Occupational Health — Intermediate to advanced / Advanced Knowledge)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *People Analytics, HR Metrics, and Predictive Modeling* within Industrial & Organizational Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 16 and mastery of earlier Stage 3–4 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *People Analytics, HR Metrics, and Predictive Modeling* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world industrial & organizational psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 16 (where applicable). Feeds directly into Unit 18.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Descriptive, predictive, and prescriptive people analytics maturity**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Descriptive, predictive, and prescriptive people analytics maturity; Empirical evidence, operationalization, and real-world application of Descriptive, predictive, and prescriptive people analytics maturity
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Descriptive, predictive, and prescriptive people analytics maturity* (verified via 10-item post-reading MCQ).
+  - **Part 02: Connecting HRIS, ATS, performance, and engagement datasets**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Connecting HRIS, ATS, performance, and engagement datasets; Empirical evidence, operationalization, and real-world application of Connecting HRIS, ATS, performance, and engagement datasets
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Connecting HRIS, ATS, performance, and engagement datasets* (verified via 10-item post-reading MCQ).
+  - **Part 03: Turnover modeling using survival analysis (time-to-quit)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Turnover modeling using survival analysis (time-to-quit); Empirical evidence, operationalization, and real-world application of Turnover modeling using survival analysis (time-to-quit)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Turnover modeling using survival analysis (time-to-quit)* (verified via 10-item post-reading MCQ).
+  - **Part 04: Flight-risk prediction and ethical pitfalls of individual scoring**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Flight-risk prediction and ethical pitfalls of individual scoring; Empirical evidence, operationalization, and real-world application of Flight-risk prediction and ethical pitfalls of individual scoring
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Flight-risk prediction and ethical pitfalls of individual scoring* (verified via 10-item post-reading MCQ).
+  - **Part 05: Natural language processing (NLP) on open-ended engagement surveys**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Natural language processing (NLP) on open-ended engagement surveys; Empirical evidence, operationalization, and real-world application of Natural language processing (NLP) on open-ended engagement surveys
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Natural language processing (NLP) on open-ended engagement surveys* (verified via 10-item post-reading MCQ).
+  - **Part 06: Organizational Network Analysis (ONA) for informal collaboration silos**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Organizational Network Analysis (ONA) for informal collaboration silos; Empirical evidence, operationalization, and real-world application of Organizational Network Analysis (ONA) for informal collaboration silos
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Organizational Network Analysis (ONA) for informal collaboration silos* (verified via 10-item post-reading MCQ).
+  - **Part 07: Passive metadata analytics (email/calendar graphs) and privacy**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Passive metadata analytics (email/calendar graphs) and privacy; Empirical evidence, operationalization, and real-world application of Passive metadata analytics (email/calendar graphs) and privacy
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Passive metadata analytics (email/calendar graphs) and privacy* (verified via 10-item post-reading MCQ).
+  - **Part 08: Algorithmic selection using machine learning and video-interview AI**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Algorithmic selection using machine learning and video-interview AI; Empirical evidence, operationalization, and real-world application of Algorithmic selection using machine learning and video-interview AI
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Algorithmic selection using machine learning and video-interview AI* (verified via 10-item post-reading MCQ).
+  - **Part 09: Disparate impact auditing of ML hiring models (NYC Local Law 144)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Disparate impact auditing of ML hiring models (NYC Local Law 144); Empirical evidence, operationalization, and real-world application of Disparate impact auditing of ML hiring models (NYC Local Law 144)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Disparate impact auditing of ML hiring models (NYC Local Law 144)* (verified via 10-item post-reading MCQ).
+  - **Part 10: Explainability and feature-attribution transparency in HR algorithms**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Explainability and feature-attribution transparency in HR algorithms; Empirical evidence, operationalization, and real-world application of Explainability and feature-attribution transparency in HR algorithms
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Explainability and feature-attribution transparency in HR algorithms* (verified via 10-item post-reading MCQ).
+  - **Part 11: Causal inference in HR: evaluating policy shifts with DiD and RCTs**
+    - *Topics:* Causal inference in HR; Applied & methodological implications of causal inference in hr
+    - *Subtopics:* evaluating policy shifts with DiD; RCTs
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Causal inference in HR: evaluating policy shifts with DiD and RCTs* (verified via 10-item post-reading MCQ).
+  - **Part 12: Internal A/B testing of HR nudges and benefit communications**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Internal A/B testing of HR nudges and benefit communications; Empirical evidence, operationalization, and real-world application of Internal A/B testing of HR nudges and benefit communications
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Internal A/B testing of HR nudges and benefit communications* (verified via 10-item post-reading MCQ).
+  - **Part 13: Data governance, GDPR, and employee consent for workplace analytics**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Data governance, GDPR, and employee consent for workplace analytics; Empirical evidence, operationalization, and real-world application of Data governance, GDPR, and employee consent for workplace analytics
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Data governance, GDPR, and employee consent for workplace analytics* (verified via 10-item post-reading MCQ).
+  - **Part 14: Communicating statistical uncertainty to C-suite HR leaders**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Communicating statistical uncertainty to C-suite HR leaders; Empirical evidence, operationalization, and real-world application of Communicating statistical uncertainty to C-suite HR leaders
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Communicating statistical uncertainty to C-suite HR leaders* (verified via 10-item post-reading MCQ).
+  - **Part 15: Preventing Goodhart's Law when metrics become targets**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Preventing Goodhart's Law when metrics become targets; Empirical evidence, operationalization, and real-world application of Preventing Goodhart's Law when metrics become targets
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Preventing Goodhart's Law when metrics become targets* (verified via 10-item post-reading MCQ).
+  - **Part 16: Building ethical review boards for internal people analytics**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Building ethical review boards for internal people analytics; Empirical evidence, operationalization, and real-world application of Building ethical review boards for internal people analytics
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Building ethical review boards for internal people analytics* (verified via 10-item post-reading MCQ).
+  - **Part 17: Case study: designing a valid attrition early-warning dashboard**
+    - *Topics:* Case study; Applied & methodological implications of case study
+    - *Subtopics:* designing a valid attrition early-warning dashboard; Empirical evidence and boundary conditions of case study
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Case study: designing a valid attrition early-warning dashboard* (verified via 10-item post-reading MCQ).
+
+### Unit 18: Occupational Health Psychology (OHP) and Workplace Well-Being
+- **Stage & Progression:** Stage 4 (People Analytics, Psychometrics in HR, and Occupational Health — Intermediate to advanced / Advanced Knowledge)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Occupational Health Psychology (OHP) and Workplace Well-Being* within Industrial & Organizational Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 17 and mastery of earlier Stage 3–4 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Occupational Health Psychology (OHP) and Workplace Well-Being* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world industrial & organizational psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 17 (where applicable). Feeds directly into Unit 19.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Scope of Occupational Health Psychology and NIOSH Total Worker Health**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Scope of Occupational Health Psychology and NIOSH Total Worker Health; Empirical evidence, operationalization, and real-world application of Scope of Occupational Health Psychology and NIOSH Total Worker Health
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Scope of Occupational Health Psychology and NIOSH Total Worker Health* (verified via 10-item post-reading MCQ).
+  - **Part 02: Effort-Reward Imbalance (Siegrist) model of cardiovascular and mental risk**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Effort-Reward Imbalance (Siegrist) model of cardiovascular and mental risk; Empirical evidence, operationalization, and real-world application of Effort-Reward Imbalance (Siegrist) model of cardiovascular and mental risk
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Effort-Reward Imbalance (Siegrist) model of cardiovascular and mental risk* (verified via 10-item post-reading MCQ).
+  - **Part 03: Allostatic load and chronic cortisol dysregulation from work stress**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Allostatic load and chronic cortisol dysregulation from work stress; Empirical evidence, operationalization, and real-world application of Allostatic load and chronic cortisol dysregulation from work stress
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Allostatic load and chronic cortisol dysregulation from work stress* (verified via 10-item post-reading MCQ).
+  - **Part 04: Shift work, circadian disruption, and fatigue-related errors**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Shift work, circadian disruption, and fatigue-related errors; Empirical evidence, operationalization, and real-world application of Shift work, circadian disruption, and fatigue-related errors
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Shift work, circadian disruption, and fatigue-related errors* (verified via 10-item post-reading MCQ).
+  - **Part 05: Technostress, always-on expectations, and telepressure**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Technostress, always-on expectations, and telepressure; Empirical evidence, operationalization, and real-world application of Technostress, always-on expectations, and telepressure
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Technostress, always-on expectations, and telepressure* (verified via 10-item post-reading MCQ).
+  - **Part 06: Sonnentag's stressor-detachment model and off-job recovery experiences**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Sonnentag's stressor-detachment model and off-job recovery experiences; Empirical evidence, operationalization, and real-world application of Sonnentag's stressor-detachment model and off-job recovery experiences
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sonnentag's stressor-detachment model and off-job recovery experiences* (verified via 10-item post-reading MCQ).
+  - **Part 07: Micro-breaks, vacations, and fade-out of vacation well-being effects**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Micro-breaks, vacations, and fade-out of vacation well-being effects; Empirical evidence, operationalization, and real-world application of Micro-breaks, vacations, and fade-out of vacation well-being effects
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Micro-breaks, vacations, and fade-out of vacation well-being effects* (verified via 10-item post-reading MCQ).
+  - **Part 08: Primary, secondary, and tertiary stress-management interventions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Primary, secondary, and tertiary stress-management interventions; Empirical evidence, operationalization, and real-world application of Primary, secondary, and tertiary stress-management interventions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Primary, secondary, and tertiary stress-management interventions* (verified via 10-item post-reading MCQ).
+  - **Part 09: Mindfulness-based and CBT-informed workplace stress programs**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Mindfulness-based and CBT-informed workplace stress programs; Empirical evidence, operationalization, and real-world application of Mindfulness-based and CBT-informed workplace stress programs
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mindfulness-based and CBT-informed workplace stress programs* (verified via 10-item post-reading MCQ).
+  - **Part 10: Job redesign as superior primary prevention over wellness apps**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Job redesign as superior primary prevention over wellness apps; Empirical evidence, operationalization, and real-world application of Job redesign as superior primary prevention over wellness apps
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Job redesign as superior primary prevention over wellness apps* (verified via 10-item post-reading MCQ).
+  - **Part 11: Employee Assistance Programs (EAPs): utilization and stigma barriers**
+    - *Topics:* Employee Assistance Programs (EAPs); Applied & methodological implications of employee assistance programs (eaps)
+    - *Subtopics:* utilization; stigma barriers
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Employee Assistance Programs (EAPs): utilization and stigma barriers* (verified via 10-item post-reading MCQ).
+  - **Part 12: Workplace violence, aggression, and psychosocial safety climate**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Workplace violence, aggression, and psychosocial safety climate; Empirical evidence, operationalization, and real-world application of Workplace violence, aggression, and psychosocial safety climate
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Workplace violence, aggression, and psychosocial safety climate* (verified via 10-item post-reading MCQ).
+  - **Part 13: Musculoskeletal ergonomics and human-computer workstation design**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Musculoskeletal ergonomics and human-computer workstation design; Empirical evidence, operationalization, and real-world application of Musculoskeletal ergonomics and human-computer workstation design
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Musculoskeletal ergonomics and human-computer workstation design* (verified via 10-item post-reading MCQ).
+  - **Part 14: Return-to-work psychology after injury or mental health leave**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Return-to-work psychology after injury or mental health leave; Empirical evidence, operationalization, and real-world application of Return-to-work psychology after injury or mental health leave
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Return-to-work psychology after injury or mental health leave* (verified via 10-item post-reading MCQ).
+  - **Part 15: Mental health stigma and accommodations for neurodivergent employees**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Mental health stigma and accommodations for neurodivergent employees; Empirical evidence, operationalization, and real-world application of Mental health stigma and accommodations for neurodivergent employees
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mental health stigma and accommodations for neurodivergent employees* (verified via 10-item post-reading MCQ).
+  - **Part 16: Measuring organizational well-being ROI (absenteeism, healthcare costs)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Measuring organizational well-being ROI (absenteeism, healthcare costs); Empirical evidence, operationalization, and real-world application of Measuring organizational well-being ROI (absenteeism, healthcare costs)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Measuring organizational well-being ROI (absenteeism, healthcare costs)* (verified via 10-item post-reading MCQ).
+  - **Part 17: Cross-national workplace mental health regulations (ISO 45003)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cross-national workplace mental health regulations (ISO 45003); Empirical evidence, operationalization, and real-world application of Cross-national workplace mental health regulations (ISO 45003)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cross-national workplace mental health regulations (ISO 45003)* (verified via 10-item post-reading MCQ).
+
+### Unit 19: Human Factors, Engineering Psychology, and Socio-Technical Systems
+- **Stage & Progression:** Stage 4 (People Analytics, Psychometrics in HR, and Occupational Health — Intermediate to advanced / Advanced Knowledge)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Human Factors, Engineering Psychology, and Socio-Technical Systems* within Industrial & Organizational Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 18 and mastery of earlier Stage 3–4 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Human Factors, Engineering Psychology, and Socio-Technical Systems* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world industrial & organizational psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 18 (where applicable). Feeds directly into Unit 20.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Signal detection theory in vigilance, inspection, and security screening**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Signal detection theory in vigilance, inspection, and security screening; Empirical evidence, operationalization, and real-world application of Signal detection theory in vigilance, inspection, and security screening
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Signal detection theory in vigilance, inspection, and security screening* (verified via 10-item post-reading MCQ).
+  - **Part 02: Situation awareness (Endsley's three levels) in high-reliability orgs**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Situation awareness (Endsley's three levels) in high-reliability orgs; Empirical evidence, operationalization, and real-world application of Situation awareness (Endsley's three levels) in high-reliability orgs
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Situation awareness (Endsley's three levels) in high-reliability orgs* (verified via 10-item post-reading MCQ).
+  - **Part 03: Mental workload measurement (NASA-TLX, dual-task, physiological)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Mental workload measurement (NASA-TLX, dual-task, physiological); Empirical evidence, operationalization, and real-world application of Mental workload measurement (NASA-TLX, dual-task, physiological)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mental workload measurement (NASA-TLX, dual-task, physiological)* (verified via 10-item post-reading MCQ).
+  - **Part 04: Human error taxonomies: slips, lapses, mistakes, violations (Reason)**
+    - *Topics:* Human error taxonomies; Applied & methodological implications of human error taxonomies
+    - *Subtopics:* slips; lapses; mistakes; violations (Reason)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Human error taxonomies: slips, lapses, mistakes, violations (Reason)* (verified via 10-item post-reading MCQ).
+  - **Part 05: Swiss cheese model of organizational accidents**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Swiss cheese model of organizational accidents; Empirical evidence, operationalization, and real-world application of Swiss cheese model of organizational accidents
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Swiss cheese model of organizational accidents* (verified via 10-item post-reading MCQ).
+  - **Part 06: High-Reliability Organizations (HROs): preoccupation with failure**
+    - *Topics:* High-Reliability Organizations (HROs); Applied & methodological implications of high-reliability organizations (hros)
+    - *Subtopics:* preoccupation with failure; Empirical evidence and boundary conditions of high-reliability organizations (hros)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *High-Reliability Organizations (HROs): preoccupation with failure* (verified via 10-item post-reading MCQ).
+  - **Part 07: Just culture vs punitive blame culture in aviation and healthcare**
+    - *Topics:* Conceptual definition and assumptions of Just culture; Conceptual definition and assumptions of punitive blame culture in aviation and healthcare; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Just culture; Core mechanisms of punitive blame culture in aviation and healthcare; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Just culture vs punitive blame culture in aviation and healthcare* (verified via 10-item post-reading MCQ).
+  - **Part 08: Automation bias, complacency, and out-of-the-loop performance**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Automation bias, complacency, and out-of-the-loop performance; Empirical evidence, operationalization, and real-world application of Automation bias, complacency, and out-of-the-loop performance
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Automation bias, complacency, and out-of-the-loop performance* (verified via 10-item post-reading MCQ).
+  - **Part 09: Human-AI teaming, trust calibration, and explainable interfaces**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Human-AI teaming, trust calibration, and explainable interfaces; Empirical evidence, operationalization, and real-world application of Human-AI teaming, trust calibration, and explainable interfaces
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Human-AI teaming, trust calibration, and explainable interfaces* (verified via 10-item post-reading MCQ).
+  - **Part 10: Display-control compatibility and alarm fatigue mitigation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Display-control compatibility and alarm fatigue mitigation; Empirical evidence, operationalization, and real-world application of Display-control compatibility and alarm fatigue mitigation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Display-control compatibility and alarm fatigue mitigation* (verified via 10-item post-reading MCQ).
+  - **Part 11: Fatigue risk management systems in transportation and medicine**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Fatigue risk management systems in transportation and medicine; Empirical evidence, operationalization, and real-world application of Fatigue risk management systems in transportation and medicine
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Fatigue risk management systems in transportation and medicine* (verified via 10-item post-reading MCQ).
+  - **Part 12: Crew Resource Management (CRM) communication protocols**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Crew Resource Management (CRM) communication protocols; Empirical evidence, operationalization, and real-world application of Crew Resource Management (CRM) communication protocols
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Crew Resource Management (CRM) communication protocols* (verified via 10-item post-reading MCQ).
+  - **Part 13: Socio-technical systems theory: joint optimization of social and technical**
+    - *Topics:* Socio-technical systems theory; Applied & methodological implications of socio-technical systems theory
+    - *Subtopics:* joint optimization of social; technical
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Socio-technical systems theory: joint optimization of social and technical* (verified via 10-item post-reading MCQ).
+  - **Part 14: Usability testing and heuristic evaluation of enterprise software**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Usability testing and heuristic evaluation of enterprise software; Empirical evidence, operationalization, and real-world application of Usability testing and heuristic evaluation of enterprise software
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Usability testing and heuristic evaluation of enterprise software* (verified via 10-item post-reading MCQ).
+  - **Part 15: Designing error-tolerant workflows and forcing functions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Designing error-tolerant workflows and forcing functions; Empirical evidence, operationalization, and real-world application of Designing error-tolerant workflows and forcing functions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Designing error-tolerant workflows and forcing functions* (verified via 10-item post-reading MCQ).
+  - **Part 16: Investigating organizational incidents using root-cause analysis**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Investigating organizational incidents using root-cause analysis; Empirical evidence, operationalization, and real-world application of Investigating organizational incidents using root-cause analysis
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Investigating organizational incidents using root-cause analysis* (verified via 10-item post-reading MCQ).
+  - **Part 17: Future of cognitive ergonomics in automated factories and offices**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Future of cognitive ergonomics in automated factories and offices; Empirical evidence, operationalization, and real-world application of Future of cognitive ergonomics in automated factories and offices
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Future of cognitive ergonomics in automated factories and offices* (verified via 10-item post-reading MCQ).
+
+### Unit 20: Diversity, Equity, Inclusion, and Belonging (DEIB) at Work
+- **Stage & Progression:** Stage 4 (People Analytics, Psychometrics in HR, and Occupational Health — Intermediate to advanced / Advanced Knowledge)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Diversity, Equity, Inclusion, and Belonging (DEIB) at Work* within Industrial & Organizational Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 19 and mastery of earlier Stage 3–4 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Diversity, Equity, Inclusion, and Belonging (DEIB) at Work* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world industrial & organizational psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 19 (where applicable). Feeds directly into Unit 21.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Distinguishing diversity (composition), equity (fairness), and inclusion (belonging)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Distinguishing diversity (composition), equity (fairness), and inclusion (belonging); Empirical evidence, operationalization, and real-world application of Distinguishing diversity (composition), equity (fairness), and inclusion (belonging)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Distinguishing diversity (composition), equity (fairness), and inclusion (belonging)* (verified via 10-item post-reading MCQ).
+  - **Part 02: Shore et al. optimal distinctiveness framework: belongingness + uniqueness**
+    - *Topics:* Shore et al. optimal distinctiveness framework; Applied & methodological implications of shore et al. optimal distinctiveness framework
+    - *Subtopics:* belongingness + uniqueness; Empirical evidence and boundary conditions of shore et al. optimal distinctiveness framework
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Shore et al. optimal distinctiveness framework: belongingness + uniqueness* (verified via 10-item post-reading MCQ).
+  - **Part 03: Implicit bias vs structural/institutional barriers in HR systems**
+    - *Topics:* Conceptual definition and assumptions of Implicit bias; Conceptual definition and assumptions of structural/institutional barriers in HR systems; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Implicit bias; Core mechanisms of structural/institutional barriers in HR systems; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Implicit bias vs structural/institutional barriers in HR systems* (verified via 10-item post-reading MCQ).
+  - **Part 04: Why standalone unconscious bias training rarely changes behavior**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Why standalone unconscious bias training rarely changes behavior; Empirical evidence, operationalization, and real-world application of Why standalone unconscious bias training rarely changes behavior
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Why standalone unconscious bias training rarely changes behavior* (verified via 10-item post-reading MCQ).
+  - **Part 05: Institutionalized accountability: diverse slates, structured rubrics**
+    - *Topics:* Institutionalized accountability; Applied & methodological implications of institutionalized accountability
+    - *Subtopics:* diverse slates; structured rubrics
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Institutionalized accountability: diverse slates, structured rubrics* (verified via 10-item post-reading MCQ).
+  - **Part 06: Pay transparency laws and closing demographic wage gaps**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Pay transparency laws and closing demographic wage gaps; Empirical evidence, operationalization, and real-world application of Pay transparency laws and closing demographic wage gaps
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Pay transparency laws and closing demographic wage gaps* (verified via 10-item post-reading MCQ).
+  - **Part 07: Glass ceiling, bamboo ceiling, and leaky leadership pipelines**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Glass ceiling, bamboo ceiling, and leaky leadership pipelines; Empirical evidence, operationalization, and real-world application of Glass ceiling, bamboo ceiling, and leaky leadership pipelines
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Glass ceiling, bamboo ceiling, and leaky leadership pipelines* (verified via 10-item post-reading MCQ).
+  - **Part 08: Microaggressions, stereotype threat, and psychological tax at work**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Microaggressions, stereotype threat, and psychological tax at work; Empirical evidence, operationalization, and real-world application of Microaggressions, stereotype threat, and psychological tax at work
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Microaggressions, stereotype threat, and psychological tax at work* (verified via 10-item post-reading MCQ).
+  - **Part 09: Allyship behaviors and sponsorship vs mentorship for underrepresented staff**
+    - *Topics:* Conceptual definition and assumptions of Allyship behaviors and sponsorship; Conceptual definition and assumptions of mentorship for underrepresented staff; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Allyship behaviors and sponsorship; Core mechanisms of mentorship for underrepresented staff; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Allyship behaviors and sponsorship vs mentorship for underrepresented staff* (verified via 10-item post-reading MCQ).
+  - **Part 10: Neurodiversity hiring programs and sensory/communication accommodations**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Neurodiversity hiring programs and sensory/communication accommodations; Empirical evidence, operationalization, and real-world application of Neurodiversity hiring programs and sensory/communication accommodations
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Neurodiversity hiring programs and sensory/communication accommodations* (verified via 10-item post-reading MCQ).
+  - **Part 11: Ageism and multigenerational workforce dynamics**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ageism and multigenerational workforce dynamics; Empirical evidence, operationalization, and real-world application of Ageism and multigenerational workforce dynamics
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ageism and multigenerational workforce dynamics* (verified via 10-item post-reading MCQ).
+  - **Part 12: LGBTQ+ workplace inclusion, supportive policies, and disclosure**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of LGBTQ+ workplace inclusion, supportive policies, and disclosure; Empirical evidence, operationalization, and real-world application of LGBTQ+ workplace inclusion, supportive policies, and disclosure
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *LGBTQ+ workplace inclusion, supportive policies, and disclosure* (verified via 10-item post-reading MCQ).
+  - **Part 13: Employee Resource Groups (ERGs): impact and unpaid emotional labor**
+    - *Topics:* Employee Resource Groups (ERGs); Applied & methodological implications of employee resource groups (ergs)
+    - *Subtopics:* impact; unpaid emotional labor
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Employee Resource Groups (ERGs): impact and unpaid emotional labor* (verified via 10-item post-reading MCQ).
+  - **Part 14: Backlash effects and framing diversity for broad organizational buy-in**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Backlash effects and framing diversity for broad organizational buy-in; Empirical evidence, operationalization, and real-world application of Backlash effects and framing diversity for broad organizational buy-in
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Backlash effects and framing diversity for broad organizational buy-in* (verified via 10-item post-reading MCQ).
+  - **Part 15: Measuring inclusion climate and equity audits over time**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Measuring inclusion climate and equity audits over time; Empirical evidence, operationalization, and real-world application of Measuring inclusion climate and equity audits over time
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Measuring inclusion climate and equity audits over time* (verified via 10-item post-reading MCQ).
+  - **Part 16: Legal landscape around affirmative action and equal opportunity**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Legal landscape around affirmative action and equal opportunity; Empirical evidence, operationalization, and real-world application of Legal landscape around affirmative action and equal opportunity
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Legal landscape around affirmative action and equal opportunity* (verified via 10-item post-reading MCQ).
+  - **Part 17: Designing systemic, data-driven DEIB roadmaps**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Designing systemic, data-driven DEIB roadmaps; Empirical evidence, operationalization, and real-world application of Designing systemic, data-driven DEIB roadmaps
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Designing systemic, data-driven DEIB roadmaps* (verified via 10-item post-reading MCQ).
+
+### Unit 21: Strategic Human Resource Management and High-Performance Work Systems
+- **Stage & Progression:** Stage 5 (Strategic HRM, Organizational Design, and Global Consulting — Advanced / Critical Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Strategic Human Resource Management and High-Performance Work Systems* within Industrial & Organizational Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 20 and mastery of earlier Stage 4–5 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Strategic Human Resource Management and High-Performance Work Systems* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world industrial & organizational psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 20 (where applicable). Feeds directly into Unit 22.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Resource-based view (RBV) of human capital as competitive advantage**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Resource-based view (RBV) of human capital as competitive advantage; Empirical evidence, operationalization, and real-world application of Resource-based view (RBV) of human capital as competitive advantage
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Resource-based view (RBV) of human capital as competitive advantage* (verified via 10-item post-reading MCQ).
+  - **Part 02: Ability-Motivation-Opportunity (AMO) framework in SHRM**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ability-Motivation-Opportunity (AMO) framework in SHRM; Empirical evidence, operationalization, and real-world application of Ability-Motivation-Opportunity (AMO) framework in SHRM
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ability-Motivation-Opportunity (AMO) framework in SHRM* (verified via 10-item post-reading MCQ).
+  - **Part 03: High-Performance Work Systems (HPWS) bundles and synergy**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of High-Performance Work Systems (HPWS) bundles and synergy; Empirical evidence, operationalization, and real-world application of High-Performance Work Systems (HPWS) bundles and synergy
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *High-Performance Work Systems (HPWS) bundles and synergy* (verified via 10-item post-reading MCQ).
+  - **Part 04: Internal (horizontal) fit vs external (vertical) strategic alignment**
+    - *Topics:* Conceptual definition and assumptions of Internal (horizontal) fit; Conceptual definition and assumptions of external (vertical) strategic alignment; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Internal (horizontal) fit; Core mechanisms of external (vertical) strategic alignment; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Internal (horizontal) fit vs external (vertical) strategic alignment* (verified via 10-item post-reading MCQ).
+  - **Part 05: Contingency vs universalistic vs configurational SHRM perspectives**
+    - *Topics:* Conceptual definition and assumptions of Contingency; Conceptual definition and assumptions of universalistic; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Contingency; Core mechanisms of universalistic; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Contingency vs universalistic vs configurational SHRM perspectives* (verified via 10-item post-reading MCQ).
+  - **Part 06: Talent management: identifying high-potentials (HiPos) without bias**
+    - *Topics:* Talent management; Applied & methodological implications of talent management
+    - *Subtopics:* identifying high-potentials (HiPos) without bias; Empirical evidence and boundary conditions of talent management
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Talent management: identifying high-potentials (HiPos) without bias* (verified via 10-item post-reading MCQ).
+  - **Part 07: Succession pipelines and bench-strength metrics**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Succession pipelines and bench-strength metrics; Empirical evidence, operationalization, and real-world application of Succession pipelines and bench-strength metrics
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Succession pipelines and bench-strength metrics* (verified via 10-item post-reading MCQ).
+  - **Part 08: Compensation strategy: leading, matching, or lagging the market**
+    - *Topics:* Compensation strategy; Applied & methodological implications of compensation strategy
+    - *Subtopics:* leading; matching; or lagging the market
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Compensation strategy: leading, matching, or lagging the market* (verified via 10-item post-reading MCQ).
+  - **Part 09: Pay dispersion: tournament theory vs equity theory consequences**
+    - *Topics:* Pay dispersion; Applied & methodological implications of pay dispersion
+    - *Subtopics:* tournament theory; equity theory consequences
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Pay dispersion: tournament theory vs equity theory consequences* (verified via 10-item post-reading MCQ).
+  - **Part 10: Global mobility, expatriate adjustment, and repatriation turnover**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Global mobility, expatriate adjustment, and repatriation turnover; Empirical evidence, operationalization, and real-world application of Global mobility, expatriate adjustment, and repatriation turnover
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Global mobility, expatriate adjustment, and repatriation turnover* (verified via 10-item post-reading MCQ).
+  - **Part 11: Strategic workforce planning and skills-gap forecasting**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Strategic workforce planning and skills-gap forecasting; Empirical evidence, operationalization, and real-world application of Strategic workforce planning and skills-gap forecasting
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Strategic workforce planning and skills-gap forecasting* (verified via 10-item post-reading MCQ).
+  - **Part 12: Build, buy, borrow, or bot talent acquisition strategies**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Build, buy, borrow, or bot talent acquisition strategies; Empirical evidence, operationalization, and real-world application of Build, buy, borrow, or bot talent acquisition strategies
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Build, buy, borrow, or bot talent acquisition strategies* (verified via 10-item post-reading MCQ).
+  - **Part 13: HR business partner (HRBP) model and organizational credibility**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of HR business partner (HRBP) model and organizational credibility; Empirical evidence, operationalization, and real-world application of HR business partner (HRBP) model and organizational credibility
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *HR business partner (HRBP) model and organizational credibility* (verified via 10-item post-reading MCQ).
+  - **Part 14: Critiques of SHRM causality (reverse causality from firm profit to HPWS)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Critiques of SHRM causality (reverse causality from firm profit to HPWS); Empirical evidence, operationalization, and real-world application of Critiques of SHRM causality (reverse causality from firm profit to HPWS)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Critiques of SHRM causality (reverse causality from firm profit to HPWS)* (verified via 10-item post-reading MCQ).
+  - **Part 15: Employee voice mechanisms and union-nonunion performance outcomes**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Employee voice mechanisms and union-nonunion performance outcomes; Empirical evidence, operationalization, and real-world application of Employee voice mechanisms and union-nonunion performance outcomes
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Employee voice mechanisms and union-nonunion performance outcomes* (verified via 10-item post-reading MCQ).
+  - **Part 16: Sustainable HRM balancing profit, people, and planetary metrics**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Sustainable HRM balancing profit, people, and planetary metrics; Empirical evidence, operationalization, and real-world application of Sustainable HRM balancing profit, people, and planetary metrics
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sustainable HRM balancing profit, people, and planetary metrics* (verified via 10-item post-reading MCQ).
+  - **Part 17: Aligning HR architecture with innovation vs efficiency strategies**
+    - *Topics:* Conceptual definition and assumptions of Aligning HR architecture with innovation; Conceptual definition and assumptions of efficiency strategies; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Aligning HR architecture with innovation; Core mechanisms of efficiency strategies; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Aligning HR architecture with innovation vs efficiency strategies* (verified via 10-item post-reading MCQ).
+
+### Unit 22: Organizational Design, Structure, and Inter-Organizational Networks
+- **Stage & Progression:** Stage 5 (Strategic HRM, Organizational Design, and Global Consulting — Advanced / Critical Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Organizational Design, Structure, and Inter-Organizational Networks* within Industrial & Organizational Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 21 and mastery of earlier Stage 4–5 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Organizational Design, Structure, and Inter-Organizational Networks* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world industrial & organizational psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 21 (where applicable). Feeds directly into Unit 23.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Dimensions of structure: centralization, formalization, complexity, span**
+    - *Topics:* Dimensions of structure; Applied & methodological implications of dimensions of structure
+    - *Subtopics:* centralization; formalization; complexity; span
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Dimensions of structure: centralization, formalization, complexity, span* (verified via 10-item post-reading MCQ).
+  - **Part 02: Mechanistic versus organic structures (Burns & Stalker)**
+    - *Topics:* Conceptual definition and assumptions of Mechanistic; Conceptual definition and assumptions of organic structures (Burns & Stalker); Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Mechanistic; Core mechanisms of organic structures (Burns & Stalker); Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mechanistic versus organic structures (Burns & Stalker)* (verified via 10-item post-reading MCQ).
+  - **Part 03: Functional, divisional, matrix, and holacratic/flat structures**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Functional, divisional, matrix, and holacratic/flat structures; Empirical evidence, operationalization, and real-world application of Functional, divisional, matrix, and holacratic/flat structures
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Functional, divisional, matrix, and holacratic/flat structures* (verified via 10-item post-reading MCQ).
+  - **Part 04: Ambidextrous organizations balancing exploitation and exploration**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ambidextrous organizations balancing exploitation and exploration; Empirical evidence, operationalization, and real-world application of Ambidextrous organizations balancing exploitation and exploration
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ambidextrous organizations balancing exploitation and exploration* (verified via 10-item post-reading MCQ).
+  - **Part 05: Psychological effects of bureaucracy, red tape, and role ambiguity**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Psychological effects of bureaucracy, red tape, and role ambiguity; Empirical evidence, operationalization, and real-world application of Psychological effects of bureaucracy, red tape, and role ambiguity
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Psychological effects of bureaucracy, red tape, and role ambiguity* (verified via 10-item post-reading MCQ).
+  - **Part 06: Role conflict and role overload across matrix reporting lines**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Role conflict and role overload across matrix reporting lines; Empirical evidence, operationalization, and real-world application of Role conflict and role overload across matrix reporting lines
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Role conflict and role overload across matrix reporting lines* (verified via 10-item post-reading MCQ).
+  - **Part 07: Boundary-spanning roles and interdepartmental coordination**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Boundary-spanning roles and interdepartmental coordination; Empirical evidence, operationalization, and real-world application of Boundary-spanning roles and interdepartmental coordination
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Boundary-spanning roles and interdepartmental coordination* (verified via 10-item post-reading MCQ).
+  - **Part 08: Organizational ecology and institutional isomorphism**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Organizational ecology and institutional isomorphism; Empirical evidence, operationalization, and real-world application of Organizational ecology and institutional isomorphism
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Organizational ecology and institutional isomorphism* (verified via 10-item post-reading MCQ).
+  - **Part 09: Network organizations, outsourcing, and gig-platform coordination**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Network organizations, outsourcing, and gig-platform coordination; Empirical evidence, operationalization, and real-world application of Network organizations, outsourcing, and gig-platform coordination
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Network organizations, outsourcing, and gig-platform coordination* (verified via 10-item post-reading MCQ).
+  - **Part 10: Algorithmic management on delivery and ride-share platforms**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Algorithmic management on delivery and ride-share platforms; Empirical evidence, operationalization, and real-world application of Algorithmic management on delivery and ride-share platforms
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Algorithmic management on delivery and ride-share platforms* (verified via 10-item post-reading MCQ).
+  - **Part 11: Psychological impacts of precarious and gig work arrangements**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Psychological impacts of precarious and gig work arrangements; Empirical evidence, operationalization, and real-world application of Psychological impacts of precarious and gig work arrangements
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Psychological impacts of precarious and gig work arrangements* (verified via 10-item post-reading MCQ).
+  - **Part 12: Remote-first vs hybrid organizational design tradeoffs**
+    - *Topics:* Conceptual definition and assumptions of Remote-first; Conceptual definition and assumptions of hybrid organizational design tradeoffs; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Remote-first; Core mechanisms of hybrid organizational design tradeoffs; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Remote-first vs hybrid organizational design tradeoffs* (verified via 10-item post-reading MCQ).
+  - **Part 13: Proximity bias in promotions and hybrid performance visibility**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Proximity bias in promotions and hybrid performance visibility; Empirical evidence, operationalization, and real-world application of Proximity bias in promotions and hybrid performance visibility
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Proximity bias in promotions and hybrid performance visibility* (verified via 10-item post-reading MCQ).
+  - **Part 14: Organizational agility and cross-functional squad models**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Organizational agility and cross-functional squad models; Empirical evidence, operationalization, and real-world application of Organizational agility and cross-functional squad models
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Organizational agility and cross-functional squad models* (verified via 10-item post-reading MCQ).
+  - **Part 15: Designing decision rights and RACI accountability matrices**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Designing decision rights and RACI accountability matrices; Empirical evidence, operationalization, and real-world application of Designing decision rights and RACI accountability matrices
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Designing decision rights and RACI accountability matrices* (verified via 10-item post-reading MCQ).
+  - **Part 16: Diagnosing structural bottlenecks during rapid company scaling**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Diagnosing structural bottlenecks during rapid company scaling; Empirical evidence, operationalization, and real-world application of Diagnosing structural bottlenecks during rapid company scaling
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Diagnosing structural bottlenecks during rapid company scaling* (verified via 10-item post-reading MCQ).
+  - **Part 17: Restructuring without eroding psychological contracts**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Restructuring without eroding psychological contracts; Empirical evidence, operationalization, and real-world application of Restructuring without eroding psychological contracts
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Restructuring without eroding psychological contracts* (verified via 10-item post-reading MCQ).
+
+### Unit 23: Executive Coaching, Assessment Centers, and Career Development
+- **Stage & Progression:** Stage 5 (Strategic HRM, Organizational Design, and Global Consulting — Advanced / Critical Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Executive Coaching, Assessment Centers, and Career Development* within Industrial & Organizational Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 22 and mastery of earlier Stage 4–5 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Executive Coaching, Assessment Centers, and Career Development* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world industrial & organizational psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 22 (where applicable). Feeds directly into Unit 24.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Distinguishing executive coaching, mentoring, consulting, and therapy**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Distinguishing executive coaching, mentoring, consulting, and therapy; Empirical evidence, operationalization, and real-world application of Distinguishing executive coaching, mentoring, consulting, and therapy
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Distinguishing executive coaching, mentoring, consulting, and therapy* (verified via 10-item post-reading MCQ).
+  - **Part 02: Evidence-based coaching frameworks (GROW, cognitive-behavioral, systemic)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Evidence-based coaching frameworks (GROW, cognitive-behavioral, systemic); Empirical evidence, operationalization, and real-world application of Evidence-based coaching frameworks (GROW, cognitive-behavioral, systemic)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evidence-based coaching frameworks (GROW, cognitive-behavioral, systemic)* (verified via 10-item post-reading MCQ).
+  - **Part 03: Evaluating coaching ROI and multi-rater behavioral change**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Evaluating coaching ROI and multi-rater behavioral change; Empirical evidence, operationalization, and real-world application of Evaluating coaching ROI and multi-rater behavioral change
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evaluating coaching ROI and multi-rater behavioral change* (verified via 10-item post-reading MCQ).
+  - **Part 04: High-stakes executive assessment: cognitive, personality, simulation**
+    - *Topics:* High-stakes executive assessment; Applied & methodological implications of high-stakes executive assessment
+    - *Subtopics:* cognitive; personality; simulation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *High-stakes executive assessment: cognitive, personality, simulation* (verified via 10-item post-reading MCQ).
+  - **Part 05: Derailment predictors: arrogance, perfectionism, volatility, aloofness**
+    - *Topics:* Derailment predictors; Applied & methodological implications of derailment predictors
+    - *Subtopics:* arrogance; perfectionism; volatility; aloofness
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Derailment predictors: arrogance, perfectionism, volatility, aloofness* (verified via 10-item post-reading MCQ).
+  - **Part 06: Dark-side personality assessments (Hogan Development Survey logic)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Dark-side personality assessments (Hogan Development Survey logic); Empirical evidence, operationalization, and real-world application of Dark-side personality assessments (Hogan Development Survey logic)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Dark-side personality assessments (Hogan Development Survey logic)* (verified via 10-item post-reading MCQ).
+  - **Part 07: Designing developmental Assessment Centers (DACs) with real-time feedback**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Designing developmental Assessment Centers (DACs) with real-time feedback; Empirical evidence, operationalization, and real-world application of Designing developmental Assessment Centers (DACs) with real-time feedback
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Designing developmental Assessment Centers (DACs) with real-time feedback* (verified via 10-item post-reading MCQ).
+  - **Part 08: Super's lifespan career development and Holland's RIASEC fit**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Super's lifespan career development and Holland's RIASEC fit; Empirical evidence, operationalization, and real-world application of Super's lifespan career development and Holland's RIASEC fit
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Super's lifespan career development and Holland's RIASEC fit* (verified via 10-item post-reading MCQ).
+  - **Part 09: Protean and boundaryless career orientations**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Protean and boundaryless career orientations; Empirical evidence, operationalization, and real-world application of Protean and boundaryless career orientations
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Protean and boundaryless career orientations* (verified via 10-item post-reading MCQ).
+  - **Part 10: Career plateauing (structural and content) and mid-career renewal**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Career plateauing (structural and content) and mid-career renewal; Empirical evidence, operationalization, and real-world application of Career plateauing (structural and content) and mid-career renewal
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Career plateauing (structural and content) and mid-career renewal* (verified via 10-item post-reading MCQ).
+  - **Part 11: Job insecurity and employability enhancement strategies**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Job insecurity and employability enhancement strategies; Empirical evidence, operationalization, and real-world application of Job insecurity and employability enhancement strategies
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Job insecurity and employability enhancement strategies* (verified via 10-item post-reading MCQ).
+  - **Part 12: Retirement transition psychology and bridge employment**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Retirement transition psychology and bridge employment; Empirical evidence, operationalization, and real-world application of Retirement transition psychology and bridge employment
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Retirement transition psychology and bridge employment* (verified via 10-item post-reading MCQ).
+  - **Part 13: Mentoring functions: career support vs psychosocial support**
+    - *Topics:* Mentoring functions; Applied & methodological implications of mentoring functions
+    - *Subtopics:* career support; psychosocial support
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mentoring functions: career support vs psychosocial support* (verified via 10-item post-reading MCQ).
+  - **Part 14: Developmental networks and avoiding toxic mentoring**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Developmental networks and avoiding toxic mentoring; Empirical evidence, operationalization, and real-world application of Developmental networks and avoiding toxic mentoring
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Developmental networks and avoiding toxic mentoring* (verified via 10-item post-reading MCQ).
+  - **Part 15: AI-assisted career pathing and internal talent marketplaces**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of AI-assisted career pathing and internal talent marketplaces; Empirical evidence, operationalization, and real-world application of AI-assisted career pathing and internal talent marketplaces
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *AI-assisted career pathing and internal talent marketplaces* (verified via 10-item post-reading MCQ).
+  - **Part 16: Ethical confidentiality boundaries in employer-sponsored coaching**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ethical confidentiality boundaries in employer-sponsored coaching; Empirical evidence, operationalization, and real-world application of Ethical confidentiality boundaries in employer-sponsored coaching
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ethical confidentiality boundaries in employer-sponsored coaching* (verified via 10-item post-reading MCQ).
+  - **Part 17: Integrating 360 feedback into 90-day leadership action plans**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Integrating 360 feedback into 90-day leadership action plans; Empirical evidence, operationalization, and real-world application of Integrating 360 feedback into 90-day leadership action plans
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Integrating 360 feedback into 90-day leadership action plans* (verified via 10-item post-reading MCQ).
+
+### Unit 24: Consulting Process, Client Management, and Intervention Ethics
+- **Stage & Progression:** Stage 5 (Strategic HRM, Organizational Design, and Global Consulting — Advanced / Critical Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Consulting Process, Client Management, and Intervention Ethics* within Industrial & Organizational Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 23 and mastery of earlier Stage 4–5 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Consulting Process, Client Management, and Intervention Ethics* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world industrial & organizational psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 23 (where applicable). Feeds directly into Unit 25.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Internal versus external I/O consulting dynamics**
+    - *Topics:* Conceptual definition and assumptions of Internal; Conceptual definition and assumptions of external I/O consulting dynamics; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Internal; Core mechanisms of external I/O consulting dynamics; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Internal versus external I/O consulting dynamics* (verified via 10-item post-reading MCQ).
+  - **Part 02: Block's Flawless Consulting: entry, contracting, discovery, feedback, implementation**
+    - *Topics:* Block's Flawless Consulting; Applied & methodological implications of block's flawless consulting
+    - *Subtopics:* entry; contracting; discovery; feedback; implementation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Block's Flawless Consulting: entry, contracting, discovery, feedback, implementation* (verified via 10-item post-reading MCQ).
+  - **Part 03: Identifying the true client vs sponsor vs end-users**
+    - *Topics:* Conceptual definition and assumptions of Identifying the true client; Conceptual definition and assumptions of sponsor; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Identifying the true client; Core mechanisms of sponsor; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Identifying the true client vs sponsor vs end-users* (verified via 10-item post-reading MCQ).
+  - **Part 04: Writing consulting proposals, SOWs, and realistic timelines**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Writing consulting proposals, SOWs, and realistic timelines; Empirical evidence, operationalization, and real-world application of Writing consulting proposals, SOWs, and realistic timelines
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Writing consulting proposals, SOWs, and realistic timelines* (verified via 10-item post-reading MCQ).
+  - **Part 05: Diagnosing presenting symptoms vs underlying systemic causes**
+    - *Topics:* Conceptual definition and assumptions of Diagnosing presenting symptoms; Conceptual definition and assumptions of underlying systemic causes; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Diagnosing presenting symptoms; Core mechanisms of underlying systemic causes; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Diagnosing presenting symptoms vs underlying systemic causes* (verified via 10-item post-reading MCQ).
+  - **Part 06: Conducting confidential executive and focus-group discovery**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Conducting confidential executive and focus-group discovery; Empirical evidence, operationalization, and real-world application of Conducting confidential executive and focus-group discovery
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Conducting confidential executive and focus-group discovery* (verified via 10-item post-reading MCQ).
+  - **Part 07: Delivering difficult diagnostic feedback without triggering defensiveness**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Delivering difficult diagnostic feedback without triggering defensiveness; Empirical evidence, operationalization, and real-world application of Delivering difficult diagnostic feedback without triggering defensiveness
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Delivering difficult diagnostic feedback without triggering defensiveness* (verified via 10-item post-reading MCQ).
+  - **Part 08: Navigating organizational politics and competing stakeholder agendas**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Navigating organizational politics and competing stakeholder agendas; Empirical evidence, operationalization, and real-world application of Navigating organizational politics and competing stakeholder agendas
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Navigating organizational politics and competing stakeholder agendas* (verified via 10-item post-reading MCQ).
+  - **Part 09: Managing scope creep and resistance during implementation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Managing scope creep and resistance during implementation; Empirical evidence, operationalization, and real-world application of Managing scope creep and resistance during implementation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Managing scope creep and resistance during implementation* (verified via 10-item post-reading MCQ).
+  - **Part 10: SIOP Ethical Principles and APA Code applied to I/O consulting**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of SIOP Ethical Principles and APA Code applied to I/O consulting; Empirical evidence, operationalization, and real-world application of SIOP Ethical Principles and APA Code applied to I/O consulting
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *SIOP Ethical Principles and APA Code applied to I/O consulting* (verified via 10-item post-reading MCQ).
+  - **Part 11: Test publisher licensing, data ownership, and IP boundaries**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Test publisher licensing, data ownership, and IP boundaries; Empirical evidence, operationalization, and real-world application of Test publisher licensing, data ownership, and IP boundaries
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Test publisher licensing, data ownership, and IP boundaries* (verified via 10-item post-reading MCQ).
+  - **Part 12: Confidentiality of individual assessment vs aggregate organizational data**
+    - *Topics:* Conceptual definition and assumptions of Confidentiality of individual assessment; Conceptual definition and assumptions of aggregate organizational data; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Confidentiality of individual assessment; Core mechanisms of aggregate organizational data; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Confidentiality of individual assessment vs aggregate organizational data* (verified via 10-item post-reading MCQ).
+  - **Part 13: Refusing unethical requests (e.g., rigged validation or illegal screening)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Refusing unethical requests (e.g., rigged validation or illegal screening); Empirical evidence, operationalization, and real-world application of Refusing unethical requests (e.g., rigged validation or illegal screening)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Refusing unethical requests (e.g., rigged validation or illegal screening)* (verified via 10-item post-reading MCQ).
+  - **Part 14: Evidence-based consulting: resisting management fads and buzzwords**
+    - *Topics:* Evidence-based consulting; Applied & methodological implications of evidence-based consulting
+    - *Subtopics:* resisting management fads; buzzwords
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evidence-based consulting: resisting management fads and buzzwords* (verified via 10-item post-reading MCQ).
+  - **Part 15: Evaluating long-term institutionalization after consultant exit**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Evaluating long-term institutionalization after consultant exit; Empirical evidence, operationalization, and real-world application of Evaluating long-term institutionalization after consultant exit
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evaluating long-term institutionalization after consultant exit* (verified via 10-item post-reading MCQ).
+  - **Part 16: Pricing, value-based fees, and consulting practice management**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Pricing, value-based fees, and consulting practice management; Empirical evidence, operationalization, and real-world application of Pricing, value-based fees, and consulting practice management
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Pricing, value-based fees, and consulting practice management* (verified via 10-item post-reading MCQ).
+  - **Part 17: Building long-term client trust through intellectual honesty**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Building long-term client trust through intellectual honesty; Empirical evidence, operationalization, and real-world application of Building long-term client trust through intellectual honesty
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Building long-term client trust through intellectual honesty* (verified via 10-item post-reading MCQ).
+
+### Unit 25: Future of Work, AI Integration, and Cross-Cultural I/O
+- **Stage & Progression:** Stage 5 (Strategic HRM, Organizational Design, and Global Consulting — Advanced / Critical Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Future of Work, AI Integration, and Cross-Cultural I/O* within Industrial & Organizational Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 24 and mastery of earlier Stage 4–5 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Future of Work, AI Integration, and Cross-Cultural I/O* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world industrial & organizational psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 24 (where applicable). Feeds directly into Unit 26.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Generative AI augmentation vs automation of cognitive jobs**
+    - *Topics:* Conceptual definition and assumptions of Generative AI augmentation; Conceptual definition and assumptions of automation of cognitive jobs; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Generative AI augmentation; Core mechanisms of automation of cognitive jobs; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Generative AI augmentation vs automation of cognitive jobs* (verified via 10-item post-reading MCQ).
+  - **Part 02: Skill polarization, reskilling psychology, and worker anxiety**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Skill polarization, reskilling psychology, and worker anxiety; Empirical evidence, operationalization, and real-world application of Skill polarization, reskilling psychology, and worker anxiety
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Skill polarization, reskilling psychology, and worker anxiety* (verified via 10-item post-reading MCQ).
+  - **Part 03: Human-in-the-loop oversight and cognitive deskilling risks**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Human-in-the-loop oversight and cognitive deskilling risks; Empirical evidence, operationalization, and real-world application of Human-in-the-loop oversight and cognitive deskilling risks
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Human-in-the-loop oversight and cognitive deskilling risks* (verified via 10-item post-reading MCQ).
+  - **Part 04: Trust in AI colleagues and algorithmic fairness in task allocation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Trust in AI colleagues and algorithmic fairness in task allocation; Empirical evidence, operationalization, and real-world application of Trust in AI colleagues and algorithmic fairness in task allocation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Trust in AI colleagues and algorithmic fairness in task allocation* (verified via 10-item post-reading MCQ).
+  - **Part 05: Four-day workweek trials: productivity, burnout, and recovery data**
+    - *Topics:* Four-day workweek trials; Applied & methodological implications of four-day workweek trials
+    - *Subtopics:* productivity; burnout; recovery data
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Four-day workweek trials: productivity, burnout, and recovery data* (verified via 10-item post-reading MCQ).
+  - **Part 06: Asynchronous communication norms and deep-work protection**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Asynchronous communication norms and deep-work protection; Empirical evidence, operationalization, and real-world application of Asynchronous communication norms and deep-work protection
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Asynchronous communication norms and deep-work protection* (verified via 10-item post-reading MCQ).
+  - **Part 07: Environmental sustainability and pro-environmental employee behavior (OCBE)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Environmental sustainability and pro-environmental employee behavior (OCBE); Empirical evidence, operationalization, and real-world application of Environmental sustainability and pro-environmental employee behavior (OCBE)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Environmental sustainability and pro-environmental employee behavior (OCBE)* (verified via 10-item post-reading MCQ).
+  - **Part 08: Hofstede, Schwartz, and GLOBE cultural frameworks in I/O**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Hofstede, Schwartz, and GLOBE cultural frameworks in I/O; Empirical evidence, operationalization, and real-world application of Hofstede, Schwartz, and GLOBE cultural frameworks in I/O
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Hofstede, Schwartz, and GLOBE cultural frameworks in I/O* (verified via 10-item post-reading MCQ).
+  - **Part 09: Etic vs emic approaches to cross-cultural organizational research**
+    - *Topics:* Conceptual definition and assumptions of Etic; Conceptual definition and assumptions of emic approaches to cross-cultural organizational research; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Etic; Core mechanisms of emic approaches to cross-cultural organizational research; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Etic vs emic approaches to cross-cultural organizational research* (verified via 10-item post-reading MCQ).
+  - **Part 10: Cultural intelligence (CQ) in multinational leadership**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cultural intelligence (CQ) in multinational leadership; Empirical evidence, operationalization, and real-world application of Cultural intelligence (CQ) in multinational leadership
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cultural intelligence (CQ) in multinational leadership* (verified via 10-item post-reading MCQ).
+  - **Part 11: Global virtual teams: language asymmetry and conflict resolution**
+    - *Topics:* Global virtual teams; Applied & methodological implications of global virtual teams
+    - *Subtopics:* language asymmetry; conflict resolution
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Global virtual teams: language asymmetry and conflict resolution* (verified via 10-item post-reading MCQ).
+  - **Part 12: Adapting Western motivation and feedback norms across cultures**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Adapting Western motivation and feedback norms across cultures; Empirical evidence, operationalization, and real-world application of Adapting Western motivation and feedback norms across cultures
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Adapting Western motivation and feedback norms across cultures* (verified via 10-item post-reading MCQ).
+  - **Part 13: Informal economy and developing-nation I/O psychology priorities**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Informal economy and developing-nation I/O psychology priorities; Empirical evidence, operationalization, and real-world application of Informal economy and developing-nation I/O psychology priorities
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Informal economy and developing-nation I/O psychology priorities* (verified via 10-item post-reading MCQ).
+  - **Part 14: Decent work psychology (Duffy) and living-wage well-being**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Decent work psychology (Duffy) and living-wage well-being; Empirical evidence, operationalization, and real-world application of Decent work psychology (Duffy) and living-wage well-being
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Decent work psychology (Duffy) and living-wage well-being* (verified via 10-item post-reading MCQ).
+  - **Part 15: Aging workforces, knowledge transfer, and ergonomic adaptation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Aging workforces, knowledge transfer, and ergonomic adaptation; Empirical evidence, operationalization, and real-world application of Aging workforces, knowledge transfer, and ergonomic adaptation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Aging workforces, knowledge transfer, and ergonomic adaptation* (verified via 10-item post-reading MCQ).
+  - **Part 16: Synthesizing macro-economic shifts with micro-psychological theory**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Synthesizing macro-economic shifts with micro-psychological theory; Empirical evidence, operationalization, and real-world application of Synthesizing macro-economic shifts with micro-psychological theory
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Synthesizing macro-economic shifts with micro-psychological theory* (verified via 10-item post-reading MCQ).
+  - **Part 17: Forecasting I/O psychology research frontiers over the next decade**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Forecasting I/O psychology research frontiers over the next decade; Empirical evidence, operationalization, and real-world application of Forecasting I/O psychology research frontiers over the next decade
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Forecasting I/O psychology research frontiers over the next decade* (verified via 10-item post-reading MCQ).
+
+### Unit 26: End-to-End Selection & Validation System Architecture
+- **Stage & Progression:** Stage 6 (Mastery Synthesis, End-to-End People Systems, and Research Leadership — Expert development / Independent Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *End-to-End Selection & Validation System Architecture* within Industrial & Organizational Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 25 and mastery of earlier Stage 5–6 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *End-to-End Selection & Validation System Architecture* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world industrial & organizational psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 25 (where applicable). Feeds directly into Unit 27.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Integrating job analysis, competency modeling, and legal compliance**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Integrating job analysis, competency modeling, and legal compliance; Empirical evidence, operationalization, and real-world application of Integrating job analysis, competency modeling, and legal compliance
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Integrating job analysis, competency modeling, and legal compliance* (verified via 10-item post-reading MCQ).
+  - **Part 02: Designing multi-hurdle high-volume selection funnels**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Designing multi-hurdle high-volume selection funnels; Empirical evidence, operationalization, and real-world application of Designing multi-hurdle high-volume selection funnels
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Designing multi-hurdle high-volume selection funnels* (verified via 10-item post-reading MCQ).
+  - **Part 03: Balancing validity, adverse impact, cost, and candidate experience**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Balancing validity, adverse impact, cost, and candidate experience; Empirical evidence, operationalization, and real-world application of Balancing validity, adverse impact, cost, and candidate experience
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Balancing validity, adverse impact, cost, and candidate experience* (verified via 10-item post-reading MCQ).
+  - **Part 04: Building custom SJTs and structured interview guides from critical incidents**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Building custom SJTs and structured interview guides from critical incidents; Empirical evidence, operationalization, and real-world application of Building custom SJTs and structured interview guides from critical incidents
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Building custom SJTs and structured interview guides from critical incidents* (verified via 10-item post-reading MCQ).
+  - **Part 05: Combining cognitive, personality, and simulation scores optimally**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Combining cognitive, personality, and simulation scores optimally; Empirical evidence, operationalization, and real-world application of Combining cognitive, personality, and simulation scores optimally
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Combining cognitive, personality, and simulation scores optimally* (verified via 10-item post-reading MCQ).
+  - **Part 06: Conducting criterion-related validation with range-restriction correction**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Conducting criterion-related validation with range-restriction correction; Empirical evidence, operationalization, and real-world application of Conducting criterion-related validation with range-restriction correction
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Conducting criterion-related validation with range-restriction correction* (verified via 10-item post-reading MCQ).
+  - **Part 07: Auditing ML/AI screening tools for disparate impact and drift**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Auditing ML/AI screening tools for disparate impact and drift; Empirical evidence, operationalization, and real-world application of Auditing ML/AI screening tools for disparate impact and drift
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Auditing ML/AI screening tools for disparate impact and drift* (verified via 10-item post-reading MCQ).
+  - **Part 08: Setting defensible cutoffs via Angoff and expectancy charts**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Setting defensible cutoffs via Angoff and expectancy charts; Empirical evidence, operationalization, and real-world application of Setting defensible cutoffs via Angoff and expectancy charts
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Setting defensible cutoffs via Angoff and expectancy charts* (verified via 10-item post-reading MCQ).
+  - **Part 09: Training hiring managers and assessors to eliminate calibration drift**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Training hiring managers and assessors to eliminate calibration drift; Empirical evidence, operationalization, and real-world application of Training hiring managers and assessors to eliminate calibration drift
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Training hiring managers and assessors to eliminate calibration drift* (verified via 10-item post-reading MCQ).
+  - **Part 10: Linking selection data to onboarding and 12-month performance**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Linking selection data to onboarding and 12-month performance; Empirical evidence, operationalization, and real-world application of Linking selection data to onboarding and 12-month performance
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Linking selection data to onboarding and 12-month performance* (verified via 10-item post-reading MCQ).
+  - **Part 11: Evaluating selection ROI using Brogden-Cronbach-Gleser utility**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Evaluating selection ROI using Brogden-Cronbach-Gleser utility; Empirical evidence, operationalization, and real-world application of Evaluating selection ROI using Brogden-Cronbach-Gleser utility
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evaluating selection ROI using Brogden-Cronbach-Gleser utility* (verified via 10-item post-reading MCQ).
+  - **Part 12: Preparing audit-ready Uniform Guidelines technical documentation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Preparing audit-ready Uniform Guidelines technical documentation; Empirical evidence, operationalization, and real-world application of Preparing audit-ready Uniform Guidelines technical documentation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Preparing audit-ready Uniform Guidelines technical documentation* (verified via 10-item post-reading MCQ).
+  - **Part 13: Adapting global selection batteries for cross-cultural equivalence**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Adapting global selection batteries for cross-cultural equivalence; Empirical evidence, operationalization, and real-world application of Adapting global selection batteries for cross-cultural equivalence
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Adapting global selection batteries for cross-cultural equivalence* (verified via 10-item post-reading MCQ).
+  - **Part 14: Managing vendor RFPs and psychometric due diligence**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Managing vendor RFPs and psychometric due diligence; Empirical evidence, operationalization, and real-world application of Managing vendor RFPs and psychometric due diligence
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Managing vendor RFPs and psychometric due diligence* (verified via 10-item post-reading MCQ).
+  - **Part 15: Communicating validation results to legal counsel and executives**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Communicating validation results to legal counsel and executives; Empirical evidence, operationalization, and real-world application of Communicating validation results to legal counsel and executives
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Communicating validation results to legal counsel and executives* (verified via 10-item post-reading MCQ).
+  - **Part 16: Continuous monitoring of fairness and predictive decay**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Continuous monitoring of fairness and predictive decay; Empirical evidence, operationalization, and real-world application of Continuous monitoring of fairness and predictive decay
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Continuous monitoring of fairness and predictive decay* (verified via 10-item post-reading MCQ).
+  - **Part 17: Capstone audit of an enterprise hiring system**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Capstone audit of an enterprise hiring system; Empirical evidence, operationalization, and real-world application of Capstone audit of an enterprise hiring system
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Capstone audit of an enterprise hiring system* (verified via 10-item post-reading MCQ).
+
+### Unit 27: Enterprise Performance, Motivation, and Total Rewards Design
+- **Stage & Progression:** Stage 6 (Mastery Synthesis, End-to-End People Systems, and Research Leadership — Expert development / Independent Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Enterprise Performance, Motivation, and Total Rewards Design* within Industrial & Organizational Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 26 and mastery of earlier Stage 5–6 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Enterprise Performance, Motivation, and Total Rewards Design* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world industrial & organizational psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 26 (where applicable). Feeds directly into Unit 28.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Replacing flawed annual ratings with continuous developmental systems**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Replacing flawed annual ratings with continuous developmental systems; Empirical evidence, operationalization, and real-world application of Replacing flawed annual ratings with continuous developmental systems
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Replacing flawed annual ratings with continuous developmental systems* (verified via 10-item post-reading MCQ).
+  - **Part 02: Aligning team-level OKRs with individual goal-setting principles**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Aligning team-level OKRs with individual goal-setting principles; Empirical evidence, operationalization, and real-world application of Aligning team-level OKRs with individual goal-setting principles
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Aligning team-level OKRs with individual goal-setting principles* (verified via 10-item post-reading MCQ).
+  - **Part 03: Designing BARS and calibration meetings to curb rater bias**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Designing BARS and calibration meetings to curb rater bias; Empirical evidence, operationalization, and real-world application of Designing BARS and calibration meetings to curb rater bias
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Designing BARS and calibration meetings to curb rater bias* (verified via 10-item post-reading MCQ).
+  - **Part 04: Integrating 360-degree feedback strictly for development**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Integrating 360-degree feedback strictly for development; Empirical evidence, operationalization, and real-world application of Integrating 360-degree feedback strictly for development
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Integrating 360-degree feedback strictly for development* (verified via 10-item post-reading MCQ).
+  - **Part 05: Structuring pay-for-performance without crowding out intrinsic motivation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Structuring pay-for-performance without crowding out intrinsic motivation; Empirical evidence, operationalization, and real-world application of Structuring pay-for-performance without crowding out intrinsic motivation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Structuring pay-for-performance without crowding out intrinsic motivation* (verified via 10-item post-reading MCQ).
+  - **Part 06: Balancing individual incentives with cooperative OCB/team bonuses**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Balancing individual incentives with cooperative OCB/team bonuses; Empirical evidence, operationalization, and real-world application of Balancing individual incentives with cooperative OCB/team bonuses
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Balancing individual incentives with cooperative OCB/team bonuses* (verified via 10-item post-reading MCQ).
+  - **Part 07: Conducting regression-based pay equity audits across protected groups**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Conducting regression-based pay equity audits across protected groups; Empirical evidence, operationalization, and real-world application of Conducting regression-based pay equity audits across protected groups
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Conducting regression-based pay equity audits across protected groups* (verified via 10-item post-reading MCQ).
+  - **Part 08: Designing career ladders for individual contributors vs managers**
+    - *Topics:* Conceptual definition and assumptions of Designing career ladders for individual contributors; Conceptual definition and assumptions of managers; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Designing career ladders for individual contributors; Core mechanisms of managers; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Designing career ladders for individual contributors vs managers* (verified via 10-item post-reading MCQ).
+  - **Part 09: Linking JD-R job redesign to burnout prevention and engagement**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Linking JD-R job redesign to burnout prevention and engagement; Empirical evidence, operationalization, and real-world application of Linking JD-R job redesign to burnout prevention and engagement
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Linking JD-R job redesign to burnout prevention and engagement* (verified via 10-item post-reading MCQ).
+  - **Part 10: Evaluating fairness perceptions across compensation and promotion cycles**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Evaluating fairness perceptions across compensation and promotion cycles; Empirical evidence, operationalization, and real-world application of Evaluating fairness perceptions across compensation and promotion cycles
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evaluating fairness perceptions across compensation and promotion cycles* (verified via 10-item post-reading MCQ).
+  - **Part 11: Designing recognition programs grounded in operant schedules**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Designing recognition programs grounded in operant schedules; Empirical evidence, operationalization, and real-world application of Designing recognition programs grounded in operant schedules
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Designing recognition programs grounded in operant schedules* (verified via 10-item post-reading MCQ).
+  - **Part 12: Mitigating unintended gaming of performance KPIs**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Mitigating unintended gaming of performance KPIs; Empirical evidence, operationalization, and real-world application of Mitigating unintended gaming of performance KPIs
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mitigating unintended gaming of performance KPIs* (verified via 10-item post-reading MCQ).
+  - **Part 13: Measuring long-term retention impact of total rewards changes**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Measuring long-term retention impact of total rewards changes; Empirical evidence, operationalization, and real-world application of Measuring long-term retention impact of total rewards changes
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Measuring long-term retention impact of total rewards changes* (verified via 10-item post-reading MCQ).
+  - **Part 14: Aligning performance systems with remote/hybrid visibility equity**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Aligning performance systems with remote/hybrid visibility equity; Empirical evidence, operationalization, and real-world application of Aligning performance systems with remote/hybrid visibility equity
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Aligning performance systems with remote/hybrid visibility equity* (verified via 10-item post-reading MCQ).
+  - **Part 15: Communicating pay and promotion criteria transparently**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Communicating pay and promotion criteria transparently; Empirical evidence, operationalization, and real-world application of Communicating pay and promotion criteria transparently
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Communicating pay and promotion criteria transparently* (verified via 10-item post-reading MCQ).
+  - **Part 16: Running quasi-experimental pilots before enterprise rollouts**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Running quasi-experimental pilots before enterprise rollouts; Empirical evidence, operationalization, and real-world application of Running quasi-experimental pilots before enterprise rollouts
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Running quasi-experimental pilots before enterprise rollouts* (verified via 10-item post-reading MCQ).
+  - **Part 17: Capstone redesign of a multi-tier performance & reward architecture**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Capstone redesign of a multi-tier performance & reward architecture; Empirical evidence, operationalization, and real-world application of Capstone redesign of a multi-tier performance & reward architecture
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Capstone redesign of a multi-tier performance & reward architecture* (verified via 10-item post-reading MCQ).
+
+### Unit 28: Large-Scale Organizational Change and Culture Transformation
+- **Stage & Progression:** Stage 6 (Mastery Synthesis, End-to-End People Systems, and Research Leadership — Expert development / Independent Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Large-Scale Organizational Change and Culture Transformation* within Industrial & Organizational Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 27 and mastery of earlier Stage 5–6 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Large-Scale Organizational Change and Culture Transformation* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world industrial & organizational psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 27 (where applicable). Feeds directly into Unit 29.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Diagnosing readiness, power coalitions, and cultural bottlenecks**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Diagnosing readiness, power coalitions, and cultural bottlenecks; Empirical evidence, operationalization, and real-world application of Diagnosing readiness, power coalitions, and cultural bottlenecks
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Diagnosing readiness, power coalitions, and cultural bottlenecks* (verified via 10-item post-reading MCQ).
+  - **Part 02: Integrating ONA, survey climate, and qualitative interviews in discovery**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Integrating ONA, survey climate, and qualitative interviews in discovery; Empirical evidence, operationalization, and real-world application of Integrating ONA, survey climate, and qualitative interviews in discovery
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Integrating ONA, survey climate, and qualitative interviews in discovery* (verified via 10-item post-reading MCQ).
+  - **Part 03: Designing multi-year M&A cultural integration roadmaps**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Designing multi-year M&A cultural integration roadmaps; Empirical evidence, operationalization, and real-world application of Designing multi-year M&A cultural integration roadmaps
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Designing multi-year M&A cultural integration roadmaps* (verified via 10-item post-reading MCQ).
+  - **Part 04: Aligning leadership behaviors, incentives, and structural symbols**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Aligning leadership behaviors, incentives, and structural symbols; Empirical evidence, operationalization, and real-world application of Aligning leadership behaviors, incentives, and structural symbols
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Aligning leadership behaviors, incentives, and structural symbols* (verified via 10-item post-reading MCQ).
+  - **Part 05: Building psychological safety at team and executive levels**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Building psychological safety at team and executive levels; Empirical evidence, operationalization, and real-world application of Building psychological safety at team and executive levels
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Building psychological safety at team and executive levels* (verified via 10-item post-reading MCQ).
+  - **Part 06: Training middle managers as pivotal change translators**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Training middle managers as pivotal change translators; Empirical evidence, operationalization, and real-world application of Training middle managers as pivotal change translators
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Training middle managers as pivotal change translators* (verified via 10-item post-reading MCQ).
+  - **Part 07: Managing layoff/restructuring survivor syndrome ethically**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Managing layoff/restructuring survivor syndrome ethically; Empirical evidence, operationalization, and real-world application of Managing layoff/restructuring survivor syndrome ethically
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Managing layoff/restructuring survivor syndrome ethically* (verified via 10-item post-reading MCQ).
+  - **Part 08: Designing participatory OD interventions to foster ownership**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Designing participatory OD interventions to foster ownership; Empirical evidence, operationalization, and real-world application of Designing participatory OD interventions to foster ownership
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Designing participatory OD interventions to foster ownership* (verified via 10-item post-reading MCQ).
+  - **Part 09: Embedding DEIB accountability into talent and promotion gates**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Embedding DEIB accountability into talent and promotion gates; Empirical evidence, operationalization, and real-world application of Embedding DEIB accountability into talent and promotion gates
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Embedding DEIB accountability into talent and promotion gates* (verified via 10-item post-reading MCQ).
+  - **Part 10: Tracking leading indicators of change fatigue and cynicism**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Tracking leading indicators of change fatigue and cynicism; Empirical evidence, operationalization, and real-world application of Tracking leading indicators of change fatigue and cynicism
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Tracking leading indicators of change fatigue and cynicism* (verified via 10-item post-reading MCQ).
+  - **Part 11: Using interrupted time-series to evaluate transformation impact**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Using interrupted time-series to evaluate transformation impact; Empirical evidence, operationalization, and real-world application of Using interrupted time-series to evaluate transformation impact
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Using interrupted time-series to evaluate transformation impact* (verified via 10-item post-reading MCQ).
+  - **Part 12: Course-correcting when espoused values clash with enacted rewards**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Course-correcting when espoused values clash with enacted rewards; Empirical evidence, operationalization, and real-world application of Course-correcting when espoused values clash with enacted rewards
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Course-correcting when espoused values clash with enacted rewards* (verified via 10-item post-reading MCQ).
+  - **Part 13: Institutionalizing new habits into onboarding and performance tools**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Institutionalizing new habits into onboarding and performance tools; Empirical evidence, operationalization, and real-world application of Institutionalizing new habits into onboarding and performance tools
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Institutionalizing new habits into onboarding and performance tools* (verified via 10-item post-reading MCQ).
+  - **Part 14: Addressing subcultural resistance in regional or technical units**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Addressing subcultural resistance in regional or technical units; Empirical evidence, operationalization, and real-world application of Addressing subcultural resistance in regional or technical units
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Addressing subcultural resistance in regional or technical units* (verified via 10-item post-reading MCQ).
+  - **Part 15: Reporting transformation outcomes to boards of directors**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Reporting transformation outcomes to boards of directors; Empirical evidence, operationalization, and real-world application of Reporting transformation outcomes to boards of directors
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Reporting transformation outcomes to boards of directors* (verified via 10-item post-reading MCQ).
+  - **Part 16: Preventing post-consultant regression to legacy norms**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Preventing post-consultant regression to legacy norms; Empirical evidence, operationalization, and real-world application of Preventing post-consultant regression to legacy norms
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Preventing post-consultant regression to legacy norms* (verified via 10-item post-reading MCQ).
+  - **Part 17: Capstone blueprint for an enterprise-wide culture shift**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Capstone blueprint for an enterprise-wide culture shift; Empirical evidence, operationalization, and real-world application of Capstone blueprint for an enterprise-wide culture shift
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Capstone blueprint for an enterprise-wide culture shift* (verified via 10-item post-reading MCQ).
+
+### Unit 29: Advanced Research Methods & Publication in I/O Psychology
+- **Stage & Progression:** Stage 6 (Mastery Synthesis, End-to-End People Systems, and Research Leadership — Expert development / Independent Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Advanced Research Methods & Publication in I/O Psychology* within Industrial & Organizational Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 28 and mastery of earlier Stage 5–6 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Advanced Research Methods & Publication in I/O Psychology* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world industrial & organizational psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 28 (where applicable). Feeds directly into Unit 30.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Multilevel modeling for employees nested in teams and organizations**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Multilevel modeling for employees nested in teams and organizations; Empirical evidence, operationalization, and real-world application of Multilevel modeling for employees nested in teams and organizations
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Multilevel modeling for employees nested in teams and organizations* (verified via 10-item post-reading MCQ).
+  - **Part 02: Longitudinal Experience Sampling Methodology (ESM) for daily work**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Longitudinal Experience Sampling Methodology (ESM) for daily work; Empirical evidence, operationalization, and real-world application of Longitudinal Experience Sampling Methodology (ESM) for daily work
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Longitudinal Experience Sampling Methodology (ESM) for daily work* (verified via 10-item post-reading MCQ).
+  - **Part 03: Latent growth and RI-CLPM for dynamic attitude-performance causality**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Latent growth and RI-CLPM for dynamic attitude-performance causality; Empirical evidence, operationalization, and real-world application of Latent growth and RI-CLPM for dynamic attitude-performance causality
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Latent growth and RI-CLPM for dynamic attitude-performance causality* (verified via 10-item post-reading MCQ).
+  - **Part 04: Handling common method variance via temporal separation and multi-source data**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Handling common method variance via temporal separation and multi-source data; Empirical evidence, operationalization, and real-world application of Handling common method variance via temporal separation and multi-source data
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Handling common method variance via temporal separation and multi-source data* (verified via 10-item post-reading MCQ).
+  - **Part 05: Testing multilevel moderated mediation in leadership research**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Testing multilevel moderated mediation in leadership research; Empirical evidence, operationalization, and real-world application of Testing multilevel moderated mediation in leadership research
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Testing multilevel moderated mediation in leadership research* (verified via 10-item post-reading MCQ).
+  - **Part 06: Polynomial regression and response surface analysis for person-environment fit**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Polynomial regression and response surface analysis for person-environment fit; Empirical evidence, operationalization, and real-world application of Polynomial regression and response surface analysis for person-environment fit
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Polynomial regression and response surface analysis for person-environment fit* (verified via 10-item post-reading MCQ).
+  - **Part 07: Meta-analytic structural equation modeling (MASEM) in I/O**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Meta-analytic structural equation modeling (MASEM) in I/O; Empirical evidence, operationalization, and real-world application of Meta-analytic structural equation modeling (MASEM) in I/O
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Meta-analytic structural equation modeling (MASEM) in I/O* (verified via 10-item post-reading MCQ).
+  - **Part 08: Bayesian updating of local validity with prior meta-analytic distributions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Bayesian updating of local validity with prior meta-analytic distributions; Empirical evidence, operationalization, and real-world application of Bayesian updating of local validity with prior meta-analytic distributions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Bayesian updating of local validity with prior meta-analytic distributions* (verified via 10-item post-reading MCQ).
+  - **Part 09: Pre-registration and Registered Reports in organizational field research**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Pre-registration and Registered Reports in organizational field research; Empirical evidence, operationalization, and real-world application of Pre-registration and Registered Reports in organizational field research
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Pre-registration and Registered Reports in organizational field research* (verified via 10-item post-reading MCQ).
+  - **Part 10: Handling organizational attrition and non-response bias in surveys**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Handling organizational attrition and non-response bias in surveys; Empirical evidence, operationalization, and real-world application of Handling organizational attrition and non-response bias in surveys
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Handling organizational attrition and non-response bias in surveys* (verified via 10-item post-reading MCQ).
+  - **Part 11: Open-science data sharing while protecting corporate confidentiality**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Open-science data sharing while protecting corporate confidentiality; Empirical evidence, operationalization, and real-world application of Open-science data sharing while protecting corporate confidentiality
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Open-science data sharing while protecting corporate confidentiality* (verified via 10-item post-reading MCQ).
+  - **Part 12: Writing high-impact manuscripts for JAP, Personnel Psychology, and OBHDP**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Writing high-impact manuscripts for JAP, Personnel Psychology, and OBHDP; Empirical evidence, operationalization, and real-world application of Writing high-impact manuscripts for JAP, Personnel Psychology, and OBHDP
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Writing high-impact manuscripts for JAP, Personnel Psychology, and OBHDP* (verified via 10-item post-reading MCQ).
+  - **Part 13: Translating academic findings into practitioner-friendly briefs**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Translating academic findings into practitioner-friendly briefs; Empirical evidence, operationalization, and real-world application of Translating academic findings into practitioner-friendly briefs
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Translating academic findings into practitioner-friendly briefs* (verified via 10-item post-reading MCQ).
+  - **Part 14: Reviewing organizational manuscripts for methodological rigor**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Reviewing organizational manuscripts for methodological rigor; Empirical evidence, operationalization, and real-world application of Reviewing organizational manuscripts for methodological rigor
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Reviewing organizational manuscripts for methodological rigor* (verified via 10-item post-reading MCQ).
+  - **Part 15: Replicating classic I/O effects in modern hybrid workplaces**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Replicating classic I/O effects in modern hybrid workplaces; Empirical evidence, operationalization, and real-world application of Replicating classic I/O effects in modern hybrid workplaces
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Replicating classic I/O effects in modern hybrid workplaces* (verified via 10-item post-reading MCQ).
+  - **Part 16: Collaborating with economists and computer scientists on people data**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Collaborating with economists and computer scientists on people data; Empirical evidence, operationalization, and real-world application of Collaborating with economists and computer scientists on people data
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Collaborating with economists and computer scientists on people data* (verified via 10-item post-reading MCQ).
+  - **Part 17: Designing a multi-study I/O research program**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Designing a multi-study I/O research program; Empirical evidence, operationalization, and real-world application of Designing a multi-study I/O research program
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Designing a multi-study I/O research program* (verified via 10-item post-reading MCQ).
+
+### Unit 30: Executive I/O Capstone: Chief People Scientist Integration
+- **Stage & Progression:** Stage 6 (Mastery Synthesis, End-to-End People Systems, and Research Leadership — Expert development / Independent Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Executive I/O Capstone: Chief People Scientist Integration* within Industrial & Organizational Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 29 and mastery of earlier Stage 5–6 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Executive I/O Capstone: Chief People Scientist Integration* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world industrial & organizational psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 29 (where applicable). Culminates in the Stage 6 Final Competency Profile and independent capstone.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Synthesizing industrial, organizational, and occupational health pillars**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Synthesizing industrial, organizational, and occupational health pillars; Empirical evidence, operationalization, and real-world application of Synthesizing industrial, organizational, and occupational health pillars
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Synthesizing industrial, organizational, and occupational health pillars* (verified via 10-item post-reading MCQ).
+  - **Part 02: Building an internal People Analytics and I/O Center of Excellence**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Building an internal People Analytics and I/O Center of Excellence; Empirical evidence, operationalization, and real-world application of Building an internal People Analytics and I/O Center of Excellence
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Building an internal People Analytics and I/O Center of Excellence* (verified via 10-item post-reading MCQ).
+  - **Part 03: Partnering with CEO, CFO, and General Counsel on human capital strategy**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Partnering with CEO, CFO, and General Counsel on human capital strategy; Empirical evidence, operationalization, and real-world application of Partnering with CEO, CFO, and General Counsel on human capital strategy
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Partnering with CEO, CFO, and General Counsel on human capital strategy* (verified via 10-item post-reading MCQ).
+  - **Part 04: Auditing end-to-end employee lifecycle from attraction to alumni**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Auditing end-to-end employee lifecycle from attraction to alumni; Empirical evidence, operationalization, and real-world application of Auditing end-to-end employee lifecycle from attraction to alumni
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Auditing end-to-end employee lifecycle from attraction to alumni* (verified via 10-item post-reading MCQ).
+  - **Part 05: Establishing enterprise ethical AI and employee privacy governance**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Establishing enterprise ethical AI and employee privacy governance; Empirical evidence, operationalization, and real-world application of Establishing enterprise ethical AI and employee privacy governance
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Establishing enterprise ethical AI and employee privacy governance* (verified via 10-item post-reading MCQ).
+  - **Part 06: Designing crisis-resilient workforce and safety-critical protocols**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Designing crisis-resilient workforce and safety-critical protocols; Empirical evidence, operationalization, and real-world application of Designing crisis-resilient workforce and safety-critical protocols
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Designing crisis-resilient workforce and safety-critical protocols* (verified via 10-item post-reading MCQ).
+  - **Part 07: Quantifying human capital impact on ESG and financial performance**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Quantifying human capital impact on ESG and financial performance; Empirical evidence, operationalization, and real-world application of Quantifying human capital impact on ESG and financial performance
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Quantifying human capital impact on ESG and financial performance* (verified via 10-item post-reading MCQ).
+  - **Part 08: Mentoring junior I/O practitioners and building scientist-practitioner culture**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Mentoring junior I/O practitioners and building scientist-practitioner culture; Empirical evidence, operationalization, and real-world application of Mentoring junior I/O practitioners and building scientist-practitioner culture
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mentoring junior I/O practitioners and building scientist-practitioner culture* (verified via 10-item post-reading MCQ).
+  - **Part 09: Navigating board-level executive succession and assessment**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Navigating board-level executive succession and assessment; Empirical evidence, operationalization, and real-world application of Navigating board-level executive succession and assessment
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Navigating board-level executive succession and assessment* (verified via 10-item post-reading MCQ).
+  - **Part 10: Evaluating build-vs-buy decisions for HR technology ecosystems**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Evaluating build-vs-buy decisions for HR technology ecosystems; Empirical evidence, operationalization, and real-world application of Evaluating build-vs-buy decisions for HR technology ecosystems
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evaluating build-vs-buy decisions for HR technology ecosystems* (verified via 10-item post-reading MCQ).
+  - **Part 11: Leading evidence-based policy debates on remote work and well-being**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Leading evidence-based policy debates on remote work and well-being; Empirical evidence, operationalization, and real-world application of Leading evidence-based policy debates on remote work and well-being
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Leading evidence-based policy debates on remote work and well-being* (verified via 10-item post-reading MCQ).
+  - **Part 12: Integrating global cultural nuance into standardized talent systems**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Integrating global cultural nuance into standardized talent systems; Empirical evidence, operationalization, and real-world application of Integrating global cultural nuance into standardized talent systems
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Integrating global cultural nuance into standardized talent systems* (verified via 10-item post-reading MCQ).
+  - **Part 13: Producing executive white papers grounded in meta-analytic evidence**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Producing executive white papers grounded in meta-analytic evidence; Empirical evidence, operationalization, and real-world application of Producing executive white papers grounded in meta-analytic evidence
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Producing executive white papers grounded in meta-analytic evidence* (verified via 10-item post-reading MCQ).
+  - **Part 14: Defending people investments under budget constraints with utility data**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Defending people investments under budget constraints with utility data; Empirical evidence, operationalization, and real-world application of Defending people investments under budget constraints with utility data
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Defending people investments under budget constraints with utility data* (verified via 10-item post-reading MCQ).
+  - **Part 15: Balancing organizational productivity with worker dignity and health**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Balancing organizational productivity with worker dignity and health; Empirical evidence, operationalization, and real-world application of Balancing organizational productivity with worker dignity and health
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Balancing organizational productivity with worker dignity and health* (verified via 10-item post-reading MCQ).
+  - **Part 16: Lifelong learning plan for emerging workplace technologies**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Lifelong learning plan for emerging workplace technologies; Empirical evidence, operationalization, and real-world application of Lifelong learning plan for emerging workplace technologies
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Lifelong learning plan for emerging workplace technologies* (verified via 10-item post-reading MCQ).
+  - **Part 17: Final comprehensive I/O Psychology portfolio defense**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Final comprehensive I/O Psychology portfolio defense; Empirical evidence, operationalization, and real-world application of Final comprehensive I/O Psychology portfolio defense
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Final comprehensive I/O Psychology portfolio defense* (verified via 10-item post-reading MCQ).
+
+## D. Progression Map
+1. **Stage 1 (Beginner — Foundations):** Establishes core definitions, historical evolution, scope, and foundational principles.
+2. **Stage 2 (Beginner to Intermediate — Conceptual Understanding):** Develops fluency in core theories, classifications, and explanatory models.
+3. **Stage 3 (Intermediate — Technical Competence):** Builds procedural mastery in assessment, experimental/analytical methods, and applied tools.
+4. **Stage 4 (Intermediate to Advanced — Advanced Knowledge):** Introduces specialized frameworks, complex interactions, and contemporary developments.
+5. **Stage 5 (Advanced — Critical Understanding):** Trains learners to interrogate assumptions, replication debates, ethical tensions, and competing paradigms.
+6. **Stage 6 (Expert Development — Independent Competence):** Integrates all prior stages into original research design, complex case/system architecture, and scholarly leadership.
+
+## E. Assessment Framework
+- **Per-Part Micro-Assessment:** Every part concludes with a 10-question diagnostic MCQ (recall, conceptual differentiation, scenario application, and critical thinking) with immediate feedback and spaced-revision flagging.
+- **Unit-Level Formative Checks:** Short-answer syntheses, methodological error-spotting drills, and applied case formulations.
+- **Stage-Level Summative Evaluations:** Cumulative mixed-format exams (MCQs + structured essays + data/case critique) gating progression across Beginner, Intermediate, and Advanced tiers.
+- **Capstone Independent Project (Stage 6):** Original research proposal, psychometric/statistical pipeline, or applied intervention blueprint defended against peer/expert critique.
+
+## F. Final Competency Profile
+Upon completing all 6 stages (30 units, 510 parts) of **Industrial & Organizational Psychology**, the learner can:
+- Articulate the historical, philosophical, and empirical foundations of Industrial & Organizational Psychology using precise academic terminology.
+- Compare and synthesize competing theoretical models without conflating levels of analysis.
+- Select, execute, and interpret appropriate research, quantitative, or applied methods while controlling bias and confounds.
+- Critically audit published literature for methodological rigor, generalizability, cultural fairness, and ethical compliance.
+- Design and defend independent scholarly, clinical, or applied projects from problem formulation through dissemination.
+
+## G. Quality Audit
+- **Foundational & Advanced Coverage:** Verified across 6 progressive stages (30 units, 510 distinct parts) with explicit Stage 1→6 scaffolding.
+- **Duplication & Sequencing Check:** All unit and part titles within the category are distinct and sequenced from foundational definitions to expert capstone synthesis.
+- **Theory-Practice Balance:** Stages 1–2 anchor theory/concepts; Stages 3–4 anchor methods/applications; Stages 5–6 anchor critique/independent execution.
+- **Limitations & Specialist Prerequisites:** Stage 5–6 quantitative, neurobiological, or clinical units assume mastery of Stage 3–4 methods and may benefit from parallel practice in Research Methodology and Psychological Statistics.

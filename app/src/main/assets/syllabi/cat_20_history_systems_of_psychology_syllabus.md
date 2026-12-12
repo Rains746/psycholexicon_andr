@@ -1,0 +1,2548 @@
+# History & Systems of Psychology — Master Academic Syllabus
+
+## A. Curriculum Overview
+- **Subject Name:** History & Systems of Psychology
+- **Academic Scope:** Ancient philosophy to 19th-c. physiology, Wundt, Functionalism, Behaviorism, Gestalt, Psychoanalysis, Cognitive Revolution, and global historiography.
+- **Intended Learner Level:** Undergraduate to Doctoral Theorist (progressive 6-stage mastery)
+- **Overall Purpose:** Build progressive mastery in History & Systems of Psychology from foundational definitions and historical roots through theoretical frameworks, technical/methodological competence, advanced specialization, critical evaluation, and independent research or professional application.
+- **Prerequisites:** Stage 1 requires no prior specialist background beyond general academic literacy; Stages 2–6 sequentially require mastery of preceding stages.
+- **Learning Philosophy:** Spiral, mastery-oriented progression pairing conceptual depth, technical operationalization, critical debate analysis, and 10-question active-recall verification after every part.
+- **Total Stages and Units:** 6 Stages | 30 Units | 510 Parts
+
+## B. Curriculum Roadmap
+### Stage 1: Philosophical Roots, Proto-Psychology, and the Birth of Experimental Science (Beginner | Foundations)
+*Definitions, historical evolution, core terminology, scope, and foundational principles.*
+- **Unit 1:** Historiography and Ancient Philosophical Foundations (17 parts)
+- **Unit 2:** Modern Philosophy: Rationalism, Empiricism, and Associationism (17 parts)
+- **Unit 3:** 19th-Century Physiology, Psychophysics, and Brain Localization (17 parts)
+- **Unit 4:** Wilhelm Wundt and Structuralism (17 parts)
+- **Unit 5:** Functionalism and Early American Psychology (17 parts)
+
+### Stage 2: Behaviorism, Gestalt, and the Psychoanalytic Tradition (Beginner to intermediate | Conceptual Understanding)
+*Core theories, classifications, mechanisms, and foundational analytical frameworks.*
+- **Unit 6:** Classical Behaviorism and Its Radical Transformation (17 parts)
+- **Unit 7:** Gestalt Psychology and Field Theory (17 parts)
+- **Unit 8:** Sigmund Freud and Classical Psychoanalysis (17 parts)
+- **Unit 9:** Neo-Freudians, Object Relations, and Analytical Psychology (17 parts)
+- **Unit 10:** Humanistic and Existential Psychology (The Third Force) (17 parts)
+
+### Stage 3: The Cognitive Revolution, Neuroscience, and Specialized Subfields (Intermediate | Technical Competence)
+*Research/clinical/applied methods, measurement tools, procedures, and structured applications.*
+- **Unit 11:** The Cognitive Revolution and Information Processing (17 parts)
+- **Unit 12:** Rise of Biopsychology, Neuropsychology, and Cognitive Neuroscience (17 parts)
+- **Unit 13:** History of Social, Personality, and Developmental Psychology (17 parts)
+- **Unit 14:** History of Clinical, Counseling, and Abnormal Psychology (17 parts)
+- **Unit 15:** History of Applied, I/O, Educational, and Testing Traditions (17 parts)
+
+### Stage 4: Marginalized Histories, Global Traditions, and Methodological Shifts (Intermediate to advanced | Advanced Knowledge)
+*Specialized models, complex interactions, contemporary empirical developments, and advanced methods.*
+- **Unit 16:** Women, Race, LGBTQ+, and Disability in Psychology's History (17 parts)
+- **Unit 17:** Global, Non-Western, and Indigenous Psychologies (17 parts)
+- **Unit 18:** Evolution of Research Methods, Statistics, and Technology (17 parts)
+- **Unit 19:** The Replication Crisis and Open-Science Reform (2011–Present) (17 parts)
+- **Unit 20:** Enduring Conceptual Tensions and Meta-Theoretical Debates (17 parts)
+
+### Stage 5: Historiography, Archival Scholarship, and Systems Synthesis (Advanced | Critical Understanding)
+*Theoretical debates, methodological limitations, replication/validity controversies, and competing paradigms.*
+- **Unit 21:** Advanced Historiographical Methods and Archival Research (17 parts)
+- **Unit 22:** Psychology, Politics, War, and State Power (17 parts)
+- **Unit 23:** Philosophy of Mind, Cognitive Science, and AI Evolution (17 parts)
+- **Unit 24:** Cross-System Theoretical Integration and Fragmentation (17 parts)
+- **Unit 25:** Pedagogy of History & Systems and Public Science Communication (17 parts)
+
+### Stage 6: Mastery Synthesis, Conceptual Critique, and Scholarly Leadership (Expert development | Independent Competence)
+*Original research design, professional/clinical execution, synthesis, and capstone problem-solving.*
+- **Unit 26:** Mastery Comparative Analysis of Major Psychological Systems (17 parts)
+- **Unit 27:** Original Historical & Theoretical Scholarship (17 parts)
+- **Unit 28:** Ethical Stewardship and Institutional Memory in Psychology (17 parts)
+- **Unit 29:** Contemporary Frontiers: AI, Consciousness, and Planetary Psychology (17 parts)
+- **Unit 30:** Comprehensive Mastery Portfolio and Scholarly Defense (17 parts)
+
+## C. Detailed Syllabus
+### Unit 1: Historiography and Ancient Philosophical Foundations
+- **Stage & Progression:** Stage 1 (Philosophical Roots, Proto-Psychology, and the Birth of Experimental Science — Beginner / Foundations)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Historiography and Ancient Philosophical Foundations* within History & Systems of Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** None (entry-level foundational unit).
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Historiography and Ancient Philosophical Foundations* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world history & systems of psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 1 (where applicable). Feeds directly into Unit 2.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Why study history of psychology: avoiding presentism and contextualizing ideas**
+    - *Topics:* Why study history of psychology; Applied & methodological implications of why study history of psychology
+    - *Subtopics:* avoiding presentism; contextualizing ideas
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Why study history of psychology: avoiding presentism and contextualizing ideas* (verified via 10-item post-reading MCQ).
+  - **Part 02: Presentism vs historicism, internalist vs externalist historiography**
+    - *Topics:* Conceptual definition and assumptions of Presentism; Conceptual definition and assumptions of historicism, internalist; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Presentism; Core mechanisms of historicism, internalist; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Presentism vs historicism, internalist vs externalist historiography* (verified via 10-item post-reading MCQ).
+  - **Part 03: Zeitgeist (spirit of the times) vs Great Person theories of history**
+    - *Topics:* Conceptual definition and assumptions of Zeitgeist (spirit of the times); Conceptual definition and assumptions of Great Person theories of history; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Zeitgeist (spirit of the times); Core mechanisms of Great Person theories of history; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Zeitgeist (spirit of the times) vs Great Person theories of history* (verified via 10-item post-reading MCQ).
+  - **Part 04: Kuhn's paradigms, normal science, anomalies, and scientific revolutions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Kuhn's paradigms, normal science, anomalies, and scientific revolutions; Empirical evidence, operationalization, and real-world application of Kuhn's paradigms, normal science, anomalies, and scientific revolutions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Kuhn's paradigms, normal science, anomalies, and scientific revolutions* (verified via 10-item post-reading MCQ).
+  - **Part 05: Popper's falsificationism vs Lakatos's research programs**
+    - *Topics:* Conceptual definition and assumptions of Popper's falsificationism; Conceptual definition and assumptions of Lakatos's research programs; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Popper's falsificationism; Core mechanisms of Lakatos's research programs; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Popper's falsificationism vs Lakatos's research programs* (verified via 10-item post-reading MCQ).
+  - **Part 06: Ancient Greek naturalism: Alcmaeon, Hippocrates's four humors**
+    - *Topics:* Ancient Greek naturalism; Applied & methodological implications of ancient greek naturalism
+    - *Subtopics:* Alcmaeon; Hippocrates's four humors
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ancient Greek naturalism: Alcmaeon, Hippocrates's four humors* (verified via 10-item post-reading MCQ).
+  - **Part 07: Plato's rationalism, innate ideas, and tripartite soul**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Plato's rationalism, innate ideas, and tripartite soul; Empirical evidence, operationalization, and real-world application of Plato's rationalism, innate ideas, and tripartite soul
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Plato's rationalism, innate ideas, and tripartite soul* (verified via 10-item post-reading MCQ).
+  - **Part 08: Aristotle's empiricism, De Anima, and laws of association**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Aristotle's empiricism, De Anima, and laws of association; Empirical evidence, operationalization, and real-world application of Aristotle's empiricism, De Anima, and laws of association
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Aristotle's empiricism, De Anima, and laws of association* (verified via 10-item post-reading MCQ).
+  - **Part 09: Hellenistic philosophies (Stoicism, Epicureanism) as early cognitive therapy**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Hellenistic philosophies (Stoicism, Epicureanism) as early cognitive therapy; Empirical evidence, operationalization, and real-world application of Hellenistic philosophies (Stoicism, Epicureanism) as early cognitive therapy
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Hellenistic philosophies (Stoicism, Epicureanism) as early cognitive therapy* (verified via 10-item post-reading MCQ).
+  - **Part 10: Early Indian psychological traditions: Sankhya, Yoga Sutras, Buddhist Abhidharma**
+    - *Topics:* Early Indian psychological traditions; Applied & methodological implications of early indian psychological traditions
+    - *Subtopics:* Sankhya; Yoga Sutras; Buddhist Abhidharma
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Early Indian psychological traditions: Sankhya, Yoga Sutras, Buddhist Abhidharma* (verified via 10-item post-reading MCQ).
+  - **Part 11: Islamic Golden Age: Ibn Sina (Avicenna) floating man, Ibn al-Haytham optics**
+    - *Topics:* Islamic Golden Age; Applied & methodological implications of islamic golden age
+    - *Subtopics:* Ibn Sina (Avicenna) floating man; Ibn al-Haytham optics
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Islamic Golden Age: Ibn Sina (Avicenna) floating man, Ibn al-Haytham optics* (verified via 10-item post-reading MCQ).
+  - **Part 12: Medieval scholasticism and Aquinas's synthesis of Aristotle**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Medieval scholasticism and Aquinas's synthesis of Aristotle; Empirical evidence, operationalization, and real-world application of Medieval scholasticism and Aquinas's synthesis of Aristotle
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Medieval scholasticism and Aquinas's synthesis of Aristotle* (verified via 10-item post-reading MCQ).
+  - **Part 13: Renaissance humanism and the Scientific Revolution (Copernicus, Galileo)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Renaissance humanism and the Scientific Revolution (Copernicus, Galileo); Empirical evidence, operationalization, and real-world application of Renaissance humanism and the Scientific Revolution (Copernicus, Galileo)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Renaissance humanism and the Scientific Revolution (Copernicus, Galileo)* (verified via 10-item post-reading MCQ).
+  - **Part 14: Francis Bacon's inductive method and idols of the mind**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Francis Bacon's inductive method and idols of the mind; Empirical evidence, operationalization, and real-world application of Francis Bacon's inductive method and idols of the mind
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Francis Bacon's inductive method and idols of the mind* (verified via 10-item post-reading MCQ).
+  - **Part 15: Mechanistic universe metaphor (Newton, clockwork) shaping mind models**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Mechanistic universe metaphor (Newton, clockwork) shaping mind models; Empirical evidence, operationalization, and real-world application of Mechanistic universe metaphor (Newton, clockwork) shaping mind models
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mechanistic universe metaphor (Newton, clockwork) shaping mind models* (verified via 10-item post-reading MCQ).
+  - **Part 16: Tracing how mind-body questions evolved before laboratories**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Tracing how mind-body questions evolved before laboratories; Empirical evidence, operationalization, and real-world application of Tracing how mind-body questions evolved before laboratories
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Tracing how mind-body questions evolved before laboratories* (verified via 10-item post-reading MCQ).
+  - **Part 17: Historiographical critique of Eurocentric psychology timelines**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Historiographical critique of Eurocentric psychology timelines; Empirical evidence, operationalization, and real-world application of Historiographical critique of Eurocentric psychology timelines
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Historiographical critique of Eurocentric psychology timelines* (verified via 10-item post-reading MCQ).
+
+### Unit 2: Modern Philosophy: Rationalism, Empiricism, and Associationism
+- **Stage & Progression:** Stage 1 (Philosophical Roots, Proto-Psychology, and the Birth of Experimental Science — Beginner / Foundations)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Modern Philosophy: Rationalism, Empiricism, and Associationism* within History & Systems of Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 1 and mastery of earlier Stage 1–1 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Modern Philosophy: Rationalism, Empiricism, and Associationism* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world history & systems of psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 1 (where applicable). Feeds directly into Unit 3.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Rene Descartes: radical doubt, mind-body interactionism, pineal gland, reflexes**
+    - *Topics:* Rene Descartes; Applied & methodological implications of rene descartes
+    - *Subtopics:* radical doubt; mind-body interactionism; pineal gland; reflexes
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Rene Descartes: radical doubt, mind-body interactionism, pineal gland, reflexes* (verified via 10-item post-reading MCQ).
+  - **Part 02: Baruch Spinoza: double-aspect monism and determinism of emotions**
+    - *Topics:* Baruch Spinoza; Applied & methodological implications of baruch spinoza
+    - *Subtopics:* double-aspect monism; determinism of emotions
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Baruch Spinoza: double-aspect monism and determinism of emotions* (verified via 10-item post-reading MCQ).
+  - **Part 03: Gottfried Wilhelm Leibniz: monadology, apperception, petites perceptions**
+    - *Topics:* Gottfried Wilhelm Leibniz; Applied & methodological implications of gottfried wilhelm leibniz
+    - *Subtopics:* monadology; apperception; petites perceptions
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Gottfried Wilhelm Leibniz: monadology, apperception, petites perceptions* (verified via 10-item post-reading MCQ).
+  - **Part 04: Thomas Hobbes: materialism and hedonistic motivation**
+    - *Topics:* Thomas Hobbes; Applied & methodological implications of thomas hobbes
+    - *Subtopics:* materialism; hedonistic motivation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Thomas Hobbes: materialism and hedonistic motivation* (verified via 10-item post-reading MCQ).
+  - **Part 05: John Locke: tabula rasa, primary vs secondary qualities, simple/complex ideas**
+    - *Topics:* John Locke; Applied & methodological implications of john locke
+    - *Subtopics:* tabula rasa; primary; secondary qualities; simple/complex ideas
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *John Locke: tabula rasa, primary vs secondary qualities, simple/complex ideas* (verified via 10-item post-reading MCQ).
+  - **Part 06: George Berkeley: subjective idealism and empirical theory of depth perception**
+    - *Topics:* George Berkeley; Applied & methodological implications of george berkeley
+    - *Subtopics:* subjective idealism; empirical theory of depth perception
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *George Berkeley: subjective idealism and empirical theory of depth perception* (verified via 10-item post-reading MCQ).
+  - **Part 07: David Hume: impressions vs ideas, skepticism of causality and unified self**
+    - *Topics:* David Hume; Applied & methodological implications of david hume
+    - *Subtopics:* impressions; ideas; skepticism of causality; unified self
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *David Hume: impressions vs ideas, skepticism of causality and unified self* (verified via 10-item post-reading MCQ).
+  - **Part 08: David Hartley: physiological vibrations and contiguity associationism**
+    - *Topics:* David Hartley; Applied & methodological implications of david hartley
+    - *Subtopics:* physiological vibrations; contiguity associationism
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *David Hartley: physiological vibrations and contiguity associationism* (verified via 10-item post-reading MCQ).
+  - **Part 09: James Mill's mental mechanics vs John Stuart Mill's mental chemistry**
+    - *Topics:* Conceptual definition and assumptions of James Mill's mental mechanics; Conceptual definition and assumptions of John Stuart Mill's mental chemistry; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of James Mill's mental mechanics; Core mechanisms of John Stuart Mill's mental chemistry; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *James Mill's mental mechanics vs John Stuart Mill's mental chemistry* (verified via 10-item post-reading MCQ).
+  - **Part 10: Alexander Bain: linking physiology with associationism and trial-and-error**
+    - *Topics:* Alexander Bain; Applied & methodological implications of alexander bain
+    - *Subtopics:* linking physiology with associationism; trial-; -error
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Alexander Bain: linking physiology with associationism and trial-and-error* (verified via 10-item post-reading MCQ).
+  - **Part 11: Immanuel Kant: synthetic a priori categories and critique of psychology as science**
+    - *Topics:* Immanuel Kant; Applied & methodological implications of immanuel kant
+    - *Subtopics:* synthetic a priori categories; critique of psychology as science
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Immanuel Kant: synthetic a priori categories and critique of psychology as science* (verified via 10-item post-reading MCQ).
+  - **Part 12: Johann Friedrich Herbart: mathematical psychology and threshold of consciousness**
+    - *Topics:* Johann Friedrich Herbart; Applied & methodological implications of johann friedrich herbart
+    - *Subtopics:* mathematical psychology; threshold of consciousness
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Johann Friedrich Herbart: mathematical psychology and threshold of consciousness* (verified via 10-item post-reading MCQ).
+  - **Part 13: Thomas Reid and Scottish Common Sense Realism influencing early US psychology**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Thomas Reid and Scottish Common Sense Realism influencing early US psychology; Empirical evidence, operationalization, and real-world application of Thomas Reid and Scottish Common Sense Realism influencing early US psychology
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Thomas Reid and Scottish Common Sense Realism influencing early US psychology* (verified via 10-item post-reading MCQ).
+  - **Part 14: Romanticism and Schopenhauer/Nietzsche on unconscious will and irrationality**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Romanticism and Schopenhauer/Nietzsche on unconscious will and irrationality; Empirical evidence, operationalization, and real-world application of Romanticism and Schopenhauer/Nietzsche on unconscious will and irrationality
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Romanticism and Schopenhauer/Nietzsche on unconscious will and irrationality* (verified via 10-item post-reading MCQ).
+  - **Part 15: How empiricism directly birthed learning theory and behaviorism**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of How empiricism directly birthed learning theory and behaviorism; Empirical evidence, operationalization, and real-world application of How empiricism directly birthed learning theory and behaviorism
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *How empiricism directly birthed learning theory and behaviorism* (verified via 10-item post-reading MCQ).
+  - **Part 16: How rationalism/Kant birthed Gestalt, Piaget, and cognitive psychology**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of How rationalism/Kant birthed Gestalt, Piaget, and cognitive psychology; Empirical evidence, operationalization, and real-world application of How rationalism/Kant birthed Gestalt, Piaget, and cognitive psychology
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *How rationalism/Kant birthed Gestalt, Piaget, and cognitive psychology* (verified via 10-item post-reading MCQ).
+  - **Part 17: Comparing major philosophical stances on the mind-body problem**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Comparing major philosophical stances on the mind-body problem; Empirical evidence, operationalization, and real-world application of Comparing major philosophical stances on the mind-body problem
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Comparing major philosophical stances on the mind-body problem* (verified via 10-item post-reading MCQ).
+
+### Unit 3: 19th-Century Physiology, Psychophysics, and Brain Localization
+- **Stage & Progression:** Stage 1 (Philosophical Roots, Proto-Psychology, and the Birth of Experimental Science — Beginner / Foundations)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *19th-Century Physiology, Psychophysics, and Brain Localization* within History & Systems of Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 2 and mastery of earlier Stage 1–1 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *19th-Century Physiology, Psychophysics, and Brain Localization* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world history & systems of psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 2 (where applicable). Feeds directly into Unit 4.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Bell-Magendie Law: separation of sensory (dorsal) and motor (ventral) roots**
+    - *Topics:* Bell-Magendie Law; Applied & methodological implications of bell-magendie law
+    - *Subtopics:* separation of sensory (dorsal); motor (ventral) roots
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Bell-Magendie Law: separation of sensory (dorsal) and motor (ventral) roots* (verified via 10-item post-reading MCQ).
+  - **Part 02: Johannes Muller's Doctrine of Specific Nerve Energies**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Johannes Muller's Doctrine of Specific Nerve Energies; Empirical evidence, operationalization, and real-world application of Johannes Muller's Doctrine of Specific Nerve Energies
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Johannes Muller's Doctrine of Specific Nerve Energies* (verified via 10-item post-reading MCQ).
+  - **Part 03: Hermann von Helmholtz: nerve conduction speed, trichromatic vision, unconscious inference**
+    - *Topics:* Hermann von Helmholtz; Applied & methodological implications of hermann von helmholtz
+    - *Subtopics:* nerve conduction speed; trichromatic vision; unconscious inference
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Hermann von Helmholtz: nerve conduction speed, trichromatic vision, unconscious inference* (verified via 10-item post-reading MCQ).
+  - **Part 04: Franz Joseph Gall's phrenology: localization right, bumps wrong**
+    - *Topics:* Franz Joseph Gall's phrenology; Applied & methodological implications of franz joseph gall's phrenology
+    - *Subtopics:* localization right; bumps wrong
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Franz Joseph Gall's phrenology: localization right, bumps wrong* (verified via 10-item post-reading MCQ).
+  - **Part 05: Pierre Flourens's ablation studies and equipotentiality arguments**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Pierre Flourens's ablation studies and equipotentiality arguments; Empirical evidence, operationalization, and real-world application of Pierre Flourens's ablation studies and equipotentiality arguments
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Pierre Flourens's ablation studies and equipotentiality arguments* (verified via 10-item post-reading MCQ).
+  - **Part 06: Paul Broca ('Tan') and Carl Wernicke: aphasia and cortical localization**
+    - *Topics:* Paul Broca ('Tan') and Carl Wernicke; Applied & methodological implications of paul broca ('tan') and carl wernicke
+    - *Subtopics:* aphasia; cortical localization
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Paul Broca ('Tan') and Carl Wernicke: aphasia and cortical localization* (verified via 10-item post-reading MCQ).
+  - **Part 07: Fritsch and Hitzig's electrical stimulation of motor cortex**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Fritsch and Hitzig's electrical stimulation of motor cortex; Empirical evidence, operationalization, and real-world application of Fritsch and Hitzig's electrical stimulation of motor cortex
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Fritsch and Hitzig's electrical stimulation of motor cortex* (verified via 10-item post-reading MCQ).
+  - **Part 08: Camillo Golgi, Santiago Ramon y Cajal, and the neuron doctrine**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Camillo Golgi, Santiago Ramon y Cajal, and the neuron doctrine; Empirical evidence, operationalization, and real-world application of Camillo Golgi, Santiago Ramon y Cajal, and the neuron doctrine
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Camillo Golgi, Santiago Ramon y Cajal, and the neuron doctrine* (verified via 10-item post-reading MCQ).
+  - **Part 09: Ernst Weber's two-point threshold and Just Noticeable Difference (JND)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ernst Weber's two-point threshold and Just Noticeable Difference (JND); Empirical evidence, operationalization, and real-world application of Ernst Weber's two-point threshold and Just Noticeable Difference (JND)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ernst Weber's two-point threshold and Just Noticeable Difference (JND)* (verified via 10-item post-reading MCQ).
+  - **Part 10: Gustav Fechner's Elements of Psychophysics (1860) and Fechner's Law**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Gustav Fechner's Elements of Psychophysics (1860) and Fechner's Law; Empirical evidence, operationalization, and real-world application of Gustav Fechner's Elements of Psychophysics (1860) and Fechner's Law
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Gustav Fechner's Elements of Psychophysics (1860) and Fechner's Law* (verified via 10-item post-reading MCQ).
+  - **Part 11: Fechner's three methods: limits, constant stimuli, average error**
+    - *Topics:* Fechner's three methods; Applied & methodological implications of fechner's three methods
+    - *Subtopics:* limits; constant stimuli; average error
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Fechner's three methods: limits, constant stimuli, average error* (verified via 10-item post-reading MCQ).
+  - **Part 12: Franciscus Donders's mental chronometry and reaction-time subtraction**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Franciscus Donders's mental chronometry and reaction-time subtraction; Empirical evidence, operationalization, and real-world application of Franciscus Donders's mental chronometry and reaction-time subtraction
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Franciscus Donders's mental chronometry and reaction-time subtraction* (verified via 10-item post-reading MCQ).
+  - **Part 13: Sir Francis Galton: anthropometric lab, eugenics, nature-nurture, correlation**
+    - *Topics:* Sir Francis Galton; Applied & methodological implications of sir francis galton
+    - *Subtopics:* anthropometric lab; eugenics; nature-nurture; correlation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sir Francis Galton: anthropometric lab, eugenics, nature-nurture, correlation* (verified via 10-item post-reading MCQ).
+  - **Part 14: Charles Darwin's Origin of Species and Expression of the Emotions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Charles Darwin's Origin of Species and Expression of the Emotions; Empirical evidence, operationalization, and real-world application of Charles Darwin's Origin of Species and Expression of the Emotions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Charles Darwin's Origin of Species and Expression of the Emotions* (verified via 10-item post-reading MCQ).
+  - **Part 15: Darwinian functionalism, individual differences, and comparative psychology**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Darwinian functionalism, individual differences, and comparative psychology; Empirical evidence, operationalization, and real-world application of Darwinian functionalism, individual differences, and comparative psychology
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Darwinian functionalism, individual differences, and comparative psychology* (verified via 10-item post-reading MCQ).
+  - **Part 16: How physiology proved mental events could be measured quantitatively**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of How physiology proved mental events could be measured quantitatively; Empirical evidence, operationalization, and real-world application of How physiology proved mental events could be measured quantitatively
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *How physiology proved mental events could be measured quantitatively* (verified via 10-item post-reading MCQ).
+  - **Part 17: Synthesizing the dual parentage of psychology: philosophy + physiology**
+    - *Topics:* Synthesizing the dual parentage of psychology; Applied & methodological implications of synthesizing the dual parentage of psychology
+    - *Subtopics:* philosophy + physiology; Empirical evidence and boundary conditions of synthesizing the dual parentage of psychology
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Synthesizing the dual parentage of psychology: philosophy + physiology* (verified via 10-item post-reading MCQ).
+
+### Unit 4: Wilhelm Wundt and Structuralism
+- **Stage & Progression:** Stage 1 (Philosophical Roots, Proto-Psychology, and the Birth of Experimental Science — Beginner / Foundations)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Wilhelm Wundt and Structuralism* within History & Systems of Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 3 and mastery of earlier Stage 1–1 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Wilhelm Wundt and Structuralism* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world history & systems of psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 3 (where applicable). Feeds directly into Unit 5.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Wilhelm Wundt's 1879 Leipzig laboratory as symbolic founding**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Wilhelm Wundt's 1879 Leipzig laboratory as symbolic founding; Empirical evidence, operationalization, and real-world application of Wilhelm Wundt's 1879 Leipzig laboratory as symbolic founding
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Wilhelm Wundt's 1879 Leipzig laboratory as symbolic founding* (verified via 10-item post-reading MCQ).
+  - **Part 02: Wundt's two-psychology project: physiological experimental vs Volkerpsychologie**
+    - *Topics:* Wundt's two-psychology project; Applied & methodological implications of wundt's two-psychology project
+    - *Subtopics:* physiological experimental; Volkerpsychologie
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Wundt's two-psychology project: physiological experimental vs Volkerpsychologie* (verified via 10-item post-reading MCQ).
+  - **Part 03: Volkerpsychologie: studying language, myth, and custom historically/culturally**
+    - *Topics:* Volkerpsychologie; Applied & methodological implications of volkerpsychologie
+    - *Subtopics:* studying language; myth; custom historically/culturally
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Volkerpsychologie: studying language, myth, and custom historically/culturally* (verified via 10-item post-reading MCQ).
+  - **Part 04: Wundt's Voluntarist system: apperception, creative synthesis, mental chronometry**
+    - *Topics:* Wundt's Voluntarist system; Applied & methodological implications of wundt's voluntarist system
+    - *Subtopics:* apperception; creative synthesis; mental chronometry
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Wundt's Voluntarist system: apperception, creative synthesis, mental chronometry* (verified via 10-item post-reading MCQ).
+  - **Part 05: Tridimensional theory of feeling (pleasure, tension, excitement)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Tridimensional theory of feeling (pleasure, tension, excitement); Empirical evidence, operationalization, and real-world application of Tridimensional theory of feeling (pleasure, tension, excitement)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Tridimensional theory of feeling (pleasure, tension, excitement)* (verified via 10-item post-reading MCQ).
+  - **Part 06: Wundt's strict experimental introspection (internal perception vs armchair)**
+    - *Topics:* Conceptual definition and assumptions of Wundt's strict experimental introspection (internal perception; Conceptual definition and assumptions of armchair); Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Wundt's strict experimental introspection (internal perception; Core mechanisms of armchair); Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Wundt's strict experimental introspection (internal perception vs armchair)* (verified via 10-item post-reading MCQ).
+  - **Part 07: Edward Bradford Titchener's translation and transformation into Structuralism**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Edward Bradford Titchener's translation and transformation into Structuralism; Empirical evidence, operationalization, and real-world application of Edward Bradford Titchener's translation and transformation into Structuralism
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Edward Bradford Titchener's translation and transformation into Structuralism* (verified via 10-item post-reading MCQ).
+  - **Part 08: Titchener's three elements of consciousness: sensations, images, affections**
+    - *Topics:* Titchener's three elements of consciousness; Applied & methodological implications of titchener's three elements of consciousness
+    - *Subtopics:* sensations; images; affections
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Titchener's three elements of consciousness: sensations, images, affections* (verified via 10-item post-reading MCQ).
+  - **Part 09: Stimulus error in Titchener's trained introspectionism**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Stimulus error in Titchener's trained introspectionism; Empirical evidence, operationalization, and real-world application of Stimulus error in Titchener's trained introspectionism
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Stimulus error in Titchener's trained introspectionism* (verified via 10-item post-reading MCQ).
+  - **Part 10: Decline of Structuralism: unreliability of introspection and narrowness**
+    - *Topics:* Decline of Structuralism; Applied & methodological implications of decline of structuralism
+    - *Subtopics:* unreliability of introspection; narrowness
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Decline of Structuralism: unreliability of introspection and narrowness* (verified via 10-item post-reading MCQ).
+  - **Part 11: Franz Brentano's Act Psychology (intentionality over static content)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Franz Brentano's Act Psychology (intentionality over static content); Empirical evidence, operationalization, and real-world application of Franz Brentano's Act Psychology (intentionality over static content)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Franz Brentano's Act Psychology (intentionality over static content)* (verified via 10-item post-reading MCQ).
+  - **Part 12: Carl Stumpf and phenomenology of tone/music**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Carl Stumpf and phenomenology of tone/music; Empirical evidence, operationalization, and real-world application of Carl Stumpf and phenomenology of tone/music
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Carl Stumpf and phenomenology of tone/music* (verified via 10-item post-reading MCQ).
+  - **Part 13: Oswald Kulpe and the Wurzburg School: imageless thought and mental set**
+    - *Topics:* Oswald Kulpe and the Wurzburg School; Applied & methodological implications of oswald kulpe and the wurzburg school
+    - *Subtopics:* imageless thought; mental set
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Oswald Kulpe and the Wurzburg School: imageless thought and mental set* (verified via 10-item post-reading MCQ).
+  - **Part 14: Hermann Ebbinghaus: experimental study of memory outside Leipzig**
+    - *Topics:* Hermann Ebbinghaus; Applied & methodological implications of hermann ebbinghaus
+    - *Subtopics:* experimental study of memory outside Leipzig; Empirical evidence and boundary conditions of hermann ebbinghaus
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Hermann Ebbinghaus: experimental study of memory outside Leipzig* (verified via 10-item post-reading MCQ).
+  - **Part 15: G.E. Muller's systematic memory research and interference**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of G.E. Muller's systematic memory research and interference; Empirical evidence, operationalization, and real-world application of G.E. Muller's systematic memory research and interference
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *G.E. Muller's systematic memory research and interference* (verified via 10-item post-reading MCQ).
+  - **Part 16: Margaret Floy Washburn: first woman PhD in psychology (Titchener's student)**
+    - *Topics:* Margaret Floy Washburn; Applied & methodological implications of margaret floy washburn
+    - *Subtopics:* first woman PhD in psychology (Titchener's student); Empirical evidence and boundary conditions of margaret floy washburn
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Margaret Floy Washburn: first woman PhD in psychology (Titchener's student)* (verified via 10-item post-reading MCQ).
+  - **Part 17: Clearing up common textbook myths about Wundt vs Titchener**
+    - *Topics:* Conceptual definition and assumptions of Clearing up common textbook myths about Wundt; Conceptual definition and assumptions of Titchener; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Clearing up common textbook myths about Wundt; Core mechanisms of Titchener; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Clearing up common textbook myths about Wundt vs Titchener* (verified via 10-item post-reading MCQ).
+
+### Unit 5: Functionalism and Early American Psychology
+- **Stage & Progression:** Stage 1 (Philosophical Roots, Proto-Psychology, and the Birth of Experimental Science — Beginner / Foundations)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Functionalism and Early American Psychology* within History & Systems of Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 4 and mastery of earlier Stage 1–1 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Functionalism and Early American Psychology* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world history & systems of psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 4 (where applicable). Feeds directly into Unit 6.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: William James: Principles of Psychology (1890), stream of consciousness**
+    - *Topics:* William James; Applied & methodological implications of william james
+    - *Subtopics:* Principles of Psychology (1890); stream of consciousness
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *William James: Principles of Psychology (1890), stream of consciousness* (verified via 10-item post-reading MCQ).
+  - **Part 02: James's pragmatism, James-Lange emotion theory, habit, and self**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of James's pragmatism, James-Lange emotion theory, habit, and self; Empirical evidence, operationalization, and real-world application of James's pragmatism, James-Lange emotion theory, habit, and self
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *James's pragmatism, James-Lange emotion theory, habit, and self* (verified via 10-item post-reading MCQ).
+  - **Part 03: G. Stanley Hall: first US lab, APA founder, Clark University, recapitulation theory**
+    - *Topics:* G. Stanley Hall; Applied & methodological implications of g. stanley hall
+    - *Subtopics:* first US lab; APA founder; Clark University; recapitulation theory
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *G. Stanley Hall: first US lab, APA founder, Clark University, recapitulation theory* (verified via 10-item post-reading MCQ).
+  - **Part 04: Granville Stanley Hall's 1909 Clark Conference bringing Freud & Jung to US**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Granville Stanley Hall's 1909 Clark Conference bringing Freud & Jung to US; Empirical evidence, operationalization, and real-world application of Granville Stanley Hall's 1909 Clark Conference bringing Freud & Jung to US
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Granville Stanley Hall's 1909 Clark Conference bringing Freud & Jung to US* (verified via 10-item post-reading MCQ).
+  - **Part 05: Mary Whiton Calkins: paired-associates technique, first female APA president, denied Harvard PhD**
+    - *Topics:* Mary Whiton Calkins; Applied & methodological implications of mary whiton calkins
+    - *Subtopics:* paired-associates technique; first female APA president; denied Harvard PhD
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mary Whiton Calkins: paired-associates technique, first female APA president, denied Harvard PhD* (verified via 10-item post-reading MCQ).
+  - **Part 06: Helen Thompson Woolley and Leta Stetter Hollingworth: debunking sex-difference myths**
+    - *Topics:* Helen Thompson Woolley and Leta Stetter Hollingworth; Applied & methodological implications of helen thompson woolley and leta stetter hollingworth
+    - *Subtopics:* debunking sex-difference myths; Empirical evidence and boundary conditions of helen thompson woolley and leta stetter hollingworth
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Helen Thompson Woolley and Leta Stetter Hollingworth: debunking sex-difference myths* (verified via 10-item post-reading MCQ).
+  - **Part 07: Francis Cecil Sumner: first Black PhD in psychology and Howard University legacy**
+    - *Topics:* Francis Cecil Sumner; Applied & methodological implications of francis cecil sumner
+    - *Subtopics:* first Black PhD in psychology; Howard University legacy
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Francis Cecil Sumner: first Black PhD in psychology and Howard University legacy* (verified via 10-item post-reading MCQ).
+  - **Part 08: John Dewey's 'The Reflex Arc Concept in Psychology' (1896) critique of elementism**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of John Dewey's 'The Reflex Arc Concept in Psychology' (1896) critique of elementism; Empirical evidence, operationalization, and real-world application of John Dewey's 'The Reflex Arc Concept in Psychology' (1896) critique of elementism
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *John Dewey's 'The Reflex Arc Concept in Psychology' (1896) critique of elementism* (verified via 10-item post-reading MCQ).
+  - **Part 09: Chicago School of Functionalism: James Rowland Angell and Harvey Carr**
+    - *Topics:* Chicago School of Functionalism; Applied & methodological implications of chicago school of functionalism
+    - *Subtopics:* James Rowland Angell; Harvey Carr
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Chicago School of Functionalism: James Rowland Angell and Harvey Carr* (verified via 10-item post-reading MCQ).
+  - **Part 10: Columbia School of Functionalism: James McKeen Cattell and Robert Woodworth**
+    - *Topics:* Columbia School of Functionalism; Applied & methodological implications of columbia school of functionalism
+    - *Subtopics:* James McKeen Cattell; Robert Woodworth
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Columbia School of Functionalism: James McKeen Cattell and Robert Woodworth* (verified via 10-item post-reading MCQ).
+  - **Part 11: Woodworth's Dynamic Psychology (S-O-R) and motivation focus**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Woodworth's Dynamic Psychology (S-O-R) and motivation focus; Empirical evidence, operationalization, and real-world application of Woodworth's Dynamic Psychology (S-O-R) and motivation focus
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Woodworth's Dynamic Psychology (S-O-R) and motivation focus* (verified via 10-item post-reading MCQ).
+  - **Part 12: Edward Lee Thorndike: puzzle boxes, Law of Effect, transfer of training**
+    - *Topics:* Edward Lee Thorndike; Applied & methodological implications of edward lee thorndike
+    - *Subtopics:* puzzle boxes; Law of Effect; transfer of training
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Edward Lee Thorndike: puzzle boxes, Law of Effect, transfer of training* (verified via 10-item post-reading MCQ).
+  - **Part 13: Lightner Witmer: founding the first psychological clinic (1896) and school psych**
+    - *Topics:* Lightner Witmer; Applied & methodological implications of lightner witmer
+    - *Subtopics:* founding the first psychological clinic (1896); school psych
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Lightner Witmer: founding the first psychological clinic (1896) and school psych* (verified via 10-item post-reading MCQ).
+  - **Part 14: Hugo Munsterberg: industrial, forensic, and clinical applied psychology**
+    - *Topics:* Hugo Munsterberg; Applied & methodological implications of hugo munsterberg
+    - *Subtopics:* industrial; forensic; clinical applied psychology
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Hugo Munsterberg: industrial, forensic, and clinical applied psychology* (verified via 10-item post-reading MCQ).
+  - **Part 15: Walter Dill Scott and applied advertising/personnel psychology**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Walter Dill Scott and applied advertising/personnel psychology; Empirical evidence, operationalization, and real-world application of Walter Dill Scott and applied advertising/personnel psychology
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Walter Dill Scott and applied advertising/personnel psychology* (verified via 10-item post-reading MCQ).
+  - **Part 16: How Functionalism paved the way for behaviorism and applied fields**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of How Functionalism paved the way for behaviorism and applied fields; Empirical evidence, operationalization, and real-world application of How Functionalism paved the way for behaviorism and applied fields
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *How Functionalism paved the way for behaviorism and applied fields* (verified via 10-item post-reading MCQ).
+  - **Part 17: Comparing Structuralism and Functionalism across goals and methods**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Comparing Structuralism and Functionalism across goals and methods; Empirical evidence, operationalization, and real-world application of Comparing Structuralism and Functionalism across goals and methods
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Comparing Structuralism and Functionalism across goals and methods* (verified via 10-item post-reading MCQ).
+
+### Unit 6: Classical Behaviorism and Its Radical Transformation
+- **Stage & Progression:** Stage 2 (Behaviorism, Gestalt, and the Psychoanalytic Tradition — Beginner to intermediate / Conceptual Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Classical Behaviorism and Its Radical Transformation* within History & Systems of Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 5 and mastery of earlier Stage 1–2 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Classical Behaviorism and Its Radical Transformation* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world history & systems of psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 5 (where applicable). Feeds directly into Unit 7.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Ivan Pavlov's conditional reflexes and Russian objective reflexology (Sechenov, Bekhterev)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ivan Pavlov's conditional reflexes and Russian objective reflexology (Sechenov, Bekhterev); Empirical evidence, operationalization, and real-world application of Ivan Pavlov's conditional reflexes and Russian objective reflexology (Sechenov, Bekhterev)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ivan Pavlov's conditional reflexes and Russian objective reflexology (Sechenov, Bekhterev)* (verified via 10-item post-reading MCQ).
+  - **Part 02: John B. Watson's 1913 'Behaviorist Manifesto' (prediction and control)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of John B. Watson's 1913 'Behaviorist Manifesto' (prediction and control); Empirical evidence, operationalization, and real-world application of John B. Watson's 1913 'Behaviorist Manifesto' (prediction and control)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *John B. Watson's 1913 'Behaviorist Manifesto' (prediction and control)* (verified via 10-item post-reading MCQ).
+  - **Part 03: Watson's radical environmentalism, Little Albert, and transition to advertising**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Watson's radical environmentalism, Little Albert, and transition to advertising; Empirical evidence, operationalization, and real-world application of Watson's radical environmentalism, Little Albert, and transition to advertising
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Watson's radical environmentalism, Little Albert, and transition to advertising* (verified via 10-item post-reading MCQ).
+  - **Part 04: Rosalie Rayner and Mary Cover Jones (Peter & rabbit: early desensitization)**
+    - *Topics:* Rosalie Rayner and Mary Cover Jones (Peter & rabbit; Applied & methodological implications of rosalie rayner and mary cover jones (peter & rabbit
+    - *Subtopics:* early desensitization); Empirical evidence and boundary conditions of rosalie rayner and mary cover jones (peter & rabbit
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Rosalie Rayner and Mary Cover Jones (Peter & rabbit: early desensitization)* (verified via 10-item post-reading MCQ).
+  - **Part 05: Karl Lashley's search for the engram: mass action and equipotentiality**
+    - *Topics:* Karl Lashley's search for the engram; Applied & methodological implications of karl lashley's search for the engram
+    - *Subtopics:* mass action; equipotentiality
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Karl Lashley's search for the engram: mass action and equipotentiality* (verified via 10-item post-reading MCQ).
+  - **Part 06: Neobehaviorism's marriage with Logical Positivism and Bridgman's operationism**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Neobehaviorism's marriage with Logical Positivism and Bridgman's operationism; Empirical evidence, operationalization, and real-world application of Neobehaviorism's marriage with Logical Positivism and Bridgman's operationism
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Neobehaviorism's marriage with Logical Positivism and Bridgman's operationism* (verified via 10-item post-reading MCQ).
+  - **Part 07: Edwin Guthrie's one-trial contiguity learning and habit-breaking**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Edwin Guthrie's one-trial contiguity learning and habit-breaking; Empirical evidence, operationalization, and real-world application of Edwin Guthrie's one-trial contiguity learning and habit-breaking
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Edwin Guthrie's one-trial contiguity learning and habit-breaking* (verified via 10-item post-reading MCQ).
+  - **Part 08: Clark Hull's mathematical hypothetico-deductive drive-reduction system**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Clark Hull's mathematical hypothetico-deductive drive-reduction system; Empirical evidence, operationalization, and real-world application of Clark Hull's mathematical hypothetico-deductive drive-reduction system
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Clark Hull's mathematical hypothetico-deductive drive-reduction system* (verified via 10-item post-reading MCQ).
+  - **Part 09: Kenneth Spence and neo-Hullian discrimination learning**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Kenneth Spence and neo-Hullian discrimination learning; Empirical evidence, operationalization, and real-world application of Kenneth Spence and neo-Hullian discrimination learning
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Kenneth Spence and neo-Hullian discrimination learning* (verified via 10-item post-reading MCQ).
+  - **Part 10: Edward Chace Tolman's purposive behaviorism, cognitive maps, latent learning**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Edward Chace Tolman's purposive behaviorism, cognitive maps, latent learning; Empirical evidence, operationalization, and real-world application of Edward Chace Tolman's purposive behaviorism, cognitive maps, latent learning
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Edward Chace Tolman's purposive behaviorism, cognitive maps, latent learning* (verified via 10-item post-reading MCQ).
+  - **Part 11: B.F. Skinner's Radical Behaviorism: descriptive, atheoretical, operant selection**
+    - *Topics:* B.F. Skinner's Radical Behaviorism; Applied & methodological implications of b.f. skinner's radical behaviorism
+    - *Subtopics:* descriptive; atheoretical; operant selection
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *B.F. Skinner's Radical Behaviorism: descriptive, atheoretical, operant selection* (verified via 10-item post-reading MCQ).
+  - **Part 12: Skinner's treatment of private events, Walden Two, and Beyond Freedom and Dignity**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Skinner's treatment of private events, Walden Two, and Beyond Freedom and Dignity; Empirical evidence, operationalization, and real-world application of Skinner's treatment of private events, Walden Two, and Beyond Freedom and Dignity
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Skinner's treatment of private events, Walden Two, and Beyond Freedom and Dignity* (verified via 10-item post-reading MCQ).
+  - **Part 13: Albert Bandura's Social Learning / Social Cognitive break from strict behaviorism**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Albert Bandura's Social Learning / Social Cognitive break from strict behaviorism; Empirical evidence, operationalization, and real-world application of Albert Bandura's Social Learning / Social Cognitive break from strict behaviorism
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Albert Bandura's Social Learning / Social Cognitive break from strict behaviorism* (verified via 10-item post-reading MCQ).
+  - **Part 14: Biological constraints (Brelands, Garcia) challenging equipotentiality**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Biological constraints (Brelands, Garcia) challenging equipotentiality; Empirical evidence, operationalization, and real-world application of Biological constraints (Brelands, Garcia) challenging equipotentiality
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Biological constraints (Brelands, Garcia) challenging equipotentiality* (verified via 10-item post-reading MCQ).
+  - **Part 15: Rise of Applied Behavior Analysis (ABA) and clinical behavior therapy**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Rise of Applied Behavior Analysis (ABA) and clinical behavior therapy; Empirical evidence, operationalization, and real-world application of Rise of Applied Behavior Analysis (ABA) and clinical behavior therapy
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Rise of Applied Behavior Analysis (ABA) and clinical behavior therapy* (verified via 10-item post-reading MCQ).
+  - **Part 16: Evaluating behaviorism's enduring methodological legacy in psychology**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Evaluating behaviorism's enduring methodological legacy in psychology; Empirical evidence, operationalization, and real-world application of Evaluating behaviorism's enduring methodological legacy in psychology
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evaluating behaviorism's enduring methodological legacy in psychology* (verified via 10-item post-reading MCQ).
+  - **Part 17: Tracing the shift from Watson -> Hull/Tolman -> Skinner -> Bandura**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Tracing the shift from Watson -> Hull/Tolman -> Skinner -> Bandura; Empirical evidence, operationalization, and real-world application of Tracing the shift from Watson -> Hull/Tolman -> Skinner -> Bandura
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Tracing the shift from Watson -> Hull/Tolman -> Skinner -> Bandura* (verified via 10-item post-reading MCQ).
+
+### Unit 7: Gestalt Psychology and Field Theory
+- **Stage & Progression:** Stage 2 (Behaviorism, Gestalt, and the Psychoanalytic Tradition — Beginner to intermediate / Conceptual Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Gestalt Psychology and Field Theory* within History & Systems of Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 6 and mastery of earlier Stage 1–2 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Gestalt Psychology and Field Theory* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world history & systems of psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 6 (where applicable). Feeds directly into Unit 8.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Max Wertheimer's phi phenomenon (1912) and critique of elementism**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Max Wertheimer's phi phenomenon (1912) and critique of elementism; Empirical evidence, operationalization, and real-world application of Max Wertheimer's phi phenomenon (1912) and critique of elementism
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Max Wertheimer's phi phenomenon (1912) and critique of elementism* (verified via 10-item post-reading MCQ).
+  - **Part 02: 'The whole is other than the sum of the parts' (Koffka's actual phrasing)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of 'The whole is other than the sum of the parts' (Koffka's actual phrasing); Empirical evidence, operationalization, and real-world application of 'The whole is other than the sum of the parts' (Koffka's actual phrasing)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *'The whole is other than the sum of the parts' (Koffka's actual phrasing)* (verified via 10-item post-reading MCQ).
+  - **Part 03: Wolfgang Kohler's Tenerife ape studies: insight learning vs Thorndike trial-and-error**
+    - *Topics:* Wolfgang Kohler's Tenerife ape studies; Applied & methodological implications of wolfgang kohler's tenerife ape studies
+    - *Subtopics:* insight learning; Thorndike trial-; -error
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Wolfgang Kohler's Tenerife ape studies: insight learning vs Thorndike trial-and-error* (verified via 10-item post-reading MCQ).
+  - **Part 04: Wertheimer's productive thinking vs rote reproductive thinking**
+    - *Topics:* Conceptual definition and assumptions of Wertheimer's productive thinking; Conceptual definition and assumptions of rote reproductive thinking; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Wertheimer's productive thinking; Core mechanisms of rote reproductive thinking; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Wertheimer's productive thinking vs rote reproductive thinking* (verified via 10-item post-reading MCQ).
+  - **Part 05: Gestalt principles of perceptual organization (proximity, similarity, closure, Pragnanz)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Gestalt principles of perceptual organization (proximity, similarity, closure, Pragnanz); Empirical evidence, operationalization, and real-world application of Gestalt principles of perceptual organization (proximity, similarity, closure, Pragnanz)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Gestalt principles of perceptual organization (proximity, similarity, closure, Pragnanz)* (verified via 10-item post-reading MCQ).
+  - **Part 06: Figure-ground segregation (Edgar Rubin) and perceptual constancy**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Figure-ground segregation (Edgar Rubin) and perceptual constancy; Empirical evidence, operationalization, and real-world application of Figure-ground segregation (Edgar Rubin) and perceptual constancy
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Figure-ground segregation (Edgar Rubin) and perceptual constancy* (verified via 10-item post-reading MCQ).
+  - **Part 07: Psychophysical isomorphism (field forces in brain matching perceptual experience)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Psychophysical isomorphism (field forces in brain matching perceptual experience); Empirical evidence, operationalization, and real-world application of Psychophysical isomorphism (field forces in brain matching perceptual experience)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Psychophysical isomorphism (field forces in brain matching perceptual experience)* (verified via 10-item post-reading MCQ).
+  - **Part 08: Karl Duncker's functional fixedness and problem-solving research**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Karl Duncker's functional fixedness and problem-solving research; Empirical evidence, operationalization, and real-world application of Karl Duncker's functional fixedness and problem-solving research
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Karl Duncker's functional fixedness and problem-solving research* (verified via 10-item post-reading MCQ).
+  - **Part 09: Bluma Zeigarnik effect: better recall of interrupted tasks**
+    - *Topics:* Bluma Zeigarnik effect; Applied & methodological implications of bluma zeigarnik effect
+    - *Subtopics:* better recall of interrupted tasks; Empirical evidence and boundary conditions of bluma zeigarnik effect
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Bluma Zeigarnik effect: better recall of interrupted tasks* (verified via 10-item post-reading MCQ).
+  - **Part 10: Kurt Lewin's Field Theory: Life Space (B = f(P, E)) and topology**
+    - *Topics:* Kurt Lewin's Field Theory; Applied & methodological implications of kurt lewin's field theory
+    - *Subtopics:* Life Space (B = f(P; E)); topology
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Kurt Lewin's Field Theory: Life Space (B = f(P, E)) and topology* (verified via 10-item post-reading MCQ).
+  - **Part 11: Lewin's approach-approach, avoidance-avoidance, approach-avoidance conflicts**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Lewin's approach-approach, avoidance-avoidance, approach-avoidance conflicts; Empirical evidence, operationalization, and real-world application of Lewin's approach-approach, avoidance-avoidance, approach-avoidance conflicts
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Lewin's approach-approach, avoidance-avoidance, approach-avoidance conflicts* (verified via 10-item post-reading MCQ).
+  - **Part 12: Lewin's group dynamics, T-groups, action research, and unfreeze-change-refreeze**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Lewin's group dynamics, T-groups, action research, and unfreeze-change-refreeze; Empirical evidence, operationalization, and real-world application of Lewin's group dynamics, T-groups, action research, and unfreeze-change-refreeze
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Lewin's group dynamics, T-groups, action research, and unfreeze-change-refreeze* (verified via 10-item post-reading MCQ).
+  - **Part 13: Migration of Gestalt psychologists fleeing Nazi Germany to the US**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Migration of Gestalt psychologists fleeing Nazi Germany to the US; Empirical evidence, operationalization, and real-world application of Migration of Gestalt psychologists fleeing Nazi Germany to the US
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Migration of Gestalt psychologists fleeing Nazi Germany to the US* (verified via 10-item post-reading MCQ).
+  - **Part 14: Reception and marginalization of Gestalt in behaviorist-dominated America**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Reception and marginalization of Gestalt in behaviorist-dominated America; Empirical evidence, operationalization, and real-world application of Reception and marginalization of Gestalt in behaviorist-dominated America
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Reception and marginalization of Gestalt in behaviorist-dominated America* (verified via 10-item post-reading MCQ).
+  - **Part 15: Gestalt influence on social psychology (Asch, Heider, Festinger)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Gestalt influence on social psychology (Asch, Heider, Festinger); Empirical evidence, operationalization, and real-world application of Gestalt influence on social psychology (Asch, Heider, Festinger)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Gestalt influence on social psychology (Asch, Heider, Festinger)* (verified via 10-item post-reading MCQ).
+  - **Part 16: Fritz Perls's Gestalt Therapy: connections and divergences from academic Gestalt**
+    - *Topics:* Fritz Perls's Gestalt Therapy; Applied & methodological implications of fritz perls's gestalt therapy
+    - *Subtopics:* connections; divergences from academic Gestalt
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Fritz Perls's Gestalt Therapy: connections and divergences from academic Gestalt* (verified via 10-item post-reading MCQ).
+  - **Part 17: Gestalt's lasting imprint on modern vision science and problem-solving**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Gestalt's lasting imprint on modern vision science and problem-solving; Empirical evidence, operationalization, and real-world application of Gestalt's lasting imprint on modern vision science and problem-solving
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Gestalt's lasting imprint on modern vision science and problem-solving* (verified via 10-item post-reading MCQ).
+
+### Unit 8: Sigmund Freud and Classical Psychoanalysis
+- **Stage & Progression:** Stage 2 (Behaviorism, Gestalt, and the Psychoanalytic Tradition — Beginner to intermediate / Conceptual Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Sigmund Freud and Classical Psychoanalysis* within History & Systems of Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 7 and mastery of earlier Stage 1–2 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Sigmund Freud and Classical Psychoanalysis* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world history & systems of psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 7 (where applicable). Feeds directly into Unit 9.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Victorian medical context: Mesmerism, Charcot's hypnosis, Breuer's Anna O.**
+    - *Topics:* Victorian medical context; Applied & methodological implications of victorian medical context
+    - *Subtopics:* Mesmerism; Charcot's hypnosis; Breuer's Anna O.
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Victorian medical context: Mesmerism, Charcot's hypnosis, Breuer's Anna O.* (verified via 10-item post-reading MCQ).
+  - **Part 02: Freud's transition from neurology (Project for a Scientific Psychology) to psychoanalysis**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Freud's transition from neurology (Project for a Scientific Psychology) to psychoanalysis; Empirical evidence, operationalization, and real-world application of Freud's transition from neurology (Project for a Scientific Psychology) to psychoanalysis
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Freud's transition from neurology (Project for a Scientific Psychology) to psychoanalysis* (verified via 10-item post-reading MCQ).
+  - **Part 03: Topographic model (conscious, preconscious, unconscious) and The Interpretation of Dreams**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Topographic model (conscious, preconscious, unconscious) and The Interpretation of Dreams; Empirical evidence, operationalization, and real-world application of Topographic model (conscious, preconscious, unconscious) and The Interpretation of Dreams
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Topographic model (conscious, preconscious, unconscious) and The Interpretation of Dreams* (verified via 10-item post-reading MCQ).
+  - **Part 04: Structural model: Id (pleasure principle), Ego (reality), Superego (ego ideal/conscience)**
+    - *Topics:* Structural model; Applied & methodological implications of structural model
+    - *Subtopics:* Id (pleasure principle); Ego (reality); Superego (ego ideal/conscience)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Structural model: Id (pleasure principle), Ego (reality), Superego (ego ideal/conscience)* (verified via 10-item post-reading MCQ).
+  - **Part 05: Psychosexual stages (oral, anal, phallic/Oedipal, latency, genital) and fixation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Psychosexual stages (oral, anal, phallic/Oedipal, latency, genital) and fixation; Empirical evidence, operationalization, and real-world application of Psychosexual stages (oral, anal, phallic/Oedipal, latency, genital) and fixation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Psychosexual stages (oral, anal, phallic/Oedipal, latency, genital) and fixation* (verified via 10-item post-reading MCQ).
+  - **Part 06: Ego defense mechanisms (Anna Freud): repression, projection, rationalization, sublimation**
+    - *Topics:* Ego defense mechanisms (Anna Freud); Applied & methodological implications of ego defense mechanisms (anna freud)
+    - *Subtopics:* repression; projection; rationalization; sublimation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ego defense mechanisms (Anna Freud): repression, projection, rationalization, sublimation* (verified via 10-item post-reading MCQ).
+  - **Part 07: Therapeutic techniques: free association, dream analysis, transference, resistance**
+    - *Topics:* Therapeutic techniques; Applied & methodological implications of therapeutic techniques
+    - *Subtopics:* free association; dream analysis; transference; resistance
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Therapeutic techniques: free association, dream analysis, transference, resistance* (verified via 10-item post-reading MCQ).
+  - **Part 08: Freud's later revisions: Eros vs Thanatos (Beyond the Pleasure Principle)**
+    - *Topics:* Freud's later revisions; Applied & methodological implications of freud's later revisions
+    - *Subtopics:* Eros; Thanatos (Beyond the Pleasure Principle)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Freud's later revisions: Eros vs Thanatos (Beyond the Pleasure Principle)* (verified via 10-item post-reading MCQ).
+  - **Part 09: Civilization and Its Discontents: instinctual renunciation and guilt**
+    - *Topics:* Civilization and Its Discontents; Applied & methodological implications of civilization and its discontents
+    - *Subtopics:* instinctual renunciation; guilt
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Civilization and Its Discontents: instinctual renunciation and guilt* (verified via 10-item post-reading MCQ).
+  - **Part 10: Popper's falsifiability critique and Grunbaum's epistemological critique**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Popper's falsifiability critique and Grunbaum's epistemological critique; Empirical evidence, operationalization, and real-world application of Popper's falsifiability critique and Grunbaum's epistemological critique
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Popper's falsifiability critique and Grunbaum's epistemological critique* (verified via 10-item post-reading MCQ).
+  - **Part 11: Empirical status of repressed memories, dreams, and unconscious defense**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Empirical status of repressed memories, dreams, and unconscious defense; Empirical evidence, operationalization, and real-world application of Empirical status of repressed memories, dreams, and unconscious defense
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Empirical status of repressed memories, dreams, and unconscious defense* (verified via 10-item post-reading MCQ).
+  - **Part 12: Cultural and feminist critiques of Freud (penis envy, Dora case, seduction theory)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cultural and feminist critiques of Freud (penis envy, Dora case, seduction theory); Empirical evidence, operationalization, and real-world application of Cultural and feminist critiques of Freud (penis envy, Dora case, seduction theory)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cultural and feminist critiques of Freud (penis envy, Dora case, seduction theory)* (verified via 10-item post-reading MCQ).
+  - **Part 13: Enduring contributions: defense mechanisms, developmental roots, transference, talk therapy**
+    - *Topics:* Enduring contributions; Applied & methodological implications of enduring contributions
+    - *Subtopics:* defense mechanisms; developmental roots; transference; talk therapy
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Enduring contributions: defense mechanisms, developmental roots, transference, talk therapy* (verified via 10-item post-reading MCQ).
+  - **Part 14: Psychoanalytic diaspora fleeing Nazi Europe to London, New York, Buenos Aires**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Psychoanalytic diaspora fleeing Nazi Europe to London, New York, Buenos Aires; Empirical evidence, operationalization, and real-world application of Psychoanalytic diaspora fleeing Nazi Europe to London, New York, Buenos Aires
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Psychoanalytic diaspora fleeing Nazi Europe to London, New York, Buenos Aires* (verified via 10-item post-reading MCQ).
+  - **Part 15: Evolution from classical drive theory toward ego psychology (Hartmann, Erikson)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Evolution from classical drive theory toward ego psychology (Hartmann, Erikson); Empirical evidence, operationalization, and real-world application of Evolution from classical drive theory toward ego psychology (Hartmann, Erikson)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evolution from classical drive theory toward ego psychology (Hartmann, Erikson)* (verified via 10-item post-reading MCQ).
+  - **Part 16: Psychoanalysis's dominance in mid-20th-century US psychiatry vs academic psychology**
+    - *Topics:* Conceptual definition and assumptions of Psychoanalysis's dominance in mid-20th-century US psychiatry; Conceptual definition and assumptions of academic psychology; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Psychoanalysis's dominance in mid-20th-century US psychiatry; Core mechanisms of academic psychology; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Psychoanalysis's dominance in mid-20th-century US psychiatry vs academic psychology* (verified via 10-item post-reading MCQ).
+  - **Part 17: Distinguishing historical Freud from modern empirically tested psychodynamic science**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Distinguishing historical Freud from modern empirically tested psychodynamic science; Empirical evidence, operationalization, and real-world application of Distinguishing historical Freud from modern empirically tested psychodynamic science
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Distinguishing historical Freud from modern empirically tested psychodynamic science* (verified via 10-item post-reading MCQ).
+
+### Unit 9: Neo-Freudians, Object Relations, and Analytical Psychology
+- **Stage & Progression:** Stage 2 (Behaviorism, Gestalt, and the Psychoanalytic Tradition — Beginner to intermediate / Conceptual Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Neo-Freudians, Object Relations, and Analytical Psychology* within History & Systems of Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 8 and mastery of earlier Stage 1–2 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Neo-Freudians, Object Relations, and Analytical Psychology* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world history & systems of psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 8 (where applicable). Feeds directly into Unit 10.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Carl Jung's Analytical Psychology: split with Freud over libido and religion**
+    - *Topics:* Carl Jung's Analytical Psychology; Applied & methodological implications of carl jung's analytical psychology
+    - *Subtopics:* split with Freud over libido; religion
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Carl Jung's Analytical Psychology: split with Freud over libido and religion* (verified via 10-item post-reading MCQ).
+  - **Part 02: Jung's collective unconscious, archetypes (Shadow, Anima/Animus, Self), individuation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Jung's collective unconscious, archetypes (Shadow, Anima/Animus, Self), individuation; Empirical evidence, operationalization, and real-world application of Jung's collective unconscious, archetypes (Shadow, Anima/Animus, Self), individuation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Jung's collective unconscious, archetypes (Shadow, Anima/Animus, Self), individuation* (verified via 10-item post-reading MCQ).
+  - **Part 03: Jung's psychological types (introversion/extraversion) and MBTI legacy**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Jung's psychological types (introversion/extraversion) and MBTI legacy; Empirical evidence, operationalization, and real-world application of Jung's psychological types (introversion/extraversion) and MBTI legacy
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Jung's psychological types (introversion/extraversion) and MBTI legacy* (verified via 10-item post-reading MCQ).
+  - **Part 04: Alfred Adler's Individual Psychology: inferiority complex, compensation, striving for superiority**
+    - *Topics:* Alfred Adler's Individual Psychology; Applied & methodological implications of alfred adler's individual psychology
+    - *Subtopics:* inferiority complex; compensation; striving for superiority
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Alfred Adler's Individual Psychology: inferiority complex, compensation, striving for superiority* (verified via 10-item post-reading MCQ).
+  - **Part 05: Adler's social interest (Gemeinschaftsgefuhl), birth order, lifestyle, community clinics**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Adler's social interest (Gemeinschaftsgefuhl), birth order, lifestyle, community clinics; Empirical evidence, operationalization, and real-world application of Adler's social interest (Gemeinschaftsgefuhl), birth order, lifestyle, community clinics
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Adler's social interest (Gemeinschaftsgefuhl), birth order, lifestyle, community clinics* (verified via 10-item post-reading MCQ).
+  - **Part 06: Karen Horney's feminist critique of Freud, basic anxiety, neurotic trends (moving toward/against/away)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Karen Horney's feminist critique of Freud, basic anxiety, neurotic trends (moving toward/against/away); Empirical evidence, operationalization, and real-world application of Karen Horney's feminist critique of Freud, basic anxiety, neurotic trends (moving toward/against/away)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Karen Horney's feminist critique of Freud, basic anxiety, neurotic trends (moving toward/against/away)* (verified via 10-item post-reading MCQ).
+  - **Part 07: Harry Stack Sullivan's Interpersonal Theory and participant-observer therapist**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Harry Stack Sullivan's Interpersonal Theory and participant-observer therapist; Empirical evidence, operationalization, and real-world application of Harry Stack Sullivan's Interpersonal Theory and participant-observer therapist
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Harry Stack Sullivan's Interpersonal Theory and participant-observer therapist* (verified via 10-item post-reading MCQ).
+  - **Part 08: Erich Fromm's humanistic psychoanalysis: escape from freedom, social character**
+    - *Topics:* Erich Fromm's humanistic psychoanalysis; Applied & methodological implications of erich fromm's humanistic psychoanalysis
+    - *Subtopics:* escape from freedom; social character
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Erich Fromm's humanistic psychoanalysis: escape from freedom, social character* (verified via 10-item post-reading MCQ).
+  - **Part 09: Erik Erikson's eight psychosocial stages across the entire lifespan**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Erik Erikson's eight psychosocial stages across the entire lifespan; Empirical evidence, operationalization, and real-world application of Erik Erikson's eight psychosocial stages across the entire lifespan
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Erik Erikson's eight psychosocial stages across the entire lifespan* (verified via 10-item post-reading MCQ).
+  - **Part 10: Melanie Klein's play technique, paranoid-schizoid and depressive positions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Melanie Klein's play technique, paranoid-schizoid and depressive positions; Empirical evidence, operationalization, and real-world application of Melanie Klein's play technique, paranoid-schizoid and depressive positions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Melanie Klein's play technique, paranoid-schizoid and depressive positions* (verified via 10-item post-reading MCQ).
+  - **Part 11: Donald Winnicott: transitional object, holding environment, true vs false self**
+    - *Topics:* Donald Winnicott; Applied & methodological implications of donald winnicott
+    - *Subtopics:* transitional object; holding environment; true; false self
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Donald Winnicott: transitional object, holding environment, true vs false self* (verified via 10-item post-reading MCQ).
+  - **Part 12: John Bowlby and Mary Ainsworth: ethology-informed Attachment Theory**
+    - *Topics:* John Bowlby and Mary Ainsworth; Applied & methodological implications of john bowlby and mary ainsworth
+    - *Subtopics:* ethology-informed Attachment Theory; Empirical evidence and boundary conditions of john bowlby and mary ainsworth
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *John Bowlby and Mary Ainsworth: ethology-informed Attachment Theory* (verified via 10-item post-reading MCQ).
+  - **Part 13: Heinz Kohut's Self Psychology (mirroring, idealizing, narcissism)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Heinz Kohut's Self Psychology (mirroring, idealizing, narcissism); Empirical evidence, operationalization, and real-world application of Heinz Kohut's Self Psychology (mirroring, idealizing, narcissism)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Heinz Kohut's Self Psychology (mirroring, idealizing, narcissism)* (verified via 10-item post-reading MCQ).
+  - **Part 14: Jacques Lacan's structuralist linguistic return to Freud (Imaginary, Symbolic, Real)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Jacques Lacan's structuralist linguistic return to Freud (Imaginary, Symbolic, Real); Empirical evidence, operationalization, and real-world application of Jacques Lacan's structuralist linguistic return to Freud (Imaginary, Symbolic, Real)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Jacques Lacan's structuralist linguistic return to Freud (Imaginary, Symbolic, Real)* (verified via 10-item post-reading MCQ).
+  - **Part 15: Shift from biological drives to relational matrices in contemporary psychodynamic theory**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Shift from biological drives to relational matrices in contemporary psychodynamic theory; Empirical evidence, operationalization, and real-world application of Shift from biological drives to relational matrices in contemporary psychodynamic theory
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Shift from biological drives to relational matrices in contemporary psychodynamic theory* (verified via 10-item post-reading MCQ).
+  - **Part 16: Comparative matrix of Freud, Jung, Adler, Horney, Erikson, and Bowlby**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Comparative matrix of Freud, Jung, Adler, Horney, Erikson, and Bowlby; Empirical evidence, operationalization, and real-world application of Comparative matrix of Freud, Jung, Adler, Horney, Erikson, and Bowlby
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Comparative matrix of Freud, Jung, Adler, Horney, Erikson, and Bowlby* (verified via 10-item post-reading MCQ).
+  - **Part 17: Assessing empirical support for attachment and relational models**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Assessing empirical support for attachment and relational models; Empirical evidence, operationalization, and real-world application of Assessing empirical support for attachment and relational models
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Assessing empirical support for attachment and relational models* (verified via 10-item post-reading MCQ).
+
+### Unit 10: Humanistic and Existential Psychology (The Third Force)
+- **Stage & Progression:** Stage 2 (Behaviorism, Gestalt, and the Psychoanalytic Tradition — Beginner to intermediate / Conceptual Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Humanistic and Existential Psychology (The Third Force)* within History & Systems of Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 9 and mastery of earlier Stage 1–2 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Humanistic and Existential Psychology (The Third Force)* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world history & systems of psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 9 (where applicable). Feeds directly into Unit 11.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Post-WWII alienation and rebellion against mechanistic behaviorism and deterministic psychoanalysis**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Post-WWII alienation and rebellion against mechanistic behaviorism and deterministic psychoanalysis; Empirical evidence, operationalization, and real-world application of Post-WWII alienation and rebellion against mechanistic behaviorism and deterministic psychoanalysis
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Post-WWII alienation and rebellion against mechanistic behaviorism and deterministic psychoanalysis* (verified via 10-item post-reading MCQ).
+  - **Part 02: Phenomenological and existential philosophical roots (Husserl, Heidegger, Sartre, Buber)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Phenomenological and existential philosophical roots (Husserl, Heidegger, Sartre, Buber); Empirical evidence, operationalization, and real-world application of Phenomenological and existential philosophical roots (Husserl, Heidegger, Sartre, Buber)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Phenomenological and existential philosophical roots (Husserl, Heidegger, Sartre, Buber)* (verified via 10-item post-reading MCQ).
+  - **Part 03: Abraham Maslow: hierarchy of needs, self-actualization, peak experiences, B-values**
+    - *Topics:* Abraham Maslow; Applied & methodological implications of abraham maslow
+    - *Subtopics:* hierarchy of needs; self-actualization; peak experiences; B-values
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Abraham Maslow: hierarchy of needs, self-actualization, peak experiences, B-values* (verified via 10-item post-reading MCQ).
+  - **Part 04: Carl Rogers: person-centered therapy, unconditional positive regard, actualizing tendency**
+    - *Topics:* Carl Rogers; Applied & methodological implications of carl rogers
+    - *Subtopics:* person-centered therapy; unconditional positive regard; actualizing tendency
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Carl Rogers: person-centered therapy, unconditional positive regard, actualizing tendency* (verified via 10-item post-reading MCQ).
+  - **Part 05: Rogers's pioneering empirical recording and outcome studies of psychotherapy**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Rogers's pioneering empirical recording and outcome studies of psychotherapy; Empirical evidence, operationalization, and real-world application of Rogers's pioneering empirical recording and outcome studies of psychotherapy
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Rogers's pioneering empirical recording and outcome studies of psychotherapy* (verified via 10-item post-reading MCQ).
+  - **Part 06: Rollo May: bringing European existentialism (anxiety, daimonic, myth) to US psychology**
+    - *Topics:* Rollo May; Applied & methodological implications of rollo may
+    - *Subtopics:* bringing European existentialism (anxiety; daimonic; myth) to US psychology
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Rollo May: bringing European existentialism (anxiety, daimonic, myth) to US psychology* (verified via 10-item post-reading MCQ).
+  - **Part 07: Viktor Frankl's Logotherapy: will to meaning forged in Nazi concentration camps**
+    - *Topics:* Viktor Frankl's Logotherapy; Applied & methodological implications of viktor frankl's logotherapy
+    - *Subtopics:* will to meaning forged in Nazi concentration camps; Empirical evidence and boundary conditions of viktor frankl's logotherapy
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Viktor Frankl's Logotherapy: will to meaning forged in Nazi concentration camps* (verified via 10-item post-reading MCQ).
+  - **Part 08: Gordon Allport's idiographic trait psychology and functional autonomy**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Gordon Allport's idiographic trait psychology and functional autonomy; Empirical evidence, operationalization, and real-world application of Gordon Allport's idiographic trait psychology and functional autonomy
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Gordon Allport's idiographic trait psychology and functional autonomy* (verified via 10-item post-reading MCQ).
+  - **Part 09: George Kelly's Personal Construct Theory: 'person as scientist' and Rep Grid**
+    - *Topics:* George Kelly's Personal Construct Theory; Applied & methodological implications of george kelly's personal construct theory
+    - *Subtopics:* 'person as scientist'; Rep Grid
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *George Kelly's Personal Construct Theory: 'person as scientist' and Rep Grid* (verified via 10-item post-reading MCQ).
+  - **Part 10: Old Saybrook Conference (1964) formalizing Humanistic Psychology**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Old Saybrook Conference (1964) formalizing Humanistic Psychology; Empirical evidence, operationalization, and real-world application of Old Saybrook Conference (1964) formalizing Humanistic Psychology
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Old Saybrook Conference (1964) formalizing Humanistic Psychology* (verified via 10-item post-reading MCQ).
+  - **Part 11: Esalen Institute and human potential movement: benefits vs anti-scientific drift**
+    - *Topics:* Esalen Institute and human potential movement; Applied & methodological implications of esalen institute and human potential movement
+    - *Subtopics:* benefits; anti-scientific drift
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Esalen Institute and human potential movement: benefits vs anti-scientific drift* (verified via 10-item post-reading MCQ).
+  - **Part 12: Transpersonal psychology (Maslow, Grof): altered states and spirituality**
+    - *Topics:* Transpersonal psychology (Maslow, Grof); Applied & methodological implications of transpersonal psychology (maslow, grof)
+    - *Subtopics:* altered states; spirituality
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Transpersonal psychology (Maslow, Grof): altered states and spirituality* (verified via 10-item post-reading MCQ).
+  - **Part 13: Critiques of humanistic psychology: Western individualism, vague operationalization**
+    - *Topics:* Critiques of humanistic psychology; Applied & methodological implications of critiques of humanistic psychology
+    - *Subtopics:* Western individualism; vague operationalization
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Critiques of humanistic psychology: Western individualism, vague operationalization* (verified via 10-item post-reading MCQ).
+  - **Part 14: Humanistic legacy in positive psychology, motivational interviewing, and counseling**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Humanistic legacy in positive psychology, motivational interviewing, and counseling; Empirical evidence, operationalization, and real-world application of Humanistic legacy in positive psychology, motivational interviewing, and counseling
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Humanistic legacy in positive psychology, motivational interviewing, and counseling* (verified via 10-item post-reading MCQ).
+  - **Part 15: Comparing Humanistic Psychology with Positive Psychology (Seligman/Maslow tensions)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Comparing Humanistic Psychology with Positive Psychology (Seligman/Maslow tensions); Empirical evidence, operationalization, and real-world application of Comparing Humanistic Psychology with Positive Psychology (Seligman/Maslow tensions)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Comparing Humanistic Psychology with Positive Psychology (Seligman/Maslow tensions)* (verified via 10-item post-reading MCQ).
+  - **Part 16: Role of qualitative and phenomenological methods championed by Third Force**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Role of qualitative and phenomenological methods championed by Third Force; Empirical evidence, operationalization, and real-world application of Role of qualitative and phenomenological methods championed by Third Force
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Role of qualitative and phenomenological methods championed by Third Force* (verified via 10-item post-reading MCQ).
+  - **Part 17: Evaluating Maslow's empirical methods vs his inspirational influence**
+    - *Topics:* Conceptual definition and assumptions of Evaluating Maslow's empirical methods; Conceptual definition and assumptions of his inspirational influence; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Evaluating Maslow's empirical methods; Core mechanisms of his inspirational influence; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evaluating Maslow's empirical methods vs his inspirational influence* (verified via 10-item post-reading MCQ).
+
+### Unit 11: The Cognitive Revolution and Information Processing
+- **Stage & Progression:** Stage 3 (The Cognitive Revolution, Neuroscience, and Specialized Subfields — Intermediate / Technical Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *The Cognitive Revolution and Information Processing* within History & Systems of Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 10 and mastery of earlier Stage 2–3 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *The Cognitive Revolution and Information Processing* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world history & systems of psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 10 (where applicable). Feeds directly into Unit 12.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Precursors: Bartlett's schemas (1932), Piaget's genetic epistemology, Vygotsky's socioculturalism**
+    - *Topics:* Precursors; Applied & methodological implications of precursors
+    - *Subtopics:* Bartlett's schemas (1932); Piaget's genetic epistemology; Vygotsky's socioculturalism
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Precursors: Bartlett's schemas (1932), Piaget's genetic epistemology, Vygotsky's socioculturalism* (verified via 10-item post-reading MCQ).
+  - **Part 02: Information theory (Shannon), cybernetics (Wiener), and Alan Turing's Turing machine**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Information theory (Shannon), cybernetics (Wiener), and Alan Turing's Turing machine; Empirical evidence, operationalization, and real-world application of Information theory (Shannon), cybernetics (Wiener), and Alan Turing's Turing machine
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Information theory (Shannon), cybernetics (Wiener), and Alan Turing's Turing machine* (verified via 10-item post-reading MCQ).
+  - **Part 03: 1956 annus mirabilis: MIT Symposium, Miller's 7+/-2, Chomsky, Newell & Simon**
+    - *Topics:* 1956 annus mirabilis; Applied & methodological implications of 1956 annus mirabilis
+    - *Subtopics:* MIT Symposium; Miller's 7+/-2; Chomsky; Newell & Simon
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *1956 annus mirabilis: MIT Symposium, Miller's 7+/-2, Chomsky, Newell & Simon* (verified via 10-item post-reading MCQ).
+  - **Part 04: Noam Chomsky's 1959 review of Skinner's Verbal Behavior**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Noam Chomsky's 1959 review of Skinner's Verbal Behavior; Empirical evidence, operationalization, and real-world application of Noam Chomsky's 1959 review of Skinner's Verbal Behavior
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Noam Chomsky's 1959 review of Skinner's Verbal Behavior* (verified via 10-item post-reading MCQ).
+  - **Part 05: Donald Broadbent's filter model of attention and flowcharts**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Donald Broadbent's filter model of attention and flowcharts; Empirical evidence, operationalization, and real-world application of Donald Broadbent's filter model of attention and flowcharts
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Donald Broadbent's filter model of attention and flowcharts* (verified via 10-item post-reading MCQ).
+  - **Part 06: Ulric Neisser's Cognitive Psychology (1967) and subsequent ecological critique (1976)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ulric Neisser's Cognitive Psychology (1967) and subsequent ecological critique (1976); Empirical evidence, operationalization, and real-world application of Ulric Neisser's Cognitive Psychology (1967) and subsequent ecological critique (1976)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ulric Neisser's Cognitive Psychology (1967) and subsequent ecological critique (1976)* (verified via 10-item post-reading MCQ).
+  - **Part 07: Atkinson-Shiffrin modal model vs Baddeley-Hitch working memory**
+    - *Topics:* Conceptual definition and assumptions of Atkinson-Shiffrin modal model; Conceptual definition and assumptions of Baddeley-Hitch working memory; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Atkinson-Shiffrin modal model; Core mechanisms of Baddeley-Hitch working memory; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Atkinson-Shiffrin modal model vs Baddeley-Hitch working memory* (verified via 10-item post-reading MCQ).
+  - **Part 08: Symbolic AI (GOFAI) vs connectionism (Rumelhart & McClelland PDP, 1986)**
+    - *Topics:* Conceptual definition and assumptions of Symbolic AI (GOFAI); Conceptual definition and assumptions of connectionism (Rumelhart & McClelland PDP, 1986); Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Symbolic AI (GOFAI); Core mechanisms of connectionism (Rumelhart & McClelland PDP, 1986); Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Symbolic AI (GOFAI) vs connectionism (Rumelhart & McClelland PDP, 1986)* (verified via 10-item post-reading MCQ).
+  - **Part 09: Kahneman and Tversky's heuristics and biases challenging rational-actor economics**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Kahneman and Tversky's heuristics and biases challenging rational-actor economics; Empirical evidence, operationalization, and real-world application of Kahneman and Tversky's heuristics and biases challenging rational-actor economics
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Kahneman and Tversky's heuristics and biases challenging rational-actor economics* (verified via 10-item post-reading MCQ).
+  - **Part 10: Gibson's ecological optics and direct perception (affordances) vs constructivism**
+    - *Topics:* Conceptual definition and assumptions of Gibson's ecological optics and direct perception (affordances); Conceptual definition and assumptions of constructivism; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Gibson's ecological optics and direct perception (affordances); Core mechanisms of constructivism; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Gibson's ecological optics and direct perception (affordances) vs constructivism* (verified via 10-item post-reading MCQ).
+  - **Part 11: Embodied, embedded, enacted, and extended (4E) cognition**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Embodied, embedded, enacted, and extended (4E) cognition; Empirical evidence, operationalization, and real-world application of Embodied, embedded, enacted, and extended (4E) cognition
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Embodied, embedded, enacted, and extended (4E) cognition* (verified via 10-item post-reading MCQ).
+  - **Part 12: Evolutionary psychology (Cosmides & Tooby): modularity and EEA debates**
+    - *Topics:* Evolutionary psychology (Cosmides & Tooby); Applied & methodological implications of evolutionary psychology (cosmides & tooby)
+    - *Subtopics:* modularity; EEA debates
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evolutionary psychology (Cosmides & Tooby): modularity and EEA debates* (verified via 10-item post-reading MCQ).
+  - **Part 13: Cognitive science interdisciplinary synthesis (philosophy, linguistics, AI, neuro, anthro)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cognitive science interdisciplinary synthesis (philosophy, linguistics, AI, neuro, anthro); Empirical evidence, operationalization, and real-world application of Cognitive science interdisciplinary synthesis (philosophy, linguistics, AI, neuro, anthro)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cognitive science interdisciplinary synthesis (philosophy, linguistics, AI, neuro, anthro)* (verified via 10-item post-reading MCQ).
+  - **Part 14: Impact of personal computers and reaction-time software on lab standardization**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Impact of personal computers and reaction-time software on lab standardization; Empirical evidence, operationalization, and real-world application of Impact of personal computers and reaction-time software on lab standardization
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Impact of personal computers and reaction-time software on lab standardization* (verified via 10-item post-reading MCQ).
+  - **Part 15: Did the Cognitive Revolution 'overthrow' behaviorism or absorb its rigor?**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Did the Cognitive Revolution 'overthrow' behaviorism or absorb its rigor?; Empirical evidence, operationalization, and real-world application of Did the Cognitive Revolution 'overthrow' behaviorism or absorb its rigor?
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Did the Cognitive Revolution 'overthrow' behaviorism or absorb its rigor?* (verified via 10-item post-reading MCQ).
+  - **Part 16: Modern deep learning and LLMs reviving connectionist vs symbolic debates**
+    - *Topics:* Conceptual definition and assumptions of Modern deep learning and LLMs reviving connectionist; Conceptual definition and assumptions of symbolic debates; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Modern deep learning and LLMs reviving connectionist; Core mechanisms of symbolic debates; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Modern deep learning and LLMs reviving connectionist vs symbolic debates* (verified via 10-item post-reading MCQ).
+  - **Part 17: Tracing cognitive paradigms from 1956 to computational cognitive science**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Tracing cognitive paradigms from 1956 to computational cognitive science; Empirical evidence, operationalization, and real-world application of Tracing cognitive paradigms from 1956 to computational cognitive science
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Tracing cognitive paradigms from 1956 to computational cognitive science* (verified via 10-item post-reading MCQ).
+
+### Unit 12: Rise of Biopsychology, Neuropsychology, and Cognitive Neuroscience
+- **Stage & Progression:** Stage 3 (The Cognitive Revolution, Neuroscience, and Specialized Subfields — Intermediate / Technical Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Rise of Biopsychology, Neuropsychology, and Cognitive Neuroscience* within History & Systems of Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 11 and mastery of earlier Stage 2–3 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Rise of Biopsychology, Neuropsychology, and Cognitive Neuroscience* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world history & systems of psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 11 (where applicable). Feeds directly into Unit 13.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Sherrington's synapse and Loewi's chemical neurotransmission discovery**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Sherrington's synapse and Loewi's chemical neurotransmission discovery; Empirical evidence, operationalization, and real-world application of Sherrington's synapse and Loewi's chemical neurotransmission discovery
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sherrington's synapse and Loewi's chemical neurotransmission discovery* (verified via 10-item post-reading MCQ).
+  - **Part 02: Donald Hebb's The Organization of Behavior (1949): cell assemblies and Hebbian rule**
+    - *Topics:* Donald Hebb's The Organization of Behavior (1949); Applied & methodological implications of donald hebb's the organization of behavior (1949)
+    - *Subtopics:* cell assemblies; Hebbian rule
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Donald Hebb's The Organization of Behavior (1949): cell assemblies and Hebbian rule* (verified via 10-item post-reading MCQ).
+  - **Part 03: Wilder Penfield's cortical stimulation maps and Brenda Milner's patient H.M.**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Wilder Penfield's cortical stimulation maps and Brenda Milner's patient H.M.; Empirical evidence, operationalization, and real-world application of Wilder Penfield's cortical stimulation maps and Brenda Milner's patient H.M.
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Wilder Penfield's cortical stimulation maps and Brenda Milner's patient H.M.* (verified via 10-item post-reading MCQ).
+  - **Part 04: Roger Sperry's split-brain studies and hemispheric specialization**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Roger Sperry's split-brain studies and hemispheric specialization; Empirical evidence, operationalization, and real-world application of Roger Sperry's split-brain studies and hemispheric specialization
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Roger Sperry's split-brain studies and hemispheric specialization* (verified via 10-item post-reading MCQ).
+  - **Part 05: James Olds and Peter Milner's intracranial self-stimulation (reward circuits)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of James Olds and Peter Milner's intracranial self-stimulation (reward circuits); Empirical evidence, operationalization, and real-world application of James Olds and Peter Milner's intracranial self-stimulation (reward circuits)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *James Olds and Peter Milner's intracranial self-stimulation (reward circuits)* (verified via 10-item post-reading MCQ).
+  - **Part 06: Hubel and Wiesel's visual cortex feature detectors**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Hubel and Wiesel's visual cortex feature detectors; Empirical evidence, operationalization, and real-world application of Hubel and Wiesel's visual cortex feature detectors
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Hubel and Wiesel's visual cortex feature detectors* (verified via 10-item post-reading MCQ).
+  - **Part 07: Alexander Luria's systemic functional localization and clinical neuropsychology**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Alexander Luria's systemic functional localization and clinical neuropsychology; Empirical evidence, operationalization, and real-world application of Alexander Luria's systemic functional localization and clinical neuropsychology
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Alexander Luria's systemic functional localization and clinical neuropsychology* (verified via 10-item post-reading MCQ).
+  - **Part 08: Electroencephalography (Hans Berger) to Event-Related Potentials (ERPs)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Electroencephalography (Hans Berger) to Event-Related Potentials (ERPs); Empirical evidence, operationalization, and real-world application of Electroencephalography (Hans Berger) to Event-Related Potentials (ERPs)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Electroencephalography (Hans Berger) to Event-Related Potentials (ERPs)* (verified via 10-item post-reading MCQ).
+  - **Part 09: Neuroimaging revolution: CT, PET, MRI, and functional MRI (fMRI, Ogawa BOLD)**
+    - *Topics:* Neuroimaging revolution; Applied & methodological implications of neuroimaging revolution
+    - *Subtopics:* CT; PET; MRI; functional MRI (fMRI; Ogawa BOLD)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Neuroimaging revolution: CT, PET, MRI, and functional MRI (fMRI, Ogawa BOLD)* (verified via 10-item post-reading MCQ).
+  - **Part 10: Birth of Cognitive Neuroscience (Gazzaniga & Miller) in the late 1970s-80s**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Birth of Cognitive Neuroscience (Gazzaniga & Miller) in the late 1970s-80s; Empirical evidence, operationalization, and real-world application of Birth of Cognitive Neuroscience (Gazzaniga & Miller) in the late 1970s-80s
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Birth of Cognitive Neuroscience (Gazzaniga & Miller) in the late 1970s-80s* (verified via 10-item post-reading MCQ).
+  - **Part 11: Social, affective, and developmental neuroscience expansions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Social, affective, and developmental neuroscience expansions; Empirical evidence, operationalization, and real-world application of Social, affective, and developmental neuroscience expansions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Social, affective, and developmental neuroscience expansions* (verified via 10-item post-reading MCQ).
+  - **Part 12: Behavioral genetics: twin/adoption studies to GWAS and polygenic scores**
+    - *Topics:* Behavioral genetics; Applied & methodological implications of behavioral genetics
+    - *Subtopics:* twin/adoption studies to GWAS; polygenic scores
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Behavioral genetics: twin/adoption studies to GWAS and polygenic scores* (verified via 10-item post-reading MCQ).
+  - **Part 13: Optogenetics, connectomics, and large-scale brain initiatives**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Optogenetics, connectomics, and large-scale brain initiatives; Empirical evidence, operationalization, and real-world application of Optogenetics, connectomics, and large-scale brain initiatives
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Optogenetics, connectomics, and large-scale brain initiatives* (verified via 10-item post-reading MCQ).
+  - **Part 14: Critiques of 'neurocentrism', reverse inference, and 'dead salmon' fMRI**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Critiques of 'neurocentrism', reverse inference, and 'dead salmon' fMRI; Empirical evidence, operationalization, and real-world application of Critiques of 'neurocentrism', reverse inference, and 'dead salmon' fMRI
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Critiques of 'neurocentrism', reverse inference, and 'dead salmon' fMRI* (verified via 10-item post-reading MCQ).
+  - **Part 15: Replication and sample-size reforms in brain-wide association studies (Marek et al.)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Replication and sample-size reforms in brain-wide association studies (Marek et al.); Empirical evidence, operationalization, and real-world application of Replication and sample-size reforms in brain-wide association studies (Marek et al.)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Replication and sample-size reforms in brain-wide association studies (Marek et al.)* (verified via 10-item post-reading MCQ).
+  - **Part 16: Integrating biological reductionism with psychological/social levels**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Integrating biological reductionism with psychological/social levels; Empirical evidence, operationalization, and real-world application of Integrating biological reductionism with psychological/social levels
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Integrating biological reductionism with psychological/social levels* (verified via 10-item post-reading MCQ).
+  - **Part 17: Historical arc from phrenology to modern computational neuroimaging**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Historical arc from phrenology to modern computational neuroimaging; Empirical evidence, operationalization, and real-world application of Historical arc from phrenology to modern computational neuroimaging
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Historical arc from phrenology to modern computational neuroimaging* (verified via 10-item post-reading MCQ).
+
+### Unit 13: History of Social, Personality, and Developmental Psychology
+- **Stage & Progression:** Stage 3 (The Cognitive Revolution, Neuroscience, and Specialized Subfields — Intermediate / Technical Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *History of Social, Personality, and Developmental Psychology* within History & Systems of Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 12 and mastery of earlier Stage 2–3 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *History of Social, Personality, and Developmental Psychology* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world history & systems of psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 12 (where applicable). Feeds directly into Unit 14.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Triplett (1898), McDougall vs Ross (1908), and Floyd Allport's experimental social psych**
+    - *Topics:* Conceptual definition and assumptions of Triplett (1898), McDougall; Conceptual definition and assumptions of Ross (1908), and Floyd Allport's experimental social psych; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Triplett (1898), McDougall; Core mechanisms of Ross (1908), and Floyd Allport's experimental social psych; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Triplett (1898), McDougall vs Ross (1908), and Floyd Allport's experimental social psych* (verified via 10-item post-reading MCQ).
+  - **Part 02: Muzafer Sherif's autokinetic norms and Robbers Cave intergroup conflict**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Muzafer Sherif's autokinetic norms and Robbers Cave intergroup conflict; Empirical evidence, operationalization, and real-world application of Muzafer Sherif's autokinetic norms and Robbers Cave intergroup conflict
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Muzafer Sherif's autokinetic norms and Robbers Cave intergroup conflict* (verified via 10-item post-reading MCQ).
+  - **Part 03: Solomon Asch's conformity and Leon Festinger's cognitive dissonance**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Solomon Asch's conformity and Leon Festinger's cognitive dissonance; Empirical evidence, operationalization, and real-world application of Solomon Asch's conformity and Leon Festinger's cognitive dissonance
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Solomon Asch's conformity and Leon Festinger's cognitive dissonance* (verified via 10-item post-reading MCQ).
+  - **Part 04: Post-WWII trauma driving Adorno's Authoritarian Personality and Milgram's obedience**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Post-WWII trauma driving Adorno's Authoritarian Personality and Milgram's obedience; Empirical evidence, operationalization, and real-world application of Post-WWII trauma driving Adorno's Authoritarian Personality and Milgram's obedience
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Post-WWII trauma driving Adorno's Authoritarian Personality and Milgram's obedience* (verified via 10-item post-reading MCQ).
+  - **Part 05: Zimbardo's Stanford Prison Experiment and modern archival/demand critiques**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Zimbardo's Stanford Prison Experiment and modern archival/demand critiques; Empirical evidence, operationalization, and real-world application of Zimbardo's Stanford Prison Experiment and modern archival/demand critiques
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Zimbardo's Stanford Prison Experiment and modern archival/demand critiques* (verified via 10-item post-reading MCQ).
+  - **Part 06: Crisis in social psychology (1970s) and social cognition turn (1980s)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Crisis in social psychology (1970s) and social cognition turn (1980s); Empirical evidence, operationalization, and real-world application of Crisis in social psychology (1970s) and social cognition turn (1980s)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Crisis in social psychology (1970s) and social cognition turn (1980s)* (verified via 10-item post-reading MCQ).
+  - **Part 07: Gordon Allport vs Raymond Cattell vs Hans Eysenck in personality traits**
+    - *Topics:* Conceptual definition and assumptions of Gordon Allport; Conceptual definition and assumptions of Raymond Cattell; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Gordon Allport; Core mechanisms of Raymond Cattell; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Gordon Allport vs Raymond Cattell vs Hans Eysenck in personality traits* (verified via 10-item post-reading MCQ).
+  - **Part 08: Walter Mischel's 1968 person-situation debate and resolution (interactionism)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Walter Mischel's 1968 person-situation debate and resolution (interactionism); Empirical evidence, operationalization, and real-world application of Walter Mischel's 1968 person-situation debate and resolution (interactionism)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Walter Mischel's 1968 person-situation debate and resolution (interactionism)* (verified via 10-item post-reading MCQ).
+  - **Part 09: Convergence on the Big Five (Costa & McRae, Goldberg) and HEXACO**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Convergence on the Big Five (Costa & McRae, Goldberg) and HEXACO; Empirical evidence, operationalization, and real-world application of Convergence on the Big Five (Costa & McRae, Goldberg) and HEXACO
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Convergence on the Big Five (Costa & McRae, Goldberg) and HEXACO* (verified via 10-item post-reading MCQ).
+  - **Part 10: Developmental roots: Darwin's baby biography, Hall, Gesell's maturation**
+    - *Topics:* Developmental roots; Applied & methodological implications of developmental roots
+    - *Subtopics:* Darwin's baby biography; Hall; Gesell's maturation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Developmental roots: Darwin's baby biography, Hall, Gesell's maturation* (verified via 10-item post-reading MCQ).
+  - **Part 11: Jean Piaget's cognitive stages vs Lev Vygotsky's ZPD and sociocultural theory**
+    - *Topics:* Conceptual definition and assumptions of Jean Piaget's cognitive stages; Conceptual definition and assumptions of Lev Vygotsky's ZPD and sociocultural theory; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Jean Piaget's cognitive stages; Core mechanisms of Lev Vygotsky's ZPD and sociocultural theory; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Jean Piaget's cognitive stages vs Lev Vygotsky's ZPD and sociocultural theory* (verified via 10-item post-reading MCQ).
+  - **Part 12: Harlow's wire/cloth mothers, Bowlby, and Ainsworth's Strange Situation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Harlow's wire/cloth mothers, Bowlby, and Ainsworth's Strange Situation; Empirical evidence, operationalization, and real-world application of Harlow's wire/cloth mothers, Bowlby, and Ainsworth's Strange Situation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Harlow's wire/cloth mothers, Bowlby, and Ainsworth's Strange Situation* (verified via 10-item post-reading MCQ).
+  - **Part 13: Kenneth and Mamie Phipps Clark's doll studies in Brown v. Board of Education**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Kenneth and Mamie Phipps Clark's doll studies in Brown v. Board of Education; Empirical evidence, operationalization, and real-world application of Kenneth and Mamie Phipps Clark's doll studies in Brown v. Board of Education
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Kenneth and Mamie Phipps Clark's doll studies in Brown v. Board of Education* (verified via 10-item post-reading MCQ).
+  - **Part 14: Bronfenbrenner's ecology and Paul Baltes's lifespan developmental framework**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Bronfenbrenner's ecology and Paul Baltes's lifespan developmental framework; Empirical evidence, operationalization, and real-world application of Bronfenbrenner's ecology and Paul Baltes's lifespan developmental framework
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Bronfenbrenner's ecology and Paul Baltes's lifespan developmental framework* (verified via 10-item post-reading MCQ).
+  - **Part 15: How historical crises (WWII, Civil Rights, Cold War) shaped social/dev research**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of How historical crises (WWII, Civil Rights, Cold War) shaped social/dev research; Empirical evidence, operationalization, and real-world application of How historical crises (WWII, Civil Rights, Cold War) shaped social/dev research
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *How historical crises (WWII, Civil Rights, Cold War) shaped social/dev research* (verified via 10-item post-reading MCQ).
+  - **Part 16: Re-evaluating classic textbook studies in light of archival and replication work**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Re-evaluating classic textbook studies in light of archival and replication work; Empirical evidence, operationalization, and real-world application of Re-evaluating classic textbook studies in light of archival and replication work
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Re-evaluating classic textbook studies in light of archival and replication work* (verified via 10-item post-reading MCQ).
+  - **Part 17: Synthesis of personality, social, and developmental trajectories**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Synthesis of personality, social, and developmental trajectories; Empirical evidence, operationalization, and real-world application of Synthesis of personality, social, and developmental trajectories
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Synthesis of personality, social, and developmental trajectories* (verified via 10-item post-reading MCQ).
+
+### Unit 14: History of Clinical, Counseling, and Abnormal Psychology
+- **Stage & Progression:** Stage 3 (The Cognitive Revolution, Neuroscience, and Specialized Subfields — Intermediate / Technical Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *History of Clinical, Counseling, and Abnormal Psychology* within History & Systems of Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 13 and mastery of earlier Stage 2–3 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *History of Clinical, Counseling, and Abnormal Psychology* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world history & systems of psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 13 (where applicable). Feeds directly into Unit 15.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Pre-scientific demonology vs humane Moral Treatment (Pinel, Tuke, Dix)**
+    - *Topics:* Conceptual definition and assumptions of Pre-scientific demonology; Conceptual definition and assumptions of humane Moral Treatment (Pinel, Tuke, Dix); Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Pre-scientific demonology; Core mechanisms of humane Moral Treatment (Pinel, Tuke, Dix); Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Pre-scientific demonology vs humane Moral Treatment (Pinel, Tuke, Dix)* (verified via 10-item post-reading MCQ).
+  - **Part 02: Emil Kraepelin's diagnostic classification vs Eugen Bleuler's schizophrenia**
+    - *Topics:* Conceptual definition and assumptions of Emil Kraepelin's diagnostic classification; Conceptual definition and assumptions of Eugen Bleuler's schizophrenia; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Emil Kraepelin's diagnostic classification; Core mechanisms of Eugen Bleuler's schizophrenia; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Emil Kraepelin's diagnostic classification vs Eugen Bleuler's schizophrenia* (verified via 10-item post-reading MCQ).
+  - **Part 03: Clifford Beers's A Mind That Found Itself and the mental hygiene movement**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Clifford Beers's A Mind That Found Itself and the mental hygiene movement; Empirical evidence, operationalization, and real-world application of Clifford Beers's A Mind That Found Itself and the mental hygiene movement
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Clifford Beers's A Mind That Found Itself and the mental hygiene movement* (verified via 10-item post-reading MCQ).
+  - **Part 04: Boulder Conference (1949): birth of the Scientist-Practitioner model**
+    - *Topics:* Boulder Conference (1949); Applied & methodological implications of boulder conference (1949)
+    - *Subtopics:* birth of the Scientist-Practitioner model; Empirical evidence and boundary conditions of boulder conference (1949)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Boulder Conference (1949): birth of the Scientist-Practitioner model* (verified via 10-item post-reading MCQ).
+  - **Part 05: Vail Conference (1973): PsyD practitioner-scholar model**
+    - *Topics:* Vail Conference (1973); Applied & methodological implications of vail conference (1973)
+    - *Subtopics:* PsyD practitioner-scholar model; Empirical evidence and boundary conditions of vail conference (1973)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Vail Conference (1973): PsyD practitioner-scholar model* (verified via 10-item post-reading MCQ).
+  - **Part 06: Hans Eysenck's 1952 psychotherapy critique sparking outcome research**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Hans Eysenck's 1952 psychotherapy critique sparking outcome research; Empirical evidence, operationalization, and real-world application of Hans Eysenck's 1952 psychotherapy critique sparking outcome research
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Hans Eysenck's 1952 psychotherapy critique sparking outcome research* (verified via 10-item post-reading MCQ).
+  - **Part 07: Deinstitutionalization (1950s-70s): chlorpromazine, civil rights, and funding failures**
+    - *Topics:* Deinstitutionalization (1950s-70s); Applied & methodological implications of deinstitutionalization (1950s-70s)
+    - *Subtopics:* chlorpromazine; civil rights; funding failures
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Deinstitutionalization (1950s-70s): chlorpromazine, civil rights, and funding failures* (verified via 10-item post-reading MCQ).
+  - **Part 08: Aaron Beck and Albert Ellis: cognitive revolution in psychotherapy**
+    - *Topics:* Aaron Beck and Albert Ellis; Applied & methodological implications of aaron beck and albert ellis
+    - *Subtopics:* cognitive revolution in psychotherapy; Empirical evidence and boundary conditions of aaron beck and albert ellis
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Aaron Beck and Albert Ellis: cognitive revolution in psychotherapy* (verified via 10-item post-reading MCQ).
+  - **Part 09: Evolution of the DSM: DSM-I/II (psychoanalytic) -> DSM-III (1980 descriptive) -> DSM-5-TR**
+    - *Topics:* Evolution of the DSM; Applied & methodological implications of evolution of the dsm
+    - *Subtopics:* DSM-I/II (psychoanalytic) -> DSM-III (1980 descriptive) -> DSM-5-TR; Empirical evidence and boundary conditions of evolution of the dsm
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evolution of the DSM: DSM-I/II (psychoanalytic) -> DSM-III (1980 descriptive) -> DSM-5-TR* (verified via 10-item post-reading MCQ).
+  - **Part 10: Allen Frances and critics on diagnostic inflation and pharma influence**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Allen Frances and critics on diagnostic inflation and pharma influence; Empirical evidence, operationalization, and real-world application of Allen Frances and critics on diagnostic inflation and pharma influence
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Allen Frances and critics on diagnostic inflation and pharma influence* (verified via 10-item post-reading MCQ).
+  - **Part 11: Three waves of behavior therapy (behavioral -> cognitive -> ACT/DBT/MBCT)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Three waves of behavior therapy (behavioral -> cognitive -> ACT/DBT/MBCT); Empirical evidence, operationalization, and real-world application of Three waves of behavior therapy (behavioral -> cognitive -> ACT/DBT/MBCT)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Three waves of behavior therapy (behavioral -> cognitive -> ACT/DBT/MBCT)* (verified via 10-item post-reading MCQ).
+  - **Part 12: Rise of psychopharmacology (SSRIs, atypical antipsychotics) and prescription privileges**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Rise of psychopharmacology (SSRIs, atypical antipsychotics) and prescription privileges; Empirical evidence, operationalization, and real-world application of Rise of psychopharmacology (SSRIs, atypical antipsychotics) and prescription privileges
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Rise of psychopharmacology (SSRIs, atypical antipsychotics) and prescription privileges* (verified via 10-item post-reading MCQ).
+  - **Part 13: Empirically Supported Treatments (EST) vs Common Factors / Dodo Bird debates**
+    - *Topics:* Conceptual definition and assumptions of Empirically Supported Treatments (EST); Conceptual definition and assumptions of Common Factors / Dodo Bird debates; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Empirically Supported Treatments (EST); Core mechanisms of Common Factors / Dodo Bird debates; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Empirically Supported Treatments (EST) vs Common Factors / Dodo Bird debates* (verified via 10-item post-reading MCQ).
+  - **Part 14: RDoC (Research Domain Criteria) and HiTOP dimensional alternatives to DSM**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of RDoC (Research Domain Criteria) and HiTOP dimensional alternatives to DSM; Empirical evidence, operationalization, and real-world application of RDoC (Research Domain Criteria) and HiTOP dimensional alternatives to DSM
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *RDoC (Research Domain Criteria) and HiTOP dimensional alternatives to DSM* (verified via 10-item post-reading MCQ).
+  - **Part 15: Digital mental health, teletherapy, and AI therapy chatbots in the 2020s**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Digital mental health, teletherapy, and AI therapy chatbots in the 2020s; Empirical evidence, operationalization, and real-world application of Digital mental health, teletherapy, and AI therapy chatbots in the 2020s
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Digital mental health, teletherapy, and AI therapy chatbots in the 2020s* (verified via 10-item post-reading MCQ).
+  - **Part 16: Tracing shifts in how society defines madness, distress, and healing**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Tracing shifts in how society defines madness, distress, and healing; Empirical evidence, operationalization, and real-world application of Tracing shifts in how society defines madness, distress, and healing
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Tracing shifts in how society defines madness, distress, and healing* (verified via 10-item post-reading MCQ).
+  - **Part 17: Evaluating progress and unresolved crises in clinical systems**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Evaluating progress and unresolved crises in clinical systems; Empirical evidence, operationalization, and real-world application of Evaluating progress and unresolved crises in clinical systems
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evaluating progress and unresolved crises in clinical systems* (verified via 10-item post-reading MCQ).
+
+### Unit 15: History of Applied, I/O, Educational, and Testing Traditions
+- **Stage & Progression:** Stage 3 (The Cognitive Revolution, Neuroscience, and Specialized Subfields — Intermediate / Technical Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *History of Applied, I/O, Educational, and Testing Traditions* within History & Systems of Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 14 and mastery of earlier Stage 2–3 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *History of Applied, I/O, Educational, and Testing Traditions* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world history & systems of psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 14 (where applicable). Feeds directly into Unit 16.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Early applied psychotechnics: Hugo Munsterberg and William Stern**
+    - *Topics:* Early applied psychotechnics; Applied & methodological implications of early applied psychotechnics
+    - *Subtopics:* Hugo Munsterberg; William Stern
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Early applied psychotechnics: Hugo Munsterberg and William Stern* (verified via 10-item post-reading MCQ).
+  - **Part 02: Binet-Simon scale (1905) vs Goddard/Terman eugenic misappropriation in US**
+    - *Topics:* Conceptual definition and assumptions of Binet-Simon scale (1905); Conceptual definition and assumptions of Goddard/Terman eugenic misappropriation in US; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Binet-Simon scale (1905); Core mechanisms of Goddard/Terman eugenic misappropriation in US; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Binet-Simon scale (1905) vs Goddard/Terman eugenic misappropriation in US* (verified via 10-item post-reading MCQ).
+  - **Part 03: WWI Alpha/Beta testing and Walter Dill Scott's military personnel classification**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of WWI Alpha/Beta testing and Walter Dill Scott's military personnel classification; Empirical evidence, operationalization, and real-world application of WWI Alpha/Beta testing and Walter Dill Scott's military personnel classification
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *WWI Alpha/Beta testing and Walter Dill Scott's military personnel classification* (verified via 10-item post-reading MCQ).
+  - **Part 04: Hawthorne Studies (1924-32) and myth vs reality of illumination findings**
+    - *Topics:* Conceptual definition and assumptions of Hawthorne Studies (1924-32) and myth; Conceptual definition and assumptions of reality of illumination findings; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Hawthorne Studies (1924-32) and myth; Core mechanisms of reality of illumination findings; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Hawthorne Studies (1924-32) and myth vs reality of illumination findings* (verified via 10-item post-reading MCQ).
+  - **Part 05: WWII OSS Assessment Centers (Murray) and aviation human factors (Fitts)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of WWII OSS Assessment Centers (Murray) and aviation human factors (Fitts); Empirical evidence, operationalization, and real-world application of WWII OSS Assessment Centers (Murray) and aviation human factors (Fitts)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *WWII OSS Assessment Centers (Murray) and aviation human factors (Fitts)* (verified via 10-item post-reading MCQ).
+  - **Part 06: Title VII (1964), Griggs v. Duke Power (1971), and legal regulation of testing**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Title VII (1964), Griggs v. Duke Power (1971), and legal regulation of testing; Empirical evidence, operationalization, and real-world application of Title VII (1964), Griggs v. Duke Power (1971), and legal regulation of testing
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Title VII (1964), Griggs v. Duke Power (1971), and legal regulation of testing* (verified via 10-item post-reading MCQ).
+  - **Part 07: Educational psychology: Thorndike, Dewey, Skinner's teaching machines, Bloom**
+    - *Topics:* Educational psychology; Applied & methodological implications of educational psychology
+    - *Subtopics:* Thorndike; Dewey; Skinner's teaching machines; Bloom
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Educational psychology: Thorndike, Dewey, Skinner's teaching machines, Bloom* (verified via 10-item post-reading MCQ).
+  - **Part 08: Computerized Adaptive Testing (Lord) and Item Response Theory revolution**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Computerized Adaptive Testing (Lord) and Item Response Theory revolution; Empirical evidence, operationalization, and real-world application of Computerized Adaptive Testing (Lord) and Item Response Theory revolution
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Computerized Adaptive Testing (Lord) and Item Response Theory revolution* (verified via 10-item post-reading MCQ).
+  - **Part 09: Engineering psychology: Three Mile Island, aviation CRM, and modern UX/HCI**
+    - *Topics:* Engineering psychology; Applied & methodological implications of engineering psychology
+    - *Subtopics:* Three Mile Island; aviation CRM; modern UX/HCI
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Engineering psychology: Three Mile Island, aviation CRM, and modern UX/HCI* (verified via 10-item post-reading MCQ).
+  - **Part 10: Consumer psychology from Watson to behavioral economics nudges**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Consumer psychology from Watson to behavioral economics nudges; Empirical evidence, operationalization, and real-world application of Consumer psychology from Watson to behavioral economics nudges
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Consumer psychology from Watson to behavioral economics nudges* (verified via 10-item post-reading MCQ).
+  - **Part 11: Forensic psychology: Munsterberg's On the Witness Stand to Loftus eyewitness memory**
+    - *Topics:* Forensic psychology; Applied & methodological implications of forensic psychology
+    - *Subtopics:* Munsterberg's On the Witness Stand to Loftus eyewitness memory; Empirical evidence and boundary conditions of forensic psychology
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Forensic psychology: Munsterberg's On the Witness Stand to Loftus eyewitness memory* (verified via 10-item post-reading MCQ).
+  - **Part 12: Community psychology's 1965 Swampscott break from clinical orthodoxy**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Community psychology's 1965 Swampscott break from clinical orthodoxy; Empirical evidence, operationalization, and real-world application of Community psychology's 1965 Swampscott break from clinical orthodoxy
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Community psychology's 1965 Swampscott break from clinical orthodoxy* (verified via 10-item post-reading MCQ).
+  - **Part 13: Positive psychology's 1998 launch and institutional growth**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Positive psychology's 1998 launch and institutional growth; Empirical evidence, operationalization, and real-world application of Positive psychology's 1998 launch and institutional growth
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Positive psychology's 1998 launch and institutional growth* (verified via 10-item post-reading MCQ).
+  - **Part 14: Tension between pure academic prestige and applied societal impact**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Tension between pure academic prestige and applied societal impact; Empirical evidence, operationalization, and real-world application of Tension between pure academic prestige and applied societal impact
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Tension between pure academic prestige and applied societal impact* (verified via 10-item post-reading MCQ).
+  - **Part 15: Commercialization of psychology: test publishers, wellness apps, corporate coaching**
+    - *Topics:* Commercialization of psychology; Applied & methodological implications of commercialization of psychology
+    - *Subtopics:* test publishers; wellness apps; corporate coaching
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Commercialization of psychology: test publishers, wellness apps, corporate coaching* (verified via 10-item post-reading MCQ).
+  - **Part 16: Historical lessons on how funding (military, corporate) steers research agendas**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Historical lessons on how funding (military, corporate) steers research agendas; Empirical evidence, operationalization, and real-world application of Historical lessons on how funding (military, corporate) steers research agendas
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Historical lessons on how funding (military, corporate) steers research agendas* (verified via 10-item post-reading MCQ).
+  - **Part 17: Comparative timeline of applied subfields**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Comparative timeline of applied subfields; Empirical evidence, operationalization, and real-world application of Comparative timeline of applied subfields
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Comparative timeline of applied subfields* (verified via 10-item post-reading MCQ).
+
+### Unit 16: Women, Race, LGBTQ+, and Disability in Psychology's History
+- **Stage & Progression:** Stage 4 (Marginalized Histories, Global Traditions, and Methodological Shifts — Intermediate to advanced / Advanced Knowledge)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Women, Race, LGBTQ+, and Disability in Psychology's History* within History & Systems of Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 15 and mastery of earlier Stage 3–4 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Women, Race, LGBTQ+, and Disability in Psychology's History* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world history & systems of psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 15 (where applicable). Feeds directly into Unit 17.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Systemic barriers: nepotism rules, doctoral exclusions, 'hidden figures'**
+    - *Topics:* Systemic barriers; Applied & methodological implications of systemic barriers
+    - *Subtopics:* nepotism rules; doctoral exclusions; 'hidden figures'
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Systemic barriers: nepotism rules, doctoral exclusions, 'hidden figures'* (verified via 10-item post-reading MCQ).
+  - **Part 02: Pioneering women: Calkins, Washburn, Hollingworth, Ladd-Franklin, Zeigarnik, Ainsworth**
+    - *Topics:* Pioneering women; Applied & methodological implications of pioneering women
+    - *Subtopics:* Calkins; Washburn; Hollingworth; Ladd-Franklin; Zeigarnik; Ainsworth
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Pioneering women: Calkins, Washburn, Hollingworth, Ladd-Franklin, Zeigarnik, Ainsworth* (verified via 10-item post-reading MCQ).
+  - **Part 03: Eleanor Gibson (visual cliff), Anne Anastasi (testing), Brenda Milner**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Eleanor Gibson (visual cliff), Anne Anastasi (testing), Brenda Milner; Empirical evidence, operationalization, and real-world application of Eleanor Gibson (visual cliff), Anne Anastasi (testing), Brenda Milner
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Eleanor Gibson (visual cliff), Anne Anastasi (testing), Brenda Milner* (verified via 10-item post-reading MCQ).
+  - **Part 04: Black psychologists' history: Sumner, Inez Beverly Prosser, Kenneth & Mamie Clark**
+    - *Topics:* Black psychologists' history; Applied & methodological implications of black psychologists' history
+    - *Subtopics:* Sumner; Inez Beverly Prosser; Kenneth & Mamie Clark
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Black psychologists' history: Sumner, Inez Beverly Prosser, Kenneth & Mamie Clark* (verified via 10-item post-reading MCQ).
+  - **Part 05: Robert Guthrie's Even the Rat Was White and founding of ABPsi (1968)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Robert Guthrie's Even the Rat Was White and founding of ABPsi (1968); Empirical evidence, operationalization, and real-world application of Robert Guthrie's Even the Rat Was White and founding of ABPsi (1968)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Robert Guthrie's Even the Rat Was White and founding of ABPsi (1968)* (verified via 10-item post-reading MCQ).
+  - **Part 06: Scientific racism: Goddard, Yerkes, Rushton, The Bell Curve controversies**
+    - *Topics:* Scientific racism; Applied & methodological implications of scientific racism
+    - *Subtopics:* Goddard; Yerkes; Rushton; The Bell Curve controversies
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Scientific racism: Goddard, Yerkes, Rushton, The Bell Curve controversies* (verified via 10-item post-reading MCQ).
+  - **Part 07: Indigenous and Latinx pioneers: George Sanchez, Martha Bernal (first Latina PhD)**
+    - *Topics:* Indigenous and Latinx pioneers; Applied & methodological implications of indigenous and latinx pioneers
+    - *Subtopics:* George Sanchez; Martha Bernal (first Latina PhD)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Indigenous and Latinx pioneers: George Sanchez, Martha Bernal (first Latina PhD)* (verified via 10-item post-reading MCQ).
+  - **Part 08: Pathologization of homosexuality in DSM-I/II and Evelyn Hooker's 1957 study**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Pathologization of homosexuality in DSM-I/II and Evelyn Hooker's 1957 study; Empirical evidence, operationalization, and real-world application of Pathologization of homosexuality in DSM-I/II and Evelyn Hooker's 1957 study
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Pathologization of homosexuality in DSM-I/II and Evelyn Hooker's 1957 study* (verified via 10-item post-reading MCQ).
+  - **Part 09: 1973 APA removal of homosexuality diagnosis and activists (Frank Kameny, John Fryer)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of 1973 APA removal of homosexuality diagnosis and activists (Frank Kameny, John Fryer); Empirical evidence, operationalization, and real-world application of 1973 APA removal of homosexuality diagnosis and activists (Frank Kameny, John Fryer)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *1973 APA removal of homosexuality diagnosis and activists (Frank Kameny, John Fryer)* (verified via 10-item post-reading MCQ).
+  - **Part 10: History of gender variance diagnoses: GID to Gender Dysphoria to ICD-11 depathologizing**
+    - *Topics:* History of gender variance diagnoses; Applied & methodological implications of history of gender variance diagnoses
+    - *Subtopics:* GID to Gender Dysphoria to ICD-11 depathologizing; Empirical evidence and boundary conditions of history of gender variance diagnoses
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *History of gender variance diagnoses: GID to Gender Dysphoria to ICD-11 depathologizing* (verified via 10-item post-reading MCQ).
+  - **Part 11: Disability history: IQ sterilization (Buck v. Bell) to neurodiversity paradigm**
+    - *Topics:* Disability history; Applied & methodological implications of disability history
+    - *Subtopics:* IQ sterilization (Buck v. Bell) to neurodiversity paradigm; Empirical evidence and boundary conditions of disability history
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Disability history: IQ sterilization (Buck v. Bell) to neurodiversity paradigm* (verified via 10-item post-reading MCQ).
+  - **Part 12: Eugenics movement's deep entanglement with early differential psychology**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Eugenics movement's deep entanglement with early differential psychology; Empirical evidence, operationalization, and real-world application of Eugenics movement's deep entanglement with early differential psychology
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Eugenics movement's deep entanglement with early differential psychology* (verified via 10-item post-reading MCQ).
+  - **Part 13: APA's 2021 Apology to People of Color for systemic racism in psychology**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of APA's 2021 Apology to People of Color for systemic racism in psychology; Empirical evidence, operationalization, and real-world application of APA's 2021 Apology to People of Color for systemic racism in psychology
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *APA's 2021 Apology to People of Color for systemic racism in psychology* (verified via 10-item post-reading MCQ).
+  - **Part 14: How marginalized scholars expanded research questions and methods**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of How marginalized scholars expanded research questions and methods; Empirical evidence, operationalization, and real-world application of How marginalized scholars expanded research questions and methods
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *How marginalized scholars expanded research questions and methods* (verified via 10-item post-reading MCQ).
+  - **Part 15: Correcting distorted textbook biographies with archival scholarship**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Correcting distorted textbook biographies with archival scholarship; Empirical evidence, operationalization, and real-world application of Correcting distorted textbook biographies with archival scholarship
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Correcting distorted textbook biographies with archival scholarship* (verified via 10-item post-reading MCQ).
+  - **Part 16: Evaluating progress and persistent pipeline gaps in leadership**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Evaluating progress and persistent pipeline gaps in leadership; Empirical evidence, operationalization, and real-world application of Evaluating progress and persistent pipeline gaps in leadership
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evaluating progress and persistent pipeline gaps in leadership* (verified via 10-item post-reading MCQ).
+  - **Part 17: Biographical case study of an underrepresented pioneer**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Biographical case study of an underrepresented pioneer; Empirical evidence, operationalization, and real-world application of Biographical case study of an underrepresented pioneer
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Biographical case study of an underrepresented pioneer* (verified via 10-item post-reading MCQ).
+
+### Unit 17: Global, Non-Western, and Indigenous Psychologies
+- **Stage & Progression:** Stage 4 (Marginalized Histories, Global Traditions, and Methodological Shifts — Intermediate to advanced / Advanced Knowledge)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Global, Non-Western, and Indigenous Psychologies* within History & Systems of Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 16 and mastery of earlier Stage 3–4 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Global, Non-Western, and Indigenous Psychologies* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world history & systems of psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 16 (where applicable). Feeds directly into Unit 18.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Critique of 'Universal' psychology built on WEIRD (Western, Educated, Industrialized, Rich, Democratic) samples**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Critique of 'Universal' psychology built on WEIRD (Western, Educated, Industrialized, Rich, Democratic) samples; Empirical evidence, operationalization, and real-world application of Critique of 'Universal' psychology built on WEIRD (Western, Educated, Industrialized, Rich, Democratic) samples
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Critique of 'Universal' psychology built on WEIRD (Western, Educated, Industrialized, Rich, Democratic) samples* (verified via 10-item post-reading MCQ).
+  - **Part 02: Colonial transfer of psychology to India (Sengupta, Bose at Calcutta 1916)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Colonial transfer of psychology to India (Sengupta, Bose at Calcutta 1916); Empirical evidence, operationalization, and real-world application of Colonial transfer of psychology to India (Sengupta, Bose at Calcutta 1916)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Colonial transfer of psychology to India (Sengupta, Bose at Calcutta 1916)* (verified via 10-item post-reading MCQ).
+  - **Part 03: Indian psychology's dialogue between Western labs and Vedantic/Buddhist concepts (Durganand Sinha)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Indian psychology's dialogue between Western labs and Vedantic/Buddhist concepts (Durganand Sinha); Empirical evidence, operationalization, and real-world application of Indian psychology's dialogue between Western labs and Vedantic/Buddhist concepts (Durganand Sinha)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Indian psychology's dialogue between Western labs and Vedantic/Buddhist concepts (Durganand Sinha)* (verified via 10-item post-reading MCQ).
+  - **Part 04: Japanese psychology: Motora, Matsumoto, and indigenous concepts (amae - Doi)**
+    - *Topics:* Japanese psychology; Applied & methodological implications of japanese psychology
+    - *Subtopics:* Motora; Matsumoto; indigenous concepts (amae - Doi)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Japanese psychology: Motora, Matsumoto, and indigenous concepts (amae - Doi)* (verified via 10-item post-reading MCQ).
+  - **Part 05: Chinese psychology: historical shifts, Cultural Revolution suppression, modern boom**
+    - *Topics:* Chinese psychology; Applied & methodological implications of chinese psychology
+    - *Subtopics:* historical shifts; Cultural Revolution suppression; modern boom
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Chinese psychology: historical shifts, Cultural Revolution suppression, modern boom* (verified via 10-item post-reading MCQ).
+  - **Part 06: Latin American psychology: Bleger, Martin-Baro, Freire, and social commitment**
+    - *Topics:* Latin American psychology; Applied & methodological implications of latin american psychology
+    - *Subtopics:* Bleger; Martin-Baro; Freire; social commitment
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Latin American psychology: Bleger, Martin-Baro, Freire, and social commitment* (verified via 10-item post-reading MCQ).
+  - **Part 07: African psychology: Ubuntu, communalism, and post-apartheid South African reforms**
+    - *Topics:* African psychology; Applied & methodological implications of african psychology
+    - *Subtopics:* Ubuntu; communalism; post-apartheid South African reforms
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *African psychology: Ubuntu, communalism, and post-apartheid South African reforms* (verified via 10-item post-reading MCQ).
+  - **Part 08: Filipino Sikolohiyang Pilipino (Virgilio Enriquez) indigenization from within**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Filipino Sikolohiyang Pilipino (Virgilio Enriquez) indigenization from within; Empirical evidence, operationalization, and real-world application of Filipino Sikolohiyang Pilipino (Virgilio Enriquez) indigenization from within
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Filipino Sikolohiyang Pilipino (Virgilio Enriquez) indigenization from within* (verified via 10-item post-reading MCQ).
+  - **Part 09: Arab and Islamic psychology traditions (Al-Balkhi, Al-Ghazali, modern integration)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Arab and Islamic psychology traditions (Al-Balkhi, Al-Ghazali, modern integration); Empirical evidence, operationalization, and real-world application of Arab and Islamic psychology traditions (Al-Balkhi, Al-Ghazali, modern integration)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Arab and Islamic psychology traditions (Al-Balkhi, Al-Ghazali, modern integration)* (verified via 10-item post-reading MCQ).
+  - **Part 10: Russian/Soviet psychology: Vygotsky, Luria, Leontiev (Activity Theory), Pavlov**
+    - *Topics:* Russian/Soviet psychology; Applied & methodological implications of russian/soviet psychology
+    - *Subtopics:* Vygotsky; Luria; Leontiev (Activity Theory); Pavlov
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Russian/Soviet psychology: Vygotsky, Luria, Leontiev (Activity Theory), Pavlov* (verified via 10-item post-reading MCQ).
+  - **Part 11: Internationalization: IUPsyS, cross-cultural psychology (Berry, Triandis)**
+    - *Topics:* Internationalization; Applied & methodological implications of internationalization
+    - *Subtopics:* IUPsyS; cross-cultural psychology (Berry; Triandis)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Internationalization: IUPsyS, cross-cultural psychology (Berry, Triandis)* (verified via 10-item post-reading MCQ).
+  - **Part 12: Indigenization from without vs indigenization from within**
+    - *Topics:* Conceptual definition and assumptions of Indigenization from without; Conceptual definition and assumptions of indigenization from within; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Indigenization from without; Core mechanisms of indigenization from within; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Indigenization from without vs indigenization from within* (verified via 10-item post-reading MCQ).
+  - **Part 13: Global mental health critiques: exporting Western diagnostic categories**
+    - *Topics:* Global mental health critiques; Applied & methodological implications of global mental health critiques
+    - *Subtopics:* exporting Western diagnostic categories; Empirical evidence and boundary conditions of global mental health critiques
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Global mental health critiques: exporting Western diagnostic categories* (verified via 10-item post-reading MCQ).
+  - **Part 14: Language dominance (English) and publication gatekeeping in global science**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Language dominance (English) and publication gatekeeping in global science; Empirical evidence, operationalization, and real-world application of Language dominance (English) and publication gatekeeping in global science
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Language dominance (English) and publication gatekeeping in global science* (verified via 10-item post-reading MCQ).
+  - **Part 15: Comparative systems: Western individualistic self vs relational/cosmic selves**
+    - *Topics:* Comparative systems; Applied & methodological implications of comparative systems
+    - *Subtopics:* Western individualistic self; relational/cosmic selves
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Comparative systems: Western individualistic self vs relational/cosmic selves* (verified via 10-item post-reading MCQ).
+  - **Part 16: Synthesizing global histories into a genuinely polycentric narrative**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Synthesizing global histories into a genuinely polycentric narrative; Empirical evidence, operationalization, and real-world application of Synthesizing global histories into a genuinely polycentric narrative
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Synthesizing global histories into a genuinely polycentric narrative* (verified via 10-item post-reading MCQ).
+  - **Part 17: Mapping non-Western psychological concepts onto modern empirical frameworks**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Mapping non-Western psychological concepts onto modern empirical frameworks; Empirical evidence, operationalization, and real-world application of Mapping non-Western psychological concepts onto modern empirical frameworks
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mapping non-Western psychological concepts onto modern empirical frameworks* (verified via 10-item post-reading MCQ).
+
+### Unit 18: Evolution of Research Methods, Statistics, and Technology
+- **Stage & Progression:** Stage 4 (Marginalized Histories, Global Traditions, and Methodological Shifts — Intermediate to advanced / Advanced Knowledge)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Evolution of Research Methods, Statistics, and Technology* within History & Systems of Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 17 and mastery of earlier Stage 3–4 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Evolution of Research Methods, Statistics, and Technology* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world history & systems of psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 17 (where applicable). Feeds directly into Unit 19.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: From single-case N=1 (Wundt, Ebbinghaus, Pavlov) to Fisherian group averages**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of From single-case N=1 (Wundt, Ebbinghaus, Pavlov) to Fisherian group averages; Empirical evidence, operationalization, and real-world application of From single-case N=1 (Wundt, Ebbinghaus, Pavlov) to Fisherian group averages
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *From single-case N=1 (Wundt, Ebbinghaus, Pavlov) to Fisherian group averages* (verified via 10-item post-reading MCQ).
+  - **Part 02: Gigerenzer's 'inference revolution': hybridizing Fisher and Neyman-Pearson into NHST**
+    - *Topics:* Gigerenzer's 'inference revolution'; Applied & methodological implications of gigerenzer's 'inference revolution'
+    - *Subtopics:* hybridizing Fisher; Neyman-Pearson into NHST
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Gigerenzer's 'inference revolution': hybridizing Fisher and Neyman-Pearson into NHST* (verified via 10-item post-reading MCQ).
+  - **Part 03: Danziger's 'Constructing the Subject': how methods shaped psychological objects**
+    - *Topics:* Danziger's 'Constructing the Subject'; Applied & methodological implications of danziger's 'constructing the subject'
+    - *Subtopics:* how methods shaped psychological objects; Empirical evidence and boundary conditions of danziger's 'constructing the subject'
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Danziger's 'Constructing the Subject': how methods shaped psychological objects* (verified via 10-item post-reading MCQ).
+  - **Part 04: Operationism's rise and unintended narrowing of theoretical constructs**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Operationism's rise and unintended narrowing of theoretical constructs; Empirical evidence, operationalization, and real-world application of Operationism's rise and unintended narrowing of theoretical constructs
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Operationism's rise and unintended narrowing of theoretical constructs* (verified via 10-item post-reading MCQ).
+  - **Part 05: Impact of mainframe computers (SPSS, factor analysis) on multivariate psychology**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Impact of mainframe computers (SPSS, factor analysis) on multivariate psychology; Empirical evidence, operationalization, and real-world application of Impact of mainframe computers (SPSS, factor analysis) on multivariate psychology
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Impact of mainframe computers (SPSS, factor analysis) on multivariate psychology* (verified via 10-item post-reading MCQ).
+  - **Part 06: Transition from tachistoscopes and kymographs to millisecond CRT/digital displays**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Transition from tachistoscopes and kymographs to millisecond CRT/digital displays; Empirical evidence, operationalization, and real-world application of Transition from tachistoscopes and kymographs to millisecond CRT/digital displays
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Transition from tachistoscopes and kymographs to millisecond CRT/digital displays* (verified via 10-item post-reading MCQ).
+  - **Part 07: Rise of online crowdsourcing (MTurk, Prolific) and data-quality challenges**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Rise of online crowdsourcing (MTurk, Prolific) and data-quality challenges; Empirical evidence, operationalization, and real-world application of Rise of online crowdsourcing (MTurk, Prolific) and data-quality challenges
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Rise of online crowdsourcing (MTurk, Prolific) and data-quality challenges* (verified via 10-item post-reading MCQ).
+  - **Part 08: Qualitative methods renaissance: grounded theory, discourse, phenomenology**
+    - *Topics:* Qualitative methods renaissance; Applied & methodological implications of qualitative methods renaissance
+    - *Subtopics:* grounded theory; discourse; phenomenology
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Qualitative methods renaissance: grounded theory, discourse, phenomenology* (verified via 10-item post-reading MCQ).
+  - **Part 09: Meta-analysis invention (Gene Glass, 1976) for synthesizing conflicting studies**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Meta-analysis invention (Gene Glass, 1976) for synthesizing conflicting studies; Empirical evidence, operationalization, and real-world application of Meta-analysis invention (Gene Glass, 1976) for synthesizing conflicting studies
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Meta-analysis invention (Gene Glass, 1976) for synthesizing conflicting studies* (verified via 10-item post-reading MCQ).
+  - **Part 10: Structural Equation Modeling (Joreskog) and causal graphs (Pearl)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Structural Equation Modeling (Joreskog) and causal graphs (Pearl); Empirical evidence, operationalization, and real-world application of Structural Equation Modeling (Joreskog) and causal graphs (Pearl)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Structural Equation Modeling (Joreskog) and causal graphs (Pearl)* (verified via 10-item post-reading MCQ).
+  - **Part 11: Bayesian revival challenging frequentist p < .05 orthodoxy**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Bayesian revival challenging frequentist p < .05 orthodoxy; Empirical evidence, operationalization, and real-world application of Bayesian revival challenging frequentist p < .05 orthodoxy
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Bayesian revival challenging frequentist p < .05 orthodoxy* (verified via 10-item post-reading MCQ).
+  - **Part 12: Intensive longitudinal methods (ESM/EMA) and smartphone sensing**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Intensive longitudinal methods (ESM/EMA) and smartphone sensing; Empirical evidence, operationalization, and real-world application of Intensive longitudinal methods (ESM/EMA) and smartphone sensing
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Intensive longitudinal methods (ESM/EMA) and smartphone sensing* (verified via 10-item post-reading MCQ).
+  - **Part 13: Ethical codification: Nuremberg Code, Tuskegee, Belmont Report, IRB creation**
+    - *Topics:* Ethical codification; Applied & methodological implications of ethical codification
+    - *Subtopics:* Nuremberg Code; Tuskegee; Belmont Report; IRB creation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ethical codification: Nuremberg Code, Tuskegee, Belmont Report, IRB creation* (verified via 10-item post-reading MCQ).
+  - **Part 14: Shifts in animal research ethics: Russell & Burch 3Rs to IACUC oversight**
+    - *Topics:* Shifts in animal research ethics; Applied & methodological implications of shifts in animal research ethics
+    - *Subtopics:* Russell & Burch 3Rs to IACUC oversight; Empirical evidence and boundary conditions of shifts in animal research ethics
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Shifts in animal research ethics: Russell & Burch 3Rs to IACUC oversight* (verified via 10-item post-reading MCQ).
+  - **Part 15: How technological tools (fMRI, eye-tracking, LLMs) drive theoretical metaphors**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of How technological tools (fMRI, eye-tracking, LLMs) drive theoretical metaphors; Empirical evidence, operationalization, and real-world application of How technological tools (fMRI, eye-tracking, LLMs) drive theoretical metaphors
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *How technological tools (fMRI, eye-tracking, LLMs) drive theoretical metaphors* (verified via 10-item post-reading MCQ).
+  - **Part 16: Evaluating the 'replication-versus-discovery' pendulum across eras**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Evaluating the 'replication-versus-discovery' pendulum across eras; Empirical evidence, operationalization, and real-world application of Evaluating the 'replication-versus-discovery' pendulum across eras
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evaluating the 'replication-versus-discovery' pendulum across eras* (verified via 10-item post-reading MCQ).
+  - **Part 17: Timeline of methodological breakthroughs and their conceptual consequences**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Timeline of methodological breakthroughs and their conceptual consequences; Empirical evidence, operationalization, and real-world application of Timeline of methodological breakthroughs and their conceptual consequences
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Timeline of methodological breakthroughs and their conceptual consequences* (verified via 10-item post-reading MCQ).
+
+### Unit 19: The Replication Crisis and Open-Science Reform (2011–Present)
+- **Stage & Progression:** Stage 4 (Marginalized Histories, Global Traditions, and Methodological Shifts — Intermediate to advanced / Advanced Knowledge)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *The Replication Crisis and Open-Science Reform (2011–Present)* within History & Systems of Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 18 and mastery of earlier Stage 3–4 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *The Replication Crisis and Open-Science Reform (2011–Present)* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world history & systems of psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 18 (where applicable). Feeds directly into Unit 20.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Catalysts of 2011: Daryl Bem's 'Feeling the Future' precognition paper**
+    - *Topics:* Catalysts of 2011; Applied & methodological implications of catalysts of 2011
+    - *Subtopics:* Daryl Bem's 'Feeling the Future' precognition paper; Empirical evidence and boundary conditions of catalysts of 2011
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Catalysts of 2011: Daryl Bem's 'Feeling the Future' precognition paper* (verified via 10-item post-reading MCQ).
+  - **Part 02: Simmons, Nelson, and Simonsohn's 'False-Positive Psychology' (p-hacking)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Simmons, Nelson, and Simonsohn's 'False-Positive Psychology' (p-hacking); Empirical evidence, operationalization, and real-world application of Simmons, Nelson, and Simonsohn's 'False-Positive Psychology' (p-hacking)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Simmons, Nelson, and Simonsohn's 'False-Positive Psychology' (p-hacking)* (verified via 10-item post-reading MCQ).
+  - **Part 03: Diederik Stapel data fabrication scandal and institutional failures**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Diederik Stapel data fabrication scandal and institutional failures; Empirical evidence, operationalization, and real-world application of Diederik Stapel data fabrication scandal and institutional failures
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Diederik Stapel data fabrication scandal and institutional failures* (verified via 10-item post-reading MCQ).
+  - **Part 04: Open Science Collaboration (2015) Reproducibility Project: ~36-47% replication**
+    - *Topics:* Open Science Collaboration (2015) Reproducibility Project; Applied & methodological implications of open science collaboration (2015) reproducibility project
+    - *Subtopics:* ~36-47% replication; Empirical evidence and boundary conditions of open science collaboration (2015) reproducibility project
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Open Science Collaboration (2015) Reproducibility Project: ~36-47% replication* (verified via 10-item post-reading MCQ).
+  - **Part 05: High-profile failures: ego depletion, social priming, power posing, facial feedback**
+    - *Topics:* High-profile failures; Applied & methodological implications of high-profile failures
+    - *Subtopics:* ego depletion; social priming; power posing; facial feedback
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *High-profile failures: ego depletion, social priming, power posing, facial feedback* (verified via 10-item post-reading MCQ).
+  - **Part 06: Many Labs projects and Psychological Science Accelerator (Big Team Science)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Many Labs projects and Psychological Science Accelerator (Big Team Science); Empirical evidence, operationalization, and real-world application of Many Labs projects and Psychological Science Accelerator (Big Team Science)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Many Labs projects and Psychological Science Accelerator (Big Team Science)* (verified via 10-item post-reading MCQ).
+  - **Part 07: Questionable Research Practices (QRPs): HARKing, optional stopping, selective reporting**
+    - *Topics:* Questionable Research Practices (QRPs); Applied & methodological implications of questionable research practices (qrps)
+    - *Subtopics:* HARKing; optional stopping; selective reporting
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Questionable Research Practices (QRPs): HARKing, optional stopping, selective reporting* (verified via 10-item post-reading MCQ).
+  - **Part 08: Pre-registration and Registered Reports (Chris Chambers) separating exploratory/confirmatory**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Pre-registration and Registered Reports (Chris Chambers) separating exploratory/confirmatory; Empirical evidence, operationalization, and real-world application of Pre-registration and Registered Reports (Chris Chambers) separating exploratory/confirmatory
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Pre-registration and Registered Reports (Chris Chambers) separating exploratory/confirmatory* (verified via 10-item post-reading MCQ).
+  - **Part 09: Open data, open materials, open code, and reproducibility badges**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Open data, open materials, open code, and reproducibility badges; Empirical evidence, operationalization, and real-world application of Open data, open materials, open code, and reproducibility badges
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Open data, open materials, open code, and reproducibility badges* (verified via 10-item post-reading MCQ).
+  - **Part 10: Theory crisis (Muthukrishna & Henrich, Oberauer): weak verbal theories**
+    - *Topics:* Theory crisis (Muthukrishna & Henrich, Oberauer); Applied & methodological implications of theory crisis (muthukrishna & henrich, oberauer)
+    - *Subtopics:* weak verbal theories; Empirical evidence and boundary conditions of theory crisis (muthukrishna & henrich, oberauer)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Theory crisis (Muthukrishna & Henrich, Oberauer): weak verbal theories* (verified via 10-item post-reading MCQ).
+  - **Part 11: Measurement schmeasurement (Flake & Fried) and generalizability crisis (Yarkoni)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Measurement schmeasurement (Flake & Fried) and generalizability crisis (Yarkoni); Empirical evidence, operationalization, and real-world application of Measurement schmeasurement (Flake & Fried) and generalizability crisis (Yarkoni)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Measurement schmeasurement (Flake & Fried) and generalizability crisis (Yarkoni)* (verified via 10-item post-reading MCQ).
+  - **Part 12: Debates over 'replication bullying' vs necessary scientific self-correction**
+    - *Topics:* Conceptual definition and assumptions of Debates over 'replication bullying'; Conceptual definition and assumptions of necessary scientific self-correction; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Debates over 'replication bullying'; Core mechanisms of necessary scientific self-correction; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Debates over 'replication bullying' vs necessary scientific self-correction* (verified via 10-item post-reading MCQ).
+  - **Part 13: Changes in journal policies, statistical power norms, and sample sizes**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Changes in journal policies, statistical power norms, and sample sizes; Empirical evidence, operationalization, and real-world application of Changes in journal policies, statistical power norms, and sample sizes
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Changes in journal policies, statistical power norms, and sample sizes* (verified via 10-item post-reading MCQ).
+  - **Part 14: Evaluating which classic findings replicated robustly vs failed**
+    - *Topics:* Conceptual definition and assumptions of Evaluating which classic findings replicated robustly; Conceptual definition and assumptions of failed; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Evaluating which classic findings replicated robustly; Core mechanisms of failed; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evaluating which classic findings replicated robustly vs failed* (verified via 10-item post-reading MCQ).
+  - **Part 15: Integrating open-science reforms across qualitative and clinical domains**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Integrating open-science reforms across qualitative and clinical domains; Empirical evidence, operationalization, and real-world application of Integrating open-science reforms across qualitative and clinical domains
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Integrating open-science reforms across qualitative and clinical domains* (verified via 10-item post-reading MCQ).
+  - **Part 16: Historical parallels to earlier crises (1970s social psychology crisis)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Historical parallels to earlier crises (1970s social psychology crisis); Empirical evidence, operationalization, and real-world application of Historical parallels to earlier crises (1970s social psychology crisis)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Historical parallels to earlier crises (1970s social psychology crisis)* (verified via 10-item post-reading MCQ).
+  - **Part 17: Assessing the lasting transformation of psychological science culture**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Assessing the lasting transformation of psychological science culture; Empirical evidence, operationalization, and real-world application of Assessing the lasting transformation of psychological science culture
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Assessing the lasting transformation of psychological science culture* (verified via 10-item post-reading MCQ).
+
+### Unit 20: Enduring Conceptual Tensions and Meta-Theoretical Debates
+- **Stage & Progression:** Stage 4 (Marginalized Histories, Global Traditions, and Methodological Shifts — Intermediate to advanced / Advanced Knowledge)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Enduring Conceptual Tensions and Meta-Theoretical Debates* within History & Systems of Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 19 and mastery of earlier Stage 3–4 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Enduring Conceptual Tensions and Meta-Theoretical Debates* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world history & systems of psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 19 (where applicable). Feeds directly into Unit 21.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Mind-body problem: dualism, materialism, emergentism, panpsychism**
+    - *Topics:* Mind-body problem; Applied & methodological implications of mind-body problem
+    - *Subtopics:* dualism; materialism; emergentism; panpsychism
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mind-body problem: dualism, materialism, emergentism, panpsychism* (verified via 10-item post-reading MCQ).
+  - **Part 02: Reductionism vs holism: can mind be reduced to neuroscience/genes?**
+    - *Topics:* Reductionism vs holism; Applied & methodological implications of reductionism vs holism
+    - *Subtopics:* can mind be reduced to neuroscience/genes?; Empirical evidence and boundary conditions of reductionism vs holism
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Reductionism vs holism: can mind be reduced to neuroscience/genes?* (verified via 10-item post-reading MCQ).
+  - **Part 03: Free will vs determinism (hard determinism, compatibilism, agency)**
+    - *Topics:* Conceptual definition and assumptions of Free will; Conceptual definition and assumptions of determinism (hard determinism, compatibilism, agency); Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Free will; Core mechanisms of determinism (hard determinism, compatibilism, agency); Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Free will vs determinism (hard determinism, compatibilism, agency)* (verified via 10-item post-reading MCQ).
+  - **Part 04: Nature vs nurture: from crude dichotomies to epigenetics and GxE**
+    - *Topics:* Nature vs nurture; Applied & methodological implications of nature vs nurture
+    - *Subtopics:* from crude dichotomies to epigenetics; GxE
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Nature vs nurture: from crude dichotomies to epigenetics and GxE* (verified via 10-item post-reading MCQ).
+  - **Part 05: Continuity vs discontinuity (stages vs gradual change) in development**
+    - *Topics:* Conceptual definition and assumptions of Continuity; Conceptual definition and assumptions of discontinuity (stages; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Continuity; Core mechanisms of discontinuity (stages; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Continuity vs discontinuity (stages vs gradual change) in development* (verified via 10-item post-reading MCQ).
+  - **Part 06: Nomothetic (general laws) vs idiographic (unique individual) approaches**
+    - *Topics:* Conceptual definition and assumptions of Nomothetic (general laws); Conceptual definition and assumptions of idiographic (unique individual) approaches; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Nomothetic (general laws); Core mechanisms of idiographic (unique individual) approaches; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Nomothetic (general laws) vs idiographic (unique individual) approaches* (verified via 10-item post-reading MCQ).
+  - **Part 07: Internalism vs externalism: is mind inside the skull or extended?**
+    - *Topics:* Internalism vs externalism; Applied & methodological implications of internalism vs externalism
+    - *Subtopics:* is mind inside the skull or extended?; Empirical evidence and boundary conditions of internalism vs externalism
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Internalism vs externalism: is mind inside the skull or extended?* (verified via 10-item post-reading MCQ).
+  - **Part 08: Realism vs social constructionism in psychological categories (e.g., emotion, DSM)**
+    - *Topics:* Conceptual definition and assumptions of Realism; Conceptual definition and assumptions of social constructionism in psychological categories (e.g., emotion, DSM); Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Realism; Core mechanisms of social constructionism in psychological categories (e.g., emotion, DSM); Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Realism vs social constructionism in psychological categories (e.g., emotion, DSM)* (verified via 10-item post-reading MCQ).
+  - **Part 09: Basic ('pure') science vs applied social utility**
+    - *Topics:* Conceptual definition and assumptions of Basic ('pure') science; Conceptual definition and assumptions of applied social utility; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Basic ('pure') science; Core mechanisms of applied social utility; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Basic ('pure') science vs applied social utility* (verified via 10-item post-reading MCQ).
+  - **Part 10: Objectivity vs value-ladenness in human sciences**
+    - *Topics:* Conceptual definition and assumptions of Objectivity; Conceptual definition and assumptions of value-ladenness in human sciences; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Objectivity; Core mechanisms of value-ladenness in human sciences; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Objectivity vs value-ladenness in human sciences* (verified via 10-item post-reading MCQ).
+  - **Part 11: Unification vs fragmentation: is psychology one science or 'psychological studies'?**
+    - *Topics:* Unification vs fragmentation; Applied & methodological implications of unification vs fragmentation
+    - *Subtopics:* is psychology one science or 'psychological studies'?; Empirical evidence and boundary conditions of unification vs fragmentation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Unification vs fragmentation: is psychology one science or 'psychological studies'?* (verified via 10-item post-reading MCQ).
+  - **Part 12: Metaphors of mind across history: hydraulic -> telephone -> computer -> neural net**
+    - *Topics:* Metaphors of mind across history; Applied & methodological implications of metaphors of mind across history
+    - *Subtopics:* hydraulic -> telephone -> computer -> neural net; Empirical evidence and boundary conditions of metaphors of mind across history
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Metaphors of mind across history: hydraulic -> telephone -> computer -> neural net* (verified via 10-item post-reading MCQ).
+  - **Part 13: Consciousness (the 'hard problem', Chalmers) returning from behaviorist exile**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Consciousness (the 'hard problem', Chalmers) returning from behaviorist exile; Empirical evidence, operationalization, and real-world application of Consciousness (the 'hard problem', Chalmers) returning from behaviorist exile
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Consciousness (the 'hard problem', Chalmers) returning from behaviorist exile* (verified via 10-item post-reading MCQ).
+  - **Part 14: Explanation vs prediction tension in modern machine learning psychology**
+    - *Topics:* Conceptual definition and assumptions of Explanation; Conceptual definition and assumptions of prediction tension in modern machine learning psychology; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Explanation; Core mechanisms of prediction tension in modern machine learning psychology; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Explanation vs prediction tension in modern machine learning psychology* (verified via 10-item post-reading MCQ).
+  - **Part 15: Why conceptual clarity matters as much as statistical sophistication**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Why conceptual clarity matters as much as statistical sophistication; Empirical evidence, operationalization, and real-world application of Why conceptual clarity matters as much as statistical sophistication
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Why conceptual clarity matters as much as statistical sophistication* (verified via 10-item post-reading MCQ).
+  - **Part 16: Tracing how old philosophical debates reappear in modern AI/neuroscience**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Tracing how old philosophical debates reappear in modern AI/neuroscience; Empirical evidence, operationalization, and real-world application of Tracing how old philosophical debates reappear in modern AI/neuroscience
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Tracing how old philosophical debates reappear in modern AI/neuroscience* (verified via 10-item post-reading MCQ).
+  - **Part 17: Structured philosophical position paper on a core enduring tension**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Structured philosophical position paper on a core enduring tension; Empirical evidence, operationalization, and real-world application of Structured philosophical position paper on a core enduring tension
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Structured philosophical position paper on a core enduring tension* (verified via 10-item post-reading MCQ).
+
+### Unit 21: Advanced Historiographical Methods and Archival Research
+- **Stage & Progression:** Stage 5 (Historiography, Archival Scholarship, and Systems Synthesis — Advanced / Critical Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Advanced Historiographical Methods and Archival Research* within History & Systems of Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 20 and mastery of earlier Stage 4–5 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Advanced Historiographical Methods and Archival Research* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world history & systems of psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 20 (where applicable). Feeds directly into Unit 22.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Primary sources (letters, lab notebooks, drafts) vs secondary textbooks**
+    - *Topics:* Conceptual definition and assumptions of Primary sources (letters, lab notebooks, drafts); Conceptual definition and assumptions of secondary textbooks; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Primary sources (letters, lab notebooks, drafts); Core mechanisms of secondary textbooks; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Primary sources (letters, lab notebooks, drafts) vs secondary textbooks* (verified via 10-item post-reading MCQ).
+  - **Part 02: Origin myths in textbooks (e.g., Wundt, Little Albert, Hawthorne, Pavlov)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Origin myths in textbooks (e.g., Wundt, Little Albert, Hawthorne, Pavlov); Empirical evidence, operationalization, and real-world application of Origin myths in textbooks (e.g., Wundt, Little Albert, Hawthorne, Pavlov)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Origin myths in textbooks (e.g., Wundt, Little Albert, Hawthorne, Pavlov)* (verified via 10-item post-reading MCQ).
+  - **Part 03: Benjamin Harris on textbook distortions of Little Albert**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Benjamin Harris on textbook distortions of Little Albert; Empirical evidence, operationalization, and real-world application of Benjamin Harris on textbook distortions of Little Albert
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Benjamin Harris on textbook distortions of Little Albert* (verified via 10-item post-reading MCQ).
+  - **Part 04: Danziger's historical sociology of psychological knowledge**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Danziger's historical sociology of psychological knowledge; Empirical evidence, operationalization, and real-world application of Danziger's historical sociology of psychological knowledge
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Danziger's historical sociology of psychological knowledge* (verified via 10-item post-reading MCQ).
+  - **Part 05: Kurt Danziger on how psychological categories (attitude, intelligence) are historically constructed**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Kurt Danziger on how psychological categories (attitude, intelligence) are historically constructed; Empirical evidence, operationalization, and real-world application of Kurt Danziger on how psychological categories (attitude, intelligence) are historically constructed
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Kurt Danziger on how psychological categories (attitude, intelligence) are historically constructed* (verified via 10-item post-reading MCQ).
+  - **Part 06: Using major archives (Cummings Center / AHAP Akron, APA Archives, Wellcome)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Using major archives (Cummings Center / AHAP Akron, APA Archives, Wellcome); Empirical evidence, operationalization, and real-world application of Using major archives (Cummings Center / AHAP Akron, APA Archives, Wellcome)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Using major archives (Cummings Center / AHAP Akron, APA Archives, Wellcome)* (verified via 10-item post-reading MCQ).
+  - **Part 07: Oral history interviews and preserving living memory of recent eras**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Oral history interviews and preserving living memory of recent eras; Empirical evidence, operationalization, and real-world application of Oral history interviews and preserving living memory of recent eras
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Oral history interviews and preserving living memory of recent eras* (verified via 10-item post-reading MCQ).
+  - **Part 08: Bibliometric and citation-network history (mapping paradigm shifts)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Bibliometric and citation-network history (mapping paradigm shifts); Empirical evidence, operationalization, and real-world application of Bibliometric and citation-network history (mapping paradigm shifts)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Bibliometric and citation-network history (mapping paradigm shifts)* (verified via 10-item post-reading MCQ).
+  - **Part 09: Analyzing political, military, and philanthropic funding archives (Rockefeller, ONR)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Analyzing political, military, and philanthropic funding archives (Rockefeller, ONR); Empirical evidence, operationalization, and real-world application of Analyzing political, military, and philanthropic funding archives (Rockefeller, ONR)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Analyzing political, military, and philanthropic funding archives (Rockefeller, ONR)* (verified via 10-item post-reading MCQ).
+  - **Part 10: Translating and contextualizing non-English primary texts (German, Russian, French)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Translating and contextualizing non-English primary texts (German, Russian, French); Empirical evidence, operationalization, and real-world application of Translating and contextualizing non-English primary texts (German, Russian, French)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Translating and contextualizing non-English primary texts (German, Russian, French)* (verified via 10-item post-reading MCQ).
+  - **Part 11: Evaluating biographies vs psychobiographies of major theorists**
+    - *Topics:* Conceptual definition and assumptions of Evaluating biographies; Conceptual definition and assumptions of psychobiographies of major theorists; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Evaluating biographies; Core mechanisms of psychobiographies of major theorists; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evaluating biographies vs psychobiographies of major theorists* (verified via 10-item post-reading MCQ).
+  - **Part 12: Ethical considerations when uncovering troubling archives (e.g., eugenics, MKUltra)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ethical considerations when uncovering troubling archives (e.g., eugenics, MKUltra); Empirical evidence, operationalization, and real-world application of Ethical considerations when uncovering troubling archives (e.g., eugenics, MKUltra)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ethical considerations when uncovering troubling archives (e.g., eugenics, MKUltra)* (verified via 10-item post-reading MCQ).
+  - **Part 13: Deconstructing institutional histories of psychology departments**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Deconstructing institutional histories of psychology departments; Empirical evidence, operationalization, and real-world application of Deconstructing institutional histories of psychology departments
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Deconstructing institutional histories of psychology departments* (verified via 10-item post-reading MCQ).
+  - **Part 14: Tracing conceptual drift (how terms like 'schema' or 'unconscious' changed meaning)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Tracing conceptual drift (how terms like 'schema' or 'unconscious' changed meaning); Empirical evidence, operationalization, and real-world application of Tracing conceptual drift (how terms like 'schema' or 'unconscious' changed meaning)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Tracing conceptual drift (how terms like 'schema' or 'unconscious' changed meaning)* (verified via 10-item post-reading MCQ).
+  - **Part 15: Writing rigorous, non-anachronistic historical scholarship**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Writing rigorous, non-anachronistic historical scholarship; Empirical evidence, operationalization, and real-world application of Writing rigorous, non-anachronistic historical scholarship
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Writing rigorous, non-anachronistic historical scholarship* (verified via 10-item post-reading MCQ).
+  - **Part 16: Peer-reviewing manuscripts in History of Psychology / JHBS**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Peer-reviewing manuscripts in History of Psychology / JHBS; Empirical evidence, operationalization, and real-world application of Peer-reviewing manuscripts in History of Psychology / JHBS
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Peer-reviewing manuscripts in History of Psychology / JHBS* (verified via 10-item post-reading MCQ).
+  - **Part 17: Archival source critique exercise on a classic primary text**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Archival source critique exercise on a classic primary text; Empirical evidence, operationalization, and real-world application of Archival source critique exercise on a classic primary text
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Archival source critique exercise on a classic primary text* (verified via 10-item post-reading MCQ).
+
+### Unit 22: Psychology, Politics, War, and State Power
+- **Stage & Progression:** Stage 5 (Historiography, Archival Scholarship, and Systems Synthesis — Advanced / Critical Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Psychology, Politics, War, and State Power* within History & Systems of Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 21 and mastery of earlier Stage 4–5 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Psychology, Politics, War, and State Power* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world history & systems of psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 21 (where applicable). Feeds directly into Unit 23.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: World War I & II mobilizing psychologists for propaganda, morale, and selection**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of World War I & II mobilizing psychologists for propaganda, morale, and selection; Empirical evidence, operationalization, and real-world application of World War I & II mobilizing psychologists for propaganda, morale, and selection
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *World War I & II mobilizing psychologists for propaganda, morale, and selection* (verified via 10-item post-reading MCQ).
+  - **Part 02: Cold War funding: CIA MKUltra, Project Camelot, and behavioral sciences**
+    - *Topics:* Cold War funding; Applied & methodological implications of cold war funding
+    - *Subtopics:* CIA MKUltra; Project Camelot; behavioral sciences
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cold War funding: CIA MKUltra, Project Camelot, and behavioral sciences* (verified via 10-item post-reading MCQ).
+  - **Part 03: Psychological warfare, interrogation ethics, and Hoffman Report (2015 APA scandal)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Psychological warfare, interrogation ethics, and Hoffman Report (2015 APA scandal); Empirical evidence, operationalization, and real-world application of Psychological warfare, interrogation ethics, and Hoffman Report (2015 APA scandal)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Psychological warfare, interrogation ethics, and Hoffman Report (2015 APA scandal)* (verified via 10-item post-reading MCQ).
+  - **Part 04: How the PENS task force crisis reshaped APA ethics and governance**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of How the PENS task force crisis reshaped APA ethics and governance; Empirical evidence, operationalization, and real-world application of How the PENS task force crisis reshaped APA ethics and governance
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *How the PENS task force crisis reshaped APA ethics and governance* (verified via 10-item post-reading MCQ).
+  - **Part 05: Psychology in totalitarian regimes: Soviet pedology ban, Nazi Gleichschaltung**
+    - *Topics:* Psychology in totalitarian regimes; Applied & methodological implications of psychology in totalitarian regimes
+    - *Subtopics:* Soviet pedology ban; Nazi Gleichschaltung
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Psychology in totalitarian regimes: Soviet pedology ban, Nazi Gleichschaltung* (verified via 10-item post-reading MCQ).
+  - **Part 06: Jaensch, Jung, and institutional complicity in 1930s Germany**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Jaensch, Jung, and institutional complicity in 1930s Germany; Empirical evidence, operationalization, and real-world application of Jaensch, Jung, and institutional complicity in 1930s Germany
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Jaensch, Jung, and institutional complicity in 1930s Germany* (verified via 10-item post-reading MCQ).
+  - **Part 07: Psychology and apartheid in South Africa (Verwoerd's role and resistance)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Psychology and apartheid in South Africa (Verwoerd's role and resistance); Empirical evidence, operationalization, and real-world application of Psychology and apartheid in South Africa (Verwoerd's role and resistance)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Psychology and apartheid in South Africa (Verwoerd's role and resistance)* (verified via 10-item post-reading MCQ).
+  - **Part 08: Psychology in Latin American dictatorships and liberation resistance**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Psychology in Latin American dictatorships and liberation resistance; Empirical evidence, operationalization, and real-world application of Psychology in Latin American dictatorships and liberation resistance
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Psychology in Latin American dictatorships and liberation resistance* (verified via 10-item post-reading MCQ).
+  - **Part 09: Civil Rights legal battles: Clark doll tests, APA amicus briefs, marriage equality**
+    - *Topics:* Civil Rights legal battles; Applied & methodological implications of civil rights legal battles
+    - *Subtopics:* Clark doll tests; APA amicus briefs; marriage equality
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Civil Rights legal battles: Clark doll tests, APA amicus briefs, marriage equality* (verified via 10-item post-reading MCQ).
+  - **Part 10: Corporate/state behavioral nudging: libertarian paternalism ethics**
+    - *Topics:* Corporate/state behavioral nudging; Applied & methodological implications of corporate/state behavioral nudging
+    - *Subtopics:* libertarian paternalism ethics; Empirical evidence and boundary conditions of corporate/state behavioral nudging
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Corporate/state behavioral nudging: libertarian paternalism ethics* (verified via 10-item post-reading MCQ).
+  - **Part 11: Consumer manipulation, Cambridge Analytica, and algorithmic persuasion**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Consumer manipulation, Cambridge Analytica, and algorithmic persuasion; Empirical evidence, operationalization, and real-world application of Consumer manipulation, Cambridge Analytica, and algorithmic persuasion
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Consumer manipulation, Cambridge Analytica, and algorithmic persuasion* (verified via 10-item post-reading MCQ).
+  - **Part 12: Carceral psychology: competency, solitary confinement, risk algorithms**
+    - *Topics:* Carceral psychology; Applied & methodological implications of carceral psychology
+    - *Subtopics:* competency; solitary confinement; risk algorithms
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Carceral psychology: competency, solitary confinement, risk algorithms* (verified via 10-item post-reading MCQ).
+  - **Part 13: Public policy influence vs ideological neutrality of scientific societies**
+    - *Topics:* Conceptual definition and assumptions of Public policy influence; Conceptual definition and assumptions of ideological neutrality of scientific societies; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Public policy influence; Core mechanisms of ideological neutrality of scientific societies; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Public policy influence vs ideological neutrality of scientific societies* (verified via 10-item post-reading MCQ).
+  - **Part 14: Lessons for preventing future ethical compromises under national crises**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Lessons for preventing future ethical compromises under national crises; Empirical evidence, operationalization, and real-world application of Lessons for preventing future ethical compromises under national crises
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Lessons for preventing future ethical compromises under national crises* (verified via 10-item post-reading MCQ).
+  - **Part 15: Comparing institutional accountability across national psychological bodies**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Comparing institutional accountability across national psychological bodies; Empirical evidence, operationalization, and real-world application of Comparing institutional accountability across national psychological bodies
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Comparing institutional accountability across national psychological bodies* (verified via 10-item post-reading MCQ).
+  - **Part 16: Case analysis of the Hoffman Report and organizational reform**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Case analysis of the Hoffman Report and organizational reform; Empirical evidence, operationalization, and real-world application of Case analysis of the Hoffman Report and organizational reform
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Case analysis of the Hoffman Report and organizational reform* (verified via 10-item post-reading MCQ).
+  - **Part 17: Policy ethics essay on psychology's duties to society vs state**
+    - *Topics:* Conceptual definition and assumptions of Policy ethics essay on psychology's duties to society; Conceptual definition and assumptions of state; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Policy ethics essay on psychology's duties to society; Core mechanisms of state; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Policy ethics essay on psychology's duties to society vs state* (verified via 10-item post-reading MCQ).
+
+### Unit 23: Philosophy of Mind, Cognitive Science, and AI Evolution
+- **Stage & Progression:** Stage 5 (Historiography, Archival Scholarship, and Systems Synthesis — Advanced / Critical Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Philosophy of Mind, Cognitive Science, and AI Evolution* within History & Systems of Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 22 and mastery of earlier Stage 4–5 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Philosophy of Mind, Cognitive Science, and AI Evolution* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world history & systems of psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 22 (where applicable). Feeds directly into Unit 24.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Functionalism (Putnam, Fodor) and multiple realizability**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Functionalism (Putnam, Fodor) and multiple realizability; Empirical evidence, operationalization, and real-world application of Functionalism (Putnam, Fodor) and multiple realizability
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Functionalism (Putnam, Fodor) and multiple realizability* (verified via 10-item post-reading MCQ).
+  - **Part 02: Fodor's Language of Thought (mentalese) and Modularity of Mind**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Fodor's Language of Thought (mentalese) and Modularity of Mind; Empirical evidence, operationalization, and real-world application of Fodor's Language of Thought (mentalese) and Modularity of Mind
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Fodor's Language of Thought (mentalese) and Modularity of Mind* (verified via 10-item post-reading MCQ).
+  - **Part 03: Searle's Chinese Room argument against Strong AI**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Searle's Chinese Room argument against Strong AI; Empirical evidence, operationalization, and real-world application of Searle's Chinese Room argument against Strong AI
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Searle's Chinese Room argument against Strong AI* (verified via 10-item post-reading MCQ).
+  - **Part 04: Dennett's intentional stance and multiple drafts model of consciousness**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Dennett's intentional stance and multiple drafts model of consciousness; Empirical evidence, operationalization, and real-world application of Dennett's intentional stance and multiple drafts model of consciousness
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Dennett's intentional stance and multiple drafts model of consciousness* (verified via 10-item post-reading MCQ).
+  - **Part 05: Eliminative materialism (Churchlands) vs folk psychology preservation**
+    - *Topics:* Conceptual definition and assumptions of Eliminative materialism (Churchlands); Conceptual definition and assumptions of folk psychology preservation; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Eliminative materialism (Churchlands); Core mechanisms of folk psychology preservation; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Eliminative materialism (Churchlands) vs folk psychology preservation* (verified via 10-item post-reading MCQ).
+  - **Part 06: Predictive processing / Bayesian brain (Friston, Clark) as unifying paradigm**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Predictive processing / Bayesian brain (Friston, Clark) as unifying paradigm; Empirical evidence, operationalization, and real-world application of Predictive processing / Bayesian brain (Friston, Clark) as unifying paradigm
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Predictive processing / Bayesian brain (Friston, Clark) as unifying paradigm* (verified via 10-item post-reading MCQ).
+  - **Part 07: Global Workspace Theory (Baars, Dehaene) vs Integrated Information Theory (Tononi)**
+    - *Topics:* Conceptual definition and assumptions of Global Workspace Theory (Baars, Dehaene); Conceptual definition and assumptions of Integrated Information Theory (Tononi); Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Global Workspace Theory (Baars, Dehaene); Core mechanisms of Integrated Information Theory (Tononi); Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Global Workspace Theory (Baars, Dehaene) vs Integrated Information Theory (Tononi)* (verified via 10-item post-reading MCQ).
+  - **Part 08: Evolution of neural networks: Perceptron (Rosenblatt) -> Minsky-Papert -> Backprop -> Transformers**
+    - *Topics:* Evolution of neural networks; Applied & methodological implications of evolution of neural networks
+    - *Subtopics:* Perceptron (Rosenblatt) -> Minsky-Papert -> Backprop -> Transformers; Empirical evidence and boundary conditions of evolution of neural networks
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evolution of neural networks: Perceptron (Rosenblatt) -> Minsky-Papert -> Backprop -> Transformers* (verified via 10-item post-reading MCQ).
+  - **Part 09: Large Language Models (LLMs) and modern Chomsky-Skinner-connectionism parallels**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Large Language Models (LLMs) and modern Chomsky-Skinner-connectionism parallels; Empirical evidence, operationalization, and real-world application of Large Language Models (LLMs) and modern Chomsky-Skinner-connectionism parallels
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Large Language Models (LLMs) and modern Chomsky-Skinner-connectionism parallels* (verified via 10-item post-reading MCQ).
+  - **Part 10: Do LLMs possess understanding, intentionality, or 'theory of mind'?**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Do LLMs possess understanding, intentionality, or 'theory of mind'?; Empirical evidence, operationalization, and real-world application of Do LLMs possess understanding, intentionality, or 'theory of mind'?
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Do LLMs possess understanding, intentionality, or 'theory of mind'?* (verified via 10-item post-reading MCQ).
+  - **Part 11: Stochastic parrots vs emergent world-model debates**
+    - *Topics:* Conceptual definition and assumptions of Stochastic parrots; Conceptual definition and assumptions of emergent world-model debates; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Stochastic parrots; Core mechanisms of emergent world-model debates; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Stochastic parrots vs emergent world-model debates* (verified via 10-item post-reading MCQ).
+  - **Part 12: Artificial General Intelligence (AGI) benchmarks borrowed from cognitive psych**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Artificial General Intelligence (AGI) benchmarks borrowed from cognitive psych; Empirical evidence, operationalization, and real-world application of Artificial General Intelligence (AGI) benchmarks borrowed from cognitive psych
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Artificial General Intelligence (AGI) benchmarks borrowed from cognitive psych* (verified via 10-item post-reading MCQ).
+  - **Part 13: Human-AI complementarity and anthropomorphism biases**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Human-AI complementarity and anthropomorphism biases; Empirical evidence, operationalization, and real-world application of Human-AI complementarity and anthropomorphism biases
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Human-AI complementarity and anthropomorphism biases* (verified via 10-item post-reading MCQ).
+  - **Part 14: Ethical status of potentially sentient or emotionally persuasive AI**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ethical status of potentially sentient or emotionally persuasive AI; Empirical evidence, operationalization, and real-world application of Ethical status of potentially sentient or emotionally persuasive AI
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ethical status of potentially sentient or emotionally persuasive AI* (verified via 10-item post-reading MCQ).
+  - **Part 15: How AI is reshaping the definition of uniquely human cognition**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of How AI is reshaping the definition of uniquely human cognition; Empirical evidence, operationalization, and real-world application of How AI is reshaping the definition of uniquely human cognition
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *How AI is reshaping the definition of uniquely human cognition* (verified via 10-item post-reading MCQ).
+  - **Part 16: Synthesizing philosophy of mind with empirical cognitive neuroscience**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Synthesizing philosophy of mind with empirical cognitive neuroscience; Empirical evidence, operationalization, and real-world application of Synthesizing philosophy of mind with empirical cognitive neuroscience
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Synthesizing philosophy of mind with empirical cognitive neuroscience* (verified via 10-item post-reading MCQ).
+  - **Part 17: Seminar debate: comparing 1956 GOFAI optimism with 2020s LLM claims**
+    - *Topics:* Seminar debate; Applied & methodological implications of seminar debate
+    - *Subtopics:* comparing 1956 GOFAI optimism with 2020s LLM claims; Empirical evidence and boundary conditions of seminar debate
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Seminar debate: comparing 1956 GOFAI optimism with 2020s LLM claims* (verified via 10-item post-reading MCQ).
+
+### Unit 24: Cross-System Theoretical Integration and Fragmentation
+- **Stage & Progression:** Stage 5 (Historiography, Archival Scholarship, and Systems Synthesis — Advanced / Critical Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Cross-System Theoretical Integration and Fragmentation* within History & Systems of Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 23 and mastery of earlier Stage 4–5 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Cross-System Theoretical Integration and Fragmentation* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world history & systems of psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 23 (where applicable). Feeds directly into Unit 25.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Arthur Staats's Psychological Behaviorism and unified positivism**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Arthur Staats's Psychological Behaviorism and unified positivism; Empirical evidence, operationalization, and real-world application of Arthur Staats's Psychological Behaviorism and unified positivism
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Arthur Staats's Psychological Behaviorism and unified positivism* (verified via 10-item post-reading MCQ).
+  - **Part 02: E.O. Wilson's Consilience and evolutionary unification attempts**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of E.O. Wilson's Consilience and evolutionary unification attempts; Empirical evidence, operationalization, and real-world application of E.O. Wilson's Consilience and evolutionary unification attempts
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *E.O. Wilson's Consilience and evolutionary unification attempts* (verified via 10-item post-reading MCQ).
+  - **Part 03: Sternberg's unified psychology proposals vs inevitable specialization**
+    - *Topics:* Conceptual definition and assumptions of Sternberg's unified psychology proposals; Conceptual definition and assumptions of inevitable specialization; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Sternberg's unified psychology proposals; Core mechanisms of inevitable specialization; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sternberg's unified psychology proposals vs inevitable specialization* (verified via 10-item post-reading MCQ).
+  - **Part 04: Biopsychosocial model as a meta-framework (strengths and vagueness)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Biopsychosocial model as a meta-framework (strengths and vagueness); Empirical evidence, operationalization, and real-world application of Biopsychosocial model as a meta-framework (strengths and vagueness)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Biopsychosocial model as a meta-framework (strengths and vagueness)* (verified via 10-item post-reading MCQ).
+  - **Part 05: Dynamical systems theory as a common mathematical language across subfields**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Dynamical systems theory as a common mathematical language across subfields; Empirical evidence, operationalization, and real-world application of Dynamical systems theory as a common mathematical language across subfields
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Dynamical systems theory as a common mathematical language across subfields* (verified via 10-item post-reading MCQ).
+  - **Part 06: Translational bridges: clinical cognitive science, social neuroscience, neuroeconomics**
+    - *Topics:* Translational bridges; Applied & methodological implications of translational bridges
+    - *Subtopics:* clinical cognitive science; social neuroscience; neuroeconomics
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Translational bridges: clinical cognitive science, social neuroscience, neuroeconomics* (verified via 10-item post-reading MCQ).
+  - **Part 07: Institutional splits: APA vs APS (1988) scientist-practitioner tensions**
+    - *Topics:* Institutional splits; Applied & methodological implications of institutional splits
+    - *Subtopics:* APA; APS (1988) scientist-practitioner tensions
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Institutional splits: APA vs APS (1988) scientist-practitioner tensions* (verified via 10-item post-reading MCQ).
+  - **Part 08: Fragmentation of journals, jargon, and incompatible epistemologies**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Fragmentation of journals, jargon, and incompatible epistemologies; Empirical evidence, operationalization, and real-world application of Fragmentation of journals, jargon, and incompatible epistemologies
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Fragmentation of journals, jargon, and incompatible epistemologies* (verified via 10-item post-reading MCQ).
+  - **Part 09: Is psychology a single discipline or a confederation of biology and humanities?**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Is psychology a single discipline or a confederation of biology and humanities?; Empirical evidence, operationalization, and real-world application of Is psychology a single discipline or a confederation of biology and humanities?
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Is psychology a single discipline or a confederation of biology and humanities?* (verified via 10-item post-reading MCQ).
+  - **Part 10: How undergraduate curricula perpetuate rigid 'box' silos**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of How undergraduate curricula perpetuate rigid 'box' silos; Empirical evidence, operationalization, and real-world application of How undergraduate curricula perpetuate rigid 'box' silos
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *How undergraduate curricula perpetuate rigid 'box' silos* (verified via 10-item post-reading MCQ).
+  - **Part 11: Designing integrative multi-level explanations (Marr's three levels: computational, algorithmic, implementational)**
+    - *Topics:* Designing integrative multi-level explanations (Marr's three levels; Applied & methodological implications of designing integrative multi-level explanations (marr's three levels
+    - *Subtopics:* computational; algorithmic; implementational)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Designing integrative multi-level explanations (Marr's three levels: computational, algorithmic, implementational)* (verified via 10-item post-reading MCQ).
+  - **Part 12: Tinbergen's four questions (mechanism, ontogeny, function, phylogeny) applied to psychology**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Tinbergen's four questions (mechanism, ontogeny, function, phylogeny) applied to psychology; Empirical evidence, operationalization, and real-world application of Tinbergen's four questions (mechanism, ontogeny, function, phylogeny) applied to psychology
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Tinbergen's four questions (mechanism, ontogeny, function, phylogeny) applied to psychology* (verified via 10-item post-reading MCQ).
+  - **Part 13: Reconciling first-person phenomenology with third-person behavioral data**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Reconciling first-person phenomenology with third-person behavioral data; Empirical evidence, operationalization, and real-world application of Reconciling first-person phenomenology with third-person behavioral data
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Reconciling first-person phenomenology with third-person behavioral data* (verified via 10-item post-reading MCQ).
+  - **Part 14: Lessons from failed grand unified theories (Hull, Freud)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Lessons from failed grand unified theories (Hull, Freud); Empirical evidence, operationalization, and real-world application of Lessons from failed grand unified theories (Hull, Freud)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Lessons from failed grand unified theories (Hull, Freud)* (verified via 10-item post-reading MCQ).
+  - **Part 15: Building productive pluralism without incoherent eclecticism**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Building productive pluralism without incoherent eclecticism; Empirical evidence, operationalization, and real-world application of Building productive pluralism without incoherent eclecticism
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Building productive pluralism without incoherent eclecticism* (verified via 10-item post-reading MCQ).
+  - **Part 16: Evaluating contemporary unifying contenders (predictive coding, evolutionary, RDoC)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Evaluating contemporary unifying contenders (predictive coding, evolutionary, RDoC); Empirical evidence, operationalization, and real-world application of Evaluating contemporary unifying contenders (predictive coding, evolutionary, RDoC)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evaluating contemporary unifying contenders (predictive coding, evolutionary, RDoC)* (verified via 10-item post-reading MCQ).
+  - **Part 17: Integrative synthesis paper across three distinct historical systems**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Integrative synthesis paper across three distinct historical systems; Empirical evidence, operationalization, and real-world application of Integrative synthesis paper across three distinct historical systems
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Integrative synthesis paper across three distinct historical systems* (verified via 10-item post-reading MCQ).
+
+### Unit 25: Pedagogy of History & Systems and Public Science Communication
+- **Stage & Progression:** Stage 5 (Historiography, Archival Scholarship, and Systems Synthesis — Advanced / Critical Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Pedagogy of History & Systems and Public Science Communication* within History & Systems of Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 24 and mastery of earlier Stage 4–5 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Pedagogy of History & Systems and Public Science Communication* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world history & systems of psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 24 (where applicable). Feeds directly into Unit 26.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Why History & Systems serves as the capstone integrative course**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Why History & Systems serves as the capstone integrative course; Empirical evidence, operationalization, and real-world application of Why History & Systems serves as the capstone integrative course
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Why History & Systems serves as the capstone integrative course* (verified via 10-item post-reading MCQ).
+  - **Part 02: Teaching history without dry 'names-and-dates' memorization**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Teaching history without dry 'names-and-dates' memorization; Empirical evidence, operationalization, and real-world application of Teaching history without dry 'names-and-dates' memorization
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Teaching history without dry 'names-and-dates' memorization* (verified via 10-item post-reading MCQ).
+  - **Part 03: Problem-based and primary-source pedagogy in History of Psychology**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Problem-based and primary-source pedagogy in History of Psychology; Empirical evidence, operationalization, and real-world application of Problem-based and primary-source pedagogy in History of Psychology
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Problem-based and primary-source pedagogy in History of Psychology* (verified via 10-item post-reading MCQ).
+  - **Part 04: Incorporating diverse voices and critical historiography into syllabi**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Incorporating diverse voices and critical historiography into syllabi; Empirical evidence, operationalization, and real-world application of Incorporating diverse voices and critical historiography into syllabi
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Incorporating diverse voices and critical historiography into syllabi* (verified via 10-item post-reading MCQ).
+  - **Part 05: Using replication failures as teachable moments about scientific humility**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Using replication failures as teachable moments about scientific humility; Empirical evidence, operationalization, and real-world application of Using replication failures as teachable moments about scientific humility
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Using replication failures as teachable moments about scientific humility* (verified via 10-item post-reading MCQ).
+  - **Part 06: Podcasts, documentaries, and digital archives in public psychology history**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Podcasts, documentaries, and digital archives in public psychology history; Empirical evidence, operationalization, and real-world application of Podcasts, documentaries, and digital archives in public psychology history
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Podcasts, documentaries, and digital archives in public psychology history* (verified via 10-item post-reading MCQ).
+  - **Part 07: Correcting pop-psychology myths (left/right brain, 10% brain, MBTI, Stanford prison)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Correcting pop-psychology myths (left/right brain, 10% brain, MBTI, Stanford prison); Empirical evidence, operationalization, and real-world application of Correcting pop-psychology myths (left/right brain, 10% brain, MBTI, Stanford prison)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Correcting pop-psychology myths (left/right brain, 10% brain, MBTI, Stanford prison)* (verified via 10-item post-reading MCQ).
+  - **Part 08: Museum exhibits and heritage preservation in psychology**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Museum exhibits and heritage preservation in psychology; Empirical evidence, operationalization, and real-world application of Museum exhibits and heritage preservation in psychology
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Museum exhibits and heritage preservation in psychology* (verified via 10-item post-reading MCQ).
+  - **Part 09: Mentoring students to connect historical systems to their own research**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Mentoring students to connect historical systems to their own research; Empirical evidence, operationalization, and real-world application of Mentoring students to connect historical systems to their own research
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mentoring students to connect historical systems to their own research* (verified via 10-item post-reading MCQ).
+  - **Part 10: Designing engaging debates (e.g., Skinner vs Rogers, Chomsky vs Skinner)**
+    - *Topics:* Conceptual definition and assumptions of Designing engaging debates (e.g., Skinner; Conceptual definition and assumptions of Rogers, Chomsky; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Designing engaging debates (e.g., Skinner; Core mechanisms of Rogers, Chomsky; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Designing engaging debates (e.g., Skinner vs Rogers, Chomsky vs Skinner)* (verified via 10-item post-reading MCQ).
+  - **Part 11: Assessing deep conceptual synthesis rather than rote trivia**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Assessing deep conceptual synthesis rather than rote trivia; Empirical evidence, operationalization, and real-world application of Assessing deep conceptual synthesis rather than rote trivia
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Assessing deep conceptual synthesis rather than rote trivia* (verified via 10-item post-reading MCQ).
+  - **Part 12: Collaborating with historians of science and philosophers**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Collaborating with historians of science and philosophers; Empirical evidence, operationalization, and real-world application of Collaborating with historians of science and philosophers
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Collaborating with historians of science and philosophers* (verified via 10-item post-reading MCQ).
+  - **Part 13: Preserving local and regional histories of psychology departments**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Preserving local and regional histories of psychology departments; Empirical evidence, operationalization, and real-world application of Preserving local and regional histories of psychology departments
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Preserving local and regional histories of psychology departments* (verified via 10-item post-reading MCQ).
+  - **Part 14: Open-access primary source readers and digital timelines**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Open-access primary source readers and digital timelines; Empirical evidence, operationalization, and real-world application of Open-access primary source readers and digital timelines
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Open-access primary source readers and digital timelines* (verified via 10-item post-reading MCQ).
+  - **Part 15: Addressing student cynicism when confronting dark histories (eugenics)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Addressing student cynicism when confronting dark histories (eugenics); Empirical evidence, operationalization, and real-world application of Addressing student cynicism when confronting dark histories (eugenics)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Addressing student cynicism when confronting dark histories (eugenics)* (verified via 10-item post-reading MCQ).
+  - **Part 16: Designing a modern, inclusive undergraduate History & Systems syllabus**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Designing a modern, inclusive undergraduate History & Systems syllabus; Empirical evidence, operationalization, and real-world application of Designing a modern, inclusive undergraduate History & Systems syllabus
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Designing a modern, inclusive undergraduate History & Systems syllabus* (verified via 10-item post-reading MCQ).
+  - **Part 17: Preparing a public lecture on one misunderstood episode in psychology**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Preparing a public lecture on one misunderstood episode in psychology; Empirical evidence, operationalization, and real-world application of Preparing a public lecture on one misunderstood episode in psychology
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Preparing a public lecture on one misunderstood episode in psychology* (verified via 10-item post-reading MCQ).
+
+### Unit 26: Mastery Comparative Analysis of Major Psychological Systems
+- **Stage & Progression:** Stage 6 (Mastery Synthesis, Conceptual Critique, and Scholarly Leadership — Expert development / Independent Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Mastery Comparative Analysis of Major Psychological Systems* within History & Systems of Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 25 and mastery of earlier Stage 5–6 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Mastery Comparative Analysis of Major Psychological Systems* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world history & systems of psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 25 (where applicable). Feeds directly into Unit 27.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Comparing Structuralism, Functionalism, Behaviorism, Gestalt, Psychoanalysis, Humanism, Cognitive, Evolutionary, Sociocultural**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Comparing Structuralism, Functionalism, Behaviorism, Gestalt, Psychoanalysis, Humanism, Cognitive, Evolutionary, Sociocultural; Empirical evidence, operationalization, and real-world application of Comparing Structuralism, Functionalism, Behaviorism, Gestalt, Psychoanalysis, Humanism, Cognitive, Evolutionary, Sociocultural
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Comparing Structuralism, Functionalism, Behaviorism, Gestalt, Psychoanalysis, Humanism, Cognitive, Evolutionary, Sociocultural* (verified via 10-item post-reading MCQ).
+  - **Part 02: Cross-system comparison on ontology (mind-body), epistemology, and methodology**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cross-system comparison on ontology (mind-body), epistemology, and methodology; Empirical evidence, operationalization, and real-world application of Cross-system comparison on ontology (mind-body), epistemology, and methodology
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cross-system comparison on ontology (mind-body), epistemology, and methodology* (verified via 10-item post-reading MCQ).
+  - **Part 03: Cross-system comparison on human nature (active vs passive, rational vs irrational)**
+    - *Topics:* Conceptual definition and assumptions of Cross-system comparison on human nature (active; Conceptual definition and assumptions of passive, rational; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Cross-system comparison on human nature (active; Core mechanisms of passive, rational; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cross-system comparison on human nature (active vs passive, rational vs irrational)* (verified via 10-item post-reading MCQ).
+  - **Part 04: Cross-system comparison on determinism vs agency and role of consciousness**
+    - *Topics:* Conceptual definition and assumptions of Cross-system comparison on determinism; Conceptual definition and assumptions of agency and role of consciousness; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Cross-system comparison on determinism; Core mechanisms of agency and role of consciousness; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cross-system comparison on determinism vs agency and role of consciousness* (verified via 10-item post-reading MCQ).
+  - **Part 05: Cross-system comparison on etiology of psychopathology and mechanisms of change**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cross-system comparison on etiology of psychopathology and mechanisms of change; Empirical evidence, operationalization, and real-world application of Cross-system comparison on etiology of psychopathology and mechanisms of change
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cross-system comparison on etiology of psychopathology and mechanisms of change* (verified via 10-item post-reading MCQ).
+  - **Part 06: Tracing hidden conceptual lineages (e.g., Herbart -> Freud; Brentano -> Gestalt -> Gibson)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Tracing hidden conceptual lineages (e.g., Herbart -> Freud; Brentano -> Gestalt -> Gibson); Empirical evidence, operationalization, and real-world application of Tracing hidden conceptual lineages (e.g., Herbart -> Freud; Brentano -> Gestalt -> Gibson)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Tracing hidden conceptual lineages (e.g., Herbart -> Freud; Brentano -> Gestalt -> Gibson)* (verified via 10-item post-reading MCQ).
+  - **Part 07: Identifying zombie concepts that persist despite empirical refutation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Identifying zombie concepts that persist despite empirical refutation; Empirical evidence, operationalization, and real-world application of Identifying zombie concepts that persist despite empirical refutation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Identifying zombie concepts that persist despite empirical refutation* (verified via 10-item post-reading MCQ).
+  - **Part 08: Evaluating explanatory scope vs empirical falsifiability across systems**
+    - *Topics:* Conceptual definition and assumptions of Evaluating explanatory scope; Conceptual definition and assumptions of empirical falsifiability across systems; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Evaluating explanatory scope; Core mechanisms of empirical falsifiability across systems; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evaluating explanatory scope vs empirical falsifiability across systems* (verified via 10-item post-reading MCQ).
+  - **Part 09: Applying each system systematically to a single complex human phenomenon (e.g., anxiety or prejudice)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Applying each system systematically to a single complex human phenomenon (e.g., anxiety or prejudice); Empirical evidence, operationalization, and real-world application of Applying each system systematically to a single complex human phenomenon (e.g., anxiety or prejudice)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Applying each system systematically to a single complex human phenomenon (e.g., anxiety or prejudice)* (verified via 10-item post-reading MCQ).
+  - **Part 10: Analyzing where systems genuinely contradict vs describe different levels**
+    - *Topics:* Conceptual definition and assumptions of Analyzing where systems genuinely contradict; Conceptual definition and assumptions of describe different levels; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Analyzing where systems genuinely contradict; Core mechanisms of describe different levels; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Analyzing where systems genuinely contradict vs describe different levels* (verified via 10-item post-reading MCQ).
+  - **Part 11: Using Marr's and Tinbergen's frameworks to organize system-level claims**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Using Marr's and Tinbergen's frameworks to organize system-level claims; Empirical evidence, operationalization, and real-world application of Using Marr's and Tinbergen's frameworks to organize system-level claims
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Using Marr's and Tinbergen's frameworks to organize system-level claims* (verified via 10-item post-reading MCQ).
+  - **Part 12: Critiquing contemporary 'neuro-hype' and 'AI-hype' through historical analogies**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Critiquing contemporary 'neuro-hype' and 'AI-hype' through historical analogies; Empirical evidence, operationalization, and real-world application of Critiquing contemporary 'neuro-hype' and 'AI-hype' through historical analogies
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Critiquing contemporary 'neuro-hype' and 'AI-hype' through historical analogies* (verified via 10-item post-reading MCQ).
+  - **Part 13: Predicting which current trends will endure vs fade like phrenology or Hullian math**
+    - *Topics:* Conceptual definition and assumptions of Predicting which current trends will endure; Conceptual definition and assumptions of fade like phrenology or Hullian math; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Predicting which current trends will endure; Core mechanisms of fade like phrenology or Hullian math; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Predicting which current trends will endure vs fade like phrenology or Hullian math* (verified via 10-item post-reading MCQ).
+  - **Part 14: Synthesizing behavioral precision, cognitive mechanisms, humanistic meaning, and ecological context**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Synthesizing behavioral precision, cognitive mechanisms, humanistic meaning, and ecological context; Empirical evidence, operationalization, and real-world application of Synthesizing behavioral precision, cognitive mechanisms, humanistic meaning, and ecological context
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Synthesizing behavioral precision, cognitive mechanisms, humanistic meaning, and ecological context* (verified via 10-item post-reading MCQ).
+  - **Part 15: Defending a nuanced, historically informed meta-theoretical stance**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Defending a nuanced, historically informed meta-theoretical stance; Empirical evidence, operationalization, and real-world application of Defending a nuanced, historically informed meta-theoretical stance
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Defending a nuanced, historically informed meta-theoretical stance* (verified via 10-item post-reading MCQ).
+  - **Part 16: Leading high-level doctoral seminars on theoretical psychology**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Leading high-level doctoral seminars on theoretical psychology; Empirical evidence, operationalization, and real-world application of Leading high-level doctoral seminars on theoretical psychology
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Leading high-level doctoral seminars on theoretical psychology* (verified via 10-item post-reading MCQ).
+  - **Part 17: Capstone comparative systems matrix and defense**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Capstone comparative systems matrix and defense; Empirical evidence, operationalization, and real-world application of Capstone comparative systems matrix and defense
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Capstone comparative systems matrix and defense* (verified via 10-item post-reading MCQ).
+
+### Unit 27: Original Historical & Theoretical Scholarship
+- **Stage & Progression:** Stage 6 (Mastery Synthesis, Conceptual Critique, and Scholarly Leadership — Expert development / Independent Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Original Historical & Theoretical Scholarship* within History & Systems of Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 26 and mastery of earlier Stage 5–6 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Original Historical & Theoretical Scholarship* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world history & systems of psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 26 (where applicable). Feeds directly into Unit 28.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Formulating original archival or conceptual research questions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Formulating original archival or conceptual research questions; Empirical evidence, operationalization, and real-world application of Formulating original archival or conceptual research questions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Formulating original archival or conceptual research questions* (verified via 10-item post-reading MCQ).
+  - **Part 02: Conducting primary-source historical research in physical/digital archives**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Conducting primary-source historical research in physical/digital archives; Empirical evidence, operationalization, and real-world application of Conducting primary-source historical research in physical/digital archives
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Conducting primary-source historical research in physical/digital archives* (verified via 10-item post-reading MCQ).
+  - **Part 03: Tracing institutional, political, and funding histories of subfields**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Tracing institutional, political, and funding histories of subfields; Empirical evidence, operationalization, and real-world application of Tracing institutional, political, and funding histories of subfields
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Tracing institutional, political, and funding histories of subfields* (verified via 10-item post-reading MCQ).
+  - **Part 04: Writing rigorous theoretical critiques exposing hidden assumptions in modern paradigms**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Writing rigorous theoretical critiques exposing hidden assumptions in modern paradigms; Empirical evidence, operationalization, and real-world application of Writing rigorous theoretical critiques exposing hidden assumptions in modern paradigms
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Writing rigorous theoretical critiques exposing hidden assumptions in modern paradigms* (verified via 10-item post-reading MCQ).
+  - **Part 05: Publishing in History of Psychology, Theory & Psychology, Review of General Psychology**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Publishing in History of Psychology, Theory & Psychology, Review of General Psychology; Empirical evidence, operationalization, and real-world application of Publishing in History of Psychology, Theory & Psychology, Review of General Psychology
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Publishing in History of Psychology, Theory & Psychology, Review of General Psychology* (verified via 10-item post-reading MCQ).
+  - **Part 06: Conducting formal conceptual/philosophical analyses of new psychological constructs**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Conducting formal conceptual/philosophical analyses of new psychological constructs; Empirical evidence, operationalization, and real-world application of Conducting formal conceptual/philosophical analyses of new psychological constructs
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Conducting formal conceptual/philosophical analyses of new psychological constructs* (verified via 10-item post-reading MCQ).
+  - **Part 07: Resolving terminological confusion ('jingle-jangle' fallacies) historically**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Resolving terminological confusion ('jingle-jangle' fallacies) historically; Empirical evidence, operationalization, and real-world application of Resolving terminological confusion ('jingle-jangle' fallacies) historically
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Resolving terminological confusion ('jingle-jangle' fallacies) historically* (verified via 10-item post-reading MCQ).
+  - **Part 08: Integrating philosophy of science into empirical lab programs**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Integrating philosophy of science into empirical lab programs; Empirical evidence, operationalization, and real-world application of Integrating philosophy of science into empirical lab programs
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Integrating philosophy of science into empirical lab programs* (verified via 10-item post-reading MCQ).
+  - **Part 09: Collaborating with historians, sociologists of science, and neuroscientists**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Collaborating with historians, sociologists of science, and neuroscientists; Empirical evidence, operationalization, and real-world application of Collaborating with historians, sociologists of science, and neuroscientists
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Collaborating with historians, sociologists of science, and neuroscientists* (verified via 10-item post-reading MCQ).
+  - **Part 10: Securing fellowships and grants for historical/theoretical scholarship**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Securing fellowships and grants for historical/theoretical scholarship; Empirical evidence, operationalization, and real-world application of Securing fellowships and grants for historical/theoretical scholarship
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Securing fellowships and grants for historical/theoretical scholarship* (verified via 10-item post-reading MCQ).
+  - **Part 11: Reviewing historical and theoretical manuscripts with scholarly depth**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Reviewing historical and theoretical manuscripts with scholarly depth; Empirical evidence, operationalization, and real-world application of Reviewing historical and theoretical manuscripts with scholarly depth
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Reviewing historical and theoretical manuscripts with scholarly depth* (verified via 10-item post-reading MCQ).
+  - **Part 12: Recovering overlooked contributions of marginalized and Global South thinkers**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Recovering overlooked contributions of marginalized and Global South thinkers; Empirical evidence, operationalization, and real-world application of Recovering overlooked contributions of marginalized and Global South thinkers
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Recovering overlooked contributions of marginalized and Global South thinkers* (verified via 10-item post-reading MCQ).
+  - **Part 13: Building digital humanities tools (topic modeling, citation graphs) for psych history**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Building digital humanities tools (topic modeling, citation graphs) for psych history; Empirical evidence, operationalization, and real-world application of Building digital humanities tools (topic modeling, citation graphs) for psych history
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Building digital humanities tools (topic modeling, citation graphs) for psych history* (verified via 10-item post-reading MCQ).
+  - **Part 14: Training empirical researchers to think theoretically before collecting data**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Training empirical researchers to think theoretically before collecting data; Empirical evidence, operationalization, and real-world application of Training empirical researchers to think theoretically before collecting data
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Training empirical researchers to think theoretically before collecting data* (verified via 10-item post-reading MCQ).
+  - **Part 15: Leading adversarial collaborations rooted in conceptual clarity**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Leading adversarial collaborations rooted in conceptual clarity; Empirical evidence, operationalization, and real-world application of Leading adversarial collaborations rooted in conceptual clarity
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Leading adversarial collaborations rooted in conceptual clarity* (verified via 10-item post-reading MCQ).
+  - **Part 16: Charting a multi-year theoretical/historical research program**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Charting a multi-year theoretical/historical research program; Empirical evidence, operationalization, and real-world application of Charting a multi-year theoretical/historical research program
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Charting a multi-year theoretical/historical research program* (verified via 10-item post-reading MCQ).
+  - **Part 17: Capstone original historical or meta-theoretical manuscript**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Capstone original historical or meta-theoretical manuscript; Empirical evidence, operationalization, and real-world application of Capstone original historical or meta-theoretical manuscript
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Capstone original historical or meta-theoretical manuscript* (verified via 10-item post-reading MCQ).
+
+### Unit 28: Ethical Stewardship and Institutional Memory in Psychology
+- **Stage & Progression:** Stage 6 (Mastery Synthesis, Conceptual Critique, and Scholarly Leadership — Expert development / Independent Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Ethical Stewardship and Institutional Memory in Psychology* within History & Systems of Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 27 and mastery of earlier Stage 5–6 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Ethical Stewardship and Institutional Memory in Psychology* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world history & systems of psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 27 (where applicable). Feeds directly into Unit 29.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Using institutional memory to guard against repeating ethical failures**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Using institutional memory to guard against repeating ethical failures; Empirical evidence, operationalization, and real-world application of Using institutional memory to guard against repeating ethical failures
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Using institutional memory to guard against repeating ethical failures* (verified via 10-item post-reading MCQ).
+  - **Part 02: Advising professional associations on ethics codes, apologies, and structural reform**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Advising professional associations on ethics codes, apologies, and structural reform; Empirical evidence, operationalization, and real-world application of Advising professional associations on ethics codes, apologies, and structural reform
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Advising professional associations on ethics codes, apologies, and structural reform* (verified via 10-item post-reading MCQ).
+  - **Part 03: Auditing modern algorithmic, neurotech, and surveillance tools for historical echoes**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Auditing modern algorithmic, neurotech, and surveillance tools for historical echoes; Empirical evidence, operationalization, and real-world application of Auditing modern algorithmic, neurotech, and surveillance tools for historical echoes
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Auditing modern algorithmic, neurotech, and surveillance tools for historical echoes* (verified via 10-item post-reading MCQ).
+  - **Part 04: Preserving departmental, clinical, and association archives responsibly**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Preserving departmental, clinical, and association archives responsibly; Empirical evidence, operationalization, and real-world application of Preserving departmental, clinical, and association archives responsibly
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Preserving departmental, clinical, and association archives responsibly* (verified via 10-item post-reading MCQ).
+  - **Part 05: Championing epistemic justice and polycentric global representation in curricula**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Championing epistemic justice and polycentric global representation in curricula; Empirical evidence, operationalization, and real-world application of Championing epistemic justice and polycentric global representation in curricula
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Championing epistemic justice and polycentric global representation in curricula* (verified via 10-item post-reading MCQ).
+  - **Part 06: Navigating contested histories (statues, named awards, eugenicist legacies) thoughtfully**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Navigating contested histories (statues, named awards, eugenicist legacies) thoughtfully; Empirical evidence, operationalization, and real-world application of Navigating contested histories (statues, named awards, eugenicist legacies) thoughtfully
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Navigating contested histories (statues, named awards, eugenicist legacies) thoughtfully* (verified via 10-item post-reading MCQ).
+  - **Part 07: Distinguishing fair historical contextualization from excusing harm**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Distinguishing fair historical contextualization from excusing harm; Empirical evidence, operationalization, and real-world application of Distinguishing fair historical contextualization from excusing harm
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Distinguishing fair historical contextualization from excusing harm* (verified via 10-item post-reading MCQ).
+  - **Part 08: Teaching future clinicians and scientists to recognize ideological blind spots**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Teaching future clinicians and scientists to recognize ideological blind spots; Empirical evidence, operationalization, and real-world application of Teaching future clinicians and scientists to recognize ideological blind spots
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Teaching future clinicians and scientists to recognize ideological blind spots* (verified via 10-item post-reading MCQ).
+  - **Part 09: Fostering open-science humility: normalizing error correction and replication**
+    - *Topics:* Fostering open-science humility; Applied & methodological implications of fostering open-science humility
+    - *Subtopics:* normalizing error correction; replication
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Fostering open-science humility: normalizing error correction and replication* (verified via 10-item post-reading MCQ).
+  - **Part 10: Bridging the scientist-practitioner divide through shared historical literacy**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Bridging the scientist-practitioner divide through shared historical literacy; Empirical evidence, operationalization, and real-world application of Bridging the scientist-practitioner divide through shared historical literacy
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Bridging the scientist-practitioner divide through shared historical literacy* (verified via 10-item post-reading MCQ).
+  - **Part 11: Engaging journalists and policymakers to prevent distorted psychological claims**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Engaging journalists and policymakers to prevent distorted psychological claims; Empirical evidence, operationalization, and real-world application of Engaging journalists and policymakers to prevent distorted psychological claims
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Engaging journalists and policymakers to prevent distorted psychological claims* (verified via 10-item post-reading MCQ).
+  - **Part 12: Building inclusive, non-extractive international scholarly partnerships**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Building inclusive, non-extractive international scholarly partnerships; Empirical evidence, operationalization, and real-world application of Building inclusive, non-extractive international scholarly partnerships
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Building inclusive, non-extractive international scholarly partnerships* (verified via 10-item post-reading MCQ).
+  - **Part 13: Evaluating the societal impact of psychology over the past 150 years**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Evaluating the societal impact of psychology over the past 150 years; Empirical evidence, operationalization, and real-world application of Evaluating the societal impact of psychology over the past 150 years
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evaluating the societal impact of psychology over the past 150 years* (verified via 10-item post-reading MCQ).
+  - **Part 14: Articulating the unique value of psychological science amid AI and biotech**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Articulating the unique value of psychological science amid AI and biotech; Empirical evidence, operationalization, and real-world application of Articulating the unique value of psychological science amid AI and biotech
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Articulating the unique value of psychological science amid AI and biotech* (verified via 10-item post-reading MCQ).
+  - **Part 15: Mentoring emerging theoretical and historical scholars**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Mentoring emerging theoretical and historical scholars; Empirical evidence, operationalization, and real-world application of Mentoring emerging theoretical and historical scholars
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mentoring emerging theoretical and historical scholars* (verified via 10-item post-reading MCQ).
+  - **Part 16: Preparing a keynote reflection on psychology's next century**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Preparing a keynote reflection on psychology's next century; Empirical evidence, operationalization, and real-world application of Preparing a keynote reflection on psychology's next century
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Preparing a keynote reflection on psychology's next century* (verified via 10-item post-reading MCQ).
+  - **Part 17: Capstone institutional ethics & historical stewardship brief**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Capstone institutional ethics & historical stewardship brief; Empirical evidence, operationalization, and real-world application of Capstone institutional ethics & historical stewardship brief
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Capstone institutional ethics & historical stewardship brief* (verified via 10-item post-reading MCQ).
+
+### Unit 29: Contemporary Frontiers: AI, Consciousness, and Planetary Psychology
+- **Stage & Progression:** Stage 6 (Mastery Synthesis, Conceptual Critique, and Scholarly Leadership — Expert development / Independent Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Contemporary Frontiers: AI, Consciousness, and Planetary Psychology* within History & Systems of Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 28 and mastery of earlier Stage 5–6 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Contemporary Frontiers: AI, Consciousness, and Planetary Psychology* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world history & systems of psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 28 (where applicable). Feeds directly into Unit 30.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Situating 21st-century AI within the long history of mechanical mind models**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Situating 21st-century AI within the long history of mechanical mind models; Empirical evidence, operationalization, and real-world application of Situating 21st-century AI within the long history of mechanical mind models
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Situating 21st-century AI within the long history of mechanical mind models* (verified via 10-item post-reading MCQ).
+  - **Part 02: Evaluating consciousness science resurgence (neuroscience, psychedelics, philosophy)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Evaluating consciousness science resurgence (neuroscience, psychedelics, philosophy); Empirical evidence, operationalization, and real-world application of Evaluating consciousness science resurgence (neuroscience, psychedelics, philosophy)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evaluating consciousness science resurgence (neuroscience, psychedelics, philosophy)* (verified via 10-item post-reading MCQ).
+  - **Part 03: Analyzing the rise of computational psychiatry and precision mental health**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Analyzing the rise of computational psychiatry and precision mental health; Empirical evidence, operationalization, and real-world application of Analyzing the rise of computational psychiatry and precision mental health
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Analyzing the rise of computational psychiatry and precision mental health* (verified via 10-item post-reading MCQ).
+  - **Part 04: Examining climate psychology and ecological grief as emerging historical turns**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Examining climate psychology and ecological grief as emerging historical turns; Empirical evidence, operationalization, and real-world application of Examining climate psychology and ecological grief as emerging historical turns
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Examining climate psychology and ecological grief as emerging historical turns* (verified via 10-item post-reading MCQ).
+  - **Part 05: Tracing how social media and algorithmic feeds reshape attention and identity**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Tracing how social media and algorithmic feeds reshape attention and identity; Empirical evidence, operationalization, and real-world application of Tracing how social media and algorithmic feeds reshape attention and identity
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Tracing how social media and algorithmic feeds reshape attention and identity* (verified via 10-item post-reading MCQ).
+  - **Part 06: Evaluating global decolonization movements transforming mainstream journals**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Evaluating global decolonization movements transforming mainstream journals; Empirical evidence, operationalization, and real-world application of Evaluating global decolonization movements transforming mainstream journals
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evaluating global decolonization movements transforming mainstream journals* (verified via 10-item post-reading MCQ).
+  - **Part 07: Synthesizing Big Team Science with idiographic and qualitative depth**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Synthesizing Big Team Science with idiographic and qualitative depth; Empirical evidence, operationalization, and real-world application of Synthesizing Big Team Science with idiographic and qualitative depth
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Synthesizing Big Team Science with idiographic and qualitative depth* (verified via 10-item post-reading MCQ).
+  - **Part 08: Analyzing shifts in the nature of work, meaning, and human-machine coexistence**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Analyzing shifts in the nature of work, meaning, and human-machine coexistence; Empirical evidence, operationalization, and real-world application of Analyzing shifts in the nature of work, meaning, and human-machine coexistence
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Analyzing shifts in the nature of work, meaning, and human-machine coexistence* (verified via 10-item post-reading MCQ).
+  - **Part 09: Critiquing commercialized mental health platforms through historical clinical lenses**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Critiquing commercialized mental health platforms through historical clinical lenses; Empirical evidence, operationalization, and real-world application of Critiquing commercialized mental health platforms through historical clinical lenses
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Critiquing commercialized mental health platforms through historical clinical lenses* (verified via 10-item post-reading MCQ).
+  - **Part 10: Examining bioethics of neural interfaces, cognitive enhancement, and gene editing**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Examining bioethics of neural interfaces, cognitive enhancement, and gene editing; Empirical evidence, operationalization, and real-world application of Examining bioethics of neural interfaces, cognitive enhancement, and gene editing
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Examining bioethics of neural interfaces, cognitive enhancement, and gene editing* (verified via 10-item post-reading MCQ).
+  - **Part 11: Forecasting paradigm shifts likely to challenge current DSM/Big Five/fMRI orthodoxies**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Forecasting paradigm shifts likely to challenge current DSM/Big Five/fMRI orthodoxies; Empirical evidence, operationalization, and real-world application of Forecasting paradigm shifts likely to challenge current DSM/Big Five/fMRI orthodoxies
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Forecasting paradigm shifts likely to challenge current DSM/Big Five/fMRI orthodoxies* (verified via 10-item post-reading MCQ).
+  - **Part 12: Preparing students for an interdisciplinary, rapidly shifting scientific landscape**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Preparing students for an interdisciplinary, rapidly shifting scientific landscape; Empirical evidence, operationalization, and real-world application of Preparing students for an interdisciplinary, rapidly shifting scientific landscape
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Preparing students for an interdisciplinary, rapidly shifting scientific landscape* (verified via 10-item post-reading MCQ).
+  - **Part 13: Synthesizing humanistic values with computational rigor**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Synthesizing humanistic values with computational rigor; Empirical evidence, operationalization, and real-world application of Synthesizing humanistic values with computational rigor
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Synthesizing humanistic values with computational rigor* (verified via 10-item post-reading MCQ).
+  - **Part 14: Writing forward-looking theoretical essays grounded in historical precedent**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Writing forward-looking theoretical essays grounded in historical precedent; Empirical evidence, operationalization, and real-world application of Writing forward-looking theoretical essays grounded in historical precedent
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Writing forward-looking theoretical essays grounded in historical precedent* (verified via 10-item post-reading MCQ).
+  - **Part 15: Collaborating across humanities and STEM on human-centered technology**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Collaborating across humanities and STEM on human-centered technology; Empirical evidence, operationalization, and real-world application of Collaborating across humanities and STEM on human-centered technology
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Collaborating across humanities and STEM on human-centered technology* (verified via 10-item post-reading MCQ).
+  - **Part 16: Delivering a state-of-the-discipline synthesis lecture**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Delivering a state-of-the-discipline synthesis lecture; Empirical evidence, operationalization, and real-world application of Delivering a state-of-the-discipline synthesis lecture
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Delivering a state-of-the-discipline synthesis lecture* (verified via 10-item post-reading MCQ).
+  - **Part 17: Capstone contemporary frontier analysis**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Capstone contemporary frontier analysis; Empirical evidence, operationalization, and real-world application of Capstone contemporary frontier analysis
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Capstone contemporary frontier analysis* (verified via 10-item post-reading MCQ).
+
+### Unit 30: Comprehensive Mastery Portfolio and Scholarly Defense
+- **Stage & Progression:** Stage 6 (Mastery Synthesis, Conceptual Critique, and Scholarly Leadership — Expert development / Independent Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Comprehensive Mastery Portfolio and Scholarly Defense* within History & Systems of Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 29 and mastery of earlier Stage 5–6 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Comprehensive Mastery Portfolio and Scholarly Defense* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world history & systems of psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 29 (where applicable). Culminates in the Stage 6 Final Competency Profile and independent capstone.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Integrating knowledge across all 20 psychological domains through a historical lens**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Integrating knowledge across all 20 psychological domains through a historical lens; Empirical evidence, operationalization, and real-world application of Integrating knowledge across all 20 psychological domains through a historical lens
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Integrating knowledge across all 20 psychological domains through a historical lens* (verified via 10-item post-reading MCQ).
+  - **Part 02: Articulating how methodology, theory, culture, and politics co-evolve**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Articulating how methodology, theory, culture, and politics co-evolve; Empirical evidence, operationalization, and real-world application of Articulating how methodology, theory, culture, and politics co-evolve
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Articulating how methodology, theory, culture, and politics co-evolve* (verified via 10-item post-reading MCQ).
+  - **Part 03: Presenting a cohesive intellectual autobiography and scholarly worldview**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Presenting a cohesive intellectual autobiography and scholarly worldview; Empirical evidence, operationalization, and real-world application of Presenting a cohesive intellectual autobiography and scholarly worldview
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Presenting a cohesive intellectual autobiography and scholarly worldview* (verified via 10-item post-reading MCQ).
+  - **Part 04: Defending positions on mind-body, free will, reductionism, and cultural universality**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Defending positions on mind-body, free will, reductionism, and cultural universality; Empirical evidence, operationalization, and real-world application of Defending positions on mind-body, free will, reductionism, and cultural universality
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Defending positions on mind-body, free will, reductionism, and cultural universality* (verified via 10-item post-reading MCQ).
+  - **Part 05: Demonstrating mastery of primary texts from Aristotle and Wundt to Kahneman and Pearl**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Demonstrating mastery of primary texts from Aristotle and Wundt to Kahneman and Pearl; Empirical evidence, operationalization, and real-world application of Demonstrating mastery of primary texts from Aristotle and Wundt to Kahneman and Pearl
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Demonstrating mastery of primary texts from Aristotle and Wundt to Kahneman and Pearl* (verified via 10-item post-reading MCQ).
+  - **Part 06: Evaluating modern empirical studies with immediate historical and conceptual context**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Evaluating modern empirical studies with immediate historical and conceptual context; Empirical evidence, operationalization, and real-world application of Evaluating modern empirical studies with immediate historical and conceptual context
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evaluating modern empirical studies with immediate historical and conceptual context* (verified via 10-item post-reading MCQ).
+  - **Part 07: Identifying strengths and blind spots of one's own primary specialization**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Identifying strengths and blind spots of one's own primary specialization; Empirical evidence, operationalization, and real-world application of Identifying strengths and blind spots of one's own primary specialization
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Identifying strengths and blind spots of one's own primary specialization* (verified via 10-item post-reading MCQ).
+  - **Part 08: Demonstrating ability to translate dense history into engaging teaching/writing**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Demonstrating ability to translate dense history into engaging teaching/writing; Empirical evidence, operationalization, and real-world application of Demonstrating ability to translate dense history into engaging teaching/writing
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Demonstrating ability to translate dense history into engaging teaching/writing* (verified via 10-item post-reading MCQ).
+  - **Part 09: Synthesizing open-science lessons with humanistic and liberationist ethics**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Synthesizing open-science lessons with humanistic and liberationist ethics; Empirical evidence, operationalization, and real-world application of Synthesizing open-science lessons with humanistic and liberationist ethics
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Synthesizing open-science lessons with humanistic and liberationist ethics* (verified via 10-item post-reading MCQ).
+  - **Part 10: Addressing critical peer questions on historiographical and philosophical rigor**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Addressing critical peer questions on historiographical and philosophical rigor; Empirical evidence, operationalization, and real-world application of Addressing critical peer questions on historiographical and philosophical rigor
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Addressing critical peer questions on historiographical and philosophical rigor* (verified via 10-item post-reading MCQ).
+  - **Part 11: Proposing concrete reforms for psychological education and publishing**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Proposing concrete reforms for psychological education and publishing; Empirical evidence, operationalization, and real-world application of Proposing concrete reforms for psychological education and publishing
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Proposing concrete reforms for psychological education and publishing* (verified via 10-item post-reading MCQ).
+  - **Part 12: Outlining a lifelong commitment to intellectual honesty and curiosity**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Outlining a lifelong commitment to intellectual honesty and curiosity; Empirical evidence, operationalization, and real-world application of Outlining a lifelong commitment to intellectual honesty and curiosity
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Outlining a lifelong commitment to intellectual honesty and curiosity* (verified via 10-item post-reading MCQ).
+  - **Part 13: Final review of archival, comparative, and theoretical capstone works**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Final review of archival, comparative, and theoretical capstone works; Empirical evidence, operationalization, and real-world application of Final review of archival, comparative, and theoretical capstone works
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Final review of archival, comparative, and theoretical capstone works* (verified via 10-item post-reading MCQ).
+  - **Part 14: Peer-reviewing fellow scholars' integrative frameworks**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Peer-reviewing fellow scholars' integrative frameworks; Empirical evidence, operationalization, and real-world application of Peer-reviewing fellow scholars' integrative frameworks
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Peer-reviewing fellow scholars' integrative frameworks* (verified via 10-item post-reading MCQ).
+  - **Part 15: Finalizing teaching, research, and public-scholarship roadmaps**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Finalizing teaching, research, and public-scholarship roadmaps; Empirical evidence, operationalization, and real-world application of Finalizing teaching, research, and public-scholarship roadmaps
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Finalizing teaching, research, and public-scholarship roadmaps* (verified via 10-item post-reading MCQ).
+  - **Part 16: Oral comprehensive examination simulation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Oral comprehensive examination simulation; Empirical evidence, operationalization, and real-world application of Oral comprehensive examination simulation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Oral comprehensive examination simulation* (verified via 10-item post-reading MCQ).
+  - **Part 17: Final comprehensive History & Systems of Psychology mastery defense**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Final comprehensive History & Systems of Psychology mastery defense; Empirical evidence, operationalization, and real-world application of Final comprehensive History & Systems of Psychology mastery defense
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Final comprehensive History & Systems of Psychology mastery defense* (verified via 10-item post-reading MCQ).
+
+## D. Progression Map
+1. **Stage 1 (Beginner — Foundations):** Establishes core definitions, historical evolution, scope, and foundational principles.
+2. **Stage 2 (Beginner to Intermediate — Conceptual Understanding):** Develops fluency in core theories, classifications, and explanatory models.
+3. **Stage 3 (Intermediate — Technical Competence):** Builds procedural mastery in assessment, experimental/analytical methods, and applied tools.
+4. **Stage 4 (Intermediate to Advanced — Advanced Knowledge):** Introduces specialized frameworks, complex interactions, and contemporary developments.
+5. **Stage 5 (Advanced — Critical Understanding):** Trains learners to interrogate assumptions, replication debates, ethical tensions, and competing paradigms.
+6. **Stage 6 (Expert Development — Independent Competence):** Integrates all prior stages into original research design, complex case/system architecture, and scholarly leadership.
+
+## E. Assessment Framework
+- **Per-Part Micro-Assessment:** Every part concludes with a 10-question diagnostic MCQ (recall, conceptual differentiation, scenario application, and critical thinking) with immediate feedback and spaced-revision flagging.
+- **Unit-Level Formative Checks:** Short-answer syntheses, methodological error-spotting drills, and applied case formulations.
+- **Stage-Level Summative Evaluations:** Cumulative mixed-format exams (MCQs + structured essays + data/case critique) gating progression across Beginner, Intermediate, and Advanced tiers.
+- **Capstone Independent Project (Stage 6):** Original research proposal, psychometric/statistical pipeline, or applied intervention blueprint defended against peer/expert critique.
+
+## F. Final Competency Profile
+Upon completing all 6 stages (30 units, 510 parts) of **History & Systems of Psychology**, the learner can:
+- Articulate the historical, philosophical, and empirical foundations of History & Systems of Psychology using precise academic terminology.
+- Compare and synthesize competing theoretical models without conflating levels of analysis.
+- Select, execute, and interpret appropriate research, quantitative, or applied methods while controlling bias and confounds.
+- Critically audit published literature for methodological rigor, generalizability, cultural fairness, and ethical compliance.
+- Design and defend independent scholarly, clinical, or applied projects from problem formulation through dissemination.
+
+## G. Quality Audit
+- **Foundational & Advanced Coverage:** Verified across 6 progressive stages (30 units, 510 distinct parts) with explicit Stage 1→6 scaffolding.
+- **Duplication & Sequencing Check:** All unit and part titles within the category are distinct and sequenced from foundational definitions to expert capstone synthesis.
+- **Theory-Practice Balance:** Stages 1–2 anchor theory/concepts; Stages 3–4 anchor methods/applications; Stages 5–6 anchor critique/independent execution.
+- **Limitations & Specialist Prerequisites:** Stage 5–6 quantitative, neurobiological, or clinical units assume mastery of Stage 3–4 methods and may benefit from parallel practice in Research Methodology and Psychological Statistics.

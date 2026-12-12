@@ -1,0 +1,2548 @@
+# Social Psychology — Master Academic Syllabus
+
+## A. Curriculum Overview
+- **Subject Name:** Social Psychology
+- **Academic Scope:** Social cognition, attitudes, persuasion, conformity, group dynamics, intergroup relations, prosociality, attraction, and cultural social psychology.
+- **Intended Learner Level:** Undergraduate to Doctoral / Applied Social (progressive 6-stage mastery)
+- **Overall Purpose:** Build progressive mastery in Social Psychology from foundational definitions and historical roots through theoretical frameworks, technical/methodological competence, advanced specialization, critical evaluation, and independent research or professional application.
+- **Prerequisites:** Stage 1 requires no prior specialist background beyond general academic literacy; Stages 2–6 sequentially require mastery of preceding stages.
+- **Learning Philosophy:** Spiral, mastery-oriented progression pairing conceptual depth, technical operationalization, critical debate analysis, and 10-question active-recall verification after every part.
+- **Total Stages and Units:** 6 Stages | 30 Units | 510 Parts
+
+## B. Curriculum Roadmap
+### Stage 1: Foundations, the Social Self, and Social Perception (Beginner | Foundations)
+*Definitions, historical evolution, core terminology, scope, and foundational principles.*
+- **Unit 1:** Foundations and History of Social Psychology (17 parts)
+- **Unit 2:** The Social Self, Self-Knowledge, and Self-Esteem (17 parts)
+- **Unit 3:** Social Perception and Attribution Theories (17 parts)
+- **Unit 4:** Social Cognition: Heuristics, Schemas, and Dual Processes (17 parts)
+- **Unit 5:** Attitudes, Behavior, and Cognitive Dissonance (17 parts)
+
+### Stage 2: Influence, Group Dynamics, Prejudice, and Prosociality (Beginner to intermediate | Conceptual Understanding)
+*Core theories, classifications, mechanisms, and foundational analytical frameworks.*
+- **Unit 6:** Persuasion and Attitude Change (17 parts)
+- **Unit 7:** Social Influence: Conformity, Compliance, and Obedience (17 parts)
+- **Unit 8:** Group Processes and Collective Behavior (17 parts)
+- **Unit 9:** Prejudice, Stereotyping, and Discrimination (17 parts)
+- **Unit 10:** Prosocial Behavior and Helping (17 parts)
+
+### Stage 3: Aggression, Relationships, Culture, and Evolutionary/Neural Bases (Intermediate | Technical Competence)
+*Research/clinical/applied methods, measurement tools, procedures, and structured applications.*
+- **Unit 11:** Aggression and Intergroup Violence (17 parts)
+- **Unit 12:** Interpersonal Attraction and Close Relationships (17 parts)
+- **Unit 13:** Cultural Social Psychology (17 parts)
+- **Unit 14:** Social Neuroscience (17 parts)
+- **Unit 15:** Evolutionary Social Psychology (17 parts)
+
+### Stage 4: Morality, Power, Communication, and Applied Domains (Intermediate to advanced | Advanced Knowledge)
+*Specialized models, complex interactions, contemporary empirical developments, and advanced methods.*
+- **Unit 16:** Morality, Justice, and Fairness (17 parts)
+- **Unit 17:** Power, Status, and Social Hierarchy (17 parts)
+- **Unit 18:** Language, Communication, and Media in Social Life (17 parts)
+- **Unit 19:** Social Identity, Collective Action, and Intergroup Relations (17 parts)
+- **Unit 20:** Social Psychology and Law, Health, and Sustainability (17 parts)
+
+### Stage 5: Advanced Theory, Measurement, and Computational Social Science (Advanced | Critical Understanding)
+*Theoretical debates, methodological limitations, replication/validity controversies, and competing paradigms.*
+- **Unit 21:** Advanced Attitudes, Implicit Bias, and Measurement (17 parts)
+- **Unit 22:** Political Psychology and Ideological Polarization (17 parts)
+- **Unit 23:** Computational and Network Social Psychology (17 parts)
+- **Unit 24:** Self-Regulation, Goals, and Motivation (17 parts)
+- **Unit 25:** Interpersonal Synchrony, Dyads, and Groups (17 parts)
+
+### Stage 6: Stigma, Existentialism, Methodology, and Field Scale-Up (Expert development | Independent Competence)
+*Original research design, professional/clinical execution, synthesis, and capstone problem-solving.*
+- **Unit 26:** Stigma, Marginalization, and Health Equity (17 parts)
+- **Unit 27:** Religion, Ritual, and Existential Social Psychology (17 parts)
+- **Unit 28:** Behavioral Economics and Social Preferences (17 parts)
+- **Unit 29:** Methodology, Replication, and Reform in Social Psychology (17 parts)
+- **Unit 30:** Applied Social Psychology and Field Interventions (17 parts)
+
+## C. Detailed Syllabus
+### Unit 1: Foundations and History of Social Psychology
+- **Stage & Progression:** Stage 1 (Foundations, the Social Self, and Social Perception — Beginner / Foundations)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Foundations and History of Social Psychology* within Social Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** None (entry-level foundational unit).
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Foundations and History of Social Psychology* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world social psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 1 (where applicable). Feeds directly into Unit 2.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Allport's definition: actual, imagined, or implied presence of others**
+    - *Topics:* Allport's definition; Applied & methodological implications of allport's definition
+    - *Subtopics:* actual; imagined; or implied presence of others
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Allport's definition: actual, imagined, or implied presence of others* (verified via 10-item post-reading MCQ).
+  - **Part 02: Triplett (1898) social facilitation and Ringelmann (1913) loafing**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Triplett (1898) social facilitation and Ringelmann (1913) loafing; Empirical evidence, operationalization, and real-world application of Triplett (1898) social facilitation and Ringelmann (1913) loafing
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Triplett (1898) social facilitation and Ringelmann (1913) loafing* (verified via 10-item post-reading MCQ).
+  - **Part 03: McDougall vs. Ross (1908) and Floyd Allport's experimental individualism**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of McDougall vs. Ross (1908) and Floyd Allport's experimental individualism; Empirical evidence, operationalization, and real-world application of McDougall vs. Ross (1908) and Floyd Allport's experimental individualism
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *McDougall vs. Ross (1908) and Floyd Allport's experimental individualism* (verified via 10-item post-reading MCQ).
+  - **Part 04: Kurt Lewin's field theory: B = f(P, E) and action research**
+    - *Topics:* Kurt Lewin's field theory; Applied & methodological implications of kurt lewin's field theory
+    - *Subtopics:* B = f(P; E); action research
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Kurt Lewin's field theory: B = f(P, E) and action research* (verified via 10-item post-reading MCQ).
+  - **Part 05: WWII impact: conformity, authoritarianism, persuasion, group dynamics**
+    - *Topics:* WWII impact; Applied & methodological implications of wwii impact
+    - *Subtopics:* conformity; authoritarianism; persuasion; group dynamics
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *WWII impact: conformity, authoritarianism, persuasion, group dynamics* (verified via 10-item post-reading MCQ).
+  - **Part 06: Attribution and social cognition revolutions (1970s–1980s)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Attribution and social cognition revolutions (1970s–1980s); Empirical evidence, operationalization, and real-world application of Attribution and social cognition revolutions (1970s–1980s)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Attribution and social cognition revolutions (1970s–1980s)* (verified via 10-item post-reading MCQ).
+  - **Part 07: Cultural, evolutionary, and social neuroscience turns**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cultural, evolutionary, and social neuroscience turns; Empirical evidence, operationalization, and real-world application of Cultural, evolutionary, and social neuroscience turns
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cultural, evolutionary, and social neuroscience turns* (verified via 10-item post-reading MCQ).
+  - **Part 08: Power of the situation vs. subjective construal (Ross & Nisbett)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Power of the situation vs. subjective construal (Ross & Nisbett); Empirical evidence, operationalization, and real-world application of Power of the situation vs. subjective construal (Ross & Nisbett)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Power of the situation vs. subjective construal (Ross & Nisbett)* (verified via 10-item post-reading MCQ).
+  - **Part 09: Naive realism and false consensus effect**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Naive realism and false consensus effect; Empirical evidence, operationalization, and real-world application of Naive realism and false consensus effect
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Naive realism and false consensus effect* (verified via 10-item post-reading MCQ).
+  - **Part 10: Hindsight bias ('I knew it all along') vs. empirical falsifiability**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Hindsight bias ('I knew it all along') vs. empirical falsifiability; Empirical evidence, operationalization, and real-world application of Hindsight bias ('I knew it all along') vs. empirical falsifiability
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Hindsight bias ('I knew it all along') vs. empirical falsifiability* (verified via 10-item post-reading MCQ).
+  - **Part 11: Experimental vs. correlational vs. field methods in social psychology**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Experimental vs. correlational vs. field methods in social psychology; Empirical evidence, operationalization, and real-world application of Experimental vs. correlational vs. field methods in social psychology
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Experimental vs. correlational vs. field methods in social psychology* (verified via 10-item post-reading MCQ).
+  - **Part 12: Experimental realism vs. mundane realism**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Experimental realism vs. mundane realism; Empirical evidence, operationalization, and real-world application of Experimental realism vs. mundane realism
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Experimental realism vs. mundane realism* (verified via 10-item post-reading MCQ).
+  - **Part 13: Cover stories, confederates, and deception ethics**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cover stories, confederates, and deception ethics; Empirical evidence, operationalization, and real-world application of Cover stories, confederates, and deception ethics
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cover stories, confederates, and deception ethics* (verified via 10-item post-reading MCQ).
+  - **Part 14: Institutional Review Boards (IRB) and debriefing (dehoaxing/desensitizing)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Institutional Review Boards (IRB) and debriefing (dehoaxing/desensitizing); Empirical evidence, operationalization, and real-world application of Institutional Review Boards (IRB) and debriefing (dehoaxing/desensitizing)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Institutional Review Boards (IRB) and debriefing (dehoaxing/desensitizing)* (verified via 10-item post-reading MCQ).
+  - **Part 15: Replication crisis in social priming (Bem, Bargh, Many Labs)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Replication crisis in social priming (Bem, Bargh, Many Labs); Empirical evidence, operationalization, and real-world application of Replication crisis in social priming (Bem, Bargh, Many Labs)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Replication crisis in social priming (Bem, Bargh, Many Labs)* (verified via 10-item post-reading MCQ).
+  - **Part 16: Open science reforms: preregistration, registered reports, power**
+    - *Topics:* Open science reforms; Applied & methodological implications of open science reforms
+    - *Subtopics:* preregistration; registered reports; power
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Open science reforms: preregistration, registered reports, power* (verified via 10-item post-reading MCQ).
+  - **Part 17: Global collaborative consortia (Psychological Science Accelerator)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Global collaborative consortia (Psychological Science Accelerator); Empirical evidence, operationalization, and real-world application of Global collaborative consortia (Psychological Science Accelerator)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Global collaborative consortia (Psychological Science Accelerator)* (verified via 10-item post-reading MCQ).
+
+### Unit 2: The Social Self, Self-Knowledge, and Self-Esteem
+- **Stage & Progression:** Stage 1 (Foundations, the Social Self, and Social Perception — Beginner / Foundations)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *The Social Self, Self-Knowledge, and Self-Esteem* within Social Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 1 and mastery of earlier Stage 1–1 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *The Social Self, Self-Knowledge, and Self-Esteem* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world social psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 1 (where applicable). Feeds directly into Unit 3.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Origins of self-awareness: mirror self-recognition and medial PFC**
+    - *Topics:* Origins of self-awareness; Applied & methodological implications of origins of self-awareness
+    - *Subtopics:* mirror self-recognition; medial PFC
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Origins of self-awareness: mirror self-recognition and medial PFC* (verified via 10-item post-reading MCQ).
+  - **Part 02: Self-concept clarity, self-schemas, and working self-concept**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Self-concept clarity, self-schemas, and working self-concept; Empirical evidence, operationalization, and real-world application of Self-concept clarity, self-schemas, and working self-concept
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Self-concept clarity, self-schemas, and working self-concept* (verified via 10-item post-reading MCQ).
+  - **Part 03: Self-complexity (Linville) and affective spillover**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Self-complexity (Linville) and affective spillover; Empirical evidence, operationalization, and real-world application of Self-complexity (Linville) and affective spillover
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Self-complexity (Linville) and affective spillover* (verified via 10-item post-reading MCQ).
+  - **Part 04: Introspection limits: Nisbett & Wilson's telling-more-than-we-can-know**
+    - *Topics:* Introspection limits; Applied & methodological implications of introspection limits
+    - *Subtopics:* Nisbett & Wilson's telling-more-than-we-can-know; Empirical evidence and boundary conditions of introspection limits
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Introspection limits: Nisbett & Wilson's telling-more-than-we-can-know* (verified via 10-item post-reading MCQ).
+  - **Part 05: Affective forecasting errors: impact bias, focalism, immune neglect**
+    - *Topics:* Affective forecasting errors; Applied & methodological implications of affective forecasting errors
+    - *Subtopics:* impact bias; focalism; immune neglect
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Affective forecasting errors: impact bias, focalism, immune neglect* (verified via 10-item post-reading MCQ).
+  - **Part 06: Bem's Self-Perception Theory and overjustification effect**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Bem's Self-Perception Theory and overjustification effect; Empirical evidence, operationalization, and real-world application of Bem's Self-Perception Theory and overjustification effect
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Bem's Self-Perception Theory and overjustification effect* (verified via 10-item post-reading MCQ).
+  - **Part 07: Festinger's Social Comparison Theory: upward vs. downward comparison**
+    - *Topics:* Festinger's Social Comparison Theory; Applied & methodological implications of festinger's social comparison theory
+    - *Subtopics:* upward; . downward comparison
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Festinger's Social Comparison Theory: upward vs. downward comparison* (verified via 10-item post-reading MCQ).
+  - **Part 08: Cooley's looking-glass self and reflected appraisals**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cooley's looking-glass self and reflected appraisals; Empirical evidence, operationalization, and real-world application of Cooley's looking-glass self and reflected appraisals
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cooley's looking-glass self and reflected appraisals* (verified via 10-item post-reading MCQ).
+  - **Part 09: Self-discrepancy theory (Higgins): actual, ideal, ought selves**
+    - *Topics:* Self-discrepancy theory (Higgins); Applied & methodological implications of self-discrepancy theory (higgins)
+    - *Subtopics:* actual; ideal; ought selves
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Self-discrepancy theory (Higgins): actual, ideal, ought selves* (verified via 10-item post-reading MCQ).
+  - **Part 10: Self-esteem: sociometer theory (Leary) vs. terror management theory**
+    - *Topics:* Self-esteem; Applied & methodological implications of self-esteem
+    - *Subtopics:* sociometer theory (Leary); . terror management theory
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Self-esteem: sociometer theory (Leary) vs. terror management theory* (verified via 10-item post-reading MCQ).
+  - **Part 11: Contingencies of self-worth (Crocker & Wolfe)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Contingencies of self-worth (Crocker & Wolfe); Empirical evidence, operationalization, and real-world application of Contingencies of self-worth (Crocker & Wolfe)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Contingencies of self-worth (Crocker & Wolfe)* (verified via 10-item post-reading MCQ).
+  - **Part 12: Narcissism (grandiose vs. vulnerable) vs. healthy high self-esteem**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Narcissism (grandiose vs. vulnerable) vs. healthy high self-esteem; Empirical evidence, operationalization, and real-world application of Narcissism (grandiose vs. vulnerable) vs. healthy high self-esteem
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Narcissism (grandiose vs. vulnerable) vs. healthy high self-esteem* (verified via 10-item post-reading MCQ).
+  - **Part 13: Self-serving biases: better-than-average, unrealistic optimism**
+    - *Topics:* Self-serving biases; Applied & methodological implications of self-serving biases
+    - *Subtopics:* better-than-average; unrealistic optimism
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Self-serving biases: better-than-average, unrealistic optimism* (verified via 10-item post-reading MCQ).
+  - **Part 14: Self-handicapping (behavioral vs. claimed) and sandbagging**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Self-handicapping (behavioral vs. claimed) and sandbagging; Empirical evidence, operationalization, and real-world application of Self-handicapping (behavioral vs. claimed) and sandbagging
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Self-handicapping (behavioral vs. claimed) and sandbagging* (verified via 10-item post-reading MCQ).
+  - **Part 15: Self-monitoring (Snyder): high vs. low self-monitors**
+    - *Topics:* Self-monitoring (Snyder); Applied & methodological implications of self-monitoring (snyder)
+    - *Subtopics:* high; . low self-monitors
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Self-monitoring (Snyder): high vs. low self-monitors* (verified via 10-item post-reading MCQ).
+  - **Part 16: Impression management, ingratiation, and Goffman's dramaturgy**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Impression management, ingratiation, and Goffman's dramaturgy; Empirical evidence, operationalization, and real-world application of Impression management, ingratiation, and Goffman's dramaturgy
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Impression management, ingratiation, and Goffman's dramaturgy* (verified via 10-item post-reading MCQ).
+  - **Part 17: Cross-cultural self-enhancement vs. East Asian self-criticism**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cross-cultural self-enhancement vs. East Asian self-criticism; Empirical evidence, operationalization, and real-world application of Cross-cultural self-enhancement vs. East Asian self-criticism
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cross-cultural self-enhancement vs. East Asian self-criticism* (verified via 10-item post-reading MCQ).
+
+### Unit 3: Social Perception and Attribution Theories
+- **Stage & Progression:** Stage 1 (Foundations, the Social Self, and Social Perception — Beginner / Foundations)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Social Perception and Attribution Theories* within Social Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 2 and mastery of earlier Stage 1–1 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Social Perception and Attribution Theories* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world social psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 2 (where applicable). Feeds directly into Unit 4.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Thin-slicing (Ambady) and accuracy vs. overconfidence in snap judgments**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Thin-slicing (Ambady) and accuracy vs. overconfidence in snap judgments; Empirical evidence, operationalization, and real-world application of Thin-slicing (Ambady) and accuracy vs. overconfidence in snap judgments
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Thin-slicing (Ambady) and accuracy vs. overconfidence in snap judgments* (verified via 10-item post-reading MCQ).
+  - **Part 02: Nonverbal channels: facial expressions, gaze, posture, vocalics**
+    - *Topics:* Nonverbal channels; Applied & methodological implications of nonverbal channels
+    - *Subtopics:* facial expressions; gaze; posture; vocalics
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Nonverbal channels: facial expressions, gaze, posture, vocalics* (verified via 10-item post-reading MCQ).
+  - **Part 03: Darwinian universality vs. cultural dialects in emotion recognition**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Darwinian universality vs. cultural dialects in emotion recognition; Empirical evidence, operationalization, and real-world application of Darwinian universality vs. cultural dialects in emotion recognition
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Darwinian universality vs. cultural dialects in emotion recognition* (verified via 10-item post-reading MCQ).
+  - **Part 04: Microexpressions and deception detection accuracy (near chance)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Microexpressions and deception detection accuracy (near chance); Empirical evidence, operationalization, and real-world application of Microexpressions and deception detection accuracy (near chance)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Microexpressions and deception detection accuracy (near chance)* (verified via 10-item post-reading MCQ).
+  - **Part 05: Asch's central vs. peripheral traits (warm/cold) and primacy effect**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Asch's central vs. peripheral traits (warm/cold) and primacy effect; Empirical evidence, operationalization, and real-world application of Asch's central vs. peripheral traits (warm/cold) and primacy effect
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Asch's central vs. peripheral traits (warm/cold) and primacy effect* (verified via 10-item post-reading MCQ).
+  - **Part 06: Implicit personality theories and halo effect**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Implicit personality theories and halo effect; Empirical evidence, operationalization, and real-world application of Implicit personality theories and halo effect
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Implicit personality theories and halo effect* (verified via 10-item post-reading MCQ).
+  - **Part 07: Heider's naive psychology: internal (dispositional) vs. external (situational)**
+    - *Topics:* Heider's naive psychology; Applied & methodological implications of heider's naive psychology
+    - *Subtopics:* internal (dispositional); . external (situational)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Heider's naive psychology: internal (dispositional) vs. external (situational)* (verified via 10-item post-reading MCQ).
+  - **Part 08: Jones and Davis's Correspondent Inference Theory (noncommon effects, social desirability)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Jones and Davis's Correspondent Inference Theory (noncommon effects, social desirability); Empirical evidence, operationalization, and real-world application of Jones and Davis's Correspondent Inference Theory (noncommon effects, social desirability)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Jones and Davis's Correspondent Inference Theory (noncommon effects, social desirability)* (verified via 10-item post-reading MCQ).
+  - **Part 09: Kelley's Covariation Model: consensus, distinctiveness, consistency**
+    - *Topics:* Kelley's Covariation Model; Applied & methodological implications of kelley's covariation model
+    - *Subtopics:* consensus; distinctiveness; consistency
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Kelley's Covariation Model: consensus, distinctiveness, consistency* (verified via 10-item post-reading MCQ).
+  - **Part 10: Discounting and augmentation principles in causal attribution**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Discounting and augmentation principles in causal attribution; Empirical evidence, operationalization, and real-world application of Discounting and augmentation principles in causal attribution
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Discounting and augmentation principles in causal attribution* (verified via 10-item post-reading MCQ).
+  - **Part 11: Fundamental Attribution Error / Correspondence Bias (Jones & Harris)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Fundamental Attribution Error / Correspondence Bias (Jones & Harris); Empirical evidence, operationalization, and real-world application of Fundamental Attribution Error / Correspondence Bias (Jones & Harris)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Fundamental Attribution Error / Correspondence Bias (Jones & Harris)* (verified via 10-item post-reading MCQ).
+  - **Part 12: Gilbert's two-stage attribution model: automatic disposition, effortful correction**
+    - *Topics:* Gilbert's two-stage attribution model; Applied & methodological implications of gilbert's two-stage attribution model
+    - *Subtopics:* automatic disposition; effortful correction
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Gilbert's two-stage attribution model: automatic disposition, effortful correction* (verified via 10-item post-reading MCQ).
+  - **Part 13: Actor-observer asymmetry and visual salience explanations (Storms)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Actor-observer asymmetry and visual salience explanations (Storms); Empirical evidence, operationalization, and real-world application of Actor-observer asymmetry and visual salience explanations (Storms)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Actor-observer asymmetry and visual salience explanations (Storms)* (verified via 10-item post-reading MCQ).
+  - **Part 14: Cross-cultural attribution: holistic East Asian vs. analytic Western (Morris & Peng)**
+    - *Topics:* Cross-cultural attribution; Applied & methodological implications of cross-cultural attribution
+    - *Subtopics:* holistic East Asian; . analytic Western (Morris & Peng)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cross-cultural attribution: holistic East Asian vs. analytic Western (Morris & Peng)* (verified via 10-item post-reading MCQ).
+  - **Part 15: Defensive attribution and Lerner's Belief in a Just World**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Defensive attribution and Lerner's Belief in a Just World; Empirical evidence, operationalization, and real-world application of Defensive attribution and Lerner's Belief in a Just World
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Defensive attribution and Lerner's Belief in a Just World* (verified via 10-item post-reading MCQ).
+  - **Part 16: Self-fulfilling prophecy and Rosenthal's Pygmalion in the classroom**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Self-fulfilling prophecy and Rosenthal's Pygmalion in the classroom; Empirical evidence, operationalization, and real-world application of Self-fulfilling prophecy and Rosenthal's Pygmalion in the classroom
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Self-fulfilling prophecy and Rosenthal's Pygmalion in the classroom* (verified via 10-item post-reading MCQ).
+  - **Part 17: Behavioral confirmation in dyadic interviews (Snyder, Tanke, & Berscheid)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Behavioral confirmation in dyadic interviews (Snyder, Tanke, & Berscheid); Empirical evidence, operationalization, and real-world application of Behavioral confirmation in dyadic interviews (Snyder, Tanke, & Berscheid)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Behavioral confirmation in dyadic interviews (Snyder, Tanke, & Berscheid)* (verified via 10-item post-reading MCQ).
+
+### Unit 4: Social Cognition: Heuristics, Schemas, and Dual Processes
+- **Stage & Progression:** Stage 1 (Foundations, the Social Self, and Social Perception — Beginner / Foundations)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Social Cognition: Heuristics, Schemas, and Dual Processes* within Social Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 3 and mastery of earlier Stage 1–1 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Social Cognition: Heuristics, Schemas, and Dual Processes* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world social psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 3 (where applicable). Feeds directly into Unit 5.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Cognitive miser vs. motivated tactician vs. activated actor models**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cognitive miser vs. motivated tactician vs. activated actor models; Empirical evidence, operationalization, and real-world application of Cognitive miser vs. motivated tactician vs. activated actor models
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cognitive miser vs. motivated tactician vs. activated actor models* (verified via 10-item post-reading MCQ).
+  - **Part 02: Schemas: person, self, role, and event schemas (scripts)**
+    - *Topics:* Schemas; Applied & methodological implications of schemas
+    - *Subtopics:* person; self; role; event schemas (scripts)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Schemas: person, self, role, and event schemas (scripts)* (verified via 10-item post-reading MCQ).
+  - **Part 03: Schema-driven memory: perseverance, reconstruction, expectancy-congruent recall**
+    - *Topics:* Schema-driven memory; Applied & methodological implications of schema-driven memory
+    - *Subtopics:* perseverance; reconstruction; expectancy-congruent recall
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Schema-driven memory: perseverance, reconstruction, expectancy-congruent recall* (verified via 10-item post-reading MCQ).
+  - **Part 04: Accessibility, chronic accessibility, and priming (Higgins's Donald)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Accessibility, chronic accessibility, and priming (Higgins's Donald); Empirical evidence, operationalization, and real-world application of Accessibility, chronic accessibility, and priming (Higgins's Donald)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Accessibility, chronic accessibility, and priming (Higgins's Donald)* (verified via 10-item post-reading MCQ).
+  - **Part 05: Automaticity vs. controlled processing (Bargh's four horsemen)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Automaticity vs. controlled processing (Bargh's four horsemen); Empirical evidence, operationalization, and real-world application of Automaticity vs. controlled processing (Bargh's four horsemen)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Automaticity vs. controlled processing (Bargh's four horsemen)* (verified via 10-item post-reading MCQ).
+  - **Part 06: Availability heuristic and ease-of-retrieval paradigm**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Availability heuristic and ease-of-retrieval paradigm; Empirical evidence, operationalization, and real-world application of Availability heuristic and ease-of-retrieval paradigm
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Availability heuristic and ease-of-retrieval paradigm* (verified via 10-item post-reading MCQ).
+  - **Part 07: Representativeness heuristic, base-rate fallacy, conjunction fallacy**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Representativeness heuristic, base-rate fallacy, conjunction fallacy; Empirical evidence, operationalization, and real-world application of Representativeness heuristic, base-rate fallacy, conjunction fallacy
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Representativeness heuristic, base-rate fallacy, conjunction fallacy* (verified via 10-item post-reading MCQ).
+  - **Part 08: Anchoring and adjustment in social and legal estimates**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Anchoring and adjustment in social and legal estimates; Empirical evidence, operationalization, and real-world application of Anchoring and adjustment in social and legal estimates
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Anchoring and adjustment in social and legal estimates* (verified via 10-item post-reading MCQ).
+  - **Part 09: Illusory correlation (Hamilton & Gifford) and minority stereotype formation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Illusory correlation (Hamilton & Gifford) and minority stereotype formation; Empirical evidence, operationalization, and real-world application of Illusory correlation (Hamilton & Gifford) and minority stereotype formation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Illusory correlation (Hamilton & Gifford) and minority stereotype formation* (verified via 10-item post-reading MCQ).
+  - **Part 10: Base-rate neglect and regression-to-the-mean illusions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Base-rate neglect and regression-to-the-mean illusions; Empirical evidence, operationalization, and real-world application of Base-rate neglect and regression-to-the-mean illusions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Base-rate neglect and regression-to-the-mean illusions* (verified via 10-item post-reading MCQ).
+  - **Part 11: Counterfactual thinking and emotional amplification (bronze vs. silver medalists)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Counterfactual thinking and emotional amplification (bronze vs. silver medalists); Empirical evidence, operationalization, and real-world application of Counterfactual thinking and emotional amplification (bronze vs. silver medalists)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Counterfactual thinking and emotional amplification (bronze vs. silver medalists)* (verified via 10-item post-reading MCQ).
+  - **Part 12: Mood-congruent memory and affect-as-information (Schwarz & Clore)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Mood-congruent memory and affect-as-information (Schwarz & Clore); Empirical evidence, operationalization, and real-world application of Mood-congruent memory and affect-as-information (Schwarz & Clore)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mood-congruent memory and affect-as-information (Schwarz & Clore)* (verified via 10-item post-reading MCQ).
+  - **Part 13: Embodied social cognition: temperature, weight, posture metaphors & replication debates**
+    - *Topics:* Embodied social cognition; Applied & methodological implications of embodied social cognition
+    - *Subtopics:* temperature; weight; posture metaphors & replication debates
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Embodied social cognition: temperature, weight, posture metaphors & replication debates* (verified via 10-item post-reading MCQ).
+  - **Part 14: Mental control and Wegner's Ironic Process Theory ('white bear')**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Mental control and Wegner's Ironic Process Theory ('white bear'); Empirical evidence, operationalization, and real-world application of Mental control and Wegner's Ironic Process Theory ('white bear')
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mental control and Wegner's Ironic Process Theory ('white bear')* (verified via 10-item post-reading MCQ).
+  - **Part 15: Motivated reasoning, confirmation bias, and myside bias**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Motivated reasoning, confirmation bias, and myside bias; Empirical evidence, operationalization, and real-world application of Motivated reasoning, confirmation bias, and myside bias
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Motivated reasoning, confirmation bias, and myside bias* (verified via 10-item post-reading MCQ).
+  - **Part 16: Need for cognition vs. need for cognitive closure**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Need for cognition vs. need for cognitive closure; Empirical evidence, operationalization, and real-world application of Need for cognition vs. need for cognitive closure
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Need for cognition vs. need for cognitive closure* (verified via 10-item post-reading MCQ).
+  - **Part 17: Dual-process models in social judgment: System 1 vs. System 2**
+    - *Topics:* Dual-process models in social judgment; Applied & methodological implications of dual-process models in social judgment
+    - *Subtopics:* System 1; . System 2
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Dual-process models in social judgment: System 1 vs. System 2* (verified via 10-item post-reading MCQ).
+
+### Unit 5: Attitudes, Behavior, and Cognitive Dissonance
+- **Stage & Progression:** Stage 1 (Foundations, the Social Self, and Social Perception — Beginner / Foundations)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Attitudes, Behavior, and Cognitive Dissonance* within Social Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 4 and mastery of earlier Stage 1–1 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Attitudes, Behavior, and Cognitive Dissonance* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world social psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 4 (where applicable). Feeds directly into Unit 6.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Tripartite (ABC) model of attitudes: affect, behavior, cognition**
+    - *Topics:* Tripartite (ABC) model of attitudes; Applied & methodological implications of tripartite (abc) model of attitudes
+    - *Subtopics:* affect; behavior; cognition
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Tripartite (ABC) model of attitudes: affect, behavior, cognition* (verified via 10-item post-reading MCQ).
+  - **Part 02: Measurement: Likert, semantic differential, Thurstone**
+    - *Topics:* Measurement; Applied & methodological implications of measurement
+    - *Subtopics:* Likert; semantic differential; Thurstone
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Measurement: Likert, semantic differential, Thurstone* (verified via 10-item post-reading MCQ).
+  - **Part 03: Implicit attitudes: IAT, AMP, evaluative priming**
+    - *Topics:* Implicit attitudes; Applied & methodological implications of implicit attitudes
+    - *Subtopics:* IAT; AMP; evaluative priming
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Implicit attitudes: IAT, AMP, evaluative priming* (verified via 10-item post-reading MCQ).
+  - **Part 04: LaPiere's 1934 hotel/restaurant study and attitude-behavior gap**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of LaPiere's 1934 hotel/restaurant study and attitude-behavior gap; Empirical evidence, operationalization, and real-world application of LaPiere's 1934 hotel/restaurant study and attitude-behavior gap
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *LaPiere's 1934 hotel/restaurant study and attitude-behavior gap* (verified via 10-item post-reading MCQ).
+  - **Part 05: Specificity (principle of compatibility — Ajzen & Fishbein)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Specificity (principle of compatibility — Ajzen & Fishbein); Empirical evidence, operationalization, and real-world application of Specificity (principle of compatibility — Ajzen & Fishbein)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Specificity (principle of compatibility — Ajzen & Fishbein)* (verified via 10-item post-reading MCQ).
+  - **Part 06: Theory of Reasoned Action and Theory of Planned Behavior (attitudes, norms, PBC)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Theory of Reasoned Action and Theory of Planned Behavior (attitudes, norms, PBC); Empirical evidence, operationalization, and real-world application of Theory of Reasoned Action and Theory of Planned Behavior (attitudes, norms, PBC)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Theory of Reasoned Action and Theory of Planned Behavior (attitudes, norms, PBC)* (verified via 10-item post-reading MCQ).
+  - **Part 07: Implementation intentions (Gollwitzer) bridging intention to action**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Implementation intentions (Gollwitzer) bridging intention to action; Empirical evidence, operationalization, and real-world application of Implementation intentions (Gollwitzer) bridging intention to action
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Implementation intentions (Gollwitzer) bridging intention to action* (verified via 10-item post-reading MCQ).
+  - **Part 08: Fazio's MODE model: motivation and opportunity as determinants**
+    - *Topics:* Fazio's MODE model; Applied & methodological implications of fazio's mode model
+    - *Subtopics:* motivation; opportunity as determinants
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Fazio's MODE model: motivation and opportunity as determinants* (verified via 10-item post-reading MCQ).
+  - **Part 09: Festinger's Cognitive Dissonance Theory (1957)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Festinger's Cognitive Dissonance Theory (1957); Empirical evidence, operationalization, and real-world application of Festinger's Cognitive Dissonance Theory (1957)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Festinger's Cognitive Dissonance Theory (1957)* (verified via 10-item post-reading MCQ).
+  - **Part 10: Festinger and Carlsmith ($1 vs. $20) insufficient justification**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Festinger and Carlsmith ($1 vs. $20) insufficient justification; Empirical evidence, operationalization, and real-world application of Festinger and Carlsmith ($1 vs. $20) insufficient justification
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Festinger and Carlsmith ($1 vs. $20) insufficient justification* (verified via 10-item post-reading MCQ).
+  - **Part 11: Post-decision dissonance and spreading of alternatives (Brehm)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Post-decision dissonance and spreading of alternatives (Brehm); Empirical evidence, operationalization, and real-world application of Post-decision dissonance and spreading of alternatives (Brehm)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Post-decision dissonance and spreading of alternatives (Brehm)* (verified via 10-item post-reading MCQ).
+  - **Part 12: Effort justification (Aronson & Mills severe initiation)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Effort justification (Aronson & Mills severe initiation); Empirical evidence, operationalization, and real-world application of Effort justification (Aronson & Mills severe initiation)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Effort justification (Aronson & Mills severe initiation)* (verified via 10-item post-reading MCQ).
+  - **Part 13: Hypocrisy paradigm (Stone et al.) for prosocial behavior**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Hypocrisy paradigm (Stone et al.) for prosocial behavior; Empirical evidence, operationalization, and real-world application of Hypocrisy paradigm (Stone et al.) for prosocial behavior
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Hypocrisy paradigm (Stone et al.) for prosocial behavior* (verified via 10-item post-reading MCQ).
+  - **Part 14: Self-affirmation theory (Steele) and self-consistency (Aronson) revisions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Self-affirmation theory (Steele) and self-consistency (Aronson) revisions; Empirical evidence, operationalization, and real-world application of Self-affirmation theory (Steele) and self-consistency (Aronson) revisions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Self-affirmation theory (Steele) and self-consistency (Aronson) revisions* (verified via 10-item post-reading MCQ).
+  - **Part 15: New Look model (Cooper & Fazio): aversive consequences + responsibility**
+    - *Topics:* New Look model (Cooper & Fazio); Applied & methodological implications of new look model (cooper & fazio)
+    - *Subtopics:* aversive consequences + responsibility; Empirical evidence and boundary conditions of new look model (cooper & fazio)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *New Look model (Cooper & Fazio): aversive consequences + responsibility* (verified via 10-item post-reading MCQ).
+  - **Part 16: Self-perception vs. cognitive dissonance physiological arousal proof (Zanna & Cooper)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Self-perception vs. cognitive dissonance physiological arousal proof (Zanna & Cooper); Empirical evidence, operationalization, and real-world application of Self-perception vs. cognitive dissonance physiological arousal proof (Zanna & Cooper)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Self-perception vs. cognitive dissonance physiological arousal proof (Zanna & Cooper)* (verified via 10-item post-reading MCQ).
+  - **Part 17: Cross-cultural variations in dissonance (personal vs. interpersonal choices)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cross-cultural variations in dissonance (personal vs. interpersonal choices); Empirical evidence, operationalization, and real-world application of Cross-cultural variations in dissonance (personal vs. interpersonal choices)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cross-cultural variations in dissonance (personal vs. interpersonal choices)* (verified via 10-item post-reading MCQ).
+
+### Unit 6: Persuasion and Attitude Change
+- **Stage & Progression:** Stage 2 (Influence, Group Dynamics, Prejudice, and Prosociality — Beginner to intermediate / Conceptual Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Persuasion and Attitude Change* within Social Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 5 and mastery of earlier Stage 1–2 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Persuasion and Attitude Change* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world social psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 5 (where applicable). Feeds directly into Unit 7.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Yale Attitude Change Approach: who says what to whom**
+    - *Topics:* Yale Attitude Change Approach; Applied & methodological implications of yale attitude change approach
+    - *Subtopics:* who says what to whom; Empirical evidence and boundary conditions of yale attitude change approach
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Yale Attitude Change Approach: who says what to whom* (verified via 10-item post-reading MCQ).
+  - **Part 02: Source credibility (expertise + trustworthiness) and sleeper effect**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Source credibility (expertise + trustworthiness) and sleeper effect; Empirical evidence, operationalization, and real-world application of Source credibility (expertise + trustworthiness) and sleeper effect
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Source credibility (expertise + trustworthiness) and sleeper effect* (verified via 10-item post-reading MCQ).
+  - **Part 03: Source attractiveness, similarity, and likability**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Source attractiveness, similarity, and likability; Empirical evidence, operationalization, and real-world application of Source attractiveness, similarity, and likability
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Source attractiveness, similarity, and likability* (verified via 10-item post-reading MCQ).
+  - **Part 04: Message factors: one-sided vs. two-sided refutational messages**
+    - *Topics:* Message factors; Applied & methodological implications of message factors
+    - *Subtopics:* one-sided; . two-sided refutational messages
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Message factors: one-sided vs. two-sided refutational messages* (verified via 10-item post-reading MCQ).
+  - **Part 05: Primacy vs. recency effects in sequential persuasive arguments**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Primacy vs. recency effects in sequential persuasive arguments; Empirical evidence, operationalization, and real-world application of Primacy vs. recency effects in sequential persuasive arguments
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Primacy vs. recency effects in sequential persuasive arguments* (verified via 10-item post-reading MCQ).
+  - **Part 06: Fear appeals, Extended Parallel Process Model (Witte), and efficacy**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Fear appeals, Extended Parallel Process Model (Witte), and efficacy; Empirical evidence, operationalization, and real-world application of Fear appeals, Extended Parallel Process Model (Witte), and efficacy
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Fear appeals, Extended Parallel Process Model (Witte), and efficacy* (verified via 10-item post-reading MCQ).
+  - **Part 07: Elaboration Likelihood Model (Petty & Cacioppo): central vs. peripheral routes**
+    - *Topics:* Elaboration Likelihood Model (Petty & Cacioppo); Applied & methodological implications of elaboration likelihood model (petty & cacioppo)
+    - *Subtopics:* central; . peripheral routes
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Elaboration Likelihood Model (Petty & Cacioppo): central vs. peripheral routes* (verified via 10-item post-reading MCQ).
+  - **Part 08: Heuristic-Systematic Model (Chaiken) and sufficiency principle**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Heuristic-Systematic Model (Chaiken) and sufficiency principle; Empirical evidence, operationalization, and real-world application of Heuristic-Systematic Model (Chaiken) and sufficiency principle
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Heuristic-Systematic Model (Chaiken) and sufficiency principle* (verified via 10-item post-reading MCQ).
+  - **Part 09: Need for cognition and personal involvement as elaboration moderators**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Need for cognition and personal involvement as elaboration moderators; Empirical evidence, operationalization, and real-world application of Need for cognition and personal involvement as elaboration moderators
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Need for cognition and personal involvement as elaboration moderators* (verified via 10-item post-reading MCQ).
+  - **Part 10: Mood effects on persuasion: positive mood as heuristic vs. processing**
+    - *Topics:* Mood effects on persuasion; Applied & methodological implications of mood effects on persuasion
+    - *Subtopics:* positive mood as heuristic; . processing
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mood effects on persuasion: positive mood as heuristic vs. processing* (verified via 10-item post-reading MCQ).
+  - **Part 11: Forewarning and McGuire's Inoculation Theory**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Forewarning and McGuire's Inoculation Theory; Empirical evidence, operationalization, and real-world application of Forewarning and McGuire's Inoculation Theory
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Forewarning and McGuire's Inoculation Theory* (verified via 10-item post-reading MCQ).
+  - **Part 12: Brehm's Psychological Reactance Theory and boomerang effects**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Brehm's Psychological Reactance Theory and boomerang effects; Empirical evidence, operationalization, and real-world application of Brehm's Psychological Reactance Theory and boomerang effects
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Brehm's Psychological Reactance Theory and boomerang effects* (verified via 10-item post-reading MCQ).
+  - **Part 13: Weak vs. strong attitudes: accessibility, certainty, ambivalence**
+    - *Topics:* Weak vs. strong attitudes; Applied & methodological implications of weak vs. strong attitudes
+    - *Subtopics:* accessibility; certainty; ambivalence
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Weak vs. strong attitudes: accessibility, certainty, ambivalence* (verified via 10-item post-reading MCQ).
+  - **Part 14: Subliminal persuasion myths vs. supraliminal framing**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Subliminal persuasion myths vs. supraliminal framing; Empirical evidence, operationalization, and real-world application of Subliminal persuasion myths vs. supraliminal framing
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Subliminal persuasion myths vs. supraliminal framing* (verified via 10-item post-reading MCQ).
+  - **Part 15: Narrative transportation and entertainment-education**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Narrative transportation and entertainment-education; Empirical evidence, operationalization, and real-world application of Narrative transportation and entertainment-education
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Narrative transportation and entertainment-education* (verified via 10-item post-reading MCQ).
+  - **Part 16: Prebunking misinformation and conspiracy narratives online**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Prebunking misinformation and conspiracy narratives online; Empirical evidence, operationalization, and real-world application of Prebunking misinformation and conspiracy narratives online
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Prebunking misinformation and conspiracy narratives online* (verified via 10-item post-reading MCQ).
+  - **Part 17: Ethical boundaries of persuasive nudging and propaganda**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ethical boundaries of persuasive nudging and propaganda; Empirical evidence, operationalization, and real-world application of Ethical boundaries of persuasive nudging and propaganda
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ethical boundaries of persuasive nudging and propaganda* (verified via 10-item post-reading MCQ).
+
+### Unit 7: Social Influence: Conformity, Compliance, and Obedience
+- **Stage & Progression:** Stage 2 (Influence, Group Dynamics, Prejudice, and Prosociality — Beginner to intermediate / Conceptual Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Social Influence: Conformity, Compliance, and Obedience* within Social Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 6 and mastery of earlier Stage 1–2 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Social Influence: Conformity, Compliance, and Obedience* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world social psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 6 (where applicable). Feeds directly into Unit 8.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Sherif's autokinetic effect and informational social influence**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Sherif's autokinetic effect and informational social influence; Empirical evidence, operationalization, and real-world application of Sherif's autokinetic effect and informational social influence
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sherif's autokinetic effect and informational social influence* (verified via 10-item post-reading MCQ).
+  - **Part 02: Norm transmission across laboratory generations (Jacobs & Campbell)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Norm transmission across laboratory generations (Jacobs & Campbell); Empirical evidence, operationalization, and real-world application of Norm transmission across laboratory generations (Jacobs & Campbell)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Norm transmission across laboratory generations (Jacobs & Campbell)* (verified via 10-item post-reading MCQ).
+  - **Part 03: Asch's line-judgment paradigm and normative social influence**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Asch's line-judgment paradigm and normative social influence; Empirical evidence, operationalization, and real-world application of Asch's line-judgment paradigm and normative social influence
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Asch's line-judgment paradigm and normative social influence* (verified via 10-item post-reading MCQ).
+  - **Part 04: Conformity moderators: group size, unanimity, one dissenter, culture**
+    - *Topics:* Conformity moderators; Applied & methodological implications of conformity moderators
+    - *Subtopics:* group size; unanimity; one dissenter; culture
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Conformity moderators: group size, unanimity, one dissenter, culture* (verified via 10-item post-reading MCQ).
+  - **Part 05: Descriptive norms vs. injunctive norms (Cialdini's Focus Theory)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Descriptive norms vs. injunctive norms (Cialdini's Focus Theory); Empirical evidence, operationalization, and real-world application of Descriptive norms vs. injunctive norms (Cialdini's Focus Theory)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Descriptive norms vs. injunctive norms (Cialdini's Focus Theory)* (verified via 10-item post-reading MCQ).
+  - **Part 06: Boomerang effect of descriptive norms and injunctive smiley-face fix (Schultz)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Boomerang effect of descriptive norms and injunctive smiley-face fix (Schultz); Empirical evidence, operationalization, and real-world application of Boomerang effect of descriptive norms and injunctive smiley-face fix (Schultz)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Boomerang effect of descriptive norms and injunctive smiley-face fix (Schultz)* (verified via 10-item post-reading MCQ).
+  - **Part 07: Moscovici's minority influence: behavioral style, consistency, conversion**
+    - *Topics:* Moscovici's minority influence; Applied & methodological implications of moscovici's minority influence
+    - *Subtopics:* behavioral style; consistency; conversion
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Moscovici's minority influence: behavioral style, consistency, conversion* (verified via 10-item post-reading MCQ).
+  - **Part 08: Social Impact Theory (Latané): strength, immediacy, number**
+    - *Topics:* Social Impact Theory (Latané); Applied & methodological implications of social impact theory (latané)
+    - *Subtopics:* strength; immediacy; number
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Social Impact Theory (Latané): strength, immediacy, number* (verified via 10-item post-reading MCQ).
+  - **Part 09: Cialdini's six compliance principles: reciprocity, commitment, social proof, authority, liking, scarcity**
+    - *Topics:* Cialdini's six compliance principles; Applied & methodological implications of cialdini's six compliance principles
+    - *Subtopics:* reciprocity; commitment; social proof; authority; liking; scarcity
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cialdini's six compliance principles: reciprocity, commitment, social proof, authority, liking, scarcity* (verified via 10-item post-reading MCQ).
+  - **Part 10: Foot-in-the-door (Freedman & Fraser) vs. Door-in-the-face (Cialdini)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Foot-in-the-door (Freedman & Fraser) vs. Door-in-the-face (Cialdini); Empirical evidence, operationalization, and real-world application of Foot-in-the-door (Freedman & Fraser) vs. Door-in-the-face (Cialdini)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Foot-in-the-door (Freedman & Fraser) vs. Door-in-the-face (Cialdini)* (verified via 10-item post-reading MCQ).
+  - **Part 11: Low-ball technique (Cialdini) and that's-not-all**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Low-ball technique (Cialdini) and that's-not-all; Empirical evidence, operationalization, and real-world application of Low-ball technique (Cialdini) and that's-not-all
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Low-ball technique (Cialdini) and that's-not-all* (verified via 10-item post-reading MCQ).
+  - **Part 12: Milgram's obedience to authority paradigm (65% shock compliance)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Milgram's obedience to authority paradigm (65% shock compliance); Empirical evidence, operationalization, and real-world application of Milgram's obedience to authority paradigm (65% shock compliance)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Milgram's obedience to authority paradigm (65% shock compliance)* (verified via 10-item post-reading MCQ).
+  - **Part 13: Milgram's proximity variations: victim closeness, authority absence, peer rebels**
+    - *Topics:* Milgram's proximity variations; Applied & methodological implications of milgram's proximity variations
+    - *Subtopics:* victim closeness; authority absence; peer rebels
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Milgram's proximity variations: victim closeness, authority absence, peer rebels* (verified via 10-item post-reading MCQ).
+  - **Part 14: Agentic state vs. engaged followership reinterpretations (Haslam & Reicher)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Agentic state vs. engaged followership reinterpretations (Haslam & Reicher); Empirical evidence, operationalization, and real-world application of Agentic state vs. engaged followership reinterpretations (Haslam & Reicher)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Agentic state vs. engaged followership reinterpretations (Haslam & Reicher)* (verified via 10-item post-reading MCQ).
+  - **Part 15: Real-world replications (Burger 2009) and Hofling hospital study**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Real-world replications (Burger 2009) and Hofling hospital study; Empirical evidence, operationalization, and real-world application of Real-world replications (Burger 2009) and Hofling hospital study
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Real-world replications (Burger 2009) and Hofling hospital study* (verified via 10-item post-reading MCQ).
+  - **Part 16: Zimbardo's Stanford Prison Experiment: demand characteristics & archival critiques**
+    - *Topics:* Zimbardo's Stanford Prison Experiment; Applied & methodological implications of zimbardo's stanford prison experiment
+    - *Subtopics:* demand characteristics & archival critiques; Empirical evidence and boundary conditions of zimbardo's stanford prison experiment
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Zimbardo's Stanford Prison Experiment: demand characteristics & archival critiques* (verified via 10-item post-reading MCQ).
+  - **Part 17: Resisting destructive authority and cultivating moral courage**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Resisting destructive authority and cultivating moral courage; Empirical evidence, operationalization, and real-world application of Resisting destructive authority and cultivating moral courage
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Resisting destructive authority and cultivating moral courage* (verified via 10-item post-reading MCQ).
+
+### Unit 8: Group Processes and Collective Behavior
+- **Stage & Progression:** Stage 2 (Influence, Group Dynamics, Prejudice, and Prosociality — Beginner to intermediate / Conceptual Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Group Processes and Collective Behavior* within Social Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 7 and mastery of earlier Stage 1–2 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Group Processes and Collective Behavior* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world social psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 7 (where applicable). Feeds directly into Unit 9.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Defining groups: interdependence, entitativity, norms, roles, cohesion**
+    - *Topics:* Defining groups; Applied & methodological implications of defining groups
+    - *Subtopics:* interdependence; entitativity; norms; roles; cohesion
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Defining groups: interdependence, entitativity, norms, roles, cohesion* (verified via 10-item post-reading MCQ).
+  - **Part 02: Social facilitation vs. social inhibition (Triplett, Zajonc's drive theory)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Social facilitation vs. social inhibition (Triplett, Zajonc's drive theory); Empirical evidence, operationalization, and real-world application of Social facilitation vs. social inhibition (Triplett, Zajonc's drive theory)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Social facilitation vs. social inhibition (Triplett, Zajonc's drive theory)* (verified via 10-item post-reading MCQ).
+  - **Part 03: Evaluation apprehension (Cottrell) and distraction-conflict (Baron)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Evaluation apprehension (Cottrell) and distraction-conflict (Baron); Empirical evidence, operationalization, and real-world application of Evaluation apprehension (Cottrell) and distraction-conflict (Baron)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evaluation apprehension (Cottrell) and distraction-conflict (Baron)* (verified via 10-item post-reading MCQ).
+  - **Part 04: Social loafing (Ringelmann; Latané clapping) and Collective Effort Model**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Social loafing (Ringelmann; Latané clapping) and Collective Effort Model; Empirical evidence, operationalization, and real-world application of Social loafing (Ringelmann; Latané clapping) and Collective Effort Model
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Social loafing (Ringelmann; Latané clapping) and Collective Effort Model* (verified via 10-item post-reading MCQ).
+  - **Part 05: Deindividuation: Le Bon, Zimbardo, Diener, and SIDE model (Reicher)**
+    - *Topics:* Deindividuation; Applied & methodological implications of deindividuation
+    - *Subtopics:* Le Bon; Zimbardo; Diener; SIDE model (Reicher)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Deindividuation: Le Bon, Zimbardo, Diener, and SIDE model (Reicher)* (verified via 10-item post-reading MCQ).
+  - **Part 06: Group polarization: persuasive arguments vs. social comparison**
+    - *Topics:* Group polarization; Applied & methodological implications of group polarization
+    - *Subtopics:* persuasive arguments; . social comparison
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Group polarization: persuasive arguments vs. social comparison* (verified via 10-item post-reading MCQ).
+  - **Part 07: Risky shift vs. cautious shift in group decision making**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Risky shift vs. cautious shift in group decision making; Empirical evidence, operationalization, and real-world application of Risky shift vs. cautious shift in group decision making
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Risky shift vs. cautious shift in group decision making* (verified via 10-item post-reading MCQ).
+  - **Part 08: Janis's Groupthink: antecedents, 8 symptoms, defective decision making**
+    - *Topics:* Janis's Groupthink; Applied & methodological implications of janis's groupthink
+    - *Subtopics:* antecedents; 8 symptoms; defective decision making
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Janis's Groupthink: antecedents, 8 symptoms, defective decision making* (verified via 10-item post-reading MCQ).
+  - **Part 09: Preventing groupthink: devil's advocate, leader silence, outside experts**
+    - *Topics:* Preventing groupthink; Applied & methodological implications of preventing groupthink
+    - *Subtopics:* devil's advocate; leader silence; outside experts
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Preventing groupthink: devil's advocate, leader silence, outside experts* (verified via 10-item post-reading MCQ).
+  - **Part 10: Hidden profile paradigm (Stasser & Titus): shared vs. unshared information bias**
+    - *Topics:* Hidden profile paradigm (Stasser & Titus); Applied & methodological implications of hidden profile paradigm (stasser & titus)
+    - *Subtopics:* shared; . unshared information bias
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Hidden profile paradigm (Stasser & Titus): shared vs. unshared information bias* (verified via 10-item post-reading MCQ).
+  - **Part 11: Brainstorming illusions vs. nominal group productivity (Diehl & Stroebe)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Brainstorming illusions vs. nominal group productivity (Diehl & Stroebe); Empirical evidence, operationalization, and real-world application of Brainstorming illusions vs. nominal group productivity (Diehl & Stroebe)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Brainstorming illusions vs. nominal group productivity (Diehl & Stroebe)* (verified via 10-item post-reading MCQ).
+  - **Part 12: Group socialization (Moreland & Levine) and Tuckman's stages**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Group socialization (Moreland & Levine) and Tuckman's stages; Empirical evidence, operationalization, and real-world application of Group socialization (Moreland & Levine) and Tuckman's stages
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Group socialization (Moreland & Levine) and Tuckman's stages* (verified via 10-item post-reading MCQ).
+  - **Part 13: Social dilemmas: Prisoner's Dilemma, Tragedy of the Commons, tit-for-tat**
+    - *Topics:* Social dilemmas; Applied & methodological implications of social dilemmas
+    - *Subtopics:* Prisoner's Dilemma; Tragedy of the Commons; tit-for-tat
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Social dilemmas: Prisoner's Dilemma, Tragedy of the Commons, tit-for-tat* (verified via 10-item post-reading MCQ).
+  - **Part 14: Collective action, protests, and crowd psychology**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Collective action, protests, and crowd psychology; Empirical evidence, operationalization, and real-world application of Collective action, protests, and crowd psychology
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Collective action, protests, and crowd psychology* (verified via 10-item post-reading MCQ).
+  - **Part 15: Transactive memory systems in groups (Wegner)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Transactive memory systems in groups (Wegner); Empirical evidence, operationalization, and real-world application of Transactive memory systems in groups (Wegner)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Transactive memory systems in groups (Wegner)* (verified via 10-item post-reading MCQ).
+  - **Part 16: Virtual teams and computer-mediated group coordination**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Virtual teams and computer-mediated group coordination; Empirical evidence, operationalization, and real-world application of Virtual teams and computer-mediated group coordination
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Virtual teams and computer-mediated group coordination* (verified via 10-item post-reading MCQ).
+  - **Part 17: Leadership emergence vs. effectiveness in small groups**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Leadership emergence vs. effectiveness in small groups; Empirical evidence, operationalization, and real-world application of Leadership emergence vs. effectiveness in small groups
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Leadership emergence vs. effectiveness in small groups* (verified via 10-item post-reading MCQ).
+
+### Unit 9: Prejudice, Stereotyping, and Discrimination
+- **Stage & Progression:** Stage 2 (Influence, Group Dynamics, Prejudice, and Prosociality — Beginner to intermediate / Conceptual Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Prejudice, Stereotyping, and Discrimination* within Social Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 8 and mastery of earlier Stage 1–2 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Prejudice, Stereotyping, and Discrimination* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world social psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 8 (where applicable). Feeds directly into Unit 10.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Cognitive stereotypes, affective prejudice, behavioral discrimination**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cognitive stereotypes, affective prejudice, behavioral discrimination; Empirical evidence, operationalization, and real-world application of Cognitive stereotypes, affective prejudice, behavioral discrimination
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cognitive stereotypes, affective prejudice, behavioral discrimination* (verified via 10-item post-reading MCQ).
+  - **Part 02: Explicit vs. implicit bias (IAT, weapon identification, shooter bias)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Explicit vs. implicit bias (IAT, weapon identification, shooter bias); Empirical evidence, operationalization, and real-world application of Explicit vs. implicit bias (IAT, weapon identification, shooter bias)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Explicit vs. implicit bias (IAT, weapon identification, shooter bias)* (verified via 10-item post-reading MCQ).
+  - **Part 03: Realistic Group Conflict Theory (Sherif's Robbers Cave summer camp)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Realistic Group Conflict Theory (Sherif's Robbers Cave summer camp); Empirical evidence, operationalization, and real-world application of Realistic Group Conflict Theory (Sherif's Robbers Cave summer camp)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Realistic Group Conflict Theory (Sherif's Robbers Cave summer camp)* (verified via 10-item post-reading MCQ).
+  - **Part 04: Social Identity Theory (Tajfel & Turner): categorization, identification, comparison**
+    - *Topics:* Social Identity Theory (Tajfel & Turner); Applied & methodological implications of social identity theory (tajfel & turner)
+    - *Subtopics:* categorization; identification; comparison
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Social Identity Theory (Tajfel & Turner): categorization, identification, comparison* (verified via 10-item post-reading MCQ).
+  - **Part 05: Minimal group paradigm and ingroup favoritism**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Minimal group paradigm and ingroup favoritism; Empirical evidence, operationalization, and real-world application of Minimal group paradigm and ingroup favoritism
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Minimal group paradigm and ingroup favoritism* (verified via 10-item post-reading MCQ).
+  - **Part 06: Outgroup homogeneity effect and ultimate attribution error**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Outgroup homogeneity effect and ultimate attribution error; Empirical evidence, operationalization, and real-world application of Outgroup homogeneity effect and ultimate attribution error
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Outgroup homogeneity effect and ultimate attribution error* (verified via 10-item post-reading MCQ).
+  - **Part 07: Stereotype Content Model (Fiske): Warmth x Competence quadrants**
+    - *Topics:* Stereotype Content Model (Fiske); Applied & methodological implications of stereotype content model (fiske)
+    - *Subtopics:* Warmth x Competence quadrants; Empirical evidence and boundary conditions of stereotype content model (fiske)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Stereotype Content Model (Fiske): Warmth x Competence quadrants* (verified via 10-item post-reading MCQ).
+  - **Part 08: BIOT maps: envy, pity, contempt, admiration**
+    - *Topics:* BIOT maps; Applied & methodological implications of biot maps
+    - *Subtopics:* envy; pity; contempt; admiration
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *BIOT maps: envy, pity, contempt, admiration* (verified via 10-item post-reading MCQ).
+  - **Part 09: Modern, symbolic, and aversive racism (Gaertner & Dovidio)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Modern, symbolic, and aversive racism (Gaertner & Dovidio); Empirical evidence, operationalization, and real-world application of Modern, symbolic, and aversive racism (Gaertner & Dovidio)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Modern, symbolic, and aversive racism (Gaertner & Dovidio)* (verified via 10-item post-reading MCQ).
+  - **Part 10: Ambivalent Sexism (Glick & Fiske): hostile vs. benevolent sexism**
+    - *Topics:* Ambivalent Sexism (Glick & Fiske); Applied & methodological implications of ambivalent sexism (glick & fiske)
+    - *Subtopics:* hostile; . benevolent sexism
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ambivalent Sexism (Glick & Fiske): hostile vs. benevolent sexism* (verified via 10-item post-reading MCQ).
+  - **Part 11: Devine's dissociation model: automatic activation vs. controlled inhibition**
+    - *Topics:* Devine's dissociation model; Applied & methodological implications of devine's dissociation model
+    - *Subtopics:* automatic activation; . controlled inhibition
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Devine's dissociation model: automatic activation vs. controlled inhibition* (verified via 10-item post-reading MCQ).
+  - **Part 12: Stereotype suppression and rebound effects (Macrae)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Stereotype suppression and rebound effects (Macrae); Empirical evidence, operationalization, and real-world application of Stereotype suppression and rebound effects (Macrae)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Stereotype suppression and rebound effects (Macrae)* (verified via 10-item post-reading MCQ).
+  - **Part 13: Stereotype threat (Steele & Aronson): mechanisms and meta-analytic debates**
+    - *Topics:* Stereotype threat (Steele & Aronson); Applied & methodological implications of stereotype threat (steele & aronson)
+    - *Subtopics:* mechanisms; meta-analytic debates
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Stereotype threat (Steele & Aronson): mechanisms and meta-analytic debates* (verified via 10-item post-reading MCQ).
+  - **Part 14: Microaggressions: taxonomy and empirical debates**
+    - *Topics:* Microaggressions; Applied & methodological implications of microaggressions
+    - *Subtopics:* taxonomy; empirical debates
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Microaggressions: taxonomy and empirical debates* (verified via 10-item post-reading MCQ).
+  - **Part 15: Allport's Intergroup Contact Hypothesis (4 optimal conditions)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Allport's Intergroup Contact Hypothesis (4 optimal conditions); Empirical evidence, operationalization, and real-world application of Allport's Intergroup Contact Hypothesis (4 optimal conditions)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Allport's Intergroup Contact Hypothesis (4 optimal conditions)* (verified via 10-item post-reading MCQ).
+  - **Part 16: Pettigrew & Tropp meta-analysis: anxiety reduction and empathy mechanisms**
+    - *Topics:* Pettigrew & Tropp meta-analysis; Applied & methodological implications of pettigrew & tropp meta-analysis
+    - *Subtopics:* anxiety reduction; empathy mechanisms
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Pettigrew & Tropp meta-analysis: anxiety reduction and empathy mechanisms* (verified via 10-item post-reading MCQ).
+  - **Part 17: Aronson's Jigsaw Classroom and extended/imagined contact**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Aronson's Jigsaw Classroom and extended/imagined contact; Empirical evidence, operationalization, and real-world application of Aronson's Jigsaw Classroom and extended/imagined contact
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Aronson's Jigsaw Classroom and extended/imagined contact* (verified via 10-item post-reading MCQ).
+
+### Unit 10: Prosocial Behavior and Helping
+- **Stage & Progression:** Stage 2 (Influence, Group Dynamics, Prejudice, and Prosociality — Beginner to intermediate / Conceptual Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Prosocial Behavior and Helping* within Social Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 9 and mastery of earlier Stage 1–2 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Prosocial Behavior and Helping* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world social psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 9 (where applicable). Feeds directly into Unit 11.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Evolutionary accounts: kin selection (Hamilton) and reciprocal altruism (Trivers)**
+    - *Topics:* Evolutionary accounts; Applied & methodological implications of evolutionary accounts
+    - *Subtopics:* kin selection (Hamilton); reciprocal altruism (Trivers)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evolutionary accounts: kin selection (Hamilton) and reciprocal altruism (Trivers)* (verified via 10-item post-reading MCQ).
+  - **Part 02: Indirect reciprocity and reputation building**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Indirect reciprocity and reputation building; Empirical evidence, operationalization, and real-world application of Indirect reciprocity and reputation building
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Indirect reciprocity and reputation building* (verified via 10-item post-reading MCQ).
+  - **Part 03: Social exchange theory: cost-reward analysis of helping**
+    - *Topics:* Social exchange theory; Applied & methodological implications of social exchange theory
+    - *Subtopics:* cost-reward analysis of helping; Empirical evidence and boundary conditions of social exchange theory
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Social exchange theory: cost-reward analysis of helping* (verified via 10-item post-reading MCQ).
+  - **Part 04: Social norms: reciprocity norm and social responsibility norm**
+    - *Topics:* Social norms; Applied & methodological implications of social norms
+    - *Subtopics:* reciprocity norm; social responsibility norm
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Social norms: reciprocity norm and social responsibility norm* (verified via 10-item post-reading MCQ).
+  - **Part 05: Batson's Empathy-Altruism Hypothesis vs. Cialdini's Negative-State Relief**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Batson's Empathy-Altruism Hypothesis vs. Cialdini's Negative-State Relief; Empirical evidence, operationalization, and real-world application of Batson's Empathy-Altruism Hypothesis vs. Cialdini's Negative-State Relief
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Batson's Empathy-Altruism Hypothesis vs. Cialdini's Negative-State Relief* (verified via 10-item post-reading MCQ).
+  - **Part 06: Empathic joy and egoistic vs. altruistic experimental tests**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Empathic joy and egoistic vs. altruistic experimental tests; Empirical evidence, operationalization, and real-world application of Empathic joy and egoistic vs. altruistic experimental tests
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Empathic joy and egoistic vs. altruistic experimental tests* (verified via 10-item post-reading MCQ).
+  - **Part 07: Latané and Darley's five-step bystander intervention model**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Latané and Darley's five-step bystander intervention model; Empirical evidence, operationalization, and real-world application of Latané and Darley's five-step bystander intervention model
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Latané and Darley's five-step bystander intervention model* (verified via 10-item post-reading MCQ).
+  - **Part 08: Pluralistic ignorance (smoke-filled room) and diffusion of responsibility (seizure)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Pluralistic ignorance (smoke-filled room) and diffusion of responsibility (seizure); Empirical evidence, operationalization, and real-world application of Pluralistic ignorance (smoke-filled room) and diffusion of responsibility (seizure)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Pluralistic ignorance (smoke-filled room) and diffusion of responsibility (seizure)* (verified via 10-item post-reading MCQ).
+  - **Part 09: Audience inhibition and urban overload hypothesis (Milgram)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Audience inhibition and urban overload hypothesis (Milgram); Empirical evidence, operationalization, and real-world application of Audience inhibition and urban overload hypothesis (Milgram)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Audience inhibition and urban overload hypothesis (Milgram)* (verified via 10-item post-reading MCQ).
+  - **Part 10: Good Samaritan study (Darley & Batson): time pressure vs. religiosity**
+    - *Topics:* Good Samaritan study (Darley & Batson); Applied & methodological implications of good samaritan study (darley & batson)
+    - *Subtopics:* time pressure; . religiosity
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Good Samaritan study (Darley & Batson): time pressure vs. religiosity* (verified via 10-item post-reading MCQ).
+  - **Part 11: Mood and helping: feel-good/do-good vs. guilt-induced helping**
+    - *Topics:* Mood and helping; Applied & methodological implications of mood and helping
+    - *Subtopics:* feel-good/do-good; . guilt-induced helping
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mood and helping: feel-good/do-good vs. guilt-induced helping* (verified via 10-item post-reading MCQ).
+  - **Part 12: Gender and cultural differences in helping**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Gender and cultural differences in helping; Empirical evidence, operationalization, and real-world application of Gender and cultural differences in helping
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Gender and cultural differences in helping* (verified via 10-item post-reading MCQ).
+  - **Part 13: Recipient reactions to help: threat-to-self-esteem model (Nadler & Fisher)**
+    - *Topics:* Recipient reactions to help; Applied & methodological implications of recipient reactions to help
+    - *Subtopics:* threat-to-self-esteem model (Nadler & Fisher); Empirical evidence and boundary conditions of recipient reactions to help
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Recipient reactions to help: threat-to-self-esteem model (Nadler & Fisher)* (verified via 10-item post-reading MCQ).
+  - **Part 14: Volunteerism motivations (Clary & Snyder) and sustained prosociality**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Volunteerism motivations (Clary & Snyder) and sustained prosociality; Empirical evidence, operationalization, and real-world application of Volunteerism motivations (Clary & Snyder) and sustained prosociality
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Volunteerism motivations (Clary & Snyder) and sustained prosociality* (verified via 10-item post-reading MCQ).
+  - **Part 15: Moral elevation (Haidt) and prosocial contagion**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Moral elevation (Haidt) and prosocial contagion; Empirical evidence, operationalization, and real-world application of Moral elevation (Haidt) and prosocial contagion
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Moral elevation (Haidt) and prosocial contagion* (verified via 10-item post-reading MCQ).
+  - **Part 16: Identifiable victim effect vs. psychic numbing in mass crises**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Identifiable victim effect vs. psychic numbing in mass crises; Empirical evidence, operationalization, and real-world application of Identifiable victim effect vs. psychic numbing in mass crises
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Identifiable victim effect vs. psychic numbing in mass crises* (verified via 10-item post-reading MCQ).
+  - **Part 17: Effective altruism and psychological barriers to high-impact giving**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Effective altruism and psychological barriers to high-impact giving; Empirical evidence, operationalization, and real-world application of Effective altruism and psychological barriers to high-impact giving
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Effective altruism and psychological barriers to high-impact giving* (verified via 10-item post-reading MCQ).
+
+### Unit 11: Aggression and Intergroup Violence
+- **Stage & Progression:** Stage 3 (Aggression, Relationships, Culture, and Evolutionary/Neural Bases — Intermediate / Technical Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Aggression and Intergroup Violence* within Social Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 10 and mastery of earlier Stage 2–3 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Aggression and Intergroup Violence* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world social psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 10 (where applicable). Feeds directly into Unit 12.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Defining aggression: hostile/affective vs. instrumental vs. relational**
+    - *Topics:* Defining aggression; Applied & methodological implications of defining aggression
+    - *Subtopics:* hostile/affective; . instrumental; . relational
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Defining aggression: hostile/affective vs. instrumental vs. relational* (verified via 10-item post-reading MCQ).
+  - **Part 02: Evolutionary, ethological (Lorenz), and psychoanalytic (Thanatos) critiques**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Evolutionary, ethological (Lorenz), and psychoanalytic (Thanatos) critiques; Empirical evidence, operationalization, and real-world application of Evolutionary, ethological (Lorenz), and psychoanalytic (Thanatos) critiques
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evolutionary, ethological (Lorenz), and psychoanalytic (Thanatos) critiques* (verified via 10-item post-reading MCQ).
+  - **Part 03: Biological modulators: testosterone, low serotonin, MAOA-GxE, amygdala-OFC**
+    - *Topics:* Biological modulators; Applied & methodological implications of biological modulators
+    - *Subtopics:* testosterone; low serotonin; MAOA-GxE; amygdala-OFC
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Biological modulators: testosterone, low serotonin, MAOA-GxE, amygdala-OFC* (verified via 10-item post-reading MCQ).
+  - **Part 04: Frustration-Aggression Hypothesis (Dollard) and Berkowitz's Cognitive Neoassociation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Frustration-Aggression Hypothesis (Dollard) and Berkowitz's Cognitive Neoassociation; Empirical evidence, operationalization, and real-world application of Frustration-Aggression Hypothesis (Dollard) and Berkowitz's Cognitive Neoassociation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Frustration-Aggression Hypothesis (Dollard) and Berkowitz's Cognitive Neoassociation* (verified via 10-item post-reading MCQ).
+  - **Part 05: Weapons effect (Berkowitz & LePage) and excitation transfer (Zillmann)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Weapons effect (Berkowitz & LePage) and excitation transfer (Zillmann); Empirical evidence, operationalization, and real-world application of Weapons effect (Berkowitz & LePage) and excitation transfer (Zillmann)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Weapons effect (Berkowitz & LePage) and excitation transfer (Zillmann)* (verified via 10-item post-reading MCQ).
+  - **Part 06: Social Learning Theory (Bandura's Bobo doll) and aggressive scripts**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Social Learning Theory (Bandura's Bobo doll) and aggressive scripts; Empirical evidence, operationalization, and real-world application of Social Learning Theory (Bandura's Bobo doll) and aggressive scripts
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Social Learning Theory (Bandura's Bobo doll) and aggressive scripts* (verified via 10-item post-reading MCQ).
+  - **Part 07: General Aggression Model (Anderson & Bushman): person x situation**
+    - *Topics:* General Aggression Model (Anderson & Bushman); Applied & methodological implications of general aggression model (anderson & bushman)
+    - *Subtopics:* person x situation; Empirical evidence and boundary conditions of general aggression model (anderson & bushman)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *General Aggression Model (Anderson & Bushman): person x situation* (verified via 10-item post-reading MCQ).
+  - **Part 08: Hostile attribution bias (Dodge) in reactive aggression**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Hostile attribution bias (Dodge) in reactive aggression; Empirical evidence, operationalization, and real-world application of Hostile attribution bias (Dodge) in reactive aggression
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Hostile attribution bias (Dodge) in reactive aggression* (verified via 10-item post-reading MCQ).
+  - **Part 09: Alcohol myopia and disinhibition of aggression**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Alcohol myopia and disinhibition of aggression; Empirical evidence, operationalization, and real-world application of Alcohol myopia and disinhibition of aggression
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Alcohol myopia and disinhibition of aggression* (verified via 10-item post-reading MCQ).
+  - **Part 10: Temperature, crowding, noise, and provocation triggers**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Temperature, crowding, noise, and provocation triggers; Empirical evidence, operationalization, and real-world application of Temperature, crowding, noise, and provocation triggers
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Temperature, crowding, noise, and provocation triggers* (verified via 10-item post-reading MCQ).
+  - **Part 11: Media violence, violent video games, desensitization, and replication debates**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Media violence, violent video games, desensitization, and replication debates; Empirical evidence, operationalization, and real-world application of Media violence, violent video games, desensitization, and replication debates
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Media violence, violent video games, desensitization, and replication debates* (verified via 10-item post-reading MCQ).
+  - **Part 12: Sexual violence, rape myth acceptance, and bystander prevention**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Sexual violence, rape myth acceptance, and bystander prevention; Empirical evidence, operationalization, and real-world application of Sexual violence, rape myth acceptance, and bystander prevention
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sexual violence, rape myth acceptance, and bystander prevention* (verified via 10-item post-reading MCQ).
+  - **Part 13: Intimate partner violence (IPV): situational vs. coercive control**
+    - *Topics:* Intimate partner violence (IPV); Applied & methodological implications of intimate partner violence (ipv)
+    - *Subtopics:* situational; . coercive control
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Intimate partner violence (IPV): situational vs. coercive control* (verified via 10-item post-reading MCQ).
+  - **Part 14: Dehumanization, infrahumanization, and moral exclusion (Opotow)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Dehumanization, infrahumanization, and moral exclusion (Opotow); Empirical evidence, operationalization, and real-world application of Dehumanization, infrahumanization, and moral exclusion (Opotow)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Dehumanization, infrahumanization, and moral exclusion (Opotow)* (verified via 10-item post-reading MCQ).
+  - **Part 15: Obedience, diffusion of responsibility, and genocidal dynamics**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Obedience, diffusion of responsibility, and genocidal dynamics; Empirical evidence, operationalization, and real-world application of Obedience, diffusion of responsibility, and genocidal dynamics
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Obedience, diffusion of responsibility, and genocidal dynamics* (verified via 10-item post-reading MCQ).
+  - **Part 16: Catharsis myth: why venting anger increases subsequent aggression (Bushman)**
+    - *Topics:* Catharsis myth; Applied & methodological implications of catharsis myth
+    - *Subtopics:* why venting anger increases subsequent aggression (Bushman); Empirical evidence and boundary conditions of catharsis myth
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Catharsis myth: why venting anger increases subsequent aggression (Bushman)* (verified via 10-item post-reading MCQ).
+  - **Part 17: Evidence-based anger management, cognitive reappraisal, and structural prevention**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Evidence-based anger management, cognitive reappraisal, and structural prevention; Empirical evidence, operationalization, and real-world application of Evidence-based anger management, cognitive reappraisal, and structural prevention
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evidence-based anger management, cognitive reappraisal, and structural prevention* (verified via 10-item post-reading MCQ).
+
+### Unit 12: Interpersonal Attraction and Close Relationships
+- **Stage & Progression:** Stage 3 (Aggression, Relationships, Culture, and Evolutionary/Neural Bases — Intermediate / Technical Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Interpersonal Attraction and Close Relationships* within Social Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 11 and mastery of earlier Stage 2–3 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Interpersonal Attraction and Close Relationships* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world social psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 11 (where applicable). Feeds directly into Unit 13.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Need to belong and health consequences of social isolation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Need to belong and health consequences of social isolation; Empirical evidence, operationalization, and real-world application of Need to belong and health consequences of social isolation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Need to belong and health consequences of social isolation* (verified via 10-item post-reading MCQ).
+  - **Part 02: Proximity, functional distance (Festinger Westgate), and mere exposure (Zajonc)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Proximity, functional distance (Festinger Westgate), and mere exposure (Zajonc); Empirical evidence, operationalization, and real-world application of Proximity, functional distance (Festinger Westgate), and mere exposure (Zajonc)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Proximity, functional distance (Festinger Westgate), and mere exposure (Zajonc)* (verified via 10-item post-reading MCQ).
+  - **Part 03: Physical attractiveness: symmetry, averageness, halo effect ('what is beautiful is good')**
+    - *Topics:* Physical attractiveness; Applied & methodological implications of physical attractiveness
+    - *Subtopics:* symmetry; averageness; halo effect ('what is beautiful is good')
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Physical attractiveness: symmetry, averageness, halo effect ('what is beautiful is good')* (verified via 10-item post-reading MCQ).
+  - **Part 04: Similarity-attraction effect (Byrne) vs. complementarity myths**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Similarity-attraction effect (Byrne) vs. complementarity myths; Empirical evidence, operationalization, and real-world application of Similarity-attraction effect (Byrne) vs. complementarity myths
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Similarity-attraction effect (Byrne) vs. complementarity myths* (verified via 10-item post-reading MCQ).
+  - **Part 05: Reciprocity of liking and Aronson's gain-loss theory**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Reciprocity of liking and Aronson's gain-loss theory; Empirical evidence, operationalization, and real-world application of Reciprocity of liking and Aronson's gain-loss theory
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Reciprocity of liking and Aronson's gain-loss theory* (verified via 10-item post-reading MCQ).
+  - **Part 06: Misattribution of arousal (Dutton & Aron suspension bridge)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Misattribution of arousal (Dutton & Aron suspension bridge); Empirical evidence, operationalization, and real-world application of Misattribution of arousal (Dutton & Aron suspension bridge)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Misattribution of arousal (Dutton & Aron suspension bridge)* (verified via 10-item post-reading MCQ).
+  - **Part 07: Social Exchange Theory: Comparison Level (CL) and CLalt (Thibaut & Kelley)**
+    - *Topics:* Social Exchange Theory; Applied & methodological implications of social exchange theory
+    - *Subtopics:* Comparison Level (CL); CLalt (Thibaut & Kelley)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Social Exchange Theory: Comparison Level (CL) and CLalt (Thibaut & Kelley)* (verified via 10-item post-reading MCQ).
+  - **Part 08: Rusbult's Investment Model: satisfaction, alternatives, investments, commitment**
+    - *Topics:* Rusbult's Investment Model; Applied & methodological implications of rusbult's investment model
+    - *Subtopics:* satisfaction; alternatives; investments; commitment
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Rusbult's Investment Model: satisfaction, alternatives, investments, commitment* (verified via 10-item post-reading MCQ).
+  - **Part 09: Equity theory in close relationships**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Equity theory in close relationships; Empirical evidence, operationalization, and real-world application of Equity theory in close relationships
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Equity theory in close relationships* (verified via 10-item post-reading MCQ).
+  - **Part 10: Sternberg's Triangular Theory: intimacy, passion, commitment**
+    - *Topics:* Sternberg's Triangular Theory; Applied & methodological implications of sternberg's triangular theory
+    - *Subtopics:* intimacy; passion; commitment
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sternberg's Triangular Theory: intimacy, passion, commitment* (verified via 10-item post-reading MCQ).
+  - **Part 11: Passionate vs. companionate love and neurochemistry (dopamine, oxytocin)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Passionate vs. companionate love and neurochemistry (dopamine, oxytocin); Empirical evidence, operationalization, and real-world application of Passionate vs. companionate love and neurochemistry (dopamine, oxytocin)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Passionate vs. companionate love and neurochemistry (dopamine, oxytocin)* (verified via 10-item post-reading MCQ).
+  - **Part 12: Adult attachment (Hazan & Shaver, Bartholomew, Mikulincer & Shaver)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Adult attachment (Hazan & Shaver, Bartholomew, Mikulincer & Shaver); Empirical evidence, operationalization, and real-world application of Adult attachment (Hazan & Shaver, Bartholomew, Mikulincer & Shaver)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Adult attachment (Hazan & Shaver, Bartholomew, Mikulincer & Shaver)* (verified via 10-item post-reading MCQ).
+  - **Part 13: Interdependence theory and transformation of motivation (accommodation)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Interdependence theory and transformation of motivation (accommodation); Empirical evidence, operationalization, and real-world application of Interdependence theory and transformation of motivation (accommodation)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Interdependence theory and transformation of motivation (accommodation)* (verified via 10-item post-reading MCQ).
+  - **Part 14: Capitalization and active-constructive responding (Gable)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Capitalization and active-constructive responding (Gable); Empirical evidence, operationalization, and real-world application of Capitalization and active-constructive responding (Gable)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Capitalization and active-constructive responding (Gable)* (verified via 10-item post-reading MCQ).
+  - **Part 15: Gottman's Four Horsemen: criticism, contempt, defensiveness, stonewalling**
+    - *Topics:* Gottman's Four Horsemen; Applied & methodological implications of gottman's four horsemen
+    - *Subtopics:* criticism; contempt; defensiveness; stonewalling
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Gottman's Four Horsemen: criticism, contempt, defensiveness, stonewalling* (verified via 10-item post-reading MCQ).
+  - **Part 16: Relationship dissolution, breakup recovery, and self-expansion loss**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Relationship dissolution, breakup recovery, and self-expansion loss; Empirical evidence, operationalization, and real-world application of Relationship dissolution, breakup recovery, and self-expansion loss
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Relationship dissolution, breakup recovery, and self-expansion loss* (verified via 10-item post-reading MCQ).
+  - **Part 17: Online dating: algorithmic matching limits vs. access expansion (Finkel)**
+    - *Topics:* Online dating; Applied & methodological implications of online dating
+    - *Subtopics:* algorithmic matching limits; . access expansion (Finkel)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Online dating: algorithmic matching limits vs. access expansion (Finkel)* (verified via 10-item post-reading MCQ).
+
+### Unit 13: Cultural Social Psychology
+- **Stage & Progression:** Stage 3 (Aggression, Relationships, Culture, and Evolutionary/Neural Bases — Intermediate / Technical Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Cultural Social Psychology* within Social Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 12 and mastery of earlier Stage 2–3 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Cultural Social Psychology* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world social psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 12 (where applicable). Feeds directly into Unit 14.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Universalism vs. relativism and cultural vs. cross-cultural psychology**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Universalism vs. relativism and cultural vs. cross-cultural psychology; Empirical evidence, operationalization, and real-world application of Universalism vs. relativism and cultural vs. cross-cultural psychology
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Universalism vs. relativism and cultural vs. cross-cultural psychology* (verified via 10-item post-reading MCQ).
+  - **Part 02: Hofstede's dimensions: individualism, power distance, uncertainty avoidance**
+    - *Topics:* Hofstede's dimensions; Applied & methodological implications of hofstede's dimensions
+    - *Subtopics:* individualism; power distance; uncertainty avoidance
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Hofstede's dimensions: individualism, power distance, uncertainty avoidance* (verified via 10-item post-reading MCQ).
+  - **Part 03: Markus and Kitayama's independent vs. interdependent self-construal**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Markus and Kitayama's independent vs. interdependent self-construal; Empirical evidence, operationalization, and real-world application of Markus and Kitayama's independent vs. interdependent self-construal
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Markus and Kitayama's independent vs. interdependent self-construal* (verified via 10-item post-reading MCQ).
+  - **Part 04: Triandis's vertical vs. horizontal individualism and collectivism**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Triandis's vertical vs. horizontal individualism and collectivism; Empirical evidence, operationalization, and real-world application of Triandis's vertical vs. horizontal individualism and collectivism
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Triandis's vertical vs. horizontal individualism and collectivism* (verified via 10-item post-reading MCQ).
+  - **Part 05: Gelfand's tight vs. loose cultures and ecological threat histories**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Gelfand's tight vs. loose cultures and ecological threat histories; Empirical evidence, operationalization, and real-world application of Gelfand's tight vs. loose cultures and ecological threat histories
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Gelfand's tight vs. loose cultures and ecological threat histories* (verified via 10-item post-reading MCQ).
+  - **Part 06: Nisbett and Cohen's Culture of Honor (southern US herding vs. farming)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Nisbett and Cohen's Culture of Honor (southern US herding vs. farming); Empirical evidence, operationalization, and real-world application of Nisbett and Cohen's Culture of Honor (southern US herding vs. farming)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Nisbett and Cohen's Culture of Honor (southern US herding vs. farming)* (verified via 10-item post-reading MCQ).
+  - **Part 07: Dignity, face, and honor cultural logics (Leung & Cohen)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Dignity, face, and honor cultural logics (Leung & Cohen); Empirical evidence, operationalization, and real-world application of Dignity, face, and honor cultural logics (Leung & Cohen)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Dignity, face, and honor cultural logics (Leung & Cohen)* (verified via 10-item post-reading MCQ).
+  - **Part 08: Analytic vs. holistic cognitive styles (Nisbett): attention, categorization, contradiction**
+    - *Topics:* Analytic vs. holistic cognitive styles (Nisbett); Applied & methodological implications of analytic vs. holistic cognitive styles (nisbett)
+    - *Subtopics:* attention; categorization; contradiction
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Analytic vs. holistic cognitive styles (Nisbett): attention, categorization, contradiction* (verified via 10-item post-reading MCQ).
+  - **Part 09: Cultural display rules (Ekman) and ideal affect (Tsai)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cultural display rules (Ekman) and ideal affect (Tsai); Empirical evidence, operationalization, and real-world application of Cultural display rules (Ekman) and ideal affect (Tsai)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cultural display rules (Ekman) and ideal affect (Tsai)* (verified via 10-item post-reading MCQ).
+  - **Part 10: Cultural differences in dissonance, attribution, conformity, and choice**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cultural differences in dissonance, attribution, conformity, and choice; Empirical evidence, operationalization, and real-world application of Cultural differences in dissonance, attribution, conformity, and choice
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cultural differences in dissonance, attribution, conformity, and choice* (verified via 10-item post-reading MCQ).
+  - **Part 11: Relational mobility (Yuki & Schug) shaping trust and friendship**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Relational mobility (Yuki & Schug) shaping trust and friendship; Empirical evidence, operationalization, and real-world application of Relational mobility (Yuki & Schug) shaping trust and friendship
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Relational mobility (Yuki & Schug) shaping trust and friendship* (verified via 10-item post-reading MCQ).
+  - **Part 12: Acculturation strategies (Berry): integration, assimilation, separation, marginalization**
+    - *Topics:* Acculturation strategies (Berry); Applied & methodological implications of acculturation strategies (berry)
+    - *Subtopics:* integration; assimilation; separation; marginalization
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Acculturation strategies (Berry): integration, assimilation, separation, marginalization* (verified via 10-item post-reading MCQ).
+  - **Part 13: Biculturalism, cultural frame switching (Hong et al.), and polyculturalism**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Biculturalism, cultural frame switching (Hong et al.), and polyculturalism; Empirical evidence, operationalization, and real-world application of Biculturalism, cultural frame switching (Hong et al.), and polyculturalism
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Biculturalism, cultural frame switching (Hong et al.), and polyculturalism* (verified via 10-item post-reading MCQ).
+  - **Part 14: Immigrant paradox in mental and physical health**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Immigrant paradox in mental and physical health; Empirical evidence, operationalization, and real-world application of Immigrant paradox in mental and physical health
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Immigrant paradox in mental and physical health* (verified via 10-item post-reading MCQ).
+  - **Part 15: Indigenous psychologies: Ubuntu, amae, simpatia, guanxi**
+    - *Topics:* Indigenous psychologies; Applied & methodological implications of indigenous psychologies
+    - *Subtopics:* Ubuntu; amae; simpatia; guanxi
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Indigenous psychologies: Ubuntu, amae, simpatia, guanxi* (verified via 10-item post-reading MCQ).
+  - **Part 16: Measurement equivalence and reference-group bias in cross-cultural surveys**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Measurement equivalence and reference-group bias in cross-cultural surveys; Empirical evidence, operationalization, and real-world application of Measurement equivalence and reference-group bias in cross-cultural surveys
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Measurement equivalence and reference-group bias in cross-cultural surveys* (verified via 10-item post-reading MCQ).
+  - **Part 17: Moving beyond WEIRD samples in social psychology**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Moving beyond WEIRD samples in social psychology; Empirical evidence, operationalization, and real-world application of Moving beyond WEIRD samples in social psychology
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Moving beyond WEIRD samples in social psychology* (verified via 10-item post-reading MCQ).
+
+### Unit 14: Social Neuroscience
+- **Stage & Progression:** Stage 3 (Aggression, Relationships, Culture, and Evolutionary/Neural Bases — Intermediate / Technical Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Social Neuroscience* within Social Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 13 and mastery of earlier Stage 2–3 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Social Neuroscience* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world social psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 13 (where applicable). Feeds directly into Unit 15.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Levels of analysis and Cacioppo's doctrine of multilevel determinism**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Levels of analysis and Cacioppo's doctrine of multilevel determinism; Empirical evidence, operationalization, and real-world application of Levels of analysis and Cacioppo's doctrine of multilevel determinism
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Levels of analysis and Cacioppo's doctrine of multilevel determinism* (verified via 10-item post-reading MCQ).
+  - **Part 02: Mentalizing network: mPFC, temporoparietal junction (TPJ), precuneus, STS**
+    - *Topics:* Mentalizing network; Applied & methodological implications of mentalizing network
+    - *Subtopics:* mPFC; temporoparietal junction (TPJ); precuneus; STS
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mentalizing network: mPFC, temporoparietal junction (TPJ), precuneus, STS* (verified via 10-item post-reading MCQ).
+  - **Part 03: Empathy / affective resonance network: anterior insula and dACC**
+    - *Topics:* Empathy / affective resonance network; Applied & methodological implications of empathy / affective resonance network
+    - *Subtopics:* anterior insula; dACC
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Empathy / affective resonance network: anterior insula and dACC* (verified via 10-item post-reading MCQ).
+  - **Part 04: Mirror neuron system debates in human social cognition**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Mirror neuron system debates in human social cognition; Empirical evidence, operationalization, and real-world application of Mirror neuron system debates in human social cognition
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mirror neuron system debates in human social cognition* (verified via 10-item post-reading MCQ).
+  - **Part 05: Social exclusion (Cyberball) and dACC/insula neural overlap with physical pain**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Social exclusion (Cyberball) and dACC/insula neural overlap with physical pain; Empirical evidence, operationalization, and real-world application of Social exclusion (Cyberball) and dACC/insula neural overlap with physical pain
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Social exclusion (Cyberball) and dACC/insula neural overlap with physical pain* (verified via 10-item post-reading MCQ).
+  - **Part 06: Amygdala response to racial outgroups and modulation by individuation/goals**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Amygdala response to racial outgroups and modulation by individuation/goals; Empirical evidence, operationalization, and real-world application of Amygdala response to racial outgroups and modulation by individuation/goals
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Amygdala response to racial outgroups and modulation by individuation/goals* (verified via 10-item post-reading MCQ).
+  - **Part 07: Prefrontal regulation (DLPFC/VLPFC) of implicit bias**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Prefrontal regulation (DLPFC/VLPFC) of implicit bias; Empirical evidence, operationalization, and real-world application of Prefrontal regulation (DLPFC/VLPFC) of implicit bias
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Prefrontal regulation (DLPFC/VLPFC) of implicit bias* (verified via 10-item post-reading MCQ).
+  - **Part 08: Ventral striatum and vmPFC in social reward, fairness, and reputation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ventral striatum and vmPFC in social reward, fairness, and reputation; Empirical evidence, operationalization, and real-world application of Ventral striatum and vmPFC in social reward, fairness, and reputation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ventral striatum and vmPFC in social reward, fairness, and reputation* (verified via 10-item post-reading MCQ).
+  - **Part 09: Oxytocin: trust, ingroup favoritism, social salience, and replication caveats**
+    - *Topics:* Oxytocin; Applied & methodological implications of oxytocin
+    - *Subtopics:* trust; ingroup favoritism; social salience; replication caveats
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Oxytocin: trust, ingroup favoritism, social salience, and replication caveats* (verified via 10-item post-reading MCQ).
+  - **Part 10: Testosterone and status-seeking vs. threat reactivity (dual-hormone hypothesis)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Testosterone and status-seeking vs. threat reactivity (dual-hormone hypothesis); Empirical evidence, operationalization, and real-world application of Testosterone and status-seeking vs. threat reactivity (dual-hormone hypothesis)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Testosterone and status-seeking vs. threat reactivity (dual-hormone hypothesis)* (verified via 10-item post-reading MCQ).
+  - **Part 11: Cortisol reactivity in Trier Social Stress Test (TSST) social evaluation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cortisol reactivity in Trier Social Stress Test (TSST) social evaluation; Empirical evidence, operationalization, and real-world application of Cortisol reactivity in Trier Social Stress Test (TSST) social evaluation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cortisol reactivity in Trier Social Stress Test (TSST) social evaluation* (verified via 10-item post-reading MCQ).
+  - **Part 12: EEG mu-suppression and N170 face-processing modulation by race/group**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of EEG mu-suppression and N170 face-processing modulation by race/group; Empirical evidence, operationalization, and real-world application of EEG mu-suppression and N170 face-processing modulation by race/group
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *EEG mu-suppression and N170 face-processing modulation by race/group* (verified via 10-item post-reading MCQ).
+  - **Part 13: Hyperscanning (dual-EEG/fNIRS) in interpersonal synchrony**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Hyperscanning (dual-EEG/fNIRS) in interpersonal synchrony; Empirical evidence, operationalization, and real-world application of Hyperscanning (dual-EEG/fNIRS) in interpersonal synchrony
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Hyperscanning (dual-EEG/fNIRS) in interpersonal synchrony* (verified via 10-item post-reading MCQ).
+  - **Part 14: Neural correlates of cognitive dissonance and attitude updating**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Neural correlates of cognitive dissonance and attitude updating; Empirical evidence, operationalization, and real-world application of Neural correlates of cognitive dissonance and attitude updating
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Neural correlates of cognitive dissonance and attitude updating* (verified via 10-item post-reading MCQ).
+  - **Part 15: Lesion studies (vmPFC, amygdala) in moral and social judgment**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Lesion studies (vmPFC, amygdala) in moral and social judgment; Empirical evidence, operationalization, and real-world application of Lesion studies (vmPFC, amygdala) in moral and social judgment
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Lesion studies (vmPFC, amygdala) in moral and social judgment* (verified via 10-item post-reading MCQ).
+  - **Part 16: Reverse inference pitfalls in social neuroimaging**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Reverse inference pitfalls in social neuroimaging; Empirical evidence, operationalization, and real-world application of Reverse inference pitfalls in social neuroimaging
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Reverse inference pitfalls in social neuroimaging* (verified via 10-item post-reading MCQ).
+  - **Part 17: Statistical power and reliability in brain-behavior social correlations**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Statistical power and reliability in brain-behavior social correlations; Empirical evidence, operationalization, and real-world application of Statistical power and reliability in brain-behavior social correlations
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Statistical power and reliability in brain-behavior social correlations* (verified via 10-item post-reading MCQ).
+
+### Unit 15: Evolutionary Social Psychology
+- **Stage & Progression:** Stage 3 (Aggression, Relationships, Culture, and Evolutionary/Neural Bases — Intermediate / Technical Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Evolutionary Social Psychology* within Social Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 14 and mastery of earlier Stage 2–3 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Evolutionary Social Psychology* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world social psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 14 (where applicable). Feeds directly into Unit 16.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Natural selection, inclusive fitness (Hamilton), and adaptation vs. exaptation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Natural selection, inclusive fitness (Hamilton), and adaptation vs. exaptation; Empirical evidence, operationalization, and real-world application of Natural selection, inclusive fitness (Hamilton), and adaptation vs. exaptation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Natural selection, inclusive fitness (Hamilton), and adaptation vs. exaptation* (verified via 10-item post-reading MCQ).
+  - **Part 02: Trivers's Parental Investment Theory and sexual selection**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Trivers's Parental Investment Theory and sexual selection; Empirical evidence, operationalization, and real-world application of Trivers's Parental Investment Theory and sexual selection
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Trivers's Parental Investment Theory and sexual selection* (verified via 10-item post-reading MCQ).
+  - **Part 03: Mate preferences across 37 cultures (Buss) vs. social role theory (Eagly & Wood)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Mate preferences across 37 cultures (Buss) vs. social role theory (Eagly & Wood); Empirical evidence, operationalization, and real-world application of Mate preferences across 37 cultures (Buss) vs. social role theory (Eagly & Wood)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mate preferences across 37 cultures (Buss) vs. social role theory (Eagly & Wood)* (verified via 10-item post-reading MCQ).
+  - **Part 04: Short-term vs. long-term mating strategies (Gangestad & Simpson)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Short-term vs. long-term mating strategies (Gangestad & Simpson); Empirical evidence, operationalization, and real-world application of Short-term vs. long-term mating strategies (Gangestad & Simpson)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Short-term vs. long-term mating strategies (Gangestad & Simpson)* (verified via 10-item post-reading MCQ).
+  - **Part 05: Intrasexual competition and jealousy (emotional vs. sexual infidelity debate)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Intrasexual competition and jealousy (emotional vs. sexual infidelity debate); Empirical evidence, operationalization, and real-world application of Intrasexual competition and jealousy (emotional vs. sexual infidelity debate)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Intrasexual competition and jealousy (emotional vs. sexual infidelity debate)* (verified via 10-item post-reading MCQ).
+  - **Part 06: Kin recognition cues (coresidence, MHC) and incest avoidance**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Kin recognition cues (coresidence, MHC) and incest avoidance; Empirical evidence, operationalization, and real-world application of Kin recognition cues (coresidence, MHC) and incest avoidance
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Kin recognition cues (coresidence, MHC) and incest avoidance* (verified via 10-item post-reading MCQ).
+  - **Part 07: Behavioral immune system: disgust sensitivity and pathogen avoidance**
+    - *Topics:* Behavioral immune system; Applied & methodological implications of behavioral immune system
+    - *Subtopics:* disgust sensitivity; pathogen avoidance
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Behavioral immune system: disgust sensitivity and pathogen avoidance* (verified via 10-item post-reading MCQ).
+  - **Part 08: Coalitional psychology and alliance tracking (Kurzban, Tooby, Cosmides)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Coalitional psychology and alliance tracking (Kurzban, Tooby, Cosmides); Empirical evidence, operationalization, and real-world application of Coalitional psychology and alliance tracking (Kurzban, Tooby, Cosmides)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Coalitional psychology and alliance tracking (Kurzban, Tooby, Cosmides)* (verified via 10-item post-reading MCQ).
+  - **Part 09: Prestige vs. dominance pathways to social status (Henrich & Gil-White)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Prestige vs. dominance pathways to social status (Henrich & Gil-White); Empirical evidence, operationalization, and real-world application of Prestige vs. dominance pathways to social status (Henrich & Gil-White)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Prestige vs. dominance pathways to social status (Henrich & Gil-White)* (verified via 10-item post-reading MCQ).
+  - **Part 10: Cheater detection and social contract algorithms**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cheater detection and social contract algorithms; Empirical evidence, operationalization, and real-world application of Cheater detection and social contract algorithms
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cheater detection and social contract algorithms* (verified via 10-item post-reading MCQ).
+  - **Part 11: Error Management Theory (Haselton & Buss): sexual overperception, snakes**
+    - *Topics:* Error Management Theory (Haselton & Buss); Applied & methodological implications of error management theory (haselton & buss)
+    - *Subtopics:* sexual overperception; snakes
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Error Management Theory (Haselton & Buss): sexual overperception, snakes* (verified via 10-item post-reading MCQ).
+  - **Part 12: Costly signaling theory in altruism, religion, and conspicuous consumption**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Costly signaling theory in altruism, religion, and conspicuous consumption; Empirical evidence, operationalization, and real-world application of Costly signaling theory in altruism, religion, and conspicuous consumption
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Costly signaling theory in altruism, religion, and conspicuous consumption* (verified via 10-item post-reading MCQ).
+  - **Part 13: Life history theory: fast vs. slow strategies and critiques**
+    - *Topics:* Life history theory; Applied & methodological implications of life history theory
+    - *Subtopics:* fast; . slow strategies; critiques
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Life history theory: fast vs. slow strategies and critiques* (verified via 10-item post-reading MCQ).
+  - **Part 14: Evolutionary mismatch in modern social media, status, and loneliness**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Evolutionary mismatch in modern social media, status, and loneliness; Empirical evidence, operationalization, and real-world application of Evolutionary mismatch in modern social media, status, and loneliness
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evolutionary mismatch in modern social media, status, and loneliness* (verified via 10-item post-reading MCQ).
+  - **Part 15: Cultural evolution and gene-culture coevolution (Henrich)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cultural evolution and gene-culture coevolution (Henrich); Empirical evidence, operationalization, and real-world application of Cultural evolution and gene-culture coevolution (Henrich)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cultural evolution and gene-culture coevolution (Henrich)* (verified via 10-item post-reading MCQ).
+  - **Part 16: Falsifiability critiques and avoiding 'just-so' evolutionary stories**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Falsifiability critiques and avoiding 'just-so' evolutionary stories; Empirical evidence, operationalization, and real-world application of Falsifiability critiques and avoiding 'just-so' evolutionary stories
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Falsifiability critiques and avoiding 'just-so' evolutionary stories* (verified via 10-item post-reading MCQ).
+  - **Part 17: Integrating evolutionary and sociocultural levels of explanation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Integrating evolutionary and sociocultural levels of explanation; Empirical evidence, operationalization, and real-world application of Integrating evolutionary and sociocultural levels of explanation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Integrating evolutionary and sociocultural levels of explanation* (verified via 10-item post-reading MCQ).
+
+### Unit 16: Morality, Justice, and Fairness
+- **Stage & Progression:** Stage 4 (Morality, Power, Communication, and Applied Domains — Intermediate to advanced / Advanced Knowledge)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Morality, Justice, and Fairness* within Social Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 15 and mastery of earlier Stage 3–4 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Morality, Justice, and Fairness* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world social psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 15 (where applicable). Feeds directly into Unit 17.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Kohlbergian rationalism vs. Haidt's Social Intuitionist Model**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Kohlbergian rationalism vs. Haidt's Social Intuitionist Model; Empirical evidence, operationalization, and real-world application of Kohlbergian rationalism vs. Haidt's Social Intuitionist Model
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Kohlbergian rationalism vs. Haidt's Social Intuitionist Model* (verified via 10-item post-reading MCQ).
+  - **Part 02: Moral dumbfounding and post-hoc rationalization**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Moral dumbfounding and post-hoc rationalization; Empirical evidence, operationalization, and real-world application of Moral dumbfounding and post-hoc rationalization
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Moral dumbfounding and post-hoc rationalization* (verified via 10-item post-reading MCQ).
+  - **Part 03: Moral Foundations Theory: care, fairness, loyalty, authority, sanctity, liberty**
+    - *Topics:* Moral Foundations Theory; Applied & methodological implications of moral foundations theory
+    - *Subtopics:* care; fairness; loyalty; authority; sanctity; liberty
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Moral Foundations Theory: care, fairness, loyalty, authority, sanctity, liberty* (verified via 10-item post-reading MCQ).
+  - **Part 04: Theory of Dyadic Morality (Schein & Gray): harm-centric alternative**
+    - *Topics:* Theory of Dyadic Morality (Schein & Gray); Applied & methodological implications of theory of dyadic morality (schein & gray)
+    - *Subtopics:* harm-centric alternative; Empirical evidence and boundary conditions of theory of dyadic morality (schein & gray)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Theory of Dyadic Morality (Schein & Gray): harm-centric alternative* (verified via 10-item post-reading MCQ).
+  - **Part 05: Trolley problem, footbridge dilemma, and Greene's dual-process moral model**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Trolley problem, footbridge dilemma, and Greene's dual-process moral model; Empirical evidence, operationalization, and real-world application of Trolley problem, footbridge dilemma, and Greene's dual-process moral model
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Trolley problem, footbridge dilemma, and Greene's dual-process moral model* (verified via 10-item post-reading MCQ).
+  - **Part 06: Distributive justice norms: equity, equality, need (Deutsch)**
+    - *Topics:* Distributive justice norms; Applied & methodological implications of distributive justice norms
+    - *Subtopics:* equity; equality; need (Deutsch)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Distributive justice norms: equity, equality, need (Deutsch)* (verified via 10-item post-reading MCQ).
+  - **Part 07: Procedural justice and voice effects (Tyler & Lind)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Procedural justice and voice effects (Tyler & Lind); Empirical evidence, operationalization, and real-world application of Procedural justice and voice effects (Tyler & Lind)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Procedural justice and voice effects (Tyler & Lind)* (verified via 10-item post-reading MCQ).
+  - **Part 08: Interactional and informational justice**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Interactional and informational justice; Empirical evidence, operationalization, and real-world application of Interactional and informational justice
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Interactional and informational justice* (verified via 10-item post-reading MCQ).
+  - **Part 09: Moral licensing and moral cleansing effects (and replication debates)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Moral licensing and moral cleansing effects (and replication debates); Empirical evidence, operationalization, and real-world application of Moral licensing and moral cleansing effects (and replication debates)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Moral licensing and moral cleansing effects (and replication debates)* (verified via 10-item post-reading MCQ).
+  - **Part 10: Moral outrage, third-party punishment, and online virtue signaling**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Moral outrage, third-party punishment, and online virtue signaling; Empirical evidence, operationalization, and real-world application of Moral outrage, third-party punishment, and online virtue signaling
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Moral outrage, third-party punishment, and online virtue signaling* (verified via 10-item post-reading MCQ).
+  - **Part 11: Moral disengagement mechanisms (Bandura) in harm-doing**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Moral disengagement mechanisms (Bandura) in harm-doing; Empirical evidence, operationalization, and real-world application of Moral disengagement mechanisms (Bandura) in harm-doing
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Moral disengagement mechanisms (Bandura) in harm-doing* (verified via 10-item post-reading MCQ).
+  - **Part 12: Sacred values, taboo trade-offs, and backfire of material incentives (Tetlock)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Sacred values, taboo trade-offs, and backfire of material incentives (Tetlock); Empirical evidence, operationalization, and real-world application of Sacred values, taboo trade-offs, and backfire of material incentives (Tetlock)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sacred values, taboo trade-offs, and backfire of material incentives (Tetlock)* (verified via 10-item post-reading MCQ).
+  - **Part 13: Moral conviction (Skitka) and intolerance of compromise**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Moral conviction (Skitka) and intolerance of compromise; Empirical evidence, operationalization, and real-world application of Moral conviction (Skitka) and intolerance of compromise
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Moral conviction (Skitka) and intolerance of compromise* (verified via 10-item post-reading MCQ).
+  - **Part 14: Ideological symmetry vs. asymmetry in moral biases**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ideological symmetry vs. asymmetry in moral biases; Empirical evidence, operationalization, and real-world application of Ideological symmetry vs. asymmetry in moral biases
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ideological symmetry vs. asymmetry in moral biases* (verified via 10-item post-reading MCQ).
+  - **Part 15: Restorative justice vs. retributive justice psychology**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Restorative justice vs. retributive justice psychology; Empirical evidence, operationalization, and real-world application of Restorative justice vs. retributive justice psychology
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Restorative justice vs. retributive justice psychology* (verified via 10-item post-reading MCQ).
+  - **Part 16: Whistleblowing and moral rebels**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Whistleblowing and moral rebels; Empirical evidence, operationalization, and real-world application of Whistleblowing and moral rebels
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Whistleblowing and moral rebels* (verified via 10-item post-reading MCQ).
+  - **Part 17: Moral exemplars and extraordinary altruism**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Moral exemplars and extraordinary altruism; Empirical evidence, operationalization, and real-world application of Moral exemplars and extraordinary altruism
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Moral exemplars and extraordinary altruism* (verified via 10-item post-reading MCQ).
+
+### Unit 17: Power, Status, and Social Hierarchy
+- **Stage & Progression:** Stage 4 (Morality, Power, Communication, and Applied Domains — Intermediate to advanced / Advanced Knowledge)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Power, Status, and Social Hierarchy* within Social Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 16 and mastery of earlier Stage 3–4 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Power, Status, and Social Hierarchy* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world social psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 16 (where applicable). Feeds directly into Unit 18.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Distinguishing power (control over resources) from status (respect/admiration)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Distinguishing power (control over resources) from status (respect/admiration); Empirical evidence, operationalization, and real-world application of Distinguishing power (control over resources) from status (respect/admiration)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Distinguishing power (control over resources) from status (respect/admiration)* (verified via 10-item post-reading MCQ).
+  - **Part 02: Keltner's Approach/Inhibition Theory of Power**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Keltner's Approach/Inhibition Theory of Power; Empirical evidence, operationalization, and real-world application of Keltner's Approach/Inhibition Theory of Power
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Keltner's Approach/Inhibition Theory of Power* (verified via 10-item post-reading MCQ).
+  - **Part 03: Power and reduced perspective-taking (Galinsky) vs. goal-focus (Guinote)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Power and reduced perspective-taking (Galinsky) vs. goal-focus (Guinote); Empirical evidence, operationalization, and real-world application of Power and reduced perspective-taking (Galinsky) vs. goal-focus (Guinote)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Power and reduced perspective-taking (Galinsky) vs. goal-focus (Guinote)* (verified via 10-item post-reading MCQ).
+  - **Part 04: Power, hypocrisy, risk-taking, and objectification**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Power, hypocrisy, risk-taking, and objectification; Empirical evidence, operationalization, and real-world application of Power, hypocrisy, risk-taking, and objectification
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Power, hypocrisy, risk-taking, and objectification* (verified via 10-item post-reading MCQ).
+  - **Part 05: Corrupting effects of power and accountability safeguards**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Corrupting effects of power and accountability safeguards; Empirical evidence, operationalization, and real-world application of Corrupting effects of power and accountability safeguards
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Corrupting effects of power and accountability safeguards* (verified via 10-item post-reading MCQ).
+  - **Part 06: Social Dominance Theory (Sidanius & Pratto) and SDO**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Social Dominance Theory (Sidanius & Pratto) and SDO; Empirical evidence, operationalization, and real-world application of Social Dominance Theory (Sidanius & Pratto) and SDO
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Social Dominance Theory (Sidanius & Pratto) and SDO* (verified via 10-item post-reading MCQ).
+  - **Part 07: Hierarchy-enhancing vs. hierarchy-attenuating myths and institutions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Hierarchy-enhancing vs. hierarchy-attenuating myths and institutions; Empirical evidence, operationalization, and real-world application of Hierarchy-enhancing vs. hierarchy-attenuating myths and institutions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Hierarchy-enhancing vs. hierarchy-attenuating myths and institutions* (verified via 10-item post-reading MCQ).
+  - **Part 08: System Justification Theory (Jost): palliative function of defending status quo**
+    - *Topics:* System Justification Theory (Jost); Applied & methodological implications of system justification theory (jost)
+    - *Subtopics:* palliative function of defending status quo; Empirical evidence and boundary conditions of system justification theory (jost)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *System Justification Theory (Jost): palliative function of defending status quo* (verified via 10-item post-reading MCQ).
+  - **Part 09: Stereotype complementarity ('poor but happy', 'rich but miserable')**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Stereotype complementarity ('poor but happy', 'rich but miserable'); Empirical evidence, operationalization, and real-world application of Stereotype complementarity ('poor but happy', 'rich but miserable')
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Stereotype complementarity ('poor but happy', 'rich but miserable')* (verified via 10-item post-reading MCQ).
+  - **Part 10: Social Identity Theory of Leadership (Hogg): prototypicality**
+    - *Topics:* Social Identity Theory of Leadership (Hogg); Applied & methodological implications of social identity theory of leadership (hogg)
+    - *Subtopics:* prototypicality; Empirical evidence and boundary conditions of social identity theory of leadership (hogg)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Social Identity Theory of Leadership (Hogg): prototypicality* (verified via 10-item post-reading MCQ).
+  - **Part 11: Charisma, dominance, and prestige in political/organizational leaders**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Charisma, dominance, and prestige in political/organizational leaders; Empirical evidence, operationalization, and real-world application of Charisma, dominance, and prestige in political/organizational leaders
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Charisma, dominance, and prestige in political/organizational leaders* (verified via 10-item post-reading MCQ).
+  - **Part 12: Glass ceiling and glass cliff phenomena for women and minorities**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Glass ceiling and glass cliff phenomena for women and minorities; Empirical evidence, operationalization, and real-world application of Glass ceiling and glass cliff phenomena for women and minorities
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Glass ceiling and glass cliff phenomena for women and minorities* (verified via 10-item post-reading MCQ).
+  - **Part 13: Social class as cultural context: interdependence vs. independence (Kraus, Stephens)**
+    - *Topics:* Social class as cultural context; Applied & methodological implications of social class as cultural context
+    - *Subtopics:* interdependence; . independence (Kraus; Stephens)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Social class as cultural context: interdependence vs. independence (Kraus, Stephens)* (verified via 10-item post-reading MCQ).
+  - **Part 14: Classism, upward mobility beliefs, and cross-class interaction anxiety**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Classism, upward mobility beliefs, and cross-class interaction anxiety; Empirical evidence, operationalization, and real-world application of Classism, upward mobility beliefs, and cross-class interaction anxiety
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Classism, upward mobility beliefs, and cross-class interaction anxiety* (verified via 10-item post-reading MCQ).
+  - **Part 15: Meritocracy myths and attributions for poverty/wealth**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Meritocracy myths and attributions for poverty/wealth; Empirical evidence, operationalization, and real-world application of Meritocracy myths and attributions for poverty/wealth
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Meritocracy myths and attributions for poverty/wealth* (verified via 10-item post-reading MCQ).
+  - **Part 16: Status characteristics theory and expectation states in groups**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Status characteristics theory and expectation states in groups; Empirical evidence, operationalization, and real-world application of Status characteristics theory and expectation states in groups
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Status characteristics theory and expectation states in groups* (verified via 10-item post-reading MCQ).
+  - **Part 17: Psychological pathways for challenging unjust hierarchies**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Psychological pathways for challenging unjust hierarchies; Empirical evidence, operationalization, and real-world application of Psychological pathways for challenging unjust hierarchies
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Psychological pathways for challenging unjust hierarchies* (verified via 10-item post-reading MCQ).
+
+### Unit 18: Language, Communication, and Media in Social Life
+- **Stage & Progression:** Stage 4 (Morality, Power, Communication, and Applied Domains — Intermediate to advanced / Advanced Knowledge)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Language, Communication, and Media in Social Life* within Social Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 17 and mastery of earlier Stage 3–4 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Language, Communication, and Media in Social Life* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world social psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 17 (where applicable). Feeds directly into Unit 19.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Linguistic Category Model (Semin & Fiedler) and linguistic intergroup bias**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Linguistic Category Model (Semin & Fiedler) and linguistic intergroup bias; Empirical evidence, operationalization, and real-world application of Linguistic Category Model (Semin & Fiedler) and linguistic intergroup bias
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Linguistic Category Model (Semin & Fiedler) and linguistic intergroup bias* (verified via 10-item post-reading MCQ).
+  - **Part 02: Communication Accommodation Theory: convergence, divergence, power**
+    - *Topics:* Communication Accommodation Theory; Applied & methodological implications of communication accommodation theory
+    - *Subtopics:* convergence; divergence; power
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Communication Accommodation Theory: convergence, divergence, power* (verified via 10-item post-reading MCQ).
+  - **Part 03: Politeness theory (Brown & Levinson): positive vs. negative face**
+    - *Topics:* Politeness theory (Brown & Levinson); Applied & methodological implications of politeness theory (brown & levinson)
+    - *Subtopics:* positive; . negative face
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Politeness theory (Brown & Levinson): positive vs. negative face* (verified via 10-item post-reading MCQ).
+  - **Part 04: Gossip as norm enforcement, bonding, and reputation tracking (Dunbar)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Gossip as norm enforcement, bonding, and reputation tracking (Dunbar); Empirical evidence, operationalization, and real-world application of Gossip as norm enforcement, bonding, and reputation tracking (Dunbar)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Gossip as norm enforcement, bonding, and reputation tracking (Dunbar)* (verified via 10-item post-reading MCQ).
+  - **Part 05: Self-disclosure, Social Penetration Theory, and perceived partner responsiveness**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Self-disclosure, Social Penetration Theory, and perceived partner responsiveness; Empirical evidence, operationalization, and real-world application of Self-disclosure, Social Penetration Theory, and perceived partner responsiveness
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Self-disclosure, Social Penetration Theory, and perceived partner responsiveness* (verified via 10-item post-reading MCQ).
+  - **Part 06: Conversational turn-taking, interruptions, and status cues**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Conversational turn-taking, interruptions, and status cues; Empirical evidence, operationalization, and real-world application of Conversational turn-taking, interruptions, and status cues
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Conversational turn-taking, interruptions, and status cues* (verified via 10-item post-reading MCQ).
+  - **Part 07: Computer-Mediated Communication (CMC): cues-filtered-out vs. hyperpersonal (Walther)**
+    - *Topics:* Computer-Mediated Communication (CMC); Applied & methodological implications of computer-mediated communication (cmc)
+    - *Subtopics:* cues-filtered-out; . hyperpersonal (Walther)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Computer-Mediated Communication (CMC): cues-filtered-out vs. hyperpersonal (Walther)* (verified via 10-item post-reading MCQ).
+  - **Part 08: Online disinhibition effect (Suler) and anonymous hostility/trolling**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Online disinhibition effect (Suler) and anonymous hostility/trolling; Empirical evidence, operationalization, and real-world application of Online disinhibition effect (Suler) and anonymous hostility/trolling
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Online disinhibition effect (Suler) and anonymous hostility/trolling* (verified via 10-item post-reading MCQ).
+  - **Part 09: Social media algorithms, outrage amplification, and affective polarization**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Social media algorithms, outrage amplification, and affective polarization; Empirical evidence, operationalization, and real-world application of Social media algorithms, outrage amplification, and affective polarization
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Social media algorithms, outrage amplification, and affective polarization* (verified via 10-item post-reading MCQ).
+  - **Part 10: Misinformation sharing: accuracy nudges (Pennycook & Rand) vs. partisan identity**
+    - *Topics:* Misinformation sharing; Applied & methodological implications of misinformation sharing
+    - *Subtopics:* accuracy nudges (Pennycook & Rand); . partisan identity
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Misinformation sharing: accuracy nudges (Pennycook & Rand) vs. partisan identity* (verified via 10-item post-reading MCQ).
+  - **Part 11: Echo chambers vs. cross-cutting exposure backfire debates**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Echo chambers vs. cross-cutting exposure backfire debates; Empirical evidence, operationalization, and real-world application of Echo chambers vs. cross-cutting exposure backfire debates
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Echo chambers vs. cross-cutting exposure backfire debates* (verified via 10-item post-reading MCQ).
+  - **Part 12: Social comparison on visual platforms and body image/well-being**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Social comparison on visual platforms and body image/well-being; Empirical evidence, operationalization, and real-world application of Social comparison on visual platforms and body image/well-being
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Social comparison on visual platforms and body image/well-being* (verified via 10-item post-reading MCQ).
+  - **Part 13: Parasocial relationships with influencers, celebrities, and AI companions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Parasocial relationships with influencers, celebrities, and AI companions; Empirical evidence, operationalization, and real-world application of Parasocial relationships with influencers, celebrities, and AI companions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Parasocial relationships with influencers, celebrities, and AI companions* (verified via 10-item post-reading MCQ).
+  - **Part 14: Stereotypes and representation in mass media and advertising**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Stereotypes and representation in mass media and advertising; Empirical evidence, operationalization, and real-world application of Stereotypes and representation in mass media and advertising
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Stereotypes and representation in mass media and advertising* (verified via 10-item post-reading MCQ).
+  - **Part 15: Agenda setting, framing, and cultivation theory**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Agenda setting, framing, and cultivation theory; Empirical evidence, operationalization, and real-world application of Agenda setting, framing, and cultivation theory
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Agenda setting, framing, and cultivation theory* (verified via 10-item post-reading MCQ).
+  - **Part 16: Narrative persuasion and transportation in fiction**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Narrative persuasion and transportation in fiction; Empirical evidence, operationalization, and real-world application of Narrative persuasion and transportation in fiction
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Narrative persuasion and transportation in fiction* (verified via 10-item post-reading MCQ).
+  - **Part 17: Interpersonal communication interventions for empathy and listening**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Interpersonal communication interventions for empathy and listening; Empirical evidence, operationalization, and real-world application of Interpersonal communication interventions for empathy and listening
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Interpersonal communication interventions for empathy and listening* (verified via 10-item post-reading MCQ).
+
+### Unit 19: Social Identity, Collective Action, and Intergroup Relations
+- **Stage & Progression:** Stage 4 (Morality, Power, Communication, and Applied Domains — Intermediate to advanced / Advanced Knowledge)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Social Identity, Collective Action, and Intergroup Relations* within Social Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 18 and mastery of earlier Stage 3–4 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Social Identity, Collective Action, and Intergroup Relations* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world social psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 18 (where applicable). Feeds directly into Unit 20.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Self-Categorization Theory (Turner): personal vs. social identity salience**
+    - *Topics:* Self-Categorization Theory (Turner); Applied & methodological implications of self-categorization theory (turner)
+    - *Subtopics:* personal; . social identity salience
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Self-Categorization Theory (Turner): personal vs. social identity salience* (verified via 10-item post-reading MCQ).
+  - **Part 02: Depersonalization, self-stereotyping, and group prototypes**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Depersonalization, self-stereotyping, and group prototypes; Empirical evidence, operationalization, and real-world application of Depersonalization, self-stereotyping, and group prototypes
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Depersonalization, self-stereotyping, and group prototypes* (verified via 10-item post-reading MCQ).
+  - **Part 03: Optimal Distinctiveness Theory (Brewer): assimilation vs. differentiation**
+    - *Topics:* Optimal Distinctiveness Theory (Brewer); Applied & methodological implications of optimal distinctiveness theory (brewer)
+    - *Subtopics:* assimilation; . differentiation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Optimal Distinctiveness Theory (Brewer): assimilation vs. differentiation* (verified via 10-item post-reading MCQ).
+  - **Part 04: Identity fusion (Swann) predicting extreme self-sacrifice**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Identity fusion (Swann) predicting extreme self-sacrifice; Empirical evidence, operationalization, and real-world application of Identity fusion (Swann) predicting extreme self-sacrifice
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Identity fusion (Swann) predicting extreme self-sacrifice* (verified via 10-item post-reading MCQ).
+  - **Part 05: Common Ingroup Identity Model (Gaertner & Dovidio): recategorization**
+    - *Topics:* Common Ingroup Identity Model (Gaertner & Dovidio); Applied & methodological implications of common ingroup identity model (gaertner & dovidio)
+    - *Subtopics:* recategorization; Empirical evidence and boundary conditions of common ingroup identity model (gaertner & dovidio)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Common Ingroup Identity Model (Gaertner & Dovidio): recategorization* (verified via 10-item post-reading MCQ).
+  - **Part 06: Dual-identity model vs. colorblind vs. multicultural ideologies**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Dual-identity model vs. colorblind vs. multicultural ideologies; Empirical evidence, operationalization, and real-world application of Dual-identity model vs. colorblind vs. multicultural ideologies
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Dual-identity model vs. colorblind vs. multicultural ideologies* (verified via 10-item post-reading MCQ).
+  - **Part 07: Relative deprivation (egoistic vs. fraternal) and collective anger**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Relative deprivation (egoistic vs. fraternal) and collective anger; Empirical evidence, operationalization, and real-world application of Relative deprivation (egoistic vs. fraternal) and collective anger
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Relative deprivation (egoistic vs. fraternal) and collective anger* (verified via 10-item post-reading MCQ).
+  - **Part 08: SIMCA model of collective action: politicized identity, injustice, efficacy**
+    - *Topics:* SIMCA model of collective action; Applied & methodological implications of simca model of collective action
+    - *Subtopics:* politicized identity; injustice; efficacy
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *SIMCA model of collective action: politicized identity, injustice, efficacy* (verified via 10-item post-reading MCQ).
+  - **Part 09: Moral conviction as a fourth driver of collective action (van Zomeren)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Moral conviction as a fourth driver of collective action (van Zomeren); Empirical evidence, operationalization, and real-world application of Moral conviction as a fourth driver of collective action (van Zomeren)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Moral conviction as a fourth driver of collective action (van Zomeren)* (verified via 10-item post-reading MCQ).
+  - **Part 10: Allyship: constructive solidarity vs. performative paternalism**
+    - *Topics:* Allyship; Applied & methodological implications of allyship
+    - *Subtopics:* constructive solidarity; . performative paternalism
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Allyship: constructive solidarity vs. performative paternalism* (verified via 10-item post-reading MCQ).
+  - **Part 11: Sedative / ironic effects of positive intergroup contact on disadvantaged protest (Saguy)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Sedative / ironic effects of positive intergroup contact on disadvantaged protest (Saguy); Empirical evidence, operationalization, and real-world application of Sedative / ironic effects of positive intergroup contact on disadvantaged protest (Saguy)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sedative / ironic effects of positive intergroup contact on disadvantaged protest (Saguy)* (verified via 10-item post-reading MCQ).
+  - **Part 12: Intergroup anxiety, metastereotypes, and avoidance of cross-group interaction**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Intergroup anxiety, metastereotypes, and avoidance of cross-group interaction; Empirical evidence, operationalization, and real-world application of Intergroup anxiety, metastereotypes, and avoidance of cross-group interaction
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Intergroup anxiety, metastereotypes, and avoidance of cross-group interaction* (verified via 10-item post-reading MCQ).
+  - **Part 13: Collective guilt, shame, and intergroup apologies**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Collective guilt, shame, and intergroup apologies; Empirical evidence, operationalization, and real-world application of Collective guilt, shame, and intergroup apologies
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Collective guilt, shame, and intergroup apologies* (verified via 10-item post-reading MCQ).
+  - **Part 14: Competitive victimhood and historical narratives in intractable conflict**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Competitive victimhood and historical narratives in intractable conflict; Empirical evidence, operationalization, and real-world application of Competitive victimhood and historical narratives in intractable conflict
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Competitive victimhood and historical narratives in intractable conflict* (verified via 10-item post-reading MCQ).
+  - **Part 15: Truth and reconciliation commissions: psychological benefits and risks**
+    - *Topics:* Truth and reconciliation commissions; Applied & methodological implications of truth and reconciliation commissions
+    - *Subtopics:* psychological benefits; risks
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Truth and reconciliation commissions: psychological benefits and risks* (verified via 10-item post-reading MCQ).
+  - **Part 16: Violent extremism and radicalization pathways (significance quest — Kruglanski)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Violent extremism and radicalization pathways (significance quest — Kruglanski); Empirical evidence, operationalization, and real-world application of Violent extremism and radicalization pathways (significance quest — Kruglanski)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Violent extremism and radicalization pathways (significance quest — Kruglanski)* (verified via 10-item post-reading MCQ).
+  - **Part 17: Social psychological peacebuilding interventions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Social psychological peacebuilding interventions; Empirical evidence, operationalization, and real-world application of Social psychological peacebuilding interventions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Social psychological peacebuilding interventions* (verified via 10-item post-reading MCQ).
+
+### Unit 20: Social Psychology and Law, Health, and Sustainability
+- **Stage & Progression:** Stage 4 (Morality, Power, Communication, and Applied Domains — Intermediate to advanced / Advanced Knowledge)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Social Psychology and Law, Health, and Sustainability* within Social Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 19 and mastery of earlier Stage 3–4 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Social Psychology and Law, Health, and Sustainability* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world social psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 19 (where applicable). Feeds directly into Unit 21.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Eyewitness accuracy: estimator vs. system variables and lineup reform**
+    - *Topics:* Eyewitness accuracy; Applied & methodological implications of eyewitness accuracy
+    - *Subtopics:* estimator; . system variables; lineup reform
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Eyewitness accuracy: estimator vs. system variables and lineup reform* (verified via 10-item post-reading MCQ).
+  - **Part 02: Interrogation coercion: Reid technique, minimization/maximization, false confessions**
+    - *Topics:* Interrogation coercion; Applied & methodological implications of interrogation coercion
+    - *Subtopics:* Reid technique; minimization/maximization; false confessions
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Interrogation coercion: Reid technique, minimization/maximization, false confessions* (verified via 10-item post-reading MCQ).
+  - **Part 03: PEACE investigative interviewing alternative**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of PEACE investigative interviewing alternative; Empirical evidence, operationalization, and real-world application of PEACE investigative interviewing alternative
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *PEACE investigative interviewing alternative* (verified via 10-item post-reading MCQ).
+  - **Part 04: Jury decision making: Story Model (Pennington & Hastie)**
+    - *Topics:* Jury decision making; Applied & methodological implications of jury decision making
+    - *Subtopics:* Story Model (Pennington & Hastie); Empirical evidence and boundary conditions of jury decision making
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Jury decision making: Story Model (Pennington & Hastie)* (verified via 10-item post-reading MCQ).
+  - **Part 05: Pretrial publicity, inadmissible evidence, and deliberation polarization**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Pretrial publicity, inadmissible evidence, and deliberation polarization; Empirical evidence, operationalization, and real-world application of Pretrial publicity, inadmissible evidence, and deliberation polarization
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Pretrial publicity, inadmissible evidence, and deliberation polarization* (verified via 10-item post-reading MCQ).
+  - **Part 06: Implicit racial bias in policing, bail, sentencing, and death penalty**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Implicit racial bias in policing, bail, sentencing, and death penalty; Empirical evidence, operationalization, and real-world application of Implicit racial bias in policing, bail, sentencing, and death penalty
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Implicit racial bias in policing, bail, sentencing, and death penalty* (verified via 10-item post-reading MCQ).
+  - **Part 07: Procedural justice and legal legitimacy (Tyler)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Procedural justice and legal legitimacy (Tyler); Empirical evidence, operationalization, and real-world application of Procedural justice and legal legitimacy (Tyler)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Procedural justice and legal legitimacy (Tyler)* (verified via 10-item post-reading MCQ).
+  - **Part 08: Social support, loneliness, and mortality (Holt-Lunstad)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Social support, loneliness, and mortality (Holt-Lunstad); Empirical evidence, operationalization, and real-world application of Social support, loneliness, and mortality (Holt-Lunstad)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Social support, loneliness, and mortality (Holt-Lunstad)* (verified via 10-item post-reading MCQ).
+  - **Part 09: Stigma (concealable vs. visible) and healthcare avoidance**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Stigma (concealable vs. visible) and healthcare avoidance; Empirical evidence, operationalization, and real-world application of Stigma (concealable vs. visible) and healthcare avoidance
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Stigma (concealable vs. visible) and healthcare avoidance* (verified via 10-item post-reading MCQ).
+  - **Part 10: Doctor-patient communication, trust, and adherence**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Doctor-patient communication, trust, and adherence; Empirical evidence, operationalization, and real-world application of Doctor-patient communication, trust, and adherence
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Doctor-patient communication, trust, and adherence* (verified via 10-item post-reading MCQ).
+  - **Part 11: Pro-environmental behavior: tragedy of the commons and social norms**
+    - *Topics:* Pro-environmental behavior; Applied & methodological implications of pro-environmental behavior
+    - *Subtopics:* tragedy of the commons; social norms
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Pro-environmental behavior: tragedy of the commons and social norms* (verified via 10-item post-reading MCQ).
+  - **Part 12: Psychological distance and temporal discounting in climate inaction**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Psychological distance and temporal discounting in climate inaction; Empirical evidence, operationalization, and real-world application of Psychological distance and temporal discounting in climate inaction
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Psychological distance and temporal discounting in climate inaction* (verified via 10-item post-reading MCQ).
+  - **Part 13: Defaults, smart-meter feedback, and normative nudges for energy conservation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Defaults, smart-meter feedback, and normative nudges for energy conservation; Empirical evidence, operationalization, and real-world application of Defaults, smart-meter feedback, and normative nudges for energy conservation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Defaults, smart-meter feedback, and normative nudges for energy conservation* (verified via 10-item post-reading MCQ).
+  - **Part 14: Climate polarization and ideological solution aversion (Campbell & Kay)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Climate polarization and ideological solution aversion (Campbell & Kay); Empirical evidence, operationalization, and real-world application of Climate polarization and ideological solution aversion (Campbell & Kay)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Climate polarization and ideological solution aversion (Campbell & Kay)* (verified via 10-item post-reading MCQ).
+  - **Part 15: Wise interventions (Walton): social belonging, values affirmation, growth mindset**
+    - *Topics:* Wise interventions (Walton); Applied & methodological implications of wise interventions (walton)
+    - *Subtopics:* social belonging; values affirmation; growth mindset
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Wise interventions (Walton): social belonging, values affirmation, growth mindset* (verified via 10-item post-reading MCQ).
+  - **Part 16: Scaling wise interventions in schools and universities**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Scaling wise interventions in schools and universities; Empirical evidence, operationalization, and real-world application of Scaling wise interventions in schools and universities
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Scaling wise interventions in schools and universities* (verified via 10-item post-reading MCQ).
+  - **Part 17: Evaluating social-psychological policy impact rigorously**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Evaluating social-psychological policy impact rigorously; Empirical evidence, operationalization, and real-world application of Evaluating social-psychological policy impact rigorously
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evaluating social-psychological policy impact rigorously* (verified via 10-item post-reading MCQ).
+
+### Unit 21: Advanced Attitudes, Implicit Bias, and Measurement
+- **Stage & Progression:** Stage 5 (Advanced Theory, Measurement, and Computational Social Science — Advanced / Critical Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Advanced Attitudes, Implicit Bias, and Measurement* within Social Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 20 and mastery of earlier Stage 4–5 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Advanced Attitudes, Implicit Bias, and Measurement* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world social psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 20 (where applicable). Feeds directly into Unit 22.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Associative-Propositional Evaluation (APE) model (Gawronski & Bodenhausen)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Associative-Propositional Evaluation (APE) model (Gawronski & Bodenhausen); Empirical evidence, operationalization, and real-world application of Associative-Propositional Evaluation (APE) model (Gawronski & Bodenhausen)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Associative-Propositional Evaluation (APE) model (Gawronski & Bodenhausen)* (verified via 10-item post-reading MCQ).
+  - **Part 02: Quad model (Conrey et al.): activation, discriminability, overcoming bias, guessing**
+    - *Topics:* Quad model (Conrey et al.); Applied & methodological implications of quad model (conrey et al.)
+    - *Subtopics:* activation; discriminability; overcoming bias; guessing
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Quad model (Conrey et al.): activation, discriminability, overcoming bias, guessing* (verified via 10-item post-reading MCQ).
+  - **Part 03: Implicit Association Test (IAT) psychometric critiques: low stability, scoring artifacts**
+    - *Topics:* Implicit Association Test (IAT) psychometric critiques; Applied & methodological implications of implicit association test (iat) psychometric critiques
+    - *Subtopics:* low stability; scoring artifacts
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Implicit Association Test (IAT) psychometric critiques: low stability, scoring artifacts* (verified via 10-item post-reading MCQ).
+  - **Part 04: Predictive validity of IAT vs. explicit measures (Oswald vs. Kurdi meta-analyses)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Predictive validity of IAT vs. explicit measures (Oswald vs. Kurdi meta-analyses); Empirical evidence, operationalization, and real-world application of Predictive validity of IAT vs. explicit measures (Oswald vs. Kurdi meta-analyses)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Predictive validity of IAT vs. explicit measures (Oswald vs. Kurdi meta-analyses)* (verified via 10-item post-reading MCQ).
+  - **Part 05: Bias of Crowds model (Payne): implicit bias as situational/structural accessibility**
+    - *Topics:* Bias of Crowds model (Payne); Applied & methodological implications of bias of crowds model (payne)
+    - *Subtopics:* implicit bias as situational/structural accessibility; Empirical evidence and boundary conditions of bias of crowds model (payne)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Bias of Crowds model (Payne): implicit bias as situational/structural accessibility* (verified via 10-item post-reading MCQ).
+  - **Part 06: Affect Misattribution Procedure (AMP) and Go/No-Go Association Task (GNAT)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Affect Misattribution Procedure (AMP) and Go/No-Go Association Task (GNAT); Empirical evidence, operationalization, and real-world application of Affect Misattribution Procedure (AMP) and Go/No-Go Association Task (GNAT)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Affect Misattribution Procedure (AMP) and Go/No-Go Association Task (GNAT)* (verified via 10-item post-reading MCQ).
+  - **Part 07: Mouse-tracking and continuous response dynamics in social categorization**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Mouse-tracking and continuous response dynamics in social categorization; Empirical evidence, operationalization, and real-world application of Mouse-tracking and continuous response dynamics in social categorization
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mouse-tracking and continuous response dynamics in social categorization* (verified via 10-item post-reading MCQ).
+  - **Part 08: Evaluative conditioning: associative vs. propositional awareness debates**
+    - *Topics:* Evaluative conditioning; Applied & methodological implications of evaluative conditioning
+    - *Subtopics:* associative; . propositional awareness debates
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evaluative conditioning: associative vs. propositional awareness debates* (verified via 10-item post-reading MCQ).
+  - **Part 09: Attitude strength dimensions: accessibility, certainty, ambivalence, moral conviction**
+    - *Topics:* Attitude strength dimensions; Applied & methodological implications of attitude strength dimensions
+    - *Subtopics:* accessibility; certainty; ambivalence; moral conviction
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Attitude strength dimensions: accessibility, certainty, ambivalence, moral conviction* (verified via 10-item post-reading MCQ).
+  - **Part 10: Meta-attitudinal vs. operative measures of attitude strength**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Meta-attitudinal vs. operative measures of attitude strength; Empirical evidence, operationalization, and real-world application of Meta-attitudinal vs. operative measures of attitude strength
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Meta-attitudinal vs. operative measures of attitude strength* (verified via 10-item post-reading MCQ).
+  - **Part 11: Resistance to persuasion: bolstering, counterarguing, attitude inoculation**
+    - *Topics:* Resistance to persuasion; Applied & methodological implications of resistance to persuasion
+    - *Subtopics:* bolstering; counterarguing; attitude inoculation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Resistance to persuasion: bolstering, counterarguing, attitude inoculation* (verified via 10-item post-reading MCQ).
+  - **Part 12: Why brief implicit-bias trainings fail to change behavior long-term (Lai et al.)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Why brief implicit-bias trainings fail to change behavior long-term (Lai et al.); Empirical evidence, operationalization, and real-world application of Why brief implicit-bias trainings fail to change behavior long-term (Lai et al.)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Why brief implicit-bias trainings fail to change behavior long-term (Lai et al.)* (verified via 10-item post-reading MCQ).
+  - **Part 13: Habit-breaking prejudice intervention (Devine) evidence and limits**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Habit-breaking prejudice intervention (Devine) evidence and limits; Empirical evidence, operationalization, and real-world application of Habit-breaking prejudice intervention (Devine) evidence and limits
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Habit-breaking prejudice intervention (Devine) evidence and limits* (verified via 10-item post-reading MCQ).
+  - **Part 14: Context-level structural interventions vs. individual debiasing**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Context-level structural interventions vs. individual debiasing; Empirical evidence, operationalization, and real-world application of Context-level structural interventions vs. individual debiasing
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Context-level structural interventions vs. individual debiasing* (verified via 10-item post-reading MCQ).
+  - **Part 15: Using NLP word embeddings to measure historical cultural biases**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Using NLP word embeddings to measure historical cultural biases; Empirical evidence, operationalization, and real-world application of Using NLP word embeddings to measure historical cultural biases
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Using NLP word embeddings to measure historical cultural biases* (verified via 10-item post-reading MCQ).
+  - **Part 16: Ethical communication of implicit bias scores without fatalism**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ethical communication of implicit bias scores without fatalism; Empirical evidence, operationalization, and real-world application of Ethical communication of implicit bias scores without fatalism
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ethical communication of implicit bias scores without fatalism* (verified via 10-item post-reading MCQ).
+  - **Part 17: Future of implicit social cognition research**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Future of implicit social cognition research; Empirical evidence, operationalization, and real-world application of Future of implicit social cognition research
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Future of implicit social cognition research* (verified via 10-item post-reading MCQ).
+
+### Unit 22: Political Psychology and Ideological Polarization
+- **Stage & Progression:** Stage 5 (Advanced Theory, Measurement, and Computational Social Science — Advanced / Critical Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Political Psychology and Ideological Polarization* within Social Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 21 and mastery of earlier Stage 4–5 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Political Psychology and Ideological Polarization* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world social psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 21 (where applicable). Feeds directly into Unit 23.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Right-Wing Authoritarianism (Altemeyer) and Dual-Process Model (Duckitt)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Right-Wing Authoritarianism (Altemeyer) and Dual-Process Model (Duckitt); Empirical evidence, operationalization, and real-world application of Right-Wing Authoritarianism (Altemeyer) and Dual-Process Model (Duckitt)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Right-Wing Authoritarianism (Altemeyer) and Dual-Process Model (Duckitt)* (verified via 10-item post-reading MCQ).
+  - **Part 02: Social Dominance Orientation (SDO) vs. RWA distinct predictors**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Social Dominance Orientation (SDO) vs. RWA distinct predictors; Empirical evidence, operationalization, and real-world application of Social Dominance Orientation (SDO) vs. RWA distinct predictors
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Social Dominance Orientation (SDO) vs. RWA distinct predictors* (verified via 10-item post-reading MCQ).
+  - **Part 03: Threat sensitivity, disgust, and need for closure across ideology (Jost vs. Brandt)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Threat sensitivity, disgust, and need for closure across ideology (Jost vs. Brandt); Empirical evidence, operationalization, and real-world application of Threat sensitivity, disgust, and need for closure across ideology (Jost vs. Brandt)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Threat sensitivity, disgust, and need for closure across ideology (Jost vs. Brandt)* (verified via 10-item post-reading MCQ).
+  - **Part 04: Ideological conflict hypothesis: bias on both left and right (Brandt)**
+    - *Topics:* Ideological conflict hypothesis; Applied & methodological implications of ideological conflict hypothesis
+    - *Subtopics:* bias on both left; right (Brandt)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ideological conflict hypothesis: bias on both left and right (Brandt)* (verified via 10-item post-reading MCQ).
+  - **Part 05: Moral foundations and partisan moral framing (Feinberg & Willer)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Moral foundations and partisan moral framing (Feinberg & Willer); Empirical evidence, operationalization, and real-world application of Moral foundations and partisan moral framing (Feinberg & Willer)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Moral foundations and partisan moral framing (Feinberg & Willer)* (verified via 10-item post-reading MCQ).
+  - **Part 06: Motivated reasoning, selective exposure, and partisan confirmation bias**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Motivated reasoning, selective exposure, and partisan confirmation bias; Empirical evidence, operationalization, and real-world application of Motivated reasoning, selective exposure, and partisan confirmation bias
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Motivated reasoning, selective exposure, and partisan confirmation bias* (verified via 10-item post-reading MCQ).
+  - **Part 07: Affective polarization: out-party animus vs. in-party attachment (Iyengar)**
+    - *Topics:* Affective polarization; Applied & methodological implications of affective polarization
+    - *Subtopics:* out-party animus; . in-party attachment (Iyengar)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Affective polarization: out-party animus vs. in-party attachment (Iyengar)* (verified via 10-item post-reading MCQ).
+  - **Part 08: False polarization and exaggerated meta-perceptions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of False polarization and exaggerated meta-perceptions; Empirical evidence, operationalization, and real-world application of False polarization and exaggerated meta-perceptions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *False polarization and exaggerated meta-perceptions* (verified via 10-item post-reading MCQ).
+  - **Part 09: Correcting partisan meta-perceptions to reduce animosity**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Correcting partisan meta-perceptions to reduce animosity; Empirical evidence, operationalization, and real-world application of Correcting partisan meta-perceptions to reduce animosity
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Correcting partisan meta-perceptions to reduce animosity* (verified via 10-item post-reading MCQ).
+  - **Part 10: Conspiracy theory psychology: epistemic, existential, social motives (Douglas)**
+    - *Topics:* Conspiracy theory psychology; Applied & methodological implications of conspiracy theory psychology
+    - *Subtopics:* epistemic; existential; social motives (Douglas)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Conspiracy theory psychology: epistemic, existential, social motives (Douglas)* (verified via 10-item post-reading MCQ).
+  - **Part 11: Populism, collective narcissism, and charismatic strongman appeal**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Populism, collective narcissism, and charismatic strongman appeal; Empirical evidence, operationalization, and real-world application of Populism, collective narcissism, and charismatic strongman appeal
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Populism, collective narcissism, and charismatic strongman appeal* (verified via 10-item post-reading MCQ).
+  - **Part 12: Voting psychology: retrospective economic, issue, expressive partisanship**
+    - *Topics:* Voting psychology; Applied & methodological implications of voting psychology
+    - *Subtopics:* retrospective economic; issue; expressive partisanship
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Voting psychology: retrospective economic, issue, expressive partisanship* (verified via 10-item post-reading MCQ).
+  - **Part 13: Political violence and dehumanization of political opponents**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Political violence and dehumanization of political opponents; Empirical evidence, operationalization, and real-world application of Political violence and dehumanization of political opponents
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Political violence and dehumanization of political opponents* (verified via 10-item post-reading MCQ).
+  - **Part 14: Megastudy of depolarization interventions (Voelkel et al. Science)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Megastudy of depolarization interventions (Voelkel et al. Science); Empirical evidence, operationalization, and real-world application of Megastudy of depolarization interventions (Voelkel et al. Science)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Megastudy of depolarization interventions (Voelkel et al. Science)* (verified via 10-item post-reading MCQ).
+  - **Part 15: Prebunking and inoculating against political manipulation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Prebunking and inoculating against political manipulation; Empirical evidence, operationalization, and real-world application of Prebunking and inoculating against political manipulation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Prebunking and inoculating against political manipulation* (verified via 10-item post-reading MCQ).
+  - **Part 16: Social media algorithmic amplification vs. offline polarization drivers**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Social media algorithmic amplification vs. offline polarization drivers; Empirical evidence, operationalization, and real-world application of Social media algorithmic amplification vs. offline polarization drivers
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Social media algorithmic amplification vs. offline polarization drivers* (verified via 10-item post-reading MCQ).
+  - **Part 17: Designing deliberative democracy interventions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Designing deliberative democracy interventions; Empirical evidence, operationalization, and real-world application of Designing deliberative democracy interventions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Designing deliberative democracy interventions* (verified via 10-item post-reading MCQ).
+
+### Unit 23: Computational and Network Social Psychology
+- **Stage & Progression:** Stage 5 (Advanced Theory, Measurement, and Computational Social Science — Advanced / Critical Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Computational and Network Social Psychology* within Social Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 22 and mastery of earlier Stage 4–5 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Computational and Network Social Psychology* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world social psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 22 (where applicable). Feeds directly into Unit 24.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Social network analysis (SNA): degree, betweenness, closeness, eigenvector centrality**
+    - *Topics:* Social network analysis (SNA); Applied & methodological implications of social network analysis (sna)
+    - *Subtopics:* degree; betweenness; closeness; eigenvector centrality
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Social network analysis (SNA): degree, betweenness, closeness, eigenvector centrality* (verified via 10-item post-reading MCQ).
+  - **Part 02: Weak ties (Granovetter), structural holes, and brokerage (Burt)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Weak ties (Granovetter), structural holes, and brokerage (Burt); Empirical evidence, operationalization, and real-world application of Weak ties (Granovetter), structural holes, and brokerage (Burt)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Weak ties (Granovetter), structural holes, and brokerage (Burt)* (verified via 10-item post-reading MCQ).
+  - **Part 03: Homophily, triadic closure, and social contagion in networks**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Homophily, triadic closure, and social contagion in networks; Empirical evidence, operationalization, and real-world application of Homophily, triadic closure, and social contagion in networks
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Homophily, triadic closure, and social contagion in networks* (verified via 10-item post-reading MCQ).
+  - **Part 04: Christakis & Fowler network contagion debates vs. latent homophily**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Christakis & Fowler network contagion debates vs. latent homophily; Empirical evidence, operationalization, and real-world application of Christakis & Fowler network contagion debates vs. latent homophily
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Christakis & Fowler network contagion debates vs. latent homophily* (verified via 10-item post-reading MCQ).
+  - **Part 05: Agent-based models (ABMs) of norm emergence and cooperation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Agent-based models (ABMs) of norm emergence and cooperation; Empirical evidence, operationalization, and real-world application of Agent-based models (ABMs) of norm emergence and cooperation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Agent-based models (ABMs) of norm emergence and cooperation* (verified via 10-item post-reading MCQ).
+  - **Part 06: Schelling segregation model: micro-motives vs. macro-segregation**
+    - *Topics:* Schelling segregation model; Applied & methodological implications of schelling segregation model
+    - *Subtopics:* micro-motives; . macro-segregation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Schelling segregation model: micro-motives vs. macro-segregation* (verified via 10-item post-reading MCQ).
+  - **Part 07: Dynamic Social Impact Theory (Latané & Nowak) simulations**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Dynamic Social Impact Theory (Latané & Nowak) simulations; Empirical evidence, operationalization, and real-world application of Dynamic Social Impact Theory (Latané & Nowak) simulations
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Dynamic Social Impact Theory (Latané & Nowak) simulations* (verified via 10-item post-reading MCQ).
+  - **Part 08: Opinion dynamics models: bounded confidence and polarization cascades**
+    - *Topics:* Opinion dynamics models; Applied & methodological implications of opinion dynamics models
+    - *Subtopics:* bounded confidence; polarization cascades
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Opinion dynamics models: bounded confidence and polarization cascades* (verified via 10-item post-reading MCQ).
+  - **Part 09: Bayesian models of social learning, conformity, and reputation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Bayesian models of social learning, conformity, and reputation; Empirical evidence, operationalization, and real-world application of Bayesian models of social learning, conformity, and reputation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Bayesian models of social learning, conformity, and reputation* (verified via 10-item post-reading MCQ).
+  - **Part 10: Computational models of impression formation and dynamic updating**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Computational models of impression formation and dynamic updating; Empirical evidence, operationalization, and real-world application of Computational models of impression formation and dynamic updating
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Computational models of impression formation and dynamic updating* (verified via 10-item post-reading MCQ).
+  - **Part 11: Natural language processing (NLP): sentiment, LIWC, topic modeling, LLMs**
+    - *Topics:* Natural language processing (NLP); Applied & methodological implications of natural language processing (nlp)
+    - *Subtopics:* sentiment; LIWC; topic modeling; LLMs
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Natural language processing (NLP): sentiment, LIWC, topic modeling, LLMs* (verified via 10-item post-reading MCQ).
+  - **Part 12: Measuring cultural/historical shifts in massive text corpora**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Measuring cultural/historical shifts in massive text corpora; Empirical evidence, operationalization, and real-world application of Measuring cultural/historical shifts in massive text corpora
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Measuring cultural/historical shifts in massive text corpora* (verified via 10-item post-reading MCQ).
+  - **Part 13: Digital trace data from social platforms: API access and sampling bias**
+    - *Topics:* Digital trace data from social platforms; Applied & methodological implications of digital trace data from social platforms
+    - *Subtopics:* API access; sampling bias
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Digital trace data from social platforms: API access and sampling bias* (verified via 10-item post-reading MCQ).
+  - **Part 14: Platform field experiments: ethics, informed consent, algorithmic interference**
+    - *Topics:* Platform field experiments; Applied & methodological implications of platform field experiments
+    - *Subtopics:* ethics; informed consent; algorithmic interference
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Platform field experiments: ethics, informed consent, algorithmic interference* (verified via 10-item post-reading MCQ).
+  - **Part 15: Synthetic social agents (LLM simulations) vs. human experimental validity**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Synthetic social agents (LLM simulations) vs. human experimental validity; Empirical evidence, operationalization, and real-world application of Synthetic social agents (LLM simulations) vs. human experimental validity
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Synthetic social agents (LLM simulations) vs. human experimental validity* (verified via 10-item post-reading MCQ).
+  - **Part 16: Privacy-preserving analytics and de-identification risks**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Privacy-preserving analytics and de-identification risks; Empirical evidence, operationalization, and real-world application of Privacy-preserving analytics and de-identification risks
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Privacy-preserving analytics and de-identification risks* (verified via 10-item post-reading MCQ).
+  - **Part 17: Bridging computational rigor with psychological theory**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Bridging computational rigor with psychological theory; Empirical evidence, operationalization, and real-world application of Bridging computational rigor with psychological theory
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Bridging computational rigor with psychological theory* (verified via 10-item post-reading MCQ).
+
+### Unit 24: Self-Regulation, Goals, and Motivation
+- **Stage & Progression:** Stage 5 (Advanced Theory, Measurement, and Computational Social Science — Advanced / Critical Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Self-Regulation, Goals, and Motivation* within Social Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 23 and mastery of earlier Stage 4–5 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Self-Regulation, Goals, and Motivation* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world social psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 23 (where applicable). Feeds directly into Unit 25.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Carver and Scheier's Control Theory: TOTE feedback loop and affect velocity**
+    - *Topics:* Carver and Scheier's Control Theory; Applied & methodological implications of carver and scheier's control theory
+    - *Subtopics:* TOTE feedback loop; affect velocity
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Carver and Scheier's Control Theory: TOTE feedback loop and affect velocity* (verified via 10-item post-reading MCQ).
+  - **Part 02: Regulatory Focus Theory (Higgins): promotion vs. prevention focus**
+    - *Topics:* Regulatory Focus Theory (Higgins); Applied & methodological implications of regulatory focus theory (higgins)
+    - *Subtopics:* promotion; . prevention focus
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Regulatory Focus Theory (Higgins): promotion vs. prevention focus* (verified via 10-item post-reading MCQ).
+  - **Part 03: Regulatory fit and feeling right**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Regulatory fit and feeling right; Empirical evidence, operationalization, and real-world application of Regulatory fit and feeling right
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Regulatory fit and feeling right* (verified via 10-item post-reading MCQ).
+  - **Part 04: Regulatory Mode Theory: assessment vs. locomotion**
+    - *Topics:* Regulatory Mode Theory; Applied & methodological implications of regulatory mode theory
+    - *Subtopics:* assessment; . locomotion
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Regulatory Mode Theory: assessment vs. locomotion* (verified via 10-item post-reading MCQ).
+  - **Part 05: Construal Level Theory (Trope & Liberman): abstract high-level vs. concrete low-level**
+    - *Topics:* Construal Level Theory (Trope & Liberman); Applied & methodological implications of construal level theory (trope & liberman)
+    - *Subtopics:* abstract high-level; . concrete low-level
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Construal Level Theory (Trope & Liberman): abstract high-level vs. concrete low-level* (verified via 10-item post-reading MCQ).
+  - **Part 06: Psychological distance dimensions: temporal, spatial, social, hypothetical**
+    - *Topics:* Psychological distance dimensions; Applied & methodological implications of psychological distance dimensions
+    - *Subtopics:* temporal; spatial; social; hypothetical
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Psychological distance dimensions: temporal, spatial, social, hypothetical* (verified via 10-item post-reading MCQ).
+  - **Part 07: Self-Determination Theory: intrinsic, extrinsic, introjected, identified, integrated**
+    - *Topics:* Self-Determination Theory; Applied & methodological implications of self-determination theory
+    - *Subtopics:* intrinsic; extrinsic; introjected; identified; integrated
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Self-Determination Theory: intrinsic, extrinsic, introjected, identified, integrated* (verified via 10-item post-reading MCQ).
+  - **Part 08: Ego depletion crisis: Baumeister's glucose model vs. Inzlicht's process model**
+    - *Topics:* Ego depletion crisis; Applied & methodological implications of ego depletion crisis
+    - *Subtopics:* Baumeister's glucose model; . Inzlicht's process model
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ego depletion crisis: Baumeister's glucose model vs. Inzlicht's process model* (verified via 10-item post-reading MCQ).
+  - **Part 09: Registered Replication Reports (Hagger, Vohs) on ego depletion**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Registered Replication Reports (Hagger, Vohs) on ego depletion; Empirical evidence, operationalization, and real-world application of Registered Replication Reports (Hagger, Vohs) on ego depletion
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Registered Replication Reports (Hagger, Vohs) on ego depletion* (verified via 10-item post-reading MCQ).
+  - **Part 10: Trait self-control paradox: effortless habits vs. effortful inhibition (Hofmann, Galla)**
+    - *Topics:* Trait self-control paradox; Applied & methodological implications of trait self-control paradox
+    - *Subtopics:* effortless habits; . effortful inhibition (Hofmann; Galla)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Trait self-control paradox: effortless habits vs. effortful inhibition (Hofmann, Galla)* (verified via 10-item post-reading MCQ).
+  - **Part 11: Goal Systems Theory (Kruglanski): multifinality, equifinality, goal shielding**
+    - *Topics:* Goal Systems Theory (Kruglanski); Applied & methodological implications of goal systems theory (kruglanski)
+    - *Subtopics:* multifinality; equifinality; goal shielding
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Goal Systems Theory (Kruglanski): multifinality, equifinality, goal shielding* (verified via 10-item post-reading MCQ).
+  - **Part 12: Nonconscious goal priming and replication controversies**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Nonconscious goal priming and replication controversies; Empirical evidence, operationalization, and real-world application of Nonconscious goal priming and replication controversies
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Nonconscious goal priming and replication controversies* (verified via 10-item post-reading MCQ).
+  - **Part 13: Action crisis, goal disengagement, and adaptive re-engagement (Wrosch)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Action crisis, goal disengagement, and adaptive re-engagement (Wrosch); Empirical evidence, operationalization, and real-world application of Action crisis, goal disengagement, and adaptive re-engagement (Wrosch)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Action crisis, goal disengagement, and adaptive re-engagement (Wrosch)* (verified via 10-item post-reading MCQ).
+  - **Part 14: Mental Contrasting with Implementation Intentions (MCII / WOOP — Oettingen)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Mental Contrasting with Implementation Intentions (MCII / WOOP — Oettingen); Empirical evidence, operationalization, and real-world application of Mental Contrasting with Implementation Intentions (MCII / WOOP — Oettingen)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mental Contrasting with Implementation Intentions (MCII / WOOP — Oettingen)* (verified via 10-item post-reading MCQ).
+  - **Part 15: Temptation bundling and commitment devices**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Temptation bundling and commitment devices; Empirical evidence, operationalization, and real-world application of Temptation bundling and commitment devices
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Temptation bundling and commitment devices* (verified via 10-item post-reading MCQ).
+  - **Part 16: Procrastination as emotion regulation failure (Sirois & Pychyl)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Procrastination as emotion regulation failure (Sirois & Pychyl); Empirical evidence, operationalization, and real-world application of Procrastination as emotion regulation failure (Sirois & Pychyl)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Procrastination as emotion regulation failure (Sirois & Pychyl)* (verified via 10-item post-reading MCQ).
+  - **Part 17: Integrating motivational dynamics with real-world habit architecture**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Integrating motivational dynamics with real-world habit architecture; Empirical evidence, operationalization, and real-world application of Integrating motivational dynamics with real-world habit architecture
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Integrating motivational dynamics with real-world habit architecture* (verified via 10-item post-reading MCQ).
+
+### Unit 25: Interpersonal Synchrony, Dyads, and Groups
+- **Stage & Progression:** Stage 5 (Advanced Theory, Measurement, and Computational Social Science — Advanced / Critical Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Interpersonal Synchrony, Dyads, and Groups* within Social Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 24 and mastery of earlier Stage 4–5 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Interpersonal Synchrony, Dyads, and Groups* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world social psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 24 (where applicable). Feeds directly into Unit 26.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Actor-Partner Interdependence Model (APIM) for dyadic data**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Actor-Partner Interdependence Model (APIM) for dyadic data; Empirical evidence, operationalization, and real-world application of Actor-Partner Interdependence Model (APIM) for dyadic data
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Actor-Partner Interdependence Model (APIM) for dyadic data* (verified via 10-item post-reading MCQ).
+  - **Part 02: Kenny's Social Relations Model (SRM): actor, partner, relationship variance**
+    - *Topics:* Kenny's Social Relations Model (SRM); Applied & methodological implications of kenny's social relations model (srm)
+    - *Subtopics:* actor; partner; relationship variance
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Kenny's Social Relations Model (SRM): actor, partner, relationship variance* (verified via 10-item post-reading MCQ).
+  - **Part 03: Multilevel modeling for groups: ICC, group-mean centering, cross-level**
+    - *Topics:* Multilevel modeling for groups; Applied & methodological implications of multilevel modeling for groups
+    - *Subtopics:* ICC; group-mean centering; cross-level
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Multilevel modeling for groups: ICC, group-mean centering, cross-level* (verified via 10-item post-reading MCQ).
+  - **Part 04: Behavioral mimicry (Chartrand & Bargh chameleon effect) and rapport**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Behavioral mimicry (Chartrand & Bargh chameleon effect) and rapport; Empirical evidence, operationalization, and real-world application of Behavioral mimicry (Chartrand & Bargh chameleon effect) and rapport
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Behavioral mimicry (Chartrand & Bargh chameleon effect) and rapport* (verified via 10-item post-reading MCQ).
+  - **Part 05: Interpersonal physiological synchrony (HRV, EDA) and neural hyperscanning**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Interpersonal physiological synchrony (HRV, EDA) and neural hyperscanning; Empirical evidence, operationalization, and real-world application of Interpersonal physiological synchrony (HRV, EDA) and neural hyperscanning
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Interpersonal physiological synchrony (HRV, EDA) and neural hyperscanning* (verified via 10-item post-reading MCQ).
+  - **Part 06: Coordinated joint action and shared intentionality**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Coordinated joint action and shared intentionality; Empirical evidence, operationalization, and real-world application of Coordinated joint action and shared intentionality
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Coordinated joint action and shared intentionality* (verified via 10-item post-reading MCQ).
+  - **Part 07: Transactive memory systems in teams and long-term couples**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Transactive memory systems in teams and long-term couples; Empirical evidence, operationalization, and real-world application of Transactive memory systems in teams and long-term couples
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Transactive memory systems in teams and long-term couples* (verified via 10-item post-reading MCQ).
+  - **Part 08: Team mental models and collective intelligence (Woolley)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Team mental models and collective intelligence (Woolley); Empirical evidence, operationalization, and real-world application of Team mental models and collective intelligence (Woolley)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Team mental models and collective intelligence (Woolley)* (verified via 10-item post-reading MCQ).
+  - **Part 09: Diversity faultlines and subgroup conflict**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Diversity faultlines and subgroup conflict; Empirical evidence, operationalization, and real-world application of Diversity faultlines and subgroup conflict
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Diversity faultlines and subgroup conflict* (verified via 10-item post-reading MCQ).
+  - **Part 10: Task, relationship, and process conflict trajectories (Jehn, De Dreu)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Task, relationship, and process conflict trajectories (Jehn, De Dreu); Empirical evidence, operationalization, and real-world application of Task, relationship, and process conflict trajectories (Jehn, De Dreu)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Task, relationship, and process conflict trajectories (Jehn, De Dreu)* (verified via 10-item post-reading MCQ).
+  - **Part 11: Expectation states theory and status hierarchies in task groups**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Expectation states theory and status hierarchies in task groups; Empirical evidence, operationalization, and real-world application of Expectation states theory and status hierarchies in task groups
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Expectation states theory and status hierarchies in task groups* (verified via 10-item post-reading MCQ).
+  - **Part 12: Negotiation psychology: distributive vs. integrative (win-win) bargaining**
+    - *Topics:* Negotiation psychology; Applied & methodological implications of negotiation psychology
+    - *Subtopics:* distributive; . integrative (win-win) bargaining
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Negotiation psychology: distributive vs. integrative (win-win) bargaining* (verified via 10-item post-reading MCQ).
+  - **Part 13: Anchoring, reactive devaluation, and fixed-pie bias in negotiation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Anchoring, reactive devaluation, and fixed-pie bias in negotiation; Empirical evidence, operationalization, and real-world application of Anchoring, reactive devaluation, and fixed-pie bias in negotiation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Anchoring, reactive devaluation, and fixed-pie bias in negotiation* (verified via 10-item post-reading MCQ).
+  - **Part 14: Mediation, arbitration, and Osgood's GRIT de-escalation strategy**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Mediation, arbitration, and Osgood's GRIT de-escalation strategy; Empirical evidence, operationalization, and real-world application of Mediation, arbitration, and Osgood's GRIT de-escalation strategy
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mediation, arbitration, and Osgood's GRIT de-escalation strategy* (verified via 10-item post-reading MCQ).
+  - **Part 15: Trust repair after integrity vs. competence violations (Kim et al.)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Trust repair after integrity vs. competence violations (Kim et al.); Empirical evidence, operationalization, and real-world application of Trust repair after integrity vs. competence violations (Kim et al.)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Trust repair after integrity vs. competence violations (Kim et al.)* (verified via 10-item post-reading MCQ).
+  - **Part 16: Ostracism, silent treatment, and Williams's temporal need-threat model**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ostracism, silent treatment, and Williams's temporal need-threat model; Empirical evidence, operationalization, and real-world application of Ostracism, silent treatment, and Williams's temporal need-threat model
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ostracism, silent treatment, and Williams's temporal need-threat model* (verified via 10-item post-reading MCQ).
+  - **Part 17: Group dynamics in virtual and hybrid collaborations**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Group dynamics in virtual and hybrid collaborations; Empirical evidence, operationalization, and real-world application of Group dynamics in virtual and hybrid collaborations
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Group dynamics in virtual and hybrid collaborations* (verified via 10-item post-reading MCQ).
+
+### Unit 26: Stigma, Marginalization, and Health Equity
+- **Stage & Progression:** Stage 6 (Stigma, Existentialism, Methodology, and Field Scale-Up — Expert development / Independent Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Stigma, Marginalization, and Health Equity* within Social Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 25 and mastery of earlier Stage 5–6 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Stigma, Marginalization, and Health Equity* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world social psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 25 (where applicable). Feeds directly into Unit 27.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Goffman's Stigma: tribal, abominations of body, blemishes of character**
+    - *Topics:* Goffman's Stigma; Applied & methodological implications of goffman's stigma
+    - *Subtopics:* tribal; abominations of body; blemishes of character
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Goffman's Stigma: tribal, abominations of body, blemishes of character* (verified via 10-item post-reading MCQ).
+  - **Part 02: Link and Phelan's conceptualization: labeling, stereotyping, separation, status loss, power**
+    - *Topics:* Link and Phelan's conceptualization; Applied & methodological implications of link and phelan's conceptualization
+    - *Subtopics:* labeling; stereotyping; separation; status loss; power
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Link and Phelan's conceptualization: labeling, stereotyping, separation, status loss, power* (verified via 10-item post-reading MCQ).
+  - **Part 03: Structural stigma in laws, policies, and institutional practices (Hatzenbuehler)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Structural stigma in laws, policies, and institutional practices (Hatzenbuehler); Empirical evidence, operationalization, and real-world application of Structural stigma in laws, policies, and institutional practices (Hatzenbuehler)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Structural stigma in laws, policies, and institutional practices (Hatzenbuehler)* (verified via 10-item post-reading MCQ).
+  - **Part 04: Meyer's Minority Stress Model: distal events and proximal vigilance/internalization**
+    - *Topics:* Meyer's Minority Stress Model; Applied & methodological implications of meyer's minority stress model
+    - *Subtopics:* distal events; proximal vigilance/internalization
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Meyer's Minority Stress Model: distal events and proximal vigilance/internalization* (verified via 10-item post-reading MCQ).
+  - **Part 05: Concealable vs. visible stigmas: disclosure dilemmas and cognitive burden**
+    - *Topics:* Concealable vs. visible stigmas; Applied & methodological implications of concealable vs. visible stigmas
+    - *Subtopics:* disclosure dilemmas; cognitive burden
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Concealable vs. visible stigmas: disclosure dilemmas and cognitive burden* (verified via 10-item post-reading MCQ).
+  - **Part 06: Rejection sensitivity (race-based, sexual-orientation-based, gender-based)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Rejection sensitivity (race-based, sexual-orientation-based, gender-based); Empirical evidence, operationalization, and real-world application of Rejection sensitivity (race-based, sexual-orientation-based, gender-based)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Rejection sensitivity (race-based, sexual-orientation-based, gender-based)* (verified via 10-item post-reading MCQ).
+  - **Part 07: Intersectionality in quantitative social psychology (Bowleg, Else-Quest)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Intersectionality in quantitative social psychology (Bowleg, Else-Quest); Empirical evidence, operationalization, and real-world application of Intersectionality in quantitative social psychology (Bowleg, Else-Quest)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Intersectionality in quantitative social psychology (Bowleg, Else-Quest)* (verified via 10-item post-reading MCQ).
+  - **Part 08: Internalized stigma, stereotype endorsement, and stereotype threat**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Internalized stigma, stereotype endorsement, and stereotype threat; Empirical evidence, operationalization, and real-world application of Internalized stigma, stereotype endorsement, and stereotype threat
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Internalized stigma, stereotype endorsement, and stereotype threat* (verified via 10-item post-reading MCQ).
+  - **Part 09: Weight stigma and healthcare avoidance**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Weight stigma and healthcare avoidance; Empirical evidence, operationalization, and real-world application of Weight stigma and healthcare avoidance
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Weight stigma and healthcare avoidance* (verified via 10-item post-reading MCQ).
+  - **Part 10: Mental illness stigma: public stigma, self-stigma, label avoidance (Corrigan)**
+    - *Topics:* Mental illness stigma; Applied & methodological implications of mental illness stigma
+    - *Subtopics:* public stigma; self-stigma; label avoidance (Corrigan)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mental illness stigma: public stigma, self-stigma, label avoidance (Corrigan)* (verified via 10-item post-reading MCQ).
+  - **Part 11: Healthcare provider implicit bias and clinical communication disparities**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Healthcare provider implicit bias and clinical communication disparities; Empirical evidence, operationalization, and real-world application of Healthcare provider implicit bias and clinical communication disparities
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Healthcare provider implicit bias and clinical communication disparities* (verified via 10-item post-reading MCQ).
+  - **Part 12: Psychological safety and belonging in STEM and higher education**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Psychological safety and belonging in STEM and higher education; Empirical evidence, operationalization, and real-world application of Psychological safety and belonging in STEM and higher education
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Psychological safety and belonging in STEM and higher education* (verified via 10-item post-reading MCQ).
+  - **Part 13: Individual coping vs. structural anti-stigma interventions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Individual coping vs. structural anti-stigma interventions; Empirical evidence, operationalization, and real-world application of Individual coping vs. structural anti-stigma interventions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Individual coping vs. structural anti-stigma interventions* (verified via 10-item post-reading MCQ).
+  - **Part 14: Contact-based vs. education-based stigma reduction meta-analyses**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Contact-based vs. education-based stigma reduction meta-analyses; Empirical evidence, operationalization, and real-world application of Contact-based vs. education-based stigma reduction meta-analyses
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Contact-based vs. education-based stigma reduction meta-analyses* (verified via 10-item post-reading MCQ).
+  - **Part 15: Community resilience and collective identity buffering**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Community resilience and collective identity buffering; Empirical evidence, operationalization, and real-world application of Community resilience and collective identity buffering
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Community resilience and collective identity buffering* (verified via 10-item post-reading MCQ).
+  - **Part 16: Measuring structural stigma across geographic regions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Measuring structural stigma across geographic regions; Empirical evidence, operationalization, and real-world application of Measuring structural stigma across geographic regions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Measuring structural stigma across geographic regions* (verified via 10-item post-reading MCQ).
+  - **Part 17: Translating stigma research into legal and medical training reform**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Translating stigma research into legal and medical training reform; Empirical evidence, operationalization, and real-world application of Translating stigma research into legal and medical training reform
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Translating stigma research into legal and medical training reform* (verified via 10-item post-reading MCQ).
+
+### Unit 27: Religion, Ritual, and Existential Social Psychology
+- **Stage & Progression:** Stage 6 (Stigma, Existentialism, Methodology, and Field Scale-Up — Expert development / Independent Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Religion, Ritual, and Existential Social Psychology* within Social Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 26 and mastery of earlier Stage 5–6 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Religion, Ritual, and Existential Social Psychology* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world social psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 26 (where applicable). Feeds directly into Unit 28.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Terror Management Theory (Greenberg, Pyszczynski, Solomon): mortality salience**
+    - *Topics:* Terror Management Theory (Greenberg, Pyszczynski, Solomon); Applied & methodological implications of terror management theory (greenberg, pyszczynski, solomon)
+    - *Subtopics:* mortality salience; Empirical evidence and boundary conditions of terror management theory (greenberg, pyszczynski, solomon)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Terror Management Theory (Greenberg, Pyszczynski, Solomon): mortality salience* (verified via 10-item post-reading MCQ).
+  - **Part 02: Proximal (suppression/distraction) vs. distal (worldview/self-esteem) defenses**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Proximal (suppression/distraction) vs. distal (worldview/self-esteem) defenses; Empirical evidence, operationalization, and real-world application of Proximal (suppression/distraction) vs. distal (worldview/self-esteem) defenses
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Proximal (suppression/distraction) vs. distal (worldview/self-esteem) defenses* (verified via 10-item post-reading MCQ).
+  - **Part 03: Many Labs 4 adversarial collaboration on mortality salience replication**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Many Labs 4 adversarial collaboration on mortality salience replication; Empirical evidence, operationalization, and real-world application of Many Labs 4 adversarial collaboration on mortality salience replication
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Many Labs 4 adversarial collaboration on mortality salience replication* (verified via 10-item post-reading MCQ).
+  - **Part 04: Cognitive Science of Religion: HADD, theory of mind, minimally counterintuitive concepts**
+    - *Topics:* Cognitive Science of Religion; Applied & methodological implications of cognitive science of religion
+    - *Subtopics:* HADD; theory of mind; minimally counterintuitive concepts
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cognitive Science of Religion: HADD, theory of mind, minimally counterintuitive concepts* (verified via 10-item post-reading MCQ).
+  - **Part 05: Big Gods hypothesis (Norenzayan): supernatural monitoring and large-scale cooperation**
+    - *Topics:* Big Gods hypothesis (Norenzayan); Applied & methodological implications of big gods hypothesis (norenzayan)
+    - *Subtopics:* supernatural monitoring; large-scale cooperation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Big Gods hypothesis (Norenzayan): supernatural monitoring and large-scale cooperation* (verified via 10-item post-reading MCQ).
+  - **Part 06: Allport's intrinsic vs. extrinsic and Batson's quest religious orientation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Allport's intrinsic vs. extrinsic and Batson's quest religious orientation; Empirical evidence, operationalization, and real-world application of Allport's intrinsic vs. extrinsic and Batson's quest religious orientation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Allport's intrinsic vs. extrinsic and Batson's quest religious orientation* (verified via 10-item post-reading MCQ).
+  - **Part 07: Religious fundamentalism, dogmatism, and outgroup prejudice**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Religious fundamentalism, dogmatism, and outgroup prejudice; Empirical evidence, operationalization, and real-world application of Religious fundamentalism, dogmatism, and outgroup prejudice
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Religious fundamentalism, dogmatism, and outgroup prejudice* (verified via 10-item post-reading MCQ).
+  - **Part 08: Durkheim's collective effervescence and synchronous group rituals**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Durkheim's collective effervescence and synchronous group rituals; Empirical evidence, operationalization, and real-world application of Durkheim's collective effervescence and synchronous group rituals
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Durkheim's collective effervescence and synchronous group rituals* (verified via 10-item post-reading MCQ).
+  - **Part 09: Costly religious signaling and trust within communities**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Costly religious signaling and trust within communities; Empirical evidence, operationalization, and real-world application of Costly religious signaling and trust within communities
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Costly religious signaling and trust within communities* (verified via 10-item post-reading MCQ).
+  - **Part 10: Meaning Maintenance Model (Heine, Proulx, Vohs) and fluid compensation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Meaning Maintenance Model (Heine, Proulx, Vohs) and fluid compensation; Empirical evidence, operationalization, and real-world application of Meaning Maintenance Model (Heine, Proulx, Vohs) and fluid compensation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Meaning Maintenance Model (Heine, Proulx, Vohs) and fluid compensation* (verified via 10-item post-reading MCQ).
+  - **Part 11: Awe, self-transcendence, and small-self prosociality (Piff, Keltner)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Awe, self-transcendence, and small-self prosociality (Piff, Keltner); Empirical evidence, operationalization, and real-world application of Awe, self-transcendence, and small-self prosociality (Piff, Keltner)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Awe, self-transcendence, and small-self prosociality (Piff, Keltner)* (verified via 10-item post-reading MCQ).
+  - **Part 12: Nostalgia as existential resource for connectedness and continuity**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Nostalgia as existential resource for connectedness and continuity; Empirical evidence, operationalization, and real-world application of Nostalgia as existential resource for connectedness and continuity
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Nostalgia as existential resource for connectedness and continuity* (verified via 10-item post-reading MCQ).
+  - **Part 13: Existential isolation ('no one truly shares my subjective experience' — Pinel)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Existential isolation ('no one truly shares my subjective experience' — Pinel); Empirical evidence, operationalization, and real-world application of Existential isolation ('no one truly shares my subjective experience' — Pinel)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Existential isolation ('no one truly shares my subjective experience' — Pinel)* (verified via 10-item post-reading MCQ).
+  - **Part 14: Meaning-making after collective trauma and bereavement**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Meaning-making after collective trauma and bereavement; Empirical evidence, operationalization, and real-world application of Meaning-making after collective trauma and bereavement
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Meaning-making after collective trauma and bereavement* (verified via 10-item post-reading MCQ).
+  - **Part 15: Secularization, non-believer stigma, and non-religious meaning systems**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Secularization, non-believer stigma, and non-religious meaning systems; Empirical evidence, operationalization, and real-world application of Secularization, non-believer stigma, and non-religious meaning systems
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Secularization, non-believer stigma, and non-religious meaning systems* (verified via 10-item post-reading MCQ).
+  - **Part 16: Spiritual struggles and mental health**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Spiritual struggles and mental health; Empirical evidence, operationalization, and real-world application of Spiritual struggles and mental health
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Spiritual struggles and mental health* (verified via 10-item post-reading MCQ).
+  - **Part 17: Integrating existential psychology with empirical social methods**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Integrating existential psychology with empirical social methods; Empirical evidence, operationalization, and real-world application of Integrating existential psychology with empirical social methods
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Integrating existential psychology with empirical social methods* (verified via 10-item post-reading MCQ).
+
+### Unit 28: Behavioral Economics and Social Preferences
+- **Stage & Progression:** Stage 6 (Stigma, Existentialism, Methodology, and Field Scale-Up — Expert development / Independent Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Behavioral Economics and Social Preferences* within Social Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 27 and mastery of earlier Stage 5–6 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Behavioral Economics and Social Preferences* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world social psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 27 (where applicable). Feeds directly into Unit 29.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Ultimatum Game, Dictator Game, Trust Game, and Public Goods Game**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ultimatum Game, Dictator Game, Trust Game, and Public Goods Game; Empirical evidence, operationalization, and real-world application of Ultimatum Game, Dictator Game, Trust Game, and Public Goods Game
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ultimatum Game, Dictator Game, Trust Game, and Public Goods Game* (verified via 10-item post-reading MCQ).
+  - **Part 02: Inequity aversion (Fehr & Schmidt) and fairness vs. self-interest**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Inequity aversion (Fehr & Schmidt) and fairness vs. self-interest; Empirical evidence, operationalization, and real-world application of Inequity aversion (Fehr & Schmidt) and fairness vs. self-interest
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Inequity aversion (Fehr & Schmidt) and fairness vs. self-interest* (verified via 10-item post-reading MCQ).
+  - **Part 03: Altruistic punishment and antisocial punishment across cultures**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Altruistic punishment and antisocial punishment across cultures; Empirical evidence, operationalization, and real-world application of Altruistic punishment and antisocial punishment across cultures
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Altruistic punishment and antisocial punishment across cultures* (verified via 10-item post-reading MCQ).
+  - **Part 04: Indirect reciprocity, image scoring, and competitive altruism**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Indirect reciprocity, image scoring, and competitive altruism; Empirical evidence, operationalization, and real-world application of Indirect reciprocity, image scoring, and competitive altruism
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Indirect reciprocity, image scoring, and competitive altruism* (verified via 10-item post-reading MCQ).
+  - **Part 05: Cross-cultural behavioral games (Henrich et al. 15 small-scale societies)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cross-cultural behavioral games (Henrich et al. 15 small-scale societies); Empirical evidence, operationalization, and real-world application of Cross-cultural behavioral games (Henrich et al. 15 small-scale societies)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cross-cultural behavioral games (Henrich et al. 15 small-scale societies)* (verified via 10-item post-reading MCQ).
+  - **Part 06: Market integration and prosocial fairness norms**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Market integration and prosocial fairness norms; Empirical evidence, operationalization, and real-world application of Market integration and prosocial fairness norms
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Market integration and prosocial fairness norms* (verified via 10-item post-reading MCQ).
+  - **Part 07: Moral wiggle room and strategic ignorance (Dana, Weber, Kuang)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Moral wiggle room and strategic ignorance (Dana, Weber, Kuang); Empirical evidence, operationalization, and real-world application of Moral wiggle room and strategic ignorance (Dana, Weber, Kuang)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Moral wiggle room and strategic ignorance (Dana, Weber, Kuang)* (verified via 10-item post-reading MCQ).
+  - **Part 08: Identity economics (Akerlof & Kranton) and norm-driven utility**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Identity economics (Akerlof & Kranton) and norm-driven utility; Empirical evidence, operationalization, and real-world application of Identity economics (Akerlof & Kranton) and norm-driven utility
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Identity economics (Akerlof & Kranton) and norm-driven utility* (verified via 10-item post-reading MCQ).
+  - **Part 09: Nudges: defaults, framing, social proof, simplification (Thaler & Sunstein)**
+    - *Topics:* Nudges; Applied & methodological implications of nudges
+    - *Subtopics:* defaults; framing; social proof; simplification (Thaler & Sunstein)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Nudges: defaults, framing, social proof, simplification (Thaler & Sunstein)* (verified via 10-item post-reading MCQ).
+  - **Part 10: Sludge and dark patterns exploiting cognitive biases**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Sludge and dark patterns exploiting cognitive biases; Empirical evidence, operationalization, and real-world application of Sludge and dark patterns exploiting cognitive biases
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sludge and dark patterns exploiting cognitive biases* (verified via 10-item post-reading MCQ).
+  - **Part 11: Crowding out intrinsic prosociality with monetary fines/rewards (Gneezy & Rustichini)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Crowding out intrinsic prosociality with monetary fines/rewards (Gneezy & Rustichini); Empirical evidence, operationalization, and real-world application of Crowding out intrinsic prosociality with monetary fines/rewards (Gneezy & Rustichini)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Crowding out intrinsic prosociality with monetary fines/rewards (Gneezy & Rustichini)* (verified via 10-item post-reading MCQ).
+  - **Part 12: Lab-to-field generalizability of economic games**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Lab-to-field generalizability of economic games; Empirical evidence, operationalization, and real-world application of Lab-to-field generalizability of economic games
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Lab-to-field generalizability of economic games* (verified via 10-item post-reading MCQ).
+  - **Part 13: Social preferences in climate cooperation and tax compliance**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Social preferences in climate cooperation and tax compliance; Empirical evidence, operationalization, and real-world application of Social preferences in climate cooperation and tax compliance
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Social preferences in climate cooperation and tax compliance* (verified via 10-item post-reading MCQ).
+  - **Part 14: Intertemporal social discounting (sharing with future others)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Intertemporal social discounting (sharing with future others); Empirical evidence, operationalization, and real-world application of Intertemporal social discounting (sharing with future others)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Intertemporal social discounting (sharing with future others)* (verified via 10-item post-reading MCQ).
+  - **Part 15: Behavioral public policy ethics: autonomy vs. paternalism**
+    - *Topics:* Behavioral public policy ethics; Applied & methodological implications of behavioral public policy ethics
+    - *Subtopics:* autonomy; . paternalism
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Behavioral public policy ethics: autonomy vs. paternalism* (verified via 10-item post-reading MCQ).
+  - **Part 16: Megastudy evaluations of behavioral nudges**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Megastudy evaluations of behavioral nudges; Empirical evidence, operationalization, and real-world application of Megastudy evaluations of behavioral nudges
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Megastudy evaluations of behavioral nudges* (verified via 10-item post-reading MCQ).
+  - **Part 17: Bridging behavioral economics and social psychology**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Bridging behavioral economics and social psychology; Empirical evidence, operationalization, and real-world application of Bridging behavioral economics and social psychology
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Bridging behavioral economics and social psychology* (verified via 10-item post-reading MCQ).
+
+### Unit 29: Methodology, Replication, and Reform in Social Psychology
+- **Stage & Progression:** Stage 6 (Stigma, Existentialism, Methodology, and Field Scale-Up — Expert development / Independent Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Methodology, Replication, and Reform in Social Psychology* within Social Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 28 and mastery of earlier Stage 5–6 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Methodology, Replication, and Reform in Social Psychology* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world social psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 28 (where applicable). Feeds directly into Unit 30.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Simmons, Nelson, and Simonsohn's False-Positive Psychology (p-hacking)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Simmons, Nelson, and Simonsohn's False-Positive Psychology (p-hacking); Empirical evidence, operationalization, and real-world application of Simmons, Nelson, and Simonsohn's False-Positive Psychology (p-hacking)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Simmons, Nelson, and Simonsohn's False-Positive Psychology (p-hacking)* (verified via 10-item post-reading MCQ).
+  - **Part 02: Questionable Research Practices (QRPs): HARKing, optional stopping, selective reporting**
+    - *Topics:* Questionable Research Practices (QRPs); Applied & methodological implications of questionable research practices (qrps)
+    - *Subtopics:* HARKing; optional stopping; selective reporting
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Questionable Research Practices (QRPs): HARKing, optional stopping, selective reporting* (verified via 10-item post-reading MCQ).
+  - **Part 03: Reproducibility Project: Psychology (OSC 2015) and Many Labs 1–5**
+    - *Topics:* Reproducibility Project; Applied & methodological implications of reproducibility project
+    - *Subtopics:* Psychology (OSC 2015); Many Labs 1–5
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Reproducibility Project: Psychology (OSC 2015) and Many Labs 1–5* (verified via 10-item post-reading MCQ).
+  - **Part 04: Direct vs. conceptual replication and 'hidden moderators' debate**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Direct vs. conceptual replication and 'hidden moderators' debate; Empirical evidence, operationalization, and real-world application of Direct vs. conceptual replication and 'hidden moderators' debate
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Direct vs. conceptual replication and 'hidden moderators' debate* (verified via 10-item post-reading MCQ).
+  - **Part 05: Statistical power planning and small-effect-size reality (Funder & Ozer)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Statistical power planning and small-effect-size reality (Funder & Ozer); Empirical evidence, operationalization, and real-world application of Statistical power planning and small-effect-size reality (Funder & Ozer)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Statistical power planning and small-effect-size reality (Funder & Ozer)* (verified via 10-item post-reading MCQ).
+  - **Part 06: Pre-registration (OSF, AsPredicted) and Registered Reports**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Pre-registration (OSF, AsPredicted) and Registered Reports; Empirical evidence, operationalization, and real-world application of Pre-registration (OSF, AsPredicted) and Registered Reports
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Pre-registration (OSF, AsPredicted) and Registered Reports* (verified via 10-item post-reading MCQ).
+  - **Part 07: Multiverse and specification-curve analysis**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Multiverse and specification-curve analysis; Empirical evidence, operationalization, and real-world application of Multiverse and specification-curve analysis
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Multiverse and specification-curve analysis* (verified via 10-item post-reading MCQ).
+  - **Part 08: Generalizability crisis: stimulus sampling and random-stimulus mixed models (Yarkoni)**
+    - *Topics:* Generalizability crisis; Applied & methodological implications of generalizability crisis
+    - *Subtopics:* stimulus sampling; random-stimulus mixed models (Yarkoni)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Generalizability crisis: stimulus sampling and random-stimulus mixed models (Yarkoni)* (verified via 10-item post-reading MCQ).
+  - **Part 09: Theory-building crisis: formalizing social theories (Muthukrishna & Henrich)**
+    - *Topics:* Theory-building crisis; Applied & methodological implications of theory-building crisis
+    - *Subtopics:* formalizing social theories (Muthukrishna & Henrich); Empirical evidence and boundary conditions of theory-building crisis
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Theory-building crisis: formalizing social theories (Muthukrishna & Henrich)* (verified via 10-item post-reading MCQ).
+  - **Part 10: Demand characteristics, experimenter expectancy, and online panel bots**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Demand characteristics, experimenter expectancy, and online panel bots; Empirical evidence, operationalization, and real-world application of Demand characteristics, experimenter expectancy, and online panel bots
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Demand characteristics, experimenter expectancy, and online panel bots* (verified via 10-item post-reading MCQ).
+  - **Part 11: WEIRD sampling limits and global Psychological Science Accelerator**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of WEIRD sampling limits and global Psychological Science Accelerator; Empirical evidence, operationalization, and real-world application of WEIRD sampling limits and global Psychological Science Accelerator
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *WEIRD sampling limits and global Psychological Science Accelerator* (verified via 10-item post-reading MCQ).
+  - **Part 12: Open data, open materials, and privacy-preserving sharing**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Open data, open materials, and privacy-preserving sharing; Empirical evidence, operationalization, and real-world application of Open data, open materials, and privacy-preserving sharing
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Open data, open materials, and privacy-preserving sharing* (verified via 10-item post-reading MCQ).
+  - **Part 13: Adversarial collaborations to resolve contested claims**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Adversarial collaborations to resolve contested claims; Empirical evidence, operationalization, and real-world application of Adversarial collaborations to resolve contested claims
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Adversarial collaborations to resolve contested claims* (verified via 10-item post-reading MCQ).
+  - **Part 14: Construct proliferation and jingle-jangle fallacies**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Construct proliferation and jingle-jangle fallacies; Empirical evidence, operationalization, and real-world application of Construct proliferation and jingle-jangle fallacies
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Construct proliferation and jingle-jangle fallacies* (verified via 10-item post-reading MCQ).
+  - **Part 15: Causal inference with DAGs in observational social data**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Causal inference with DAGs in observational social data; Empirical evidence, operationalization, and real-world application of Causal inference with DAGs in observational social data
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Causal inference with DAGs in observational social data* (verified via 10-item post-reading MCQ).
+  - **Part 16: Incentive reform in hiring, tenure, and journal editing**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Incentive reform in hiring, tenure, and journal editing; Empirical evidence, operationalization, and real-world application of Incentive reform in hiring, tenure, and journal editing
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Incentive reform in hiring, tenure, and journal editing* (verified via 10-item post-reading MCQ).
+  - **Part 17: Teaching critical methodological literacy**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Teaching critical methodological literacy; Empirical evidence, operationalization, and real-world application of Teaching critical methodological literacy
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Teaching critical methodological literacy* (verified via 10-item post-reading MCQ).
+
+### Unit 30: Applied Social Psychology and Field Interventions
+- **Stage & Progression:** Stage 6 (Stigma, Existentialism, Methodology, and Field Scale-Up — Expert development / Independent Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Applied Social Psychology and Field Interventions* within Social Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 29 and mastery of earlier Stage 5–6 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Applied Social Psychology and Field Interventions* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world social psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 29 (where applicable). Culminates in the Stage 6 Final Competency Profile and independent capstone.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Cialdini's full-cycle social psychology: observation -> lab -> field**
+    - *Topics:* Cialdini's full-cycle social psychology; Applied & methodological implications of cialdini's full-cycle social psychology
+    - *Subtopics:* observation -> lab -> field; Empirical evidence and boundary conditions of cialdini's full-cycle social psychology
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cialdini's full-cycle social psychology: observation -> lab -> field* (verified via 10-item post-reading MCQ).
+  - **Part 02: Designing and running field Randomized Controlled Trials (RCTs)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Designing and running field Randomized Controlled Trials (RCTs); Empirical evidence, operationalization, and real-world application of Designing and running field Randomized Controlled Trials (RCTs)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Designing and running field Randomized Controlled Trials (RCTs)* (verified via 10-item post-reading MCQ).
+  - **Part 03: Cluster randomization, spillover, and contamination in communities**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cluster randomization, spillover, and contamination in communities; Empirical evidence, operationalization, and real-world application of Cluster randomization, spillover, and contamination in communities
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cluster randomization, spillover, and contamination in communities* (verified via 10-item post-reading MCQ).
+  - **Part 04: Heterogeneity of treatment effects: context x person x intervention**
+    - *Topics:* Heterogeneity of treatment effects; Applied & methodological implications of heterogeneity of treatment effects
+    - *Subtopics:* context x person x intervention; Empirical evidence and boundary conditions of heterogeneity of treatment effects
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Heterogeneity of treatment effects: context x person x intervention* (verified via 10-item post-reading MCQ).
+  - **Part 05: National Study of Learning Mindsets (Yeager): scaling belonging/mindset**
+    - *Topics:* National Study of Learning Mindsets (Yeager); Applied & methodological implications of national study of learning mindsets (yeager)
+    - *Subtopics:* scaling belonging/mindset; Empirical evidence and boundary conditions of national study of learning mindsets (yeager)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *National Study of Learning Mindsets (Yeager): scaling belonging/mindset* (verified via 10-item post-reading MCQ).
+  - **Part 06: Values affirmation interventions for closing achievement gaps**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Values affirmation interventions for closing achievement gaps; Empirical evidence, operationalization, and real-world application of Values affirmation interventions for closing achievement gaps
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Values affirmation interventions for closing achievement gaps* (verified via 10-item post-reading MCQ).
+  - **Part 07: Policing field experiments: body cameras, procedural justice training**
+    - *Topics:* Policing field experiments; Applied & methodological implications of policing field experiments
+    - *Subtopics:* body cameras; procedural justice training
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Policing field experiments: body cameras, procedural justice training* (verified via 10-item post-reading MCQ).
+  - **Part 08: Public health messaging during crises: trust, social norms, reactance**
+    - *Topics:* Public health messaging during crises; Applied & methodological implications of public health messaging during crises
+    - *Subtopics:* trust; social norms; reactance
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Public health messaging during crises: trust, social norms, reactance* (verified via 10-item post-reading MCQ).
+  - **Part 09: Workplace DEI: why mandatory training backfires and structural alternatives**
+    - *Topics:* Workplace DEI; Applied & methodological implications of workplace dei
+    - *Subtopics:* why mandatory training backfires; structural alternatives
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Workplace DEI: why mandatory training backfires and structural alternatives* (verified via 10-item post-reading MCQ).
+  - **Part 10: Intergroup contact and reconciliation workshops in post-conflict regions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Intergroup contact and reconciliation workshops in post-conflict regions; Empirical evidence, operationalization, and real-world application of Intergroup contact and reconciliation workshops in post-conflict regions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Intergroup contact and reconciliation workshops in post-conflict regions* (verified via 10-item post-reading MCQ).
+  - **Part 11: Media-based prejudice reduction (e.g., radio soap operas in Rwanda — Paluck)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Media-based prejudice reduction (e.g., radio soap operas in Rwanda — Paluck); Empirical evidence, operationalization, and real-world application of Media-based prejudice reduction (e.g., radio soap operas in Rwanda — Paluck)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Media-based prejudice reduction (e.g., radio soap operas in Rwanda — Paluck)* (verified via 10-item post-reading MCQ).
+  - **Part 12: Social norms marketing for college drinking, bullying, and voting turnout**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Social norms marketing for college drinking, bullying, and voting turnout; Empirical evidence, operationalization, and real-world application of Social norms marketing for college drinking, bullying, and voting turnout
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Social norms marketing for college drinking, bullying, and voting turnout* (verified via 10-item post-reading MCQ).
+  - **Part 13: Voltage drop and scaling bottlenecks from efficacy to effectiveness**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Voltage drop and scaling bottlenecks from efficacy to effectiveness; Empirical evidence, operationalization, and real-world application of Voltage drop and scaling bottlenecks from efficacy to effectiveness
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Voltage drop and scaling bottlenecks from efficacy to effectiveness* (verified via 10-item post-reading MCQ).
+  - **Part 14: Cost-effectiveness and ethical governance of large field trials**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cost-effectiveness and ethical governance of large field trials; Empirical evidence, operationalization, and real-world application of Cost-effectiveness and ethical governance of large field trials
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cost-effectiveness and ethical governance of large field trials* (verified via 10-item post-reading MCQ).
+  - **Part 15: Research-practice partnerships with governments and NGOs**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Research-practice partnerships with governments and NGOs; Empirical evidence, operationalization, and real-world application of Research-practice partnerships with governments and NGOs
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Research-practice partnerships with governments and NGOs* (verified via 10-item post-reading MCQ).
+  - **Part 16: Avoiding 'i-frame' individual interventions distracting from 's-frame' policy (Chater & Loewenstein)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Avoiding 'i-frame' individual interventions distracting from 's-frame' policy (Chater & Loewenstein); Empirical evidence, operationalization, and real-world application of Avoiding 'i-frame' individual interventions distracting from 's-frame' policy (Chater & Loewenstein)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Avoiding 'i-frame' individual interventions distracting from 's-frame' policy (Chater & Loewenstein)* (verified via 10-item post-reading MCQ).
+  - **Part 17: Capstone synthesis: social psychology as an engine for societal well-being**
+    - *Topics:* Capstone synthesis; Applied & methodological implications of capstone synthesis
+    - *Subtopics:* social psychology as an engine for societal well-being; Empirical evidence and boundary conditions of capstone synthesis
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Capstone synthesis: social psychology as an engine for societal well-being* (verified via 10-item post-reading MCQ).
+
+## D. Progression Map
+1. **Stage 1 (Beginner — Foundations):** Establishes core definitions, historical evolution, scope, and foundational principles.
+2. **Stage 2 (Beginner to Intermediate — Conceptual Understanding):** Develops fluency in core theories, classifications, and explanatory models.
+3. **Stage 3 (Intermediate — Technical Competence):** Builds procedural mastery in assessment, experimental/analytical methods, and applied tools.
+4. **Stage 4 (Intermediate to Advanced — Advanced Knowledge):** Introduces specialized frameworks, complex interactions, and contemporary developments.
+5. **Stage 5 (Advanced — Critical Understanding):** Trains learners to interrogate assumptions, replication debates, ethical tensions, and competing paradigms.
+6. **Stage 6 (Expert Development — Independent Competence):** Integrates all prior stages into original research design, complex case/system architecture, and scholarly leadership.
+
+## E. Assessment Framework
+- **Per-Part Micro-Assessment:** Every part concludes with a 10-question diagnostic MCQ (recall, conceptual differentiation, scenario application, and critical thinking) with immediate feedback and spaced-revision flagging.
+- **Unit-Level Formative Checks:** Short-answer syntheses, methodological error-spotting drills, and applied case formulations.
+- **Stage-Level Summative Evaluations:** Cumulative mixed-format exams (MCQs + structured essays + data/case critique) gating progression across Beginner, Intermediate, and Advanced tiers.
+- **Capstone Independent Project (Stage 6):** Original research proposal, psychometric/statistical pipeline, or applied intervention blueprint defended against peer/expert critique.
+
+## F. Final Competency Profile
+Upon completing all 6 stages (30 units, 510 parts) of **Social Psychology**, the learner can:
+- Articulate the historical, philosophical, and empirical foundations of Social Psychology using precise academic terminology.
+- Compare and synthesize competing theoretical models without conflating levels of analysis.
+- Select, execute, and interpret appropriate research, quantitative, or applied methods while controlling bias and confounds.
+- Critically audit published literature for methodological rigor, generalizability, cultural fairness, and ethical compliance.
+- Design and defend independent scholarly, clinical, or applied projects from problem formulation through dissemination.
+
+## G. Quality Audit
+- **Foundational & Advanced Coverage:** Verified across 6 progressive stages (30 units, 510 distinct parts) with explicit Stage 1→6 scaffolding.
+- **Duplication & Sequencing Check:** All unit and part titles within the category are distinct and sequenced from foundational definitions to expert capstone synthesis.
+- **Theory-Practice Balance:** Stages 1–2 anchor theory/concepts; Stages 3–4 anchor methods/applications; Stages 5–6 anchor critique/independent execution.
+- **Limitations & Specialist Prerequisites:** Stage 5–6 quantitative, neurobiological, or clinical units assume mastery of Stage 3–4 methods and may benefit from parallel practice in Research Methodology and Psychological Statistics.

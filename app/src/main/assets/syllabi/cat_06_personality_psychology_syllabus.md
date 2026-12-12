@@ -1,0 +1,2548 @@
+# Personality Psychology — Master Academic Syllabus
+
+## A. Curriculum Overview
+- **Subject Name:** Personality Psychology
+- **Academic Scope:** Trait taxonomies, psychodynamic, humanistic, social-cognitive, biological, narrative, and cross-cultural models of personality.
+- **Intended Learner Level:** Undergraduate to Doctoral / Assessment (progressive 6-stage mastery)
+- **Overall Purpose:** Build progressive mastery in Personality Psychology from foundational definitions and historical roots through theoretical frameworks, technical/methodological competence, advanced specialization, critical evaluation, and independent research or professional application.
+- **Prerequisites:** Stage 1 requires no prior specialist background beyond general academic literacy; Stages 2–6 sequentially require mastery of preceding stages.
+- **Learning Philosophy:** Spiral, mastery-oriented progression pairing conceptual depth, technical operationalization, critical debate analysis, and 10-question active-recall verification after every part.
+- **Total Stages and Units:** 6 Stages | 30 Units | 510 Parts
+
+## B. Curriculum Roadmap
+### Stage 1: Foundations, Psychodynamic, and Early Trait Paradigms (Beginner | Foundations)
+*Definitions, historical evolution, core terminology, scope, and foundational principles.*
+- **Unit 1:** Foundations and Paradigms of Personality Psychology (17 parts)
+- **Unit 2:** Classical Psychoanalytic Theory: Freud (17 parts)
+- **Unit 3:** Neo-Freudian and Psychodynamic Perspectives (17 parts)
+- **Unit 4:** Trait Approaches: Allport, Cattell, and Eysenck (17 parts)
+- **Unit 5:** The Big Five and HEXACO Models (17 parts)
+
+### Stage 2: Humanistic, Social-Cognitive, Biological, and Assessment Foundations (Beginner to intermediate | Conceptual Understanding)
+*Core theories, classifications, mechanisms, and foundational analytical frameworks.*
+- **Unit 6:** Humanistic and Existential Approaches (17 parts)
+- **Unit 7:** Behavioral and Social-Cognitive Perspectives (17 parts)
+- **Unit 8:** Biological Foundations: Genetics and Temperament (17 parts)
+- **Unit 9:** Personality Assessment and Psychometrics (17 parts)
+- **Unit 10:** Personality Continuity, Change, and Maturation (17 parts)
+
+### Stage 3: Dynamic Interactionism, Motives, Evolution, and Dark Traits (Intermediate | Technical Competence)
+*Research/clinical/applied methods, measurement tools, procedures, and structured applications.*
+- **Unit 11:** The Person-Situation Debate and Resolution (17 parts)
+- **Unit 12:** McAdams's Three-Level Framework of Personality (17 parts)
+- **Unit 13:** Evolutionary Personality Psychology (17 parts)
+- **Unit 14:** Dark Traits and Malevolent Personality (17 parts)
+- **Unit 15:** Motivation, Goals, and Emotion Regulation in Personality (17 parts)
+
+### Stage 4: Health, Psychopathology, Culture, Self, and Dyads (Intermediate to advanced | Advanced Knowledge)
+*Specialized models, complex interactions, contemporary empirical developments, and advanced methods.*
+- **Unit 16:** Personality and Health Outcomes (17 parts)
+- **Unit 17:** Personality and Psychopathology (17 parts)
+- **Unit 18:** Culture and Personality Psychology (17 parts)
+- **Unit 19:** Self, Identity, and Authenticity (17 parts)
+- **Unit 20:** Interpersonal Circumplex and Dyadic Dynamics (17 parts)
+
+### Stage 5: Advanced Psychometrics, Ambulatory, Computational, and Neuro/Genetics (Advanced | Critical Understanding)
+*Theoretical debates, methodological limitations, replication/validity controversies, and competing paradigms.*
+- **Unit 21:** Advanced Psychometrics and Factor Analysis in Personality (17 parts)
+- **Unit 22:** Ambulatory Assessment and Intensive Longitudinal Methods (17 parts)
+- **Unit 23:** Computational Personality Science and Digital Footprints (17 parts)
+- **Unit 24:** Advanced Behavioral Genetics and Gene-Environment Dynamics (17 parts)
+- **Unit 25:** Personality Neuroscience (17 parts)
+
+### Stage 6: Clinical Disorders, Organizations, Virtues, Culture, and Synthesis (Expert development | Independent Competence)
+*Original research design, professional/clinical execution, synthesis, and capstone problem-solving.*
+- **Unit 26:** Personality Disorders: Etiology, Assessment, and Treatment (17 parts)
+- **Unit 27:** Personality in Organizations and Leadership (17 parts)
+- **Unit 28:** Wisdom, Virtue, Creativity, and Exceptional Functioning (17 parts)
+- **Unit 29:** Personality Development Across Cultures and Generations (17 parts)
+- **Unit 30:** Integrative Theory and Future of Personality Science (17 parts)
+
+## C. Detailed Syllabus
+### Unit 1: Foundations and Paradigms of Personality Psychology
+- **Stage & Progression:** Stage 1 (Foundations, Psychodynamic, and Early Trait Paradigms — Beginner / Foundations)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Foundations and Paradigms of Personality Psychology* within Personality Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** None (entry-level foundational unit).
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Foundations and Paradigms of Personality Psychology* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world personality psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 1 (where applicable). Feeds directly into Unit 2.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Defining personality: enduring patterns of thought, feeling, and behavior**
+    - *Topics:* Defining personality; Applied & methodological implications of defining personality
+    - *Subtopics:* enduring patterns of thought; feeling; behavior
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Defining personality: enduring patterns of thought, feeling, and behavior* (verified via 10-item post-reading MCQ).
+  - **Part 02: Nomothetic (general laws) vs. idiographic (individual uniqueness) approaches**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Nomothetic (general laws) vs. idiographic (individual uniqueness) approaches; Empirical evidence, operationalization, and real-world application of Nomothetic (general laws) vs. idiographic (individual uniqueness) approaches
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Nomothetic (general laws) vs. idiographic (individual uniqueness) approaches* (verified via 10-item post-reading MCQ).
+  - **Part 03: Funder's four data sources: Self (S), Informant (I), Life (L), Behavioral (B)**
+    - *Topics:* Funder's four data sources; Applied & methodological implications of funder's four data sources
+    - *Subtopics:* Self (S); Informant (I); Life (L); Behavioral (B)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Funder's four data sources: Self (S), Informant (I), Life (L), Behavioral (B)* (verified via 10-item post-reading MCQ).
+  - **Part 04: Pros and cons of S, I, L, and B data triangulation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Pros and cons of S, I, L, and B data triangulation; Empirical evidence, operationalization, and real-world application of Pros and cons of S, I, L, and B data triangulation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Pros and cons of S, I, L, and B data triangulation* (verified via 10-item post-reading MCQ).
+  - **Part 05: Major paradigms: psychodynamic, trait, biological, humanistic, social-cognitive**
+    - *Topics:* Major paradigms; Applied & methodological implications of major paradigms
+    - *Subtopics:* psychodynamic; trait; biological; humanistic; social-cognitive
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Major paradigms: psychodynamic, trait, biological, humanistic, social-cognitive* (verified via 10-item post-reading MCQ).
+  - **Part 06: Clinical case-study vs. correlational vs. experimental methods**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Clinical case-study vs. correlational vs. experimental methods; Empirical evidence, operationalization, and real-world application of Clinical case-study vs. correlational vs. experimental methods
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Clinical case-study vs. correlational vs. experimental methods* (verified via 10-item post-reading MCQ).
+  - **Part 07: Reliability: test-retest, internal consistency, inter-rater**
+    - *Topics:* Reliability; Applied & methodological implications of reliability
+    - *Subtopics:* test-retest; internal consistency; inter-rater
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Reliability: test-retest, internal consistency, inter-rater* (verified via 10-item post-reading MCQ).
+  - **Part 08: Validity: construct, convergent, discriminant, criterion, incremental**
+    - *Topics:* Validity; Applied & methodological implications of validity
+    - *Subtopics:* construct; convergent; discriminant; criterion; incremental
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Validity: construct, convergent, discriminant, criterion, incremental* (verified via 10-item post-reading MCQ).
+  - **Part 09: Criteria for a good personality theory: comprehensiveness, parsimony, testability**
+    - *Topics:* Criteria for a good personality theory; Applied & methodological implications of criteria for a good personality theory
+    - *Subtopics:* comprehensiveness; parsimony; testability
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Criteria for a good personality theory: comprehensiveness, parsimony, testability* (verified via 10-item post-reading MCQ).
+  - **Part 10: Internal vs. external consistency and falsifiability**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Internal vs. external consistency and falsifiability; Empirical evidence, operationalization, and real-world application of Internal vs. external consistency and falsifiability
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Internal vs. external consistency and falsifiability* (verified via 10-item post-reading MCQ).
+  - **Part 11: Person-situation debate preview (Mischel 1968)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Person-situation debate preview (Mischel 1968); Empirical evidence, operationalization, and real-world application of Person-situation debate preview (Mischel 1968)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Person-situation debate preview (Mischel 1968)* (verified via 10-item post-reading MCQ).
+  - **Part 12: Traits vs. states vs. habits vs. moods**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Traits vs. states vs. habits vs. moods; Empirical evidence, operationalization, and real-world application of Traits vs. states vs. habits vs. moods
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Traits vs. states vs. habits vs. moods* (verified via 10-item post-reading MCQ).
+  - **Part 13: Cultural universality vs. cultural specificity in personality**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cultural universality vs. cultural specificity in personality; Empirical evidence, operationalization, and real-world application of Cultural universality vs. cultural specificity in personality
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cultural universality vs. cultural specificity in personality* (verified via 10-item post-reading MCQ).
+  - **Part 14: Response biases: social desirability and acquiescence**
+    - *Topics:* Response biases; Applied & methodological implications of response biases
+    - *Subtopics:* social desirability; acquiescence
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Response biases: social desirability and acquiescence* (verified via 10-item post-reading MCQ).
+  - **Part 15: Barnum/Forer effect in pop-psychology personality quizzes**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Barnum/Forer effect in pop-psychology personality quizzes; Empirical evidence, operationalization, and real-world application of Barnum/Forer effect in pop-psychology personality quizzes
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Barnum/Forer effect in pop-psychology personality quizzes* (verified via 10-item post-reading MCQ).
+  - **Part 16: Ethical standards in personality testing and labeling**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ethical standards in personality testing and labeling; Empirical evidence, operationalization, and real-world application of Ethical standards in personality testing and labeling
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ethical standards in personality testing and labeling* (verified via 10-item post-reading MCQ).
+  - **Part 17: Overview of modern integrative personality science**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Overview of modern integrative personality science; Empirical evidence, operationalization, and real-world application of Overview of modern integrative personality science
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Overview of modern integrative personality science* (verified via 10-item post-reading MCQ).
+
+### Unit 2: Classical Psychoanalytic Theory: Freud
+- **Stage & Progression:** Stage 1 (Foundations, Psychodynamic, and Early Trait Paradigms — Beginner / Foundations)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Classical Psychoanalytic Theory: Freud* within Personality Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 1 and mastery of earlier Stage 1–1 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Classical Psychoanalytic Theory: Freud* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world personality psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 1 (where applicable). Feeds directly into Unit 3.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Historical context: Victorian Vienna, Charcot, Breuer, Anna O.**
+    - *Topics:* Historical context; Applied & methodological implications of historical context
+    - *Subtopics:* Victorian Vienna; Charcot; Breuer; Anna O.
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Historical context: Victorian Vienna, Charcot, Breuer, Anna O.* (verified via 10-item post-reading MCQ).
+  - **Part 02: Psychic determinism and centrality of unconscious motivation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Psychic determinism and centrality of unconscious motivation; Empirical evidence, operationalization, and real-world application of Psychic determinism and centrality of unconscious motivation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Psychic determinism and centrality of unconscious motivation* (verified via 10-item post-reading MCQ).
+  - **Part 03: Topographic model: conscious, preconscious, unconscious**
+    - *Topics:* Topographic model; Applied & methodological implications of topographic model
+    - *Subtopics:* conscious; preconscious; unconscious
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Topographic model: conscious, preconscious, unconscious* (verified via 10-item post-reading MCQ).
+  - **Part 04: Freudian slips (parapraxes) and humor as unconscious leakage**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Freudian slips (parapraxes) and humor as unconscious leakage; Empirical evidence, operationalization, and real-world application of Freudian slips (parapraxes) and humor as unconscious leakage
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Freudian slips (parapraxes) and humor as unconscious leakage* (verified via 10-item post-reading MCQ).
+  - **Part 05: Structural model: Id (pleasure principle), Ego (reality), Superego (morality)**
+    - *Topics:* Structural model; Applied & methodological implications of structural model
+    - *Subtopics:* Id (pleasure principle); Ego (reality); Superego (morality)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Structural model: Id (pleasure principle), Ego (reality), Superego (morality)* (verified via 10-item post-reading MCQ).
+  - **Part 06: Instincts (drives): Eros (life/libido) vs. Thanatos (death/aggression)**
+    - *Topics:* Instincts (drives); Applied & methodological implications of instincts (drives)
+    - *Subtopics:* Eros (life/libido); . Thanatos (death/aggression)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Instincts (drives): Eros (life/libido) vs. Thanatos (death/aggression)* (verified via 10-item post-reading MCQ).
+  - **Part 07: Anxiety types: reality, neurotic, and moral anxiety**
+    - *Topics:* Anxiety types; Applied & methodological implications of anxiety types
+    - *Subtopics:* reality; neurotic; moral anxiety
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Anxiety types: reality, neurotic, and moral anxiety* (verified via 10-item post-reading MCQ).
+  - **Part 08: Defense mechanisms: repression, denial, projection, reaction formation**
+    - *Topics:* Defense mechanisms; Applied & methodological implications of defense mechanisms
+    - *Subtopics:* repression; denial; projection; reaction formation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Defense mechanisms: repression, denial, projection, reaction formation* (verified via 10-item post-reading MCQ).
+  - **Part 09: Advanced defenses: displacement, rationalization, intellectualization, sublimation**
+    - *Topics:* Advanced defenses; Applied & methodological implications of advanced defenses
+    - *Subtopics:* displacement; rationalization; intellectualization; sublimation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Advanced defenses: displacement, rationalization, intellectualization, sublimation* (verified via 10-item post-reading MCQ).
+  - **Part 10: Psychosexual stages: oral, anal, phallic, latency, genital**
+    - *Topics:* Psychosexual stages; Applied & methodological implications of psychosexual stages
+    - *Subtopics:* oral; anal; phallic; latency; genital
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Psychosexual stages: oral, anal, phallic, latency, genital* (verified via 10-item post-reading MCQ).
+  - **Part 11: Oedipus complex, castration anxiety, penis envy critiques, identification**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Oedipus complex, castration anxiety, penis envy critiques, identification; Empirical evidence, operationalization, and real-world application of Oedipus complex, castration anxiety, penis envy critiques, identification
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Oedipus complex, castration anxiety, penis envy critiques, identification* (verified via 10-item post-reading MCQ).
+  - **Part 12: Fixation, regression, and oral/anal character types**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Fixation, regression, and oral/anal character types; Empirical evidence, operationalization, and real-world application of Fixation, regression, and oral/anal character types
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Fixation, regression, and oral/anal character types* (verified via 10-item post-reading MCQ).
+  - **Part 13: Dream work: manifest vs. latent content, condensation, displacement**
+    - *Topics:* Dream work; Applied & methodological implications of dream work
+    - *Subtopics:* manifest; . latent content; condensation; displacement
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Dream work: manifest vs. latent content, condensation, displacement* (verified via 10-item post-reading MCQ).
+  - **Part 14: Therapeutic tools: free association, transference, resistance**
+    - *Topics:* Therapeutic tools; Applied & methodological implications of therapeutic tools
+    - *Subtopics:* free association; transference; resistance
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Therapeutic tools: free association, transference, resistance* (verified via 10-item post-reading MCQ).
+  - **Part 15: Projective testing rationale: Rorschach and TAT**
+    - *Topics:* Projective testing rationale; Applied & methodological implications of projective testing rationale
+    - *Subtopics:* Rorschach; TAT
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Projective testing rationale: Rorschach and TAT* (verified via 10-item post-reading MCQ).
+  - **Part 16: Popper's falsifiability critique and Grünbaum's epistemic evaluation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Popper's falsifiability critique and Grünbaum's epistemic evaluation; Empirical evidence, operationalization, and real-world application of Popper's falsifiability critique and Grünbaum's epistemic evaluation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Popper's falsifiability critique and Grünbaum's epistemic evaluation* (verified via 10-item post-reading MCQ).
+  - **Part 17: What survives empirically: unconscious cognitive processing vs. Freudian metapsychology**
+    - *Topics:* What survives empirically; Applied & methodological implications of what survives empirically
+    - *Subtopics:* unconscious cognitive processing; . Freudian metapsychology
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *What survives empirically: unconscious cognitive processing vs. Freudian metapsychology* (verified via 10-item post-reading MCQ).
+
+### Unit 3: Neo-Freudian and Psychodynamic Perspectives
+- **Stage & Progression:** Stage 1 (Foundations, Psychodynamic, and Early Trait Paradigms — Beginner / Foundations)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Neo-Freudian and Psychodynamic Perspectives* within Personality Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 2 and mastery of earlier Stage 1–1 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Neo-Freudian and Psychodynamic Perspectives* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world personality psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 2 (where applicable). Feeds directly into Unit 4.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Carl Jung's Analytical Psychology: personal vs. collective unconscious**
+    - *Topics:* Carl Jung's Analytical Psychology; Applied & methodological implications of carl jung's analytical psychology
+    - *Subtopics:* personal; . collective unconscious
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Carl Jung's Analytical Psychology: personal vs. collective unconscious* (verified via 10-item post-reading MCQ).
+  - **Part 02: Jungian archetypes: persona, shadow, anima/animus, self**
+    - *Topics:* Jungian archetypes; Applied & methodological implications of jungian archetypes
+    - *Subtopics:* persona; shadow; anima/animus; self
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Jungian archetypes: persona, shadow, anima/animus, self* (verified via 10-item post-reading MCQ).
+  - **Part 03: Jung's psychological types: extraversion/introversion and four functions**
+    - *Topics:* Jung's psychological types; Applied & methodological implications of jung's psychological types
+    - *Subtopics:* extraversion/introversion; four functions
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Jung's psychological types: extraversion/introversion and four functions* (verified via 10-item post-reading MCQ).
+  - **Part 04: Alfred Adler's Individual Psychology: organ inferiority and compensation**
+    - *Topics:* Alfred Adler's Individual Psychology; Applied & methodological implications of alfred adler's individual psychology
+    - *Subtopics:* organ inferiority; compensation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Alfred Adler's Individual Psychology: organ inferiority and compensation* (verified via 10-item post-reading MCQ).
+  - **Part 05: Striving for superiority, style of life, and social interest (Gemeinschaftsgefühl)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Striving for superiority, style of life, and social interest (Gemeinschaftsgefühl); Empirical evidence, operationalization, and real-world application of Striving for superiority, style of life, and social interest (Gemeinschaftsgefühl)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Striving for superiority, style of life, and social interest (Gemeinschaftsgefühl)* (verified via 10-item post-reading MCQ).
+  - **Part 06: Birth order hypotheses and modern empirical refutations (Rohrer et al.)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Birth order hypotheses and modern empirical refutations (Rohrer et al.); Empirical evidence, operationalization, and real-world application of Birth order hypotheses and modern empirical refutations (Rohrer et al.)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Birth order hypotheses and modern empirical refutations (Rohrer et al.)* (verified via 10-item post-reading MCQ).
+  - **Part 07: Karen Horney: basic anxiety, neurotic needs, moving toward/against/away**
+    - *Topics:* Karen Horney; Applied & methodological implications of karen horney
+    - *Subtopics:* basic anxiety; neurotic needs; moving toward/against/away
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Karen Horney: basic anxiety, neurotic needs, moving toward/against/away* (verified via 10-item post-reading MCQ).
+  - **Part 08: Horney's feminist critique of Freud and womb envy**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Horney's feminist critique of Freud and womb envy; Empirical evidence, operationalization, and real-world application of Horney's feminist critique of Freud and womb envy
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Horney's feminist critique of Freud and womb envy* (verified via 10-item post-reading MCQ).
+  - **Part 09: Erik Erikson's psychosocial lifespan stages (trust to integrity)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Erik Erikson's psychosocial lifespan stages (trust to integrity); Empirical evidence, operationalization, and real-world application of Erik Erikson's psychosocial lifespan stages (trust to integrity)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Erik Erikson's psychosocial lifespan stages (trust to integrity)* (verified via 10-item post-reading MCQ).
+  - **Part 10: Ego psychology (Anna Freud, Hartmann): conflict-free ego sphere**
+    - *Topics:* Ego psychology (Anna Freud, Hartmann); Applied & methodological implications of ego psychology (anna freud, hartmann)
+    - *Subtopics:* conflict-free ego sphere; Empirical evidence and boundary conditions of ego psychology (anna freud, hartmann)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ego psychology (Anna Freud, Hartmann): conflict-free ego sphere* (verified via 10-item post-reading MCQ).
+  - **Part 11: Object relations theory (Melanie Klein, Winnicott, Fairbairn)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Object relations theory (Melanie Klein, Winnicott, Fairbairn); Empirical evidence, operationalization, and real-world application of Object relations theory (Melanie Klein, Winnicott, Fairbairn)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Object relations theory (Melanie Klein, Winnicott, Fairbairn)* (verified via 10-item post-reading MCQ).
+  - **Part 12: Winnicott's 'good-enough mother', holding environment, transitional objects**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Winnicott's 'good-enough mother', holding environment, transitional objects; Empirical evidence, operationalization, and real-world application of Winnicott's 'good-enough mother', holding environment, transitional objects
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Winnicott's 'good-enough mother', holding environment, transitional objects* (verified via 10-item post-reading MCQ).
+  - **Part 13: Kohut's self psychology: mirroring, idealizing, healthy vs. pathological narcissism**
+    - *Topics:* Kohut's self psychology; Applied & methodological implications of kohut's self psychology
+    - *Subtopics:* mirroring; idealizing; healthy; . pathological narcissism
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Kohut's self psychology: mirroring, idealizing, healthy vs. pathological narcissism* (verified via 10-item post-reading MCQ).
+  - **Part 14: Attachment-informed psychodynamic theory (Bowlby, Fonagy mentalization)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Attachment-informed psychodynamic theory (Bowlby, Fonagy mentalization); Empirical evidence, operationalization, and real-world application of Attachment-informed psychodynamic theory (Bowlby, Fonagy mentalization)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Attachment-informed psychodynamic theory (Bowlby, Fonagy mentalization)* (verified via 10-item post-reading MCQ).
+  - **Part 15: Modern empirical tests of implicit motives and defensive biases**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Modern empirical tests of implicit motives and defensive biases; Empirical evidence, operationalization, and real-world application of Modern empirical tests of implicit motives and defensive biases
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Modern empirical tests of implicit motives and defensive biases* (verified via 10-item post-reading MCQ).
+  - **Part 16: Shedler-Westen Assessment Procedure (SWAP-200)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Shedler-Westen Assessment Procedure (SWAP-200); Empirical evidence, operationalization, and real-world application of Shedler-Westen Assessment Procedure (SWAP-200)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Shedler-Westen Assessment Procedure (SWAP-200)* (verified via 10-item post-reading MCQ).
+  - **Part 17: Integrating psychodynamic relational themes into modern personality science**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Integrating psychodynamic relational themes into modern personality science; Empirical evidence, operationalization, and real-world application of Integrating psychodynamic relational themes into modern personality science
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Integrating psychodynamic relational themes into modern personality science* (verified via 10-item post-reading MCQ).
+
+### Unit 4: Trait Approaches: Allport, Cattell, and Eysenck
+- **Stage & Progression:** Stage 1 (Foundations, Psychodynamic, and Early Trait Paradigms — Beginner / Foundations)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Trait Approaches: Allport, Cattell, and Eysenck* within Personality Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 3 and mastery of earlier Stage 1–1 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Trait Approaches: Allport, Cattell, and Eysenck* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world personality psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 3 (where applicable). Feeds directly into Unit 5.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Lexical hypothesis (Galton, Allport & Odbert 18,000 trait terms)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Lexical hypothesis (Galton, Allport & Odbert 18,000 trait terms); Empirical evidence, operationalization, and real-world application of Lexical hypothesis (Galton, Allport & Odbert 18,000 trait terms)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Lexical hypothesis (Galton, Allport & Odbert 18,000 trait terms)* (verified via 10-item post-reading MCQ).
+  - **Part 02: Gordon Allport's definition of personality and proprium**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Gordon Allport's definition of personality and proprium; Empirical evidence, operationalization, and real-world application of Gordon Allport's definition of personality and proprium
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Gordon Allport's definition of personality and proprium* (verified via 10-item post-reading MCQ).
+  - **Part 03: Cardinal, central, and secondary dispositions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cardinal, central, and secondary dispositions; Empirical evidence, operationalization, and real-world application of Cardinal, central, and secondary dispositions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cardinal, central, and secondary dispositions* (verified via 10-item post-reading MCQ).
+  - **Part 04: Functional autonomy of motives (perseverative vs. propriate)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Functional autonomy of motives (perseverative vs. propriate); Empirical evidence, operationalization, and real-world application of Functional autonomy of motives (perseverative vs. propriate)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Functional autonomy of motives (perseverative vs. propriate)* (verified via 10-item post-reading MCQ).
+  - **Part 05: Idiographic personal documents (Letters from Jenny)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Idiographic personal documents (Letters from Jenny); Empirical evidence, operationalization, and real-world application of Idiographic personal documents (Letters from Jenny)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Idiographic personal documents (Letters from Jenny)* (verified via 10-item post-reading MCQ).
+  - **Part 06: Raymond Cattell's factor-analytic approach: surface vs. source traits**
+    - *Topics:* Raymond Cattell's factor-analytic approach; Applied & methodological implications of raymond cattell's factor-analytic approach
+    - *Subtopics:* surface; . source traits
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Raymond Cattell's factor-analytic approach: surface vs. source traits* (verified via 10-item post-reading MCQ).
+  - **Part 07: Cattell's 16 Personality Factors (16PF) and oblique rotation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cattell's 16 Personality Factors (16PF) and oblique rotation; Empirical evidence, operationalization, and real-world application of Cattell's 16 Personality Factors (16PF) and oblique rotation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cattell's 16 Personality Factors (16PF) and oblique rotation* (verified via 10-item post-reading MCQ).
+  - **Part 08: Cattell's L-data, Q-data, and T-data triangulation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cattell's L-data, Q-data, and T-data triangulation; Empirical evidence, operationalization, and real-world application of Cattell's L-data, Q-data, and T-data triangulation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cattell's L-data, Q-data, and T-data triangulation* (verified via 10-item post-reading MCQ).
+  - **Part 09: Fluid vs. crystallized intelligence in Cattell's broader taxonomy**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Fluid vs. crystallized intelligence in Cattell's broader taxonomy; Empirical evidence, operationalization, and real-world application of Fluid vs. crystallized intelligence in Cattell's broader taxonomy
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Fluid vs. crystallized intelligence in Cattell's broader taxonomy* (verified via 10-item post-reading MCQ).
+  - **Part 10: Hans Eysenck's hierarchical model: specific responses -> habits -> traits -> superfactors**
+    - *Topics:* Hans Eysenck's hierarchical model; Applied & methodological implications of hans eysenck's hierarchical model
+    - *Subtopics:* specific responses -> habits -> traits -> superfactors; Empirical evidence and boundary conditions of hans eysenck's hierarchical model
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Hans Eysenck's hierarchical model: specific responses -> habits -> traits -> superfactors* (verified via 10-item post-reading MCQ).
+  - **Part 11: PEN model: Psychoticism, Extraversion, Neuroticism**
+    - *Topics:* PEN model; Applied & methodological implications of pen model
+    - *Subtopics:* Psychoticism; Extraversion; Neuroticism
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *PEN model: Psychoticism, Extraversion, Neuroticism* (verified via 10-item post-reading MCQ).
+  - **Part 12: Eysenck's biological arousal theory: ARAS in introverts vs. extraverts**
+    - *Topics:* Eysenck's biological arousal theory; Applied & methodological implications of eysenck's biological arousal theory
+    - *Subtopics:* ARAS in introverts; . extraverts
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Eysenck's biological arousal theory: ARAS in introverts vs. extraverts* (verified via 10-item post-reading MCQ).
+  - **Part 13: Lemon-juice test, sedation threshold, and optimal arousal**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Lemon-juice test, sedation threshold, and optimal arousal; Empirical evidence, operationalization, and real-world application of Lemon-juice test, sedation threshold, and optimal arousal
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Lemon-juice test, sedation threshold, and optimal arousal* (verified via 10-item post-reading MCQ).
+  - **Part 14: Limbic system reactivity and Neuroticism**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Limbic system reactivity and Neuroticism; Empirical evidence, operationalization, and real-world application of Limbic system reactivity and Neuroticism
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Limbic system reactivity and Neuroticism* (verified via 10-item post-reading MCQ).
+  - **Part 15: Psychoticism: tough-mindedness, impulsivity, creativity, testosterone/MAO links**
+    - *Topics:* Psychoticism; Applied & methodological implications of psychoticism
+    - *Subtopics:* tough-mindedness; impulsivity; creativity; testosterone/MAO links
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Psychoticism: tough-mindedness, impulsivity, creativity, testosterone/MAO links* (verified via 10-item post-reading MCQ).
+  - **Part 16: Jeffrey Gray's Reinforcement Sensitivity Theory (BAS, BIS, FFFS)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Jeffrey Gray's Reinforcement Sensitivity Theory (BAS, BIS, FFFS); Empirical evidence, operationalization, and real-world application of Jeffrey Gray's Reinforcement Sensitivity Theory (BAS, BIS, FFFS)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Jeffrey Gray's Reinforcement Sensitivity Theory (BAS, BIS, FFFS)* (verified via 10-item post-reading MCQ).
+  - **Part 17: Comparing Cattell (16), Eysenck (3), and modern 5/6 factor hierarchies**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Comparing Cattell (16), Eysenck (3), and modern 5/6 factor hierarchies; Empirical evidence, operationalization, and real-world application of Comparing Cattell (16), Eysenck (3), and modern 5/6 factor hierarchies
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Comparing Cattell (16), Eysenck (3), and modern 5/6 factor hierarchies* (verified via 10-item post-reading MCQ).
+
+### Unit 5: The Big Five and HEXACO Models
+- **Stage & Progression:** Stage 1 (Foundations, Psychodynamic, and Early Trait Paradigms — Beginner / Foundations)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *The Big Five and HEXACO Models* within Personality Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 4 and mastery of earlier Stage 1–1 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *The Big Five and HEXACO Models* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world personality psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 4 (where applicable). Feeds directly into Unit 6.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Convergence of lexical studies: Tupes & Christal, Norman, Goldberg**
+    - *Topics:* Convergence of lexical studies; Applied & methodological implications of convergence of lexical studies
+    - *Subtopics:* Tupes & Christal; Norman; Goldberg
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Convergence of lexical studies: Tupes & Christal, Norman, Goldberg* (verified via 10-item post-reading MCQ).
+  - **Part 02: Costa and McCrae's Five-Factor Model (NEO-PI-R) and 30 facets**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Costa and McCrae's Five-Factor Model (NEO-PI-R) and 30 facets; Empirical evidence, operationalization, and real-world application of Costa and McCrae's Five-Factor Model (NEO-PI-R) and 30 facets
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Costa and McCrae's Five-Factor Model (NEO-PI-R) and 30 facets* (verified via 10-item post-reading MCQ).
+  - **Part 03: Extraversion: warmth, gregariousness, assertiveness, activity, excitement, positive emotion**
+    - *Topics:* Extraversion; Applied & methodological implications of extraversion
+    - *Subtopics:* warmth; gregariousness; assertiveness; activity; excitement; positive emotion
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Extraversion: warmth, gregariousness, assertiveness, activity, excitement, positive emotion* (verified via 10-item post-reading MCQ).
+  - **Part 04: Neuroticism: anxiety, angry hostility, depression, self-consciousness, impulsiveness, vulnerability**
+    - *Topics:* Neuroticism; Applied & methodological implications of neuroticism
+    - *Subtopics:* anxiety; angry hostility; depression; self-consciousness; impulsiveness; vulnerability
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Neuroticism: anxiety, angry hostility, depression, self-consciousness, impulsiveness, vulnerability* (verified via 10-item post-reading MCQ).
+  - **Part 05: Openness to Experience / Intellect: fantasy, aesthetics, feelings, actions, ideas, values**
+    - *Topics:* Openness to Experience / Intellect; Applied & methodological implications of openness to experience / intellect
+    - *Subtopics:* fantasy; aesthetics; feelings; actions; ideas; values
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Openness to Experience / Intellect: fantasy, aesthetics, feelings, actions, ideas, values* (verified via 10-item post-reading MCQ).
+  - **Part 06: Agreeableness: trust, straightforwardness, altruism, compliance, modesty, tender-mindedness**
+    - *Topics:* Agreeableness; Applied & methodological implications of agreeableness
+    - *Subtopics:* trust; straightforwardness; altruism; compliance; modesty; tender-mindedness
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Agreeableness: trust, straightforwardness, altruism, compliance, modesty, tender-mindedness* (verified via 10-item post-reading MCQ).
+  - **Part 07: Conscientiousness: competence, order, dutifulness, achievement, self-discipline, deliberation**
+    - *Topics:* Conscientiousness; Applied & methodological implications of conscientiousness
+    - *Subtopics:* competence; order; dutifulness; achievement; self-discipline; deliberation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Conscientiousness: competence, order, dutifulness, achievement, self-discipline, deliberation* (verified via 10-item post-reading MCQ).
+  - **Part 08: Ashton and Lee's HEXACO model: adding Honesty-Humility**
+    - *Topics:* Ashton and Lee's HEXACO model; Applied & methodological implications of ashton and lee's hexaco model
+    - *Subtopics:* adding Honesty-Humility; Empirical evidence and boundary conditions of ashton and lee's hexaco model
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ashton and Lee's HEXACO model: adding Honesty-Humility* (verified via 10-item post-reading MCQ).
+  - **Part 09: HEXACO facets of Honesty-Humility: sincerity, fairness, greed-avoidance, modesty**
+    - *Topics:* HEXACO facets of Honesty-Humility; Applied & methodological implications of hexaco facets of honesty-humility
+    - *Subtopics:* sincerity; fairness; greed-avoidance; modesty
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *HEXACO facets of Honesty-Humility: sincerity, fairness, greed-avoidance, modesty* (verified via 10-item post-reading MCQ).
+  - **Part 10: Why Honesty-Humility outperforms Big Five Agreeableness on dark traits & ethics**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Why Honesty-Humility outperforms Big Five Agreeableness on dark traits & ethics; Empirical evidence, operationalization, and real-world application of Why Honesty-Humility outperforms Big Five Agreeableness on dark traits & ethics
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Why Honesty-Humility outperforms Big Five Agreeableness on dark traits & ethics* (verified via 10-item post-reading MCQ).
+  - **Part 11: Major life outcomes predicted by Big Five (Ozer & Benet-Martínez; Soto)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Major life outcomes predicted by Big Five (Ozer & Benet-Martínez; Soto); Empirical evidence, operationalization, and real-world application of Major life outcomes predicted by Big Five (Ozer & Benet-Martínez; Soto)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Major life outcomes predicted by Big Five (Ozer & Benet-Martínez; Soto)* (verified via 10-item post-reading MCQ).
+  - **Part 12: Cross-cultural lexical replications across diverse language families**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cross-cultural lexical replications across diverse language families; Empirical evidence, operationalization, and real-world application of Cross-cultural lexical replications across diverse language families
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cross-cultural lexical replications across diverse language families* (verified via 10-item post-reading MCQ).
+  - **Part 13: Critiques of the Big Five: atheoretical, descriptive, missed variance (Block)**
+    - *Topics:* Critiques of the Big Five; Applied & methodological implications of critiques of the big five
+    - *Subtopics:* atheoretical; descriptive; missed variance (Block)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Critiques of the Big Five: atheoretical, descriptive, missed variance (Block)* (verified via 10-item post-reading MCQ).
+  - **Part 14: Big Two meta-traits: Alpha/Stability (C, A, -N) and Beta/Plasticity (E, O)**
+    - *Topics:* Big Two meta-traits; Applied & methodological implications of big two meta-traits
+    - *Subtopics:* Alpha/Stability (C; A; -N); Beta/Plasticity (E; O)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Big Two meta-traits: Alpha/Stability (C, A, -N) and Beta/Plasticity (E, O)* (verified via 10-item post-reading MCQ).
+  - **Part 15: General Factor of Personality (GFP) debate: evaluative bias vs. substance**
+    - *Topics:* General Factor of Personality (GFP) debate; Applied & methodological implications of general factor of personality (gfp) debate
+    - *Subtopics:* evaluative bias; . substance
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *General Factor of Personality (GFP) debate: evaluative bias vs. substance* (verified via 10-item post-reading MCQ).
+  - **Part 16: BFI-2, NEO-FFI, IPIP, and HEXACO-100 assessment instruments**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of BFI-2, NEO-FFI, IPIP, and HEXACO-100 assessment instruments; Empirical evidence, operationalization, and real-world application of BFI-2, NEO-FFI, IPIP, and HEXACO-100 assessment instruments
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *BFI-2, NEO-FFI, IPIP, and HEXACO-100 assessment instruments* (verified via 10-item post-reading MCQ).
+  - **Part 17: Trait profiles vs. individual facet nuances**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Trait profiles vs. individual facet nuances; Empirical evidence, operationalization, and real-world application of Trait profiles vs. individual facet nuances
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Trait profiles vs. individual facet nuances* (verified via 10-item post-reading MCQ).
+
+### Unit 6: Humanistic and Existential Approaches
+- **Stage & Progression:** Stage 2 (Humanistic, Social-Cognitive, Biological, and Assessment Foundations — Beginner to intermediate / Conceptual Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Humanistic and Existential Approaches* within Personality Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 5 and mastery of earlier Stage 1–2 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Humanistic and Existential Approaches* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world personality psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 5 (where applicable). Feeds directly into Unit 7.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Humanism as 'Third Force' rejecting determinism and reductionism**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Humanism as 'Third Force' rejecting determinism and reductionism; Empirical evidence, operationalization, and real-world application of Humanism as 'Third Force' rejecting determinism and reductionism
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Humanism as 'Third Force' rejecting determinism and reductionism* (verified via 10-item post-reading MCQ).
+  - **Part 02: Phenomenology: subjective reality as primary determinant of behavior**
+    - *Topics:* Phenomenology; Applied & methodological implications of phenomenology
+    - *Subtopics:* subjective reality as primary determinant of behavior; Empirical evidence and boundary conditions of phenomenology
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Phenomenology: subjective reality as primary determinant of behavior* (verified via 10-item post-reading MCQ).
+  - **Part 03: Carl Rogers's actualizing tendency and organismic valuing process**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Carl Rogers's actualizing tendency and organismic valuing process; Empirical evidence, operationalization, and real-world application of Carl Rogers's actualizing tendency and organismic valuing process
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Carl Rogers's actualizing tendency and organismic valuing process* (verified via 10-item post-reading MCQ).
+  - **Part 04: Unconditional positive regard vs. conditions of worth**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Unconditional positive regard vs. conditions of worth; Empirical evidence, operationalization, and real-world application of Unconditional positive regard vs. conditions of worth
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Unconditional positive regard vs. conditions of worth* (verified via 10-item post-reading MCQ).
+  - **Part 05: Incongruence between real self and ideal self; psychological defenses**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Incongruence between real self and ideal self; psychological defenses; Empirical evidence, operationalization, and real-world application of Incongruence between real self and ideal self; psychological defenses
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Incongruence between real self and ideal self; psychological defenses* (verified via 10-item post-reading MCQ).
+  - **Part 06: Characteristics of the fully functioning person**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Characteristics of the fully functioning person; Empirical evidence, operationalization, and real-world application of Characteristics of the fully functioning person
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Characteristics of the fully functioning person* (verified via 10-item post-reading MCQ).
+  - **Part 07: Stephenson's Q-sort technique measuring real-ideal discrepancy**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Stephenson's Q-sort technique measuring real-ideal discrepancy; Empirical evidence, operationalization, and real-world application of Stephenson's Q-sort technique measuring real-ideal discrepancy
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Stephenson's Q-sort technique measuring real-ideal discrepancy* (verified via 10-item post-reading MCQ).
+  - **Part 08: Abraham Maslow's hierarchy of needs: physiological to self-actualization**
+    - *Topics:* Abraham Maslow's hierarchy of needs; Applied & methodological implications of abraham maslow's hierarchy of needs
+    - *Subtopics:* physiological to self-actualization; Empirical evidence and boundary conditions of abraham maslow's hierarchy of needs
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Abraham Maslow's hierarchy of needs: physiological to self-actualization* (verified via 10-item post-reading MCQ).
+  - **Part 09: Deficiency motives (D-needs) vs. growth/being motives (B-needs)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Deficiency motives (D-needs) vs. growth/being motives (B-needs); Empirical evidence, operationalization, and real-world application of Deficiency motives (D-needs) vs. growth/being motives (B-needs)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Deficiency motives (D-needs) vs. growth/being motives (B-needs)* (verified via 10-item post-reading MCQ).
+  - **Part 10: Peak experiences and characteristics of self-actualizers**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Peak experiences and characteristics of self-actualizers; Empirical evidence, operationalization, and real-world application of Peak experiences and characteristics of self-actualizers
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Peak experiences and characteristics of self-actualizers* (verified via 10-item post-reading MCQ).
+  - **Part 11: Critiques of Maslow's elite sampling and hierarchy ordering**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Critiques of Maslow's elite sampling and hierarchy ordering; Empirical evidence, operationalization, and real-world application of Critiques of Maslow's elite sampling and hierarchy ordering
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Critiques of Maslow's elite sampling and hierarchy ordering* (verified via 10-item post-reading MCQ).
+  - **Part 12: Rollo May and existential anxiety, freedom, and authenticity**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Rollo May and existential anxiety, freedom, and authenticity; Empirical evidence, operationalization, and real-world application of Rollo May and existential anxiety, freedom, and authenticity
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Rollo May and existential anxiety, freedom, and authenticity* (verified via 10-item post-reading MCQ).
+  - **Part 13: Viktor Frankl's will to meaning and logotherapy**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Viktor Frankl's will to meaning and logotherapy; Empirical evidence, operationalization, and real-world application of Viktor Frankl's will to meaning and logotherapy
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Viktor Frankl's will to meaning and logotherapy* (verified via 10-item post-reading MCQ).
+  - **Part 14: George Kelly's Personal Construct Theory ('person as scientist')**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of George Kelly's Personal Construct Theory ('person as scientist'); Empirical evidence, operationalization, and real-world application of George Kelly's Personal Construct Theory ('person as scientist')
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *George Kelly's Personal Construct Theory ('person as scientist')* (verified via 10-item post-reading MCQ).
+  - **Part 15: Constructive alternativism and Role Construct Repertory (Rep) Test**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Constructive alternativism and Role Construct Repertory (Rep) Test; Empirical evidence, operationalization, and real-world application of Constructive alternativism and Role Construct Repertory (Rep) Test
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Constructive alternativism and Role Construct Repertory (Rep) Test* (verified via 10-item post-reading MCQ).
+  - **Part 16: Legacy in positive psychology and person-centered counseling**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Legacy in positive psychology and person-centered counseling; Empirical evidence, operationalization, and real-world application of Legacy in positive psychology and person-centered counseling
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Legacy in positive psychology and person-centered counseling* (verified via 10-item post-reading MCQ).
+  - **Part 17: Scientific evaluation: rich phenomenology vs. measurement limits**
+    - *Topics:* Scientific evaluation; Applied & methodological implications of scientific evaluation
+    - *Subtopics:* rich phenomenology; . measurement limits
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Scientific evaluation: rich phenomenology vs. measurement limits* (verified via 10-item post-reading MCQ).
+
+### Unit 7: Behavioral and Social-Cognitive Perspectives
+- **Stage & Progression:** Stage 2 (Humanistic, Social-Cognitive, Biological, and Assessment Foundations — Beginner to intermediate / Conceptual Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Behavioral and Social-Cognitive Perspectives* within Personality Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 6 and mastery of earlier Stage 1–2 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Behavioral and Social-Cognitive Perspectives* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world personality psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 6 (where applicable). Feeds directly into Unit 8.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Skinner's radical behaviorism: personality as operant reinforcement history**
+    - *Topics:* Skinner's radical behaviorism; Applied & methodological implications of skinner's radical behaviorism
+    - *Subtopics:* personality as operant reinforcement history; Empirical evidence and boundary conditions of skinner's radical behaviorism
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Skinner's radical behaviorism: personality as operant reinforcement history* (verified via 10-item post-reading MCQ).
+  - **Part 02: Why Skinner rejected internal traits as explanatory fictions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Why Skinner rejected internal traits as explanatory fictions; Empirical evidence, operationalization, and real-world application of Why Skinner rejected internal traits as explanatory fictions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Why Skinner rejected internal traits as explanatory fictions* (verified via 10-item post-reading MCQ).
+  - **Part 03: Dollard and Miller's S-R translation of Freudian conflict and frustration**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Dollard and Miller's S-R translation of Freudian conflict and frustration; Empirical evidence, operationalization, and real-world application of Dollard and Miller's S-R translation of Freudian conflict and frustration
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Dollard and Miller's S-R translation of Freudian conflict and frustration* (verified via 10-item post-reading MCQ).
+  - **Part 04: Julian Rotter's Social Learning Theory: expectancy x reinforcement value**
+    - *Topics:* Julian Rotter's Social Learning Theory; Applied & methodological implications of julian rotter's social learning theory
+    - *Subtopics:* expectancy x reinforcement value; Empirical evidence and boundary conditions of julian rotter's social learning theory
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Julian Rotter's Social Learning Theory: expectancy x reinforcement value* (verified via 10-item post-reading MCQ).
+  - **Part 05: Internal vs. external locus of control (I-E Scale)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Internal vs. external locus of control (I-E Scale); Empirical evidence, operationalization, and real-world application of Internal vs. external locus of control (I-E Scale)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Internal vs. external locus of control (I-E Scale)* (verified via 10-item post-reading MCQ).
+  - **Part 06: Albert Bandura's triadic reciprocal determinism (Person <-> Behavior <-> Environment)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Albert Bandura's triadic reciprocal determinism (Person <-> Behavior <-> Environment); Empirical evidence, operationalization, and real-world application of Albert Bandura's triadic reciprocal determinism (Person <-> Behavior <-> Environment)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Albert Bandura's triadic reciprocal determinism (Person <-> Behavior <-> Environment)* (verified via 10-item post-reading MCQ).
+  - **Part 07: Observational learning and vicarious reinforcement**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Observational learning and vicarious reinforcement; Empirical evidence, operationalization, and real-world application of Observational learning and vicarious reinforcement
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Observational learning and vicarious reinforcement* (verified via 10-item post-reading MCQ).
+  - **Part 08: Self-efficacy: mastery experiences, vicarious models, persuasion, arousal**
+    - *Topics:* Self-efficacy; Applied & methodological implications of self-efficacy
+    - *Subtopics:* mastery experiences; vicarious models; persuasion; arousal
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Self-efficacy: mastery experiences, vicarious models, persuasion, arousal* (verified via 10-item post-reading MCQ).
+  - **Part 09: Self-efficacy vs. self-esteem vs. locus of control**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Self-efficacy vs. self-esteem vs. locus of control; Empirical evidence, operationalization, and real-world application of Self-efficacy vs. self-esteem vs. locus of control
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Self-efficacy vs. self-esteem vs. locus of control* (verified via 10-item post-reading MCQ).
+  - **Part 10: Walter Mischel's Cognitive-Affective Personality System (CAPS)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Walter Mischel's Cognitive-Affective Personality System (CAPS); Empirical evidence, operationalization, and real-world application of Walter Mischel's Cognitive-Affective Personality System (CAPS)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Walter Mischel's Cognitive-Affective Personality System (CAPS)* (verified via 10-item post-reading MCQ).
+  - **Part 11: Cognitive-affective units: encodings, expectancies, affects, goals, competencies**
+    - *Topics:* Cognitive-affective units; Applied & methodological implications of cognitive-affective units
+    - *Subtopics:* encodings; expectancies; affects; goals; competencies
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cognitive-affective units: encodings, expectancies, affects, goals, competencies* (verified via 10-item post-reading MCQ).
+  - **Part 12: If-then behavioral signatures vs. cross-situational averages**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of If-then behavioral signatures vs. cross-situational averages; Empirical evidence, operationalization, and real-world application of If-then behavioral signatures vs. cross-situational averages
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *If-then behavioral signatures vs. cross-situational averages* (verified via 10-item post-reading MCQ).
+  - **Part 13: Carol Dweck's implicit theories: fixed vs. growth mindsets**
+    - *Topics:* Carol Dweck's implicit theories; Applied & methodological implications of carol dweck's implicit theories
+    - *Subtopics:* fixed; . growth mindsets
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Carol Dweck's implicit theories: fixed vs. growth mindsets* (verified via 10-item post-reading MCQ).
+  - **Part 14: Mastery-oriented vs. helpless responses to failure**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Mastery-oriented vs. helpless responses to failure; Empirical evidence, operationalization, and real-world application of Mastery-oriented vs. helpless responses to failure
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mastery-oriented vs. helpless responses to failure* (verified via 10-item post-reading MCQ).
+  - **Part 15: Seligman's explanatory style and learned optimism**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Seligman's explanatory style and learned optimism; Empirical evidence, operationalization, and real-world application of Seligman's explanatory style and learned optimism
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Seligman's explanatory style and learned optimism* (verified via 10-item post-reading MCQ).
+  - **Part 16: Higgins's self-discrepancy and regulatory focus**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Higgins's self-discrepancy and regulatory focus; Empirical evidence, operationalization, and real-world application of Higgins's self-discrepancy and regulatory focus
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Higgins's self-discrepancy and regulatory focus* (verified via 10-item post-reading MCQ).
+  - **Part 17: Integrating trait structures with social-cognitive processes**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Integrating trait structures with social-cognitive processes; Empirical evidence, operationalization, and real-world application of Integrating trait structures with social-cognitive processes
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Integrating trait structures with social-cognitive processes* (verified via 10-item post-reading MCQ).
+
+### Unit 8: Biological Foundations: Genetics and Temperament
+- **Stage & Progression:** Stage 2 (Humanistic, Social-Cognitive, Biological, and Assessment Foundations — Beginner to intermediate / Conceptual Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Biological Foundations: Genetics and Temperament* within Personality Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 7 and mastery of earlier Stage 1–2 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Biological Foundations: Genetics and Temperament* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world personality psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 7 (where applicable). Feeds directly into Unit 9.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Quantitative behavioral genetics: twin, family, and adoption designs**
+    - *Topics:* Quantitative behavioral genetics; Applied & methodological implications of quantitative behavioral genetics
+    - *Subtopics:* twin; family; adoption designs
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Quantitative behavioral genetics: twin, family, and adoption designs* (verified via 10-item post-reading MCQ).
+  - **Part 02: Equal environments assumption in twin studies and validity tests**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Equal environments assumption in twin studies and validity tests; Empirical evidence, operationalization, and real-world application of Equal environments assumption in twin studies and validity tests
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Equal environments assumption in twin studies and validity tests* (verified via 10-item post-reading MCQ).
+  - **Part 03: Consistent ~40–50% heritability across Big Five traits**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Consistent ~40–50% heritability across Big Five traits; Empirical evidence, operationalization, and real-world application of Consistent ~40–50% heritability across Big Five traits
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Consistent ~40–50% heritability across Big Five traits* (verified via 10-item post-reading MCQ).
+  - **Part 04: Non-shared environment (~50%) dominance over shared family environment (~0–10%)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Non-shared environment (~50%) dominance over shared family environment (~0–10%); Empirical evidence, operationalization, and real-world application of Non-shared environment (~50%) dominance over shared family environment (~0–10%)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Non-shared environment (~50%) dominance over shared family environment (~0–10%)* (verified via 10-item post-reading MCQ).
+  - **Part 05: Why siblings raised together are often so different (Plomin & Daniels)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Why siblings raised together are often so different (Plomin & Daniels); Empirical evidence, operationalization, and real-world application of Why siblings raised together are often so different (Plomin & Daniels)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Why siblings raised together are often so different (Plomin & Daniels)* (verified via 10-item post-reading MCQ).
+  - **Part 06: Molecular genetics: candidate gene failures vs. Genome-Wide Association Studies (GWAS)**
+    - *Topics:* Molecular genetics; Applied & methodological implications of molecular genetics
+    - *Subtopics:* candidate gene failures; . Genome-Wide Association Studies (GWAS)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Molecular genetics: candidate gene failures vs. Genome-Wide Association Studies (GWAS)* (verified via 10-item post-reading MCQ).
+  - **Part 07: Polygenic architecture: thousands of tiny-effect SNPs**
+    - *Topics:* Polygenic architecture; Applied & methodological implications of polygenic architecture
+    - *Subtopics:* thousands of tiny-effect SNPs; Empirical evidence and boundary conditions of polygenic architecture
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Polygenic architecture: thousands of tiny-effect SNPs* (verified via 10-item post-reading MCQ).
+  - **Part 08: Infant temperament dimensions: Thomas & Chess, Rothbart, Kagan**
+    - *Topics:* Infant temperament dimensions; Applied & methodological implications of infant temperament dimensions
+    - *Subtopics:* Thomas & Chess; Rothbart; Kagan
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Infant temperament dimensions: Thomas & Chess, Rothbart, Kagan* (verified via 10-item post-reading MCQ).
+  - **Part 09: Kagan's high-reactive vs. low-reactive infants and amygdala excitability**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Kagan's high-reactive vs. low-reactive infants and amygdala excitability; Empirical evidence, operationalization, and real-world application of Kagan's high-reactive vs. low-reactive infants and amygdala excitability
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Kagan's high-reactive vs. low-reactive infants and amygdala excitability* (verified via 10-item post-reading MCQ).
+  - **Part 10: Temperament-to-personality longitudinal continuity (Dunedin Study)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Temperament-to-personality longitudinal continuity (Dunedin Study); Empirical evidence, operationalization, and real-world application of Temperament-to-personality longitudinal continuity (Dunedin Study)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Temperament-to-personality longitudinal continuity (Dunedin Study)* (verified via 10-item post-reading MCQ).
+  - **Part 11: Circadian chronotypes (morningness-eveningness) and trait correlates**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Circadian chronotypes (morningness-eveningness) and trait correlates; Empirical evidence, operationalization, and real-world application of Circadian chronotypes (morningness-eveningness) and trait correlates
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Circadian chronotypes (morningness-eveningness) and trait correlates* (verified via 10-item post-reading MCQ).
+  - **Part 12: Neurotransmitter hypotheses: dopamine (E/O), serotonin (N/A)**
+    - *Topics:* Neurotransmitter hypotheses; Applied & methodological implications of neurotransmitter hypotheses
+    - *Subtopics:* dopamine (E/O); serotonin (N/A)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Neurotransmitter hypotheses: dopamine (E/O), serotonin (N/A)* (verified via 10-item post-reading MCQ).
+  - **Part 13: Hormonal influences: testosterone, cortisol, oxytocin**
+    - *Topics:* Hormonal influences; Applied & methodological implications of hormonal influences
+    - *Subtopics:* testosterone; cortisol; oxytocin
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Hormonal influences: testosterone, cortisol, oxytocin* (verified via 10-item post-reading MCQ).
+  - **Part 14: Structural MRI correlates of traits and replication challenges**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Structural MRI correlates of traits and replication challenges; Empirical evidence, operationalization, and real-world application of Structural MRI correlates of traits and replication challenges
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Structural MRI correlates of traits and replication challenges* (verified via 10-item post-reading MCQ).
+  - **Part 15: Physiological reactivity: skin conductance, startle, HRV**
+    - *Topics:* Physiological reactivity; Applied & methodological implications of physiological reactivity
+    - *Subtopics:* skin conductance; startle; HRV
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Physiological reactivity: skin conductance, startle, HRV* (verified via 10-item post-reading MCQ).
+  - **Part 16: Gene-environment correlation (passive, evocative, active)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Gene-environment correlation (passive, evocative, active); Empirical evidence, operationalization, and real-world application of Gene-environment correlation (passive, evocative, active)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Gene-environment correlation (passive, evocative, active)* (verified via 10-item post-reading MCQ).
+  - **Part 17: Avoiding genetic determinism: heritability is a population statistic**
+    - *Topics:* Avoiding genetic determinism; Applied & methodological implications of avoiding genetic determinism
+    - *Subtopics:* heritability is a population statistic; Empirical evidence and boundary conditions of avoiding genetic determinism
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Avoiding genetic determinism: heritability is a population statistic* (verified via 10-item post-reading MCQ).
+
+### Unit 9: Personality Assessment and Psychometrics
+- **Stage & Progression:** Stage 2 (Humanistic, Social-Cognitive, Biological, and Assessment Foundations — Beginner to intermediate / Conceptual Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Personality Assessment and Psychometrics* within Personality Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 8 and mastery of earlier Stage 1–2 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Personality Assessment and Psychometrics* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world personality psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 8 (where applicable). Feeds directly into Unit 10.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Purposes of personality assessment: research, clinical, selection, self-insight**
+    - *Topics:* Purposes of personality assessment; Applied & methodological implications of purposes of personality assessment
+    - *Subtopics:* research; clinical; selection; self-insight
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Purposes of personality assessment: research, clinical, selection, self-insight* (verified via 10-item post-reading MCQ).
+  - **Part 02: Self-report construction: rational/content, empirical keying (MMPI), factor-analytic (NEO)**
+    - *Topics:* Self-report construction; Applied & methodological implications of self-report construction
+    - *Subtopics:* rational/content; empirical keying (MMPI); factor-analytic (NEO)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Self-report construction: rational/content, empirical keying (MMPI), factor-analytic (NEO)* (verified via 10-item post-reading MCQ).
+  - **Part 03: MMPI-2 / MMPI-3 clinical scales and Restructured Clinical (RC) scales**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of MMPI-2 / MMPI-3 clinical scales and Restructured Clinical (RC) scales; Empirical evidence, operationalization, and real-world application of MMPI-2 / MMPI-3 clinical scales and Restructured Clinical (RC) scales
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *MMPI-2 / MMPI-3 clinical scales and Restructured Clinical (RC) scales* (verified via 10-item post-reading MCQ).
+  - **Part 04: MMPI validity scales: L, F, K, VRIN, TRIN, FBS**
+    - *Topics:* MMPI validity scales; Applied & methodological implications of mmpi validity scales
+    - *Subtopics:* L; F; K; VRIN; TRIN; FBS
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *MMPI validity scales: L, F, K, VRIN, TRIN, FBS* (verified via 10-item post-reading MCQ).
+  - **Part 05: Personality Assessment Inventory (PAI) and Millon (MCMI-IV)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Personality Assessment Inventory (PAI) and Millon (MCMI-IV); Empirical evidence, operationalization, and real-world application of Personality Assessment Inventory (PAI) and Millon (MCMI-IV)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Personality Assessment Inventory (PAI) and Millon (MCMI-IV)* (verified via 10-item post-reading MCQ).
+  - **Part 06: Response styles: social desirability, impression management, self-deception**
+    - *Topics:* Response styles; Applied & methodological implications of response styles
+    - *Subtopics:* social desirability; impression management; self-deception
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Response styles: social desirability, impression management, self-deception* (verified via 10-item post-reading MCQ).
+  - **Part 07: Acquiescence ('yea-saying'), extreme responding, careless responding**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Acquiescence ('yea-saying'), extreme responding, careless responding; Empirical evidence, operationalization, and real-world application of Acquiescence ('yea-saying'), extreme responding, careless responding
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Acquiescence ('yea-saying'), extreme responding, careless responding* (verified via 10-item post-reading MCQ).
+  - **Part 08: Projective hypothesis: Rorschach (Exner CS vs. R-PAS) and TAT**
+    - *Topics:* Projective hypothesis; Applied & methodological implications of projective hypothesis
+    - *Subtopics:* Rorschach (Exner CS; . R-PAS); TAT
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Projective hypothesis: Rorschach (Exner CS vs. R-PAS) and TAT* (verified via 10-item post-reading MCQ).
+  - **Part 09: Incremental validity and projective test controversies (Lilienfeld, Wood)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Incremental validity and projective test controversies (Lilienfeld, Wood); Empirical evidence, operationalization, and real-world application of Incremental validity and projective test controversies (Lilienfeld, Wood)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Incremental validity and projective test controversies (Lilienfeld, Wood)* (verified via 10-item post-reading MCQ).
+  - **Part 10: Informant reports: self-other agreement (Funder's Realistic Accuracy Model)**
+    - *Topics:* Informant reports; Applied & methodological implications of informant reports
+    - *Subtopics:* self-other agreement (Funder's Realistic Accuracy Model); Empirical evidence and boundary conditions of informant reports
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Informant reports: self-other agreement (Funder's Realistic Accuracy Model)* (verified via 10-item post-reading MCQ).
+  - **Part 11: Good Judge, Good Target, Good Trait, Good Information**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Good Judge, Good Target, Good Trait, Good Information; Empirical evidence, operationalization, and real-world application of Good Judge, Good Target, Good Trait, Good Information
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Good Judge, Good Target, Good Trait, Good Information* (verified via 10-item post-reading MCQ).
+  - **Part 12: Zero-acquaintance accuracy from photos, offices, bedrooms, social media**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Zero-acquaintance accuracy from photos, offices, bedrooms, social media; Empirical evidence, operationalization, and real-world application of Zero-acquaintance accuracy from photos, offices, bedrooms, social media
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Zero-acquaintance accuracy from photos, offices, bedrooms, social media* (verified via 10-item post-reading MCQ).
+  - **Part 13: Behavioral observation, EAR, and Experience Sampling Method (ESM)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Behavioral observation, EAR, and Experience Sampling Method (ESM); Empirical evidence, operationalization, and real-world application of Behavioral observation, EAR, and Experience Sampling Method (ESM)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Behavioral observation, EAR, and Experience Sampling Method (ESM)* (verified via 10-item post-reading MCQ).
+  - **Part 14: Pseudoscientific typologies: MBTI, Enneagram, astrology critiques (bimodality & test-retest)**
+    - *Topics:* Pseudoscientific typologies; Applied & methodological implications of pseudoscientific typologies
+    - *Subtopics:* MBTI; Enneagram; astrology critiques (bimodality & test-retest)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Pseudoscientific typologies: MBTI, Enneagram, astrology critiques (bimodality & test-retest)* (verified via 10-item post-reading MCQ).
+  - **Part 15: Construct, convergent, discriminant, and predictive validity**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Construct, convergent, discriminant, and predictive validity; Empirical evidence, operationalization, and real-world application of Construct, convergent, discriminant, and predictive validity
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Construct, convergent, discriminant, and predictive validity* (verified via 10-item post-reading MCQ).
+  - **Part 16: Cross-cultural translation and measurement invariance**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cross-cultural translation and measurement invariance; Empirical evidence, operationalization, and real-world application of Cross-cultural translation and measurement invariance
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cross-cultural translation and measurement invariance* (verified via 10-item post-reading MCQ).
+  - **Part 17: Ethical use, privacy, and feedback in personality testing**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ethical use, privacy, and feedback in personality testing; Empirical evidence, operationalization, and real-world application of Ethical use, privacy, and feedback in personality testing
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ethical use, privacy, and feedback in personality testing* (verified via 10-item post-reading MCQ).
+
+### Unit 10: Personality Continuity, Change, and Maturation
+- **Stage & Progression:** Stage 2 (Humanistic, Social-Cognitive, Biological, and Assessment Foundations — Beginner to intermediate / Conceptual Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Personality Continuity, Change, and Maturation* within Personality Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 9 and mastery of earlier Stage 1–2 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Personality Continuity, Change, and Maturation* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world personality psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 9 (where applicable). Feeds directly into Unit 11.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Types of stability: rank-order, mean-level, structural, ipsative (profile)**
+    - *Topics:* Types of stability; Applied & methodological implications of types of stability
+    - *Subtopics:* rank-order; mean-level; structural; ipsative (profile)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Types of stability: rank-order, mean-level, structural, ipsative (profile)* (verified via 10-item post-reading MCQ).
+  - **Part 02: Rank-order stability across the lifespan (Roberts & DelVecchio meta-analysis)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Rank-order stability across the lifespan (Roberts & DelVecchio meta-analysis); Empirical evidence, operationalization, and real-world application of Rank-order stability across the lifespan (Roberts & DelVecchio meta-analysis)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Rank-order stability across the lifespan (Roberts & DelVecchio meta-analysis)* (verified via 10-item post-reading MCQ).
+  - **Part 03: Why rank-order stability increases into midlife (~.70+) and dips in very old age**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Why rank-order stability increases into midlife (~.70+) and dips in very old age; Empirical evidence, operationalization, and real-world application of Why rank-order stability increases into midlife (~.70+) and dips in very old age
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Why rank-order stability increases into midlife (~.70+) and dips in very old age* (verified via 10-item post-reading MCQ).
+  - **Part 04: Mean-level change: the Maturity Principle (higher A, C, lower N)**
+    - *Topics:* Mean-level change; Applied & methodological implications of mean-level change
+    - *Subtopics:* the Maturity Principle (higher A; C; lower N)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mean-level change: the Maturity Principle (higher A, C, lower N)* (verified via 10-item post-reading MCQ).
+  - **Part 05: Social Dominance vs. Social Vitality facets of Extraversion across age**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Social Dominance vs. Social Vitality facets of Extraversion across age; Empirical evidence, operationalization, and real-world application of Social Dominance vs. Social Vitality facets of Extraversion across age
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Social Dominance vs. Social Vitality facets of Extraversion across age* (verified via 10-item post-reading MCQ).
+  - **Part 06: Openness peak in young adulthood and late-life shifts**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Openness peak in young adulthood and late-life shifts; Empirical evidence, operationalization, and real-world application of Openness peak in young adulthood and late-life shifts
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Openness peak in young adulthood and late-life shifts* (verified via 10-item post-reading MCQ).
+  - **Part 07: Caspi and Roberts's Corresponsive Principle of personality development**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Caspi and Roberts's Corresponsive Principle of personality development; Empirical evidence, operationalization, and real-world application of Caspi and Roberts's Corresponsive Principle of personality development
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Caspi and Roberts's Corresponsive Principle of personality development* (verified via 10-item post-reading MCQ).
+  - **Part 08: Social Investment Theory: work, marriage, parenthood shaping traits**
+    - *Topics:* Social Investment Theory; Applied & methodological implications of social investment theory
+    - *Subtopics:* work; marriage; parenthood shaping traits
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Social Investment Theory: work, marriage, parenthood shaping traits* (verified via 10-item post-reading MCQ).
+  - **Part 09: Life events and trait change: first job, military, trauma, unemployment**
+    - *Topics:* Life events and trait change; Applied & methodological implications of life events and trait change
+    - *Subtopics:* first job; military; trauma; unemployment
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Life events and trait change: first job, military, trauma, unemployment* (verified via 10-item post-reading MCQ).
+  - **Part 10: La dolce vita effect in late-life agreeableness/leisure**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of La dolce vita effect in late-life agreeableness/leisure; Empirical evidence, operationalization, and real-world application of La dolce vita effect in late-life agreeableness/leisure
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *La dolce vita effect in late-life agreeableness/leisure* (verified via 10-item post-reading MCQ).
+  - **Part 11: Ipsative profile stability and individual change outliers**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ipsative profile stability and individual change outliers; Empirical evidence, operationalization, and real-world application of Ipsative profile stability and individual change outliers
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ipsative profile stability and individual change outliers* (verified via 10-item post-reading MCQ).
+  - **Part 12: Intentional personality change interventions (Hudson & Fraley)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Intentional personality change interventions (Hudson & Fraley); Empirical evidence, operationalization, and real-world application of Intentional personality change interventions (Hudson & Fraley)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Intentional personality change interventions (Hudson & Fraley)* (verified via 10-item post-reading MCQ).
+  - **Part 13: Psychotherapy effects on trait Neuroticism and Extraversion (Roberts 2017)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Psychotherapy effects on trait Neuroticism and Extraversion (Roberts 2017); Empirical evidence, operationalization, and real-world application of Psychotherapy effects on trait Neuroticism and Extraversion (Roberts 2017)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Psychotherapy effects on trait Neuroticism and Extraversion (Roberts 2017)* (verified via 10-item post-reading MCQ).
+  - **Part 14: Pharmacotherapy (SSRIs) effects on personality traits (Tang et al.)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Pharmacotherapy (SSRIs) effects on personality traits (Tang et al.); Empirical evidence, operationalization, and real-world application of Pharmacotherapy (SSRIs) effects on personality traits (Tang et al.)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Pharmacotherapy (SSRIs) effects on personality traits (Tang et al.)* (verified via 10-item post-reading MCQ).
+  - **Part 15: Cohort and generational shifts in traits (Twenge vs. Trzesniewski)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cohort and generational shifts in traits (Twenge vs. Trzesniewski); Empirical evidence, operationalization, and real-world application of Cohort and generational shifts in traits (Twenge vs. Trzesniewski)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cohort and generational shifts in traits (Twenge vs. Trzesniewski)* (verified via 10-item post-reading MCQ).
+  - **Part 16: Longitudinal designs: overcoming cross-sectional age-cohort confounds**
+    - *Topics:* Longitudinal designs; Applied & methodological implications of longitudinal designs
+    - *Subtopics:* overcoming cross-sectional age-cohort confounds; Empirical evidence and boundary conditions of longitudinal designs
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Longitudinal designs: overcoming cross-sectional age-cohort confounds* (verified via 10-item post-reading MCQ).
+  - **Part 17: Plasticity of personality across the entire lifespan**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Plasticity of personality across the entire lifespan; Empirical evidence, operationalization, and real-world application of Plasticity of personality across the entire lifespan
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Plasticity of personality across the entire lifespan* (verified via 10-item post-reading MCQ).
+
+### Unit 11: The Person-Situation Debate and Resolution
+- **Stage & Progression:** Stage 3 (Dynamic Interactionism, Motives, Evolution, and Dark Traits — Intermediate / Technical Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *The Person-Situation Debate and Resolution* within Personality Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 10 and mastery of earlier Stage 2–3 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *The Person-Situation Debate and Resolution* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world personality psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 10 (where applicable). Feeds directly into Unit 12.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Walter Mischel's 1968 Personality and Assessment critique**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Walter Mischel's 1968 Personality and Assessment critique; Empirical evidence, operationalization, and real-world application of Walter Mischel's 1968 Personality and Assessment critique
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Walter Mischel's 1968 Personality and Assessment critique* (verified via 10-item post-reading MCQ).
+  - **Part 02: The .30 personality-behavior correlation barrier**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of The .30 personality-behavior correlation barrier; Empirical evidence, operationalization, and real-world application of The .30 personality-behavior correlation barrier
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *The .30 personality-behavior correlation barrier* (verified via 10-item post-reading MCQ).
+  - **Part 03: Epstein's aggregation principle: predicting behavioral trends vs. single acts**
+    - *Topics:* Epstein's aggregation principle; Applied & methodological implications of epstein's aggregation principle
+    - *Subtopics:* predicting behavioral trends; . single acts
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Epstein's aggregation principle: predicting behavioral trends vs. single acts* (verified via 10-item post-reading MCQ).
+  - **Part 04: Funder and Ozer (1983): comparing r = .30 to classic social psych effect sizes**
+    - *Topics:* Funder and Ozer (1983); Applied & methodological implications of funder and ozer (1983)
+    - *Subtopics:* comparing r = .30 to classic social psych effect sizes; Empirical evidence and boundary conditions of funder and ozer (1983)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Funder and Ozer (1983): comparing r = .30 to classic social psych effect sizes* (verified via 10-item post-reading MCQ).
+  - **Part 05: Strong situations (traffic light, funeral) vs. weak situations**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Strong situations (traffic light, funeral) vs. weak situations; Empirical evidence, operationalization, and real-world application of Strong situations (traffic light, funeral) vs. weak situations
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Strong situations (traffic light, funeral) vs. weak situations* (verified via 10-item post-reading MCQ).
+  - **Part 06: Person x Situation interactionism (Endler & Magnusson)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Person x Situation interactionism (Endler & Magnusson); Empirical evidence, operationalization, and real-world application of Person x Situation interactionism (Endler & Magnusson)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Person x Situation interactionism (Endler & Magnusson)* (verified via 10-item post-reading MCQ).
+  - **Part 07: Situation selection, evocation, and manipulation (Buss)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Situation selection, evocation, and manipulation (Buss); Empirical evidence, operationalization, and real-world application of Situation selection, evocation, and manipulation (Buss)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Situation selection, evocation, and manipulation (Buss)* (verified via 10-item post-reading MCQ).
+  - **Part 08: Fleeson's Whole Trait Theory: traits as density distributions of states**
+    - *Topics:* Fleeson's Whole Trait Theory; Applied & methodological implications of fleeson's whole trait theory
+    - *Subtopics:* traits as density distributions of states; Empirical evidence and boundary conditions of fleeson's whole trait theory
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Fleeson's Whole Trait Theory: traits as density distributions of states* (verified via 10-item post-reading MCQ).
+  - **Part 09: Distinguishing descriptive side (state distributions) from explanatory side (social-cognitive)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Distinguishing descriptive side (state distributions) from explanatory side (social-cognitive); Empirical evidence, operationalization, and real-world application of Distinguishing descriptive side (state distributions) from explanatory side (social-cognitive)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Distinguishing descriptive side (state distributions) from explanatory side (social-cognitive)* (verified via 10-item post-reading MCQ).
+  - **Part 10: If-then behavioral signatures (Mischel & Shoda) in summer camp data**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of If-then behavioral signatures (Mischel & Shoda) in summer camp data; Empirical evidence, operationalization, and real-world application of If-then behavioral signatures (Mischel & Shoda) in summer camp data
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *If-then behavioral signatures (Mischel & Shoda) in summer camp data* (verified via 10-item post-reading MCQ).
+  - **Part 11: Situation taxonomies: DIAMONDS (Rauthmann) — Duty, Intellect, Adversity, etc.**
+    - *Topics:* Situation taxonomies; Applied & methodological implications of situation taxonomies
+    - *Subtopics:* DIAMONDS (Rauthmann) — Duty; Intellect; Adversity; etc.
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Situation taxonomies: DIAMONDS (Rauthmann) — Duty, Intellect, Adversity, etc.* (verified via 10-item post-reading MCQ).
+  - **Part 12: CAPTAIN and Riverside Situational Q-Sort (RSQ)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of CAPTAIN and Riverside Situational Q-Sort (RSQ); Empirical evidence, operationalization, and real-world application of CAPTAIN and Riverside Situational Q-Sort (RSQ)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *CAPTAIN and Riverside Situational Q-Sort (RSQ)* (verified via 10-item post-reading MCQ).
+  - **Part 13: Trait Activation Theory (Tett & Burnett) in workplace performance**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Trait Activation Theory (Tett & Burnett) in workplace performance; Empirical evidence, operationalization, and real-world application of Trait Activation Theory (Tett & Burnett) in workplace performance
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Trait Activation Theory (Tett & Burnett) in workplace performance* (verified via 10-item post-reading MCQ).
+  - **Part 14: State-trait isomorphism vs. within-person vs. between-person divergence**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of State-trait isomorphism vs. within-person vs. between-person divergence; Empirical evidence, operationalization, and real-world application of State-trait isomorphism vs. within-person vs. between-person divergence
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *State-trait isomorphism vs. within-person vs. between-person divergence* (verified via 10-item post-reading MCQ).
+  - **Part 15: Ambulatory assessment proving both high within-person variability & high mean stability**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ambulatory assessment proving both high within-person variability & high mean stability; Empirical evidence, operationalization, and real-world application of Ambulatory assessment proving both high within-person variability & high mean stability
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ambulatory assessment proving both high within-person variability & high mean stability* (verified via 10-item post-reading MCQ).
+  - **Part 16: Resolving the false dichotomy of person vs. situation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Resolving the false dichotomy of person vs. situation; Empirical evidence, operationalization, and real-world application of Resolving the false dichotomy of person vs. situation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Resolving the false dichotomy of person vs. situation* (verified via 10-item post-reading MCQ).
+  - **Part 17: Modern consensus in personality dynamics**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Modern consensus in personality dynamics; Empirical evidence, operationalization, and real-world application of Modern consensus in personality dynamics
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Modern consensus in personality dynamics* (verified via 10-item post-reading MCQ).
+
+### Unit 12: McAdams's Three-Level Framework of Personality
+- **Stage & Progression:** Stage 3 (Dynamic Interactionism, Motives, Evolution, and Dark Traits — Intermediate / Technical Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *McAdams's Three-Level Framework of Personality* within Personality Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 11 and mastery of earlier Stage 2–3 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *McAdams's Three-Level Framework of Personality* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world personality psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 11 (where applicable). Feeds directly into Unit 13.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Dan McAdams's integrative 'New Big Five' / three-level model**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Dan McAdams's integrative 'New Big Five' / three-level model; Empirical evidence, operationalization, and real-world application of Dan McAdams's integrative 'New Big Five' / three-level model
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Dan McAdams's integrative 'New Big Five' / three-level model* (verified via 10-item post-reading MCQ).
+  - **Part 02: Level 1: Dispositional traits — the social actor (Big Five/HEXACO)**
+    - *Topics:* Level 1; Applied & methodological implications of level 1
+    - *Subtopics:* Dispositional traits — the social actor (Big Five/HEXACO); Empirical evidence and boundary conditions of level 1
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Level 1: Dispositional traits — the social actor (Big Five/HEXACO)* (verified via 10-item post-reading MCQ).
+  - **Part 03: Level 2: Characteristic adaptations — the motivated agent (goals, values, motives)**
+    - *Topics:* Level 2; Applied & methodological implications of level 2
+    - *Subtopics:* Characteristic adaptations — the motivated agent (goals; values; motives)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Level 2: Characteristic adaptations — the motivated agent (goals, values, motives)* (verified via 10-item post-reading MCQ).
+  - **Part 04: Level 3: Integrative life narratives — the autobiographical author**
+    - *Topics:* Level 3; Applied & methodological implications of level 3
+    - *Subtopics:* Integrative life narratives — the autobiographical author; Empirical evidence and boundary conditions of level 3
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Level 3: Integrative life narratives — the autobiographical author* (verified via 10-item post-reading MCQ).
+  - **Part 05: McClelland's implicit motives (nAch, nAff, nPow) vs. explicit self-attributed motives**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of McClelland's implicit motives (nAch, nAff, nPow) vs. explicit self-attributed motives; Empirical evidence, operationalization, and real-world application of McClelland's implicit motives (nAch, nAff, nPow) vs. explicit self-attributed motives
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *McClelland's implicit motives (nAch, nAff, nPow) vs. explicit self-attributed motives* (verified via 10-item post-reading MCQ).
+  - **Part 06: Picture Story Exercise (PSE) / TAT scoring for implicit motives**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Picture Story Exercise (PSE) / TAT scoring for implicit motives; Empirical evidence, operationalization, and real-world application of Picture Story Exercise (PSE) / TAT scoring for implicit motives
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Picture Story Exercise (PSE) / TAT scoring for implicit motives* (verified via 10-item post-reading MCQ).
+  - **Part 07: Why implicit and explicit motives correlate weakly and predict different behaviors**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Why implicit and explicit motives correlate weakly and predict different behaviors; Empirical evidence, operationalization, and real-world application of Why implicit and explicit motives correlate weakly and predict different behaviors
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Why implicit and explicit motives correlate weakly and predict different behaviors* (verified via 10-item post-reading MCQ).
+  - **Part 08: Emmons's personal strivings and Little's personal projects analysis**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Emmons's personal strivings and Little's personal projects analysis; Empirical evidence, operationalization, and real-world application of Emmons's personal strivings and Little's personal projects analysis
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Emmons's personal strivings and Little's personal projects analysis* (verified via 10-item post-reading MCQ).
+  - **Part 09: Schwartz's circumplex of basic human values (10 values, 2 axes)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Schwartz's circumplex of basic human values (10 values, 2 axes); Empirical evidence, operationalization, and real-world application of Schwartz's circumplex of basic human values (10 values, 2 axes)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Schwartz's circumplex of basic human values (10 values, 2 axes)* (verified via 10-item post-reading MCQ).
+  - **Part 10: Narrative identity development in adolescence and emerging adulthood**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Narrative identity development in adolescence and emerging adulthood; Empirical evidence, operationalization, and real-world application of Narrative identity development in adolescence and emerging adulthood
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Narrative identity development in adolescence and emerging adulthood* (verified via 10-item post-reading MCQ).
+  - **Part 11: Redemption sequences (bad -> good) vs. contamination sequences (good -> bad)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Redemption sequences (bad -> good) vs. contamination sequences (good -> bad); Empirical evidence, operationalization, and real-world application of Redemption sequences (bad -> good) vs. contamination sequences (good -> bad)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Redemption sequences (bad -> good) vs. contamination sequences (good -> bad)* (verified via 10-item post-reading MCQ).
+  - **Part 12: Agency (mastery, achievement) and communion (love, intimacy) narrative themes**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Agency (mastery, achievement) and communion (love, intimacy) narrative themes; Empirical evidence, operationalization, and real-world application of Agency (mastery, achievement) and communion (love, intimacy) narrative themes
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Agency (mastery, achievement) and communion (love, intimacy) narrative themes* (verified via 10-item post-reading MCQ).
+  - **Part 13: Coherence, meaning-making, and exploratory narrative processing**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Coherence, meaning-making, and exploratory narrative processing; Empirical evidence, operationalization, and real-world application of Coherence, meaning-making, and exploratory narrative processing
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Coherence, meaning-making, and exploratory narrative processing* (verified via 10-item post-reading MCQ).
+  - **Part 14: Cultural master narratives and marginalized counter-narratives**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cultural master narratives and marginalized counter-narratives; Empirical evidence, operationalization, and real-world application of Cultural master narratives and marginalized counter-narratives
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cultural master narratives and marginalized counter-narratives* (verified via 10-item post-reading MCQ).
+  - **Part 15: How narratives predict well-being and generativity above Big Five traits**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of How narratives predict well-being and generativity above Big Five traits; Empirical evidence, operationalization, and real-world application of How narratives predict well-being and generativity above Big Five traits
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *How narratives predict well-being and generativity above Big Five traits* (verified via 10-item post-reading MCQ).
+  - **Part 16: Measuring narrative identity reliably (coding manuals)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Measuring narrative identity reliably (coding manuals); Empirical evidence, operationalization, and real-world application of Measuring narrative identity reliably (coding manuals)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Measuring narrative identity reliably (coding manuals)* (verified via 10-item post-reading MCQ).
+  - **Part 17: Synthesizing actor, agent, and author in case formulation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Synthesizing actor, agent, and author in case formulation; Empirical evidence, operationalization, and real-world application of Synthesizing actor, agent, and author in case formulation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Synthesizing actor, agent, and author in case formulation* (verified via 10-item post-reading MCQ).
+
+### Unit 13: Evolutionary Personality Psychology
+- **Stage & Progression:** Stage 3 (Dynamic Interactionism, Motives, Evolution, and Dark Traits — Intermediate / Technical Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Evolutionary Personality Psychology* within Personality Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 12 and mastery of earlier Stage 2–3 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Evolutionary Personality Psychology* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world personality psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 12 (where applicable). Feeds directly into Unit 14.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Why does heritable personality variation persist instead of converging to one optimum?**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Why does heritable personality variation persist instead of converging to one optimum?; Empirical evidence, operationalization, and real-world application of Why does heritable personality variation persist instead of converging to one optimum?
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Why does heritable personality variation persist instead of converging to one optimum?* (verified via 10-item post-reading MCQ).
+  - **Part 02: Selective neutrality vs. mutation-selection balance**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Selective neutrality vs. mutation-selection balance; Empirical evidence, operationalization, and real-world application of Selective neutrality vs. mutation-selection balance
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Selective neutrality vs. mutation-selection balance* (verified via 10-item post-reading MCQ).
+  - **Part 03: Balancing selection across fluctuating environments (Nettle, Penke)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Balancing selection across fluctuating environments (Nettle, Penke); Empirical evidence, operationalization, and real-world application of Balancing selection across fluctuating environments (Nettle, Penke)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Balancing selection across fluctuating environments (Nettle, Penke)* (verified via 10-item post-reading MCQ).
+  - **Part 04: Frequency-dependent selection (hawk-dove, cheater-cooperator)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Frequency-dependent selection (hawk-dove, cheater-cooperator); Empirical evidence, operationalization, and real-world application of Frequency-dependent selection (hawk-dove, cheater-cooperator)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Frequency-dependent selection (hawk-dove, cheater-cooperator)* (verified via 10-item post-reading MCQ).
+  - **Part 05: Adaptive trade-offs for each Big Five trait (Nettle)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Adaptive trade-offs for each Big Five trait (Nettle); Empirical evidence, operationalization, and real-world application of Adaptive trade-offs for each Big Five trait (Nettle)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Adaptive trade-offs for each Big Five trait (Nettle)* (verified via 10-item post-reading MCQ).
+  - **Part 06: Extraversion benefits (mating, status) vs. costs (accidents, instability)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Extraversion benefits (mating, status) vs. costs (accidents, instability); Empirical evidence, operationalization, and real-world application of Extraversion benefits (mating, status) vs. costs (accidents, instability)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Extraversion benefits (mating, status) vs. costs (accidents, instability)* (verified via 10-item post-reading MCQ).
+  - **Part 07: Neuroticism benefits (vigilance, threat avoidance) vs. costs (stress, depression)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Neuroticism benefits (vigilance, threat avoidance) vs. costs (stress, depression); Empirical evidence, operationalization, and real-world application of Neuroticism benefits (vigilance, threat avoidance) vs. costs (stress, depression)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Neuroticism benefits (vigilance, threat avoidance) vs. costs (stress, depression)* (verified via 10-item post-reading MCQ).
+  - **Part 08: Conscientiousness benefits (health, longevity) vs. costs (rigidity, missed opportunism)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Conscientiousness benefits (health, longevity) vs. costs (rigidity, missed opportunism); Empirical evidence, operationalization, and real-world application of Conscientiousness benefits (health, longevity) vs. costs (rigidity, missed opportunism)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Conscientiousness benefits (health, longevity) vs. costs (rigidity, missed opportunism)* (verified via 10-item post-reading MCQ).
+  - **Part 09: Condition-dependent calibration / reactive heritability (Lukaszewski)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Condition-dependent calibration / reactive heritability (Lukaszewski); Empirical evidence, operationalization, and real-world application of Condition-dependent calibration / reactive heritability (Lukaszewski)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Condition-dependent calibration / reactive heritability (Lukaszewski)* (verified via 10-item post-reading MCQ).
+  - **Part 10: Life History Theory: fast vs. slow strategies and personality**
+    - *Topics:* Life History Theory; Applied & methodological implications of life history theory
+    - *Subtopics:* fast; . slow strategies; personality
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Life History Theory: fast vs. slow strategies and personality* (verified via 10-item post-reading MCQ).
+  - **Part 11: Critiques of psychometric Life History Theory (K-factor) in humans**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Critiques of psychometric Life History Theory (K-factor) in humans; Empirical evidence, operationalization, and real-world application of Critiques of psychometric Life History Theory (K-factor) in humans
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Critiques of psychometric Life History Theory (K-factor) in humans* (verified via 10-item post-reading MCQ).
+  - **Part 12: Animal personality (temperament/behavioral syndromes — Gosling, Réale)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Animal personality (temperament/behavioral syndromes — Gosling, Réale); Empirical evidence, operationalization, and real-world application of Animal personality (temperament/behavioral syndromes — Gosling, Réale)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Animal personality (temperament/behavioral syndromes — Gosling, Réale)* (verified via 10-item post-reading MCQ).
+  - **Part 13: Cross-species Big Five analogs in chimpanzees, dogs, birds, octopuses**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cross-species Big Five analogs in chimpanzees, dogs, birds, octopuses; Empirical evidence, operationalization, and real-world application of Cross-species Big Five analogs in chimpanzees, dogs, birds, octopuses
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cross-species Big Five analogs in chimpanzees, dogs, birds, octopuses* (verified via 10-item post-reading MCQ).
+  - **Part 14: Sexual selection for creativity, humor, and risk-taking**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Sexual selection for creativity, humor, and risk-taking; Empirical evidence, operationalization, and real-world application of Sexual selection for creativity, humor, and risk-taking
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sexual selection for creativity, humor, and risk-taking* (verified via 10-item post-reading MCQ).
+  - **Part 15: Environmental niche-picking by personality**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Environmental niche-picking by personality; Empirical evidence, operationalization, and real-world application of Environmental niche-picking by personality
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Environmental niche-picking by personality* (verified via 10-item post-reading MCQ).
+  - **Part 16: Evolutionary mismatch in modern personality expression**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Evolutionary mismatch in modern personality expression; Empirical evidence, operationalization, and real-world application of Evolutionary mismatch in modern personality expression
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evolutionary mismatch in modern personality expression* (verified via 10-item post-reading MCQ).
+  - **Part 17: Methodological standards for evolutionary personality hypotheses**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Methodological standards for evolutionary personality hypotheses; Empirical evidence, operationalization, and real-world application of Methodological standards for evolutionary personality hypotheses
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Methodological standards for evolutionary personality hypotheses* (verified via 10-item post-reading MCQ).
+
+### Unit 14: Dark Traits and Malevolent Personality
+- **Stage & Progression:** Stage 3 (Dynamic Interactionism, Motives, Evolution, and Dark Traits — Intermediate / Technical Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Dark Traits and Malevolent Personality* within Personality Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 13 and mastery of earlier Stage 2–3 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Dark Traits and Malevolent Personality* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world personality psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 13 (where applicable). Feeds directly into Unit 15.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Paulhus and Williams's Dark Triad: Machiavellianism, narcissism, psychopathy**
+    - *Topics:* Paulhus and Williams's Dark Triad; Applied & methodological implications of paulhus and williams's dark triad
+    - *Subtopics:* Machiavellianism; narcissism; psychopathy
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Paulhus and Williams's Dark Triad: Machiavellianism, narcissism, psychopathy* (verified via 10-item post-reading MCQ).
+  - **Part 02: Machiavellianism: cynicism, strategic manipulation, amoral pragmatism**
+    - *Topics:* Machiavellianism; Applied & methodological implications of machiavellianism
+    - *Subtopics:* cynicism; strategic manipulation; amoral pragmatism
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Machiavellianism: cynicism, strategic manipulation, amoral pragmatism* (verified via 10-item post-reading MCQ).
+  - **Part 03: Subclinical narcissism: entitlement, grandiosity, superiority, exploitativeness**
+    - *Topics:* Subclinical narcissism; Applied & methodological implications of subclinical narcissism
+    - *Subtopics:* entitlement; grandiosity; superiority; exploitativeness
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Subclinical narcissism: entitlement, grandiosity, superiority, exploitativeness* (verified via 10-item post-reading MCQ).
+  - **Part 04: Subclinical psychopathy: callousness, impulsivity, thrill-seeking, low anxiety**
+    - *Topics:* Subclinical psychopathy; Applied & methodological implications of subclinical psychopathy
+    - *Subtopics:* callousness; impulsivity; thrill-seeking; low anxiety
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Subclinical psychopathy: callousness, impulsivity, thrill-seeking, low anxiety* (verified via 10-item post-reading MCQ).
+  - **Part 05: Dark Tetrad: adding everyday sadism (vicarious and direct)**
+    - *Topics:* Dark Tetrad; Applied & methodological implications of dark tetrad
+    - *Subtopics:* adding everyday sadism (vicarious; direct)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Dark Tetrad: adding everyday sadism (vicarious and direct)* (verified via 10-item post-reading MCQ).
+  - **Part 06: Moshagen, Hilbig, & Zettler's Dark Factor of Personality (D)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Moshagen, Hilbig, & Zettler's Dark Factor of Personality (D); Empirical evidence, operationalization, and real-world application of Moshagen, Hilbig, & Zettler's Dark Factor of Personality (D)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Moshagen, Hilbig, & Zettler's Dark Factor of Personality (D)* (verified via 10-item post-reading MCQ).
+  - **Part 07: D as shared aversive core: utility maximization at others' expense + justifying beliefs**
+    - *Topics:* D as shared aversive core; Applied & methodological implications of d as shared aversive core
+    - *Subtopics:* utility maximization at others' expense + justifying beliefs; Empirical evidence and boundary conditions of d as shared aversive core
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *D as shared aversive core: utility maximization at others' expense + justifying beliefs* (verified via 10-item post-reading MCQ).
+  - **Part 08: Grandiose vs. vulnerable narcissism (NARQ: admiration vs. rivalry)**
+    - *Topics:* Grandiose vs. vulnerable narcissism (NARQ; Applied & methodological implications of grandiose vs. vulnerable narcissism (narq
+    - *Subtopics:* admiration; . rivalry)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Grandiose vs. vulnerable narcissism (NARQ: admiration vs. rivalry)* (verified via 10-item post-reading MCQ).
+  - **Part 09: Primary (low anxiety/callous) vs. secondary (impulsive/reactive) psychopathy**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Primary (low anxiety/callous) vs. secondary (impulsive/reactive) psychopathy; Empirical evidence, operationalization, and real-world application of Primary (low anxiety/callous) vs. secondary (impulsive/reactive) psychopathy
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Primary (low anxiety/callous) vs. secondary (impulsive/reactive) psychopathy* (verified via 10-item post-reading MCQ).
+  - **Part 10: Overlap debates: Dark Triad vs. low HEXACO Honesty-Humility / Big Five Agreeableness**
+    - *Topics:* Overlap debates; Applied & methodological implications of overlap debates
+    - *Subtopics:* Dark Triad; . low HEXACO Honesty-Humility / Big Five Agreeableness
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Overlap debates: Dark Triad vs. low HEXACO Honesty-Humility / Big Five Agreeableness* (verified via 10-item post-reading MCQ).
+  - **Part 11: Short-term mating, mate poaching, and interpersonal exploitation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Short-term mating, mate poaching, and interpersonal exploitation; Empirical evidence, operationalization, and real-world application of Short-term mating, mate poaching, and interpersonal exploitation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Short-term mating, mate poaching, and interpersonal exploitation* (verified via 10-item post-reading MCQ).
+  - **Part 12: Corporate psychopaths: leadership emergence vs. long-term destructive effectiveness**
+    - *Topics:* Corporate psychopaths; Applied & methodological implications of corporate psychopaths
+    - *Subtopics:* leadership emergence; . long-term destructive effectiveness
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Corporate psychopaths: leadership emergence vs. long-term destructive effectiveness* (verified via 10-item post-reading MCQ).
+  - **Part 13: Moral disengagement, cyberbullying, and internet trolling**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Moral disengagement, cyberbullying, and internet trolling; Empirical evidence, operationalization, and real-world application of Moral disengagement, cyberbullying, and internet trolling
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Moral disengagement, cyberbullying, and internet trolling* (verified via 10-item post-reading MCQ).
+  - **Part 14: Spitefulness, greed, and authoritarianism links**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Spitefulness, greed, and authoritarianism links; Empirical evidence, operationalization, and real-world application of Spitefulness, greed, and authoritarianism links
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Spitefulness, greed, and authoritarianism links* (verified via 10-item post-reading MCQ).
+  - **Part 15: Developmental antecedents: callous-unemotional traits and harsh parenting**
+    - *Topics:* Developmental antecedents; Applied & methodological implications of developmental antecedents
+    - *Subtopics:* callous-unemotional traits; harsh parenting
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Developmental antecedents: callous-unemotional traits and harsh parenting* (verified via 10-item post-reading MCQ).
+  - **Part 16: Measurement tools: SD3, Dirty Dozen, D70, TriPM**
+    - *Topics:* Measurement tools; Applied & methodological implications of measurement tools
+    - *Subtopics:* SD3; Dirty Dozen; D70; TriPM
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Measurement tools: SD3, Dirty Dozen, D70, TriPM* (verified via 10-item post-reading MCQ).
+  - **Part 17: Can dark traits be adaptive in specific niches?**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Can dark traits be adaptive in specific niches?; Empirical evidence, operationalization, and real-world application of Can dark traits be adaptive in specific niches?
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Can dark traits be adaptive in specific niches?* (verified via 10-item post-reading MCQ).
+
+### Unit 15: Motivation, Goals, and Emotion Regulation in Personality
+- **Stage & Progression:** Stage 3 (Dynamic Interactionism, Motives, Evolution, and Dark Traits — Intermediate / Technical Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Motivation, Goals, and Emotion Regulation in Personality* within Personality Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 14 and mastery of earlier Stage 2–3 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Motivation, Goals, and Emotion Regulation in Personality* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world personality psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 14 (where applicable). Feeds directly into Unit 16.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Approach vs. avoidance temperament (Elliot & Thrash)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Approach vs. avoidance temperament (Elliot & Thrash); Empirical evidence, operationalization, and real-world application of Approach vs. avoidance temperament (Elliot & Thrash)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Approach vs. avoidance temperament (Elliot & Thrash)* (verified via 10-item post-reading MCQ).
+  - **Part 02: BAS/BIS sensitivity and affective reactivity**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of BAS/BIS sensitivity and affective reactivity; Empirical evidence, operationalization, and real-world application of BAS/BIS sensitivity and affective reactivity
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *BAS/BIS sensitivity and affective reactivity* (verified via 10-item post-reading MCQ).
+  - **Part 03: Trait emotional intelligence vs. ability emotional intelligence (MSCEIT)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Trait emotional intelligence vs. ability emotional intelligence (MSCEIT); Empirical evidence, operationalization, and real-world application of Trait emotional intelligence vs. ability emotional intelligence (MSCEIT)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Trait emotional intelligence vs. ability emotional intelligence (MSCEIT)* (verified via 10-item post-reading MCQ).
+  - **Part 04: Critiques of trait EI overlap with Big Five + well-being**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Critiques of trait EI overlap with Big Five + well-being; Empirical evidence, operationalization, and real-world application of Critiques of trait EI overlap with Big Five + well-being
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Critiques of trait EI overlap with Big Five + well-being* (verified via 10-item post-reading MCQ).
+  - **Part 05: Alexithymia: difficulty identifying/describing feelings, externally oriented thinking**
+    - *Topics:* Alexithymia; Applied & methodological implications of alexithymia
+    - *Subtopics:* difficulty identifying/describing feelings; externally oriented thinking
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Alexithymia: difficulty identifying/describing feelings, externally oriented thinking* (verified via 10-item post-reading MCQ).
+  - **Part 06: Habitual emotion regulation: cognitive reappraisal vs. expressive suppression (Gross)**
+    - *Topics:* Habitual emotion regulation; Applied & methodological implications of habitual emotion regulation
+    - *Subtopics:* cognitive reappraisal; . expressive suppression (Gross)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Habitual emotion regulation: cognitive reappraisal vs. expressive suppression (Gross)* (verified via 10-item post-reading MCQ).
+  - **Part 07: Emotional granularity / differentiation (Barrett)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Emotional granularity / differentiation (Barrett); Empirical evidence, operationalization, and real-world application of Emotional granularity / differentiation (Barrett)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Emotional granularity / differentiation (Barrett)* (verified via 10-item post-reading MCQ).
+  - **Part 08: Rumination (brooding vs. reflection) and worry maintaining Neuroticism**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Rumination (brooding vs. reflection) and worry maintaining Neuroticism; Empirical evidence, operationalization, and real-world application of Rumination (brooding vs. reflection) and worry maintaining Neuroticism
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Rumination (brooding vs. reflection) and worry maintaining Neuroticism* (verified via 10-item post-reading MCQ).
+  - **Part 09: Grit (Duckworth) vs. Conscientiousness: Jangle fallacy meta-analysis (Credé)**
+    - *Topics:* Grit (Duckworth) vs. Conscientiousness; Applied & methodological implications of grit (duckworth) vs. conscientiousness
+    - *Subtopics:* Jangle fallacy meta-analysis (Credé); Empirical evidence and boundary conditions of grit (duckworth) vs. conscientiousness
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Grit (Duckworth) vs. Conscientiousness: Jangle fallacy meta-analysis (Credé)* (verified via 10-item post-reading MCQ).
+  - **Part 10: Perfectionism: personal standards (striving) vs. evaluative concerns (maladaptive)**
+    - *Topics:* Perfectionism; Applied & methodological implications of perfectionism
+    - *Subtopics:* personal standards (striving); . evaluative concerns (maladaptive)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Perfectionism: personal standards (striving) vs. evaluative concerns (maladaptive)* (verified via 10-item post-reading MCQ).
+  - **Part 11: Need for cognition, epistemic curiosity, and openness**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Need for cognition, epistemic curiosity, and openness; Empirical evidence, operationalization, and real-world application of Need for cognition, epistemic curiosity, and openness
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Need for cognition, epistemic curiosity, and openness* (verified via 10-item post-reading MCQ).
+  - **Part 12: Need for cognitive closure and intolerance of ambiguity**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Need for cognitive closure and intolerance of ambiguity; Empirical evidence, operationalization, and real-world application of Need for cognitive closure and intolerance of ambiguity
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Need for cognitive closure and intolerance of ambiguity* (verified via 10-item post-reading MCQ).
+  - **Part 13: Self-compassion vs. self-esteem stability under failure (Neff)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Self-compassion vs. self-esteem stability under failure (Neff); Empirical evidence, operationalization, and real-world application of Self-compassion vs. self-esteem stability under failure (Neff)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Self-compassion vs. self-esteem stability under failure (Neff)* (verified via 10-item post-reading MCQ).
+  - **Part 14: Sensation seeking (Zuckerman): thrill, experience, disinhibition, boredom**
+    - *Topics:* Sensation seeking (Zuckerman); Applied & methodological implications of sensation seeking (zuckerman)
+    - *Subtopics:* thrill; experience; disinhibition; boredom
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sensation seeking (Zuckerman): thrill, experience, disinhibition, boredom* (verified via 10-item post-reading MCQ).
+  - **Part 15: Impulsivity facets: UPPS-P (negative/positive urgency, premeditation, perseverance, sensation)**
+    - *Topics:* Impulsivity facets; Applied & methodological implications of impulsivity facets
+    - *Subtopics:* UPPS-P (negative/positive urgency; premeditation; perseverance; sensation)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Impulsivity facets: UPPS-P (negative/positive urgency, premeditation, perseverance, sensation)* (verified via 10-item post-reading MCQ).
+  - **Part 16: Self-control vs. ego-resiliency**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Self-control vs. ego-resiliency; Empirical evidence, operationalization, and real-world application of Self-control vs. ego-resiliency
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Self-control vs. ego-resiliency* (verified via 10-item post-reading MCQ).
+  - **Part 17: Goal conflict, ambivalence, and subjective well-being**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Goal conflict, ambivalence, and subjective well-being; Empirical evidence, operationalization, and real-world application of Goal conflict, ambivalence, and subjective well-being
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Goal conflict, ambivalence, and subjective well-being* (verified via 10-item post-reading MCQ).
+
+### Unit 16: Personality and Health Outcomes
+- **Stage & Progression:** Stage 4 (Health, Psychopathology, Culture, Self, and Dyads — Intermediate to advanced / Advanced Knowledge)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Personality and Health Outcomes* within Personality Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 15 and mastery of earlier Stage 3–4 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Personality and Health Outcomes* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world personality psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 15 (where applicable). Feeds directly into Unit 17.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Historical psychosomatics vs. modern health-personality epidemiology**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Historical psychosomatics vs. modern health-personality epidemiology; Empirical evidence, operationalization, and real-world application of Historical psychosomatics vs. modern health-personality epidemiology
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Historical psychosomatics vs. modern health-personality epidemiology* (verified via 10-item post-reading MCQ).
+  - **Part 02: Type A behavior pattern: Friedman & Rosenman vs. hostility as toxic core**
+    - *Topics:* Type A behavior pattern; Applied & methodological implications of type a behavior pattern
+    - *Subtopics:* Friedman & Rosenman; . hostility as toxic core
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Type A behavior pattern: Friedman & Rosenman vs. hostility as toxic core* (verified via 10-item post-reading MCQ).
+  - **Part 03: Type D (distressed) personality: negative affectivity + social inhibition**
+    - *Topics:* Type D (distressed) personality; Applied & methodological implications of type d (distressed) personality
+    - *Subtopics:* negative affectivity + social inhibition; Empirical evidence and boundary conditions of type d (distressed) personality
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Type D (distressed) personality: negative affectivity + social inhibition* (verified via 10-item post-reading MCQ).
+  - **Part 04: Conscientiousness and longevity: Terman Life Cycle Study (Friedman) & meta-analyses**
+    - *Topics:* Conscientiousness and longevity; Applied & methodological implications of conscientiousness and longevity
+    - *Subtopics:* Terman Life Cycle Study (Friedman) & meta-analyses; Empirical evidence and boundary conditions of conscientiousness and longevity
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Conscientiousness and longevity: Terman Life Cycle Study (Friedman) & meta-analyses* (verified via 10-item post-reading MCQ).
+  - **Part 05: Pathways from Conscientiousness to health: behaviors, adherence, lower risk, SES**
+    - *Topics:* Pathways from Conscientiousness to health; Applied & methodological implications of pathways from conscientiousness to health
+    - *Subtopics:* behaviors; adherence; lower risk; SES
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Pathways from Conscientiousness to health: behaviors, adherence, lower risk, SES* (verified via 10-item post-reading MCQ).
+  - **Part 06: Neuroticism and health: symptom reporting vs. 'healthy neuroticism' (Friedman)**
+    - *Topics:* Neuroticism and health; Applied & methodological implications of neuroticism and health
+    - *Subtopics:* symptom reporting; . 'healthy neuroticism' (Friedman)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Neuroticism and health: symptom reporting vs. 'healthy neuroticism' (Friedman)* (verified via 10-item post-reading MCQ).
+  - **Part 07: Hostility, anger, chronic inflammation (CRP, IL-6), and cardiovascular disease**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Hostility, anger, chronic inflammation (CRP, IL-6), and cardiovascular disease; Empirical evidence, operationalization, and real-world application of Hostility, anger, chronic inflammation (CRP, IL-6), and cardiovascular disease
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Hostility, anger, chronic inflammation (CRP, IL-6), and cardiovascular disease* (verified via 10-item post-reading MCQ).
+  - **Part 08: Dispositional optimism, recovery from surgery, and all-cause mortality**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Dispositional optimism, recovery from surgery, and all-cause mortality; Empirical evidence, operationalization, and real-world application of Dispositional optimism, recovery from surgery, and all-cause mortality
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Dispositional optimism, recovery from surgery, and all-cause mortality* (verified via 10-item post-reading MCQ).
+  - **Part 09: Extraversion, social integration, and immune resilience**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Extraversion, social integration, and immune resilience; Empirical evidence, operationalization, and real-world application of Extraversion, social integration, and immune resilience
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Extraversion, social integration, and immune resilience* (verified via 10-item post-reading MCQ).
+  - **Part 10: Openness to experience and cognitive reserve in aging**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Openness to experience and cognitive reserve in aging; Empirical evidence, operationalization, and real-world application of Openness to experience and cognitive reserve in aging
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Openness to experience and cognitive reserve in aging* (verified via 10-item post-reading MCQ).
+  - **Part 11: Personality predictors of smoking, alcohol, substance use, and obesity**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Personality predictors of smoking, alcohol, substance use, and obesity; Empirical evidence, operationalization, and real-world application of Personality predictors of smoking, alcohol, substance use, and obesity
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Personality predictors of smoking, alcohol, substance use, and obesity* (verified via 10-item post-reading MCQ).
+  - **Part 12: Type C ('cancer-prone') personality myth debunked**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Type C ('cancer-prone') personality myth debunked; Empirical evidence, operationalization, and real-world application of Type C ('cancer-prone') personality myth debunked
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Type C ('cancer-prone') personality myth debunked* (verified via 10-item post-reading MCQ).
+  - **Part 13: Doctor-patient communication tailored to patient trait profiles**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Doctor-patient communication tailored to patient trait profiles; Empirical evidence, operationalization, and real-world application of Doctor-patient communication tailored to patient trait profiles
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Doctor-patient communication tailored to patient trait profiles* (verified via 10-item post-reading MCQ).
+  - **Part 14: Medication adherence and personality**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Medication adherence and personality; Empirical evidence, operationalization, and real-world application of Medication adherence and personality
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Medication adherence and personality* (verified via 10-item post-reading MCQ).
+  - **Part 15: Reverse causality and third-variable confounding in personality-health**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Reverse causality and third-variable confounding in personality-health; Empirical evidence, operationalization, and real-world application of Reverse causality and third-variable confounding in personality-health
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Reverse causality and third-variable confounding in personality-health* (verified via 10-item post-reading MCQ).
+  - **Part 16: Biopsychosocial mediation models (stress reactivity, cortisol, HRV)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Biopsychosocial mediation models (stress reactivity, cortisol, HRV); Empirical evidence, operationalization, and real-world application of Biopsychosocial mediation models (stress reactivity, cortisol, HRV)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Biopsychosocial mediation models (stress reactivity, cortisol, HRV)* (verified via 10-item post-reading MCQ).
+  - **Part 17: Using personality screening to personalize preventive medicine**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Using personality screening to personalize preventive medicine; Empirical evidence, operationalization, and real-world application of Using personality screening to personalize preventive medicine
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Using personality screening to personalize preventive medicine* (verified via 10-item post-reading MCQ).
+
+### Unit 17: Personality and Psychopathology
+- **Stage & Progression:** Stage 4 (Health, Psychopathology, Culture, Self, and Dyads — Intermediate to advanced / Advanced Knowledge)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Personality and Psychopathology* within Personality Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 16 and mastery of earlier Stage 3–4 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Personality and Psychopathology* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world personality psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 16 (where applicable). Feeds directly into Unit 18.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Four models linking personality and psychopathology: vulnerability, scar, pathoplasty, spectrum**
+    - *Topics:* Four models linking personality and psychopathology; Applied & methodological implications of four models linking personality and psychopathology
+    - *Subtopics:* vulnerability; scar; pathoplasty; spectrum
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Four models linking personality and psychopathology: vulnerability, scar, pathoplasty, spectrum* (verified via 10-item post-reading MCQ).
+  - **Part 02: Empirical evidence comparing vulnerability vs. scar vs. spectrum**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Empirical evidence comparing vulnerability vs. scar vs. spectrum; Empirical evidence, operationalization, and real-world application of Empirical evidence comparing vulnerability vs. scar vs. spectrum
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Empirical evidence comparing vulnerability vs. scar vs. spectrum* (verified via 10-item post-reading MCQ).
+  - **Part 03: Categorical DSM personality disorders vs. dimensional trait reality**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Categorical DSM personality disorders vs. dimensional trait reality; Empirical evidence, operationalization, and real-world application of Categorical DSM personality disorders vs. dimensional trait reality
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Categorical DSM personality disorders vs. dimensional trait reality* (verified via 10-item post-reading MCQ).
+  - **Part 04: Comorbidity crisis and arbitrary diagnostic thresholds in DSM-IV/5**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Comorbidity crisis and arbitrary diagnostic thresholds in DSM-IV/5; Empirical evidence, operationalization, and real-world application of Comorbidity crisis and arbitrary diagnostic thresholds in DSM-IV/5
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Comorbidity crisis and arbitrary diagnostic thresholds in DSM-IV/5* (verified via 10-item post-reading MCQ).
+  - **Part 05: DSM-5 Alternative Model for Personality Disorders (AMPD): Criterion A (LPFS) & B (traits)**
+    - *Topics:* DSM-5 Alternative Model for Personality Disorders (AMPD); Applied & methodological implications of dsm-5 alternative model for personality disorders (ampd)
+    - *Subtopics:* Criterion A (LPFS) & B (traits); Empirical evidence and boundary conditions of dsm-5 alternative model for personality disorders (ampd)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *DSM-5 Alternative Model for Personality Disorders (AMPD): Criterion A (LPFS) & B (traits)* (verified via 10-item post-reading MCQ).
+  - **Part 06: PID-5 five maladaptive domains: negative affectivity, detachment, antagonism, disinhibition, psychoticism**
+    - *Topics:* PID-5 five maladaptive domains; Applied & methodological implications of pid-5 five maladaptive domains
+    - *Subtopics:* negative affectivity; detachment; antagonism; disinhibition; psychoticism
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *PID-5 five maladaptive domains: negative affectivity, detachment, antagonism, disinhibition, psychoticism* (verified via 10-item post-reading MCQ).
+  - **Part 07: ICD-11 dimensional personality disorder model (adding Anankastia)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of ICD-11 dimensional personality disorder model (adding Anankastia); Empirical evidence, operationalization, and real-world application of ICD-11 dimensional personality disorder model (adding Anankastia)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *ICD-11 dimensional personality disorder model (adding Anankastia)* (verified via 10-item post-reading MCQ).
+  - **Part 08: HiTOP integration: mapping Big Five onto internalizing, externalizing, thought disorder**
+    - *Topics:* HiTOP integration; Applied & methodological implications of hitop integration
+    - *Subtopics:* mapping Big Five onto internalizing; externalizing; thought disorder
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *HiTOP integration: mapping Big Five onto internalizing, externalizing, thought disorder* (verified via 10-item post-reading MCQ).
+  - **Part 09: Neuroticism as core vulnerability for internalizing (MDD, GAD, panic, PTSD)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Neuroticism as core vulnerability for internalizing (MDD, GAD, panic, PTSD); Empirical evidence, operationalization, and real-world application of Neuroticism as core vulnerability for internalizing (MDD, GAD, panic, PTSD)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Neuroticism as core vulnerability for internalizing (MDD, GAD, panic, PTSD)* (verified via 10-item post-reading MCQ).
+  - **Part 10: Disinhibition and Antagonism in externalizing (SUD, ASPD, conduct)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Disinhibition and Antagonism in externalizing (SUD, ASPD, conduct); Empirical evidence, operationalization, and real-world application of Disinhibition and Antagonism in externalizing (SUD, ASPD, conduct)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Disinhibition and Antagonism in externalizing (SUD, ASPD, conduct)* (verified via 10-item post-reading MCQ).
+  - **Part 11: Detachment and low positive emotionality in depression and social anxiety**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Detachment and low positive emotionality in depression and social anxiety; Empirical evidence, operationalization, and real-world application of Detachment and low positive emotionality in depression and social anxiety
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Detachment and low positive emotionality in depression and social anxiety* (verified via 10-item post-reading MCQ).
+  - **Part 12: Openness to experience, apophenia, and schizotypy**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Openness to experience, apophenia, and schizotypy; Empirical evidence, operationalization, and real-world application of Openness to experience, apophenia, and schizotypy
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Openness to experience, apophenia, and schizotypy* (verified via 10-item post-reading MCQ).
+  - **Part 13: Psychopathy (PCL-R) vs. Antisocial Personality Disorder**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Psychopathy (PCL-R) vs. Antisocial Personality Disorder; Empirical evidence, operationalization, and real-world application of Psychopathy (PCL-R) vs. Antisocial Personality Disorder
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Psychopathy (PCL-R) vs. Antisocial Personality Disorder* (verified via 10-item post-reading MCQ).
+  - **Part 14: Treatment pathoplasty: how traits shape therapy alliance and dropout**
+    - *Topics:* Treatment pathoplasty; Applied & methodological implications of treatment pathoplasty
+    - *Subtopics:* how traits shape therapy alliance; dropout
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Treatment pathoplasty: how traits shape therapy alliance and dropout* (verified via 10-item post-reading MCQ).
+  - **Part 15: Matching treatment modality to patient personality (reactance, coping style)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Matching treatment modality to patient personality (reactance, coping style); Empirical evidence, operationalization, and real-world application of Matching treatment modality to patient personality (reactance, coping style)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Matching treatment modality to patient personality (reactance, coping style)* (verified via 10-item post-reading MCQ).
+  - **Part 16: Personality change during successful treatment of depression/anxiety**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Personality change during successful treatment of depression/anxiety; Empirical evidence, operationalization, and real-world application of Personality change during successful treatment of depression/anxiety
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Personality change during successful treatment of depression/anxiety* (verified via 10-item post-reading MCQ).
+  - **Part 17: Bridging clinical assessment and normal personality science**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Bridging clinical assessment and normal personality science; Empirical evidence, operationalization, and real-world application of Bridging clinical assessment and normal personality science
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Bridging clinical assessment and normal personality science* (verified via 10-item post-reading MCQ).
+
+### Unit 18: Culture and Personality Psychology
+- **Stage & Progression:** Stage 4 (Health, Psychopathology, Culture, Self, and Dyads — Intermediate to advanced / Advanced Knowledge)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Culture and Personality Psychology* within Personality Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 17 and mastery of earlier Stage 3–4 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Culture and Personality Psychology* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world personality psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 17 (where applicable). Feeds directly into Unit 19.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Etic (universal) vs. emic (culture-specific) personality research**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Etic (universal) vs. emic (culture-specific) personality research; Empirical evidence, operationalization, and real-world application of Etic (universal) vs. emic (culture-specific) personality research
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Etic (universal) vs. emic (culture-specific) personality research* (verified via 10-item post-reading MCQ).
+  - **Part 02: Cross-cultural replication of Big Five / HEXACO in 50+ nations**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cross-cultural replication of Big Five / HEXACO in 50+ nations; Empirical evidence, operationalization, and real-world application of Cross-cultural replication of Big Five / HEXACO in 50+ nations
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cross-cultural replication of Big Five / HEXACO in 50+ nations* (verified via 10-item post-reading MCQ).
+  - **Part 03: Indigenous personality taxonomies: Chinese Personality Assessment Inventory (CPAI-2)**
+    - *Topics:* Indigenous personality taxonomies; Applied & methodological implications of indigenous personality taxonomies
+    - *Subtopics:* Chinese Personality Assessment Inventory (CPAI-2); Empirical evidence and boundary conditions of indigenous personality taxonomies
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Indigenous personality taxonomies: Chinese Personality Assessment Inventory (CPAI-2)* (verified via 10-item post-reading MCQ).
+  - **Part 04: Interpersonal Relatedness (renqing, harmony) in Chinese personality**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Interpersonal Relatedness (renqing, harmony) in Chinese personality; Empirical evidence, operationalization, and real-world application of Interpersonal Relatedness (renqing, harmony) in Chinese personality
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Interpersonal Relatedness (renqing, harmony) in Chinese personality* (verified via 10-item post-reading MCQ).
+  - **Part 05: South African Personality Inventory (SAPI) indigenous relational factors**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of South African Personality Inventory (SAPI) indigenous relational factors; Empirical evidence, operationalization, and real-world application of South African Personality Inventory (SAPI) indigenous relational factors
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *South African Personality Inventory (SAPI) indigenous relational factors* (verified via 10-item post-reading MCQ).
+  - **Part 06: Filipino (kapwa), Japanese (amae), and Latin American (simpatia) traits**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Filipino (kapwa), Japanese (amae), and Latin American (simpatia) traits; Empirical evidence, operationalization, and real-world application of Filipino (kapwa), Japanese (amae), and Latin American (simpatia) traits
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Filipino (kapwa), Japanese (amae), and Latin American (simpatia) traits* (verified via 10-item post-reading MCQ).
+  - **Part 07: National character stereotypes vs. aggregate self-report traits (Terracciano & McCrae)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of National character stereotypes vs. aggregate self-report traits (Terracciano & McCrae); Empirical evidence, operationalization, and real-world application of National character stereotypes vs. aggregate self-report traits (Terracciano & McCrae)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *National character stereotypes vs. aggregate self-report traits (Terracciano & McCrae)* (verified via 10-item post-reading MCQ).
+  - **Part 08: Geographical personality psychology (Rentfrow) and selective migration**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Geographical personality psychology (Rentfrow) and selective migration; Empirical evidence, operationalization, and real-world application of Geographical personality psychology (Rentfrow) and selective migration
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Geographical personality psychology (Rentfrow) and selective migration* (verified via 10-item post-reading MCQ).
+  - **Part 09: Measurement invariance (configural, metric, scalar) across languages**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Measurement invariance (configural, metric, scalar) across languages; Empirical evidence, operationalization, and real-world application of Measurement invariance (configural, metric, scalar) across languages
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Measurement invariance (configural, metric, scalar) across languages* (verified via 10-item post-reading MCQ).
+  - **Part 10: Reference-group effect in cross-cultural Likert comparisons (Heine)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Reference-group effect in cross-cultural Likert comparisons (Heine); Empirical evidence, operationalization, and real-world application of Reference-group effect in cross-cultural Likert comparisons (Heine)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Reference-group effect in cross-cultural Likert comparisons (Heine)* (verified via 10-item post-reading MCQ).
+  - **Part 11: Self-enhancement vs. self-criticism across individualistic and collectivistic cultures**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Self-enhancement vs. self-criticism across individualistic and collectivistic cultures; Empirical evidence, operationalization, and real-world application of Self-enhancement vs. self-criticism across individualistic and collectivistic cultures
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Self-enhancement vs. self-criticism across individualistic and collectivistic cultures* (verified via 10-item post-reading MCQ).
+  - **Part 12: Personality-culture fit (person-environment fit) and subjective well-being**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Personality-culture fit (person-environment fit) and subjective well-being; Empirical evidence, operationalization, and real-world application of Personality-culture fit (person-environment fit) and subjective well-being
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Personality-culture fit (person-environment fit) and subjective well-being* (verified via 10-item post-reading MCQ).
+  - **Part 13: Tightness-looseness moderating trait expression**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Tightness-looseness moderating trait expression; Empirical evidence, operationalization, and real-world application of Tightness-looseness moderating trait expression
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Tightness-looseness moderating trait expression* (verified via 10-item post-reading MCQ).
+  - **Part 14: Acculturation and personality shifts in biculturals and migrants**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Acculturation and personality shifts in biculturals and migrants; Empirical evidence, operationalization, and real-world application of Acculturation and personality shifts in biculturals and migrants
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Acculturation and personality shifts in biculturals and migrants* (verified via 10-item post-reading MCQ).
+  - **Part 15: Language-induced personality shifts in bilinguals**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Language-induced personality shifts in bilinguals; Empirical evidence, operationalization, and real-world application of Language-induced personality shifts in bilinguals
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Language-induced personality shifts in bilinguals* (verified via 10-item post-reading MCQ).
+  - **Part 16: Addressing WEIRD sampling bias in personality journals**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Addressing WEIRD sampling bias in personality journals; Empirical evidence, operationalization, and real-world application of Addressing WEIRD sampling bias in personality journals
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Addressing WEIRD sampling bias in personality journals* (verified via 10-item post-reading MCQ).
+  - **Part 17: Integrative universal-plus-indigenous personality framework**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Integrative universal-plus-indigenous personality framework; Empirical evidence, operationalization, and real-world application of Integrative universal-plus-indigenous personality framework
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Integrative universal-plus-indigenous personality framework* (verified via 10-item post-reading MCQ).
+
+### Unit 19: Self, Identity, and Authenticity
+- **Stage & Progression:** Stage 4 (Health, Psychopathology, Culture, Self, and Dyads — Intermediate to advanced / Advanced Knowledge)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Self, Identity, and Authenticity* within Personality Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 18 and mastery of earlier Stage 3–4 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Self, Identity, and Authenticity* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world personality psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 18 (where applicable). Feeds directly into Unit 20.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Distinguishing trait authenticity from state authenticity (Sedikides, Lenton)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Distinguishing trait authenticity from state authenticity (Sedikides, Lenton); Empirical evidence, operationalization, and real-world application of Distinguishing trait authenticity from state authenticity (Sedikides, Lenton)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Distinguishing trait authenticity from state authenticity (Sedikides, Lenton)* (verified via 10-item post-reading MCQ).
+  - **Part 02: Kernis and Goldman's multicomponent authenticity: awareness, unbiased, behavior, relational**
+    - *Topics:* Kernis and Goldman's multicomponent authenticity; Applied & methodological implications of kernis and goldman's multicomponent authenticity
+    - *Subtopics:* awareness; unbiased; behavior; relational
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Kernis and Goldman's multicomponent authenticity: awareness, unbiased, behavior, relational* (verified via 10-item post-reading MCQ).
+  - **Part 03: Wood's authentic living, self-alienation, and accepting external influence**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Wood's authentic living, self-alienation, and accepting external influence; Empirical evidence, operationalization, and real-world application of Wood's authentic living, self-alienation, and accepting external influence
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Wood's authentic living, self-alienation, and accepting external influence* (verified via 10-item post-reading MCQ).
+  - **Part 04: The 'True Self' as moral-essentialist folk belief (Strohminger, Knobe, Newman)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of The 'True Self' as moral-essentialist folk belief (Strohminger, Knobe, Newman); Empirical evidence, operationalization, and real-world application of The 'True Self' as moral-essentialist folk belief (Strohminger, Knobe, Newman)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *The 'True Self' as moral-essentialist folk belief (Strohminger, Knobe, Newman)* (verified via 10-item post-reading MCQ).
+  - **Part 05: Why people feel most authentic when acting extraverted, conscientious, and kind (Fleeson)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Why people feel most authentic when acting extraverted, conscientious, and kind (Fleeson); Empirical evidence, operationalization, and real-world application of Why people feel most authentic when acting extraverted, conscientious, and kind (Fleeson)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Why people feel most authentic when acting extraverted, conscientious, and kind (Fleeson)* (verified via 10-item post-reading MCQ).
+  - **Part 06: Identity coherence vs. fragmentation and identity distress**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Identity coherence vs. fragmentation and identity distress; Empirical evidence, operationalization, and real-world application of Identity coherence vs. fragmentation and identity distress
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Identity coherence vs. fragmentation and identity distress* (verified via 10-item post-reading MCQ).
+  - **Part 07: Possible selves (Markus & Nurius) and Future Self-Continuity (Hershfield)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Possible selves (Markus & Nurius) and Future Self-Continuity (Hershfield); Empirical evidence, operationalization, and real-world application of Possible selves (Markus & Nurius) and Future Self-Continuity (Hershfield)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Possible selves (Markus & Nurius) and Future Self-Continuity (Hershfield)* (verified via 10-item post-reading MCQ).
+  - **Part 08: How future self-continuity reduces discounting and unethical behavior**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of How future self-continuity reduces discounting and unethical behavior; Empirical evidence, operationalization, and real-world application of How future self-continuity reduces discounting and unethical behavior
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *How future self-continuity reduces discounting and unethical behavior* (verified via 10-item post-reading MCQ).
+  - **Part 09: Self-complexity and compartmentalization (Showers)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Self-complexity and compartmentalization (Showers); Empirical evidence, operationalization, and real-world application of Self-complexity and compartmentalization (Showers)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Self-complexity and compartmentalization (Showers)* (verified via 10-item post-reading MCQ).
+  - **Part 10: Impostor phenomenon: attribution, perfectionism, and structural triggers**
+    - *Topics:* Impostor phenomenon; Applied & methodological implications of impostor phenomenon
+    - *Subtopics:* attribution; perfectionism; structural triggers
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Impostor phenomenon: attribution, perfectionism, and structural triggers* (verified via 10-item post-reading MCQ).
+  - **Part 11: Ego-resiliency vs. ego-control (Block & Block)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ego-resiliency vs. ego-control (Block & Block); Empirical evidence, operationalization, and real-world application of Ego-resiliency vs. ego-control (Block & Block)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ego-resiliency vs. ego-control (Block & Block)* (verified via 10-item post-reading MCQ).
+  - **Part 12: Moral identity: internalization vs. symbolization (Aquino & Reed)**
+    - *Topics:* Moral identity; Applied & methodological implications of moral identity
+    - *Subtopics:* internalization; . symbolization (Aquino & Reed)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Moral identity: internalization vs. symbolization (Aquino & Reed)* (verified via 10-item post-reading MCQ).
+  - **Part 13: Self-determination and autonomous vs. controlled identity regulation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Self-determination and autonomous vs. controlled identity regulation; Empirical evidence, operationalization, and real-world application of Self-determination and autonomous vs. controlled identity regulation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Self-determination and autonomous vs. controlled identity regulation* (verified via 10-item post-reading MCQ).
+  - **Part 14: Minimalist vs. maximalist self-narratives**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Minimalist vs. maximalist self-narratives; Empirical evidence, operationalization, and real-world application of Minimalist vs. maximalist self-narratives
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Minimalist vs. maximalist self-narratives* (verified via 10-item post-reading MCQ).
+  - **Part 15: Online persona curation, anonymity, and authentic expression**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Online persona curation, anonymity, and authentic expression; Empirical evidence, operationalization, and real-world application of Online persona curation, anonymity, and authentic expression
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Online persona curation, anonymity, and authentic expression* (verified via 10-item post-reading MCQ).
+  - **Part 16: Identity transitions: parenthood, retirement, bereavement, chronic illness**
+    - *Topics:* Identity transitions; Applied & methodological implications of identity transitions
+    - *Subtopics:* parenthood; retirement; bereavement; chronic illness
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Identity transitions: parenthood, retirement, bereavement, chronic illness* (verified via 10-item post-reading MCQ).
+  - **Part 17: Critiques of 'just be yourself' when authenticity conflicts with growth**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Critiques of 'just be yourself' when authenticity conflicts with growth; Empirical evidence, operationalization, and real-world application of Critiques of 'just be yourself' when authenticity conflicts with growth
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Critiques of 'just be yourself' when authenticity conflicts with growth* (verified via 10-item post-reading MCQ).
+
+### Unit 20: Interpersonal Circumplex and Dyadic Dynamics
+- **Stage & Progression:** Stage 4 (Health, Psychopathology, Culture, Self, and Dyads — Intermediate to advanced / Advanced Knowledge)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Interpersonal Circumplex and Dyadic Dynamics* within Personality Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 19 and mastery of earlier Stage 3–4 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Interpersonal Circumplex and Dyadic Dynamics* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world personality psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 19 (where applicable). Feeds directly into Unit 21.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Leary's Interpersonal Circle and Wiggins's Interpersonal Circumplex (IPC)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Leary's Interpersonal Circle and Wiggins's Interpersonal Circumplex (IPC); Empirical evidence, operationalization, and real-world application of Leary's Interpersonal Circle and Wiggins's Interpersonal Circumplex (IPC)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Leary's Interpersonal Circle and Wiggins's Interpersonal Circumplex (IPC)* (verified via 10-item post-reading MCQ).
+  - **Part 02: Two orthogonal axes: Agency (dominance) and Communion (warmth)**
+    - *Topics:* Two orthogonal axes; Applied & methodological implications of two orthogonal axes
+    - *Subtopics:* Agency (dominance); Communion (warmth)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Two orthogonal axes: Agency (dominance) and Communion (warmth)* (verified via 10-item post-reading MCQ).
+  - **Part 03: Interpersonal complementarity: similarity on warmth, reciprocity on dominance**
+    - *Topics:* Interpersonal complementarity; Applied & methodological implications of interpersonal complementarity
+    - *Subtopics:* similarity on warmth; reciprocity on dominance
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Interpersonal complementarity: similarity on warmth, reciprocity on dominance* (verified via 10-item post-reading MCQ).
+  - **Part 04: Inventory of Interpersonal Problems (IIP) in clinical formulation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Inventory of Interpersonal Problems (IIP) in clinical formulation; Empirical evidence, operationalization, and real-world application of Inventory of Interpersonal Problems (IIP) in clinical formulation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Inventory of Interpersonal Problems (IIP) in clinical formulation* (verified via 10-item post-reading MCQ).
+  - **Part 05: Personality predictors of romantic relationship satisfaction (Dyadic meta-analyses)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Personality predictors of romantic relationship satisfaction (Dyadic meta-analyses); Empirical evidence, operationalization, and real-world application of Personality predictors of romantic relationship satisfaction (Dyadic meta-analyses)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Personality predictors of romantic relationship satisfaction (Dyadic meta-analyses)* (verified via 10-item post-reading MCQ).
+  - **Part 06: Why Neuroticism predicts lower relationship satisfaction (actor & partner effects)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Why Neuroticism predicts lower relationship satisfaction (actor & partner effects); Empirical evidence, operationalization, and real-world application of Why Neuroticism predicts lower relationship satisfaction (actor & partner effects)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Why Neuroticism predicts lower relationship satisfaction (actor & partner effects)* (verified via 10-item post-reading MCQ).
+  - **Part 07: Agreeableness, Conscientiousness, and attachment security in couples**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Agreeableness, Conscientiousness, and attachment security in couples; Empirical evidence, operationalization, and real-world application of Agreeableness, Conscientiousness, and attachment security in couples
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Agreeableness, Conscientiousness, and attachment security in couples* (verified via 10-item post-reading MCQ).
+  - **Part 08: Assortative mating (similarity) vs. partner convergence over decades**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Assortative mating (similarity) vs. partner convergence over decades; Empirical evidence, operationalization, and real-world application of Assortative mating (similarity) vs. partner convergence over decades
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Assortative mating (similarity) vs. partner convergence over decades* (verified via 10-item post-reading MCQ).
+  - **Part 09: Social Relations Model (Kenny) in round-robin interpersonal perception**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Social Relations Model (Kenny) in round-robin interpersonal perception; Empirical evidence, operationalization, and real-world application of Social Relations Model (Kenny) in round-robin interpersonal perception
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Social Relations Model (Kenny) in round-robin interpersonal perception* (verified via 10-item post-reading MCQ).
+  - **Part 10: Friendship formation, compatibility, and social network centrality**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Friendship formation, compatibility, and social network centrality; Empirical evidence, operationalization, and real-world application of Friendship formation, compatibility, and social network centrality
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Friendship formation, compatibility, and social network centrality* (verified via 10-item post-reading MCQ).
+  - **Part 11: Zero-acquaintance judgments: accuracy from faces, voices, offices, bedrooms**
+    - *Topics:* Zero-acquaintance judgments; Applied & methodological implications of zero-acquaintance judgments
+    - *Subtopics:* accuracy from faces; voices; offices; bedrooms
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Zero-acquaintance judgments: accuracy from faces, voices, offices, bedrooms* (verified via 10-item post-reading MCQ).
+  - **Part 12: Funder's Realistic Accuracy Model (RAM): relevance, availability, detection, utilization**
+    - *Topics:* Funder's Realistic Accuracy Model (RAM); Applied & methodological implications of funder's realistic accuracy model (ram)
+    - *Subtopics:* relevance; availability; detection; utilization
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Funder's Realistic Accuracy Model (RAM): relevance, availability, detection, utilization* (verified via 10-item post-reading MCQ).
+  - **Part 13: Moderators of judgment accuracy: good judge, good target, good trait, good info**
+    - *Topics:* Moderators of judgment accuracy; Applied & methodological implications of moderators of judgment accuracy
+    - *Subtopics:* good judge; good target; good trait; good info
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Moderators of judgment accuracy: good judge, good target, good trait, good info* (verified via 10-item post-reading MCQ).
+  - **Part 14: Self-other knowledge asymmetries (Vazire's SOKA model: observable vs. evaluative traits)**
+    - *Topics:* Self-other knowledge asymmetries (Vazire's SOKA model; Applied & methodological implications of self-other knowledge asymmetries (vazire's soka model
+    - *Subtopics:* observable; . evaluative traits)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Self-other knowledge asymmetries (Vazire's SOKA model: observable vs. evaluative traits)* (verified via 10-item post-reading MCQ).
+  - **Part 15: Blind spots in self-knowledge (Johari Window empirically tested)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Blind spots in self-knowledge (Johari Window empirically tested); Empirical evidence, operationalization, and real-world application of Blind spots in self-knowledge (Johari Window empirically tested)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Blind spots in self-knowledge (Johari Window empirically tested)* (verified via 10-item post-reading MCQ).
+  - **Part 16: Dyadic observational coding of personality in conflict and support**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Dyadic observational coding of personality in conflict and support; Empirical evidence, operationalization, and real-world application of Dyadic observational coding of personality in conflict and support
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Dyadic observational coding of personality in conflict and support* (verified via 10-item post-reading MCQ).
+  - **Part 17: Interpersonal dynamics of narcissism and antagonism over time**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Interpersonal dynamics of narcissism and antagonism over time; Empirical evidence, operationalization, and real-world application of Interpersonal dynamics of narcissism and antagonism over time
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Interpersonal dynamics of narcissism and antagonism over time* (verified via 10-item post-reading MCQ).
+
+### Unit 21: Advanced Psychometrics and Factor Analysis in Personality
+- **Stage & Progression:** Stage 5 (Advanced Psychometrics, Ambulatory, Computational, and Neuro/Genetics — Advanced / Critical Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Advanced Psychometrics and Factor Analysis in Personality* within Personality Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 20 and mastery of earlier Stage 4–5 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Advanced Psychometrics and Factor Analysis in Personality* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world personality psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 20 (where applicable). Feeds directly into Unit 22.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Exploratory Factor Analysis (EFA) vs. Principal Components Analysis (PCA)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Exploratory Factor Analysis (EFA) vs. Principal Components Analysis (PCA); Empirical evidence, operationalization, and real-world application of Exploratory Factor Analysis (EFA) vs. Principal Components Analysis (PCA)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Exploratory Factor Analysis (EFA) vs. Principal Components Analysis (PCA)* (verified via 10-item post-reading MCQ).
+  - **Part 02: Confirmatory Factor Analysis (CFA) limitations for multidimensional personality scales**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Confirmatory Factor Analysis (CFA) limitations for multidimensional personality scales; Empirical evidence, operationalization, and real-world application of Confirmatory Factor Analysis (CFA) limitations for multidimensional personality scales
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Confirmatory Factor Analysis (CFA) limitations for multidimensional personality scales* (verified via 10-item post-reading MCQ).
+  - **Part 03: Exploratory Structural Equation Modeling (ESEM) and target rotation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Exploratory Structural Equation Modeling (ESEM) and target rotation; Empirical evidence, operationalization, and real-world application of Exploratory Structural Equation Modeling (ESEM) and target rotation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Exploratory Structural Equation Modeling (ESEM) and target rotation* (verified via 10-item post-reading MCQ).
+  - **Part 04: Factor retention: Parallel Analysis, Velicer's MAP, EGA**
+    - *Topics:* Factor retention; Applied & methodological implications of factor retention
+    - *Subtopics:* Parallel Analysis; Velicer's MAP; EGA
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Factor retention: Parallel Analysis, Velicer's MAP, EGA* (verified via 10-item post-reading MCQ).
+  - **Part 05: Bifactor models and Bifactor-ESEM (evaluating general vs. facet variance)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Bifactor models and Bifactor-ESEM (evaluating general vs. facet variance); Empirical evidence, operationalization, and real-world application of Bifactor models and Bifactor-ESEM (evaluating general vs. facet variance)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Bifactor models and Bifactor-ESEM (evaluating general vs. facet variance)* (verified via 10-item post-reading MCQ).
+  - **Part 06: Item Response Theory (IRT) for Likert items: Graded Response Model**
+    - *Topics:* Item Response Theory (IRT) for Likert items; Applied & methodological implications of item response theory (irt) for likert items
+    - *Subtopics:* Graded Response Model; Empirical evidence and boundary conditions of item response theory (irt) for likert items
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Item Response Theory (IRT) for Likert items: Graded Response Model* (verified via 10-item post-reading MCQ).
+  - **Part 07: Ideal-point (unfolding) IRT models for personality/attitudes**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ideal-point (unfolding) IRT models for personality/attitudes; Empirical evidence, operationalization, and real-world application of Ideal-point (unfolding) IRT models for personality/attitudes
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ideal-point (unfolding) IRT models for personality/attitudes* (verified via 10-item post-reading MCQ).
+  - **Part 08: Forced-choice Thurstonian IRT to eliminate faking and acquiescence**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Forced-choice Thurstonian IRT to eliminate faking and acquiescence; Empirical evidence, operationalization, and real-world application of Forced-choice Thurstonian IRT to eliminate faking and acquiescence
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Forced-choice Thurstonian IRT to eliminate faking and acquiescence* (verified via 10-item post-reading MCQ).
+  - **Part 09: Random-intercept CFA separating acquiescent response style**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Random-intercept CFA separating acquiescent response style; Empirical evidence, operationalization, and real-world application of Random-intercept CFA separating acquiescent response style
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Random-intercept CFA separating acquiescent response style* (verified via 10-item post-reading MCQ).
+  - **Part 10: Multitrait-Multimethod (MTMM) modeling (CTC(M-1))**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Multitrait-Multimethod (MTMM) modeling (CTC(M-1)); Empirical evidence, operationalization, and real-world application of Multitrait-Multimethod (MTMM) modeling (CTC(M-1))
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Multitrait-Multimethod (MTMM) modeling (CTC(M-1))* (verified via 10-item post-reading MCQ).
+  - **Part 11: Measurement invariance across age, gender, and 50+ cultures (alignment)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Measurement invariance across age, gender, and 50+ cultures (alignment); Empirical evidence, operationalization, and real-world application of Measurement invariance across age, gender, and 50+ cultures (alignment)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Measurement invariance across age, gender, and 50+ cultures (alignment)* (verified via 10-item post-reading MCQ).
+  - **Part 12: McDonald's omega vs. Cronbach's alpha**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of McDonald's omega vs. Cronbach's alpha; Empirical evidence, operationalization, and real-world application of McDonald's omega vs. Cronbach's alpha
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *McDonald's omega vs. Cronbach's alpha* (verified via 10-item post-reading MCQ).
+  - **Part 13: Network psychometrics: Gaussian Graphical Models of personality nuances/items**
+    - *Topics:* Network psychometrics; Applied & methodological implications of network psychometrics
+    - *Subtopics:* Gaussian Graphical Models of personality nuances/items; Empirical evidence and boundary conditions of network psychometrics
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Network psychometrics: Gaussian Graphical Models of personality nuances/items* (verified via 10-item post-reading MCQ).
+  - **Part 14: Personality nuances (single items) predicting outcomes beyond facets/domains (Mõttus)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Personality nuances (single items) predicting outcomes beyond facets/domains (Mõttus); Empirical evidence, operationalization, and real-world application of Personality nuances (single items) predicting outcomes beyond facets/domains (Mõttus)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Personality nuances (single items) predicting outcomes beyond facets/domains (Mõttus)* (verified via 10-item post-reading MCQ).
+  - **Part 15: Construct proliferation and NLP semantic similarity auditing (jangle fallacies)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Construct proliferation and NLP semantic similarity auditing (jangle fallacies); Empirical evidence, operationalization, and real-world application of Construct proliferation and NLP semantic similarity auditing (jangle fallacies)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Construct proliferation and NLP semantic similarity auditing (jangle fallacies)* (verified via 10-item post-reading MCQ).
+  - **Part 16: Short-form construction without sacrificing construct coverage**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Short-form construction without sacrificing construct coverage; Empirical evidence, operationalization, and real-world application of Short-form construction without sacrificing construct coverage
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Short-form construction without sacrificing construct coverage* (verified via 10-item post-reading MCQ).
+  - **Part 17: Open-source item pools (IPIP, SAPA)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Open-source item pools (IPIP, SAPA); Empirical evidence, operationalization, and real-world application of Open-source item pools (IPIP, SAPA)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Open-source item pools (IPIP, SAPA)* (verified via 10-item post-reading MCQ).
+
+### Unit 22: Ambulatory Assessment and Intensive Longitudinal Methods
+- **Stage & Progression:** Stage 5 (Advanced Psychometrics, Ambulatory, Computational, and Neuro/Genetics — Advanced / Critical Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Ambulatory Assessment and Intensive Longitudinal Methods* within Personality Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 21 and mastery of earlier Stage 4–5 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Ambulatory Assessment and Intensive Longitudinal Methods* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world personality psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 21 (where applicable). Feeds directly into Unit 23.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Experience Sampling Method (ESM) and Ecological Momentary Assessment (EMA)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Experience Sampling Method (ESM) and Ecological Momentary Assessment (EMA); Empirical evidence, operationalization, and real-world application of Experience Sampling Method (ESM) and Ecological Momentary Assessment (EMA)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Experience Sampling Method (ESM) and Ecological Momentary Assessment (EMA)* (verified via 10-item post-reading MCQ).
+  - **Part 02: Event-contingent vs. signal-contingent vs. time-contingent sampling**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Event-contingent vs. signal-contingent vs. time-contingent sampling; Empirical evidence, operationalization, and real-world application of Event-contingent vs. signal-contingent vs. time-contingent sampling
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Event-contingent vs. signal-contingent vs. time-contingent sampling* (verified via 10-item post-reading MCQ).
+  - **Part 03: Disaggregating within-person states from between-person trait means**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Disaggregating within-person states from between-person trait means; Empirical evidence, operationalization, and real-world application of Disaggregating within-person states from between-person trait means
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Disaggregating within-person states from between-person trait means* (verified via 10-item post-reading MCQ).
+  - **Part 04: Simpson's paradox in personality: why between-person != within-person correlations**
+    - *Topics:* Simpson's paradox in personality; Applied & methodological implications of simpson's paradox in personality
+    - *Subtopics:* why between-person != within-person correlations; Empirical evidence and boundary conditions of simpson's paradox in personality
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Simpson's paradox in personality: why between-person != within-person correlations* (verified via 10-item post-reading MCQ).
+  - **Part 05: Multilevel modeling for intensive longitudinal state data**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Multilevel modeling for intensive longitudinal state data; Empirical evidence, operationalization, and real-world application of Multilevel modeling for intensive longitudinal state data
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Multilevel modeling for intensive longitudinal state data* (verified via 10-item post-reading MCQ).
+  - **Part 06: Dynamic Structural Equation Modeling (DSEM): inertia, innovation, reactivity**
+    - *Topics:* Dynamic Structural Equation Modeling (DSEM); Applied & methodological implications of dynamic structural equation modeling (dsem)
+    - *Subtopics:* inertia; innovation; reactivity
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Dynamic Structural Equation Modeling (DSEM): inertia, innovation, reactivity* (verified via 10-item post-reading MCQ).
+  - **Part 07: Testing Fleeson's Whole Trait Theory density distributions empirically**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Testing Fleeson's Whole Trait Theory density distributions empirically; Empirical evidence, operationalization, and real-world application of Testing Fleeson's Whole Trait Theory density distributions empirically
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Testing Fleeson's Whole Trait Theory density distributions empirically* (verified via 10-item post-reading MCQ).
+  - **Part 08: Capturing Mischel's if-then situation-contingent profiles in daily life**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Capturing Mischel's if-then situation-contingent profiles in daily life; Empirical evidence, operationalization, and real-world application of Capturing Mischel's if-then situation-contingent profiles in daily life
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Capturing Mischel's if-then situation-contingent profiles in daily life* (verified via 10-item post-reading MCQ).
+  - **Part 09: Passive smartphone sensing: GPS mobility, call/SMS logs, accelerometry, screen use**
+    - *Topics:* Passive smartphone sensing; Applied & methodological implications of passive smartphone sensing
+    - *Subtopics:* GPS mobility; call/SMS logs; accelerometry; screen use
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Passive smartphone sensing: GPS mobility, call/SMS logs, accelerometry, screen use* (verified via 10-item post-reading MCQ).
+  - **Part 10: Electronically Activated Recorder (EAR — Mehl) naturalistic acoustic sampling**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Electronically Activated Recorder (EAR — Mehl) naturalistic acoustic sampling; Empirical evidence, operationalization, and real-world application of Electronically Activated Recorder (EAR — Mehl) naturalistic acoustic sampling
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Electronically Activated Recorder (EAR — Mehl) naturalistic acoustic sampling* (verified via 10-item post-reading MCQ).
+  - **Part 11: Wearable physiology (HRV, EDA, sleep) paired with personality states**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Wearable physiology (HRV, EDA, sleep) paired with personality states; Empirical evidence, operationalization, and real-world application of Wearable physiology (HRV, EDA, sleep) paired with personality states
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Wearable physiology (HRV, EDA, sleep) paired with personality states* (verified via 10-item post-reading MCQ).
+  - **Part 12: Participant burden, reactivity, missingness, and compliance strategies**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Participant burden, reactivity, missingness, and compliance strategies; Empirical evidence, operationalization, and real-world application of Participant burden, reactivity, missingness, and compliance strategies
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Participant burden, reactivity, missingness, and compliance strategies* (verified via 10-item post-reading MCQ).
+  - **Part 13: Idiographic (N-of-1) network and time-series modeling**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Idiographic (N-of-1) network and time-series modeling; Empirical evidence, operationalization, and real-world application of Idiographic (N-of-1) network and time-series modeling
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Idiographic (N-of-1) network and time-series modeling* (verified via 10-item post-reading MCQ).
+  - **Part 14: Personalized state feedback and behavioral nudges**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Personalized state feedback and behavioral nudges; Empirical evidence, operationalization, and real-world application of Personalized state feedback and behavioral nudges
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Personalized state feedback and behavioral nudges* (verified via 10-item post-reading MCQ).
+  - **Part 15: Validating passive digital phenotyping against self- and informant reports**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Validating passive digital phenotyping against self- and informant reports; Empirical evidence, operationalization, and real-world application of Validating passive digital phenotyping against self- and informant reports
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Validating passive digital phenotyping against self- and informant reports* (verified via 10-item post-reading MCQ).
+  - **Part 16: Privacy, GDPR, and ethical data stewardship in ambulatory studies**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Privacy, GDPR, and ethical data stewardship in ambulatory studies; Empirical evidence, operationalization, and real-world application of Privacy, GDPR, and ethical data stewardship in ambulatory studies
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Privacy, GDPR, and ethical data stewardship in ambulatory studies* (verified via 10-item post-reading MCQ).
+  - **Part 17: Open EMA repositories and reproducible pipelines**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Open EMA repositories and reproducible pipelines; Empirical evidence, operationalization, and real-world application of Open EMA repositories and reproducible pipelines
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Open EMA repositories and reproducible pipelines* (verified via 10-item post-reading MCQ).
+
+### Unit 23: Computational Personality Science and Digital Footprints
+- **Stage & Progression:** Stage 5 (Advanced Psychometrics, Ambulatory, Computational, and Neuro/Genetics — Advanced / Critical Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Computational Personality Science and Digital Footprints* within Personality Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 22 and mastery of earlier Stage 4–5 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Computational Personality Science and Digital Footprints* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world personality psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 22 (where applicable). Feeds directly into Unit 24.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Predicting Big Five traits from Facebook likes, text, and smartphone logs (Kosinski)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Predicting Big Five traits from Facebook likes, text, and smartphone logs (Kosinski); Empirical evidence, operationalization, and real-world application of Predicting Big Five traits from Facebook likes, text, and smartphone logs (Kosinski)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Predicting Big Five traits from Facebook likes, text, and smartphone logs (Kosinski)* (verified via 10-item post-reading MCQ).
+  - **Part 02: Linguistic Inquiry and Word Count (LIWC) vs. transformer embeddings**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Linguistic Inquiry and Word Count (LIWC) vs. transformer embeddings; Empirical evidence, operationalization, and real-world application of Linguistic Inquiry and Word Count (LIWC) vs. transformer embeddings
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Linguistic Inquiry and Word Count (LIWC) vs. transformer embeddings* (verified via 10-item post-reading MCQ).
+  - **Part 03: Open-vocabulary personality analysis (Schwartz et al. World Well-Being Project)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Open-vocabulary personality analysis (Schwartz et al. World Well-Being Project); Empirical evidence, operationalization, and real-world application of Open-vocabulary personality analysis (Schwartz et al. World Well-Being Project)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Open-vocabulary personality analysis (Schwartz et al. World Well-Being Project)* (verified via 10-item post-reading MCQ).
+  - **Part 04: Predictive accuracy ceilings and why digital footprints complement self-reports**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Predictive accuracy ceilings and why digital footprints complement self-reports; Empirical evidence, operationalization, and real-world application of Predictive accuracy ceilings and why digital footprints complement self-reports
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Predictive accuracy ceilings and why digital footprints complement self-reports* (verified via 10-item post-reading MCQ).
+  - **Part 05: Microtargeting ethics, Cambridge Analytica, and algorithmic manipulation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Microtargeting ethics, Cambridge Analytica, and algorithmic manipulation; Empirical evidence, operationalization, and real-world application of Microtargeting ethics, Cambridge Analytica, and algorithmic manipulation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Microtargeting ethics, Cambridge Analytica, and algorithmic manipulation* (verified via 10-item post-reading MCQ).
+  - **Part 06: Algorithmic fairness and demographic bias in automated personality profiling**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Algorithmic fairness and demographic bias in automated personality profiling; Empirical evidence, operationalization, and real-world application of Algorithmic fairness and demographic bias in automated personality profiling
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Algorithmic fairness and demographic bias in automated personality profiling* (verified via 10-item post-reading MCQ).
+  - **Part 07: Computational process models of personality (Read et al. neural network models)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Computational process models of personality (Read et al. neural network models); Empirical evidence, operationalization, and real-world application of Computational process models of personality (Read et al. neural network models)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Computational process models of personality (Read et al. neural network models)* (verified via 10-item post-reading MCQ).
+  - **Part 08: Cybernetic and dynamical systems models of trait-state loops**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cybernetic and dynamical systems models of trait-state loops; Empirical evidence, operationalization, and real-world application of Cybernetic and dynamical systems models of trait-state loops
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cybernetic and dynamical systems models of trait-state loops* (verified via 10-item post-reading MCQ).
+  - **Part 09: Extracting computational phenotypes (RL learning rates, DDM drift/boundary) as traits**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Extracting computational phenotypes (RL learning rates, DDM drift/boundary) as traits; Empirical evidence, operationalization, and real-world application of Extracting computational phenotypes (RL learning rates, DDM drift/boundary) as traits
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Extracting computational phenotypes (RL learning rates, DDM drift/boundary) as traits* (verified via 10-item post-reading MCQ).
+  - **Part 10: Machine learning prediction vs. psychological explanation (Yarkoni & Westfall)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Machine learning prediction vs. psychological explanation (Yarkoni & Westfall); Empirical evidence, operationalization, and real-world application of Machine learning prediction vs. psychological explanation (Yarkoni & Westfall)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Machine learning prediction vs. psychological explanation (Yarkoni & Westfall)* (verified via 10-item post-reading MCQ).
+  - **Part 11: Regularization (Ridge, Lasso, Elastic Net) and nested cross-validation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Regularization (Ridge, Lasso, Elastic Net) and nested cross-validation; Empirical evidence, operationalization, and real-world application of Regularization (Ridge, Lasso, Elastic Net) and nested cross-validation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Regularization (Ridge, Lasso, Elastic Net) and nested cross-validation* (verified via 10-item post-reading MCQ).
+  - **Part 12: Overfitting risks in small-N personality ML studies**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Overfitting risks in small-N personality ML studies; Empirical evidence, operationalization, and real-world application of Overfitting risks in small-N personality ML studies
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Overfitting risks in small-N personality ML studies* (verified via 10-item post-reading MCQ).
+  - **Part 13: LLMs simulating human personality profiles: validity, sycophancy, stereotypes**
+    - *Topics:* LLMs simulating human personality profiles; Applied & methodological implications of llms simulating human personality profiles
+    - *Subtopics:* validity; sycophancy; stereotypes
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *LLMs simulating human personality profiles: validity, sycophancy, stereotypes* (verified via 10-item post-reading MCQ).
+  - **Part 14: Automated personality scoring of open-ended narratives and interviews**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Automated personality scoring of open-ended narratives and interviews; Empirical evidence, operationalization, and real-world application of Automated personality scoring of open-ended narratives and interviews
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Automated personality scoring of open-ended narratives and interviews* (verified via 10-item post-reading MCQ).
+  - **Part 15: Ethical governance of workplace and consumer personality AI**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ethical governance of workplace and consumer personality AI; Empirical evidence, operationalization, and real-world application of Ethical governance of workplace and consumer personality AI
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ethical governance of workplace and consumer personality AI* (verified via 10-item post-reading MCQ).
+  - **Part 16: Reproducibility in computational behavioral science**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Reproducibility in computational behavioral science; Empirical evidence, operationalization, and real-world application of Reproducibility in computational behavioral science
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Reproducibility in computational behavioral science* (verified via 10-item post-reading MCQ).
+  - **Part 17: Future convergence of AI and idiographic personality modeling**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Future convergence of AI and idiographic personality modeling; Empirical evidence, operationalization, and real-world application of Future convergence of AI and idiographic personality modeling
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Future convergence of AI and idiographic personality modeling* (verified via 10-item post-reading MCQ).
+
+### Unit 24: Advanced Behavioral Genetics and Gene-Environment Dynamics
+- **Stage & Progression:** Stage 5 (Advanced Psychometrics, Ambulatory, Computational, and Neuro/Genetics — Advanced / Critical Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Advanced Behavioral Genetics and Gene-Environment Dynamics* within Personality Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 23 and mastery of earlier Stage 4–5 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Advanced Behavioral Genetics and Gene-Environment Dynamics* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world personality psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 23 (where applicable). Feeds directly into Unit 25.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: ACE Structural Equation Modeling of classical twin data**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of ACE Structural Equation Modeling of classical twin data; Empirical evidence, operationalization, and real-world application of ACE Structural Equation Modeling of classical twin data
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *ACE Structural Equation Modeling of classical twin data* (verified via 10-item post-reading MCQ).
+  - **Part 02: Assumptions and violations: equal environments, assortative mating, gene-environment correlation**
+    - *Topics:* Assumptions and violations; Applied & methodological implications of assumptions and violations
+    - *Subtopics:* equal environments; assortative mating; gene-environment correlation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Assumptions and violations: equal environments, assortative mating, gene-environment correlation* (verified via 10-item post-reading MCQ).
+  - **Part 03: Extended twin-family designs (parents, spouses, siblings) separating cultural & genetic transmission**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Extended twin-family designs (parents, spouses, siblings) separating cultural & genetic transmission; Empirical evidence, operationalization, and real-world application of Extended twin-family designs (parents, spouses, siblings) separating cultural & genetic transmission
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Extended twin-family designs (parents, spouses, siblings) separating cultural & genetic transmission* (verified via 10-item post-reading MCQ).
+  - **Part 04: GCTA/GREML SNP-based heritability vs. twin heritability ('missing heritability')**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of GCTA/GREML SNP-based heritability vs. twin heritability ('missing heritability'); Empirical evidence, operationalization, and real-world application of GCTA/GREML SNP-based heritability vs. twin heritability ('missing heritability')
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *GCTA/GREML SNP-based heritability vs. twin heritability ('missing heritability')* (verified via 10-item post-reading MCQ).
+  - **Part 05: Genome-Wide Association Studies (GWAS) of Big Five, well-being, risk tolerance**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Genome-Wide Association Studies (GWAS) of Big Five, well-being, risk tolerance; Empirical evidence, operationalization, and real-world application of Genome-Wide Association Studies (GWAS) of Big Five, well-being, risk tolerance
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Genome-Wide Association Studies (GWAS) of Big Five, well-being, risk tolerance* (verified via 10-item post-reading MCQ).
+  - **Part 06: Genetic correlations (LDSC) linking Neuroticism to MDD, anxiety, loneliness**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Genetic correlations (LDSC) linking Neuroticism to MDD, anxiety, loneliness; Empirical evidence, operationalization, and real-world application of Genetic correlations (LDSC) linking Neuroticism to MDD, anxiety, loneliness
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Genetic correlations (LDSC) linking Neuroticism to MDD, anxiety, loneliness* (verified via 10-item post-reading MCQ).
+  - **Part 07: Mendelian randomization for causal inference (e.g., traits -> health/education)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Mendelian randomization for causal inference (e.g., traits -> health/education); Empirical evidence, operationalization, and real-world application of Mendelian randomization for causal inference (e.g., traits -> health/education)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mendelian randomization for causal inference (e.g., traits -> health/education)* (verified via 10-item post-reading MCQ).
+  - **Part 08: Polygenic Scores (PGS) and within-family PGS analyses controlling genetic nurture**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Polygenic Scores (PGS) and within-family PGS analyses controlling genetic nurture; Empirical evidence, operationalization, and real-world application of Polygenic Scores (PGS) and within-family PGS analyses controlling genetic nurture
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Polygenic Scores (PGS) and within-family PGS analyses controlling genetic nurture* (verified via 10-item post-reading MCQ).
+  - **Part 09: Twin moderation models (Purcell) for Gene-Environment Interaction (GxE)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Twin moderation models (Purcell) for Gene-Environment Interaction (GxE); Empirical evidence, operationalization, and real-world application of Twin moderation models (Purcell) for Gene-Environment Interaction (GxE)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Twin moderation models (Purcell) for Gene-Environment Interaction (GxE)* (verified via 10-item post-reading MCQ).
+  - **Part 10: Non-shared environment: systematic life events vs. stochastic developmental noise (Tikhodeyev)**
+    - *Topics:* Non-shared environment; Applied & methodological implications of non-shared environment
+    - *Subtopics:* systematic life events; . stochastic developmental noise (Tikhodeyev)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Non-shared environment: systematic life events vs. stochastic developmental noise (Tikhodeyev)* (verified via 10-item post-reading MCQ).
+  - **Part 11: Epigenetic studies of personality plasticity and early stress**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Epigenetic studies of personality plasticity and early stress; Empirical evidence, operationalization, and real-world application of Epigenetic studies of personality plasticity and early stress
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Epigenetic studies of personality plasticity and early stress* (verified via 10-item post-reading MCQ).
+  - **Part 12: Multivariate genetic factor models (is the Big Five structure genetically rooted?)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Multivariate genetic factor models (is the Big Five structure genetically rooted?); Empirical evidence, operationalization, and real-world application of Multivariate genetic factor models (is the Big Five structure genetically rooted?)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Multivariate genetic factor models (is the Big Five structure genetically rooted?)* (verified via 10-item post-reading MCQ).
+  - **Part 13: Longitudinal twin studies: genetic stability vs. environmental innovation**
+    - *Topics:* Longitudinal twin studies; Applied & methodological implications of longitudinal twin studies
+    - *Subtopics:* genetic stability; . environmental innovation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Longitudinal twin studies: genetic stability vs. environmental innovation* (verified via 10-item post-reading MCQ).
+  - **Part 14: Ethical communication of behavioral genetics to avoid eugenics/fatalism**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ethical communication of behavioral genetics to avoid eugenics/fatalism; Empirical evidence, operationalization, and real-world application of Ethical communication of behavioral genetics to avoid eugenics/fatalism
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ethical communication of behavioral genetics to avoid eugenics/fatalism* (verified via 10-item post-reading MCQ).
+  - **Part 15: Polygenic prediction limits across diverse global ancestries**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Polygenic prediction limits across diverse global ancestries; Empirical evidence, operationalization, and real-world application of Polygenic prediction limits across diverse global ancestries
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Polygenic prediction limits across diverse global ancestries* (verified via 10-item post-reading MCQ).
+  - **Part 16: Open science in psychiatric/personality genetics consortia**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Open science in psychiatric/personality genetics consortia; Empirical evidence, operationalization, and real-world application of Open science in psychiatric/personality genetics consortia
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Open science in psychiatric/personality genetics consortia* (verified via 10-item post-reading MCQ).
+  - **Part 17: Integrating genetics with developmental and social-cognitive dynamics**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Integrating genetics with developmental and social-cognitive dynamics; Empirical evidence, operationalization, and real-world application of Integrating genetics with developmental and social-cognitive dynamics
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Integrating genetics with developmental and social-cognitive dynamics* (verified via 10-item post-reading MCQ).
+
+### Unit 25: Personality Neuroscience
+- **Stage & Progression:** Stage 5 (Advanced Psychometrics, Ambulatory, Computational, and Neuro/Genetics — Advanced / Critical Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Personality Neuroscience* within Personality Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 24 and mastery of earlier Stage 4–5 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Personality Neuroscience* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world personality psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 24 (where applicable). Feeds directly into Unit 26.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: DeYoung's Cybernetic Big Five Theory (CB5T): cybernetic mechanisms for traits**
+    - *Topics:* DeYoung's Cybernetic Big Five Theory (CB5T); Applied & methodological implications of deyoung's cybernetic big five theory (cb5t)
+    - *Subtopics:* cybernetic mechanisms for traits; Empirical evidence and boundary conditions of deyoung's cybernetic big five theory (cb5t)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *DeYoung's Cybernetic Big Five Theory (CB5T): cybernetic mechanisms for traits* (verified via 10-item post-reading MCQ).
+  - **Part 02: Extraversion and Openness (Plasticity): dopaminergic exploration & reward**
+    - *Topics:* Extraversion and Openness (Plasticity); Applied & methodological implications of extraversion and openness (plasticity)
+    - *Subtopics:* dopaminergic exploration & reward; Empirical evidence and boundary conditions of extraversion and openness (plasticity)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Extraversion and Openness (Plasticity): dopaminergic exploration & reward* (verified via 10-item post-reading MCQ).
+  - **Part 03: Neuroticism, Agreeableness, Conscientiousness (Stability): serotonin & threat/goal defense**
+    - *Topics:* Neuroticism, Agreeableness, Conscientiousness (Stability); Applied & methodological implications of neuroticism, agreeableness, conscientiousness (stability)
+    - *Subtopics:* serotonin & threat/goal defense; Empirical evidence and boundary conditions of neuroticism, agreeableness, conscientiousness (stability)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Neuroticism, Agreeableness, Conscientiousness (Stability): serotonin & threat/goal defense* (verified via 10-item post-reading MCQ).
+  - **Part 04: Structural MRI: cortical thickness, surface area, gyrification & replication failures**
+    - *Topics:* Structural MRI; Applied & methodological implications of structural mri
+    - *Subtopics:* cortical thickness; surface area; gyrification & replication failures
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Structural MRI: cortical thickness, surface area, gyrification & replication failures* (verified via 10-item post-reading MCQ).
+  - **Part 05: Resting-state fMRI connectome-based predictive modeling (CPM) of traits**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Resting-state fMRI connectome-based predictive modeling (CPM) of traits; Empirical evidence, operationalization, and real-world application of Resting-state fMRI connectome-based predictive modeling (CPM) of traits
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Resting-state fMRI connectome-based predictive modeling (CPM) of traits* (verified via 10-item post-reading MCQ).
+  - **Part 06: Task-fMRI individual differences reliability crisis (Elliott et al. 2020)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Task-fMRI individual differences reliability crisis (Elliott et al. 2020); Empirical evidence, operationalization, and real-world application of Task-fMRI individual differences reliability crisis (Elliott et al. 2020)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Task-fMRI individual differences reliability crisis (Elliott et al. 2020)* (verified via 10-item post-reading MCQ).
+  - **Part 07: Brain-Wide Association Studies (BWAS — Marek et al.): need for N > 2,000**
+    - *Topics:* Brain-Wide Association Studies (BWAS — Marek et al.); Applied & methodological implications of brain-wide association studies (bwas — marek et al.)
+    - *Subtopics:* need for N > 2; 000
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Brain-Wide Association Studies (BWAS — Marek et al.): need for N > 2,000* (verified via 10-item post-reading MCQ).
+  - **Part 08: EEG frontal alpha asymmetry and approach-avoidance motivation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of EEG frontal alpha asymmetry and approach-avoidance motivation; Empirical evidence, operationalization, and real-world application of EEG frontal alpha asymmetry and approach-avoidance motivation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *EEG frontal alpha asymmetry and approach-avoidance motivation* (verified via 10-item post-reading MCQ).
+  - **Part 09: Error-Related Negativity (ERN) and trait perfectionism/neuroticism/checking**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Error-Related Negativity (ERN) and trait perfectionism/neuroticism/checking; Empirical evidence, operationalization, and real-world application of Error-Related Negativity (ERN) and trait perfectionism/neuroticism/checking
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Error-Related Negativity (ERN) and trait perfectionism/neuroticism/checking* (verified via 10-item post-reading MCQ).
+  - **Part 10: P300, mismatch negativity, and sensory gating in schizotypy/extraversion**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of P300, mismatch negativity, and sensory gating in schizotypy/extraversion; Empirical evidence, operationalization, and real-world application of P300, mismatch negativity, and sensory gating in schizotypy/extraversion
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *P300, mismatch negativity, and sensory gating in schizotypy/extraversion* (verified via 10-item post-reading MCQ).
+  - **Part 11: Pharmacological challenge studies (methylphenidate, SSRIs, oxytocin) by trait**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Pharmacological challenge studies (methylphenidate, SSRIs, oxytocin) by trait; Empirical evidence, operationalization, and real-world application of Pharmacological challenge studies (methylphenidate, SSRIs, oxytocin) by trait
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Pharmacological challenge studies (methylphenidate, SSRIs, oxytocin) by trait* (verified via 10-item post-reading MCQ).
+  - **Part 12: Lesion studies: vmPFC, amygdala, insula reshaping personality**
+    - *Topics:* Lesion studies; Applied & methodological implications of lesion studies
+    - *Subtopics:* vmPFC; amygdala; insula reshaping personality
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Lesion studies: vmPFC, amygdala, insula reshaping personality* (verified via 10-item post-reading MCQ).
+  - **Part 13: Multivariate brain-behavior modeling (PLS, CCA) and cross-validation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Multivariate brain-behavior modeling (PLS, CCA) and cross-validation; Empirical evidence, operationalization, and real-world application of Multivariate brain-behavior modeling (PLS, CCA) and cross-validation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Multivariate brain-behavior modeling (PLS, CCA) and cross-validation* (verified via 10-item post-reading MCQ).
+  - **Part 14: Integrating neuroimaging with ambulatory EMA data**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Integrating neuroimaging with ambulatory EMA data; Empirical evidence, operationalization, and real-world application of Integrating neuroimaging with ambulatory EMA data
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Integrating neuroimaging with ambulatory EMA data* (verified via 10-item post-reading MCQ).
+  - **Part 15: Avoiding neuro-essentialism ('neuro-phrenology') in personality**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Avoiding neuro-essentialism ('neuro-phrenology') in personality; Empirical evidence, operationalization, and real-world application of Avoiding neuro-essentialism ('neuro-phrenology') in personality
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Avoiding neuro-essentialism ('neuro-phrenology') in personality* (verified via 10-item post-reading MCQ).
+  - **Part 16: Big Team neuroimaging consortia (ABCD, UK Biobank, HCP)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Big Team neuroimaging consortia (ABCD, UK Biobank, HCP); Empirical evidence, operationalization, and real-world application of Big Team neuroimaging consortia (ABCD, UK Biobank, HCP)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Big Team neuroimaging consortia (ABCD, UK Biobank, HCP)* (verified via 10-item post-reading MCQ).
+  - **Part 17: Future directions in precision personality neuroscience**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Future directions in precision personality neuroscience; Empirical evidence, operationalization, and real-world application of Future directions in precision personality neuroscience
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Future directions in precision personality neuroscience* (verified via 10-item post-reading MCQ).
+
+### Unit 26: Personality Disorders: Etiology, Assessment, and Treatment
+- **Stage & Progression:** Stage 6 (Clinical Disorders, Organizations, Virtues, Culture, and Synthesis — Expert development / Independent Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Personality Disorders: Etiology, Assessment, and Treatment* within Personality Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 25 and mastery of earlier Stage 5–6 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Personality Disorders: Etiology, Assessment, and Treatment* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world personality psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 25 (where applicable). Feeds directly into Unit 27.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Cluster A (odd/eccentric): paranoid, schizoid, schizotypal**
+    - *Topics:* Cluster A (odd/eccentric); Applied & methodological implications of cluster a (odd/eccentric)
+    - *Subtopics:* paranoid; schizoid; schizotypal
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cluster A (odd/eccentric): paranoid, schizoid, schizotypal* (verified via 10-item post-reading MCQ).
+  - **Part 02: Cluster B (dramatic/erratic): antisocial, borderline, histrionic, narcissistic**
+    - *Topics:* Cluster B (dramatic/erratic); Applied & methodological implications of cluster b (dramatic/erratic)
+    - *Subtopics:* antisocial; borderline; histrionic; narcissistic
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cluster B (dramatic/erratic): antisocial, borderline, histrionic, narcissistic* (verified via 10-item post-reading MCQ).
+  - **Part 03: Cluster C (anxious/fearful): avoidant, dependent, obsessive-compulsive (OCPD)**
+    - *Topics:* Cluster C (anxious/fearful); Applied & methodological implications of cluster c (anxious/fearful)
+    - *Subtopics:* avoidant; dependent; obsessive-compulsive (OCPD)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cluster C (anxious/fearful): avoidant, dependent, obsessive-compulsive (OCPD)* (verified via 10-item post-reading MCQ).
+  - **Part 04: Borderline Personality Disorder (BPD): Linehan's biosocial emotion dysregulation**
+    - *Topics:* Borderline Personality Disorder (BPD); Applied & methodological implications of borderline personality disorder (bpd)
+    - *Subtopics:* Linehan's biosocial emotion dysregulation; Empirical evidence and boundary conditions of borderline personality disorder (bpd)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Borderline Personality Disorder (BPD): Linehan's biosocial emotion dysregulation* (verified via 10-item post-reading MCQ).
+  - **Part 05: Antisocial Personality Disorder vs. Psychopathy (PCL-R interpersonal/affective/lifestyle)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Antisocial Personality Disorder vs. Psychopathy (PCL-R interpersonal/affective/lifestyle); Empirical evidence, operationalization, and real-world application of Antisocial Personality Disorder vs. Psychopathy (PCL-R interpersonal/affective/lifestyle)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Antisocial Personality Disorder vs. Psychopathy (PCL-R interpersonal/affective/lifestyle)* (verified via 10-item post-reading MCQ).
+  - **Part 06: Narcissistic Personality Disorder: grandiose oscillation with fragile shame**
+    - *Topics:* Narcissistic Personality Disorder; Applied & methodological implications of narcissistic personality disorder
+    - *Subtopics:* grandiose oscillation with fragile shame; Empirical evidence and boundary conditions of narcissistic personality disorder
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Narcissistic Personality Disorder: grandiose oscillation with fragile shame* (verified via 10-item post-reading MCQ).
+  - **Part 07: Categorical vs. DSM-5 AMPD & ICD-11 dimensional personality disorder models**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Categorical vs. DSM-5 AMPD & ICD-11 dimensional personality disorder models; Empirical evidence, operationalization, and real-world application of Categorical vs. DSM-5 AMPD & ICD-11 dimensional personality disorder models
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Categorical vs. DSM-5 AMPD & ICD-11 dimensional personality disorder models* (verified via 10-item post-reading MCQ).
+  - **Part 08: Structured interviews: SCID-5-PD, IPDE, STiP-5.1**
+    - *Topics:* Structured interviews; Applied & methodological implications of structured interviews
+    - *Subtopics:* SCID-5-PD; IPDE; STiP-5.1
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Structured interviews: SCID-5-PD, IPDE, STiP-5.1* (verified via 10-item post-reading MCQ).
+  - **Part 09: Self-report maladaptive trait inventories: PID-5, LPFS-SR, PiCD**
+    - *Topics:* Self-report maladaptive trait inventories; Applied & methodological implications of self-report maladaptive trait inventories
+    - *Subtopics:* PID-5; LPFS-SR; PiCD
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Self-report maladaptive trait inventories: PID-5, LPFS-SR, PiCD* (verified via 10-item post-reading MCQ).
+  - **Part 10: Dialectical Behavior Therapy (DBT): mindfulness, distress tolerance, emotion reg, interpersonal**
+    - *Topics:* Dialectical Behavior Therapy (DBT); Applied & methodological implications of dialectical behavior therapy (dbt)
+    - *Subtopics:* mindfulness; distress tolerance; emotion reg; interpersonal
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Dialectical Behavior Therapy (DBT): mindfulness, distress tolerance, emotion reg, interpersonal* (verified via 10-item post-reading MCQ).
+  - **Part 11: Mentalization-Based Treatment (MBT — Bateman & Fonagy)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Mentalization-Based Treatment (MBT — Bateman & Fonagy); Empirical evidence, operationalization, and real-world application of Mentalization-Based Treatment (MBT — Bateman & Fonagy)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mentalization-Based Treatment (MBT — Bateman & Fonagy)* (verified via 10-item post-reading MCQ).
+  - **Part 12: Transference-Focused Psychotherapy (TFP — Kernberg)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Transference-Focused Psychotherapy (TFP — Kernberg); Empirical evidence, operationalization, and real-world application of Transference-Focused Psychotherapy (TFP — Kernberg)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Transference-Focused Psychotherapy (TFP — Kernberg)* (verified via 10-item post-reading MCQ).
+  - **Part 13: Schema Therapy (Young) for entrenched maladaptive schemas**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Schema Therapy (Young) for entrenched maladaptive schemas; Empirical evidence, operationalization, and real-world application of Schema Therapy (Young) for entrenched maladaptive schemas
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Schema Therapy (Young) for entrenched maladaptive schemas* (verified via 10-item post-reading MCQ).
+  - **Part 14: Good Psychiatric Management (GPM — Gunderson) as generalist standard**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Good Psychiatric Management (GPM — Gunderson) as generalist standard; Empirical evidence, operationalization, and real-world application of Good Psychiatric Management (GPM — Gunderson) as generalist standard
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Good Psychiatric Management (GPM — Gunderson) as generalist standard* (verified via 10-item post-reading MCQ).
+  - **Part 15: Longitudinal natural history: high remission of acute BPD symptoms (MSAD, CLPS)**
+    - *Topics:* Longitudinal natural history; Applied & methodological implications of longitudinal natural history
+    - *Subtopics:* high remission of acute BPD symptoms (MSAD; CLPS)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Longitudinal natural history: high remission of acute BPD symptoms (MSAD, CLPS)* (verified via 10-item post-reading MCQ).
+  - **Part 16: Persistent psychosocial/vocational impairment vs. symptom recovery**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Persistent psychosocial/vocational impairment vs. symptom recovery; Empirical evidence, operationalization, and real-world application of Persistent psychosocial/vocational impairment vs. symptom recovery
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Persistent psychosocial/vocational impairment vs. symptom recovery* (verified via 10-item post-reading MCQ).
+  - **Part 17: Reducing clinician stigma toward Cluster B diagnoses**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Reducing clinician stigma toward Cluster B diagnoses; Empirical evidence, operationalization, and real-world application of Reducing clinician stigma toward Cluster B diagnoses
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Reducing clinician stigma toward Cluster B diagnoses* (verified via 10-item post-reading MCQ).
+
+### Unit 27: Personality in Organizations and Leadership
+- **Stage & Progression:** Stage 6 (Clinical Disorders, Organizations, Virtues, Culture, and Synthesis — Expert development / Independent Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Personality in Organizations and Leadership* within Personality Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 26 and mastery of earlier Stage 5–6 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Personality in Organizations and Leadership* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world personality psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 26 (where applicable). Feeds directly into Unit 28.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Barrick and Mount (1991) & Judge meta-analyses: Conscientiousness across jobs**
+    - *Topics:* Barrick and Mount (1991) & Judge meta-analyses; Applied & methodological implications of barrick and mount (1991) & judge meta-analyses
+    - *Subtopics:* Conscientiousness across jobs; Empirical evidence and boundary conditions of barrick and mount (1991) & judge meta-analyses
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Barrick and Mount (1991) & Judge meta-analyses: Conscientiousness across jobs* (verified via 10-item post-reading MCQ).
+  - **Part 02: Extraversion in sales/management; Openness in training/creativity; Neuroticism in safety**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Extraversion in sales/management; Openness in training/creativity; Neuroticism in safety; Empirical evidence, operationalization, and real-world application of Extraversion in sales/management; Openness in training/creativity; Neuroticism in safety
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Extraversion in sales/management; Openness in training/creativity; Neuroticism in safety* (verified via 10-item post-reading MCQ).
+  - **Part 03: Integrity tests (overt vs. personality-based) and Counterproductive Work Behavior (CWB)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Integrity tests (overt vs. personality-based) and Counterproductive Work Behavior (CWB); Empirical evidence, operationalization, and real-world application of Integrity tests (overt vs. personality-based) and Counterproductive Work Behavior (CWB)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Integrity tests (overt vs. personality-based) and Counterproductive Work Behavior (CWB)* (verified via 10-item post-reading MCQ).
+  - **Part 04: HEXACO Honesty-Humility predicting ethical conduct, fraud, and safety**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of HEXACO Honesty-Humility predicting ethical conduct, fraud, and safety; Empirical evidence, operationalization, and real-world application of HEXACO Honesty-Humility predicting ethical conduct, fraud, and safety
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *HEXACO Honesty-Humility predicting ethical conduct, fraud, and safety* (verified via 10-item post-reading MCQ).
+  - **Part 05: Transformational, ethical, servant, and abusive leadership trait predictors**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Transformational, ethical, servant, and abusive leadership trait predictors; Empirical evidence, operationalization, and real-world application of Transformational, ethical, servant, and abusive leadership trait predictors
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Transformational, ethical, servant, and abusive leadership trait predictors* (verified via 10-item post-reading MCQ).
+  - **Part 06: Dark Triad and Hogan Dark Side (HDS) derailment in executives**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Dark Triad and Hogan Dark Side (HDS) derailment in executives; Empirical evidence, operationalization, and real-world application of Dark Triad and Hogan Dark Side (HDS) derailment in executives
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Dark Triad and Hogan Dark Side (HDS) derailment in executives* (verified via 10-item post-reading MCQ).
+  - **Part 07: CEO personality (narcissism, openness, hubris) and firm risk-taking**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of CEO personality (narcissism, openness, hubris) and firm risk-taking; Empirical evidence, operationalization, and real-world application of CEO personality (narcissism, openness, hubris) and firm risk-taking
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *CEO personality (narcissism, openness, hubris) and firm risk-taking* (verified via 10-item post-reading MCQ).
+  - **Part 08: Team personality composition: mean elevation, variance, minimum/maximum member**
+    - *Topics:* Team personality composition; Applied & methodological implications of team personality composition
+    - *Subtopics:* mean elevation; variance; minimum/maximum member
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Team personality composition: mean elevation, variance, minimum/maximum member* (verified via 10-item post-reading MCQ).
+  - **Part 09: Applicant faking in high-stakes selection: magnitude and impact on rank ordering**
+    - *Topics:* Applicant faking in high-stakes selection; Applied & methodological implications of applicant faking in high-stakes selection
+    - *Subtopics:* magnitude; impact on rank ordering
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Applicant faking in high-stakes selection: magnitude and impact on rank ordering* (verified via 10-item post-reading MCQ).
+  - **Part 10: Forced-choice IRT and warnings to mitigate selection faking**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Forced-choice IRT and warnings to mitigate selection faking; Empirical evidence, operationalization, and real-world application of Forced-choice IRT and warnings to mitigate selection faking
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Forced-choice IRT and warnings to mitigate selection faking* (verified via 10-item post-reading MCQ).
+  - **Part 11: Vocational interests (RIASEC) vs. Big Five in career satisfaction & tenure**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Vocational interests (RIASEC) vs. Big Five in career satisfaction & tenure; Empirical evidence, operationalization, and real-world application of Vocational interests (RIASEC) vs. Big Five in career satisfaction & tenure
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Vocational interests (RIASEC) vs. Big Five in career satisfaction & tenure* (verified via 10-item post-reading MCQ).
+  - **Part 12: Personality predictors of burnout, workaholism, and job crafting**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Personality predictors of burnout, workaholism, and job crafting; Empirical evidence, operationalization, and real-world application of Personality predictors of burnout, workaholism, and job crafting
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Personality predictors of burnout, workaholism, and job crafting* (verified via 10-item post-reading MCQ).
+  - **Part 13: Trait Activation Theory in matching traits to organizational culture**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Trait Activation Theory in matching traits to organizational culture; Empirical evidence, operationalization, and real-world application of Trait Activation Theory in matching traits to organizational culture
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Trait Activation Theory in matching traits to organizational culture* (verified via 10-item post-reading MCQ).
+  - **Part 14: Algorithmic/video personality scoring in HR: validity and fairness audits**
+    - *Topics:* Algorithmic/video personality scoring in HR; Applied & methodological implications of algorithmic/video personality scoring in hr
+    - *Subtopics:* validity; fairness audits
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Algorithmic/video personality scoring in HR: validity and fairness audits* (verified via 10-item post-reading MCQ).
+  - **Part 15: Legal defensibility and subgroup fairness in workplace personality tests**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Legal defensibility and subgroup fairness in workplace personality tests; Empirical evidence, operationalization, and real-world application of Legal defensibility and subgroup fairness in workplace personality tests
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Legal defensibility and subgroup fairness in workplace personality tests* (verified via 10-item post-reading MCQ).
+  - **Part 16: Executive coaching tailored to personality blind spots**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Executive coaching tailored to personality blind spots; Empirical evidence, operationalization, and real-world application of Executive coaching tailored to personality blind spots
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Executive coaching tailored to personality blind spots* (verified via 10-item post-reading MCQ).
+  - **Part 17: Synthesizing I/O and personality science**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Synthesizing I/O and personality science; Empirical evidence, operationalization, and real-world application of Synthesizing I/O and personality science
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Synthesizing I/O and personality science* (verified via 10-item post-reading MCQ).
+
+### Unit 28: Wisdom, Virtue, Creativity, and Exceptional Functioning
+- **Stage & Progression:** Stage 6 (Clinical Disorders, Organizations, Virtues, Culture, and Synthesis — Expert development / Independent Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Wisdom, Virtue, Creativity, and Exceptional Functioning* within Personality Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 27 and mastery of earlier Stage 5–6 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Wisdom, Virtue, Creativity, and Exceptional Functioning* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world personality psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 27 (where applicable). Feeds directly into Unit 29.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Baltes's Berlin Wisdom Paradigm (factual, procedural, lifespan, relativism, uncertainty)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Baltes's Berlin Wisdom Paradigm (factual, procedural, lifespan, relativism, uncertainty); Empirical evidence, operationalization, and real-world application of Baltes's Berlin Wisdom Paradigm (factual, procedural, lifespan, relativism, uncertainty)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Baltes's Berlin Wisdom Paradigm (factual, procedural, lifespan, relativism, uncertainty)* (verified via 10-item post-reading MCQ).
+  - **Part 02: Ardelt's 3D Wisdom Model (cognitive, reflective, affective/compassionate)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ardelt's 3D Wisdom Model (cognitive, reflective, affective/compassionate); Empirical evidence, operationalization, and real-world application of Ardelt's 3D Wisdom Model (cognitive, reflective, affective/compassionate)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ardelt's 3D Wisdom Model (cognitive, reflective, affective/compassionate)* (verified via 10-item post-reading MCQ).
+  - **Part 03: Grossmann's wise reasoning: intellectual humility, perspective, compromise**
+    - *Topics:* Grossmann's wise reasoning; Applied & methodological implications of grossmann's wise reasoning
+    - *Subtopics:* intellectual humility; perspective; compromise
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Grossmann's wise reasoning: intellectual humility, perspective, compromise* (verified via 10-item post-reading MCQ).
+  - **Part 04: Moral exemplars and extraordinary altruism (anonymous kidney donors — Marsh)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Moral exemplars and extraordinary altruism (anonymous kidney donors — Marsh); Empirical evidence, operationalization, and real-world application of Moral exemplars and extraordinary altruism (anonymous kidney donors — Marsh)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Moral exemplars and extraordinary altruism (anonymous kidney donors — Marsh)* (verified via 10-item post-reading MCQ).
+  - **Part 05: Openness to Experience, Intellect, and creative achievement**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Openness to Experience, Intellect, and creative achievement; Empirical evidence, operationalization, and real-world application of Openness to Experience, Intellect, and creative achievement
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Openness to Experience, Intellect, and creative achievement* (verified via 10-item post-reading MCQ).
+  - **Part 06: Carson's shared vulnerability model: low latent inhibition + high IQ -> creativity**
+    - *Topics:* Carson's shared vulnerability model; Applied & methodological implications of carson's shared vulnerability model
+    - *Subtopics:* low latent inhibition + high IQ -> creativity; Empirical evidence and boundary conditions of carson's shared vulnerability model
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Carson's shared vulnerability model: low latent inhibition + high IQ -> creativity* (verified via 10-item post-reading MCQ).
+  - **Part 07: Resilience and post-traumatic growth: empirical trajectories vs. illusory growth**
+    - *Topics:* Resilience and post-traumatic growth; Applied & methodological implications of resilience and post-traumatic growth
+    - *Subtopics:* empirical trajectories; . illusory growth
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Resilience and post-traumatic growth: empirical trajectories vs. illusory growth* (verified via 10-item post-reading MCQ).
+  - **Part 08: Gratitude, forgiveness, and humility as stable virtues**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Gratitude, forgiveness, and humility as stable virtues; Empirical evidence, operationalization, and real-world application of Gratitude, forgiveness, and humility as stable virtues
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Gratitude, forgiveness, and humility as stable virtues* (verified via 10-item post-reading MCQ).
+  - **Part 09: Flow proneness (autotelic personality) and intrinsic motivation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Flow proneness (autotelic personality) and intrinsic motivation; Empirical evidence, operationalization, and real-world application of Flow proneness (autotelic personality) and intrinsic motivation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Flow proneness (autotelic personality) and intrinsic motivation* (verified via 10-item post-reading MCQ).
+  - **Part 10: Curiosity facets: joyous exploration vs. deprivation sensitivity (Kashdan)**
+    - *Topics:* Curiosity facets; Applied & methodological implications of curiosity facets
+    - *Subtopics:* joyous exploration; . deprivation sensitivity (Kashdan)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Curiosity facets: joyous exploration vs. deprivation sensitivity (Kashdan)* (verified via 10-item post-reading MCQ).
+  - **Part 11: Intellectual humility: openness to evidence and polarization buffering**
+    - *Topics:* Intellectual humility; Applied & methodological implications of intellectual humility
+    - *Subtopics:* openness to evidence; polarization buffering
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Intellectual humility: openness to evidence and polarization buffering* (verified via 10-item post-reading MCQ).
+  - **Part 12: Courage, moral conviction, and prosocial rebellion**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Courage, moral conviction, and prosocial rebellion; Empirical evidence, operationalization, and real-world application of Courage, moral conviction, and prosocial rebellion
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Courage, moral conviction, and prosocial rebellion* (verified via 10-item post-reading MCQ).
+  - **Part 13: Psychometric challenges: social desirability in self-reported virtue**
+    - *Topics:* Psychometric challenges; Applied & methodological implications of psychometric challenges
+    - *Subtopics:* social desirability in self-reported virtue; Empirical evidence and boundary conditions of psychometric challenges
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Psychometric challenges: social desirability in self-reported virtue* (verified via 10-item post-reading MCQ).
+  - **Part 14: Peer/behavioral measures of virtue and wisdom**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Peer/behavioral measures of virtue and wisdom; Empirical evidence, operationalization, and real-world application of Peer/behavioral measures of virtue and wisdom
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Peer/behavioral measures of virtue and wisdom* (verified via 10-item post-reading MCQ).
+  - **Part 15: Can character strengths and wisdom be trained?**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Can character strengths and wisdom be trained?; Empirical evidence, operationalization, and real-world application of Can character strengths and wisdom be trained?
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Can character strengths and wisdom be trained?* (verified via 10-item post-reading MCQ).
+  - **Part 16: Cross-cultural ideals of the exemplary person**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cross-cultural ideals of the exemplary person; Empirical evidence, operationalization, and real-world application of Cross-cultural ideals of the exemplary person
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cross-cultural ideals of the exemplary person* (verified via 10-item post-reading MCQ).
+  - **Part 17: Integrating positive psychology with rigorous personality science**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Integrating positive psychology with rigorous personality science; Empirical evidence, operationalization, and real-world application of Integrating positive psychology with rigorous personality science
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Integrating positive psychology with rigorous personality science* (verified via 10-item post-reading MCQ).
+
+### Unit 29: Personality Development Across Cultures and Generations
+- **Stage & Progression:** Stage 6 (Clinical Disorders, Organizations, Virtues, Culture, and Synthesis — Expert development / Independent Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Personality Development Across Cultures and Generations* within Personality Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 28 and mastery of earlier Stage 5–6 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Personality Development Across Cultures and Generations* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world personality psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 28 (where applicable). Feeds directly into Unit 30.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Birth-cohort shifts in narcissism, anxiety, depression, locus of control**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Birth-cohort shifts in narcissism, anxiety, depression, locus of control; Empirical evidence, operationalization, and real-world application of Birth-cohort shifts in narcissism, anxiety, depression, locus of control
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Birth-cohort shifts in narcissism, anxiety, depression, locus of control* (verified via 10-item post-reading MCQ).
+  - **Part 02: Twenge's 'Generation Me/iGen' vs. Trzesniewski & Donnellan critiques**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Twenge's 'Generation Me/iGen' vs. Trzesniewski & Donnellan critiques; Empirical evidence, operationalization, and real-world application of Twenge's 'Generation Me/iGen' vs. Trzesniewski & Donnellan critiques
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Twenge's 'Generation Me/iGen' vs. Trzesniewski & Donnellan critiques* (verified via 10-item post-reading MCQ).
+  - **Part 03: Cross-temporal meta-analyses: methodological strengths and artifact risks**
+    - *Topics:* Cross-temporal meta-analyses; Applied & methodological implications of cross-temporal meta-analyses
+    - *Subtopics:* methodological strengths; artifact risks
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cross-temporal meta-analyses: methodological strengths and artifact risks* (verified via 10-item post-reading MCQ).
+  - **Part 04: Secular increases in women's assertiveness and workforce-aligned traits**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Secular increases in women's assertiveness and workforce-aligned traits; Empirical evidence, operationalization, and real-world application of Secular increases in women's assertiveness and workforce-aligned traits
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Secular increases in women's assertiveness and workforce-aligned traits* (verified via 10-item post-reading MCQ).
+  - **Part 05: Social-ecological predictors of regional traits: pathogen load, climate, inequality**
+    - *Topics:* Social-ecological predictors of regional traits; Applied & methodological implications of social-ecological predictors of regional traits
+    - *Subtopics:* pathogen load; climate; inequality
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Social-ecological predictors of regional traits: pathogen load, climate, inequality* (verified via 10-item post-reading MCQ).
+  - **Part 06: The Gender Equality Paradox in personality (larger sex differences in egalitarian nations)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of The Gender Equality Paradox in personality (larger sex differences in egalitarian nations); Empirical evidence, operationalization, and real-world application of The Gender Equality Paradox in personality (larger sex differences in egalitarian nations)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *The Gender Equality Paradox in personality (larger sex differences in egalitarian nations)* (verified via 10-item post-reading MCQ).
+  - **Part 07: Evolutionary vs. social-comparison explanations of the gender-equality paradox**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Evolutionary vs. social-comparison explanations of the gender-equality paradox; Empirical evidence, operationalization, and real-world application of Evolutionary vs. social-comparison explanations of the gender-equality paradox
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evolutionary vs. social-comparison explanations of the gender-equality paradox* (verified via 10-item post-reading MCQ).
+  - **Part 08: Age-by-culture interactions in Big Five maturation (Bleidorn et al. 62 nations)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Age-by-culture interactions in Big Five maturation (Bleidorn et al. 62 nations); Empirical evidence, operationalization, and real-world application of Age-by-culture interactions in Big Five maturation (Bleidorn et al. 62 nations)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Age-by-culture interactions in Big Five maturation (Bleidorn et al. 62 nations)* (verified via 10-item post-reading MCQ).
+  - **Part 09: Earlier adult role transitions driving earlier conscientiousness maturation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Earlier adult role transitions driving earlier conscientiousness maturation; Empirical evidence, operationalization, and real-world application of Earlier adult role transitions driving earlier conscientiousness maturation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Earlier adult role transitions driving earlier conscientiousness maturation* (verified via 10-item post-reading MCQ).
+  - **Part 10: Bilingualism and cultural frame switching in personality expression**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Bilingualism and cultural frame switching in personality expression; Empirical evidence, operationalization, and real-world application of Bilingualism and cultural frame switching in personality expression
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Bilingualism and cultural frame switching in personality expression* (verified via 10-item post-reading MCQ).
+  - **Part 11: Socioeconomic inequality, scarcity, and trait development**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Socioeconomic inequality, scarcity, and trait development; Empirical evidence, operationalization, and real-world application of Socioeconomic inequality, scarcity, and trait development
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Socioeconomic inequality, scarcity, and trait development* (verified via 10-item post-reading MCQ).
+  - **Part 12: Digital childhoods, smartphones, and adolescent neuroticism/loneliness trends**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Digital childhoods, smartphones, and adolescent neuroticism/loneliness trends; Empirical evidence, operationalization, and real-world application of Digital childhoods, smartphones, and adolescent neuroticism/loneliness trends
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Digital childhoods, smartphones, and adolescent neuroticism/loneliness trends* (verified via 10-item post-reading MCQ).
+  - **Part 13: Historiometry: quantitative personality assessment of historical leaders (Simonton)**
+    - *Topics:* Historiometry; Applied & methodological implications of historiometry
+    - *Subtopics:* quantitative personality assessment of historical leaders (Simonton); Empirical evidence and boundary conditions of historiometry
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Historiometry: quantitative personality assessment of historical leaders (Simonton)* (verified via 10-item post-reading MCQ).
+  - **Part 14: Longitudinal cohorts across non-Western nations**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Longitudinal cohorts across non-Western nations; Empirical evidence, operationalization, and real-world application of Longitudinal cohorts across non-Western nations
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Longitudinal cohorts across non-Western nations* (verified via 10-item post-reading MCQ).
+  - **Part 15: Climate change and global uncertainty shaping youth personality**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Climate change and global uncertainty shaping youth personality; Empirical evidence, operationalization, and real-world application of Climate change and global uncertainty shaping youth personality
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Climate change and global uncertainty shaping youth personality* (verified via 10-item post-reading MCQ).
+  - **Part 16: Global collaborative personality consortia**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Global collaborative personality consortia; Empirical evidence, operationalization, and real-world application of Global collaborative personality consortia
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Global collaborative personality consortia* (verified via 10-item post-reading MCQ).
+  - **Part 17: Future of lifespan cross-cultural personality research**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Future of lifespan cross-cultural personality research; Empirical evidence, operationalization, and real-world application of Future of lifespan cross-cultural personality research
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Future of lifespan cross-cultural personality research* (verified via 10-item post-reading MCQ).
+
+### Unit 30: Integrative Theory and Future of Personality Science
+- **Stage & Progression:** Stage 6 (Clinical Disorders, Organizations, Virtues, Culture, and Synthesis — Expert development / Independent Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Integrative Theory and Future of Personality Science* within Personality Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 29 and mastery of earlier Stage 5–6 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Integrative Theory and Future of Personality Science* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world personality psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 29 (where applicable). Culminates in the Stage 6 Final Competency Profile and independent capstone.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Synthesizing traits (actor), motives/goals (agent), narratives (author), and states**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Synthesizing traits (actor), motives/goals (agent), narratives (author), and states; Empirical evidence, operationalization, and real-world application of Synthesizing traits (actor), motives/goals (agent), narratives (author), and states
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Synthesizing traits (actor), motives/goals (agent), narratives (author), and states* (verified via 10-item post-reading MCQ).
+  - **Part 02: Personality as a complex dynamic system of interacting thoughts, feelings, behaviors**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Personality as a complex dynamic system of interacting thoughts, feelings, behaviors; Empirical evidence, operationalization, and real-world application of Personality as a complex dynamic system of interacting thoughts, feelings, behaviors
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Personality as a complex dynamic system of interacting thoughts, feelings, behaviors* (verified via 10-item post-reading MCQ).
+  - **Part 03: Cybernetic Big Five Theory vs. Whole Trait Theory vs. CAPS integration**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cybernetic Big Five Theory vs. Whole Trait Theory vs. CAPS integration; Empirical evidence, operationalization, and real-world application of Cybernetic Big Five Theory vs. Whole Trait Theory vs. CAPS integration
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cybernetic Big Five Theory vs. Whole Trait Theory vs. CAPS integration* (verified via 10-item post-reading MCQ).
+  - **Part 04: Predictive vs. explanatory goals in personality modeling**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Predictive vs. explanatory goals in personality modeling; Empirical evidence, operationalization, and real-world application of Predictive vs. explanatory goals in personality modeling
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Predictive vs. explanatory goals in personality modeling* (verified via 10-item post-reading MCQ).
+  - **Part 05: Causal inference in observational personality research (DAGs, twin, natural experiments)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Causal inference in observational personality research (DAGs, twin, natural experiments); Empirical evidence, operationalization, and real-world application of Causal inference in observational personality research (DAGs, twin, natural experiments)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Causal inference in observational personality research (DAGs, twin, natural experiments)* (verified via 10-item post-reading MCQ).
+  - **Part 06: Cleaning construct proliferation via NLP and multi-trait validation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cleaning construct proliferation via NLP and multi-trait validation; Empirical evidence, operationalization, and real-world application of Cleaning construct proliferation via NLP and multi-trait validation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cleaning construct proliferation via NLP and multi-trait validation* (verified via 10-item post-reading MCQ).
+  - **Part 07: Personalized psychological interventions matched to trait/state profiles**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Personalized psychological interventions matched to trait/state profiles; Empirical evidence, operationalization, and real-world application of Personalized psychological interventions matched to trait/state profiles
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Personalized psychological interventions matched to trait/state profiles* (verified via 10-item post-reading MCQ).
+  - **Part 08: Intentional trait change apps and evidence-based behavioral nudges**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Intentional trait change apps and evidence-based behavioral nudges; Empirical evidence, operationalization, and real-world application of Intentional trait change apps and evidence-based behavioral nudges
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Intentional trait change apps and evidence-based behavioral nudges* (verified via 10-item post-reading MCQ).
+  - **Part 09: Precision psychiatry and personality-informed prevention**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Precision psychiatry and personality-informed prevention; Empirical evidence, operationalization, and real-world application of Precision psychiatry and personality-informed prevention
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Precision psychiatry and personality-informed prevention* (verified via 10-item post-reading MCQ).
+  - **Part 10: Replication, registered reports, and large open-data consortia**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Replication, registered reports, and large open-data consortia; Empirical evidence, operationalization, and real-world application of Replication, registered reports, and large open-data consortia
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Replication, registered reports, and large open-data consortia* (verified via 10-item post-reading MCQ).
+  - **Part 11: AI and personality: human-AI alignment and conversational adaptation**
+    - *Topics:* AI and personality; Applied & methodological implications of ai and personality
+    - *Subtopics:* human-AI alignment; conversational adaptation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *AI and personality: human-AI alignment and conversational adaptation* (verified via 10-item post-reading MCQ).
+  - **Part 12: Protecting privacy in an era of passive personality inference**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Protecting privacy in an era of passive personality inference; Empirical evidence, operationalization, and real-world application of Protecting privacy in an era of passive personality inference
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Protecting privacy in an era of passive personality inference* (verified via 10-item post-reading MCQ).
+  - **Part 13: Bridging clinical, developmental, social, biological, and I/O perspectives**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Bridging clinical, developmental, social, biological, and I/O perspectives; Empirical evidence, operationalization, and real-world application of Bridging clinical, developmental, social, biological, and I/O perspectives
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Bridging clinical, developmental, social, biological, and I/O perspectives* (verified via 10-item post-reading MCQ).
+  - **Part 14: Teaching personality science beyond outdated textbook silos**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Teaching personality science beyond outdated textbook silos; Empirical evidence, operationalization, and real-world application of Teaching personality science beyond outdated textbook silos
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Teaching personality science beyond outdated textbook silos* (verified via 10-item post-reading MCQ).
+  - **Part 15: Open grand challenges in personality psychology**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Open grand challenges in personality psychology; Empirical evidence, operationalization, and real-world application of Open grand challenges in personality psychology
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Open grand challenges in personality psychology* (verified via 10-item post-reading MCQ).
+  - **Part 16: Critical evaluation of emerging personality theories**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Critical evaluation of emerging personality theories; Empirical evidence, operationalization, and real-world application of Critical evaluation of emerging personality theories
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Critical evaluation of emerging personality theories* (verified via 10-item post-reading MCQ).
+  - **Part 17: Capstone synthesis: understanding individual differences holistically**
+    - *Topics:* Capstone synthesis; Applied & methodological implications of capstone synthesis
+    - *Subtopics:* understanding individual differences holistically; Empirical evidence and boundary conditions of capstone synthesis
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Capstone synthesis: understanding individual differences holistically* (verified via 10-item post-reading MCQ).
+
+## D. Progression Map
+1. **Stage 1 (Beginner — Foundations):** Establishes core definitions, historical evolution, scope, and foundational principles.
+2. **Stage 2 (Beginner to Intermediate — Conceptual Understanding):** Develops fluency in core theories, classifications, and explanatory models.
+3. **Stage 3 (Intermediate — Technical Competence):** Builds procedural mastery in assessment, experimental/analytical methods, and applied tools.
+4. **Stage 4 (Intermediate to Advanced — Advanced Knowledge):** Introduces specialized frameworks, complex interactions, and contemporary developments.
+5. **Stage 5 (Advanced — Critical Understanding):** Trains learners to interrogate assumptions, replication debates, ethical tensions, and competing paradigms.
+6. **Stage 6 (Expert Development — Independent Competence):** Integrates all prior stages into original research design, complex case/system architecture, and scholarly leadership.
+
+## E. Assessment Framework
+- **Per-Part Micro-Assessment:** Every part concludes with a 10-question diagnostic MCQ (recall, conceptual differentiation, scenario application, and critical thinking) with immediate feedback and spaced-revision flagging.
+- **Unit-Level Formative Checks:** Short-answer syntheses, methodological error-spotting drills, and applied case formulations.
+- **Stage-Level Summative Evaluations:** Cumulative mixed-format exams (MCQs + structured essays + data/case critique) gating progression across Beginner, Intermediate, and Advanced tiers.
+- **Capstone Independent Project (Stage 6):** Original research proposal, psychometric/statistical pipeline, or applied intervention blueprint defended against peer/expert critique.
+
+## F. Final Competency Profile
+Upon completing all 6 stages (30 units, 510 parts) of **Personality Psychology**, the learner can:
+- Articulate the historical, philosophical, and empirical foundations of Personality Psychology using precise academic terminology.
+- Compare and synthesize competing theoretical models without conflating levels of analysis.
+- Select, execute, and interpret appropriate research, quantitative, or applied methods while controlling bias and confounds.
+- Critically audit published literature for methodological rigor, generalizability, cultural fairness, and ethical compliance.
+- Design and defend independent scholarly, clinical, or applied projects from problem formulation through dissemination.
+
+## G. Quality Audit
+- **Foundational & Advanced Coverage:** Verified across 6 progressive stages (30 units, 510 distinct parts) with explicit Stage 1→6 scaffolding.
+- **Duplication & Sequencing Check:** All unit and part titles within the category are distinct and sequenced from foundational definitions to expert capstone synthesis.
+- **Theory-Practice Balance:** Stages 1–2 anchor theory/concepts; Stages 3–4 anchor methods/applications; Stages 5–6 anchor critique/independent execution.
+- **Limitations & Specialist Prerequisites:** Stage 5–6 quantitative, neurobiological, or clinical units assume mastery of Stage 3–4 methods and may benefit from parallel practice in Research Methodology and Psychological Statistics.

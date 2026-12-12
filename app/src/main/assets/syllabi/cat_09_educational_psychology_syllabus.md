@@ -1,0 +1,2548 @@
+# Educational Psychology — Master Academic Syllabus
+
+## A. Curriculum Overview
+- **Subject Name:** Educational Psychology
+- **Academic Scope:** Learning theories in instruction, cognitive load, motivation, classroom assessment, special education, and educational technology.
+- **Intended Learner Level:** Undergraduate to Educational Specialist (progressive 6-stage mastery)
+- **Overall Purpose:** Build progressive mastery in Educational Psychology from foundational definitions and historical roots through theoretical frameworks, technical/methodological competence, advanced specialization, critical evaluation, and independent research or professional application.
+- **Prerequisites:** Stage 1 requires no prior specialist background beyond general academic literacy; Stages 2–6 sequentially require mastery of preceding stages.
+- **Learning Philosophy:** Spiral, mastery-oriented progression pairing conceptual depth, technical operationalization, critical debate analysis, and 10-question active-recall verification after every part.
+- **Total Stages and Units:** 6 Stages | 30 Units | 510 Parts
+
+## B. Curriculum Roadmap
+### Stage 1: Foundations, Development, and Behavioral/Cognitive Learning (Beginner | Foundations)
+*Definitions, historical evolution, core terminology, scope, and foundational principles.*
+- **Unit 1:** Foundations and Scope of Educational Psychology (17 parts)
+- **Unit 2:** Cognitive Development and Readiness for Learning (17 parts)
+- **Unit 3:** Personal, Social, and Moral Development in Schools (17 parts)
+- **Unit 4:** Behavioral Views of Learning in Education (17 parts)
+- **Unit 5:** Cognitive Views of Learning and Information Processing (17 parts)
+
+### Stage 2: Metacognition, Self-Regulation, Motivation, and Pedagogy (Beginner to intermediate | Conceptual Understanding)
+*Core theories, classifications, mechanisms, and foundational analytical frameworks.*
+- **Unit 6:** Complex Cognitive Processes and Metacognition (17 parts)
+- **Unit 7:** Social Cognitive Theory and Self-Regulated Learning (17 parts)
+- **Unit 8:** Motivation in Learning and Teaching (17 parts)
+- **Unit 9:** Instructional Design and Teaching Strategies (17 parts)
+- **Unit 10:** Classroom Management and Learning Environments (17 parts)
+
+### Stage 3: Learner Diversity, Domain Learning, Assessment, and EdTech (Intermediate | Technical Competence)
+*Research/clinical/applied methods, measurement tools, procedures, and structured applications.*
+- **Unit 11:** Learner Differences: Intelligence, Creativity, and Giftedness (17 parts)
+- **Unit 12:** Special Education, MTSS, and Inclusive Practice (17 parts)
+- **Unit 13:** Psychology of Reading and Literacy Instruction (17 parts)
+- **Unit 14:** Psychology of Mathematics and STEM Learning (17 parts)
+- **Unit 15:** Classroom Assessment, Grading, and Standardized Testing (17 parts)
+
+### Stage 4: Technology, Culture, SEL, Higher Ed, and Research Design (Intermediate to advanced | Advanced Knowledge)
+*Specialized models, complex interactions, contemporary empirical developments, and advanced methods.*
+- **Unit 16:** Educational Technology and Multimedia Learning (17 parts)
+- **Unit 17:** Cultural, Linguistic, and Socioeconomic Contexts of Schooling (17 parts)
+- **Unit 18:** Social-Emotional Learning (SEL) and School Mental Health (17 parts)
+- **Unit 19:** Higher Education, Adult Learning, and Teacher Education (17 parts)
+- **Unit 20:** Research Design and Measurement in Educational Psychology (17 parts)
+
+### Stage 5: Neuroscience, Advanced CLT/Motivation, Analytics, and CSCL (Advanced | Critical Understanding)
+*Theoretical debates, methodological limitations, replication/validity controversies, and competing paradigms.*
+- **Unit 21:** Educational Neuroscience and Mind, Brain, and Education (17 parts)
+- **Unit 22:** Advanced Cognitive Load and Multimedia Theory (17 parts)
+- **Unit 23:** Advanced Motivation and Affect in Academic Contexts (17 parts)
+- **Unit 24:** Learning Analytics, Educational Data Mining, and AI (17 parts)
+- **Unit 25:** Self-Regulated Learning and Epistemic Cognition (17 parts)
+
+### Stage 6: Collaboration, Assessment Science, School Systems, Global, and Policy (Expert development | Independent Competence)
+*Original research design, professional/clinical execution, synthesis, and capstone problem-solving.*
+- **Unit 26:** Computer-Supported Collaborative Learning (CSCL) (17 parts)
+- **Unit 27:** Psychometrics in Educational Assessment (17 parts)
+- **Unit 28:** School Psychology and Systems Consultation (17 parts)
+- **Unit 29:** Global and Comparative Educational Psychology (17 parts)
+- **Unit 30:** Education Policy, Scaling, and Translational Science (17 parts)
+
+## C. Detailed Syllabus
+### Unit 1: Foundations and Scope of Educational Psychology
+- **Stage & Progression:** Stage 1 (Foundations, Development, and Behavioral/Cognitive Learning — Beginner / Foundations)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Foundations and Scope of Educational Psychology* within Educational Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** None (entry-level foundational unit).
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Foundations and Scope of Educational Psychology* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world educational psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 1 (where applicable). Feeds directly into Unit 2.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Historical roots: William James (Talks to Teachers), John Dewey, E.L. Thorndike**
+    - *Topics:* Historical roots; Applied & methodological implications of historical roots
+    - *Subtopics:* William James (Talks to Teachers); John Dewey; E.L. Thorndike
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Historical roots: William James (Talks to Teachers), John Dewey, E.L. Thorndike* (verified via 10-item post-reading MCQ).
+  - **Part 02: Educational psychology bridging learning science and classroom practice**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Educational psychology bridging learning science and classroom practice; Empirical evidence, operationalization, and real-world application of Educational psychology bridging learning science and classroom practice
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Educational psychology bridging learning science and classroom practice* (verified via 10-item post-reading MCQ).
+  - **Part 03: Descriptive, correlational, experimental, and quasi-experimental research**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Descriptive, correlational, experimental, and quasi-experimental research; Empirical evidence, operationalization, and real-world application of Descriptive, correlational, experimental, and quasi-experimental research
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Descriptive, correlational, experimental, and quasi-experimental research* (verified via 10-item post-reading MCQ).
+  - **Part 04: Design-Based Research (DBR) and teacher action research**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Design-Based Research (DBR) and teacher action research; Empirical evidence, operationalization, and real-world application of Design-Based Research (DBR) and teacher action research
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Design-Based Research (DBR) and teacher action research* (verified via 10-item post-reading MCQ).
+  - **Part 05: Quantitative, qualitative, and mixed-methods in school settings**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Quantitative, qualitative, and mixed-methods in school settings; Empirical evidence, operationalization, and real-world application of Quantitative, qualitative, and mixed-methods in school settings
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Quantitative, qualitative, and mixed-methods in school settings* (verified via 10-item post-reading MCQ).
+  - **Part 06: Pedagogical Content Knowledge (Shulman) and teacher expertise**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Pedagogical Content Knowledge (Shulman) and teacher expertise; Empirical evidence, operationalization, and real-world application of Pedagogical Content Knowledge (Shulman) and teacher expertise
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Pedagogical Content Knowledge (Shulman) and teacher expertise* (verified via 10-item post-reading MCQ).
+  - **Part 07: Teacher self-efficacy and collective teacher efficacy (Goddard, Bandura)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Teacher self-efficacy and collective teacher efficacy (Goddard, Bandura); Empirical evidence, operationalization, and real-world application of Teacher self-efficacy and collective teacher efficacy (Goddard, Bandura)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Teacher self-efficacy and collective teacher efficacy (Goddard, Bandura)* (verified via 10-item post-reading MCQ).
+  - **Part 08: Visible Learning meta-analyses (Hattie): interpreting effect sizes (d = 0.40 hinge)**
+    - *Topics:* Visible Learning meta-analyses (Hattie); Applied & methodological implications of visible learning meta-analyses (hattie)
+    - *Subtopics:* interpreting effect sizes (d = 0.40 hinge); Empirical evidence and boundary conditions of visible learning meta-analyses (hattie)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Visible Learning meta-analyses (Hattie): interpreting effect sizes (d = 0.40 hinge)* (verified via 10-item post-reading MCQ).
+  - **Part 09: Evidence-based education vs. neuromyths (VARK learning styles, left/right brain)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Evidence-based education vs. neuromyths (VARK learning styles, left/right brain); Empirical evidence, operationalization, and real-world application of Evidence-based education vs. neuromyths (VARK learning styles, left/right brain)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evidence-based education vs. neuromyths (VARK learning styles, left/right brain)* (verified via 10-item post-reading MCQ).
+  - **Part 10: Cognitive biases in educational decision-making**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cognitive biases in educational decision-making; Empirical evidence, operationalization, and real-world application of Cognitive biases in educational decision-making
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cognitive biases in educational decision-making* (verified via 10-item post-reading MCQ).
+  - **Part 11: Ethical conduct in classroom research (FERPA, consent, equity)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ethical conduct in classroom research (FERPA, consent, equity); Empirical evidence, operationalization, and real-world application of Ethical conduct in classroom research (FERPA, consent, equity)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ethical conduct in classroom research (FERPA, consent, equity)* (verified via 10-item post-reading MCQ).
+  - **Part 12: Opportunity gaps vs. achievement gaps**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Opportunity gaps vs. achievement gaps; Empirical evidence, operationalization, and real-world application of Opportunity gaps vs. achievement gaps
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Opportunity gaps vs. achievement gaps* (verified via 10-item post-reading MCQ).
+  - **Part 13: Role of educational psychologists in schools, edtech, and policy**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Role of educational psychologists in schools, edtech, and policy; Empirical evidence, operationalization, and real-world application of Role of educational psychologists in schools, edtech, and policy
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Role of educational psychologists in schools, edtech, and policy* (verified via 10-item post-reading MCQ).
+  - **Part 14: Translating lab memory/attention principles into real curricula**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Translating lab memory/attention principles into real curricula; Empirical evidence, operationalization, and real-world application of Translating lab memory/attention principles into real curricula
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Translating lab memory/attention principles into real curricula* (verified via 10-item post-reading MCQ).
+  - **Part 15: Open science and What Works Clearinghouse standards**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Open science and What Works Clearinghouse standards; Empirical evidence, operationalization, and real-world application of Open science and What Works Clearinghouse standards
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Open science and What Works Clearinghouse standards* (verified via 10-item post-reading MCQ).
+  - **Part 16: Lifespan scope: early childhood through adult education**
+    - *Topics:* Lifespan scope; Applied & methodological implications of lifespan scope
+    - *Subtopics:* early childhood through adult education; Empirical evidence and boundary conditions of lifespan scope
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Lifespan scope: early childhood through adult education* (verified via 10-item post-reading MCQ).
+  - **Part 17: Reflective, data-informed teaching practice**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Reflective, data-informed teaching practice; Empirical evidence, operationalization, and real-world application of Reflective, data-informed teaching practice
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Reflective, data-informed teaching practice* (verified via 10-item post-reading MCQ).
+
+### Unit 2: Cognitive Development and Readiness for Learning
+- **Stage & Progression:** Stage 1 (Foundations, Development, and Behavioral/Cognitive Learning — Beginner / Foundations)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Cognitive Development and Readiness for Learning* within Educational Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 1 and mastery of earlier Stage 1–1 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Cognitive Development and Readiness for Learning* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world educational psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 1 (where applicable). Feeds directly into Unit 3.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Brain development across school years: synaptogenesis, pruning, myelination**
+    - *Topics:* Brain development across school years; Applied & methodological implications of brain development across school years
+    - *Subtopics:* synaptogenesis; pruning; myelination
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Brain development across school years: synaptogenesis, pruning, myelination* (verified via 10-item post-reading MCQ).
+  - **Part 02: Piaget's constructivism: schemas, assimilation, accommodation, equilibration**
+    - *Topics:* Piaget's constructivism; Applied & methodological implications of piaget's constructivism
+    - *Subtopics:* schemas; assimilation; accommodation; equilibration
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Piaget's constructivism: schemas, assimilation, accommodation, equilibration* (verified via 10-item post-reading MCQ).
+  - **Part 03: Piagetian stages in schooling: preoperational, concrete, formal operational**
+    - *Topics:* Piagetian stages in schooling; Applied & methodological implications of piagetian stages in schooling
+    - *Subtopics:* preoperational; concrete; formal operational
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Piagetian stages in schooling: preoperational, concrete, formal operational* (verified via 10-item post-reading MCQ).
+  - **Part 04: Limitations of Piaget: domain specificity and readiness myths**
+    - *Topics:* Limitations of Piaget; Applied & methodological implications of limitations of piaget
+    - *Subtopics:* domain specificity; readiness myths
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Limitations of Piaget: domain specificity and readiness myths* (verified via 10-item post-reading MCQ).
+  - **Part 05: Vygotsky's sociocultural theory: cultural tools and mediated learning**
+    - *Topics:* Vygotsky's sociocultural theory; Applied & methodological implications of vygotsky's sociocultural theory
+    - *Subtopics:* cultural tools; mediated learning
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Vygotsky's sociocultural theory: cultural tools and mediated learning* (verified via 10-item post-reading MCQ).
+  - **Part 06: Zone of Proximal Development (ZPD) and dynamic assessment**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Zone of Proximal Development (ZPD) and dynamic assessment; Empirical evidence, operationalization, and real-world application of Zone of Proximal Development (ZPD) and dynamic assessment
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Zone of Proximal Development (ZPD) and dynamic assessment* (verified via 10-item post-reading MCQ).
+  - **Part 07: Scaffolding, modeling, fading, and guided participation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Scaffolding, modeling, fading, and guided participation; Empirical evidence, operationalization, and real-world application of Scaffolding, modeling, fading, and guided participation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Scaffolding, modeling, fading, and guided participation* (verified via 10-item post-reading MCQ).
+  - **Part 08: Private speech as self-regulatory tool in early elementary classrooms**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Private speech as self-regulatory tool in early elementary classrooms; Empirical evidence, operationalization, and real-world application of Private speech as self-regulatory tool in early elementary classrooms
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Private speech as self-regulatory tool in early elementary classrooms* (verified via 10-item post-reading MCQ).
+  - **Part 09: Cognitive apprenticeship: modeling, coaching, articulation, reflection, exploration**
+    - *Topics:* Cognitive apprenticeship; Applied & methodological implications of cognitive apprenticeship
+    - *Subtopics:* modeling; coaching; articulation; reflection; exploration
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cognitive apprenticeship: modeling, coaching, articulation, reflection, exploration* (verified via 10-item post-reading MCQ).
+  - **Part 10: Language development: academic vocabulary, syntax, discourse**
+    - *Topics:* Language development; Applied & methodological implications of language development
+    - *Subtopics:* academic vocabulary; syntax; discourse
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Language development: academic vocabulary, syntax, discourse* (verified via 10-item post-reading MCQ).
+  - **Part 11: Executive function demands of classrooms (attention, inhibition, shifting, WM)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Executive function demands of classrooms (attention, inhibition, shifting, WM); Empirical evidence, operationalization, and real-world application of Executive function demands of classrooms (attention, inhibition, shifting, WM)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Executive function demands of classrooms (attention, inhibition, shifting, WM)* (verified via 10-item post-reading MCQ).
+  - **Part 12: Early numeracy and emergent literacy readiness predictors**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Early numeracy and emergent literacy readiness predictors; Empirical evidence, operationalization, and real-world application of Early numeracy and emergent literacy readiness predictors
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Early numeracy and emergent literacy readiness predictors* (verified via 10-item post-reading MCQ).
+  - **Part 13: Adolescent brain remodeling and secondary school engagement**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Adolescent brain remodeling and secondary school engagement; Empirical evidence, operationalization, and real-world application of Adolescent brain remodeling and secondary school engagement
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Adolescent brain remodeling and secondary school engagement* (verified via 10-item post-reading MCQ).
+  - **Part 14: Funds of knowledge (Moll) connecting home culture to curriculum**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Funds of knowledge (Moll) connecting home culture to curriculum; Empirical evidence, operationalization, and real-world application of Funds of knowledge (Moll) connecting home culture to curriculum
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Funds of knowledge (Moll) connecting home culture to curriculum* (verified via 10-item post-reading MCQ).
+  - **Part 15: Developmental appropriateness vs. challenging academic expectations**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Developmental appropriateness vs. challenging academic expectations; Empirical evidence, operationalization, and real-world application of Developmental appropriateness vs. challenging academic expectations
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Developmental appropriateness vs. challenging academic expectations* (verified via 10-item post-reading MCQ).
+  - **Part 16: Supporting multilingual learners' cognitive strengths**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Supporting multilingual learners' cognitive strengths; Empirical evidence, operationalization, and real-world application of Supporting multilingual learners' cognitive strengths
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Supporting multilingual learners' cognitive strengths* (verified via 10-item post-reading MCQ).
+  - **Part 17: Individual variability in developmental pace**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Individual variability in developmental pace; Empirical evidence, operationalization, and real-world application of Individual variability in developmental pace
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Individual variability in developmental pace* (verified via 10-item post-reading MCQ).
+
+### Unit 3: Personal, Social, and Moral Development in Schools
+- **Stage & Progression:** Stage 1 (Foundations, Development, and Behavioral/Cognitive Learning — Beginner / Foundations)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Personal, Social, and Moral Development in Schools* within Educational Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 2 and mastery of earlier Stage 1–1 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Personal, Social, and Moral Development in Schools* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world educational psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 2 (where applicable). Feeds directly into Unit 4.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Bronfenbrenner's bioecological model applied to schooling**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Bronfenbrenner's bioecological model applied to schooling; Empirical evidence, operationalization, and real-world application of Bronfenbrenner's bioecological model applied to schooling
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Bronfenbrenner's bioecological model applied to schooling* (verified via 10-item post-reading MCQ).
+  - **Part 02: Erikson's stages in school: initiative, industry vs. inferiority, identity**
+    - *Topics:* Erikson's stages in school; Applied & methodological implications of erikson's stages in school
+    - *Subtopics:* initiative; industry; . inferiority; identity
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Erikson's stages in school: initiative, industry vs. inferiority, identity* (verified via 10-item post-reading MCQ).
+  - **Part 03: Academic self-concept vs. global self-esteem (Marsh Big-Fish-Little-Pond effect)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Academic self-concept vs. global self-esteem (Marsh Big-Fish-Little-Pond effect); Empirical evidence, operationalization, and real-world application of Academic self-concept vs. global self-esteem (Marsh Big-Fish-Little-Pond effect)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Academic self-concept vs. global self-esteem (Marsh Big-Fish-Little-Pond effect)* (verified via 10-item post-reading MCQ).
+  - **Part 04: Identity development: ethnic-racial, gender, LGBTQ+ youth in schools**
+    - *Topics:* Identity development; Applied & methodological implications of identity development
+    - *Subtopics:* ethnic-racial; gender; LGBTQ+ youth in schools
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Identity development: ethnic-racial, gender, LGBTQ+ youth in schools* (verified via 10-item post-reading MCQ).
+  - **Part 05: Piaget, Kohlberg, and Gilligan on moral reasoning in classrooms**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Piaget, Kohlberg, and Gilligan on moral reasoning in classrooms; Empirical evidence, operationalization, and real-world application of Piaget, Kohlberg, and Gilligan on moral reasoning in classrooms
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Piaget, Kohlberg, and Gilligan on moral reasoning in classrooms* (verified via 10-item post-reading MCQ).
+  - **Part 06: Turiel's Social Domain Theory: moral vs. school-convention rules**
+    - *Topics:* Turiel's Social Domain Theory; Applied & methodological implications of turiel's social domain theory
+    - *Subtopics:* moral; . school-convention rules
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Turiel's Social Domain Theory: moral vs. school-convention rules* (verified via 10-item post-reading MCQ).
+  - **Part 07: Prosocial classroom climate and Social-Emotional Learning (CASEL 5)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Prosocial classroom climate and Social-Emotional Learning (CASEL 5); Empirical evidence, operationalization, and real-world application of Prosocial classroom climate and Social-Emotional Learning (CASEL 5)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Prosocial classroom climate and Social-Emotional Learning (CASEL 5)* (verified via 10-item post-reading MCQ).
+  - **Part 08: Peer sociometric status, rejection, and academic disengagement**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Peer sociometric status, rejection, and academic disengagement; Empirical evidence, operationalization, and real-world application of Peer sociometric status, rejection, and academic disengagement
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Peer sociometric status, rejection, and academic disengagement* (verified via 10-item post-reading MCQ).
+  - **Part 09: Friendship buffering against victimization and transition stress**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Friendship buffering against victimization and transition stress; Empirical evidence, operationalization, and real-world application of Friendship buffering against victimization and transition stress
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Friendship buffering against victimization and transition stress* (verified via 10-item post-reading MCQ).
+  - **Part 10: Bullying, cyberbullying, and whole-school prevention (KiVa, Olweus)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Bullying, cyberbullying, and whole-school prevention (KiVa, Olweus); Empirical evidence, operationalization, and real-world application of Bullying, cyberbullying, and whole-school prevention (KiVa, Olweus)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Bullying, cyberbullying, and whole-school prevention (KiVa, Olweus)* (verified via 10-item post-reading MCQ).
+  - **Part 11: Teacher-student relationships: warmth, structure, attachment security**
+    - *Topics:* Teacher-student relationships; Applied & methodological implications of teacher-student relationships
+    - *Subtopics:* warmth; structure; attachment security
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Teacher-student relationships: warmth, structure, attachment security* (verified via 10-item post-reading MCQ).
+  - **Part 12: Gender socialization and STEM stereotype effects**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Gender socialization and STEM stereotype effects; Empirical evidence, operationalization, and real-world application of Gender socialization and STEM stereotype effects
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Gender socialization and STEM stereotype effects* (verified via 10-item post-reading MCQ).
+  - **Part 13: Belonging uncertainty and values-affirmation classroom exercises**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Belonging uncertainty and values-affirmation classroom exercises; Empirical evidence, operationalization, and real-world application of Belonging uncertainty and values-affirmation classroom exercises
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Belonging uncertainty and values-affirmation classroom exercises* (verified via 10-item post-reading MCQ).
+  - **Part 14: Family-school partnerships: Epstein's six types of involvement**
+    - *Topics:* Family-school partnerships; Applied & methodological implications of family-school partnerships
+    - *Subtopics:* Epstein's six types of involvement; Empirical evidence and boundary conditions of family-school partnerships
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Family-school partnerships: Epstein's six types of involvement* (verified via 10-item post-reading MCQ).
+  - **Part 15: Overcoming barriers to low-income and immigrant family engagement**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Overcoming barriers to low-income and immigrant family engagement; Empirical evidence, operationalization, and real-world application of Overcoming barriers to low-income and immigrant family engagement
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Overcoming barriers to low-income and immigrant family engagement* (verified via 10-item post-reading MCQ).
+  - **Part 16: Supporting students experiencing homelessness, foster care, or trauma**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Supporting students experiencing homelessness, foster care, or trauma; Empirical evidence, operationalization, and real-world application of Supporting students experiencing homelessness, foster care, or trauma
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Supporting students experiencing homelessness, foster care, or trauma* (verified via 10-item post-reading MCQ).
+  - **Part 17: Character education vs. restorative school communities**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Character education vs. restorative school communities; Empirical evidence, operationalization, and real-world application of Character education vs. restorative school communities
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Character education vs. restorative school communities* (verified via 10-item post-reading MCQ).
+
+### Unit 4: Behavioral Views of Learning in Education
+- **Stage & Progression:** Stage 1 (Foundations, Development, and Behavioral/Cognitive Learning — Beginner / Foundations)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Behavioral Views of Learning in Education* within Educational Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 3 and mastery of earlier Stage 1–1 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Behavioral Views of Learning in Education* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world educational psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 3 (where applicable). Feeds directly into Unit 5.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Classical conditioning in schools: conditioned test anxiety and school phobia**
+    - *Topics:* Classical conditioning in schools; Applied & methodological implications of classical conditioning in schools
+    - *Subtopics:* conditioned test anxiety; school phobia
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Classical conditioning in schools: conditioned test anxiety and school phobia* (verified via 10-item post-reading MCQ).
+  - **Part 02: Counterconditioning and gradual exposure for school anxiety**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Counterconditioning and gradual exposure for school anxiety; Empirical evidence, operationalization, and real-world application of Counterconditioning and gradual exposure for school anxiety
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Counterconditioning and gradual exposure for school anxiety* (verified via 10-item post-reading MCQ).
+  - **Part 03: Operant conditioning: positive/negative reinforcement vs. presentation/removal punishment**
+    - *Topics:* Operant conditioning; Applied & methodological implications of operant conditioning
+    - *Subtopics:* positive/negative reinforcement; . presentation/removal punishment
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Operant conditioning: positive/negative reinforcement vs. presentation/removal punishment* (verified via 10-item post-reading MCQ).
+  - **Part 04: Effective praise: specific, process-oriented, contingent (vs. inflated person praise)**
+    - *Topics:* Effective praise; Applied & methodological implications of effective praise
+    - *Subtopics:* specific; process-oriented; contingent (; . inflated person praise)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Effective praise: specific, process-oriented, contingent (vs. inflated person praise)* (verified via 10-item post-reading MCQ).
+  - **Part 05: Schedules of reinforcement: continuous for acquisition, intermittent for persistence**
+    - *Topics:* Schedules of reinforcement; Applied & methodological implications of schedules of reinforcement
+    - *Subtopics:* continuous for acquisition; intermittent for persistence
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Schedules of reinforcement: continuous for acquisition, intermittent for persistence* (verified via 10-item post-reading MCQ).
+  - **Part 06: Shaping, task analysis, chaining, and prompting/fading**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Shaping, task analysis, chaining, and prompting/fading; Empirical evidence, operationalization, and real-world application of Shaping, task analysis, chaining, and prompting/fading
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Shaping, task analysis, chaining, and prompting/fading* (verified via 10-item post-reading MCQ).
+  - **Part 07: Premack principle ('Grandma's rule') in daily classroom routines**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Premack principle ('Grandma's rule') in daily classroom routines; Empirical evidence, operationalization, and real-world application of Premack principle ('Grandma's rule') in daily classroom routines
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Premack principle ('Grandma's rule') in daily classroom routines* (verified via 10-item post-reading MCQ).
+  - **Part 08: Token economies, group contingencies, and Good Behavior Game (GBG)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Token economies, group contingencies, and Good Behavior Game (GBG); Empirical evidence, operationalization, and real-world application of Token economies, group contingencies, and Good Behavior Game (GBG)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Token economies, group contingencies, and Good Behavior Game (GBG)* (verified via 10-item post-reading MCQ).
+  - **Part 09: Applied Behavior Analysis (ABA) and Functional Behavioral Assessment (FBA)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Applied Behavior Analysis (ABA) and Functional Behavioral Assessment (FBA); Empirical evidence, operationalization, and real-world application of Applied Behavior Analysis (ABA) and Functional Behavioral Assessment (FBA)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Applied Behavior Analysis (ABA) and Functional Behavioral Assessment (FBA)* (verified via 10-item post-reading MCQ).
+  - **Part 10: Identifying behavioral functions: escape, attention, tangible, sensory**
+    - *Topics:* Identifying behavioral functions; Applied & methodological implications of identifying behavioral functions
+    - *Subtopics:* escape; attention; tangible; sensory
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Identifying behavioral functions: escape, attention, tangible, sensory* (verified via 10-item post-reading MCQ).
+  - **Part 11: Positive Behavioral Interventions and Supports (PBIS): Tier 1–3**
+    - *Topics:* Positive Behavioral Interventions and Supports (PBIS); Applied & methodological implications of positive behavioral interventions and supports (pbis)
+    - *Subtopics:* Tier 1–3; Empirical evidence and boundary conditions of positive behavioral interventions and supports (pbis)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Positive Behavioral Interventions and Supports (PBIS): Tier 1–3* (verified via 10-item post-reading MCQ).
+  - **Part 12: Why exclusionary discipline (suspensions, zero tolerance) harms achievement & equity**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Why exclusionary discipline (suspensions, zero tolerance) harms achievement & equity; Empirical evidence, operationalization, and real-world application of Why exclusionary discipline (suspensions, zero tolerance) harms achievement & equity
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Why exclusionary discipline (suspensions, zero tolerance) harms achievement & equity* (verified via 10-item post-reading MCQ).
+  - **Part 13: Time-out and response cost when used sparingly and ethically**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Time-out and response cost when used sparingly and ethically; Empirical evidence, operationalization, and real-world application of Time-out and response cost when used sparingly and ethically
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Time-out and response cost when used sparingly and ethically* (verified via 10-item post-reading MCQ).
+  - **Part 14: Self-management and student self-monitoring**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Self-management and student self-monitoring; Empirical evidence, operationalization, and real-world application of Self-management and student self-monitoring
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Self-management and student self-monitoring* (verified via 10-item post-reading MCQ).
+  - **Part 15: Overjustification effect (Lepper): when extrinsic rewards undermine intrinsic interest**
+    - *Topics:* Overjustification effect (Lepper); Applied & methodological implications of overjustification effect (lepper)
+    - *Subtopics:* when extrinsic rewards undermine intrinsic interest; Empirical evidence and boundary conditions of overjustification effect (lepper)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Overjustification effect (Lepper): when extrinsic rewards undermine intrinsic interest* (verified via 10-item post-reading MCQ).
+  - **Part 16: Using rewards for boring/initial tasks while protecting autonomous choice**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Using rewards for boring/initial tasks while protecting autonomous choice; Empirical evidence, operationalization, and real-world application of Using rewards for boring/initial tasks while protecting autonomous choice
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Using rewards for boring/initial tasks while protecting autonomous choice* (verified via 10-item post-reading MCQ).
+  - **Part 17: Integrating behavioral precision with warm relationships**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Integrating behavioral precision with warm relationships; Empirical evidence, operationalization, and real-world application of Integrating behavioral precision with warm relationships
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Integrating behavioral precision with warm relationships* (verified via 10-item post-reading MCQ).
+
+### Unit 5: Cognitive Views of Learning and Information Processing
+- **Stage & Progression:** Stage 1 (Foundations, Development, and Behavioral/Cognitive Learning — Beginner / Foundations)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Cognitive Views of Learning and Information Processing* within Educational Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 4 and mastery of earlier Stage 1–1 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Cognitive Views of Learning and Information Processing* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world educational psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 4 (where applicable). Feeds directly into Unit 6.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Sensory memory, attention capture, and selective attention in classrooms**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Sensory memory, attention capture, and selective attention in classrooms; Empirical evidence, operationalization, and real-world application of Sensory memory, attention capture, and selective attention in classrooms
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sensory memory, attention capture, and selective attention in classrooms* (verified via 10-item post-reading MCQ).
+  - **Part 02: Working memory capacity limits (Cowan 4±1) during instruction**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Working memory capacity limits (Cowan 4±1) during instruction; Empirical evidence, operationalization, and real-world application of Working memory capacity limits (Cowan 4±1) during instruction
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Working memory capacity limits (Cowan 4±1) during instruction* (verified via 10-item post-reading MCQ).
+  - **Part 03: Sweller's Cognitive Load Theory: intrinsic, extraneous, germane load**
+    - *Topics:* Sweller's Cognitive Load Theory; Applied & methodological implications of sweller's cognitive load theory
+    - *Subtopics:* intrinsic; extraneous; germane load
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sweller's Cognitive Load Theory: intrinsic, extraneous, germane load* (verified via 10-item post-reading MCQ).
+  - **Part 04: Split-attention, redundancy, and modality effects in lesson design**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Split-attention, redundancy, and modality effects in lesson design; Empirical evidence, operationalization, and real-world application of Split-attention, redundancy, and modality effects in lesson design
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Split-attention, redundancy, and modality effects in lesson design* (verified via 10-item post-reading MCQ).
+  - **Part 05: Dual-Coding Theory (Paivio) and Mayer's multimedia principles**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Dual-Coding Theory (Paivio) and Mayer's multimedia principles; Empirical evidence, operationalization, and real-world application of Dual-Coding Theory (Paivio) and Mayer's multimedia principles
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Dual-Coding Theory (Paivio) and Mayer's multimedia principles* (verified via 10-item post-reading MCQ).
+  - **Part 06: Long-term memory schemas: declarative, procedural, conditional knowledge**
+    - *Topics:* Long-term memory schemas; Applied & methodological implications of long-term memory schemas
+    - *Subtopics:* declarative; procedural; conditional knowledge
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Long-term memory schemas: declarative, procedural, conditional knowledge* (verified via 10-item post-reading MCQ).
+  - **Part 07: Levels of processing, elaboration, organization, and self-explanation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Levels of processing, elaboration, organization, and self-explanation; Empirical evidence, operationalization, and real-world application of Levels of processing, elaboration, organization, and self-explanation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Levels of processing, elaboration, organization, and self-explanation* (verified via 10-item post-reading MCQ).
+  - **Part 08: Forgetting in school: interference, decay, retrieval cue mismatch**
+    - *Topics:* Forgetting in school; Applied & methodological implications of forgetting in school
+    - *Subtopics:* interference; decay; retrieval cue mismatch
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Forgetting in school: interference, decay, retrieval cue mismatch* (verified via 10-item post-reading MCQ).
+  - **Part 09: Desirable difficulties (Bjork): spacing effect vs. cramming**
+    - *Topics:* Desirable difficulties (Bjork); Applied & methodological implications of desirable difficulties (bjork)
+    - *Subtopics:* spacing effect; . cramming
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Desirable difficulties (Bjork): spacing effect vs. cramming* (verified via 10-item post-reading MCQ).
+  - **Part 10: Interleaving vs. blocked practice in math and category learning**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Interleaving vs. blocked practice in math and category learning; Empirical evidence, operationalization, and real-world application of Interleaving vs. blocked practice in math and category learning
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Interleaving vs. blocked practice in math and category learning* (verified via 10-item post-reading MCQ).
+  - **Part 11: Testing effect / retrieval practice (Roediger & Karpicke) low-stakes quizzing**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Testing effect / retrieval practice (Roediger & Karpicke) low-stakes quizzing; Empirical evidence, operationalization, and real-world application of Testing effect / retrieval practice (Roediger & Karpicke) low-stakes quizzing
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Testing effect / retrieval practice (Roediger & Karpicke) low-stakes quizzing* (verified via 10-item post-reading MCQ).
+  - **Part 12: Pre-testing effect and generation effect**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Pre-testing effect and generation effect; Empirical evidence, operationalization, and real-world application of Pre-testing effect and generation effect
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Pre-testing effect and generation effect* (verified via 10-item post-reading MCQ).
+  - **Part 13: Worked examples vs. unguided discovery (and expertise reversal effect)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Worked examples vs. unguided discovery (and expertise reversal effect); Empirical evidence, operationalization, and real-world application of Worked examples vs. unguided discovery (and expertise reversal effect)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Worked examples vs. unguided discovery (and expertise reversal effect)* (verified via 10-item post-reading MCQ).
+  - **Part 14: Note-taking strategies, graphic organizers, concept mapping**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Note-taking strategies, graphic organizers, concept mapping; Empirical evidence, operationalization, and real-world application of Note-taking strategies, graphic organizers, concept mapping
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Note-taking strategies, graphic organizers, concept mapping* (verified via 10-item post-reading MCQ).
+  - **Part 15: Sleep-dependent consolidation and homework spacing**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Sleep-dependent consolidation and homework spacing; Empirical evidence, operationalization, and real-world application of Sleep-dependent consolidation and homework spacing
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sleep-dependent consolidation and homework spacing* (verified via 10-item post-reading MCQ).
+  - **Part 16: Why rereading and highlighting create illusions of competence**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Why rereading and highlighting create illusions of competence; Empirical evidence, operationalization, and real-world application of Why rereading and highlighting create illusions of competence
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Why rereading and highlighting create illusions of competence* (verified via 10-item post-reading MCQ).
+  - **Part 17: Designing lessons aligned with human cognitive architecture**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Designing lessons aligned with human cognitive architecture; Empirical evidence, operationalization, and real-world application of Designing lessons aligned with human cognitive architecture
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Designing lessons aligned with human cognitive architecture* (verified via 10-item post-reading MCQ).
+
+### Unit 6: Complex Cognitive Processes and Metacognition
+- **Stage & Progression:** Stage 2 (Metacognition, Self-Regulation, Motivation, and Pedagogy — Beginner to intermediate / Conceptual Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Complex Cognitive Processes and Metacognition* within Educational Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 5 and mastery of earlier Stage 1–2 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Complex Cognitive Processes and Metacognition* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world educational psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 5 (where applicable). Feeds directly into Unit 7.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Metacognitive knowledge: declarative, procedural, conditional**
+    - *Topics:* Metacognitive knowledge; Applied & methodological implications of metacognitive knowledge
+    - *Subtopics:* declarative; procedural; conditional
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Metacognitive knowledge: declarative, procedural, conditional* (verified via 10-item post-reading MCQ).
+  - **Part 02: Metacognitive regulation: planning, monitoring, evaluating**
+    - *Topics:* Metacognitive regulation; Applied & methodological implications of metacognitive regulation
+    - *Subtopics:* planning; monitoring; evaluating
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Metacognitive regulation: planning, monitoring, evaluating* (verified via 10-item post-reading MCQ).
+  - **Part 03: Calibration accuracy: overconfidence vs. underconfidence in students**
+    - *Topics:* Calibration accuracy; Applied & methodological implications of calibration accuracy
+    - *Subtopics:* overconfidence; . underconfidence in students
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Calibration accuracy: overconfidence vs. underconfidence in students* (verified via 10-item post-reading MCQ).
+  - **Part 04: Teaching students to use self-testing to overcome fluency illusions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Teaching students to use self-testing to overcome fluency illusions; Empirical evidence, operationalization, and real-world application of Teaching students to use self-testing to overcome fluency illusions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Teaching students to use self-testing to overcome fluency illusions* (verified via 10-item post-reading MCQ).
+  - **Part 05: Concept learning: defining features, prototypes, exemplars, misconceptions**
+    - *Topics:* Concept learning; Applied & methodological implications of concept learning
+    - *Subtopics:* defining features; prototypes; exemplars; misconceptions
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Concept learning: defining features, prototypes, exemplars, misconceptions* (verified via 10-item post-reading MCQ).
+  - **Part 06: Conceptual change pedagogy: refutation texts and cognitive conflict**
+    - *Topics:* Conceptual change pedagogy; Applied & methodological implications of conceptual change pedagogy
+    - *Subtopics:* refutation texts; cognitive conflict
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Conceptual change pedagogy: refutation texts and cognitive conflict* (verified via 10-item post-reading MCQ).
+  - **Part 07: Problem-solving processes: representing, algorithms, heuristics, means-ends**
+    - *Topics:* Problem-solving processes; Applied & methodological implications of problem-solving processes
+    - *Subtopics:* representing; algorithms; heuristics; means-ends
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Problem-solving processes: representing, algorithms, heuristics, means-ends* (verified via 10-item post-reading MCQ).
+  - **Part 08: Overcoming functional fixedness and mental set in STEM**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Overcoming functional fixedness and mental set in STEM; Empirical evidence, operationalization, and real-world application of Overcoming functional fixedness and mental set in STEM
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Overcoming functional fixedness and mental set in STEM* (verified via 10-item post-reading MCQ).
+  - **Part 09: Transfer of learning: near vs. far, low-road vs. high-road (Salomon & Perkins)**
+    - *Topics:* Transfer of learning; Applied & methodological implications of transfer of learning
+    - *Subtopics:* near; . far; low-road; . high-road (Salomon & Perkins)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Transfer of learning: near vs. far, low-road vs. high-road (Salomon & Perkins)* (verified via 10-item post-reading MCQ).
+  - **Part 10: Teaching for transfer via varied contexts and abstract principle extraction**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Teaching for transfer via varied contexts and abstract principle extraction; Empirical evidence, operationalization, and real-world application of Teaching for transfer via varied contexts and abstract principle extraction
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Teaching for transfer via varied contexts and abstract principle extraction* (verified via 10-item post-reading MCQ).
+  - **Part 11: Critical thinking: argument evaluation, source credibility, lateral reading**
+    - *Topics:* Critical thinking; Applied & methodological implications of critical thinking
+    - *Subtopics:* argument evaluation; source credibility; lateral reading
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Critical thinking: argument evaluation, source credibility, lateral reading* (verified via 10-item post-reading MCQ).
+  - **Part 12: Epistemic cognition: absolutist -> multiplist -> evaluativist (Kuhn)**
+    - *Topics:* Epistemic cognition; Applied & methodological implications of epistemic cognition
+    - *Subtopics:* absolutist -> multiplist -> evaluativist (Kuhn); Empirical evidence and boundary conditions of epistemic cognition
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Epistemic cognition: absolutist -> multiplist -> evaluativist (Kuhn)* (verified via 10-item post-reading MCQ).
+  - **Part 13: Creative thinking in schools: divergent production, constraints, incubation**
+    - *Topics:* Creative thinking in schools; Applied & methodological implications of creative thinking in schools
+    - *Subtopics:* divergent production; constraints; incubation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Creative thinking in schools: divergent production, constraints, incubation* (verified via 10-item post-reading MCQ).
+  - **Part 14: Reading comprehension strategies: predicting, questioning, clarifying, summarizing**
+    - *Topics:* Reading comprehension strategies; Applied & methodological implications of reading comprehension strategies
+    - *Subtopics:* predicting; questioning; clarifying; summarizing
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Reading comprehension strategies: predicting, questioning, clarifying, summarizing* (verified via 10-item post-reading MCQ).
+  - **Part 15: Metacognitive prompts in problem solving (Polya's 4 steps)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Metacognitive prompts in problem solving (Polya's 4 steps); Empirical evidence, operationalization, and real-world application of Metacognitive prompts in problem solving (Polya's 4 steps)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Metacognitive prompts in problem solving (Polya's 4 steps)* (verified via 10-item post-reading MCQ).
+  - **Part 16: Individual differences in metacognitive skill**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Individual differences in metacognitive skill; Empirical evidence, operationalization, and real-world application of Individual differences in metacognitive skill
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Individual differences in metacognitive skill* (verified via 10-item post-reading MCQ).
+  - **Part 17: Assessing metacognition beyond self-report questionnaires**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Assessing metacognition beyond self-report questionnaires; Empirical evidence, operationalization, and real-world application of Assessing metacognition beyond self-report questionnaires
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Assessing metacognition beyond self-report questionnaires* (verified via 10-item post-reading MCQ).
+
+### Unit 7: Social Cognitive Theory and Self-Regulated Learning
+- **Stage & Progression:** Stage 2 (Metacognition, Self-Regulation, Motivation, and Pedagogy — Beginner to intermediate / Conceptual Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Social Cognitive Theory and Self-Regulated Learning* within Educational Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 6 and mastery of earlier Stage 1–2 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Social Cognitive Theory and Self-Regulated Learning* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world educational psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 6 (where applicable). Feeds directly into Unit 8.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Bandura's triadic reciprocal determinism in classrooms**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Bandura's triadic reciprocal determinism in classrooms; Empirical evidence, operationalization, and real-world application of Bandura's triadic reciprocal determinism in classrooms
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Bandura's triadic reciprocal determinism in classrooms* (verified via 10-item post-reading MCQ).
+  - **Part 02: Observational learning: attention, retention, production, motivation**
+    - *Topics:* Observational learning; Applied & methodological implications of observational learning
+    - *Subtopics:* attention; retention; production; motivation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Observational learning: attention, retention, production, motivation* (verified via 10-item post-reading MCQ).
+  - **Part 03: Peer models vs. mastery models (coping models outperform!)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Peer models vs. mastery models (coping models outperform!); Empirical evidence, operationalization, and real-world application of Peer models vs. mastery models (coping models outperform!)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Peer models vs. mastery models (coping models outperform!)* (verified via 10-item post-reading MCQ).
+  - **Part 04: Academic self-efficacy: mastery, vicarious, social persuasion, physiological**
+    - *Topics:* Academic self-efficacy; Applied & methodological implications of academic self-efficacy
+    - *Subtopics:* mastery; vicarious; social persuasion; physiological
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Academic self-efficacy: mastery, vicarious, social persuasion, physiological* (verified via 10-item post-reading MCQ).
+  - **Part 05: Self-efficacy vs. self-concept vs. outcome expectations**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Self-efficacy vs. self-concept vs. outcome expectations; Empirical evidence, operationalization, and real-world application of Self-efficacy vs. self-concept vs. outcome expectations
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Self-efficacy vs. self-concept vs. outcome expectations* (verified via 10-item post-reading MCQ).
+  - **Part 06: Teacher collective efficacy driving school-wide gains**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Teacher collective efficacy driving school-wide gains; Empirical evidence, operationalization, and real-world application of Teacher collective efficacy driving school-wide gains
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Teacher collective efficacy driving school-wide gains* (verified via 10-item post-reading MCQ).
+  - **Part 07: Zimmerman's cyclical Self-Regulated Learning (SRL): forethought, performance, self-reflection**
+    - *Topics:* Zimmerman's cyclical Self-Regulated Learning (SRL); Applied & methodological implications of zimmerman's cyclical self-regulated learning (srl)
+    - *Subtopics:* forethought; performance; self-reflection
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Zimmerman's cyclical Self-Regulated Learning (SRL): forethought, performance, self-reflection* (verified via 10-item post-reading MCQ).
+  - **Part 08: Winne and Hadwin's COPES model of SRL**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Winne and Hadwin's COPES model of SRL; Empirical evidence, operationalization, and real-world application of Winne and Hadwin's COPES model of SRL
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Winne and Hadwin's COPES model of SRL* (verified via 10-item post-reading MCQ).
+  - **Part 09: Goal setting: proximal subgoals, specific, process vs. outcome goals**
+    - *Topics:* Goal setting; Applied & methodological implications of goal setting
+    - *Subtopics:* proximal subgoals; specific; process; . outcome goals
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Goal setting: proximal subgoals, specific, process vs. outcome goals* (verified via 10-item post-reading MCQ).
+  - **Part 10: Time management, study environment structuring, volitional control**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Time management, study environment structuring, volitional control; Empirical evidence, operationalization, and real-world application of Time management, study environment structuring, volitional control
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Time management, study environment structuring, volitional control* (verified via 10-item post-reading MCQ).
+  - **Part 11: Academic procrastination: emotion regulation vs. time deficit**
+    - *Topics:* Academic procrastination; Applied & methodological implications of academic procrastination
+    - *Subtopics:* emotion regulation; . time deficit
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Academic procrastination: emotion regulation vs. time deficit* (verified via 10-item post-reading MCQ).
+  - **Part 12: Help-seeking: adaptive/instrumental vs. executive/avoidant**
+    - *Topics:* Help-seeking; Applied & methodological implications of help-seeking
+    - *Subtopics:* adaptive/instrumental; . executive/avoidant
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Help-seeking: adaptive/instrumental vs. executive/avoidant* (verified via 10-item post-reading MCQ).
+  - **Part 13: Self-monitoring checklists, rubrics, and learning journals**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Self-monitoring checklists, rubrics, and learning journals; Empirical evidence, operationalization, and real-world application of Self-monitoring checklists, rubrics, and learning journals
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Self-monitoring checklists, rubrics, and learning journals* (verified via 10-item post-reading MCQ).
+  - **Part 14: Co-regulation (teacher-student) and socially shared regulation (SSRL) in groups**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Co-regulation (teacher-student) and socially shared regulation (SSRL) in groups; Empirical evidence, operationalization, and real-world application of Co-regulation (teacher-student) and socially shared regulation (SSRL) in groups
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Co-regulation (teacher-student) and socially shared regulation (SSRL) in groups* (verified via 10-item post-reading MCQ).
+  - **Part 15: Teaching SRL explicitly across K–12 and higher education**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Teaching SRL explicitly across K–12 and higher education; Empirical evidence, operationalization, and real-world application of Teaching SRL explicitly across K–12 and higher education
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Teaching SRL explicitly across K–12 and higher education* (verified via 10-item post-reading MCQ).
+  - **Part 16: Digital SRL scaffolds and prompts**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Digital SRL scaffolds and prompts; Empirical evidence, operationalization, and real-world application of Digital SRL scaffolds and prompts
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Digital SRL scaffolds and prompts* (verified via 10-item post-reading MCQ).
+  - **Part 17: Measuring SRL with trace logs and think-alouds**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Measuring SRL with trace logs and think-alouds; Empirical evidence, operationalization, and real-world application of Measuring SRL with trace logs and think-alouds
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Measuring SRL with trace logs and think-alouds* (verified via 10-item post-reading MCQ).
+
+### Unit 8: Motivation in Learning and Teaching
+- **Stage & Progression:** Stage 2 (Metacognition, Self-Regulation, Motivation, and Pedagogy — Beginner to intermediate / Conceptual Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Motivation in Learning and Teaching* within Educational Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 7 and mastery of earlier Stage 1–2 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Motivation in Learning and Teaching* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world educational psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 7 (where applicable). Feeds directly into Unit 9.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Intrinsic vs. extrinsic motivation and Self-Determination Theory (Deci & Ryan)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Intrinsic vs. extrinsic motivation and Self-Determination Theory (Deci & Ryan); Empirical evidence, operationalization, and real-world application of Intrinsic vs. extrinsic motivation and Self-Determination Theory (Deci & Ryan)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Intrinsic vs. extrinsic motivation and Self-Determination Theory (Deci & Ryan)* (verified via 10-item post-reading MCQ).
+  - **Part 02: Fulfilling autonomy, competence, and relatedness in classrooms**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Fulfilling autonomy, competence, and relatedness in classrooms; Empirical evidence, operationalization, and real-world application of Fulfilling autonomy, competence, and relatedness in classrooms
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Fulfilling autonomy, competence, and relatedness in classrooms* (verified via 10-item post-reading MCQ).
+  - **Part 03: Autonomy-supportive vs. controlling teaching behaviors (Reeve)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Autonomy-supportive vs. controlling teaching behaviors (Reeve); Empirical evidence, operationalization, and real-world application of Autonomy-supportive vs. controlling teaching behaviors (Reeve)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Autonomy-supportive vs. controlling teaching behaviors (Reeve)* (verified via 10-item post-reading MCQ).
+  - **Part 04: Expectancy-Value Theory (Eccles & Wigfield): attainment, intrinsic, utility, cost**
+    - *Topics:* Expectancy-Value Theory (Eccles & Wigfield); Applied & methodological implications of expectancy-value theory (eccles & wigfield)
+    - *Subtopics:* attainment; intrinsic; utility; cost
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Expectancy-Value Theory (Eccles & Wigfield): attainment, intrinsic, utility, cost* (verified via 10-item post-reading MCQ).
+  - **Part 05: Utility-value interventions connecting coursework to students' lives (Harackiewicz)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Utility-value interventions connecting coursework to students' lives (Harackiewicz); Empirical evidence, operationalization, and real-world application of Utility-value interventions connecting coursework to students' lives (Harackiewicz)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Utility-value interventions connecting coursework to students' lives (Harackiewicz)* (verified via 10-item post-reading MCQ).
+  - **Part 06: Weiner's Attribution Theory: locus, stability, controllability**
+    - *Topics:* Weiner's Attribution Theory; Applied & methodological implications of weiner's attribution theory
+    - *Subtopics:* locus; stability; controllability
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Weiner's Attribution Theory: locus, stability, controllability* (verified via 10-item post-reading MCQ).
+  - **Part 07: Learned helplessness vs. mastery orientation (Dweck)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Learned helplessness vs. mastery orientation (Dweck); Empirical evidence, operationalization, and real-world application of Learned helplessness vs. mastery orientation (Dweck)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Learned helplessness vs. mastery orientation (Dweck)* (verified via 10-item post-reading MCQ).
+  - **Part 08: Implicit theories of intelligence: growth vs. fixed mindset (nuances & heterogeneity)**
+    - *Topics:* Implicit theories of intelligence; Applied & methodological implications of implicit theories of intelligence
+    - *Subtopics:* growth; . fixed mindset (nuances & heterogeneity)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Implicit theories of intelligence: growth vs. fixed mindset (nuances & heterogeneity)* (verified via 10-item post-reading MCQ).
+  - **Part 09: Achievement Goal Theory: mastery-approach, mastery-avoidance, performance-approach, performance-avoidance**
+    - *Topics:* Achievement Goal Theory; Applied & methodological implications of achievement goal theory
+    - *Subtopics:* mastery-approach; mastery-avoidance; performance-approach; performance-avoidance
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Achievement Goal Theory: mastery-approach, mastery-avoidance, performance-approach, performance-avoidance* (verified via 10-item post-reading MCQ).
+  - **Part 10: Classroom goal structures: TARGET framework (Task, Authority, Recognition, Grouping, Evaluation, Time)**
+    - *Topics:* Classroom goal structures; Applied & methodological implications of classroom goal structures
+    - *Subtopics:* TARGET framework (Task; Authority; Recognition; Grouping; Evaluation; Time)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Classroom goal structures: TARGET framework (Task, Authority, Recognition, Grouping, Evaluation, Time)* (verified via 10-item post-reading MCQ).
+  - **Part 11: Interest development (Hidi & Renninger): triggered situational to well-developed individual**
+    - *Topics:* Interest development (Hidi & Renninger); Applied & methodological implications of interest development (hidi & renninger)
+    - *Subtopics:* triggered situational to well-developed individual; Empirical evidence and boundary conditions of interest development (hidi & renninger)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Interest development (Hidi & Renninger): triggered situational to well-developed individual* (verified via 10-item post-reading MCQ).
+  - **Part 12: Flow theory (Csikszentmihalyi) and optimal challenge-skill balance**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Flow theory (Csikszentmihalyi) and optimal challenge-skill balance; Empirical evidence, operationalization, and real-world application of Flow theory (Csikszentmihalyi) and optimal challenge-skill balance
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Flow theory (Csikszentmihalyi) and optimal challenge-skill balance* (verified via 10-item post-reading MCQ).
+  - **Part 13: Academic emotions: enjoyment, boredom, anxiety, shame (Pekrun)**
+    - *Topics:* Academic emotions; Applied & methodological implications of academic emotions
+    - *Subtopics:* enjoyment; boredom; anxiety; shame (Pekrun)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Academic emotions: enjoyment, boredom, anxiety, shame (Pekrun)* (verified via 10-item post-reading MCQ).
+  - **Part 14: Test anxiety: cognitive worry interference vs. study-skills deficit**
+    - *Topics:* Test anxiety; Applied & methodological implications of test anxiety
+    - *Subtopics:* cognitive worry interference; . study-skills deficit
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Test anxiety: cognitive worry interference vs. study-skills deficit* (verified via 10-item post-reading MCQ).
+  - **Part 15: Motivating reluctant and disengaged learners**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Motivating reluctant and disengaged learners; Empirical evidence, operationalization, and real-world application of Motivating reluctant and disengaged learners
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Motivating reluctant and disengaged learners* (verified via 10-item post-reading MCQ).
+  - **Part 16: Cultural dimensions of academic motivation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cultural dimensions of academic motivation; Empirical evidence, operationalization, and real-world application of Cultural dimensions of academic motivation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cultural dimensions of academic motivation* (verified via 10-item post-reading MCQ).
+  - **Part 17: Integrating motivation with cognitive strategy instruction**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Integrating motivation with cognitive strategy instruction; Empirical evidence, operationalization, and real-world application of Integrating motivation with cognitive strategy instruction
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Integrating motivation with cognitive strategy instruction* (verified via 10-item post-reading MCQ).
+
+### Unit 9: Instructional Design and Teaching Strategies
+- **Stage & Progression:** Stage 2 (Metacognition, Self-Regulation, Motivation, and Pedagogy — Beginner to intermediate / Conceptual Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Instructional Design and Teaching Strategies* within Educational Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 8 and mastery of earlier Stage 1–2 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Instructional Design and Teaching Strategies* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world educational psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 8 (where applicable). Feeds directly into Unit 10.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Bloom's Revised Taxonomy (remember to create x knowledge dimensions)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Bloom's Revised Taxonomy (remember to create x knowledge dimensions); Empirical evidence, operationalization, and real-world application of Bloom's Revised Taxonomy (remember to create x knowledge dimensions)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Bloom's Revised Taxonomy (remember to create x knowledge dimensions)* (verified via 10-item post-reading MCQ).
+  - **Part 02: Webb's Depth of Knowledge (DOK 1–4)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Webb's Depth of Knowledge (DOK 1–4); Empirical evidence, operationalization, and real-world application of Webb's Depth of Knowledge (DOK 1–4)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Webb's Depth of Knowledge (DOK 1–4)* (verified via 10-item post-reading MCQ).
+  - **Part 03: Backward Design (Wiggins & McTighe): desired results -> evidence -> learning plan**
+    - *Topics:* Backward Design (Wiggins & McTighe); Applied & methodological implications of backward design (wiggins & mctighe)
+    - *Subtopics:* desired results -> evidence -> learning plan; Empirical evidence and boundary conditions of backward design (wiggins & mctighe)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Backward Design (Wiggins & McTighe): desired results -> evidence -> learning plan* (verified via 10-item post-reading MCQ).
+  - **Part 04: Direct / Explicit Instruction (Rosenshine's 10 Principles)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Direct / Explicit Instruction (Rosenshine's 10 Principles); Empirical evidence, operationalization, and real-world application of Direct / Explicit Instruction (Rosenshine's 10 Principles)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Direct / Explicit Instruction (Rosenshine's 10 Principles)* (verified via 10-item post-reading MCQ).
+  - **Part 05: Guided inquiry, discovery learning, and Problem-Based Learning (Kirschner et al. debate)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Guided inquiry, discovery learning, and Problem-Based Learning (Kirschner et al. debate); Empirical evidence, operationalization, and real-world application of Guided inquiry, discovery learning, and Problem-Based Learning (Kirschner et al. debate)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Guided inquiry, discovery learning, and Problem-Based Learning (Kirschner et al. debate)* (verified via 10-item post-reading MCQ).
+  - **Part 06: Productive failure (Kapur): struggle first, consolidate second**
+    - *Topics:* Productive failure (Kapur); Applied & methodological implications of productive failure (kapur)
+    - *Subtopics:* struggle first; consolidate second
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Productive failure (Kapur): struggle first, consolidate second* (verified via 10-item post-reading MCQ).
+  - **Part 07: Cooperative learning (Johnson & Johnson, Slavin): positive interdependence + individual accountability**
+    - *Topics:* Cooperative learning (Johnson & Johnson, Slavin); Applied & methodological implications of cooperative learning (johnson & johnson, slavin)
+    - *Subtopics:* positive interdependence + individual accountability; Empirical evidence and boundary conditions of cooperative learning (johnson & johnson, slavin)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cooperative learning (Johnson & Johnson, Slavin): positive interdependence + individual accountability* (verified via 10-item post-reading MCQ).
+  - **Part 08: Jigsaw classroom, Reciprocal Teaching (Palincsar & Brown), Peer-Assisted Learning (PALS)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Jigsaw classroom, Reciprocal Teaching (Palincsar & Brown), Peer-Assisted Learning (PALS); Empirical evidence, operationalization, and real-world application of Jigsaw classroom, Reciprocal Teaching (Palincsar & Brown), Peer-Assisted Learning (PALS)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Jigsaw classroom, Reciprocal Teaching (Palincsar & Brown), Peer-Assisted Learning (PALS)* (verified via 10-item post-reading MCQ).
+  - **Part 09: Differentiated instruction: content, process, product, readiness**
+    - *Topics:* Differentiated instruction; Applied & methodological implications of differentiated instruction
+    - *Subtopics:* content; process; product; readiness
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Differentiated instruction: content, process, product, readiness* (verified via 10-item post-reading MCQ).
+  - **Part 10: Universal Design for Learning (UDL): multiple means of engagement, representation, action**
+    - *Topics:* Universal Design for Learning (UDL); Applied & methodological implications of universal design for learning (udl)
+    - *Subtopics:* multiple means of engagement; representation; action
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Universal Design for Learning (UDL): multiple means of engagement, representation, action* (verified via 10-item post-reading MCQ).
+  - **Part 11: Mastery learning (Bloom) and competency-based progression**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Mastery learning (Bloom) and competency-based progression; Empirical evidence, operationalization, and real-world application of Mastery learning (Bloom) and competency-based progression
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mastery learning (Bloom) and competency-based progression* (verified via 10-item post-reading MCQ).
+  - **Part 12: Flipped classroom meta-analytic evidence**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Flipped classroom meta-analytic evidence; Empirical evidence, operationalization, and real-world application of Flipped classroom meta-analytic evidence
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Flipped classroom meta-analytic evidence* (verified via 10-item post-reading MCQ).
+  - **Part 13: Formative feedback (Hattie & Timperley): feed up, feed back, feed forward**
+    - *Topics:* Formative feedback (Hattie & Timperley); Applied & methodological implications of formative feedback (hattie & timperley)
+    - *Subtopics:* feed up; feed back; feed forward
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Formative feedback (Hattie & Timperley): feed up, feed back, feed forward* (verified via 10-item post-reading MCQ).
+  - **Part 14: Questioning techniques: wait time (Rowe), cold-calling, think-pair-share**
+    - *Topics:* Questioning techniques; Applied & methodological implications of questioning techniques
+    - *Subtopics:* wait time (Rowe); cold-calling; think-pair-share
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Questioning techniques: wait time (Rowe), cold-calling, think-pair-share* (verified via 10-item post-reading MCQ).
+  - **Part 15: Worked examples, scaffolding, and gradual release of responsibility ('I do, we do, you do')**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Worked examples, scaffolding, and gradual release of responsibility ('I do, we do, you do'); Empirical evidence, operationalization, and real-world application of Worked examples, scaffolding, and gradual release of responsibility ('I do, we do, you do')
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Worked examples, scaffolding, and gradual release of responsibility ('I do, we do, you do')* (verified via 10-item post-reading MCQ).
+  - **Part 16: Homework research: optimal duration by grade and quality**
+    - *Topics:* Homework research; Applied & methodological implications of homework research
+    - *Subtopics:* optimal duration by grade; quality
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Homework research: optimal duration by grade and quality* (verified via 10-item post-reading MCQ).
+  - **Part 17: Aligning objectives, instruction, and assessment**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Aligning objectives, instruction, and assessment; Empirical evidence, operationalization, and real-world application of Aligning objectives, instruction, and assessment
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Aligning objectives, instruction, and assessment* (verified via 10-item post-reading MCQ).
+
+### Unit 10: Classroom Management and Learning Environments
+- **Stage & Progression:** Stage 2 (Metacognition, Self-Regulation, Motivation, and Pedagogy — Beginner to intermediate / Conceptual Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Classroom Management and Learning Environments* within Educational Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 9 and mastery of earlier Stage 1–2 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Classroom Management and Learning Environments* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world educational psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 9 (where applicable). Feeds directly into Unit 11.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Preventive vs. reactive discipline (Kounin: withitness, overlapping, momentum, smoothness)**
+    - *Topics:* Preventive vs. reactive discipline (Kounin; Applied & methodological implications of preventive vs. reactive discipline (kounin
+    - *Subtopics:* withitness; overlapping; momentum; smoothness)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Preventive vs. reactive discipline (Kounin: withitness, overlapping, momentum, smoothness)* (verified via 10-item post-reading MCQ).
+  - **Part 02: Establishing clear expectations, routines, and positive norms in week 1**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Establishing clear expectations, routines, and positive norms in week 1; Empirical evidence, operationalization, and real-world application of Establishing clear expectations, routines, and positive norms in week 1
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Establishing clear expectations, routines, and positive norms in week 1* (verified via 10-item post-reading MCQ).
+  - **Part 03: Physical classroom arrangement and sightlines**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Physical classroom arrangement and sightlines; Empirical evidence, operationalization, and real-world application of Physical classroom arrangement and sightlines
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Physical classroom arrangement and sightlines* (verified via 10-item post-reading MCQ).
+  - **Part 04: Authoritative ('warm demander') classroom management style**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Authoritative ('warm demander') classroom management style; Empirical evidence, operationalization, and real-world application of Authoritative ('warm demander') classroom management style
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Authoritative ('warm demander') classroom management style* (verified via 10-item post-reading MCQ).
+  - **Part 05: Culturally responsive classroom management (Weinstein)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Culturally responsive classroom management (Weinstein); Empirical evidence, operationalization, and real-world application of Culturally responsive classroom management (Weinstein)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Culturally responsive classroom management (Weinstein)* (verified via 10-item post-reading MCQ).
+  - **Part 06: Managing transitions, wait time, and instructional momentum**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Managing transitions, wait time, and instructional momentum; Empirical evidence, operationalization, and real-world application of Managing transitions, wait time, and instructional momentum
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Managing transitions, wait time, and instructional momentum* (verified via 10-item post-reading MCQ).
+  - **Part 07: Nonverbal cues, proximity, and low-key redirections**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Nonverbal cues, proximity, and low-key redirections; Empirical evidence, operationalization, and real-world application of Nonverbal cues, proximity, and low-key redirections
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Nonverbal cues, proximity, and low-key redirections* (verified via 10-item post-reading MCQ).
+  - **Part 08: De-escalation of emotional/behavioral outbursts without public power struggles**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of De-escalation of emotional/behavioral outbursts without public power struggles; Empirical evidence, operationalization, and real-world application of De-escalation of emotional/behavioral outbursts without public power struggles
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *De-escalation of emotional/behavioral outbursts without public power struggles* (verified via 10-item post-reading MCQ).
+  - **Part 09: Restorative practices: affective statements, restorative circles, repair**
+    - *Topics:* Restorative practices; Applied & methodological implications of restorative practices
+    - *Subtopics:* affective statements; restorative circles; repair
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Restorative practices: affective statements, restorative circles, repair* (verified via 10-item post-reading MCQ).
+  - **Part 10: Addressing chronic absenteeism and truancy**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Addressing chronic absenteeism and truancy; Empirical evidence, operationalization, and real-world application of Addressing chronic absenteeism and truancy
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Addressing chronic absenteeism and truancy* (verified via 10-item post-reading MCQ).
+  - **Part 11: Trauma-informed classroom practices and predictability**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Trauma-informed classroom practices and predictability; Empirical evidence, operationalization, and real-world application of Trauma-informed classroom practices and predictability
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Trauma-informed classroom practices and predictability* (verified via 10-item post-reading MCQ).
+  - **Part 12: Structuring equitable group roles to prevent status domination**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Structuring equitable group roles to prevent status domination; Empirical evidence, operationalization, and real-world application of Structuring equitable group roles to prevent status domination
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Structuring equitable group roles to prevent status domination* (verified via 10-item post-reading MCQ).
+  - **Part 13: Collaborating with families on behavior supports**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Collaborating with families on behavior supports; Empirical evidence, operationalization, and real-world application of Collaborating with families on behavior supports
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Collaborating with families on behavior supports* (verified via 10-item post-reading MCQ).
+  - **Part 14: Preventing implicit racial/gender bias in office discipline referrals**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Preventing implicit racial/gender bias in office discipline referrals; Empirical evidence, operationalization, and real-world application of Preventing implicit racial/gender bias in office discipline referrals
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Preventing implicit racial/gender bias in office discipline referrals* (verified via 10-item post-reading MCQ).
+  - **Part 15: Teacher stress, emotional regulation, and burnout prevention**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Teacher stress, emotional regulation, and burnout prevention; Empirical evidence, operationalization, and real-world application of Teacher stress, emotional regulation, and burnout prevention
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Teacher stress, emotional regulation, and burnout prevention* (verified via 10-item post-reading MCQ).
+  - **Part 16: School-wide climate alignment (PBIS + SEL)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of School-wide climate alignment (PBIS + SEL); Empirical evidence, operationalization, and real-world application of School-wide climate alignment (PBIS + SEL)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *School-wide climate alignment (PBIS + SEL)* (verified via 10-item post-reading MCQ).
+  - **Part 17: Balancing classroom order with student voice and autonomy**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Balancing classroom order with student voice and autonomy; Empirical evidence, operationalization, and real-world application of Balancing classroom order with student voice and autonomy
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Balancing classroom order with student voice and autonomy* (verified via 10-item post-reading MCQ).
+
+### Unit 11: Learner Differences: Intelligence, Creativity, and Giftedness
+- **Stage & Progression:** Stage 3 (Learner Diversity, Domain Learning, Assessment, and EdTech — Intermediate / Technical Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Learner Differences: Intelligence, Creativity, and Giftedness* within Educational Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 10 and mastery of earlier Stage 2–3 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Learner Differences: Intelligence, Creativity, and Giftedness* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world educational psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 10 (where applicable). Feeds directly into Unit 12.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Psychometric intelligence: CHC hierarchy (Gf, Gc, Gv, Ga, Gs, Gwm)**
+    - *Topics:* Psychometric intelligence; Applied & methodological implications of psychometric intelligence
+    - *Subtopics:* CHC hierarchy (Gf; Gc; Gv; Ga; Gs; Gwm)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Psychometric intelligence: CHC hierarchy (Gf, Gc, Gv, Ga, Gs, Gwm)* (verified via 10-item post-reading MCQ).
+  - **Part 02: Gardner's Multiple Intelligences vs. Sternberg's Triarchic/Successful Intelligence**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Gardner's Multiple Intelligences vs. Sternberg's Triarchic/Successful Intelligence; Empirical evidence, operationalization, and real-world application of Gardner's Multiple Intelligences vs. Sternberg's Triarchic/Successful Intelligence
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Gardner's Multiple Intelligences vs. Sternberg's Triarchic/Successful Intelligence* (verified via 10-item post-reading MCQ).
+  - **Part 03: Scientific consensus on g vs. MI educational popularity**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Scientific consensus on g vs. MI educational popularity; Empirical evidence, operationalization, and real-world application of Scientific consensus on g vs. MI educational popularity
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Scientific consensus on g vs. MI educational popularity* (verified via 10-item post-reading MCQ).
+  - **Part 04: Debunking VARK learning styles: Pashler et al. meshing-hypothesis review**
+    - *Topics:* Debunking VARK learning styles; Applied & methodological implications of debunking vark learning styles
+    - *Subtopics:* Pashler et al. meshing-hypothesis review; Empirical evidence and boundary conditions of debunking vark learning styles
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Debunking VARK learning styles: Pashler et al. meshing-hypothesis review* (verified via 10-item post-reading MCQ).
+  - **Part 05: Multimodal teaching vs. pigeonholing students by 'style'**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Multimodal teaching vs. pigeonholing students by 'style'; Empirical evidence, operationalization, and real-world application of Multimodal teaching vs. pigeonholing students by 'style'
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Multimodal teaching vs. pigeonholing students by 'style'* (verified via 10-item post-reading MCQ).
+  - **Part 06: Aptitude-Treatment Interaction (ATI — Cronbach & Snow) research**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Aptitude-Treatment Interaction (ATI — Cronbach & Snow) research; Empirical evidence, operationalization, and real-world application of Aptitude-Treatment Interaction (ATI — Cronbach & Snow) research
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Aptitude-Treatment Interaction (ATI — Cronbach & Snow) research* (verified via 10-item post-reading MCQ).
+  - **Part 07: Giftedness identification: multidimensional vs. single-IQ cutoffs**
+    - *Topics:* Giftedness identification; Applied & methodological implications of giftedness identification
+    - *Subtopics:* multidimensional; . single-IQ cutoffs
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Giftedness identification: multidimensional vs. single-IQ cutoffs* (verified via 10-item post-reading MCQ).
+  - **Part 08: Acceleration (grade skipping, subject acceleration) vs. enrichment evidence**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Acceleration (grade skipping, subject acceleration) vs. enrichment evidence; Empirical evidence, operationalization, and real-world application of Acceleration (grade skipping, subject acceleration) vs. enrichment evidence
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Acceleration (grade skipping, subject acceleration) vs. enrichment evidence* (verified via 10-item post-reading MCQ).
+  - **Part 09: Twice-exceptional (2e) learners: giftedness + ADHD, dyslexia, or ASD**
+    - *Topics:* Twice-exceptional (2e) learners; Applied & methodological implications of twice-exceptional (2e) learners
+    - *Subtopics:* giftedness + ADHD; dyslexia; or ASD
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Twice-exceptional (2e) learners: giftedness + ADHD, dyslexia, or ASD* (verified via 10-item post-reading MCQ).
+  - **Part 10: Equity in gifted education: universal screening & local norms**
+    - *Topics:* Equity in gifted education; Applied & methodological implications of equity in gifted education
+    - *Subtopics:* universal screening & local norms; Empirical evidence and boundary conditions of equity in gifted education
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Equity in gifted education: universal screening & local norms* (verified via 10-item post-reading MCQ).
+  - **Part 11: Creativity in classrooms: divergent thinking, Torrance tests, Amabile's model**
+    - *Topics:* Creativity in classrooms; Applied & methodological implications of creativity in classrooms
+    - *Subtopics:* divergent thinking; Torrance tests; Amabile's model
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Creativity in classrooms: divergent thinking, Torrance tests, Amabile's model* (verified via 10-item post-reading MCQ).
+  - **Part 12: Teaching creative problem solving without sacrificing domain knowledge**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Teaching creative problem solving without sacrificing domain knowledge; Empirical evidence, operationalization, and real-world application of Teaching creative problem solving without sacrificing domain knowledge
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Teaching creative problem solving without sacrificing domain knowledge* (verified via 10-item post-reading MCQ).
+  - **Part 13: Ability grouping / tracking debates: between-class vs. within-class flexible grouping**
+    - *Topics:* Ability grouping / tracking debates; Applied & methodological implications of ability grouping / tracking debates
+    - *Subtopics:* between-class; . within-class flexible grouping
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ability grouping / tracking debates: between-class vs. within-class flexible grouping* (verified via 10-item post-reading MCQ).
+  - **Part 14: Neurodiversity-affirming instructional design**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Neurodiversity-affirming instructional design; Empirical evidence, operationalization, and real-world application of Neurodiversity-affirming instructional design
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Neurodiversity-affirming instructional design* (verified via 10-item post-reading MCQ).
+  - **Part 15: Socioeconomic and linguistic bias in ability testing**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Socioeconomic and linguistic bias in ability testing; Empirical evidence, operationalization, and real-world application of Socioeconomic and linguistic bias in ability testing
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Socioeconomic and linguistic bias in ability testing* (verified via 10-item post-reading MCQ).
+  - **Part 16: Supporting perfectionistic and underachieving gifted youth**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Supporting perfectionistic and underachieving gifted youth; Empirical evidence, operationalization, and real-world application of Supporting perfectionistic and underachieving gifted youth
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Supporting perfectionistic and underachieving gifted youth* (verified via 10-item post-reading MCQ).
+  - **Part 17: Fostering intellectual risk-taking**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Fostering intellectual risk-taking; Empirical evidence, operationalization, and real-world application of Fostering intellectual risk-taking
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Fostering intellectual risk-taking* (verified via 10-item post-reading MCQ).
+
+### Unit 12: Special Education, MTSS, and Inclusive Practice
+- **Stage & Progression:** Stage 3 (Learner Diversity, Domain Learning, Assessment, and EdTech — Intermediate / Technical Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Special Education, MTSS, and Inclusive Practice* within Educational Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 11 and mastery of earlier Stage 2–3 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Special Education, MTSS, and Inclusive Practice* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world educational psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 11 (where applicable). Feeds directly into Unit 13.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Multi-Tiered System of Supports (MTSS): Tier 1 universal, Tier 2 targeted, Tier 3 intensive**
+    - *Topics:* Multi-Tiered System of Supports (MTSS); Applied & methodological implications of multi-tiered system of supports (mtss)
+    - *Subtopics:* Tier 1 universal; Tier 2 targeted; Tier 3 intensive
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Multi-Tiered System of Supports (MTSS): Tier 1 universal, Tier 2 targeted, Tier 3 intensive* (verified via 10-item post-reading MCQ).
+  - **Part 02: Response to Intervention (RTI) universal screening and progress monitoring**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Response to Intervention (RTI) universal screening and progress monitoring; Empirical evidence, operationalization, and real-world application of Response to Intervention (RTI) universal screening and progress monitoring
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Response to Intervention (RTI) universal screening and progress monitoring* (verified via 10-item post-reading MCQ).
+  - **Part 03: Specific Learning Disabilities: dyslexia, dyscalculia, dysgraphia**
+    - *Topics:* Specific Learning Disabilities; Applied & methodological implications of specific learning disabilities
+    - *Subtopics:* dyslexia; dyscalculia; dysgraphia
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Specific Learning Disabilities: dyslexia, dyscalculia, dysgraphia* (verified via 10-item post-reading MCQ).
+  - **Part 04: ADHD in schools: environmental accommodations, chunking, Daily Report Card**
+    - *Topics:* ADHD in schools; Applied & methodological implications of adhd in schools
+    - *Subtopics:* environmental accommodations; chunking; Daily Report Card
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *ADHD in schools: environmental accommodations, chunking, Daily Report Card* (verified via 10-item post-reading MCQ).
+  - **Part 05: Autism Spectrum Disorder: visual supports, sensory regulation, peer-mediated social skills**
+    - *Topics:* Autism Spectrum Disorder; Applied & methodological implications of autism spectrum disorder
+    - *Subtopics:* visual supports; sensory regulation; peer-mediated social skills
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Autism Spectrum Disorder: visual supports, sensory regulation, peer-mediated social skills* (verified via 10-item post-reading MCQ).
+  - **Part 06: Emotional and Behavioral Disorders (EBD): FBA, BIP, wraparound**
+    - *Topics:* Emotional and Behavioral Disorders (EBD); Applied & methodological implications of emotional and behavioral disorders (ebd)
+    - *Subtopics:* FBA; BIP; wraparound
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Emotional and Behavioral Disorders (EBD): FBA, BIP, wraparound* (verified via 10-item post-reading MCQ).
+  - **Part 07: Intellectual Disability: functional academics, adaptive skills, task analysis**
+    - *Topics:* Intellectual Disability; Applied & methodological implications of intellectual disability
+    - *Subtopics:* functional academics; adaptive skills; task analysis
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Intellectual Disability: functional academics, adaptive skills, task analysis* (verified via 10-item post-reading MCQ).
+  - **Part 08: Speech/language impairments, deafness/hard of hearing, visual impairment**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Speech/language impairments, deafness/hard of hearing, visual impairment; Empirical evidence, operationalization, and real-world application of Speech/language impairments, deafness/hard of hearing, visual impairment
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Speech/language impairments, deafness/hard of hearing, visual impairment* (verified via 10-item post-reading MCQ).
+  - **Part 09: IDEA legal pillars: FAPE, Least Restrictive Environment (LRE), Child Find, procedural safeguards**
+    - *Topics:* IDEA legal pillars; Applied & methodological implications of idea legal pillars
+    - *Subtopics:* FAPE; Least Restrictive Environment (LRE); Child Find; procedural safeguards
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *IDEA legal pillars: FAPE, Least Restrictive Environment (LRE), Child Find, procedural safeguards* (verified via 10-item post-reading MCQ).
+  - **Part 10: Individualized Education Program (IEP) team, present levels, measurable goals**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Individualized Education Program (IEP) team, present levels, measurable goals; Empirical evidence, operationalization, and real-world application of Individualized Education Program (IEP) team, present levels, measurable goals
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Individualized Education Program (IEP) team, present levels, measurable goals* (verified via 10-item post-reading MCQ).
+  - **Part 11: Section 504 plans: accommodations vs. specialized instruction**
+    - *Topics:* Section 504 plans; Applied & methodological implications of section 504 plans
+    - *Subtopics:* accommodations; . specialized instruction
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Section 504 plans: accommodations vs. specialized instruction* (verified via 10-item post-reading MCQ).
+  - **Part 12: Accommodations (presentation, response, timing, setting) vs. curriculum modifications**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Accommodations (presentation, response, timing, setting) vs. curriculum modifications; Empirical evidence, operationalization, and real-world application of Accommodations (presentation, response, timing, setting) vs. curriculum modifications
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Accommodations (presentation, response, timing, setting) vs. curriculum modifications* (verified via 10-item post-reading MCQ).
+  - **Part 13: Co-teaching models: station, parallel, alternative, team teaching**
+    - *Topics:* Co-teaching models; Applied & methodological implications of co-teaching models
+    - *Subtopics:* station; parallel; alternative; team teaching
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Co-teaching models: station, parallel, alternative, team teaching* (verified via 10-item post-reading MCQ).
+  - **Part 14: Effective training and deployment of paraprofessionals**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Effective training and deployment of paraprofessionals; Empirical evidence, operationalization, and real-world application of Effective training and deployment of paraprofessionals
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Effective training and deployment of paraprofessionals* (verified via 10-item post-reading MCQ).
+  - **Part 15: Assistive technology: AAC, text-to-speech, speech-to-text, graphic software**
+    - *Topics:* Assistive technology; Applied & methodological implications of assistive technology
+    - *Subtopics:* AAC; text-to-speech; speech-to-text; graphic software
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Assistive technology: AAC, text-to-speech, speech-to-text, graphic software* (verified via 10-item post-reading MCQ).
+  - **Part 16: Transition planning (age 14–16+) for postsecondary education and employment**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Transition planning (age 14–16+) for postsecondary education and employment; Empirical evidence, operationalization, and real-world application of Transition planning (age 14–16+) for postsecondary education and employment
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Transition planning (age 14–16+) for postsecondary education and employment* (verified via 10-item post-reading MCQ).
+  - **Part 17: Disproportionality in special education referrals and equity audits**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Disproportionality in special education referrals and equity audits; Empirical evidence, operationalization, and real-world application of Disproportionality in special education referrals and equity audits
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Disproportionality in special education referrals and equity audits* (verified via 10-item post-reading MCQ).
+
+### Unit 13: Psychology of Reading and Literacy Instruction
+- **Stage & Progression:** Stage 3 (Learner Diversity, Domain Learning, Assessment, and EdTech — Intermediate / Technical Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Psychology of Reading and Literacy Instruction* within Educational Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 12 and mastery of earlier Stage 2–3 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Psychology of Reading and Literacy Instruction* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world educational psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 12 (where applicable). Feeds directly into Unit 14.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Simple View of Reading (Gough & Tunmer): Decoding x Language Comprehension**
+    - *Topics:* Simple View of Reading (Gough & Tunmer); Applied & methodological implications of simple view of reading (gough & tunmer)
+    - *Subtopics:* Decoding x Language Comprehension; Empirical evidence and boundary conditions of simple view of reading (gough & tunmer)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Simple View of Reading (Gough & Tunmer): Decoding x Language Comprehension* (verified via 10-item post-reading MCQ).
+  - **Part 02: Scarborough's Reading Rope: word recognition + language comprehension strands**
+    - *Topics:* Scarborough's Reading Rope; Applied & methodological implications of scarborough's reading rope
+    - *Subtopics:* word recognition + language comprehension strands; Empirical evidence and boundary conditions of scarborough's reading rope
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Scarborough's Reading Rope: word recognition + language comprehension strands* (verified via 10-item post-reading MCQ).
+  - **Part 03: Phonemic awareness: blending, segmenting, manipulation**
+    - *Topics:* Phonemic awareness; Applied & methodological implications of phonemic awareness
+    - *Subtopics:* blending; segmenting; manipulation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Phonemic awareness: blending, segmenting, manipulation* (verified via 10-item post-reading MCQ).
+  - **Part 04: Systematic explicit phonics vs. whole-language / three-cueing (MSV) failure**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Systematic explicit phonics vs. whole-language / three-cueing (MSV) failure; Empirical evidence, operationalization, and real-world application of Systematic explicit phonics vs. whole-language / three-cueing (MSV) failure
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Systematic explicit phonics vs. whole-language / three-cueing (MSV) failure* (verified via 10-item post-reading MCQ).
+  - **Part 05: Orthographic mapping and sight-word automaticity (Ehri)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Orthographic mapping and sight-word automaticity (Ehri); Empirical evidence, operationalization, and real-world application of Orthographic mapping and sight-word automaticity (Ehri)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Orthographic mapping and sight-word automaticity (Ehri)* (verified via 10-item post-reading MCQ).
+  - **Part 06: Reading fluency: accuracy, rate, prosody, repeated reading**
+    - *Topics:* Reading fluency; Applied & methodological implications of reading fluency
+    - *Subtopics:* accuracy; rate; prosody; repeated reading
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Reading fluency: accuracy, rate, prosody, repeated reading* (verified via 10-item post-reading MCQ).
+  - **Part 07: Vocabulary acquisition: Tier 1, Tier 2, Tier 3 words, morphological awareness**
+    - *Topics:* Vocabulary acquisition; Applied & methodological implications of vocabulary acquisition
+    - *Subtopics:* Tier 1; Tier 2; Tier 3 words; morphological awareness
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Vocabulary acquisition: Tier 1, Tier 2, Tier 3 words, morphological awareness* (verified via 10-item post-reading MCQ).
+  - **Part 08: Background knowledge ('baseball study' — Recht & Leslie) driving comprehension**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Background knowledge ('baseball study' — Recht & Leslie) driving comprehension; Empirical evidence, operationalization, and real-world application of Background knowledge ('baseball study' — Recht & Leslie) driving comprehension
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Background knowledge ('baseball study' — Recht & Leslie) driving comprehension* (verified via 10-item post-reading MCQ).
+  - **Part 09: Comprehension monitoring, inferencing, and text structure awareness**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Comprehension monitoring, inferencing, and text structure awareness; Empirical evidence, operationalization, and real-world application of Comprehension monitoring, inferencing, and text structure awareness
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Comprehension monitoring, inferencing, and text structure awareness* (verified via 10-item post-reading MCQ).
+  - **Part 10: Writing psychology: Hayes & Flower model, transcription, executive load**
+    - *Topics:* Writing psychology; Applied & methodological implications of writing psychology
+    - *Subtopics:* Hayes & Flower model; transcription; executive load
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Writing psychology: Hayes & Flower model, transcription, executive load* (verified via 10-item post-reading MCQ).
+  - **Part 11: Self-Regulated Strategy Development (SRSD — Graham & Harris) for writing**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Self-Regulated Strategy Development (SRSD — Graham & Harris) for writing; Empirical evidence, operationalization, and real-world application of Self-Regulated Strategy Development (SRSD — Graham & Harris) for writing
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Self-Regulated Strategy Development (SRSD — Graham & Harris) for writing* (verified via 10-item post-reading MCQ).
+  - **Part 12: English Learners (ELs): oral language scaffolding and cross-linguistic transfer**
+    - *Topics:* English Learners (ELs); Applied & methodological implications of english learners (els)
+    - *Subtopics:* oral language scaffolding; cross-linguistic transfer
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *English Learners (ELs): oral language scaffolding and cross-linguistic transfer* (verified via 10-item post-reading MCQ).
+  - **Part 13: Early dyslexia screening (phonemic, RAN, letter-sound) and structured literacy**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Early dyslexia screening (phonemic, RAN, letter-sound) and structured literacy; Empirical evidence, operationalization, and real-world application of Early dyslexia screening (phonemic, RAN, letter-sound) and structured literacy
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Early dyslexia screening (phonemic, RAN, letter-sound) and structured literacy* (verified via 10-item post-reading MCQ).
+  - **Part 14: Adolescent disciplinary literacy**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Adolescent disciplinary literacy; Empirical evidence, operationalization, and real-world application of Adolescent disciplinary literacy
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Adolescent disciplinary literacy* (verified via 10-item post-reading MCQ).
+  - **Part 15: Digital vs. print reading: screen inferiority effect on deep comprehension (Delgado)**
+    - *Topics:* Digital vs. print reading; Applied & methodological implications of digital vs. print reading
+    - *Subtopics:* screen inferiority effect on deep comprehension (Delgado); Empirical evidence and boundary conditions of digital vs. print reading
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Digital vs. print reading: screen inferiority effect on deep comprehension (Delgado)* (verified via 10-item post-reading MCQ).
+  - **Part 16: Motivating voluntary reading and library access**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Motivating voluntary reading and library access; Empirical evidence, operationalization, and real-world application of Motivating voluntary reading and library access
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Motivating voluntary reading and library access* (verified via 10-item post-reading MCQ).
+  - **Part 17: Aligning teacher preparation with the Science of Reading**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Aligning teacher preparation with the Science of Reading; Empirical evidence, operationalization, and real-world application of Aligning teacher preparation with the Science of Reading
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Aligning teacher preparation with the Science of Reading* (verified via 10-item post-reading MCQ).
+
+### Unit 14: Psychology of Mathematics and STEM Learning
+- **Stage & Progression:** Stage 3 (Learner Diversity, Domain Learning, Assessment, and EdTech — Intermediate / Technical Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Psychology of Mathematics and STEM Learning* within Educational Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 13 and mastery of earlier Stage 2–3 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Psychology of Mathematics and STEM Learning* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world educational psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 13 (where applicable). Feeds directly into Unit 15.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Core number sense (ANS) and symbolic number mapping**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Core number sense (ANS) and symbolic number mapping; Empirical evidence, operationalization, and real-world application of Core number sense (ANS) and symbolic number mapping
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Core number sense (ANS) and symbolic number mapping* (verified via 10-item post-reading MCQ).
+  - **Part 02: Counting principles (Gelman & Gallistel): one-to-one, stable order, cardinality**
+    - *Topics:* Counting principles (Gelman & Gallistel); Applied & methodological implications of counting principles (gelman & gallistel)
+    - *Subtopics:* one-to-one; stable order; cardinality
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Counting principles (Gelman & Gallistel): one-to-one, stable order, cardinality* (verified via 10-item post-reading MCQ).
+  - **Part 03: Conceptual vs. procedural knowledge bidirectional iteration (Rittle-Johnson)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Conceptual vs. procedural knowledge bidirectional iteration (Rittle-Johnson); Empirical evidence, operationalization, and real-world application of Conceptual vs. procedural knowledge bidirectional iteration (Rittle-Johnson)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Conceptual vs. procedural knowledge bidirectional iteration (Rittle-Johnson)* (verified via 10-item post-reading MCQ).
+  - **Part 04: Concrete-Representational-Abstract (CRA) instructional sequence**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Concrete-Representational-Abstract (CRA) instructional sequence; Empirical evidence, operationalization, and real-world application of Concrete-Representational-Abstract (CRA) instructional sequence
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Concrete-Representational-Abstract (CRA) instructional sequence* (verified via 10-item post-reading MCQ).
+  - **Part 05: Rational numbers (fractions, decimals) as whole-number-bias bottleneck (Siegler)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Rational numbers (fractions, decimals) as whole-number-bias bottleneck (Siegler); Empirical evidence, operationalization, and real-world application of Rational numbers (fractions, decimals) as whole-number-bias bottleneck (Siegler)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Rational numbers (fractions, decimals) as whole-number-bias bottleneck (Siegler)* (verified via 10-item post-reading MCQ).
+  - **Part 06: Number-line estimation tasks and magnitude understanding**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Number-line estimation tasks and magnitude understanding; Empirical evidence, operationalization, and real-world application of Number-line estimation tasks and magnitude understanding
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Number-line estimation tasks and magnitude understanding* (verified via 10-item post-reading MCQ).
+  - **Part 07: Algebraic thinking: equal sign as relational equivalence vs. 'do something'**
+    - *Topics:* Algebraic thinking; Applied & methodological implications of algebraic thinking
+    - *Subtopics:* equal sign as relational equivalence; . 'do something'
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Algebraic thinking: equal sign as relational equivalence vs. 'do something'* (verified via 10-item post-reading MCQ).
+  - **Part 08: Spatial reasoning (mental rotation, spatial scaling) and STEM success (Uttal)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Spatial reasoning (mental rotation, spatial scaling) and STEM success (Uttal); Empirical evidence, operationalization, and real-world application of Spatial reasoning (mental rotation, spatial scaling) and STEM success (Uttal)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Spatial reasoning (mental rotation, spatial scaling) and STEM success (Uttal)* (verified via 10-item post-reading MCQ).
+  - **Part 09: Math anxiety: working memory disruption, early teacher/parent transmission (Beilock)**
+    - *Topics:* Math anxiety; Applied & methodological implications of math anxiety
+    - *Subtopics:* working memory disruption; early teacher/parent transmission (Beilock)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Math anxiety: working memory disruption, early teacher/parent transmission (Beilock)* (verified via 10-item post-reading MCQ).
+  - **Part 10: Interventions for math anxiety: expressive writing, fluency, mastery**
+    - *Topics:* Interventions for math anxiety; Applied & methodological implications of interventions for math anxiety
+    - *Subtopics:* expressive writing; fluency; mastery
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Interventions for math anxiety: expressive writing, fluency, mastery* (verified via 10-item post-reading MCQ).
+  - **Part 11: Dyscalculia screening and intensive numeracy interventions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Dyscalculia screening and intensive numeracy interventions; Empirical evidence, operationalization, and real-world application of Dyscalculia screening and intensive numeracy interventions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Dyscalculia screening and intensive numeracy interventions* (verified via 10-item post-reading MCQ).
+  - **Part 12: Science misconceptions: naïve physics (impetus), evolution, seasons, matter**
+    - *Topics:* Science misconceptions; Applied & methodological implications of science misconceptions
+    - *Subtopics:* naïve physics (impetus); evolution; seasons; matter
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Science misconceptions: naïve physics (impetus), evolution, seasons, matter* (verified via 10-item post-reading MCQ).
+  - **Part 13: Refutation texts, anomalous data, and conceptual change in science**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Refutation texts, anomalous data, and conceptual change in science; Empirical evidence, operationalization, and real-world application of Refutation texts, anomalous data, and conceptual change in science
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Refutation texts, anomalous data, and conceptual change in science* (verified via 10-item post-reading MCQ).
+  - **Part 14: Engineering design thinking and inquiry scaffolding**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Engineering design thinking and inquiry scaffolding; Empirical evidence, operationalization, and real-world application of Engineering design thinking and inquiry scaffolding
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Engineering design thinking and inquiry scaffolding* (verified via 10-item post-reading MCQ).
+  - **Part 15: Computational thinking, debugging, and K–12 CS pedagogy**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Computational thinking, debugging, and K–12 CS pedagogy; Empirical evidence, operationalization, and real-world application of Computational thinking, debugging, and K–12 CS pedagogy
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Computational thinking, debugging, and K–12 CS pedagogy* (verified via 10-item post-reading MCQ).
+  - **Part 16: Worked-example fading in physics and math problem solving**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Worked-example fading in physics and math problem solving; Empirical evidence, operationalization, and real-world application of Worked-example fading in physics and math problem solving
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Worked-example fading in physics and math problem solving* (verified via 10-item post-reading MCQ).
+  - **Part 17: Addressing gender and racial stereotypes in STEM classrooms**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Addressing gender and racial stereotypes in STEM classrooms; Empirical evidence, operationalization, and real-world application of Addressing gender and racial stereotypes in STEM classrooms
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Addressing gender and racial stereotypes in STEM classrooms* (verified via 10-item post-reading MCQ).
+
+### Unit 15: Classroom Assessment, Grading, and Standardized Testing
+- **Stage & Progression:** Stage 3 (Learner Diversity, Domain Learning, Assessment, and EdTech — Intermediate / Technical Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Classroom Assessment, Grading, and Standardized Testing* within Educational Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 14 and mastery of earlier Stage 2–3 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Classroom Assessment, Grading, and Standardized Testing* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world educational psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 14 (where applicable). Feeds directly into Unit 16.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Formative (assessment FOR learning) vs. summative (assessment OF learning)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Formative (assessment FOR learning) vs. summative (assessment OF learning); Empirical evidence, operationalization, and real-world application of Formative (assessment FOR learning) vs. summative (assessment OF learning)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Formative (assessment FOR learning) vs. summative (assessment OF learning)* (verified via 10-item post-reading MCQ).
+  - **Part 02: Diagnostic pre-assessment and exit tickets**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Diagnostic pre-assessment and exit tickets; Empirical evidence, operationalization, and real-world application of Diagnostic pre-assessment and exit tickets
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Diagnostic pre-assessment and exit tickets* (verified via 10-item post-reading MCQ).
+  - **Part 03: Validity, reliability, and fairness in classroom tests**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Validity, reliability, and fairness in classroom tests; Empirical evidence, operationalization, and real-world application of Validity, reliability, and fairness in classroom tests
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Validity, reliability, and fairness in classroom tests* (verified via 10-item post-reading MCQ).
+  - **Part 04: Writing high-quality MCQs: plausible distractors, higher-order stems**
+    - *Topics:* Writing high-quality MCQs; Applied & methodological implications of writing high-quality mcqs
+    - *Subtopics:* plausible distractors; higher-order stems
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Writing high-quality MCQs: plausible distractors, higher-order stems* (verified via 10-item post-reading MCQ).
+  - **Part 05: Constructed-response, performance tasks, and authentic portfolios**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Constructed-response, performance tasks, and authentic portfolios; Empirical evidence, operationalization, and real-world application of Constructed-response, performance tasks, and authentic portfolios
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Constructed-response, performance tasks, and authentic portfolios* (verified via 10-item post-reading MCQ).
+  - **Part 06: Analytic vs. holistic rubrics and reducing grading bias (blind grading)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Analytic vs. holistic rubrics and reducing grading bias (blind grading); Empirical evidence, operationalization, and real-world application of Analytic vs. holistic rubrics and reducing grading bias (blind grading)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Analytic vs. holistic rubrics and reducing grading bias (blind grading)* (verified via 10-item post-reading MCQ).
+  - **Part 07: Standards-based grading vs. traditional omnibus grades (behavior, zeros, late work)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Standards-based grading vs. traditional omnibus grades (behavior, zeros, late work); Empirical evidence, operationalization, and real-world application of Standards-based grading vs. traditional omnibus grades (behavior, zeros, late work)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Standards-based grading vs. traditional omnibus grades (behavior, zeros, late work)* (verified via 10-item post-reading MCQ).
+  - **Part 08: Curriculum-Based Measurement (CBM): 1–3 minute fluency probes (ORF, M-COMP)**
+    - *Topics:* Curriculum-Based Measurement (CBM); Applied & methodological implications of curriculum-based measurement (cbm)
+    - *Subtopics:* 1–3 minute fluency probes (ORF; M-COMP)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Curriculum-Based Measurement (CBM): 1–3 minute fluency probes (ORF, M-COMP)* (verified via 10-item post-reading MCQ).
+  - **Part 09: High-stakes standardized testing: accountability vs. teaching-to-the-test**
+    - *Topics:* High-stakes standardized testing; Applied & methodological implications of high-stakes standardized testing
+    - *Subtopics:* accountability; . teaching-to-the-test
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *High-stakes standardized testing: accountability vs. teaching-to-the-test* (verified via 10-item post-reading MCQ).
+  - **Part 10: Campbell's Law: corruption of indicators under high-stakes pressure**
+    - *Topics:* Campbell's Law; Applied & methodological implications of campbell's law
+    - *Subtopics:* corruption of indicators under high-stakes pressure; Empirical evidence and boundary conditions of campbell's law
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Campbell's Law: corruption of indicators under high-stakes pressure* (verified via 10-item post-reading MCQ).
+  - **Part 11: Value-Added Models (VAMs) of teacher effectiveness and statistical limits**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Value-Added Models (VAMs) of teacher effectiveness and statistical limits; Empirical evidence, operationalization, and real-world application of Value-Added Models (VAMs) of teacher effectiveness and statistical limits
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Value-Added Models (VAMs) of teacher effectiveness and statistical limits* (verified via 10-item post-reading MCQ).
+  - **Part 12: Testing accommodations (extended time, small group) vs. modifications**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Testing accommodations (extended time, small group) vs. modifications; Empirical evidence, operationalization, and real-world application of Testing accommodations (extended time, small group) vs. modifications
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Testing accommodations (extended time, small group) vs. modifications* (verified via 10-item post-reading MCQ).
+  - **Part 13: Reducing test anxiety and stereotype threat in testing rooms**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Reducing test anxiety and stereotype threat in testing rooms; Empirical evidence, operationalization, and real-world application of Reducing test anxiety and stereotype threat in testing rooms
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Reducing test anxiety and stereotype threat in testing rooms* (verified via 10-item post-reading MCQ).
+  - **Part 14: Student self-assessment and peer-assessment training**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Student self-assessment and peer-assessment training; Empirical evidence, operationalization, and real-world application of Student self-assessment and peer-assessment training
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Student self-assessment and peer-assessment training* (verified via 10-item post-reading MCQ).
+  - **Part 15: Communicating assessment results clearly to parents**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Communicating assessment results clearly to parents; Empirical evidence, operationalization, and real-world application of Communicating assessment results clearly to parents
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Communicating assessment results clearly to parents* (verified via 10-item post-reading MCQ).
+  - **Part 16: Item analysis in classrooms to catch flawed questions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Item analysis in classrooms to catch flawed questions; Empirical evidence, operationalization, and real-world application of Item analysis in classrooms to catch flawed questions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Item analysis in classrooms to catch flawed questions* (verified via 10-item post-reading MCQ).
+  - **Part 17: Ethical grading practices**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ethical grading practices; Empirical evidence, operationalization, and real-world application of Ethical grading practices
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ethical grading practices* (verified via 10-item post-reading MCQ).
+
+### Unit 16: Educational Technology and Multimedia Learning
+- **Stage & Progression:** Stage 4 (Technology, Culture, SEL, Higher Ed, and Research Design — Intermediate to advanced / Advanced Knowledge)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Educational Technology and Multimedia Learning* within Educational Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 15 and mastery of earlier Stage 3–4 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Educational Technology and Multimedia Learning* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world educational psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 15 (where applicable). Feeds directly into Unit 17.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Mayer's Cognitive Theory of Multimedia Learning (CTML): dual channels, limited capacity, active processing**
+    - *Topics:* Mayer's Cognitive Theory of Multimedia Learning (CTML); Applied & methodological implications of mayer's cognitive theory of multimedia learning (ctml)
+    - *Subtopics:* dual channels; limited capacity; active processing
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mayer's Cognitive Theory of Multimedia Learning (CTML): dual channels, limited capacity, active processing* (verified via 10-item post-reading MCQ).
+  - **Part 02: Reducing extraneous load: coherence, signaling, redundancy, spatial/temporal contiguity**
+    - *Topics:* Reducing extraneous load; Applied & methodological implications of reducing extraneous load
+    - *Subtopics:* coherence; signaling; redundancy; spatial/temporal contiguity
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Reducing extraneous load: coherence, signaling, redundancy, spatial/temporal contiguity* (verified via 10-item post-reading MCQ).
+  - **Part 03: Managing essential load: segmenting, pre-training, modality principles**
+    - *Topics:* Managing essential load; Applied & methodological implications of managing essential load
+    - *Subtopics:* segmenting; pre-training; modality principles
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Managing essential load: segmenting, pre-training, modality principles* (verified via 10-item post-reading MCQ).
+  - **Part 04: Fostering generative load: personalization, voice, embodiment, generative drawing**
+    - *Topics:* Fostering generative load; Applied & methodological implications of fostering generative load
+    - *Subtopics:* personalization; voice; embodiment; generative drawing
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Fostering generative load: personalization, voice, embodiment, generative drawing* (verified via 10-item post-reading MCQ).
+  - **Part 05: Intelligent Tutoring Systems (ITS — Koedinger) and cognitive tutors**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Intelligent Tutoring Systems (ITS — Koedinger) and cognitive tutors; Empirical evidence, operationalization, and real-world application of Intelligent Tutoring Systems (ITS — Koedinger) and cognitive tutors
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Intelligent Tutoring Systems (ITS — Koedinger) and cognitive tutors* (verified via 10-item post-reading MCQ).
+  - **Part 06: Adaptive learning platforms and mastery-based progression**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Adaptive learning platforms and mastery-based progression; Empirical evidence, operationalization, and real-world application of Adaptive learning platforms and mastery-based progression
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Adaptive learning platforms and mastery-based progression* (verified via 10-item post-reading MCQ).
+  - **Part 07: Gamification (points/badges) vs. serious educational games: motivation & learning limits**
+    - *Topics:* Gamification (points/badges) vs. serious educational games; Applied & methodological implications of gamification (points/badges) vs. serious educational games
+    - *Subtopics:* motivation & learning limits; Empirical evidence and boundary conditions of gamification (points/badges) vs. serious educational games
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Gamification (points/badges) vs. serious educational games: motivation & learning limits* (verified via 10-item post-reading MCQ).
+  - **Part 08: Laptop/smartphone multitasking in classrooms and split-attention harm (Sana et al.)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Laptop/smartphone multitasking in classrooms and split-attention harm (Sana et al.); Empirical evidence, operationalization, and real-world application of Laptop/smartphone multitasking in classrooms and split-attention harm (Sana et al.)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Laptop/smartphone multitasking in classrooms and split-attention harm (Sana et al.)* (verified via 10-item post-reading MCQ).
+  - **Part 09: Longhand vs. laptop note-taking (Mueller & Oppenheimer replication nuances)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Longhand vs. laptop note-taking (Mueller & Oppenheimer replication nuances); Empirical evidence, operationalization, and real-world application of Longhand vs. laptop note-taking (Mueller & Oppenheimer replication nuances)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Longhand vs. laptop note-taking (Mueller & Oppenheimer replication nuances)* (verified via 10-item post-reading MCQ).
+  - **Part 10: Generative AI (LLMs) in education: Socratic tutoring vs. cognitive offloading/cheating**
+    - *Topics:* Generative AI (LLMs) in education; Applied & methodological implications of generative ai (llms) in education
+    - *Subtopics:* Socratic tutoring; . cognitive offloading/cheating
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Generative AI (LLMs) in education: Socratic tutoring vs. cognitive offloading/cheating* (verified via 10-item post-reading MCQ).
+  - **Part 11: AI literacy and prompt engineering for critical verification**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of AI literacy and prompt engineering for critical verification; Empirical evidence, operationalization, and real-world application of AI literacy and prompt engineering for critical verification
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *AI literacy and prompt engineering for critical verification* (verified via 10-item post-reading MCQ).
+  - **Part 12: Virtual Reality (VR) and simulations for science/history labs**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Virtual Reality (VR) and simulations for science/history labs; Empirical evidence, operationalization, and real-world application of Virtual Reality (VR) and simulations for science/history labs
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Virtual Reality (VR) and simulations for science/history labs* (verified via 10-item post-reading MCQ).
+  - **Part 13: Online/blended learning design: Community of Inquiry (cognitive, social, teaching presence)**
+    - *Topics:* Online/blended learning design; Applied & methodological implications of online/blended learning design
+    - *Subtopics:* Community of Inquiry (cognitive; social; teaching presence)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Online/blended learning design: Community of Inquiry (cognitive, social, teaching presence)* (verified via 10-item post-reading MCQ).
+  - **Part 14: Digital accessibility (WCAG, captions, screen readers, alt text)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Digital accessibility (WCAG, captions, screen readers, alt text); Empirical evidence, operationalization, and real-world application of Digital accessibility (WCAG, captions, screen readers, alt text)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Digital accessibility (WCAG, captions, screen readers, alt text)* (verified via 10-item post-reading MCQ).
+  - **Part 15: Digital divide: hardware, broadband, and home support disparities**
+    - *Topics:* Digital divide; Applied & methodological implications of digital divide
+    - *Subtopics:* hardware; broadband; home support disparities
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Digital divide: hardware, broadband, and home support disparities* (verified via 10-item post-reading MCQ).
+  - **Part 16: Evaluating edtech efficacy critically (avoiding vendor hype)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Evaluating edtech efficacy critically (avoiding vendor hype); Empirical evidence, operationalization, and real-world application of Evaluating edtech efficacy critically (avoiding vendor hype)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evaluating edtech efficacy critically (avoiding vendor hype)* (verified via 10-item post-reading MCQ).
+  - **Part 17: Student data privacy (FERPA, COPPA) in edtech ecosystems**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Student data privacy (FERPA, COPPA) in edtech ecosystems; Empirical evidence, operationalization, and real-world application of Student data privacy (FERPA, COPPA) in edtech ecosystems
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Student data privacy (FERPA, COPPA) in edtech ecosystems* (verified via 10-item post-reading MCQ).
+
+### Unit 17: Cultural, Linguistic, and Socioeconomic Contexts of Schooling
+- **Stage & Progression:** Stage 4 (Technology, Culture, SEL, Higher Ed, and Research Design — Intermediate to advanced / Advanced Knowledge)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Cultural, Linguistic, and Socioeconomic Contexts of Schooling* within Educational Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 16 and mastery of earlier Stage 3–4 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Cultural, Linguistic, and Socioeconomic Contexts of Schooling* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world educational psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 16 (where applicable). Feeds directly into Unit 18.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Culturally Relevant Pedagogy (Ladson-Billings): academic success, cultural competence, sociopolitical**
+    - *Topics:* Culturally Relevant Pedagogy (Ladson-Billings); Applied & methodological implications of culturally relevant pedagogy (ladson-billings)
+    - *Subtopics:* academic success; cultural competence; sociopolitical
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Culturally Relevant Pedagogy (Ladson-Billings): academic success, cultural competence, sociopolitical* (verified via 10-item post-reading MCQ).
+  - **Part 02: Culturally Sustaining Pedagogy (Paris)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Culturally Sustaining Pedagogy (Paris); Empirical evidence, operationalization, and real-world application of Culturally Sustaining Pedagogy (Paris)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Culturally Sustaining Pedagogy (Paris)* (verified via 10-item post-reading MCQ).
+  - **Part 03: Stereotype threat, wise feedback (Yeager), and belonging interventions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Stereotype threat, wise feedback (Yeager), and belonging interventions; Empirical evidence, operationalization, and real-world application of Stereotype threat, wise feedback (Yeager), and belonging interventions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Stereotype threat, wise feedback (Yeager), and belonging interventions* (verified via 10-item post-reading MCQ).
+  - **Part 04: Implicit bias in teacher expectations (Pygmalion) and disciplinary disparities**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Implicit bias in teacher expectations (Pygmalion) and disciplinary disparities; Empirical evidence, operationalization, and real-world application of Implicit bias in teacher expectations (Pygmalion) and disciplinary disparities
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Implicit bias in teacher expectations (Pygmalion) and disciplinary disparities* (verified via 10-item post-reading MCQ).
+  - **Part 05: Bilingual education: Dual-Language Immersion (DLI) vs. transitional vs. English-only**
+    - *Topics:* Bilingual education; Applied & methodological implications of bilingual education
+    - *Subtopics:* Dual-Language Immersion (DLI); . transitional; . English-only
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Bilingual education: Dual-Language Immersion (DLI) vs. transitional vs. English-only* (verified via 10-item post-reading MCQ).
+  - **Part 06: Translanguaging and valuing heritage languages as assets**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Translanguaging and valuing heritage languages as assets; Empirical evidence, operationalization, and real-world application of Translanguaging and valuing heritage languages as assets
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Translanguaging and valuing heritage languages as assets* (verified via 10-item post-reading MCQ).
+  - **Part 07: Socioeconomic inequality: Family Stress/Investment and summer learning slide**
+    - *Topics:* Socioeconomic inequality; Applied & methodological implications of socioeconomic inequality
+    - *Subtopics:* Family Stress/Investment; summer learning slide
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Socioeconomic inequality: Family Stress/Investment and summer learning slide* (verified via 10-item post-reading MCQ).
+  - **Part 08: School funding inequities, tracking, and de facto segregation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of School funding inequities, tracking, and de facto segregation; Empirical evidence, operationalization, and real-world application of School funding inequities, tracking, and de facto segregation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *School funding inequities, tracking, and de facto segregation* (verified via 10-item post-reading MCQ).
+  - **Part 09: Rural vs. urban school contexts and resource constraints**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Rural vs. urban school contexts and resource constraints; Empirical evidence, operationalization, and real-world application of Rural vs. urban school contexts and resource constraints
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Rural vs. urban school contexts and resource constraints* (verified via 10-item post-reading MCQ).
+  - **Part 10: Trauma-informed schools: predictable routines, regulation spaces, relationships**
+    - *Topics:* Trauma-informed schools; Applied & methodological implications of trauma-informed schools
+    - *Subtopics:* predictable routines; regulation spaces; relationships
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Trauma-informed schools: predictable routines, regulation spaces, relationships* (verified via 10-item post-reading MCQ).
+  - **Part 11: Supporting migrant, refugee, and unhoused students (McKinney-Vento)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Supporting migrant, refugee, and unhoused students (McKinney-Vento); Empirical evidence, operationalization, and real-world application of Supporting migrant, refugee, and unhoused students (McKinney-Vento)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Supporting migrant, refugee, and unhoused students (McKinney-Vento)* (verified via 10-item post-reading MCQ).
+  - **Part 12: Indigenous education: land-based learning, language revitalization, sovereignty**
+    - *Topics:* Indigenous education; Applied & methodological implications of indigenous education
+    - *Subtopics:* land-based learning; language revitalization; sovereignty
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Indigenous education: land-based learning, language revitalization, sovereignty* (verified via 10-item post-reading MCQ).
+  - **Part 13: Community schools and wraparound health/food/family services**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Community schools and wraparound health/food/family services; Empirical evidence, operationalization, and real-world application of Community schools and wraparound health/food/family services
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Community schools and wraparound health/food/family services* (verified via 10-item post-reading MCQ).
+  - **Part 14: Disability culture and inclusive representation in curricula**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Disability culture and inclusive representation in curricula; Empirical evidence, operationalization, and real-world application of Disability culture and inclusive representation in curricula
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Disability culture and inclusive representation in curricula* (verified via 10-item post-reading MCQ).
+  - **Part 15: LGBTQ+ school climate: inclusive curricula, GSAs, anti-harassment policies**
+    - *Topics:* LGBTQ+ school climate; Applied & methodological implications of lgbtq+ school climate
+    - *Subtopics:* inclusive curricula; GSAs; anti-harassment policies
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *LGBTQ+ school climate: inclusive curricula, GSAs, anti-harassment policies* (verified via 10-item post-reading MCQ).
+  - **Part 16: Working with diverse family structures**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Working with diverse family structures; Empirical evidence, operationalization, and real-world application of Working with diverse family structures
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Working with diverse family structures* (verified via 10-item post-reading MCQ).
+  - **Part 17: Building antiracist and equitable school systems**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Building antiracist and equitable school systems; Empirical evidence, operationalization, and real-world application of Building antiracist and equitable school systems
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Building antiracist and equitable school systems* (verified via 10-item post-reading MCQ).
+
+### Unit 18: Social-Emotional Learning (SEL) and School Mental Health
+- **Stage & Progression:** Stage 4 (Technology, Culture, SEL, Higher Ed, and Research Design — Intermediate to advanced / Advanced Knowledge)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Social-Emotional Learning (SEL) and School Mental Health* within Educational Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 17 and mastery of earlier Stage 3–4 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Social-Emotional Learning (SEL) and School Mental Health* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world educational psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 17 (where applicable). Feeds directly into Unit 19.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: CASEL 5 competencies: self-awareness, self-management, social awareness, relationship skills, responsible decision-making**
+    - *Topics:* CASEL 5 competencies; Applied & methodological implications of casel 5 competencies
+    - *Subtopics:* self-awareness; self-management; social awareness; relationship skills; responsible decision-making
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *CASEL 5 competencies: self-awareness, self-management, social awareness, relationship skills, responsible decision-making* (verified via 10-item post-reading MCQ).
+  - **Part 02: Universal SEL meta-analyses (Durlak 2011, Taylor 2017, Cipriano 2023)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Universal SEL meta-analyses (Durlak 2011, Taylor 2017, Cipriano 2023); Empirical evidence, operationalization, and real-world application of Universal SEL meta-analyses (Durlak 2011, Taylor 2017, Cipriano 2023)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Universal SEL meta-analyses (Durlak 2011, Taylor 2017, Cipriano 2023)* (verified via 10-item post-reading MCQ).
+  - **Part 03: Integrating SEL into academic instruction vs. standalone lessons**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Integrating SEL into academic instruction vs. standalone lessons; Empirical evidence, operationalization, and real-world application of Integrating SEL into academic instruction vs. standalone lessons
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Integrating SEL into academic instruction vs. standalone lessons* (verified via 10-item post-reading MCQ).
+  - **Part 04: Emotion regulation, RULER (Brackett), and mindfulness in schools**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Emotion regulation, RULER (Brackett), and mindfulness in schools; Empirical evidence, operationalization, and real-world application of Emotion regulation, RULER (Brackett), and mindfulness in schools
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Emotion regulation, RULER (Brackett), and mindfulness in schools* (verified via 10-item post-reading MCQ).
+  - **Part 05: Universal mental health screening: active/passive consent and referral capacity**
+    - *Topics:* Universal mental health screening; Applied & methodological implications of universal mental health screening
+    - *Subtopics:* active/passive consent; referral capacity
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Universal mental health screening: active/passive consent and referral capacity* (verified via 10-item post-reading MCQ).
+  - **Part 06: Preventing iatrogenic effects in universal youth mental health (Foulkes & Stringaris)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Preventing iatrogenic effects in universal youth mental health (Foulkes & Stringaris); Empirical evidence, operationalization, and real-world application of Preventing iatrogenic effects in universal youth mental health (Foulkes & Stringaris)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Preventing iatrogenic effects in universal youth mental health (Foulkes & Stringaris)* (verified via 10-item post-reading MCQ).
+  - **Part 07: School-based suicide prevention (Signs of Suicide, QPR, Sources of Strength)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of School-based suicide prevention (Signs of Suicide, QPR, Sources of Strength); Empirical evidence, operationalization, and real-world application of School-based suicide prevention (Signs of Suicide, QPR, Sources of Strength)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *School-based suicide prevention (Signs of Suicide, QPR, Sources of Strength)* (verified via 10-item post-reading MCQ).
+  - **Part 08: Restorative justice circles and positive school climate measurement**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Restorative justice circles and positive school climate measurement; Empirical evidence, operationalization, and real-world application of Restorative justice circles and positive school climate measurement
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Restorative justice circles and positive school climate measurement* (verified via 10-item post-reading MCQ).
+  - **Part 09: Prosocial Classroom Model (Jennings & Greenberg): teacher SEL & burnout**
+    - *Topics:* Prosocial Classroom Model (Jennings & Greenberg); Applied & methodological implications of prosocial classroom model (jennings & greenberg)
+    - *Subtopics:* teacher SEL & burnout; Empirical evidence and boundary conditions of prosocial classroom model (jennings & greenberg)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Prosocial Classroom Model (Jennings & Greenberg): teacher SEL & burnout* (verified via 10-item post-reading MCQ).
+  - **Part 10: Culturally responsive SEL (transformative SEL — Jagers) avoiding compliance-only focus**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Culturally responsive SEL (transformative SEL — Jagers) avoiding compliance-only focus; Empirical evidence, operationalization, and real-world application of Culturally responsive SEL (transformative SEL — Jagers) avoiding compliance-only focus
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Culturally responsive SEL (transformative SEL — Jagers) avoiding compliance-only focus* (verified via 10-item post-reading MCQ).
+  - **Part 11: Parental partnership and alignment in SEL**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Parental partnership and alignment in SEL; Empirical evidence, operationalization, and real-world application of Parental partnership and alignment in SEL
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Parental partnership and alignment in SEL* (verified via 10-item post-reading MCQ).
+  - **Part 12: Measuring SEL without reference-group self-report bias**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Measuring SEL without reference-group self-report bias; Empirical evidence, operationalization, and real-world application of Measuring SEL without reference-group self-report bias
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Measuring SEL without reference-group self-report bias* (verified via 10-item post-reading MCQ).
+  - **Part 13: Multi-tiered school mental health teams (school psych, counselor, social worker)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Multi-tiered school mental health teams (school psych, counselor, social worker); Empirical evidence, operationalization, and real-world application of Multi-tiered school mental health teams (school psych, counselor, social worker)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Multi-tiered school mental health teams (school psych, counselor, social worker)* (verified via 10-item post-reading MCQ).
+  - **Part 14: Addressing school refusal and chronic anxiety**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Addressing school refusal and chronic anxiety; Empirical evidence, operationalization, and real-world application of Addressing school refusal and chronic anxiety
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Addressing school refusal and chronic anxiety* (verified via 10-item post-reading MCQ).
+  - **Part 15: Supporting grieving students in schools**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Supporting grieving students in schools; Empirical evidence, operationalization, and real-world application of Supporting grieving students in schools
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Supporting grieving students in schools* (verified via 10-item post-reading MCQ).
+  - **Part 16: Implementation fidelity of SEL programs**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Implementation fidelity of SEL programs; Empirical evidence, operationalization, and real-world application of Implementation fidelity of SEL programs
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Implementation fidelity of SEL programs* (verified via 10-item post-reading MCQ).
+  - **Part 17: Long-term life outcomes of childhood SEL**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Long-term life outcomes of childhood SEL; Empirical evidence, operationalization, and real-world application of Long-term life outcomes of childhood SEL
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Long-term life outcomes of childhood SEL* (verified via 10-item post-reading MCQ).
+
+### Unit 19: Higher Education, Adult Learning, and Teacher Education
+- **Stage & Progression:** Stage 4 (Technology, Culture, SEL, Higher Ed, and Research Design — Intermediate to advanced / Advanced Knowledge)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Higher Education, Adult Learning, and Teacher Education* within Educational Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 18 and mastery of earlier Stage 3–4 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Higher Education, Adult Learning, and Teacher Education* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world educational psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 18 (where applicable). Feeds directly into Unit 20.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Andragogy (Knowles): self-concept, experience, readiness, problem-centered, internal motivation**
+    - *Topics:* Andragogy (Knowles); Applied & methodological implications of andragogy (knowles)
+    - *Subtopics:* self-concept; experience; readiness; problem-centered; internal motivation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Andragogy (Knowles): self-concept, experience, readiness, problem-centered, internal motivation* (verified via 10-item post-reading MCQ).
+  - **Part 02: Transformative learning theory (Mezirow)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Transformative learning theory (Mezirow); Empirical evidence, operationalization, and real-world application of Transformative learning theory (Mezirow)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Transformative learning theory (Mezirow)* (verified via 10-item post-reading MCQ).
+  - **Part 03: Active learning vs. traditional lecturing in college STEM (Freeman et al. PNAS)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Active learning vs. traditional lecturing in college STEM (Freeman et al. PNAS); Empirical evidence, operationalization, and real-world application of Active learning vs. traditional lecturing in college STEM (Freeman et al. PNAS)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Active learning vs. traditional lecturing in college STEM (Freeman et al. PNAS)* (verified via 10-item post-reading MCQ).
+  - **Part 04: Course-based Undergraduate Research Experiences (CUREs)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Course-based Undergraduate Research Experiences (CUREs); Empirical evidence, operationalization, and real-world application of Course-based Undergraduate Research Experiences (CUREs)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Course-based Undergraduate Research Experiences (CUREs)* (verified via 10-item post-reading MCQ).
+  - **Part 05: Epistemic development across college (Perry, Baxter Magolda)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Epistemic development across college (Perry, Baxter Magolda); Empirical evidence, operationalization, and real-world application of Epistemic development across college (Perry, Baxter Magolda)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Epistemic development across college (Perry, Baxter Magolda)* (verified via 10-item post-reading MCQ).
+  - **Part 06: First-generation and underrepresented college students: cultural mismatch & belonging**
+    - *Topics:* First-generation and underrepresented college students; Applied & methodological implications of first-generation and underrepresented college students
+    - *Subtopics:* cultural mismatch & belonging; Empirical evidence and boundary conditions of first-generation and underrepresented college students
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *First-generation and underrepresented college students: cultural mismatch & belonging* (verified via 10-item post-reading MCQ).
+  - **Part 07: Academic integrity, contract cheating, AI writing, and mastery-oriented assessment**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Academic integrity, contract cheating, AI writing, and mastery-oriented assessment; Empirical evidence, operationalization, and real-world application of Academic integrity, contract cheating, AI writing, and mastery-oriented assessment
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Academic integrity, contract cheating, AI writing, and mastery-oriented assessment* (verified via 10-item post-reading MCQ).
+  - **Part 08: Pre-service teacher education: bridging theory and clinical student teaching**
+    - *Topics:* Pre-service teacher education; Applied & methodological implications of pre-service teacher education
+    - *Subtopics:* bridging theory; clinical student teaching
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Pre-service teacher education: bridging theory and clinical student teaching* (verified via 10-item post-reading MCQ).
+  - **Part 09: Effective teacher PD: instructional coaching, PLCs, video clubs (Kraft et al.)**
+    - *Topics:* Effective teacher PD; Applied & methodological implications of effective teacher pd
+    - *Subtopics:* instructional coaching; PLCs; video clubs (Kraft et al.)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Effective teacher PD: instructional coaching, PLCs, video clubs (Kraft et al.)* (verified via 10-item post-reading MCQ).
+  - **Part 10: Why one-shot 'sit-and-get' PD workshops fail**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Why one-shot 'sit-and-get' PD workshops fail; Empirical evidence, operationalization, and real-world application of Why one-shot 'sit-and-get' PD workshops fail
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Why one-shot 'sit-and-get' PD workshops fail* (verified via 10-item post-reading MCQ).
+  - **Part 11: Teacher induction, mentoring, and early-career retention**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Teacher induction, mentoring, and early-career retention; Empirical evidence, operationalization, and real-world application of Teacher induction, mentoring, and early-career retention
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Teacher induction, mentoring, and early-career retention* (verified via 10-item post-reading MCQ).
+  - **Part 12: Evaluating teaching: Student Evaluations of Teaching (SETs) biases vs. peer observation**
+    - *Topics:* Evaluating teaching; Applied & methodological implications of evaluating teaching
+    - *Subtopics:* Student Evaluations of Teaching (SETs) biases; . peer observation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evaluating teaching: Student Evaluations of Teaching (SETs) biases vs. peer observation* (verified via 10-item post-reading MCQ).
+  - **Part 13: Adult workplace training, upskilling, and lifelong learning**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Adult workplace training, upskilling, and lifelong learning; Empirical evidence, operationalization, and real-world application of Adult workplace training, upskilling, and lifelong learning
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Adult workplace training, upskilling, and lifelong learning* (verified via 10-item post-reading MCQ).
+  - **Part 14: MOOCs, online degrees, and self-regulation completion barriers**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of MOOCs, online degrees, and self-regulation completion barriers; Empirical evidence, operationalization, and real-world application of MOOCs, online degrees, and self-regulation completion barriers
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *MOOCs, online degrees, and self-regulation completion barriers* (verified via 10-item post-reading MCQ).
+  - **Part 15: Micro-credentials and competency-based higher education**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Micro-credentials and competency-based higher education; Empirical evidence, operationalization, and real-world application of Micro-credentials and competency-based higher education
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Micro-credentials and competency-based higher education* (verified via 10-item post-reading MCQ).
+  - **Part 16: Academic burnout and mental health in college & graduate students**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Academic burnout and mental health in college & graduate students; Empirical evidence, operationalization, and real-world application of Academic burnout and mental health in college & graduate students
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Academic burnout and mental health in college & graduate students* (verified via 10-item post-reading MCQ).
+  - **Part 17: Evidence-based syllabus and course design**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Evidence-based syllabus and course design; Empirical evidence, operationalization, and real-world application of Evidence-based syllabus and course design
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evidence-based syllabus and course design* (verified via 10-item post-reading MCQ).
+
+### Unit 20: Research Design and Measurement in Educational Psychology
+- **Stage & Progression:** Stage 4 (Technology, Culture, SEL, Higher Ed, and Research Design — Intermediate to advanced / Advanced Knowledge)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Research Design and Measurement in Educational Psychology* within Educational Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 19 and mastery of earlier Stage 3–4 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Research Design and Measurement in Educational Psychology* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world educational psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 19 (where applicable). Feeds directly into Unit 21.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Cluster Randomized Trials (CRTs) for classrooms and schools**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cluster Randomized Trials (CRTs) for classrooms and schools; Empirical evidence, operationalization, and real-world application of Cluster Randomized Trials (CRTs) for classrooms and schools
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cluster Randomized Trials (CRTs) for classrooms and schools* (verified via 10-item post-reading MCQ).
+  - **Part 02: Multilevel Modeling (HLM): students nested in classrooms nested in schools**
+    - *Topics:* Multilevel Modeling (HLM); Applied & methodological implications of multilevel modeling (hlm)
+    - *Subtopics:* students nested in classrooms nested in schools; Empirical evidence and boundary conditions of multilevel modeling (hlm)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Multilevel Modeling (HLM): students nested in classrooms nested in schools* (verified via 10-item post-reading MCQ).
+  - **Part 03: Intraclass Correlation Coefficient (ICC) and cluster power calculations**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Intraclass Correlation Coefficient (ICC) and cluster power calculations; Empirical evidence, operationalization, and real-world application of Intraclass Correlation Coefficient (ICC) and cluster power calculations
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Intraclass Correlation Coefficient (ICC) and cluster power calculations* (verified via 10-item post-reading MCQ).
+  - **Part 04: Quasi-experimental designs: Regression Discontinuity (RD), Difference-in-Differences (DiD)**
+    - *Topics:* Quasi-experimental designs; Applied & methodological implications of quasi-experimental designs
+    - *Subtopics:* Regression Discontinuity (RD); Difference-in-Differences (DiD)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Quasi-experimental designs: Regression Discontinuity (RD), Difference-in-Differences (DiD)* (verified via 10-item post-reading MCQ).
+  - **Part 05: Propensity Score Matching and Inverse Probability Weighting in observational school data**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Propensity Score Matching and Inverse Probability Weighting in observational school data; Empirical evidence, operationalization, and real-world application of Propensity Score Matching and Inverse Probability Weighting in observational school data
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Propensity Score Matching and Inverse Probability Weighting in observational school data* (verified via 10-item post-reading MCQ).
+  - **Part 06: Design-Based Research (DBR): iterative conjecture mapping in authentic settings**
+    - *Topics:* Design-Based Research (DBR); Applied & methodological implications of design-based research (dbr)
+    - *Subtopics:* iterative conjecture mapping in authentic settings; Empirical evidence and boundary conditions of design-based research (dbr)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Design-Based Research (DBR): iterative conjecture mapping in authentic settings* (verified via 10-item post-reading MCQ).
+  - **Part 07: Single-case experimental designs in special education (WWC 5.0 standards)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Single-case experimental designs in special education (WWC 5.0 standards); Empirical evidence, operationalization, and real-world application of Single-case experimental designs in special education (WWC 5.0 standards)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Single-case experimental designs in special education (WWC 5.0 standards)* (verified via 10-item post-reading MCQ).
+  - **Part 08: Classroom observation protocols: CLASS, Danielson FFT, MQI, COPUS**
+    - *Topics:* Classroom observation protocols; Applied & methodological implications of classroom observation protocols
+    - *Subtopics:* CLASS; Danielson FFT; MQI; COPUS
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Classroom observation protocols: CLASS, Danielson FFT, MQI, COPUS* (verified via 10-item post-reading MCQ).
+  - **Part 09: Item Response Theory (IRT) and Computerized Adaptive Testing (CAT)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Item Response Theory (IRT) and Computerized Adaptive Testing (CAT); Empirical evidence, operationalization, and real-world application of Item Response Theory (IRT) and Computerized Adaptive Testing (CAT)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Item Response Theory (IRT) and Computerized Adaptive Testing (CAT)* (verified via 10-item post-reading MCQ).
+  - **Part 10: Differential Item Functioning (DIF) for cultural/gender item bias**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Differential Item Functioning (DIF) for cultural/gender item bias; Empirical evidence, operationalization, and real-world application of Differential Item Functioning (DIF) for cultural/gender item bias
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Differential Item Functioning (DIF) for cultural/gender item bias* (verified via 10-item post-reading MCQ).
+  - **Part 11: Missing data (FIML, Multiple Imputation) in longitudinal school cohorts**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Missing data (FIML, Multiple Imputation) in longitudinal school cohorts; Empirical evidence, operationalization, and real-world application of Missing data (FIML, Multiple Imputation) in longitudinal school cohorts
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Missing data (FIML, Multiple Imputation) in longitudinal school cohorts* (verified via 10-item post-reading MCQ).
+  - **Part 12: Longitudinal growth modeling of academic trajectories**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Longitudinal growth modeling of academic trajectories; Empirical evidence, operationalization, and real-world application of Longitudinal growth modeling of academic trajectories
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Longitudinal growth modeling of academic trajectories* (verified via 10-item post-reading MCQ).
+  - **Part 13: Avoiding common method bias and teacher-nesting artifacts**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Avoiding common method bias and teacher-nesting artifacts; Empirical evidence, operationalization, and real-world application of Avoiding common method bias and teacher-nesting artifacts
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Avoiding common method bias and teacher-nesting artifacts* (verified via 10-item post-reading MCQ).
+  - **Part 14: Preregistration and Registered Reports in educational research**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Preregistration and Registered Reports in educational research; Empirical evidence, operationalization, and real-world application of Preregistration and Registered Reports in educational research
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Preregistration and Registered Reports in educational research* (verified via 10-item post-reading MCQ).
+  - **Part 15: Open educational data (DataShop, ICPSR) and FERPA privacy**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Open educational data (DataShop, ICPSR) and FERPA privacy; Empirical evidence, operationalization, and real-world application of Open educational data (DataShop, ICPSR) and FERPA privacy
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Open educational data (DataShop, ICPSR) and FERPA privacy* (verified via 10-item post-reading MCQ).
+  - **Part 16: Reporting effect sizes in education (translating d to months of learning)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Reporting effect sizes in education (translating d to months of learning); Empirical evidence, operationalization, and real-world application of Reporting effect sizes in education (translating d to months of learning)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Reporting effect sizes in education (translating d to months of learning)* (verified via 10-item post-reading MCQ).
+  - **Part 17: Synthesizing evidence via meta-analysis and WWC reviews**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Synthesizing evidence via meta-analysis and WWC reviews; Empirical evidence, operationalization, and real-world application of Synthesizing evidence via meta-analysis and WWC reviews
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Synthesizing evidence via meta-analysis and WWC reviews* (verified via 10-item post-reading MCQ).
+
+### Unit 21: Educational Neuroscience and Mind, Brain, and Education
+- **Stage & Progression:** Stage 5 (Neuroscience, Advanced CLT/Motivation, Analytics, and CSCL — Advanced / Critical Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Educational Neuroscience and Mind, Brain, and Education* within Educational Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 20 and mastery of earlier Stage 4–5 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Educational Neuroscience and Mind, Brain, and Education* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world educational psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 20 (where applicable). Feeds directly into Unit 22.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Bruer's 'Bridge Too Far' critique vs. modern bidirectional MBE science**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Bruer's 'Bridge Too Far' critique vs. modern bidirectional MBE science; Empirical evidence, operationalization, and real-world application of Bruer's 'Bridge Too Far' critique vs. modern bidirectional MBE science
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Bruer's 'Bridge Too Far' critique vs. modern bidirectional MBE science* (verified via 10-item post-reading MCQ).
+  - **Part 02: Neural recycling hypothesis (Dehaene): Visual Word Form Area in reading**
+    - *Topics:* Neural recycling hypothesis (Dehaene); Applied & methodological implications of neural recycling hypothesis (dehaene)
+    - *Subtopics:* Visual Word Form Area in reading; Empirical evidence and boundary conditions of neural recycling hypothesis (dehaene)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Neural recycling hypothesis (Dehaene): Visual Word Form Area in reading* (verified via 10-item post-reading MCQ).
+  - **Part 03: Neuroimaging of dyslexia: phonological circuit disruption & remediation plasticity**
+    - *Topics:* Neuroimaging of dyslexia; Applied & methodological implications of neuroimaging of dyslexia
+    - *Subtopics:* phonological circuit disruption & remediation plasticity; Empirical evidence and boundary conditions of neuroimaging of dyslexia
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Neuroimaging of dyslexia: phonological circuit disruption & remediation plasticity* (verified via 10-item post-reading MCQ).
+  - **Part 04: Neural circuits of arithmetic: IPS magnitude vs. angular gyrus fact retrieval**
+    - *Topics:* Neural circuits of arithmetic; Applied & methodological implications of neural circuits of arithmetic
+    - *Subtopics:* IPS magnitude; . angular gyrus fact retrieval
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Neural circuits of arithmetic: IPS magnitude vs. angular gyrus fact retrieval* (verified via 10-item post-reading MCQ).
+  - **Part 05: Math anxiety neural signatures (amygdala/pain-matrix activation before math)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Math anxiety neural signatures (amygdala/pain-matrix activation before math); Empirical evidence, operationalization, and real-world application of Math anxiety neural signatures (amygdala/pain-matrix activation before math)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Math anxiety neural signatures (amygdala/pain-matrix activation before math)* (verified via 10-item post-reading MCQ).
+  - **Part 06: Adolescent circadian phase delay and delayed school start time policy evidence**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Adolescent circadian phase delay and delayed school start time policy evidence; Empirical evidence, operationalization, and real-world application of Adolescent circadian phase delay and delayed school start time policy evidence
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Adolescent circadian phase delay and delayed school start time policy evidence* (verified via 10-item post-reading MCQ).
+  - **Part 07: Aerobic fitness, recess, and executive function / hippocampal volume**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Aerobic fitness, recess, and executive function / hippocampal volume; Empirical evidence, operationalization, and real-world application of Aerobic fitness, recess, and executive function / hippocampal volume
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Aerobic fitness, recess, and executive function / hippocampal volume* (verified via 10-item post-reading MCQ).
+  - **Part 08: Acute and chronic stress impacts on prefrontal working memory in testing**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Acute and chronic stress impacts on prefrontal working memory in testing; Empirical evidence, operationalization, and real-world application of Acute and chronic stress impacts on prefrontal working memory in testing
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Acute and chronic stress impacts on prefrontal working memory in testing* (verified via 10-item post-reading MCQ).
+  - **Part 09: Evaluating commercial 'brain training' claims (Simons et al. Psychological Science)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Evaluating commercial 'brain training' claims (Simons et al. Psychological Science); Empirical evidence, operationalization, and real-world application of Evaluating commercial 'brain training' claims (Simons et al. Psychological Science)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evaluating commercial 'brain training' claims (Simons et al. Psychological Science)* (verified via 10-item post-reading MCQ).
+  - **Part 10: Why 'seductive allure of neuroscience' (Weisberg) misleads educators**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Why 'seductive allure of neuroscience' (Weisberg) misleads educators; Empirical evidence, operationalization, and real-world application of Why 'seductive allure of neuroscience' (Weisberg) misleads educators
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Why 'seductive allure of neuroscience' (Weisberg) misleads educators* (verified via 10-item post-reading MCQ).
+  - **Part 11: Debunking persistent neuromyths (10% brain, VARK, Sugar/ADHD, Brain Gym)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Debunking persistent neuromyths (10% brain, VARK, Sugar/ADHD, Brain Gym); Empirical evidence, operationalization, and real-world application of Debunking persistent neuromyths (10% brain, VARK, Sugar/ADHD, Brain Gym)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Debunking persistent neuromyths (10% brain, VARK, Sugar/ADHD, Brain Gym)* (verified via 10-item post-reading MCQ).
+  - **Part 12: Portable EEG and fNIRS hyperscanning in naturalistic classrooms (Dikker)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Portable EEG and fNIRS hyperscanning in naturalistic classrooms (Dikker); Empirical evidence, operationalization, and real-world application of Portable EEG and fNIRS hyperscanning in naturalistic classrooms (Dikker)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Portable EEG and fNIRS hyperscanning in naturalistic classrooms (Dikker)* (verified via 10-item post-reading MCQ).
+  - **Part 13: Brain-to-brain synchrony and student engagement**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Brain-to-brain synchrony and student engagement; Empirical evidence, operationalization, and real-world application of Brain-to-brain synchrony and student engagement
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Brain-to-brain synchrony and student engagement* (verified via 10-item post-reading MCQ).
+  - **Part 14: Sleep, nutrition, and environmental toxins (lead, PM2.5) in learning**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Sleep, nutrition, and environmental toxins (lead, PM2.5) in learning; Empirical evidence, operationalization, and real-world application of Sleep, nutrition, and environmental toxins (lead, PM2.5) in learning
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sleep, nutrition, and environmental toxins (lead, PM2.5) in learning* (verified via 10-item post-reading MCQ).
+  - **Part 15: Genetic and polygenic influences on educational attainment vs. determinism**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Genetic and polygenic influences on educational attainment vs. determinism; Empirical evidence, operationalization, and real-world application of Genetic and polygenic influences on educational attainment vs. determinism
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Genetic and polygenic influences on educational attainment vs. determinism* (verified via 10-item post-reading MCQ).
+  - **Part 16: Translational standards for Mind, Brain, and Education journals**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Translational standards for Mind, Brain, and Education journals; Empirical evidence, operationalization, and real-world application of Translational standards for Mind, Brain, and Education journals
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Translational standards for Mind, Brain, and Education journals* (verified via 10-item post-reading MCQ).
+  - **Part 17: Training educators as critical consumers of neuroscience**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Training educators as critical consumers of neuroscience; Empirical evidence, operationalization, and real-world application of Training educators as critical consumers of neuroscience
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Training educators as critical consumers of neuroscience* (verified via 10-item post-reading MCQ).
+
+### Unit 22: Advanced Cognitive Load and Multimedia Theory
+- **Stage & Progression:** Stage 5 (Neuroscience, Advanced CLT/Motivation, Analytics, and CSCL — Advanced / Critical Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Advanced Cognitive Load and Multimedia Theory* within Educational Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 21 and mastery of earlier Stage 4–5 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Advanced Cognitive Load and Multimedia Theory* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world educational psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 21 (where applicable). Feeds directly into Unit 23.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Element interactivity as driver of intrinsic cognitive load**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Element interactivity as driver of intrinsic cognitive load; Empirical evidence, operationalization, and real-world application of Element interactivity as driver of intrinsic cognitive load
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Element interactivity as driver of intrinsic cognitive load* (verified via 10-item post-reading MCQ).
+  - **Part 02: Geary's evolutionary distinction: biologically primary vs. secondary knowledge**
+    - *Topics:* Geary's evolutionary distinction; Applied & methodological implications of geary's evolutionary distinction
+    - *Subtopics:* biologically primary; . secondary knowledge
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Geary's evolutionary distinction: biologically primary vs. secondary knowledge* (verified via 10-item post-reading MCQ).
+  - **Part 03: Expertise reversal effect: why scaffolds help novices and hinder experts**
+    - *Topics:* Expertise reversal effect; Applied & methodological implications of expertise reversal effect
+    - *Subtopics:* why scaffolds help novices; hinder experts
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Expertise reversal effect: why scaffolds help novices and hinder experts* (verified via 10-item post-reading MCQ).
+  - **Part 04: Guidance fading strategy across skill acquisition**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Guidance fading strategy across skill acquisition; Empirical evidence, operationalization, and real-world application of Guidance fading strategy across skill acquisition
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Guidance fading strategy across skill acquisition* (verified via 10-item post-reading MCQ).
+  - **Part 05: Transient information effect in spoken text and animations**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Transient information effect in spoken text and animations; Empirical evidence, operationalization, and real-world application of Transient information effect in spoken text and animations
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Transient information effect in spoken text and animations* (verified via 10-item post-reading MCQ).
+  - **Part 06: Cognitive Load Theory and worked-example / completion-problem pairs**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cognitive Load Theory and worked-example / completion-problem pairs; Empirical evidence, operationalization, and real-world application of Cognitive Load Theory and worked-example / completion-problem pairs
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cognitive Load Theory and worked-example / completion-problem pairs* (verified via 10-item post-reading MCQ).
+  - **Part 07: Self-management of cognitive load by learners**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Self-management of cognitive load by learners; Empirical evidence, operationalization, and real-world application of Self-management of cognitive load by learners
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Self-management of cognitive load by learners* (verified via 10-item post-reading MCQ).
+  - **Part 08: Emotional design and Cognitive-Affective Theory of Learning with Media (CATLM — Moreno)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Emotional design and Cognitive-Affective Theory of Learning with Media (CATLM — Moreno); Empirical evidence, operationalization, and real-world application of Emotional design and Cognitive-Affective Theory of Learning with Media (CATLM — Moreno)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Emotional design and Cognitive-Affective Theory of Learning with Media (CATLM — Moreno)* (verified via 10-item post-reading MCQ).
+  - **Part 09: Embodied cognition in multimedia: pedagogical gestures, enacting, tracing**
+    - *Topics:* Embodied cognition in multimedia; Applied & methodological implications of embodied cognition in multimedia
+    - *Subtopics:* pedagogical gestures; enacting; tracing
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Embodied cognition in multimedia: pedagogical gestures, enacting, tracing* (verified via 10-item post-reading MCQ).
+  - **Part 10: Immersive Virtual Reality (VR): high presence vs. extraneous cognitive load trade-off (Makransky)**
+    - *Topics:* Immersive Virtual Reality (VR); Applied & methodological implications of immersive virtual reality (vr)
+    - *Subtopics:* high presence; . extraneous cognitive load trade-off (Makransky)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Immersive Virtual Reality (VR): high presence vs. extraneous cognitive load trade-off (Makransky)* (verified via 10-item post-reading MCQ).
+  - **Part 11: Generative learning strategies (Fiorella & Mayer): summarizing, mapping, drawing, teaching, enacting**
+    - *Topics:* Generative learning strategies (Fiorella & Mayer); Applied & methodological implications of generative learning strategies (fiorella & mayer)
+    - *Subtopics:* summarizing; mapping; drawing; teaching; enacting
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Generative learning strategies (Fiorella & Mayer): summarizing, mapping, drawing, teaching, enacting* (verified via 10-item post-reading MCQ).
+  - **Part 12: Measuring cognitive load: Paas subjective scale, dual-task RT, pupilometry, EEG**
+    - *Topics:* Measuring cognitive load; Applied & methodological implications of measuring cognitive load
+    - *Subtopics:* Paas subjective scale; dual-task RT; pupilometry; EEG
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Measuring cognitive load: Paas subjective scale, dual-task RT, pupilometry, EEG* (verified via 10-item post-reading MCQ).
+  - **Part 13: Differentiating intrinsic, extraneous, and germane load psychometrically (Leppink)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Differentiating intrinsic, extraneous, and germane load psychometrically (Leppink); Empirical evidence, operationalization, and real-world application of Differentiating intrinsic, extraneous, and germane load psychometrically (Leppink)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Differentiating intrinsic, extraneous, and germane load psychometrically (Leppink)* (verified via 10-item post-reading MCQ).
+  - **Part 14: Collective working memory in collaborative group tasks (Kirschner et al.)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Collective working memory in collaborative group tasks (Kirschner et al.); Empirical evidence, operationalization, and real-world application of Collective working memory in collaborative group tasks (Kirschner et al.)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Collective working memory in collaborative group tasks (Kirschner et al.)* (verified via 10-item post-reading MCQ).
+  - **Part 15: Cognitive load in adaptive AI tutoring**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cognitive load in adaptive AI tutoring; Empirical evidence, operationalization, and real-world application of Cognitive load in adaptive AI tutoring
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cognitive load in adaptive AI tutoring* (verified via 10-item post-reading MCQ).
+  - **Part 16: Limitations and falsifiability critiques of Cognitive Load Theory**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Limitations and falsifiability critiques of Cognitive Load Theory; Empirical evidence, operationalization, and real-world application of Limitations and falsifiability critiques of Cognitive Load Theory
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Limitations and falsifiability critiques of Cognitive Load Theory* (verified via 10-item post-reading MCQ).
+  - **Part 17: Designing high-load, high-germane STEM curricula**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Designing high-load, high-germane STEM curricula; Empirical evidence, operationalization, and real-world application of Designing high-load, high-germane STEM curricula
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Designing high-load, high-germane STEM curricula* (verified via 10-item post-reading MCQ).
+
+### Unit 23: Advanced Motivation and Affect in Academic Contexts
+- **Stage & Progression:** Stage 5 (Neuroscience, Advanced CLT/Motivation, Analytics, and CSCL — Advanced / Critical Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Advanced Motivation and Affect in Academic Contexts* within Educational Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 22 and mastery of earlier Stage 4–5 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Advanced Motivation and Affect in Academic Contexts* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world educational psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 22 (where applicable). Feeds directly into Unit 24.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Control-Value Theory of Achievement Emotions (Pekrun): control x value appraisals**
+    - *Topics:* Control-Value Theory of Achievement Emotions (Pekrun); Applied & methodological implications of control-value theory of achievement emotions (pekrun)
+    - *Subtopics:* control x value appraisals; Empirical evidence and boundary conditions of control-value theory of achievement emotions (pekrun)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Control-Value Theory of Achievement Emotions (Pekrun): control x value appraisals* (verified via 10-item post-reading MCQ).
+  - **Part 02: Activating vs. deactivating, positive vs. negative emotions (enjoyment, pride, anxiety, boredom, shame)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Activating vs. deactivating, positive vs. negative emotions (enjoyment, pride, anxiety, boredom, shame); Empirical evidence, operationalization, and real-world application of Activating vs. deactivating, positive vs. negative emotions (enjoyment, pride, anxiety, boredom, shame)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Activating vs. deactivating, positive vs. negative emotions (enjoyment, pride, anxiety, boredom, shame)* (verified via 10-item post-reading MCQ).
+  - **Part 03: Reciprocal causation between emotions, SRL, and achievement over time**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Reciprocal causation between emotions, SRL, and achievement over time; Empirical evidence, operationalization, and real-world application of Reciprocal causation between emotions, SRL, and achievement over time
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Reciprocal causation between emotions, SRL, and achievement over time* (verified via 10-item post-reading MCQ).
+  - **Part 04: Situated Expectancy-Value Theory (SEVT — Eccles & Wigfield) dynamic development**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Situated Expectancy-Value Theory (SEVT — Eccles & Wigfield) dynamic development; Empirical evidence, operationalization, and real-world application of Situated Expectancy-Value Theory (SEVT — Eccles & Wigfield) dynamic development
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Situated Expectancy-Value Theory (SEVT — Eccles & Wigfield) dynamic development* (verified via 10-item post-reading MCQ).
+  - **Part 05: Cost perceptions (effort, opportunity, emotional) predicting STEM dropout**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cost perceptions (effort, opportunity, emotional) predicting STEM dropout; Empirical evidence, operationalization, and real-world application of Cost perceptions (effort, opportunity, emotional) predicting STEM dropout
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cost perceptions (effort, opportunity, emotional) predicting STEM dropout* (verified via 10-item post-reading MCQ).
+  - **Part 06: National Study of Learning Mindsets (Yeager et al. Nature): heterogeneity by school norms**
+    - *Topics:* National Study of Learning Mindsets (Yeager et al. Nature); Applied & methodological implications of national study of learning mindsets (yeager et al. nature)
+    - *Subtopics:* heterogeneity by school norms; Empirical evidence and boundary conditions of national study of learning mindsets (yeager et al. nature)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *National Study of Learning Mindsets (Yeager et al. Nature): heterogeneity by school norms* (verified via 10-item post-reading MCQ).
+  - **Part 07: Psychological affordances: when growth mindset works vs. fails**
+    - *Topics:* Psychological affordances; Applied & methodological implications of psychological affordances
+    - *Subtopics:* when growth mindset works; . fails
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Psychological affordances: when growth mindset works vs. fails* (verified via 10-item post-reading MCQ).
+  - **Part 08: Micro-analytic and EMA measurement of motivation in real time**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Micro-analytic and EMA measurement of motivation in real time; Empirical evidence, operationalization, and real-world application of Micro-analytic and EMA measurement of motivation in real time
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Micro-analytic and EMA measurement of motivation in real time* (verified via 10-item post-reading MCQ).
+  - **Part 09: Autonomous vs. controlling teacher communication styles and student engagement**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Autonomous vs. controlling teacher communication styles and student engagement; Empirical evidence, operationalization, and real-world application of Autonomous vs. controlling teacher communication styles and student engagement
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Autonomous vs. controlling teacher communication styles and student engagement* (verified via 10-item post-reading MCQ).
+  - **Part 10: Need-supportive vs. need-thwarting classroom practices**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Need-supportive vs. need-thwarting classroom practices; Empirical evidence, operationalization, and real-world application of Need-supportive vs. need-thwarting classroom practices
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Need-supportive vs. need-thwarting classroom practices* (verified via 10-item post-reading MCQ).
+  - **Part 11: Cross-cultural motivation: social-oriented vs. individual achievement goals**
+    - *Topics:* Cross-cultural motivation; Applied & methodological implications of cross-cultural motivation
+    - *Subtopics:* social-oriented; . individual achievement goals
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cross-cultural motivation: social-oriented vs. individual achievement goals* (verified via 10-item post-reading MCQ).
+  - **Part 12: Epistemic emotions (curiosity, surprise, confusion) in conceptual change (D'Mello)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Epistemic emotions (curiosity, surprise, confusion) in conceptual change (D'Mello); Empirical evidence, operationalization, and real-world application of Epistemic emotions (curiosity, surprise, confusion) in conceptual change (D'Mello)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Epistemic emotions (curiosity, surprise, confusion) in conceptual change (D'Mello)* (verified via 10-item post-reading MCQ).
+  - **Part 13: Productive confusion vs. frustration and disengagement**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Productive confusion vs. frustration and disengagement; Empirical evidence, operationalization, and real-world application of Productive confusion vs. frustration and disengagement
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Productive confusion vs. frustration and disengagement* (verified via 10-item post-reading MCQ).
+  - **Part 14: Motivation-cognition interactions in reading and math**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Motivation-cognition interactions in reading and math; Empirical evidence, operationalization, and real-world application of Motivation-cognition interactions in reading and math
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Motivation-cognition interactions in reading and math* (verified via 10-item post-reading MCQ).
+  - **Part 15: Teacher motivation, enthusiasm, and emotional contagion**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Teacher motivation, enthusiasm, and emotional contagion; Empirical evidence, operationalization, and real-world application of Teacher motivation, enthusiasm, and emotional contagion
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Teacher motivation, enthusiasm, and emotional contagion* (verified via 10-item post-reading MCQ).
+  - **Part 16: Designing motivation-sensitive adaptive digital tutors**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Designing motivation-sensitive adaptive digital tutors; Empirical evidence, operationalization, and real-world application of Designing motivation-sensitive adaptive digital tutors
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Designing motivation-sensitive adaptive digital tutors* (verified via 10-item post-reading MCQ).
+  - **Part 17: Synthesizing SDT, SEVT, and Control-Value Theory**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Synthesizing SDT, SEVT, and Control-Value Theory; Empirical evidence, operationalization, and real-world application of Synthesizing SDT, SEVT, and Control-Value Theory
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Synthesizing SDT, SEVT, and Control-Value Theory* (verified via 10-item post-reading MCQ).
+
+### Unit 24: Learning Analytics, Educational Data Mining, and AI
+- **Stage & Progression:** Stage 5 (Neuroscience, Advanced CLT/Motivation, Analytics, and CSCL — Advanced / Critical Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Learning Analytics, Educational Data Mining, and AI* within Educational Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 23 and mastery of earlier Stage 4–5 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Learning Analytics, Educational Data Mining, and AI* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world educational psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 23 (where applicable). Feeds directly into Unit 25.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Distinguishing Learning Analytics (actionable dashboards) from EDM (predictive algorithms)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Distinguishing Learning Analytics (actionable dashboards) from EDM (predictive algorithms); Empirical evidence, operationalization, and real-world application of Distinguishing Learning Analytics (actionable dashboards) from EDM (predictive algorithms)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Distinguishing Learning Analytics (actionable dashboards) from EDM (predictive algorithms)* (verified via 10-item post-reading MCQ).
+  - **Part 02: Bayesian Knowledge Tracing (BKT) and Performance Factors Analysis (PFA)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Bayesian Knowledge Tracing (BKT) and Performance Factors Analysis (PFA); Empirical evidence, operationalization, and real-world application of Bayesian Knowledge Tracing (BKT) and Performance Factors Analysis (PFA)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Bayesian Knowledge Tracing (BKT) and Performance Factors Analysis (PFA)* (verified via 10-item post-reading MCQ).
+  - **Part 03: Deep Knowledge Tracing (DKT) and transformer-based mastery models**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Deep Knowledge Tracing (DKT) and transformer-based mastery models; Empirical evidence, operationalization, and real-world application of Deep Knowledge Tracing (DKT) and transformer-based mastery models
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Deep Knowledge Tracing (DKT) and transformer-based mastery models* (verified via 10-item post-reading MCQ).
+  - **Part 04: Clickstream, log-file, and process data mining in LMS/tutors**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Clickstream, log-file, and process data mining in LMS/tutors; Empirical evidence, operationalization, and real-world application of Clickstream, log-file, and process data mining in LMS/tutors
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Clickstream, log-file, and process data mining in LMS/tutors* (verified via 10-item post-reading MCQ).
+  - **Part 05: Early warning systems for high-school and college dropout prediction**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Early warning systems for high-school and college dropout prediction; Empirical evidence, operationalization, and real-world application of Early warning systems for high-school and college dropout prediction
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Early warning systems for high-school and college dropout prediction* (verified via 10-item post-reading MCQ).
+  - **Part 06: Automated Essay Scoring (AES) and Automated Short Answer Grading (ASAG)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Automated Essay Scoring (AES) and Automated Short Answer Grading (ASAG); Empirical evidence, operationalization, and real-world application of Automated Essay Scoring (AES) and Automated Short Answer Grading (ASAG)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Automated Essay Scoring (AES) and Automated Short Answer Grading (ASAG)* (verified via 10-item post-reading MCQ).
+  - **Part 07: Construct validity and gaming vulnerabilities of AES**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Construct validity and gaming vulnerabilities of AES; Empirical evidence, operationalization, and real-world application of Construct validity and gaming vulnerabilities of AES
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Construct validity and gaming vulnerabilities of AES* (verified via 10-item post-reading MCQ).
+  - **Part 08: Multimodal learning analytics: eye-tracking, posture, prosody, physiology, logs**
+    - *Topics:* Multimodal learning analytics; Applied & methodological implications of multimodal learning analytics
+    - *Subtopics:* eye-tracking; posture; prosody; physiology; logs
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Multimodal learning analytics: eye-tracking, posture, prosody, physiology, logs* (verified via 10-item post-reading MCQ).
+  - **Part 09: Epistemic Network Analysis (ENA — Shaffer) of discourse and problem solving**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Epistemic Network Analysis (ENA — Shaffer) of discourse and problem solving; Empirical evidence, operationalization, and real-world application of Epistemic Network Analysis (ENA — Shaffer) of discourse and problem solving
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Epistemic Network Analysis (ENA — Shaffer) of discourse and problem solving* (verified via 10-item post-reading MCQ).
+  - **Part 10: Large Language Models (LLMs) as personalized Socratic tutors vs. over-reliance**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Large Language Models (LLMs) as personalized Socratic tutors vs. over-reliance; Empirical evidence, operationalization, and real-world application of Large Language Models (LLMs) as personalized Socratic tutors vs. over-reliance
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Large Language Models (LLMs) as personalized Socratic tutors vs. over-reliance* (verified via 10-item post-reading MCQ).
+  - **Part 11: Algorithmic fairness, demographic bias, and disparate impact in predictive alerts**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Algorithmic fairness, demographic bias, and disparate impact in predictive alerts; Empirical evidence, operationalization, and real-world application of Algorithmic fairness, demographic bias, and disparate impact in predictive alerts
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Algorithmic fairness, demographic bias, and disparate impact in predictive alerts* (verified via 10-item post-reading MCQ).
+  - **Part 12: Explainable AI (XAI) dashboards that empower rather than replace teachers**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Explainable AI (XAI) dashboards that empower rather than replace teachers; Empirical evidence, operationalization, and real-world application of Explainable AI (XAI) dashboards that empower rather than replace teachers
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Explainable AI (XAI) dashboards that empower rather than replace teachers* (verified via 10-item post-reading MCQ).
+  - **Part 13: Privacy, informed consent, and surveillance ethics in student analytics**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Privacy, informed consent, and surveillance ethics in student analytics; Empirical evidence, operationalization, and real-world application of Privacy, informed consent, and surveillance ethics in student analytics
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Privacy, informed consent, and surveillance ethics in student analytics* (verified via 10-item post-reading MCQ).
+  - **Part 14: Causal inference from observational edtech log data (A/B testing, propensity)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Causal inference from observational edtech log data (A/B testing, propensity); Empirical evidence, operationalization, and real-world application of Causal inference from observational edtech log data (A/B testing, propensity)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Causal inference from observational edtech log data (A/B testing, propensity)* (verified via 10-item post-reading MCQ).
+  - **Part 15: Detecting wheel-spinning and gaming-the-system behaviors (Baker)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Detecting wheel-spinning and gaming-the-system behaviors (Baker); Empirical evidence, operationalization, and real-world application of Detecting wheel-spinning and gaming-the-system behaviors (Baker)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Detecting wheel-spinning and gaming-the-system behaviors (Baker)* (verified via 10-item post-reading MCQ).
+  - **Part 16: Open educational datasets (PSLCM DataShop)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Open educational datasets (PSLCM DataShop); Empirical evidence, operationalization, and real-world application of Open educational datasets (PSLCM DataShop)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Open educational datasets (PSLCM DataShop)* (verified via 10-item post-reading MCQ).
+  - **Part 17: Human-centered AI design with teachers and students**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Human-centered AI design with teachers and students; Empirical evidence, operationalization, and real-world application of Human-centered AI design with teachers and students
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Human-centered AI design with teachers and students* (verified via 10-item post-reading MCQ).
+
+### Unit 25: Self-Regulated Learning and Epistemic Cognition
+- **Stage & Progression:** Stage 5 (Neuroscience, Advanced CLT/Motivation, Analytics, and CSCL — Advanced / Critical Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Self-Regulated Learning and Epistemic Cognition* within Educational Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 24 and mastery of earlier Stage 4–5 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Self-Regulated Learning and Epistemic Cognition* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world educational psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 24 (where applicable). Feeds directly into Unit 26.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Winne and Hadwin's COPES architecture (Conditions, Operations, Products, Evaluations, Standards)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Winne and Hadwin's COPES architecture (Conditions, Operations, Products, Evaluations, Standards); Empirical evidence, operationalization, and real-world application of Winne and Hadwin's COPES architecture (Conditions, Operations, Products, Evaluations, Standards)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Winne and Hadwin's COPES architecture (Conditions, Operations, Products, Evaluations, Standards)* (verified via 10-item post-reading MCQ).
+  - **Part 02: Trace methodologies (highlighters, logs, think-alouds) vs. retrospective self-reports**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Trace methodologies (highlighters, logs, think-alouds) vs. retrospective self-reports; Empirical evidence, operationalization, and real-world application of Trace methodologies (highlighters, logs, think-alouds) vs. retrospective self-reports
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Trace methodologies (highlighters, logs, think-alouds) vs. retrospective self-reports* (verified via 10-item post-reading MCQ).
+  - **Part 03: Socially Shared Regulation of Learning (SSRL) in collaborative problem solving (Järvelä)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Socially Shared Regulation of Learning (SSRL) in collaborative problem solving (Järvelä); Empirical evidence, operationalization, and real-world application of Socially Shared Regulation of Learning (SSRL) in collaborative problem solving (Järvelä)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Socially Shared Regulation of Learning (SSRL) in collaborative problem solving (Järvelä)* (verified via 10-item post-reading MCQ).
+  - **Part 04: AIR model of epistemic cognition (Chinn, Rinehart, Buckland): Aims, Ideals, Reliable processes**
+    - *Topics:* AIR model of epistemic cognition (Chinn, Rinehart, Buckland); Applied & methodological implications of air model of epistemic cognition (chinn, rinehart, buckland)
+    - *Subtopics:* Aims; Ideals; Reliable processes
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *AIR model of epistemic cognition (Chinn, Rinehart, Buckland): Aims, Ideals, Reliable processes* (verified via 10-item post-reading MCQ).
+  - **Part 05: Evaluating conflicting scientific and socio-scientific claims**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Evaluating conflicting scientific and socio-scientific claims; Empirical evidence, operationalization, and real-world application of Evaluating conflicting scientific and socio-scientific claims
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evaluating conflicting scientific and socio-scientific claims* (verified via 10-item post-reading MCQ).
+  - **Part 06: Civic online reasoning and lateral reading pedagogy (Wineburg)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Civic online reasoning and lateral reading pedagogy (Wineburg); Empirical evidence, operationalization, and real-world application of Civic online reasoning and lateral reading pedagogy (Wineburg)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Civic online reasoning and lateral reading pedagogy (Wineburg)* (verified via 10-item post-reading MCQ).
+  - **Part 07: Combating misinformation and deepfakes in K–16 classrooms**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Combating misinformation and deepfakes in K–16 classrooms; Empirical evidence, operationalization, and real-world application of Combating misinformation and deepfakes in K–16 classrooms
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Combating misinformation and deepfakes in K–16 classrooms* (verified via 10-item post-reading MCQ).
+  - **Part 08: Translating desirable difficulties (spacing, interleaving, retrieval) to authentic semester courses**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Translating desirable difficulties (spacing, interleaving, retrieval) to authentic semester courses; Empirical evidence, operationalization, and real-world application of Translating desirable difficulties (spacing, interleaving, retrieval) to authentic semester courses
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Translating desirable difficulties (spacing, interleaving, retrieval) to authentic semester courses* (verified via 10-item post-reading MCQ).
+  - **Part 09: Delayed-JOL and keyword-generation interventions to improve calibration**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Delayed-JOL and keyword-generation interventions to improve calibration; Empirical evidence, operationalization, and real-world application of Delayed-JOL and keyword-generation interventions to improve calibration
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Delayed-JOL and keyword-generation interventions to improve calibration* (verified via 10-item post-reading MCQ).
+  - **Part 10: Emotion regulation during frustrating complex STEM problem solving**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Emotion regulation during frustrating complex STEM problem solving; Empirical evidence, operationalization, and real-world application of Emotion regulation during frustrating complex STEM problem solving
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Emotion regulation during frustrating complex STEM problem solving* (verified via 10-item post-reading MCQ).
+  - **Part 11: Self-regulated learning in open-ended hypermedia and AI environments**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Self-regulated learning in open-ended hypermedia and AI environments; Empirical evidence, operationalization, and real-world application of Self-regulated learning in open-ended hypermedia and AI environments
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Self-regulated learning in open-ended hypermedia and AI environments* (verified via 10-item post-reading MCQ).
+  - **Part 12: Metacognitive scaffolding vs. over-prompting fatigue**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Metacognitive scaffolding vs. over-prompting fatigue; Empirical evidence, operationalization, and real-world application of Metacognitive scaffolding vs. over-prompting fatigue
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Metacognitive scaffolding vs. over-prompting fatigue* (verified via 10-item post-reading MCQ).
+  - **Part 13: Development of epistemic sophistication from elementary to graduate school**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Development of epistemic sophistication from elementary to graduate school; Empirical evidence, operationalization, and real-world application of Development of epistemic sophistication from elementary to graduate school
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Development of epistemic sophistication from elementary to graduate school* (verified via 10-item post-reading MCQ).
+  - **Part 14: Cultural variations in epistemic authority and questioning**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cultural variations in epistemic authority and questioning; Empirical evidence, operationalization, and real-world application of Cultural variations in epistemic authority and questioning
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cultural variations in epistemic authority and questioning* (verified via 10-item post-reading MCQ).
+  - **Part 15: Assessing epistemic cognition in authentic tasks**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Assessing epistemic cognition in authentic tasks; Empirical evidence, operationalization, and real-world application of Assessing epistemic cognition in authentic tasks
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Assessing epistemic cognition in authentic tasks* (verified via 10-item post-reading MCQ).
+  - **Part 16: AI metacognitive tutors prompting reflection**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of AI metacognitive tutors prompting reflection; Empirical evidence, operationalization, and real-world application of AI metacognitive tutors prompting reflection
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *AI metacognitive tutors prompting reflection* (verified via 10-item post-reading MCQ).
+  - **Part 17: Training teachers to model epistemic thinking aloud**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Training teachers to model epistemic thinking aloud; Empirical evidence, operationalization, and real-world application of Training teachers to model epistemic thinking aloud
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Training teachers to model epistemic thinking aloud* (verified via 10-item post-reading MCQ).
+
+### Unit 26: Computer-Supported Collaborative Learning (CSCL)
+- **Stage & Progression:** Stage 6 (Collaboration, Assessment Science, School Systems, Global, and Policy — Expert development / Independent Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Computer-Supported Collaborative Learning (CSCL)* within Educational Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 25 and mastery of earlier Stage 5–6 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Computer-Supported Collaborative Learning (CSCL)* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world educational psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 25 (where applicable). Feeds directly into Unit 27.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Knowledge Building communities (Scardamalia & Bereiter) and Knowledge Forum**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Knowledge Building communities (Scardamalia & Bereiter) and Knowledge Forum; Empirical evidence, operationalization, and real-world application of Knowledge Building communities (Scardamalia & Bereiter) and Knowledge Forum
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Knowledge Building communities (Scardamalia & Bereiter) and Knowledge Forum* (verified via 10-item post-reading MCQ).
+  - **Part 02: Fischer's Script Theory of Guidance: internal vs. external collaboration scripts**
+    - *Topics:* Fischer's Script Theory of Guidance; Applied & methodological implications of fischer's script theory of guidance
+    - *Subtopics:* internal; . external collaboration scripts
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Fischer's Script Theory of Guidance: internal vs. external collaboration scripts* (verified via 10-item post-reading MCQ).
+  - **Part 03: Over-scripting paradox and fading collaborative scaffolds**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Over-scripting paradox and fading collaborative scaffolds; Empirical evidence, operationalization, and real-world application of Over-scripting paradox and fading collaborative scaffolds
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Over-scripting paradox and fading collaborative scaffolds* (verified via 10-item post-reading MCQ).
+  - **Part 04: Transactivity in peer discourse (building on partner's reasoning)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Transactivity in peer discourse (building on partner's reasoning); Empirical evidence, operationalization, and real-world application of Transactivity in peer discourse (building on partner's reasoning)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Transactivity in peer discourse (building on partner's reasoning)* (verified via 10-item post-reading MCQ).
+  - **Part 05: Group awareness tools (cognitive, social, emotional) in CSCL**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Group awareness tools (cognitive, social, emotional) in CSCL; Empirical evidence, operationalization, and real-world application of Group awareness tools (cognitive, social, emotional) in CSCL
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Group awareness tools (cognitive, social, emotional) in CSCL* (verified via 10-item post-reading MCQ).
+  - **Part 06: Productive failure (Kapur) in collaborative problem solving**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Productive failure (Kapur) in collaborative problem solving; Empirical evidence, operationalization, and real-world application of Productive failure (Kapur) in collaborative problem solving
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Productive failure (Kapur) in collaborative problem solving* (verified via 10-item post-reading MCQ).
+  - **Part 07: Argumentation scripts and computer-supported debate environments**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Argumentation scripts and computer-supported debate environments; Empirical evidence, operationalization, and real-world application of Argumentation scripts and computer-supported debate environments
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Argumentation scripts and computer-supported debate environments* (verified via 10-item post-reading MCQ).
+  - **Part 08: Asynchronous vs. synchronous online collaborative dynamics**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Asynchronous vs. synchronous online collaborative dynamics; Empirical evidence, operationalization, and real-world application of Asynchronous vs. synchronous online collaborative dynamics
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Asynchronous vs. synchronous online collaborative dynamics* (verified via 10-item post-reading MCQ).
+  - **Part 09: Equity, status, and voice in heterogeneous collaborative groups (Cohen's Complex Instruction)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Equity, status, and voice in heterogeneous collaborative groups (Cohen's Complex Instruction); Empirical evidence, operationalization, and real-world application of Equity, status, and voice in heterogeneous collaborative groups (Cohen's Complex Instruction)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Equity, status, and voice in heterogeneous collaborative groups (Cohen's Complex Instruction)* (verified via 10-item post-reading MCQ).
+  - **Part 10: Assessing individual learning within collaborative group products**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Assessing individual learning within collaborative group products; Empirical evidence, operationalization, and real-world application of Assessing individual learning within collaborative group products
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Assessing individual learning within collaborative group products* (verified via 10-item post-reading MCQ).
+  - **Part 11: Multimodal analysis of collaborative problem solving (PISA CPS)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Multimodal analysis of collaborative problem solving (PISA CPS); Empirical evidence, operationalization, and real-world application of Multimodal analysis of collaborative problem solving (PISA CPS)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Multimodal analysis of collaborative problem solving (PISA CPS)* (verified via 10-item post-reading MCQ).
+  - **Part 12: AI agents as collaborative teammates or facilitators**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of AI agents as collaborative teammates or facilitators; Empirical evidence, operationalization, and real-world application of AI agents as collaborative teammates or facilitators
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *AI agents as collaborative teammates or facilitators* (verified via 10-item post-reading MCQ).
+  - **Part 13: Conflict resolution and socio-emotional regulation in teams**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Conflict resolution and socio-emotional regulation in teams; Empirical evidence, operationalization, and real-world application of Conflict resolution and socio-emotional regulation in teams
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Conflict resolution and socio-emotional regulation in teams* (verified via 10-item post-reading MCQ).
+  - **Part 14: Interdisciplinary team-based learning in higher ed**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Interdisciplinary team-based learning in higher ed; Empirical evidence, operationalization, and real-world application of Interdisciplinary team-based learning in higher ed
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Interdisciplinary team-based learning in higher ed* (verified via 10-item post-reading MCQ).
+  - **Part 15: Cross-cultural virtual exchange collaborations**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cross-cultural virtual exchange collaborations; Empirical evidence, operationalization, and real-world application of Cross-cultural virtual exchange collaborations
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cross-cultural virtual exchange collaborations* (verified via 10-item post-reading MCQ).
+  - **Part 16: Methodological tools for nested, sequential discourse data**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Methodological tools for nested, sequential discourse data; Empirical evidence, operationalization, and real-world application of Methodological tools for nested, sequential discourse data
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Methodological tools for nested, sequential discourse data* (verified via 10-item post-reading MCQ).
+  - **Part 17: Designing next-generation collaborative classrooms**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Designing next-generation collaborative classrooms; Empirical evidence, operationalization, and real-world application of Designing next-generation collaborative classrooms
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Designing next-generation collaborative classrooms* (verified via 10-item post-reading MCQ).
+
+### Unit 27: Psychometrics in Educational Assessment
+- **Stage & Progression:** Stage 6 (Collaboration, Assessment Science, School Systems, Global, and Policy — Expert development / Independent Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Psychometrics in Educational Assessment* within Educational Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 26 and mastery of earlier Stage 5–6 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Psychometrics in Educational Assessment* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world educational psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 26 (where applicable). Feeds directly into Unit 28.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Classical Test Theory (CTT) limits vs. Item Response Theory (1PL/Rasch, 2PL, 3PL)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Classical Test Theory (CTT) limits vs. Item Response Theory (1PL/Rasch, 2PL, 3PL); Empirical evidence, operationalization, and real-world application of Classical Test Theory (CTT) limits vs. Item Response Theory (1PL/Rasch, 2PL, 3PL)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Classical Test Theory (CTT) limits vs. Item Response Theory (1PL/Rasch, 2PL, 3PL)* (verified via 10-item post-reading MCQ).
+  - **Part 02: Information functions and Computerized Adaptive Testing (CAT) algorithms**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Information functions and Computerized Adaptive Testing (CAT) algorithms; Empirical evidence, operationalization, and real-world application of Information functions and Computerized Adaptive Testing (CAT) algorithms
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Information functions and Computerized Adaptive Testing (CAT) algorithms* (verified via 10-item post-reading MCQ).
+  - **Part 03: Cognitive Diagnostic Models (CDM / DINA / G-DINA) for granular skill profiles**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cognitive Diagnostic Models (CDM / DINA / G-DINA) for granular skill profiles; Empirical evidence, operationalization, and real-world application of Cognitive Diagnostic Models (CDM / DINA / G-DINA) for granular skill profiles
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cognitive Diagnostic Models (CDM / DINA / G-DINA) for granular skill profiles* (verified via 10-item post-reading MCQ).
+  - **Part 04: Value-Added Modeling (VAM): statistical assumptions, bias, instability**
+    - *Topics:* Value-Added Modeling (VAM); Applied & methodological implications of value-added modeling (vam)
+    - *Subtopics:* statistical assumptions; bias; instability
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Value-Added Modeling (VAM): statistical assumptions, bias, instability* (verified via 10-item post-reading MCQ).
+  - **Part 05: Vertical scaling and equating across grades and alternate forms**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Vertical scaling and equating across grades and alternate forms; Empirical evidence, operationalization, and real-world application of Vertical scaling and equating across grades and alternate forms
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Vertical scaling and equating across grades and alternate forms* (verified via 10-item post-reading MCQ).
+  - **Part 06: Differential Item Functioning (DIF) and fairness auditing**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Differential Item Functioning (DIF) and fairness auditing; Empirical evidence, operationalization, and real-world application of Differential Item Functioning (DIF) and fairness auditing
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Differential Item Functioning (DIF) and fairness auditing* (verified via 10-item post-reading MCQ).
+  - **Part 07: Automated Item Generation (AIG) and LLM-assisted item development**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Automated Item Generation (AIG) and LLM-assisted item development; Empirical evidence, operationalization, and real-world application of Automated Item Generation (AIG) and LLM-assisted item development
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Automated Item Generation (AIG) and LLM-assisted item development* (verified via 10-item post-reading MCQ).
+  - **Part 08: Cheating and aberrant response forensics (erasure, response-time anomalies)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cheating and aberrant response forensics (erasure, response-time anomalies); Empirical evidence, operationalization, and real-world application of Cheating and aberrant response forensics (erasure, response-time anomalies)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cheating and aberrant response forensics (erasure, response-time anomalies)* (verified via 10-item post-reading MCQ).
+  - **Part 09: Process data psychometrics (joint modeling of accuracy + log-RT)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Process data psychometrics (joint modeling of accuracy + log-RT); Empirical evidence, operationalization, and real-world application of Process data psychometrics (joint modeling of accuracy + log-RT)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Process data psychometrics (joint modeling of accuracy + log-RT)* (verified via 10-item post-reading MCQ).
+  - **Part 10: Evidence-Centered Design (ECD — Mislevy) for simulation/game assessments**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Evidence-Centered Design (ECD — Mislevy) for simulation/game assessments; Empirical evidence, operationalization, and real-world application of Evidence-Centered Design (ECD — Mislevy) for simulation/game assessments
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evidence-Centered Design (ECD — Mislevy) for simulation/game assessments* (verified via 10-item post-reading MCQ).
+  - **Part 11: Kane's Argument-Based Validation (Interpretation/Use Argument)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Kane's Argument-Based Validation (Interpretation/Use Argument); Empirical evidence, operationalization, and real-world application of Kane's Argument-Based Validation (Interpretation/Use Argument)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Kane's Argument-Based Validation (Interpretation/Use Argument)* (verified via 10-item post-reading MCQ).
+  - **Part 12: Testing accommodations validity for ELs and students with disabilities**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Testing accommodations validity for ELs and students with disabilities; Empirical evidence, operationalization, and real-world application of Testing accommodations validity for ELs and students with disabilities
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Testing accommodations validity for ELs and students with disabilities* (verified via 10-item post-reading MCQ).
+  - **Part 13: Subscore reporting utility (Haberman's PRMSE)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Subscore reporting utility (Haberman's PRMSE); Empirical evidence, operationalization, and real-world application of Subscore reporting utility (Haberman's PRMSE)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Subscore reporting utility (Haberman's PRMSE)* (verified via 10-item post-reading MCQ).
+  - **Part 14: Matrix sampling and plausible values in NAEP/PISA**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Matrix sampling and plausible values in NAEP/PISA; Empirical evidence, operationalization, and real-world application of Matrix sampling and plausible values in NAEP/PISA
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Matrix sampling and plausible values in NAEP/PISA* (verified via 10-item post-reading MCQ).
+  - **Part 15: Universal design in assessment development**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Universal design in assessment development; Empirical evidence, operationalization, and real-world application of Universal design in assessment development
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Universal design in assessment development* (verified via 10-item post-reading MCQ).
+  - **Part 16: Communicating psychometric uncertainty to policymakers**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Communicating psychometric uncertainty to policymakers; Empirical evidence, operationalization, and real-world application of Communicating psychometric uncertainty to policymakers
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Communicating psychometric uncertainty to policymakers* (verified via 10-item post-reading MCQ).
+  - **Part 17: Future of continuous formative psychometric assessment**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Future of continuous formative psychometric assessment; Empirical evidence, operationalization, and real-world application of Future of continuous formative psychometric assessment
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Future of continuous formative psychometric assessment* (verified via 10-item post-reading MCQ).
+
+### Unit 28: School Psychology and Systems Consultation
+- **Stage & Progression:** Stage 6 (Collaboration, Assessment Science, School Systems, Global, and Policy — Expert development / Independent Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *School Psychology and Systems Consultation* within Educational Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 27 and mastery of earlier Stage 5–6 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *School Psychology and Systems Consultation* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world educational psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 27 (where applicable). Feeds directly into Unit 29.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: NASP Practice Model: 10 domains from data-based decision making to systems change**
+    - *Topics:* NASP Practice Model; Applied & methodological implications of nasp practice model
+    - *Subtopics:* 10 domains from data-based decision making to systems change; Empirical evidence and boundary conditions of nasp practice model
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *NASP Practice Model: 10 domains from data-based decision making to systems change* (verified via 10-item post-reading MCQ).
+  - **Part 02: Conjoint Behavioral Consultation (Sheridan) bridging parents and teachers**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Conjoint Behavioral Consultation (Sheridan) bridging parents and teachers; Empirical evidence, operationalization, and real-world application of Conjoint Behavioral Consultation (Sheridan) bridging parents and teachers
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Conjoint Behavioral Consultation (Sheridan) bridging parents and teachers* (verified via 10-item post-reading MCQ).
+  - **Part 03: Organizational and systems consultation in schools and districts**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Organizational and systems consultation in schools and districts; Empirical evidence, operationalization, and real-world application of Organizational and systems consultation in schools and districts
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Organizational and systems consultation in schools and districts* (verified via 10-item post-reading MCQ).
+  - **Part 04: Behavioral threat assessment (Cornell CSTAG) vs. zero-tolerance profiling**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Behavioral threat assessment (Cornell CSTAG) vs. zero-tolerance profiling; Empirical evidence, operationalization, and real-world application of Behavioral threat assessment (Cornell CSTAG) vs. zero-tolerance profiling
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Behavioral threat assessment (Cornell CSTAG) vs. zero-tolerance profiling* (verified via 10-item post-reading MCQ).
+  - **Part 05: School crisis preparedness, response, and postvention (PREPaRE model)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of School crisis preparedness, response, and postvention (PREPaRE model); Empirical evidence, operationalization, and real-world application of School crisis preparedness, response, and postvention (PREPaRE model)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *School crisis preparedness, response, and postvention (PREPaRE model)* (verified via 10-item post-reading MCQ).
+  - **Part 06: Reducing racial/disability disproportionality in special ed and discipline**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Reducing racial/disability disproportionality in special ed and discipline; Empirical evidence, operationalization, and real-world application of Reducing racial/disability disproportionality in special ed and discipline
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Reducing racial/disability disproportionality in special ed and discipline* (verified via 10-item post-reading MCQ).
+  - **Part 07: Implementation fidelity of district-wide MTSS and PBIS**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Implementation fidelity of district-wide MTSS and PBIS; Empirical evidence, operationalization, and real-world application of Implementation fidelity of district-wide MTSS and PBIS
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Implementation fidelity of district-wide MTSS and PBIS* (verified via 10-item post-reading MCQ).
+  - **Part 08: Universal mental health screening ethics and follow-up capacity**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Universal mental health screening ethics and follow-up capacity; Empirical evidence, operationalization, and real-world application of Universal mental health screening ethics and follow-up capacity
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Universal mental health screening ethics and follow-up capacity* (verified via 10-item post-reading MCQ).
+  - **Part 09: Evaluating dyslexia, ASD, ADHD, and EBD comprehensively in schools**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Evaluating dyslexia, ASD, ADHD, and EBD comprehensively in schools; Empirical evidence, operationalization, and real-world application of Evaluating dyslexia, ASD, ADHD, and EBD comprehensively in schools
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evaluating dyslexia, ASD, ADHD, and EBD comprehensively in schools* (verified via 10-item post-reading MCQ).
+  - **Part 10: Collaborating with pediatricians, community clinics, and juvenile justice**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Collaborating with pediatricians, community clinics, and juvenile justice; Empirical evidence, operationalization, and real-world application of Collaborating with pediatricians, community clinics, and juvenile justice
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Collaborating with pediatricians, community clinics, and juvenile justice* (verified via 10-item post-reading MCQ).
+  - **Part 11: Supporting school staff well-being and secondary trauma**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Supporting school staff well-being and secondary trauma; Empirical evidence, operationalization, and real-world application of Supporting school staff well-being and secondary trauma
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Supporting school staff well-being and secondary trauma* (verified via 10-item post-reading MCQ).
+  - **Part 12: Program evaluation of district literacy/math/SEL initiatives**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Program evaluation of district literacy/math/SEL initiatives; Empirical evidence, operationalization, and real-world application of Program evaluation of district literacy/math/SEL initiatives
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Program evaluation of district literacy/math/SEL initiatives* (verified via 10-item post-reading MCQ).
+  - **Part 13: Legal compliance (IDEA, Section 504, FERPA, Title IX) and due process**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Legal compliance (IDEA, Section 504, FERPA, Title IX) and due process; Empirical evidence, operationalization, and real-world application of Legal compliance (IDEA, Section 504, FERPA, Title IX) and due process
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Legal compliance (IDEA, Section 504, FERPA, Title IX) and due process* (verified via 10-item post-reading MCQ).
+  - **Part 14: Supervision of school psychology interns and trainees**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Supervision of school psychology interns and trainees; Empirical evidence, operationalization, and real-world application of Supervision of school psychology interns and trainees
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Supervision of school psychology interns and trainees* (verified via 10-item post-reading MCQ).
+  - **Part 15: Tele-assessment and rural school psychology delivery**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Tele-assessment and rural school psychology delivery; Empirical evidence, operationalization, and real-world application of Tele-assessment and rural school psychology delivery
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Tele-assessment and rural school psychology delivery* (verified via 10-item post-reading MCQ).
+  - **Part 16: Advocating for manageable school psychologist-to-student ratios**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Advocating for manageable school psychologist-to-student ratios; Empirical evidence, operationalization, and real-world application of Advocating for manageable school psychologist-to-student ratios
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Advocating for manageable school psychologist-to-student ratios* (verified via 10-item post-reading MCQ).
+  - **Part 17: Leading equitable systems transformation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Leading equitable systems transformation; Empirical evidence, operationalization, and real-world application of Leading equitable systems transformation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Leading equitable systems transformation* (verified via 10-item post-reading MCQ).
+
+### Unit 29: Global and Comparative Educational Psychology
+- **Stage & Progression:** Stage 6 (Collaboration, Assessment Science, School Systems, Global, and Policy — Expert development / Independent Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Global and Comparative Educational Psychology* within Educational Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 28 and mastery of earlier Stage 5–6 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Global and Comparative Educational Psychology* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world educational psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 28 (where applicable). Feeds directly into Unit 30.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: International Large-Scale Assessments (PISA, TIMSS, PIRLS, TALIS): insights & misuses**
+    - *Topics:* International Large-Scale Assessments (PISA, TIMSS, PIRLS, TALIS); Applied & methodological implications of international large-scale assessments (pisa, timss, pirls, talis)
+    - *Subtopics:* insights & misuses; Empirical evidence and boundary conditions of international large-scale assessments (pisa, timss, pirls, talis)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *International Large-Scale Assessments (PISA, TIMSS, PIRLS, TALIS): insights & misuses* (verified via 10-item post-reading MCQ).
+  - **Part 02: Global learning crisis: foundational literacy and numeracy poverty in LMICs**
+    - *Topics:* Global learning crisis; Applied & methodological implications of global learning crisis
+    - *Subtopics:* foundational literacy; numeracy poverty in LMICs
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Global learning crisis: foundational literacy and numeracy poverty in LMICs* (verified via 10-item post-reading MCQ).
+  - **Part 03: Teaching at the Right Level (TaRL — Banerjee/Duflo) and structured pedagogy**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Teaching at the Right Level (TaRL — Banerjee/Duflo) and structured pedagogy; Empirical evidence, operationalization, and real-world application of Teaching at the Right Level (TaRL — Banerjee/Duflo) and structured pedagogy
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Teaching at the Right Level (TaRL — Banerjee/Duflo) and structured pedagogy* (verified via 10-item post-reading MCQ).
+  - **Part 04: Language-of-instruction policies: mother-tongue instruction vs. early colonial-language switch**
+    - *Topics:* Language-of-instruction policies; Applied & methodological implications of language-of-instruction policies
+    - *Subtopics:* mother-tongue instruction; . early colonial-language switch
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Language-of-instruction policies: mother-tongue instruction vs. early colonial-language switch* (verified via 10-item post-reading MCQ).
+  - **Part 05: Education in emergencies: refugee, conflict-affected, and climate-displaced youth**
+    - *Topics:* Education in emergencies; Applied & methodological implications of education in emergencies
+    - *Subtopics:* refugee; conflict-affected; climate-displaced youth
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Education in emergencies: refugee, conflict-affected, and climate-displaced youth* (verified via 10-item post-reading MCQ).
+  - **Part 06: Shadow education (private tutoring): academic pressure, sleep, inequity**
+    - *Topics:* Shadow education (private tutoring); Applied & methodological implications of shadow education (private tutoring)
+    - *Subtopics:* academic pressure; sleep; inequity
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Shadow education (private tutoring): academic pressure, sleep, inequity* (verified via 10-item post-reading MCQ).
+  - **Part 07: Teacher motivation, absenteeism, and accountability interventions globally**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Teacher motivation, absenteeism, and accountability interventions globally; Empirical evidence, operationalization, and real-world application of Teacher motivation, absenteeism, and accountability interventions globally
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Teacher motivation, absenteeism, and accountability interventions globally* (verified via 10-item post-reading MCQ).
+  - **Part 08: Gender disparities in schooling, menstrual hygiene, and conditional cash transfers**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Gender disparities in schooling, menstrual hygiene, and conditional cash transfers; Empirical evidence, operationalization, and real-world application of Gender disparities in schooling, menstrual hygiene, and conditional cash transfers
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Gender disparities in schooling, menstrual hygiene, and conditional cash transfers* (verified via 10-item post-reading MCQ).
+  - **Part 09: Adapting cognitive, literacy, and SEL programs across cultural contexts**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Adapting cognitive, literacy, and SEL programs across cultural contexts; Empirical evidence, operationalization, and real-world application of Adapting cognitive, literacy, and SEL programs across cultural contexts
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Adapting cognitive, literacy, and SEL programs across cultural contexts* (verified via 10-item post-reading MCQ).
+  - **Part 10: Early childhood nutrition + psychosocial stimulation integration**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Early childhood nutrition + psychosocial stimulation integration; Empirical evidence, operationalization, and real-world application of Early childhood nutrition + psychosocial stimulation integration
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Early childhood nutrition + psychosocial stimulation integration* (verified via 10-item post-reading MCQ).
+  - **Part 11: Low-cost edtech and radio/SMS learning in low-bandwidth regions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Low-cost edtech and radio/SMS learning in low-bandwidth regions; Empirical evidence, operationalization, and real-world application of Low-cost edtech and radio/SMS learning in low-bandwidth regions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Low-cost edtech and radio/SMS learning in low-bandwidth regions* (verified via 10-item post-reading MCQ).
+  - **Part 12: Cross-national teacher beliefs on constructivism vs. direct instruction**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cross-national teacher beliefs on constructivism vs. direct instruction; Empirical evidence, operationalization, and real-world application of Cross-national teacher beliefs on constructivism vs. direct instruction
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cross-national teacher beliefs on constructivism vs. direct instruction* (verified via 10-item post-reading MCQ).
+  - **Part 13: Decolonizing comparative education research**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Decolonizing comparative education research; Empirical evidence, operationalization, and real-world application of Decolonizing comparative education research
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Decolonizing comparative education research* (verified via 10-item post-reading MCQ).
+  - **Part 14: South-South educational innovation sharing**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of South-South educational innovation sharing; Empirical evidence, operationalization, and real-world application of South-South educational innovation sharing
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *South-South educational innovation sharing* (verified via 10-item post-reading MCQ).
+  - **Part 15: Climate change disruptions to school calendars and infrastructure**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Climate change disruptions to school calendars and infrastructure; Empirical evidence, operationalization, and real-world application of Climate change disruptions to school calendars and infrastructure
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Climate change disruptions to school calendars and infrastructure* (verified via 10-item post-reading MCQ).
+  - **Part 16: UN SDG 4 (Quality Education) metrics and equity gaps**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of UN SDG 4 (Quality Education) metrics and equity gaps; Empirical evidence, operationalization, and real-world application of UN SDG 4 (Quality Education) metrics and equity gaps
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *UN SDG 4 (Quality Education) metrics and equity gaps* (verified via 10-item post-reading MCQ).
+  - **Part 17: Synthesizing global lessons for local classrooms**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Synthesizing global lessons for local classrooms; Empirical evidence, operationalization, and real-world application of Synthesizing global lessons for local classrooms
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Synthesizing global lessons for local classrooms* (verified via 10-item post-reading MCQ).
+
+### Unit 30: Education Policy, Scaling, and Translational Science
+- **Stage & Progression:** Stage 6 (Collaboration, Assessment Science, School Systems, Global, and Policy — Expert development / Independent Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Education Policy, Scaling, and Translational Science* within Educational Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 29 and mastery of earlier Stage 5–6 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Education Policy, Scaling, and Translational Science* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world educational psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 29 (where applicable). Culminates in the Stage 6 Final Competency Profile and independent capstone.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Research-Practice Partnerships (RPPs) and Networked Improvement Communities (Bryk)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Research-Practice Partnerships (RPPs) and Networked Improvement Communities (Bryk); Empirical evidence, operationalization, and real-world application of Research-Practice Partnerships (RPPs) and Networked Improvement Communities (Bryk)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Research-Practice Partnerships (RPPs) and Networked Improvement Communities (Bryk)* (verified via 10-item post-reading MCQ).
+  - **Part 02: Why promising interventions suffer 'voltage drop' at scale**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Why promising interventions suffer 'voltage drop' at scale; Empirical evidence, operationalization, and real-world application of Why promising interventions suffer 'voltage drop' at scale
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Why promising interventions suffer 'voltage drop' at scale* (verified via 10-item post-reading MCQ).
+  - **Part 03: Evidence clearinghouses: What Works Clearinghouse (WWC), EEF Toolkit, Best Evidence Encyclopedia**
+    - *Topics:* Evidence clearinghouses; Applied & methodological implications of evidence clearinghouses
+    - *Subtopics:* What Works Clearinghouse (WWC); EEF Toolkit; Best Evidence Encyclopedia
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evidence clearinghouses: What Works Clearinghouse (WWC), EEF Toolkit, Best Evidence Encyclopedia* (verified via 10-item post-reading MCQ).
+  - **Part 04: Benefit-cost and cost-effectiveness analysis in education policy**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Benefit-cost and cost-effectiveness analysis in education policy; Empirical evidence, operationalization, and real-world application of Benefit-cost and cost-effectiveness analysis in education policy
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Benefit-cost and cost-effectiveness analysis in education policy* (verified via 10-item post-reading MCQ).
+  - **Part 05: Class size reduction (Project STAR) vs. high-dosage tutoring vs. teacher quality**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Class size reduction (Project STAR) vs. high-dosage tutoring vs. teacher quality; Empirical evidence, operationalization, and real-world application of Class size reduction (Project STAR) vs. high-dosage tutoring vs. teacher quality
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Class size reduction (Project STAR) vs. high-dosage tutoring vs. teacher quality* (verified via 10-item post-reading MCQ).
+  - **Part 06: Early childhood investments: fade-out mechanisms vs. long-term adult gains**
+    - *Topics:* Early childhood investments; Applied & methodological implications of early childhood investments
+    - *Subtopics:* fade-out mechanisms; . long-term adult gains
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Early childhood investments: fade-out mechanisms vs. long-term adult gains* (verified via 10-item post-reading MCQ).
+  - **Part 07: Teacher labor markets, pay, working conditions, and retention**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Teacher labor markets, pay, working conditions, and retention; Empirical evidence, operationalization, and real-world application of Teacher labor markets, pay, working conditions, and retention
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Teacher labor markets, pay, working conditions, and retention* (verified via 10-item post-reading MCQ).
+  - **Part 08: School choice, vouchers, charter schools, and segregation evidence**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of School choice, vouchers, charter schools, and segregation evidence; Empirical evidence, operationalization, and real-world application of School choice, vouchers, charter schools, and segregation evidence
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *School choice, vouchers, charter schools, and segregation evidence* (verified via 10-item post-reading MCQ).
+  - **Part 09: Homework, grading, and tracking policy reforms**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Homework, grading, and tracking policy reforms; Empirical evidence, operationalization, and real-world application of Homework, grading, and tracking policy reforms
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Homework, grading, and tracking policy reforms* (verified via 10-item post-reading MCQ).
+  - **Part 10: Bridging the gap between researchers and legislators (knowledge brokering)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Bridging the gap between researchers and legislators (knowledge brokering); Empirical evidence, operationalization, and real-world application of Bridging the gap between researchers and legislators (knowledge brokering)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Bridging the gap between researchers and legislators (knowledge brokering)* (verified via 10-item post-reading MCQ).
+  - **Part 11: Combating commercial pseudoscience in curriculum adoption**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Combating commercial pseudoscience in curriculum adoption; Empirical evidence, operationalization, and real-world application of Combating commercial pseudoscience in curriculum adoption
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Combating commercial pseudoscience in curriculum adoption* (verified via 10-item post-reading MCQ).
+  - **Part 12: AI policy in K–16: equity, privacy, assessment redesign**
+    - *Topics:* AI policy in K–16; Applied & methodological implications of ai policy in k–16
+    - *Subtopics:* equity; privacy; assessment redesign
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *AI policy in K–16: equity, privacy, assessment redesign* (verified via 10-item post-reading MCQ).
+  - **Part 13: Funding equity formulas and resource allocation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Funding equity formulas and resource allocation; Empirical evidence, operationalization, and real-world application of Funding equity formulas and resource allocation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Funding equity formulas and resource allocation* (verified via 10-item post-reading MCQ).
+  - **Part 14: Evaluating state/national reforms via natural experiments**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Evaluating state/national reforms via natural experiments; Empirical evidence, operationalization, and real-world application of Evaluating state/national reforms via natural experiments
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evaluating state/national reforms via natural experiments* (verified via 10-item post-reading MCQ).
+  - **Part 15: Engaging parents, youth, and teachers in policy co-design**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Engaging parents, youth, and teachers in policy co-design; Empirical evidence, operationalization, and real-world application of Engaging parents, youth, and teachers in policy co-design
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Engaging parents, youth, and teachers in policy co-design* (verified via 10-item post-reading MCQ).
+  - **Part 16: Ethical responsibilities of educational psychologists in public debate**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ethical responsibilities of educational psychologists in public debate; Empirical evidence, operationalization, and real-world application of Ethical responsibilities of educational psychologists in public debate
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ethical responsibilities of educational psychologists in public debate* (verified via 10-item post-reading MCQ).
+  - **Part 17: Capstone synthesis: designing an evidence-based, equitable learning ecosystem**
+    - *Topics:* Capstone synthesis; Applied & methodological implications of capstone synthesis
+    - *Subtopics:* designing an evidence-based; equitable learning ecosystem
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Capstone synthesis: designing an evidence-based, equitable learning ecosystem* (verified via 10-item post-reading MCQ).
+
+## D. Progression Map
+1. **Stage 1 (Beginner — Foundations):** Establishes core definitions, historical evolution, scope, and foundational principles.
+2. **Stage 2 (Beginner to Intermediate — Conceptual Understanding):** Develops fluency in core theories, classifications, and explanatory models.
+3. **Stage 3 (Intermediate — Technical Competence):** Builds procedural mastery in assessment, experimental/analytical methods, and applied tools.
+4. **Stage 4 (Intermediate to Advanced — Advanced Knowledge):** Introduces specialized frameworks, complex interactions, and contemporary developments.
+5. **Stage 5 (Advanced — Critical Understanding):** Trains learners to interrogate assumptions, replication debates, ethical tensions, and competing paradigms.
+6. **Stage 6 (Expert Development — Independent Competence):** Integrates all prior stages into original research design, complex case/system architecture, and scholarly leadership.
+
+## E. Assessment Framework
+- **Per-Part Micro-Assessment:** Every part concludes with a 10-question diagnostic MCQ (recall, conceptual differentiation, scenario application, and critical thinking) with immediate feedback and spaced-revision flagging.
+- **Unit-Level Formative Checks:** Short-answer syntheses, methodological error-spotting drills, and applied case formulations.
+- **Stage-Level Summative Evaluations:** Cumulative mixed-format exams (MCQs + structured essays + data/case critique) gating progression across Beginner, Intermediate, and Advanced tiers.
+- **Capstone Independent Project (Stage 6):** Original research proposal, psychometric/statistical pipeline, or applied intervention blueprint defended against peer/expert critique.
+
+## F. Final Competency Profile
+Upon completing all 6 stages (30 units, 510 parts) of **Educational Psychology**, the learner can:
+- Articulate the historical, philosophical, and empirical foundations of Educational Psychology using precise academic terminology.
+- Compare and synthesize competing theoretical models without conflating levels of analysis.
+- Select, execute, and interpret appropriate research, quantitative, or applied methods while controlling bias and confounds.
+- Critically audit published literature for methodological rigor, generalizability, cultural fairness, and ethical compliance.
+- Design and defend independent scholarly, clinical, or applied projects from problem formulation through dissemination.
+
+## G. Quality Audit
+- **Foundational & Advanced Coverage:** Verified across 6 progressive stages (30 units, 510 distinct parts) with explicit Stage 1→6 scaffolding.
+- **Duplication & Sequencing Check:** All unit and part titles within the category are distinct and sequenced from foundational definitions to expert capstone synthesis.
+- **Theory-Practice Balance:** Stages 1–2 anchor theory/concepts; Stages 3–4 anchor methods/applications; Stages 5–6 anchor critique/independent execution.
+- **Limitations & Specialist Prerequisites:** Stage 5–6 quantitative, neurobiological, or clinical units assume mastery of Stage 3–4 methods and may benefit from parallel practice in Research Methodology and Psychological Statistics.

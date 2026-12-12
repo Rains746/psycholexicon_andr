@@ -1,0 +1,2548 @@
+# Psychological Statistics — Master Academic Syllabus
+
+## A. Curriculum Overview
+- **Subject Name:** Psychological Statistics
+- **Academic Scope:** Descriptive/inferential statistics, ANOVA, regression, moderation/mediation, SEM, multilevel modeling, Bayesian, and causal inference.
+- **Intended Learner Level:** Undergraduate to Quantitative Methodologist (progressive 6-stage mastery)
+- **Overall Purpose:** Build progressive mastery in Psychological Statistics from foundational definitions and historical roots through theoretical frameworks, technical/methodological competence, advanced specialization, critical evaluation, and independent research or professional application.
+- **Prerequisites:** Stage 1 requires no prior specialist background beyond general academic literacy; Stages 2–6 sequentially require mastery of preceding stages.
+- **Learning Philosophy:** Spiral, mastery-oriented progression pairing conceptual depth, technical operationalization, critical debate analysis, and 10-question active-recall verification after every part.
+- **Total Stages and Units:** 6 Stages | 30 Units | 510 Parts
+
+## B. Curriculum Roadmap
+### Stage 1: Descriptive Foundations, Measurement, and Probability (Beginner | Foundations)
+*Definitions, historical evolution, core terminology, scope, and foundational principles.*
+- **Unit 1:** Role of Statistics and Scales of Measurement (17 parts)
+- **Unit 2:** Data Visualization and Distribution Shapes (17 parts)
+- **Unit 3:** Measures of Central Tendency and Variability (17 parts)
+- **Unit 4:** Standardized Scores and the Normal Distribution (17 parts)
+- **Unit 5:** Foundations of Probability and Counting Rules (17 parts)
+
+### Stage 2: Hypothesis Testing Logic, Error Control, and One- and Two-Sample Tests (Beginner to intermediate | Conceptual Understanding)
+*Core theories, classifications, mechanisms, and foundational analytical frameworks.*
+- **Unit 6:** Logic of Null Hypothesis Significance Testing (NHST) (17 parts)
+- **Unit 7:** Student's t-Distribution and Single-Sample / Paired Designs (17 parts)
+- **Unit 8:** Independent-Samples t-Test and Variance Homogeneity (17 parts)
+- **Unit 9:** Chi-Square Tests and Categorical Data Analysis (17 parts)
+- **Unit 10:** Rank-Based Non-Parametric Alternatives (17 parts)
+
+### Stage 3: Analysis of Variance (ANOVA) and Correlation (Intermediate | Technical Competence)
+*Research/clinical/applied methods, measurement tools, procedures, and structured applications.*
+- **Unit 11:** One-Way Between-Subjects ANOVA (17 parts)
+- **Unit 12:** Factorial Between-Subjects ANOVA and Interactions (17 parts)
+- **Unit 13:** Repeated-Measures and Mixed-Design ANOVA (17 parts)
+- **Unit 14:** Analysis of Covariance (ANCOVA) and Multivariate ANOVA (17 parts)
+- **Unit 15:** Correlation Analysis and Bivariate Association (17 parts)
+
+### Stage 4: Regression, Moderation, Mediation, and Categorical Modeling (Intermediate to advanced | Advanced Knowledge)
+*Specialized models, complex interactions, contemporary empirical developments, and advanced methods.*
+- **Unit 16:** Simple Linear Regression and Diagnostics (17 parts)
+- **Unit 17:** Multiple Regression and Predictor Selection (17 parts)
+- **Unit 18:** Moderation, Interaction Effects, and Probing (17 parts)
+- **Unit 19:** Mediation, Path Analysis, and Indirect Effects (17 parts)
+- **Unit 20:** Logistic, Ordinal, and Count Regression Models (17 parts)
+
+### Stage 5: Latent Variables, Multilevel Modeling, and Missing Data (Advanced | Critical Understanding)
+*Theoretical debates, methodological limitations, replication/validity controversies, and competing paradigms.*
+- **Unit 21:** Exploratory and Confirmatory Factor Analysis (17 parts)
+- **Unit 22:** Structural Equation Modeling (SEM) (17 parts)
+- **Unit 23:** Multilevel / Hierarchical Linear Modeling (HLM) (17 parts)
+- **Unit 24:** Missing Data Theory and Modern Imputation (17 parts)
+- **Unit 25:** Survival Analysis, Time-Series, and Meta-Analysis (17 parts)
+
+### Stage 6: Bayesian Statistics, Computational Modeling, and Frontier Methods (Expert development | Independent Competence)
+*Original research design, professional/clinical execution, synthesis, and capstone problem-solving.*
+- **Unit 26:** Bayesian Inference Foundations and Hypothesis Testing (17 parts)
+- **Unit 27:** Resampling, Robust Statistics, and Machine Learning (17 parts)
+- **Unit 28:** Causal Inference and Modern Quasi-Experimental Econometrics (17 parts)
+- **Unit 29:** Network Psychometrics, Mixture Models, and High-Dimensional Data (17 parts)
+- **Unit 30:** Statistical Consulting, Simulation, and Reproducible Workflows (17 parts)
+
+## C. Detailed Syllabus
+### Unit 1: Role of Statistics and Scales of Measurement
+- **Stage & Progression:** Stage 1 (Descriptive Foundations, Measurement, and Probability — Beginner / Foundations)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Role of Statistics and Scales of Measurement* within Psychological Statistics, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** None (entry-level foundational unit).
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Role of Statistics and Scales of Measurement* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world psychological statistics problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 1 (where applicable). Feeds directly into Unit 2.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Descriptive versus inferential statistics in behavioral research**
+    - *Topics:* Conceptual definition and assumptions of Descriptive; Conceptual definition and assumptions of inferential statistics in behavioral research; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Descriptive; Core mechanisms of inferential statistics in behavioral research; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Descriptive versus inferential statistics in behavioral research* (verified via 10-item post-reading MCQ).
+  - **Part 02: Population parameters versus sample statistics notation**
+    - *Topics:* Conceptual definition and assumptions of Population parameters; Conceptual definition and assumptions of sample statistics notation; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Population parameters; Core mechanisms of sample statistics notation; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Population parameters versus sample statistics notation* (verified via 10-item post-reading MCQ).
+  - **Part 03: Stevens's nominal scale and categorical classification**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Stevens's nominal scale and categorical classification; Empirical evidence, operationalization, and real-world application of Stevens's nominal scale and categorical classification
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Stevens's nominal scale and categorical classification* (verified via 10-item post-reading MCQ).
+  - **Part 04: Ordinal scale properties and monotonic transformations**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ordinal scale properties and monotonic transformations; Empirical evidence, operationalization, and real-world application of Ordinal scale properties and monotonic transformations
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ordinal scale properties and monotonic transformations* (verified via 10-item post-reading MCQ).
+  - **Part 05: Interval scale properties and arbitrary zero points**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Interval scale properties and arbitrary zero points; Empirical evidence, operationalization, and real-world application of Interval scale properties and arbitrary zero points
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Interval scale properties and arbitrary zero points* (verified via 10-item post-reading MCQ).
+  - **Part 06: Ratio scale properties and absolute zero interpretation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ratio scale properties and absolute zero interpretation; Empirical evidence, operationalization, and real-world application of Ratio scale properties and absolute zero interpretation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ratio scale properties and absolute zero interpretation* (verified via 10-item post-reading MCQ).
+  - **Part 07: Discrete versus continuous psychological variables**
+    - *Topics:* Conceptual definition and assumptions of Discrete; Conceptual definition and assumptions of continuous psychological variables; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Discrete; Core mechanisms of continuous psychological variables; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Discrete versus continuous psychological variables* (verified via 10-item post-reading MCQ).
+  - **Part 08: Real limits of continuous measurements**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Real limits of continuous measurements; Empirical evidence, operationalization, and real-world application of Real limits of continuous measurements
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Real limits of continuous measurements* (verified via 10-item post-reading MCQ).
+  - **Part 09: Permissible arithmetic and statistical operations per scale**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Permissible arithmetic and statistical operations per scale; Empirical evidence, operationalization, and real-world application of Permissible arithmetic and statistical operations per scale
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Permissible arithmetic and statistical operations per scale* (verified via 10-item post-reading MCQ).
+  - **Part 10: Debates over treating Likert items as ordinal versus interval**
+    - *Topics:* Conceptual definition and assumptions of Debates over treating Likert items as ordinal; Conceptual definition and assumptions of interval; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Debates over treating Likert items as ordinal; Core mechanisms of interval; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Debates over treating Likert items as ordinal versus interval* (verified via 10-item post-reading MCQ).
+  - **Part 11: Summation notation (Sigma) rules and algebraic identities**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Summation notation (Sigma) rules and algebraic identities; Empirical evidence, operationalization, and real-world application of Summation notation (Sigma) rules and algebraic identities
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Summation notation (Sigma) rules and algebraic identities* (verified via 10-item post-reading MCQ).
+  - **Part 12: Rounding rules and precision in intermediate calculations**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Rounding rules and precision in intermediate calculations; Empirical evidence, operationalization, and real-world application of Rounding rules and precision in intermediate calculations
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Rounding rules and precision in intermediate calculations* (verified via 10-item post-reading MCQ).
+  - **Part 13: Frequency distributions for ungrouped raw scores**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Frequency distributions for ungrouped raw scores; Empirical evidence, operationalization, and real-world application of Frequency distributions for ungrouped raw scores
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Frequency distributions for ungrouped raw scores* (verified via 10-item post-reading MCQ).
+  - **Part 14: Grouped frequency tables and class interval width selection**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Grouped frequency tables and class interval width selection; Empirical evidence, operationalization, and real-world application of Grouped frequency tables and class interval width selection
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Grouped frequency tables and class interval width selection* (verified via 10-item post-reading MCQ).
+  - **Part 15: Cumulative frequency and cumulative percentage columns**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cumulative frequency and cumulative percentage columns; Empirical evidence, operationalization, and real-world application of Cumulative frequency and cumulative percentage columns
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cumulative frequency and cumulative percentage columns* (verified via 10-item post-reading MCQ).
+  - **Part 16: Percentile ranks and interpolation within grouped intervals**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Percentile ranks and interpolation within grouped intervals; Empirical evidence, operationalization, and real-world application of Percentile ranks and interpolation within grouped intervals
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Percentile ranks and interpolation within grouped intervals* (verified via 10-item post-reading MCQ).
+  - **Part 17: Misleading data displays and axis truncation pitfalls**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Misleading data displays and axis truncation pitfalls; Empirical evidence, operationalization, and real-world application of Misleading data displays and axis truncation pitfalls
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Misleading data displays and axis truncation pitfalls* (verified via 10-item post-reading MCQ).
+
+### Unit 2: Data Visualization and Distribution Shapes
+- **Stage & Progression:** Stage 1 (Descriptive Foundations, Measurement, and Probability — Beginner / Foundations)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Data Visualization and Distribution Shapes* within Psychological Statistics, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 1 and mastery of earlier Stage 1–1 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Data Visualization and Distribution Shapes* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world psychological statistics problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 1 (where applicable). Feeds directly into Unit 3.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Bar charts for nominal and ordinal categories**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Bar charts for nominal and ordinal categories; Empirical evidence, operationalization, and real-world application of Bar charts for nominal and ordinal categories
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Bar charts for nominal and ordinal categories* (verified via 10-item post-reading MCQ).
+  - **Part 02: Histograms and contiguous bin boundaries for continuous data**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Histograms and contiguous bin boundaries for continuous data; Empirical evidence, operationalization, and real-world application of Histograms and contiguous bin boundaries for continuous data
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Histograms and contiguous bin boundaries for continuous data* (verified via 10-item post-reading MCQ).
+  - **Part 03: Frequency polygons and smoothed density curves**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Frequency polygons and smoothed density curves; Empirical evidence, operationalization, and real-world application of Frequency polygons and smoothed density curves
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Frequency polygons and smoothed density curves* (verified via 10-item post-reading MCQ).
+  - **Part 04: Stem-and-leaf plots preserving raw score digits**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Stem-and-leaf plots preserving raw score digits; Empirical evidence, operationalization, and real-world application of Stem-and-leaf plots preserving raw score digits
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Stem-and-leaf plots preserving raw score digits* (verified via 10-item post-reading MCQ).
+  - **Part 05: Box-and-whisker plots: quartiles, fences, and outliers**
+    - *Topics:* Box-and-whisker plots; Applied & methodological implications of box-and-whisker plots
+    - *Subtopics:* quartiles; fences; outliers
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Box-and-whisker plots: quartiles, fences, and outliers* (verified via 10-item post-reading MCQ).
+  - **Part 06: Violin plots combining density and summary quantiles**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Violin plots combining density and summary quantiles; Empirical evidence, operationalization, and real-world application of Violin plots combining density and summary quantiles
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Violin plots combining density and summary quantiles* (verified via 10-item post-reading MCQ).
+  - **Part 07: Scatterplots for bivariate quantitative relationships**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Scatterplots for bivariate quantitative relationships; Empirical evidence, operationalization, and real-world application of Scatterplots for bivariate quantitative relationships
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Scatterplots for bivariate quantitative relationships* (verified via 10-item post-reading MCQ).
+  - **Part 08: Line graphs for time-series and repeated-measures trends**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Line graphs for time-series and repeated-measures trends; Empirical evidence, operationalization, and real-world application of Line graphs for time-series and repeated-measures trends
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Line graphs for time-series and repeated-measures trends* (verified via 10-item post-reading MCQ).
+  - **Part 09: Symmetrical versus unimodal, bimodal, and multimodal shapes**
+    - *Topics:* Conceptual definition and assumptions of Symmetrical; Conceptual definition and assumptions of unimodal, bimodal, and multimodal shapes; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Symmetrical; Core mechanisms of unimodal, bimodal, and multimodal shapes; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Symmetrical versus unimodal, bimodal, and multimodal shapes* (verified via 10-item post-reading MCQ).
+  - **Part 10: Positive (right) skewness and floor effects in reaction time**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Positive (right) skewness and floor effects in reaction time; Empirical evidence, operationalization, and real-world application of Positive (right) skewness and floor effects in reaction time
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Positive (right) skewness and floor effects in reaction time* (verified via 10-item post-reading MCQ).
+  - **Part 11: Negative (left) skewness and ceiling effects in easy tests**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Negative (left) skewness and ceiling effects in easy tests; Empirical evidence, operationalization, and real-world application of Negative (left) skewness and ceiling effects in easy tests
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Negative (left) skewness and ceiling effects in easy tests* (verified via 10-item post-reading MCQ).
+  - **Part 12: Mesokurtic, leptokurtic, and platykurtic tail heaviness**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Mesokurtic, leptokurtic, and platykurtic tail heaviness; Empirical evidence, operationalization, and real-world application of Mesokurtic, leptokurtic, and platykurtic tail heaviness
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mesokurtic, leptokurtic, and platykurtic tail heaviness* (verified via 10-item post-reading MCQ).
+  - **Part 13: Pearson's and Fisher's skewness coefficients**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Pearson's and Fisher's skewness coefficients; Empirical evidence, operationalization, and real-world application of Pearson's and Fisher's skewness coefficients
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Pearson's and Fisher's skewness coefficients* (verified via 10-item post-reading MCQ).
+  - **Part 14: Detecting univariate outliers via visual and IQR rules**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Detecting univariate outliers via visual and IQR rules; Empirical evidence, operationalization, and real-world application of Detecting univariate outliers via visual and IQR rules
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Detecting univariate outliers via visual and IQR rules* (verified via 10-item post-reading MCQ).
+  - **Part 15: Tukey's 1.5xIQR and 3.0xIQR outlier fences**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Tukey's 1.5xIQR and 3.0xIQR outlier fences; Empirical evidence, operationalization, and real-world application of Tukey's 1.5xIQR and 3.0xIQR outlier fences
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Tukey's 1.5xIQR and 3.0xIQR outlier fences* (verified via 10-item post-reading MCQ).
+  - **Part 16: Choosing appropriate visualizations for APA 7th edition**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Choosing appropriate visualizations for APA 7th edition; Empirical evidence, operationalization, and real-world application of Choosing appropriate visualizations for APA 7th edition
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Choosing appropriate visualizations for APA 7th edition* (verified via 10-item post-reading MCQ).
+  - **Part 17: Graphical perception and colorblind-safe palette principles**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Graphical perception and colorblind-safe palette principles; Empirical evidence, operationalization, and real-world application of Graphical perception and colorblind-safe palette principles
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Graphical perception and colorblind-safe palette principles* (verified via 10-item post-reading MCQ).
+
+### Unit 3: Measures of Central Tendency and Variability
+- **Stage & Progression:** Stage 1 (Descriptive Foundations, Measurement, and Probability — Beginner / Foundations)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Measures of Central Tendency and Variability* within Psychological Statistics, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 2 and mastery of earlier Stage 1–1 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Measures of Central Tendency and Variability* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world psychological statistics problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 2 (where applicable). Feeds directly into Unit 4.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Arithmetic mean and balance-point property of deviations**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Arithmetic mean and balance-point property of deviations; Empirical evidence, operationalization, and real-world application of Arithmetic mean and balance-point property of deviations
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Arithmetic mean and balance-point property of deviations* (verified via 10-item post-reading MCQ).
+  - **Part 02: Weighted mean for combining unequal group sizes**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Weighted mean for combining unequal group sizes; Empirical evidence, operationalization, and real-world application of Weighted mean for combining unequal group sizes
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Weighted mean for combining unequal group sizes* (verified via 10-item post-reading MCQ).
+  - **Part 03: Trimmed mean and Winsorized mean for outlier resistance**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Trimmed mean and Winsorized mean for outlier resistance; Empirical evidence, operationalization, and real-world application of Trimmed mean and Winsorized mean for outlier resistance
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Trimmed mean and Winsorized mean for outlier resistance* (verified via 10-item post-reading MCQ).
+  - **Part 04: Geometric mean for ratios, growth rates, and reaction times**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Geometric mean for ratios, growth rates, and reaction times; Empirical evidence, operationalization, and real-world application of Geometric mean for ratios, growth rates, and reaction times
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Geometric mean for ratios, growth rates, and reaction times* (verified via 10-item post-reading MCQ).
+  - **Part 05: Median calculation for odd, even, and tied datasets**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Median calculation for odd, even, and tied datasets; Empirical evidence, operationalization, and real-world application of Median calculation for odd, even, and tied datasets
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Median calculation for odd, even, and tied datasets* (verified via 10-item post-reading MCQ).
+  - **Part 06: Mode, bimodal distributions, and nominal central tendency**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Mode, bimodal distributions, and nominal central tendency; Empirical evidence, operationalization, and real-world application of Mode, bimodal distributions, and nominal central tendency
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mode, bimodal distributions, and nominal central tendency* (verified via 10-item post-reading MCQ).
+  - **Part 07: Sensitivity of mean, median, and mode to extreme scores**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Sensitivity of mean, median, and mode to extreme scores; Empirical evidence, operationalization, and real-world application of Sensitivity of mean, median, and mode to extreme scores
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sensitivity of mean, median, and mode to extreme scores* (verified via 10-item post-reading MCQ).
+  - **Part 08: Relative ordering of mean, median, and mode under skewness**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Relative ordering of mean, median, and mode under skewness; Empirical evidence, operationalization, and real-world application of Relative ordering of mean, median, and mode under skewness
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Relative ordering of mean, median, and mode under skewness* (verified via 10-item post-reading MCQ).
+  - **Part 09: Range as a crude measure of total spread**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Range as a crude measure of total spread; Empirical evidence, operationalization, and real-world application of Range as a crude measure of total spread
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Range as a crude measure of total spread* (verified via 10-item post-reading MCQ).
+  - **Part 10: Interquartile range (IQR) and semi-interquartile range**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Interquartile range (IQR) and semi-interquartile range; Empirical evidence, operationalization, and real-world application of Interquartile range (IQR) and semi-interquartile range
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Interquartile range (IQR) and semi-interquartile range* (verified via 10-item post-reading MCQ).
+  - **Part 11: Mean absolute deviation (MAD) and median absolute deviation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Mean absolute deviation (MAD) and median absolute deviation; Empirical evidence, operationalization, and real-world application of Mean absolute deviation (MAD) and median absolute deviation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mean absolute deviation (MAD) and median absolute deviation* (verified via 10-item post-reading MCQ).
+  - **Part 12: Sum of squares (SS): definitional versus computational formulas**
+    - *Topics:* Sum of squares (SS); Applied & methodological implications of sum of squares (ss)
+    - *Subtopics:* definitional; computational formulas
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sum of squares (SS): definitional versus computational formulas* (verified via 10-item post-reading MCQ).
+  - **Part 13: Population variance versus sample variance (N - 1 Bessel's correction)**
+    - *Topics:* Conceptual definition and assumptions of Population variance; Conceptual definition and assumptions of sample variance (N - 1 Bessel's correction); Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Population variance; Core mechanisms of sample variance (N - 1 Bessel's correction); Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Population variance versus sample variance (N - 1 Bessel's correction)* (verified via 10-item post-reading MCQ).
+  - **Part 14: Degrees of freedom intuition in sample variance estimation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Degrees of freedom intuition in sample variance estimation; Empirical evidence, operationalization, and real-world application of Degrees of freedom intuition in sample variance estimation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Degrees of freedom intuition in sample variance estimation* (verified via 10-item post-reading MCQ).
+  - **Part 15: Standard deviation interpretation and empirical rule**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Standard deviation interpretation and empirical rule; Empirical evidence, operationalization, and real-world application of Standard deviation interpretation and empirical rule
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Standard deviation interpretation and empirical rule* (verified via 10-item post-reading MCQ).
+  - **Part 16: Chebyshev's theorem for non-normal distributions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Chebyshev's theorem for non-normal distributions; Empirical evidence, operationalization, and real-world application of Chebyshev's theorem for non-normal distributions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Chebyshev's theorem for non-normal distributions* (verified via 10-item post-reading MCQ).
+  - **Part 17: Coefficient of variation for comparing spread across scales**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Coefficient of variation for comparing spread across scales; Empirical evidence, operationalization, and real-world application of Coefficient of variation for comparing spread across scales
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Coefficient of variation for comparing spread across scales* (verified via 10-item post-reading MCQ).
+
+### Unit 4: Standardized Scores and the Normal Distribution
+- **Stage & Progression:** Stage 1 (Descriptive Foundations, Measurement, and Probability — Beginner / Foundations)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Standardized Scores and the Normal Distribution* within Psychological Statistics, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 3 and mastery of earlier Stage 1–1 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Standardized Scores and the Normal Distribution* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world psychological statistics problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 3 (where applicable). Feeds directly into Unit 5.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Linear transformations: adding and multiplying constants**
+    - *Topics:* Linear transformations; Applied & methodological implications of linear transformations
+    - *Subtopics:* adding; multiplying constants
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Linear transformations: adding and multiplying constants* (verified via 10-item post-reading MCQ).
+  - **Part 02: Z-score formula and centering/scaling interpretation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Z-score formula and centering/scaling interpretation; Empirical evidence, operationalization, and real-world application of Z-score formula and centering/scaling interpretation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Z-score formula and centering/scaling interpretation* (verified via 10-item post-reading MCQ).
+  - **Part 03: Comparing scores across different tests using z-scores**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Comparing scores across different tests using z-scores; Empirical evidence, operationalization, and real-world application of Comparing scores across different tests using z-scores
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Comparing scores across different tests using z-scores* (verified via 10-item post-reading MCQ).
+  - **Part 04: T-scores, stanines, and IQ deviation scales (mean 100, SD 15)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of T-scores, stanines, and IQ deviation scales (mean 100, SD 15); Empirical evidence, operationalization, and real-world application of T-scores, stanines, and IQ deviation scales (mean 100, SD 15)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *T-scores, stanines, and IQ deviation scales (mean 100, SD 15)* (verified via 10-item post-reading MCQ).
+  - **Part 05: Mathematical properties of the normal Gaussian curve**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Mathematical properties of the normal Gaussian curve; Empirical evidence, operationalization, and real-world application of Mathematical properties of the normal Gaussian curve
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mathematical properties of the normal Gaussian curve* (verified via 10-item post-reading MCQ).
+  - **Part 06: Standard normal distribution (mean 0, SD 1) and area tables**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Standard normal distribution (mean 0, SD 1) and area tables; Empirical evidence, operationalization, and real-world application of Standard normal distribution (mean 0, SD 1) and area tables
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Standard normal distribution (mean 0, SD 1) and area tables* (verified via 10-item post-reading MCQ).
+  - **Part 07: 68-95-99.7 empirical rule for normal distributions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of 68-95-99.7 empirical rule for normal distributions; Empirical evidence, operationalization, and real-world application of 68-95-99.7 empirical rule for normal distributions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *68-95-99.7 empirical rule for normal distributions* (verified via 10-item post-reading MCQ).
+  - **Part 08: Finding proportions above, below, and between z-scores**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Finding proportions above, below, and between z-scores; Empirical evidence, operationalization, and real-world application of Finding proportions above, below, and between z-scores
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Finding proportions above, below, and between z-scores* (verified via 10-item post-reading MCQ).
+  - **Part 09: Finding raw score cutoffs from target percentiles**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Finding raw score cutoffs from target percentiles; Empirical evidence, operationalization, and real-world application of Finding raw score cutoffs from target percentiles
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Finding raw score cutoffs from target percentiles* (verified via 10-item post-reading MCQ).
+  - **Part 10: Quantile-quantile (Q-Q) and P-P plots for normality checks**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Quantile-quantile (Q-Q) and P-P plots for normality checks; Empirical evidence, operationalization, and real-world application of Quantile-quantile (Q-Q) and P-P plots for normality checks
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Quantile-quantile (Q-Q) and P-P plots for normality checks* (verified via 10-item post-reading MCQ).
+  - **Part 11: Central Limit Theorem: distribution of sample means**
+    - *Topics:* Central Limit Theorem; Applied & methodological implications of central limit theorem
+    - *Subtopics:* distribution of sample means; Empirical evidence and boundary conditions of central limit theorem
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Central Limit Theorem: distribution of sample means* (verified via 10-item post-reading MCQ).
+  - **Part 12: Standard error of the mean (SEM) and sample size inverse root**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Standard error of the mean (SEM) and sample size inverse root; Empirical evidence, operationalization, and real-world application of Standard error of the mean (SEM) and sample size inverse root
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Standard error of the mean (SEM) and sample size inverse root* (verified via 10-item post-reading MCQ).
+  - **Part 13: Sampling error versus measurement error**
+    - *Topics:* Conceptual definition and assumptions of Sampling error; Conceptual definition and assumptions of measurement error; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Sampling error; Core mechanisms of measurement error; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sampling error versus measurement error* (verified via 10-item post-reading MCQ).
+  - **Part 14: Finite population correction factor when sampling large fractions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Finite population correction factor when sampling large fractions; Empirical evidence, operationalization, and real-world application of Finite population correction factor when sampling large fractions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Finite population correction factor when sampling large fractions* (verified via 10-item post-reading MCQ).
+  - **Part 15: Normal approximation to the binomial distribution**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Normal approximation to the binomial distribution; Empirical evidence, operationalization, and real-world application of Normal approximation to the binomial distribution
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Normal approximation to the binomial distribution* (verified via 10-item post-reading MCQ).
+  - **Part 16: Continuity correction in discrete-to-normal approximations**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Continuity correction in discrete-to-normal approximations; Empirical evidence, operationalization, and real-world application of Continuity correction in discrete-to-normal approximations
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Continuity correction in discrete-to-normal approximations* (verified via 10-item post-reading MCQ).
+  - **Part 17: Assessing univariate normality with Shapiro-Wilk and Kolmogorov-Smirnov**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Assessing univariate normality with Shapiro-Wilk and Kolmogorov-Smirnov; Empirical evidence, operationalization, and real-world application of Assessing univariate normality with Shapiro-Wilk and Kolmogorov-Smirnov
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Assessing univariate normality with Shapiro-Wilk and Kolmogorov-Smirnov* (verified via 10-item post-reading MCQ).
+
+### Unit 5: Foundations of Probability and Counting Rules
+- **Stage & Progression:** Stage 1 (Descriptive Foundations, Measurement, and Probability — Beginner / Foundations)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Foundations of Probability and Counting Rules* within Psychological Statistics, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 4 and mastery of earlier Stage 1–1 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Foundations of Probability and Counting Rules* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world psychological statistics problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 4 (where applicable). Feeds directly into Unit 6.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Classical, empirical (relative frequency), and subjective probability**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Classical, empirical (relative frequency), and subjective probability; Empirical evidence, operationalization, and real-world application of Classical, empirical (relative frequency), and subjective probability
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Classical, empirical (relative frequency), and subjective probability* (verified via 10-item post-reading MCQ).
+  - **Part 02: Sample spaces, events, and mutually exclusive outcomes**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Sample spaces, events, and mutually exclusive outcomes; Empirical evidence, operationalization, and real-world application of Sample spaces, events, and mutually exclusive outcomes
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sample spaces, events, and mutually exclusive outcomes* (verified via 10-item post-reading MCQ).
+  - **Part 03: Addition rule for mutually exclusive and overlapping events**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Addition rule for mutually exclusive and overlapping events; Empirical evidence, operationalization, and real-world application of Addition rule for mutually exclusive and overlapping events
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Addition rule for mutually exclusive and overlapping events* (verified via 10-item post-reading MCQ).
+  - **Part 04: Multiplication rule for independent events**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Multiplication rule for independent events; Empirical evidence, operationalization, and real-world application of Multiplication rule for independent events
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Multiplication rule for independent events* (verified via 10-item post-reading MCQ).
+  - **Part 05: Conditional probability and reduced sample space logic**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Conditional probability and reduced sample space logic; Empirical evidence, operationalization, and real-world application of Conditional probability and reduced sample space logic
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Conditional probability and reduced sample space logic* (verified via 10-item post-reading MCQ).
+  - **Part 06: Independent versus dependent events in sampling without replacement**
+    - *Topics:* Conceptual definition and assumptions of Independent; Conceptual definition and assumptions of dependent events in sampling without replacement; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Independent; Core mechanisms of dependent events in sampling without replacement; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Independent versus dependent events in sampling without replacement* (verified via 10-item post-reading MCQ).
+  - **Part 07: Permutations and combinations for discrete event counting**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Permutations and combinations for discrete event counting; Empirical evidence, operationalization, and real-world application of Permutations and combinations for discrete event counting
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Permutations and combinations for discrete event counting* (verified via 10-item post-reading MCQ).
+  - **Part 08: Binomial probability distribution for dichotomous trials**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Binomial probability distribution for dichotomous trials; Empirical evidence, operationalization, and real-world application of Binomial probability distribution for dichotomous trials
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Binomial probability distribution for dichotomous trials* (verified via 10-item post-reading MCQ).
+  - **Part 09: Expected value and variance of discrete random variables**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Expected value and variance of discrete random variables; Empirical evidence, operationalization, and real-world application of Expected value and variance of discrete random variables
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Expected value and variance of discrete random variables* (verified via 10-item post-reading MCQ).
+  - **Part 10: Law of total probability for partitioned sample spaces**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Law of total probability for partitioned sample spaces; Empirical evidence, operationalization, and real-world application of Law of total probability for partitioned sample spaces
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Law of total probability for partitioned sample spaces* (verified via 10-item post-reading MCQ).
+  - **Part 11: Bayes' theorem for updating prior probabilities with test results**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Bayes' theorem for updating prior probabilities with test results; Empirical evidence, operationalization, and real-world application of Bayes' theorem for updating prior probabilities with test results
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Bayes' theorem for updating prior probabilities with test results* (verified via 10-item post-reading MCQ).
+  - **Part 12: Sensitivity, specificity, positive and negative predictive values**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Sensitivity, specificity, positive and negative predictive values; Empirical evidence, operationalization, and real-world application of Sensitivity, specificity, positive and negative predictive values
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sensitivity, specificity, positive and negative predictive values* (verified via 10-item post-reading MCQ).
+  - **Part 13: Base-rate neglect in clinical diagnostic reasoning**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Base-rate neglect in clinical diagnostic reasoning; Empirical evidence, operationalization, and real-world application of Base-rate neglect in clinical diagnostic reasoning
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Base-rate neglect in clinical diagnostic reasoning* (verified via 10-item post-reading MCQ).
+  - **Part 14: Poisson distribution for rare behavioral event counts**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Poisson distribution for rare behavioral event counts; Empirical evidence, operationalization, and real-world application of Poisson distribution for rare behavioral event counts
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Poisson distribution for rare behavioral event counts* (verified via 10-item post-reading MCQ).
+  - **Part 15: Random sampling with and without replacement**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Random sampling with and without replacement; Empirical evidence, operationalization, and real-world application of Random sampling with and without replacement
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Random sampling with and without replacement* (verified via 10-item post-reading MCQ).
+  - **Part 16: Monte Carlo simulation intuition for empirical probability**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Monte Carlo simulation intuition for empirical probability; Empirical evidence, operationalization, and real-world application of Monte Carlo simulation intuition for empirical probability
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Monte Carlo simulation intuition for empirical probability* (verified via 10-item post-reading MCQ).
+  - **Part 17: Probability trees and contingency tables for joint events**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Probability trees and contingency tables for joint events; Empirical evidence, operationalization, and real-world application of Probability trees and contingency tables for joint events
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Probability trees and contingency tables for joint events* (verified via 10-item post-reading MCQ).
+
+### Unit 6: Logic of Null Hypothesis Significance Testing (NHST)
+- **Stage & Progression:** Stage 2 (Hypothesis Testing Logic, Error Control, and One- and Two-Sample Tests — Beginner to intermediate / Conceptual Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Logic of Null Hypothesis Significance Testing (NHST)* within Psychological Statistics, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 5 and mastery of earlier Stage 1–2 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Logic of Null Hypothesis Significance Testing (NHST)* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world psychological statistics problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 5 (where applicable). Feeds directly into Unit 7.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Null hypothesis (H0) and alternative hypothesis (H1) formulation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Null hypothesis (H0) and alternative hypothesis (H1) formulation; Empirical evidence, operationalization, and real-world application of Null hypothesis (H0) and alternative hypothesis (H1) formulation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Null hypothesis (H0) and alternative hypothesis (H1) formulation* (verified via 10-item post-reading MCQ).
+  - **Part 02: Directional (one-tailed) versus non-directional (two-tailed) tests**
+    - *Topics:* Conceptual definition and assumptions of Directional (one-tailed); Conceptual definition and assumptions of non-directional (two-tailed) tests; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Directional (one-tailed); Core mechanisms of non-directional (two-tailed) tests; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Directional (one-tailed) versus non-directional (two-tailed) tests* (verified via 10-item post-reading MCQ).
+  - **Part 03: Alpha level (significance criterion) and critical regions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Alpha level (significance criterion) and critical regions; Empirical evidence, operationalization, and real-world application of Alpha level (significance criterion) and critical regions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Alpha level (significance criterion) and critical regions* (verified via 10-item post-reading MCQ).
+  - **Part 04: Computing and interpreting exact p-values**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Computing and interpreting exact p-values; Empirical evidence, operationalization, and real-world application of Computing and interpreting exact p-values
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Computing and interpreting exact p-values* (verified via 10-item post-reading MCQ).
+  - **Part 05: Common misconceptions about what a p-value does and does not mean**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Common misconceptions about what a p-value does and does not mean; Empirical evidence, operationalization, and real-world application of Common misconceptions about what a p-value does and does not mean
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Common misconceptions about what a p-value does and does not mean* (verified via 10-item post-reading MCQ).
+  - **Part 06: Type I error (false positive) and familywise alpha inflation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Type I error (false positive) and familywise alpha inflation; Empirical evidence, operationalization, and real-world application of Type I error (false positive) and familywise alpha inflation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Type I error (false positive) and familywise alpha inflation* (verified via 10-item post-reading MCQ).
+  - **Part 07: Type II error (false negative) and missed real effects**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Type II error (false negative) and missed real effects; Empirical evidence, operationalization, and real-world application of Type II error (false negative) and missed real effects
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Type II error (false negative) and missed real effects* (verified via 10-item post-reading MCQ).
+  - **Part 08: Statistical power (1 - beta) and its four determinants**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Statistical power (1 - beta) and its four determinants; Empirical evidence, operationalization, and real-world application of Statistical power (1 - beta) and its four determinants
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Statistical power (1 - beta) and its four determinants* (verified via 10-item post-reading MCQ).
+  - **Part 09: Factors increasing power: sample size, effect size, alpha, reliability**
+    - *Topics:* Factors increasing power; Applied & methodological implications of factors increasing power
+    - *Subtopics:* sample size; effect size; alpha; reliability
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Factors increasing power: sample size, effect size, alpha, reliability* (verified via 10-item post-reading MCQ).
+  - **Part 10: One-sample z-test when population standard deviation is known**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of One-sample z-test when population standard deviation is known; Empirical evidence, operationalization, and real-world application of One-sample z-test when population standard deviation is known
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *One-sample z-test when population standard deviation is known* (verified via 10-item post-reading MCQ).
+  - **Part 11: Sampling distribution assumptions behind the z-test**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Sampling distribution assumptions behind the z-test; Empirical evidence, operationalization, and real-world application of Sampling distribution assumptions behind the z-test
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sampling distribution assumptions behind the z-test* (verified via 10-item post-reading MCQ).
+  - **Part 12: Point estimates versus interval estimates**
+    - *Topics:* Conceptual definition and assumptions of Point estimates; Conceptual definition and assumptions of interval estimates; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Point estimates; Core mechanisms of interval estimates; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Point estimates versus interval estimates* (verified via 10-item post-reading MCQ).
+  - **Part 13: Confidence intervals (95% CI) around a sample mean**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Confidence intervals (95% CI) around a sample mean; Empirical evidence, operationalization, and real-world application of Confidence intervals (95% CI) around a sample mean
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Confidence intervals (95% CI) around a sample mean* (verified via 10-item post-reading MCQ).
+  - **Part 14: Duality between two-tailed hypothesis tests and confidence intervals**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Duality between two-tailed hypothesis tests and confidence intervals; Empirical evidence, operationalization, and real-world application of Duality between two-tailed hypothesis tests and confidence intervals
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Duality between two-tailed hypothesis tests and confidence intervals* (verified via 10-item post-reading MCQ).
+  - **Part 15: Statistical significance versus practical or clinical significance**
+    - *Topics:* Conceptual definition and assumptions of Statistical significance; Conceptual definition and assumptions of practical or clinical significance; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Statistical significance; Core mechanisms of practical or clinical significance; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Statistical significance versus practical or clinical significance* (verified via 10-item post-reading MCQ).
+  - **Part 16: File-drawer problem and p-hacking distortions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of File-drawer problem and p-hacking distortions; Empirical evidence, operationalization, and real-world application of File-drawer problem and p-hacking distortions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *File-drawer problem and p-hacking distortions* (verified via 10-item post-reading MCQ).
+  - **Part 17: Pre-registration as a safeguard for confirmatory hypothesis testing**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Pre-registration as a safeguard for confirmatory hypothesis testing; Empirical evidence, operationalization, and real-world application of Pre-registration as a safeguard for confirmatory hypothesis testing
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Pre-registration as a safeguard for confirmatory hypothesis testing* (verified via 10-item post-reading MCQ).
+
+### Unit 7: Student's t-Distribution and Single-Sample / Paired Designs
+- **Stage & Progression:** Stage 2 (Hypothesis Testing Logic, Error Control, and One- and Two-Sample Tests — Beginner to intermediate / Conceptual Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Student's t-Distribution and Single-Sample / Paired Designs* within Psychological Statistics, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 6 and mastery of earlier Stage 1–2 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Student's t-Distribution and Single-Sample / Paired Designs* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world psychological statistics problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 6 (where applicable). Feeds directly into Unit 8.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: William Sealy Gosset and the Student's t-distribution**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of William Sealy Gosset and the Student's t-distribution; Empirical evidence, operationalization, and real-world application of William Sealy Gosset and the Student's t-distribution
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *William Sealy Gosset and the Student's t-distribution* (verified via 10-item post-reading MCQ).
+  - **Part 02: Shape of the t-distribution as a function of degrees of freedom**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Shape of the t-distribution as a function of degrees of freedom; Empirical evidence, operationalization, and real-world application of Shape of the t-distribution as a function of degrees of freedom
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Shape of the t-distribution as a function of degrees of freedom* (verified via 10-item post-reading MCQ).
+  - **Part 03: One-sample t-test formula, assumptions, and degrees of freedom**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of One-sample t-test formula, assumptions, and degrees of freedom; Empirical evidence, operationalization, and real-world application of One-sample t-test formula, assumptions, and degrees of freedom
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *One-sample t-test formula, assumptions, and degrees of freedom* (verified via 10-item post-reading MCQ).
+  - **Part 04: Confidence interval for a single mean using t-critical values**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Confidence interval for a single mean using t-critical values; Empirical evidence, operationalization, and real-world application of Confidence interval for a single mean using t-critical values
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Confidence interval for a single mean using t-critical values* (verified via 10-item post-reading MCQ).
+  - **Part 05: Cohen's d for one-sample t-test (raw and standardized effect size)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cohen's d for one-sample t-test (raw and standardized effect size); Empirical evidence, operationalization, and real-world application of Cohen's d for one-sample t-test (raw and standardized effect size)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cohen's d for one-sample t-test (raw and standardized effect size)* (verified via 10-item post-reading MCQ).
+  - **Part 06: Paired-samples (dependent) t-test for repeated measures**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Paired-samples (dependent) t-test for repeated measures; Empirical evidence, operationalization, and real-world application of Paired-samples (dependent) t-test for repeated measures
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Paired-samples (dependent) t-test for repeated measures* (verified via 10-item post-reading MCQ).
+  - **Part 07: Difference scores (D = X2 - X1) and reduction of error variance**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Difference scores (D = X2 - X1) and reduction of error variance; Empirical evidence, operationalization, and real-world application of Difference scores (D = X2 - X1) and reduction of error variance
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Difference scores (D = X2 - X1) and reduction of error variance* (verified via 10-item post-reading MCQ).
+  - **Part 08: Matched-pairs designs and dyadic data analysis**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Matched-pairs designs and dyadic data analysis; Empirical evidence, operationalization, and real-world application of Matched-pairs designs and dyadic data analysis
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Matched-pairs designs and dyadic data analysis* (verified via 10-item post-reading MCQ).
+  - **Part 09: Confidence interval for mean difference in paired designs**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Confidence interval for mean difference in paired designs; Empirical evidence, operationalization, and real-world application of Confidence interval for mean difference in paired designs
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Confidence interval for mean difference in paired designs* (verified via 10-item post-reading MCQ).
+  - **Part 10: Cohen's dz versus Cohen's drm for repeated-measures effect size**
+    - *Topics:* Conceptual definition and assumptions of Cohen's dz; Conceptual definition and assumptions of Cohen's drm for repeated-measures effect size; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Cohen's dz; Core mechanisms of Cohen's drm for repeated-measures effect size; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cohen's dz versus Cohen's drm for repeated-measures effect size* (verified via 10-item post-reading MCQ).
+  - **Part 11: Checking normality of difference scores rather than raw scores**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Checking normality of difference scores rather than raw scores; Empirical evidence, operationalization, and real-world application of Checking normality of difference scores rather than raw scores
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Checking normality of difference scores rather than raw scores* (verified via 10-item post-reading MCQ).
+  - **Part 12: Carryover, practice, and order effects in paired designs**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Carryover, practice, and order effects in paired designs; Empirical evidence, operationalization, and real-world application of Carryover, practice, and order effects in paired designs
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Carryover, practice, and order effects in paired designs* (verified via 10-item post-reading MCQ).
+  - **Part 13: Counterbalancing and its statistical implications**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Counterbalancing and its statistical implications; Empirical evidence, operationalization, and real-world application of Counterbalancing and its statistical implications
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Counterbalancing and its statistical implications* (verified via 10-item post-reading MCQ).
+  - **Part 14: Missing data impact on paired-samples t-tests**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Missing data impact on paired-samples t-tests; Empirical evidence, operationalization, and real-world application of Missing data impact on paired-samples t-tests
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Missing data impact on paired-samples t-tests* (verified via 10-item post-reading MCQ).
+  - **Part 15: Reporting one-sample and paired t-tests in APA style**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Reporting one-sample and paired t-tests in APA style; Empirical evidence, operationalization, and real-world application of Reporting one-sample and paired t-tests in APA style
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Reporting one-sample and paired t-tests in APA style* (verified via 10-item post-reading MCQ).
+  - **Part 16: Visualizing paired differences with slopegraphs and dot plots**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Visualizing paired differences with slopegraphs and dot plots; Empirical evidence, operationalization, and real-world application of Visualizing paired differences with slopegraphs and dot plots
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Visualizing paired differences with slopegraphs and dot plots* (verified via 10-item post-reading MCQ).
+  - **Part 17: When to switch from paired t-test to Wilcoxon signed-rank test**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of When to switch from paired t-test to Wilcoxon signed-rank test; Empirical evidence, operationalization, and real-world application of When to switch from paired t-test to Wilcoxon signed-rank test
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *When to switch from paired t-test to Wilcoxon signed-rank test* (verified via 10-item post-reading MCQ).
+
+### Unit 8: Independent-Samples t-Test and Variance Homogeneity
+- **Stage & Progression:** Stage 2 (Hypothesis Testing Logic, Error Control, and One- and Two-Sample Tests — Beginner to intermediate / Conceptual Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Independent-Samples t-Test and Variance Homogeneity* within Psychological Statistics, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 7 and mastery of earlier Stage 1–2 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Independent-Samples t-Test and Variance Homogeneity* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world psychological statistics problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 7 (where applicable). Feeds directly into Unit 9.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Logic of comparing two independent group means**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Logic of comparing two independent group means; Empirical evidence, operationalization, and real-world application of Logic of comparing two independent group means
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Logic of comparing two independent group means* (verified via 10-item post-reading MCQ).
+  - **Part 02: Standard error of the difference between two independent means**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Standard error of the difference between two independent means; Empirical evidence, operationalization, and real-world application of Standard error of the difference between two independent means
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Standard error of the difference between two independent means* (verified via 10-item post-reading MCQ).
+  - **Part 03: Pooled variance estimate when sample sizes differ**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Pooled variance estimate when sample sizes differ; Empirical evidence, operationalization, and real-world application of Pooled variance estimate when sample sizes differ
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Pooled variance estimate when sample sizes differ* (verified via 10-item post-reading MCQ).
+  - **Part 04: Student's independent t-test formula and degrees of freedom (n1 + n2 - 2)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Student's independent t-test formula and degrees of freedom (n1 + n2 - 2); Empirical evidence, operationalization, and real-world application of Student's independent t-test formula and degrees of freedom (n1 + n2 - 2)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Student's independent t-test formula and degrees of freedom (n1 + n2 - 2)* (verified via 10-item post-reading MCQ).
+  - **Part 05: Homogeneity of variance assumption and Levene's test**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Homogeneity of variance assumption and Levene's test; Empirical evidence, operationalization, and real-world application of Homogeneity of variance assumption and Levene's test
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Homogeneity of variance assumption and Levene's test* (verified via 10-item post-reading MCQ).
+  - **Part 06: Brown-Forsythe robust test for equality of variances**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Brown-Forsythe robust test for equality of variances; Empirical evidence, operationalization, and real-world application of Brown-Forsythe robust test for equality of variances
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Brown-Forsythe robust test for equality of variances* (verified via 10-item post-reading MCQ).
+  - **Part 07: Welch's t-test for unequal variances and Satterthwaite df**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Welch's t-test for unequal variances and Satterthwaite df; Empirical evidence, operationalization, and real-world application of Welch's t-test for unequal variances and Satterthwaite df
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Welch's t-test for unequal variances and Satterthwaite df* (verified via 10-item post-reading MCQ).
+  - **Part 08: Why defaulting to Welch's t-test is often recommended**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Why defaulting to Welch's t-test is often recommended; Empirical evidence, operationalization, and real-world application of Why defaulting to Welch's t-test is often recommended
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Why defaulting to Welch's t-test is often recommended* (verified via 10-item post-reading MCQ).
+  - **Part 09: Confidence interval for the difference between two independent means**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Confidence interval for the difference between two independent means; Empirical evidence, operationalization, and real-world application of Confidence interval for the difference between two independent means
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Confidence interval for the difference between two independent means* (verified via 10-item post-reading MCQ).
+  - **Part 10: Cohen's d (pooled SD) and Hedges' g small-sample bias correction**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cohen's d (pooled SD) and Hedges' g small-sample bias correction; Empirical evidence, operationalization, and real-world application of Cohen's d (pooled SD) and Hedges' g small-sample bias correction
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cohen's d (pooled SD) and Hedges' g small-sample bias correction* (verified via 10-item post-reading MCQ).
+  - **Part 11: Glass's delta when control group SD is the benchmark**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Glass's delta when control group SD is the benchmark; Empirical evidence, operationalization, and real-world application of Glass's delta when control group SD is the benchmark
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Glass's delta when control group SD is the benchmark* (verified via 10-item post-reading MCQ).
+  - **Part 12: Common-language effect size and probability of superiority**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Common-language effect size and probability of superiority; Empirical evidence, operationalization, and real-world application of Common-language effect size and probability of superiority
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Common-language effect size and probability of superiority* (verified via 10-item post-reading MCQ).
+  - **Part 13: Robustness of independent t-test to non-normality under equal n**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Robustness of independent t-test to non-normality under equal n; Empirical evidence, operationalization, and real-world application of Robustness of independent t-test to non-normality under equal n
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Robustness of independent t-test to non-normality under equal n* (verified via 10-item post-reading MCQ).
+  - **Part 14: Outlier sensitivity in two-group mean comparisons**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Outlier sensitivity in two-group mean comparisons; Empirical evidence, operationalization, and real-world application of Outlier sensitivity in two-group mean comparisons
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Outlier sensitivity in two-group mean comparisons* (verified via 10-item post-reading MCQ).
+  - **Part 15: A priori power analysis for two-group designs using G*Power logic**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of A priori power analysis for two-group designs using G*Power logic; Empirical evidence, operationalization, and real-world application of A priori power analysis for two-group designs using G*Power logic
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *A priori power analysis for two-group designs using G*Power logic* (verified via 10-item post-reading MCQ).
+  - **Part 16: Plotting group means with 95% CI versus +/- 1 SE error bars**
+    - *Topics:* Conceptual definition and assumptions of Plotting group means with 95% CI; Conceptual definition and assumptions of +/- 1 SE error bars; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Plotting group means with 95% CI; Core mechanisms of +/- 1 SE error bars; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Plotting group means with 95% CI versus +/- 1 SE error bars* (verified via 10-item post-reading MCQ).
+  - **Part 17: Writing complete APA results for independent-samples comparisons**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Writing complete APA results for independent-samples comparisons; Empirical evidence, operationalization, and real-world application of Writing complete APA results for independent-samples comparisons
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Writing complete APA results for independent-samples comparisons* (verified via 10-item post-reading MCQ).
+
+### Unit 9: Chi-Square Tests and Categorical Data Analysis
+- **Stage & Progression:** Stage 2 (Hypothesis Testing Logic, Error Control, and One- and Two-Sample Tests — Beginner to intermediate / Conceptual Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Chi-Square Tests and Categorical Data Analysis* within Psychological Statistics, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 8 and mastery of earlier Stage 1–2 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Chi-Square Tests and Categorical Data Analysis* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world psychological statistics problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 8 (where applicable). Feeds directly into Unit 10.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Non-parametric nature of categorical frequency data**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Non-parametric nature of categorical frequency data; Empirical evidence, operationalization, and real-world application of Non-parametric nature of categorical frequency data
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Non-parametric nature of categorical frequency data* (verified via 10-item post-reading MCQ).
+  - **Part 02: Chi-square goodness-of-fit test for single categorical variable**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Chi-square goodness-of-fit test for single categorical variable; Empirical evidence, operationalization, and real-world application of Chi-square goodness-of-fit test for single categorical variable
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Chi-square goodness-of-fit test for single categorical variable* (verified via 10-item post-reading MCQ).
+  - **Part 03: Computing expected frequencies under equal and unequal proportions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Computing expected frequencies under equal and unequal proportions; Empirical evidence, operationalization, and real-world application of Computing expected frequencies under equal and unequal proportions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Computing expected frequencies under equal and unequal proportions* (verified via 10-item post-reading MCQ).
+  - **Part 04: Degrees of freedom (k - 1) in goodness-of-fit tests**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Degrees of freedom (k - 1) in goodness-of-fit tests; Empirical evidence, operationalization, and real-world application of Degrees of freedom (k - 1) in goodness-of-fit tests
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Degrees of freedom (k - 1) in goodness-of-fit tests* (verified via 10-item post-reading MCQ).
+  - **Part 05: Chi-square test of independence for two-way contingency tables**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Chi-square test of independence for two-way contingency tables; Empirical evidence, operationalization, and real-world application of Chi-square test of independence for two-way contingency tables
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Chi-square test of independence for two-way contingency tables* (verified via 10-item post-reading MCQ).
+  - **Part 06: Expected cell frequency formula (Row total x Col total / N)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Expected cell frequency formula (Row total x Col total / N); Empirical evidence, operationalization, and real-world application of Expected cell frequency formula (Row total x Col total / N)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Expected cell frequency formula (Row total x Col total / N)* (verified via 10-item post-reading MCQ).
+  - **Part 07: Degrees of freedom ((R - 1)(C - 1)) in contingency tables**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Degrees of freedom ((R - 1)(C - 1)) in contingency tables; Empirical evidence, operationalization, and real-world application of Degrees of freedom ((R - 1)(C - 1)) in contingency tables
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Degrees of freedom ((R - 1)(C - 1)) in contingency tables* (verified via 10-item post-reading MCQ).
+  - **Part 08: Cochran's rule for minimum expected cell counts (>= 5)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cochran's rule for minimum expected cell counts (>= 5); Empirical evidence, operationalization, and real-world application of Cochran's rule for minimum expected cell counts (>= 5)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cochran's rule for minimum expected cell counts (>= 5)* (verified via 10-item post-reading MCQ).
+  - **Part 09: Yates's continuity correction for 2x2 tables and its conservatism**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Yates's continuity correction for 2x2 tables and its conservatism; Empirical evidence, operationalization, and real-world application of Yates's continuity correction for 2x2 tables and its conservatism
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Yates's continuity correction for 2x2 tables and its conservatism* (verified via 10-item post-reading MCQ).
+  - **Part 10: Fisher's exact test for small-sample 2x2 contingency tables**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Fisher's exact test for small-sample 2x2 contingency tables; Empirical evidence, operationalization, and real-world application of Fisher's exact test for small-sample 2x2 contingency tables
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Fisher's exact test for small-sample 2x2 contingency tables* (verified via 10-item post-reading MCQ).
+  - **Part 11: Standardized and adjusted Pearson residuals for post-hoc cells**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Standardized and adjusted Pearson residuals for post-hoc cells; Empirical evidence, operationalization, and real-world application of Standardized and adjusted Pearson residuals for post-hoc cells
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Standardized and adjusted Pearson residuals for post-hoc cells* (verified via 10-item post-reading MCQ).
+  - **Part 12: Phi coefficient for 2x2 association strength**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Phi coefficient for 2x2 association strength; Empirical evidence, operationalization, and real-world application of Phi coefficient for 2x2 association strength
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Phi coefficient for 2x2 association strength* (verified via 10-item post-reading MCQ).
+  - **Part 13: Cramer's V for R x C tables larger than 2x2**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cramer's V for R x C tables larger than 2x2; Empirical evidence, operationalization, and real-world application of Cramer's V for R x C tables larger than 2x2
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cramer's V for R x C tables larger than 2x2* (verified via 10-item post-reading MCQ).
+  - **Part 14: Odds ratios and relative risk in 2x2 clinical contingency tables**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Odds ratios and relative risk in 2x2 clinical contingency tables; Empirical evidence, operationalization, and real-world application of Odds ratios and relative risk in 2x2 clinical contingency tables
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Odds ratios and relative risk in 2x2 clinical contingency tables* (verified via 10-item post-reading MCQ).
+  - **Part 15: McNemar's test for paired binary outcomes (pre-post proportions)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of McNemar's test for paired binary outcomes (pre-post proportions); Empirical evidence, operationalization, and real-world application of McNemar's test for paired binary outcomes (pre-post proportions)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *McNemar's test for paired binary outcomes (pre-post proportions)* (verified via 10-item post-reading MCQ).
+  - **Part 16: Cochran's Q test for three or more correlated binary outcomes**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cochran's Q test for three or more correlated binary outcomes; Empirical evidence, operationalization, and real-world application of Cochran's Q test for three or more correlated binary outcomes
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cochran's Q test for three or more correlated binary outcomes* (verified via 10-item post-reading MCQ).
+  - **Part 17: Independence of observations violation when participants contribute multiple counts**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Independence of observations violation when participants contribute multiple counts; Empirical evidence, operationalization, and real-world application of Independence of observations violation when participants contribute multiple counts
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Independence of observations violation when participants contribute multiple counts* (verified via 10-item post-reading MCQ).
+
+### Unit 10: Rank-Based Non-Parametric Alternatives
+- **Stage & Progression:** Stage 2 (Hypothesis Testing Logic, Error Control, and One- and Two-Sample Tests — Beginner to intermediate / Conceptual Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Rank-Based Non-Parametric Alternatives* within Psychological Statistics, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 9 and mastery of earlier Stage 1–2 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Rank-Based Non-Parametric Alternatives* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world psychological statistics problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 9 (where applicable). Feeds directly into Unit 11.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: When parametric assumptions fail: heavy skew, outliers, ordinal data**
+    - *Topics:* When parametric assumptions fail; Applied & methodological implications of when parametric assumptions fail
+    - *Subtopics:* heavy skew; outliers; ordinal data
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *When parametric assumptions fail: heavy skew, outliers, ordinal data* (verified via 10-item post-reading MCQ).
+  - **Part 02: Ranking procedures and handling tied ranks (midrank assignment)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ranking procedures and handling tied ranks (midrank assignment); Empirical evidence, operationalization, and real-world application of Ranking procedures and handling tied ranks (midrank assignment)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ranking procedures and handling tied ranks (midrank assignment)* (verified via 10-item post-reading MCQ).
+  - **Part 03: Mann-Whitney U test as a non-parametric alternative to independent t**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Mann-Whitney U test as a non-parametric alternative to independent t; Empirical evidence, operationalization, and real-world application of Mann-Whitney U test as a non-parametric alternative to independent t
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mann-Whitney U test as a non-parametric alternative to independent t* (verified via 10-item post-reading MCQ).
+  - **Part 04: Distinction between testing medians versus stochastic dominance**
+    - *Topics:* Conceptual definition and assumptions of Distinction between testing medians; Conceptual definition and assumptions of stochastic dominance; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Distinction between testing medians; Core mechanisms of stochastic dominance; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Distinction between testing medians versus stochastic dominance* (verified via 10-item post-reading MCQ).
+  - **Part 05: Normal approximation z-score for large-sample Mann-Whitney U**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Normal approximation z-score for large-sample Mann-Whitney U; Empirical evidence, operationalization, and real-world application of Normal approximation z-score for large-sample Mann-Whitney U
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Normal approximation z-score for large-sample Mann-Whitney U* (verified via 10-item post-reading MCQ).
+  - **Part 06: Rank-biserial correlation as effect size for Mann-Whitney U**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Rank-biserial correlation as effect size for Mann-Whitney U; Empirical evidence, operationalization, and real-world application of Rank-biserial correlation as effect size for Mann-Whitney U
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Rank-biserial correlation as effect size for Mann-Whitney U* (verified via 10-item post-reading MCQ).
+  - **Part 07: Wilcoxon signed-rank test for paired ordinal or skewed differences**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Wilcoxon signed-rank test for paired ordinal or skewed differences; Empirical evidence, operationalization, and real-world application of Wilcoxon signed-rank test for paired ordinal or skewed differences
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Wilcoxon signed-rank test for paired ordinal or skewed differences* (verified via 10-item post-reading MCQ).
+  - **Part 08: Handling zero-difference pairs in Wilcoxon signed-rank test**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Handling zero-difference pairs in Wilcoxon signed-rank test; Empirical evidence, operationalization, and real-world application of Handling zero-difference pairs in Wilcoxon signed-rank test
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Handling zero-difference pairs in Wilcoxon signed-rank test* (verified via 10-item post-reading MCQ).
+  - **Part 09: Sign test for minimal-assumption paired comparisons**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Sign test for minimal-assumption paired comparisons; Empirical evidence, operationalization, and real-world application of Sign test for minimal-assumption paired comparisons
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sign test for minimal-assumption paired comparisons* (verified via 10-item post-reading MCQ).
+  - **Part 10: Kruskal-Wallis H test for three or more independent groups**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Kruskal-Wallis H test for three or more independent groups; Empirical evidence, operationalization, and real-world application of Kruskal-Wallis H test for three or more independent groups
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Kruskal-Wallis H test for three or more independent groups* (verified via 10-item post-reading MCQ).
+  - **Part 11: Dunn's post-hoc pairwise comparisons with Bonferroni adjustment**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Dunn's post-hoc pairwise comparisons with Bonferroni adjustment; Empirical evidence, operationalization, and real-world application of Dunn's post-hoc pairwise comparisons with Bonferroni adjustment
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Dunn's post-hoc pairwise comparisons with Bonferroni adjustment* (verified via 10-item post-reading MCQ).
+  - **Part 12: Epsilon-squared and eta-squared effect sizes for Kruskal-Wallis**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Epsilon-squared and eta-squared effect sizes for Kruskal-Wallis; Empirical evidence, operationalization, and real-world application of Epsilon-squared and eta-squared effect sizes for Kruskal-Wallis
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Epsilon-squared and eta-squared effect sizes for Kruskal-Wallis* (verified via 10-item post-reading MCQ).
+  - **Part 13: Friedman test for three or more repeated-measures conditions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Friedman test for three or more repeated-measures conditions; Empirical evidence, operationalization, and real-world application of Friedman test for three or more repeated-measures conditions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Friedman test for three or more repeated-measures conditions* (verified via 10-item post-reading MCQ).
+  - **Part 14: Conover and Nemenyi post-hoc tests after Friedman test**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Conover and Nemenyi post-hoc tests after Friedman test; Empirical evidence, operationalization, and real-world application of Conover and Nemenyi post-hoc tests after Friedman test
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Conover and Nemenyi post-hoc tests after Friedman test* (verified via 10-item post-reading MCQ).
+  - **Part 15: Kendall's W (coefficient of concordance) for rater agreement**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Kendall's W (coefficient of concordance) for rater agreement; Empirical evidence, operationalization, and real-world application of Kendall's W (coefficient of concordance) for rater agreement
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Kendall's W (coefficient of concordance) for rater agreement* (verified via 10-item post-reading MCQ).
+  - **Part 16: Permutation and randomization tests using exact empirical null**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Permutation and randomization tests using exact empirical null; Empirical evidence, operationalization, and real-world application of Permutation and randomization tests using exact empirical null
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Permutation and randomization tests using exact empirical null* (verified via 10-item post-reading MCQ).
+  - **Part 17: Relative asymptotic efficiency of rank tests versus parametric tests**
+    - *Topics:* Conceptual definition and assumptions of Relative asymptotic efficiency of rank tests; Conceptual definition and assumptions of parametric tests; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Relative asymptotic efficiency of rank tests; Core mechanisms of parametric tests; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Relative asymptotic efficiency of rank tests versus parametric tests* (verified via 10-item post-reading MCQ).
+
+### Unit 11: One-Way Between-Subjects ANOVA
+- **Stage & Progression:** Stage 3 (Analysis of Variance (ANOVA) and Correlation — Intermediate / Technical Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *One-Way Between-Subjects ANOVA* within Psychological Statistics, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 10 and mastery of earlier Stage 2–3 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *One-Way Between-Subjects ANOVA* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world psychological statistics problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 10 (where applicable). Feeds directly into Unit 12.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Why multiple t-tests inflate Type I error rate (1 - (1 - alpha)^c)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Why multiple t-tests inflate Type I error rate (1 - (1 - alpha)^c); Empirical evidence, operationalization, and real-world application of Why multiple t-tests inflate Type I error rate (1 - (1 - alpha)^c)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Why multiple t-tests inflate Type I error rate (1 - (1 - alpha)^c)* (verified via 10-item post-reading MCQ).
+  - **Part 02: Partitioning total sum of squares into SS_between and SS_within**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Partitioning total sum of squares into SS_between and SS_within; Empirical evidence, operationalization, and real-world application of Partitioning total sum of squares into SS_between and SS_within
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Partitioning total sum of squares into SS_between and SS_within* (verified via 10-item post-reading MCQ).
+  - **Part 03: Mean squares (MS_between and MS_within) and degrees of freedom**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Mean squares (MS_between and MS_within) and degrees of freedom; Empirical evidence, operationalization, and real-world application of Mean squares (MS_between and MS_within) and degrees of freedom
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mean squares (MS_between and MS_within) and degrees of freedom* (verified via 10-item post-reading MCQ).
+  - **Part 04: F-ratio as signal-plus-error divided by error variance**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of F-ratio as signal-plus-error divided by error variance; Empirical evidence, operationalization, and real-world application of F-ratio as signal-plus-error divided by error variance
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *F-ratio as signal-plus-error divided by error variance* (verified via 10-item post-reading MCQ).
+  - **Part 05: Properties of the F-distribution and critical value tables**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Properties of the F-distribution and critical value tables; Empirical evidence, operationalization, and real-world application of Properties of the F-distribution and critical value tables
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Properties of the F-distribution and critical value tables* (verified via 10-item post-reading MCQ).
+  - **Part 06: Omnibus null hypothesis and interpretation of significant F**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Omnibus null hypothesis and interpretation of significant F; Empirical evidence, operationalization, and real-world application of Omnibus null hypothesis and interpretation of significant F
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Omnibus null hypothesis and interpretation of significant F* (verified via 10-item post-reading MCQ).
+  - **Part 07: Normality, independence, and homogeneity of variance assumptions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Normality, independence, and homogeneity of variance assumptions; Empirical evidence, operationalization, and real-world application of Normality, independence, and homogeneity of variance assumptions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Normality, independence, and homogeneity of variance assumptions* (verified via 10-item post-reading MCQ).
+  - **Part 08: Welch's ANOVA when group variances are heterogeneous**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Welch's ANOVA when group variances are heterogeneous; Empirical evidence, operationalization, and real-world application of Welch's ANOVA when group variances are heterogeneous
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Welch's ANOVA when group variances are heterogeneous* (verified via 10-item post-reading MCQ).
+  - **Part 09: Eta-squared (eta^2) proportion of variance explained**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Eta-squared (eta^2) proportion of variance explained; Empirical evidence, operationalization, and real-world application of Eta-squared (eta^2) proportion of variance explained
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Eta-squared (eta^2) proportion of variance explained* (verified via 10-item post-reading MCQ).
+  - **Part 10: Partial eta-squared and omega-squared (omega^2) unbiased estimate**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Partial eta-squared and omega-squared (omega^2) unbiased estimate; Empirical evidence, operationalization, and real-world application of Partial eta-squared and omega-squared (omega^2) unbiased estimate
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Partial eta-squared and omega-squared (omega^2) unbiased estimate* (verified via 10-item post-reading MCQ).
+  - **Part 11: Cohen's f effect size for ANOVA power planning**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cohen's f effect size for ANOVA power planning; Empirical evidence, operationalization, and real-world application of Cohen's f effect size for ANOVA power planning
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cohen's f effect size for ANOVA power planning* (verified via 10-item post-reading MCQ).
+  - **Part 12: Planned orthogonal contrasts versus post-hoc comparisons**
+    - *Topics:* Conceptual definition and assumptions of Planned orthogonal contrasts; Conceptual definition and assumptions of post-hoc comparisons; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Planned orthogonal contrasts; Core mechanisms of post-hoc comparisons; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Planned orthogonal contrasts versus post-hoc comparisons* (verified via 10-item post-reading MCQ).
+  - **Part 13: Linear and quadratic polynomial trend analysis across ordered levels**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Linear and quadratic polynomial trend analysis across ordered levels; Empirical evidence, operationalization, and real-world application of Linear and quadratic polynomial trend analysis across ordered levels
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Linear and quadratic polynomial trend analysis across ordered levels* (verified via 10-item post-reading MCQ).
+  - **Part 14: Bonferroni and Holm-Bonferroni sequential corrections**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Bonferroni and Holm-Bonferroni sequential corrections; Empirical evidence, operationalization, and real-world application of Bonferroni and Holm-Bonferroni sequential corrections
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Bonferroni and Holm-Bonferroni sequential corrections* (verified via 10-item post-reading MCQ).
+  - **Part 15: Tukey's HSD (Honestly Significant Difference) for all pairwise tests**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Tukey's HSD (Honestly Significant Difference) for all pairwise tests; Empirical evidence, operationalization, and real-world application of Tukey's HSD (Honestly Significant Difference) for all pairwise tests
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Tukey's HSD (Honestly Significant Difference) for all pairwise tests* (verified via 10-item post-reading MCQ).
+  - **Part 16: Scheffe's test for complex post-hoc contrasts and Games-Howell**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Scheffe's test for complex post-hoc contrasts and Games-Howell; Empirical evidence, operationalization, and real-world application of Scheffe's test for complex post-hoc contrasts and Games-Howell
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Scheffe's test for complex post-hoc contrasts and Games-Howell* (verified via 10-item post-reading MCQ).
+  - **Part 17: Dunnett's test for comparing treatments against a single control**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Dunnett's test for comparing treatments against a single control; Empirical evidence, operationalization, and real-world application of Dunnett's test for comparing treatments against a single control
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Dunnett's test for comparing treatments against a single control* (verified via 10-item post-reading MCQ).
+
+### Unit 12: Factorial Between-Subjects ANOVA and Interactions
+- **Stage & Progression:** Stage 3 (Analysis of Variance (ANOVA) and Correlation — Intermediate / Technical Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Factorial Between-Subjects ANOVA and Interactions* within Psychological Statistics, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 11 and mastery of earlier Stage 2–3 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Factorial Between-Subjects ANOVA and Interactions* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world psychological statistics problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 11 (where applicable). Feeds directly into Unit 13.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Two-way (A x B) factorial design notation and cell means**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Two-way (A x B) factorial design notation and cell means; Empirical evidence, operationalization, and real-world application of Two-way (A x B) factorial design notation and cell means
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Two-way (A x B) factorial design notation and cell means* (verified via 10-item post-reading MCQ).
+  - **Part 02: Marginal means and main effects of Factor A and Factor B**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Marginal means and main effects of Factor A and Factor B; Empirical evidence, operationalization, and real-world application of Marginal means and main effects of Factor A and Factor B
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Marginal means and main effects of Factor A and Factor B* (verified via 10-item post-reading MCQ).
+  - **Part 03: Concept of statistical interaction (non-parallel cell profiles)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Concept of statistical interaction (non-parallel cell profiles); Empirical evidence, operationalization, and real-world application of Concept of statistical interaction (non-parallel cell profiles)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Concept of statistical interaction (non-parallel cell profiles)* (verified via 10-item post-reading MCQ).
+  - **Part 04: Ordinal versus disordinal (crossover) interactions**
+    - *Topics:* Conceptual definition and assumptions of Ordinal; Conceptual definition and assumptions of disordinal (crossover) interactions; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Ordinal; Core mechanisms of disordinal (crossover) interactions; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ordinal versus disordinal (crossover) interactions* (verified via 10-item post-reading MCQ).
+  - **Part 05: Partitioning SS_between into SS_A, SS_B, and SS_AxB**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Partitioning SS_between into SS_A, SS_B, and SS_AxB; Empirical evidence, operationalization, and real-world application of Partitioning SS_between into SS_A, SS_B, and SS_AxB
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Partitioning SS_between into SS_A, SS_B, and SS_AxB* (verified via 10-item post-reading MCQ).
+  - **Part 06: Why a significant interaction qualifies main effect interpretation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Why a significant interaction qualifies main effect interpretation; Empirical evidence, operationalization, and real-world application of Why a significant interaction qualifies main effect interpretation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Why a significant interaction qualifies main effect interpretation* (verified via 10-item post-reading MCQ).
+  - **Part 07: Simple main effects analysis following significant interaction**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Simple main effects analysis following significant interaction; Empirical evidence, operationalization, and real-world application of Simple main effects analysis following significant interaction
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Simple main effects analysis following significant interaction* (verified via 10-item post-reading MCQ).
+  - **Part 08: Pairwise simple comparisons with error-term choices**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Pairwise simple comparisons with error-term choices; Empirical evidence, operationalization, and real-world application of Pairwise simple comparisons with error-term choices
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Pairwise simple comparisons with error-term choices* (verified via 10-item post-reading MCQ).
+  - **Part 09: Unbalanced factorial designs: Type I, Type II, and Type III SS**
+    - *Topics:* Unbalanced factorial designs; Applied & methodological implications of unbalanced factorial designs
+    - *Subtopics:* Type I; Type II; Type III SS
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Unbalanced factorial designs: Type I, Type II, and Type III SS* (verified via 10-item post-reading MCQ).
+  - **Part 10: Why Type III SS is default for experimental unbalanced designs**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Why Type III SS is default for experimental unbalanced designs; Empirical evidence, operationalization, and real-world application of Why Type III SS is default for experimental unbalanced designs
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Why Type III SS is default for experimental unbalanced designs* (verified via 10-item post-reading MCQ).
+  - **Part 11: Three-way (A x B x C) ANOVA and higher-order interactions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Three-way (A x B x C) ANOVA and higher-order interactions; Empirical evidence, operationalization, and real-world application of Three-way (A x B x C) ANOVA and higher-order interactions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Three-way (A x B x C) ANOVA and higher-order interactions* (verified via 10-item post-reading MCQ).
+  - **Part 12: Simple interaction effects in three-way designs**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Simple interaction effects in three-way designs; Empirical evidence, operationalization, and real-world application of Simple interaction effects in three-way designs
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Simple interaction effects in three-way designs* (verified via 10-item post-reading MCQ).
+  - **Part 13: Partial eta-squared and generalized eta-squared in factorial ANOVA**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Partial eta-squared and generalized eta-squared in factorial ANOVA; Empirical evidence, operationalization, and real-world application of Partial eta-squared and generalized eta-squared in factorial ANOVA
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Partial eta-squared and generalized eta-squared in factorial ANOVA* (verified via 10-item post-reading MCQ).
+  - **Part 14: Power differences between main effects and interactions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Power differences between main effects and interactions; Empirical evidence, operationalization, and real-world application of Power differences between main effects and interactions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Power differences between main effects and interactions* (verified via 10-item post-reading MCQ).
+  - **Part 15: Interpreting interaction plots with confidence intervals**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Interpreting interaction plots with confidence intervals; Empirical evidence, operationalization, and real-world application of Interpreting interaction plots with confidence intervals
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Interpreting interaction plots with confidence intervals* (verified via 10-item post-reading MCQ).
+  - **Part 16: Fixed effects versus random effects factors in ANOVA**
+    - *Topics:* Conceptual definition and assumptions of Fixed effects; Conceptual definition and assumptions of random effects factors in ANOVA; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Fixed effects; Core mechanisms of random effects factors in ANOVA; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Fixed effects versus random effects factors in ANOVA* (verified via 10-item post-reading MCQ).
+  - **Part 17: Reporting factorial ANOVA tables and simple effects in APA format**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Reporting factorial ANOVA tables and simple effects in APA format; Empirical evidence, operationalization, and real-world application of Reporting factorial ANOVA tables and simple effects in APA format
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Reporting factorial ANOVA tables and simple effects in APA format* (verified via 10-item post-reading MCQ).
+
+### Unit 13: Repeated-Measures and Mixed-Design ANOVA
+- **Stage & Progression:** Stage 3 (Analysis of Variance (ANOVA) and Correlation — Intermediate / Technical Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Repeated-Measures and Mixed-Design ANOVA* within Psychological Statistics, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 12 and mastery of earlier Stage 2–3 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Repeated-Measures and Mixed-Design ANOVA* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world psychological statistics problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 12 (where applicable). Feeds directly into Unit 14.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Logic of partitioning subject variance out of error term**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Logic of partitioning subject variance out of error term; Empirical evidence, operationalization, and real-world application of Logic of partitioning subject variance out of error term
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Logic of partitioning subject variance out of error term* (verified via 10-item post-reading MCQ).
+  - **Part 02: One-way repeated-measures ANOVA: SS_subjects and SS_error**
+    - *Topics:* One-way repeated-measures ANOVA; Applied & methodological implications of one-way repeated-measures anova
+    - *Subtopics:* SS_subjects; SS_error
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *One-way repeated-measures ANOVA: SS_subjects and SS_error* (verified via 10-item post-reading MCQ).
+  - **Part 03: Greater statistical power of within-subjects error reduction**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Greater statistical power of within-subjects error reduction; Empirical evidence, operationalization, and real-world application of Greater statistical power of within-subjects error reduction
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Greater statistical power of within-subjects error reduction* (verified via 10-item post-reading MCQ).
+  - **Part 04: Sphericity assumption (equal variances of pairwise differences)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Sphericity assumption (equal variances of pairwise differences); Empirical evidence, operationalization, and real-world application of Sphericity assumption (equal variances of pairwise differences)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sphericity assumption (equal variances of pairwise differences)* (verified via 10-item post-reading MCQ).
+  - **Part 05: Compound symmetry as a sufficient but stricter condition**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Compound symmetry as a sufficient but stricter condition; Empirical evidence, operationalization, and real-world application of Compound symmetry as a sufficient but stricter condition
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Compound symmetry as a sufficient but stricter condition* (verified via 10-item post-reading MCQ).
+  - **Part 06: Mauchly's test of sphericity and its sample-size sensitivity**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Mauchly's test of sphericity and its sample-size sensitivity; Empirical evidence, operationalization, and real-world application of Mauchly's test of sphericity and its sample-size sensitivity
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mauchly's test of sphericity and its sample-size sensitivity* (verified via 10-item post-reading MCQ).
+  - **Part 07: Greenhouse-Geisser epsilon correction for degrees of freedom**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Greenhouse-Geisser epsilon correction for degrees of freedom; Empirical evidence, operationalization, and real-world application of Greenhouse-Geisser epsilon correction for degrees of freedom
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Greenhouse-Geisser epsilon correction for degrees of freedom* (verified via 10-item post-reading MCQ).
+  - **Part 08: Huynh-Feldt epsilon correction when sphericity is mildly violated**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Huynh-Feldt epsilon correction when sphericity is mildly violated; Empirical evidence, operationalization, and real-world application of Huynh-Feldt epsilon correction when sphericity is mildly violated
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Huynh-Feldt epsilon correction when sphericity is mildly violated* (verified via 10-item post-reading MCQ).
+  - **Part 09: Multivariate approach (MANOVA) to repeated measures avoiding sphericity**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Multivariate approach (MANOVA) to repeated measures avoiding sphericity; Empirical evidence, operationalization, and real-world application of Multivariate approach (MANOVA) to repeated measures avoiding sphericity
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Multivariate approach (MANOVA) to repeated measures avoiding sphericity* (verified via 10-item post-reading MCQ).
+  - **Part 10: Post-hoc pairwise comparisons with separate error terms**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Post-hoc pairwise comparisons with separate error terms; Empirical evidence, operationalization, and real-world application of Post-hoc pairwise comparisons with separate error terms
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Post-hoc pairwise comparisons with separate error terms* (verified via 10-item post-reading MCQ).
+  - **Part 11: Mixed-design (split-plot) ANOVA: between x within factors**
+    - *Topics:* Mixed-design (split-plot) ANOVA; Applied & methodological implications of mixed-design (split-plot) anova
+    - *Subtopics:* between x within factors; Empirical evidence and boundary conditions of mixed-design (split-plot) anova
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mixed-design (split-plot) ANOVA: between x within factors* (verified via 10-item post-reading MCQ).
+  - **Part 12: Between-subjects error term versus within-subjects error term**
+    - *Topics:* Conceptual definition and assumptions of Between-subjects error term; Conceptual definition and assumptions of within-subjects error term; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Between-subjects error term; Core mechanisms of within-subjects error term; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Between-subjects error term versus within-subjects error term* (verified via 10-item post-reading MCQ).
+  - **Part 13: Testing simple effects across between and within factors**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Testing simple effects across between and within factors; Empirical evidence, operationalization, and real-world application of Testing simple effects across between and within factors
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Testing simple effects across between and within factors* (verified via 10-item post-reading MCQ).
+  - **Part 14: Generalized eta-squared for comparing across between and within studies**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Generalized eta-squared for comparing across between and within studies; Empirical evidence, operationalization, and real-world application of Generalized eta-squared for comparing across between and within studies
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Generalized eta-squared for comparing across between and within studies* (verified via 10-item post-reading MCQ).
+  - **Part 15: Differential attrition and missingness in longitudinal repeated ANOVA**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Differential attrition and missingness in longitudinal repeated ANOVA; Empirical evidence, operationalization, and real-world application of Differential attrition and missingness in longitudinal repeated ANOVA
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Differential attrition and missingness in longitudinal repeated ANOVA* (verified via 10-item post-reading MCQ).
+  - **Part 16: Carryover and practice confounds in within-subject statistical models**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Carryover and practice confounds in within-subject statistical models; Empirical evidence, operationalization, and real-world application of Carryover and practice confounds in within-subject statistical models
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Carryover and practice confounds in within-subject statistical models* (verified via 10-item post-reading MCQ).
+  - **Part 17: Transitioning from repeated-measures ANOVA to linear mixed models**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Transitioning from repeated-measures ANOVA to linear mixed models; Empirical evidence, operationalization, and real-world application of Transitioning from repeated-measures ANOVA to linear mixed models
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Transitioning from repeated-measures ANOVA to linear mixed models* (verified via 10-item post-reading MCQ).
+
+### Unit 14: Analysis of Covariance (ANCOVA) and Multivariate ANOVA
+- **Stage & Progression:** Stage 3 (Analysis of Variance (ANOVA) and Correlation — Intermediate / Technical Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Analysis of Covariance (ANCOVA) and Multivariate ANOVA* within Psychological Statistics, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 13 and mastery of earlier Stage 2–3 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Analysis of Covariance (ANCOVA) and Multivariate ANOVA* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world psychological statistics problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 13 (where applicable). Feeds directly into Unit 15.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Purpose of covariates in reducing error variance and adjusting means**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Purpose of covariates in reducing error variance and adjusting means; Empirical evidence, operationalization, and real-world application of Purpose of covariates in reducing error variance and adjusting means
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Purpose of covariates in reducing error variance and adjusting means* (verified via 10-item post-reading MCQ).
+  - **Part 02: Adjusted group means after removing linear covariate effect**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Adjusted group means after removing linear covariate effect; Empirical evidence, operationalization, and real-world application of Adjusted group means after removing linear covariate effect
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Adjusted group means after removing linear covariate effect* (verified via 10-item post-reading MCQ).
+  - **Part 03: ANCOVA assumptions: covariate reliability and linearity**
+    - *Topics:* ANCOVA assumptions; Applied & methodological implications of ancova assumptions
+    - *Subtopics:* covariate reliability; linearity
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *ANCOVA assumptions: covariate reliability and linearity* (verified via 10-item post-reading MCQ).
+  - **Part 04: Homogeneity of regression slopes (group x covariate interaction)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Homogeneity of regression slopes (group x covariate interaction); Empirical evidence, operationalization, and real-world application of Homogeneity of regression slopes (group x covariate interaction)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Homogeneity of regression slopes (group x covariate interaction)* (verified via 10-item post-reading MCQ).
+  - **Part 05: Independence of covariate and treatment assignment in RCTs**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Independence of covariate and treatment assignment in RCTs; Empirical evidence, operationalization, and real-world application of Independence of covariate and treatment assignment in RCTs
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Independence of covariate and treatment assignment in RCTs* (verified via 10-item post-reading MCQ).
+  - **Part 06: Why ANCOVA cannot fix non-equivalent intact groups (Lord's paradox)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Why ANCOVA cannot fix non-equivalent intact groups (Lord's paradox); Empirical evidence, operationalization, and real-world application of Why ANCOVA cannot fix non-equivalent intact groups (Lord's paradox)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Why ANCOVA cannot fix non-equivalent intact groups (Lord's paradox)* (verified via 10-item post-reading MCQ).
+  - **Part 07: Johnson-Neyman technique when regression slopes are heterogeneous**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Johnson-Neyman technique when regression slopes are heterogeneous; Empirical evidence, operationalization, and real-world application of Johnson-Neyman technique when regression slopes are heterogeneous
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Johnson-Neyman technique when regression slopes are heterogeneous* (verified via 10-item post-reading MCQ).
+  - **Part 08: Change scores versus ANCOVA (post controlling for pre) precision**
+    - *Topics:* Conceptual definition and assumptions of Change scores; Conceptual definition and assumptions of ANCOVA (post controlling for pre) precision; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Change scores; Core mechanisms of ANCOVA (post controlling for pre) precision; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Change scores versus ANCOVA (post controlling for pre) precision* (verified via 10-item post-reading MCQ).
+  - **Part 09: Introduction to MANOVA for multiple correlated dependent variables**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Introduction to MANOVA for multiple correlated dependent variables; Empirical evidence, operationalization, and real-world application of Introduction to MANOVA for multiple correlated dependent variables
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Introduction to MANOVA for multiple correlated dependent variables* (verified via 10-item post-reading MCQ).
+  - **Part 10: Linear combinations (variates) maximizing group separation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Linear combinations (variates) maximizing group separation; Empirical evidence, operationalization, and real-world application of Linear combinations (variates) maximizing group separation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Linear combinations (variates) maximizing group separation* (verified via 10-item post-reading MCQ).
+  - **Part 11: Wilks' lambda, Pillai's trace, Hotelling's trace, Roy's largest root**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Wilks' lambda, Pillai's trace, Hotelling's trace, Roy's largest root; Empirical evidence, operationalization, and real-world application of Wilks' lambda, Pillai's trace, Hotelling's trace, Roy's largest root
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Wilks' lambda, Pillai's trace, Hotelling's trace, Roy's largest root* (verified via 10-item post-reading MCQ).
+  - **Part 12: Why Pillai's trace is most robust to assumption violations**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Why Pillai's trace is most robust to assumption violations; Empirical evidence, operationalization, and real-world application of Why Pillai's trace is most robust to assumption violations
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Why Pillai's trace is most robust to assumption violations* (verified via 10-item post-reading MCQ).
+  - **Part 13: Multivariate normality and Box's M test of covariance matrices**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Multivariate normality and Box's M test of covariance matrices; Empirical evidence, operationalization, and real-world application of Multivariate normality and Box's M test of covariance matrices
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Multivariate normality and Box's M test of covariance matrices* (verified via 10-item post-reading MCQ).
+  - **Part 14: Follow-up univariate ANOVAs versus discriminant function analysis**
+    - *Topics:* Conceptual definition and assumptions of Follow-up univariate ANOVAs; Conceptual definition and assumptions of discriminant function analysis; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Follow-up univariate ANOVAs; Core mechanisms of discriminant function analysis; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Follow-up univariate ANOVAs versus discriminant function analysis* (verified via 10-item post-reading MCQ).
+  - **Part 15: Roy-Bargmann stepdown analysis for ordered dependent variables**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Roy-Bargmann stepdown analysis for ordered dependent variables; Empirical evidence, operationalization, and real-world application of Roy-Bargmann stepdown analysis for ordered dependent variables
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Roy-Bargmann stepdown analysis for ordered dependent variables* (verified via 10-item post-reading MCQ).
+  - **Part 16: Multicollinearity among dependent variables in MANOVA**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Multicollinearity among dependent variables in MANOVA; Empirical evidence, operationalization, and real-world application of Multicollinearity among dependent variables in MANOVA
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Multicollinearity among dependent variables in MANOVA* (verified via 10-item post-reading MCQ).
+  - **Part 17: Choosing between MANOVA, separate corrected ANOVAs, and SEM**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Choosing between MANOVA, separate corrected ANOVAs, and SEM; Empirical evidence, operationalization, and real-world application of Choosing between MANOVA, separate corrected ANOVAs, and SEM
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Choosing between MANOVA, separate corrected ANOVAs, and SEM* (verified via 10-item post-reading MCQ).
+
+### Unit 15: Correlation Analysis and Bivariate Association
+- **Stage & Progression:** Stage 3 (Analysis of Variance (ANOVA) and Correlation — Intermediate / Technical Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Correlation Analysis and Bivariate Association* within Psychological Statistics, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 14 and mastery of earlier Stage 2–3 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Correlation Analysis and Bivariate Association* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world psychological statistics problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 14 (where applicable). Feeds directly into Unit 16.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Covariance formula, sign, and scale-dependence limitation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Covariance formula, sign, and scale-dependence limitation; Empirical evidence, operationalization, and real-world application of Covariance formula, sign, and scale-dependence limitation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Covariance formula, sign, and scale-dependence limitation* (verified via 10-item post-reading MCQ).
+  - **Part 02: Pearson product-moment correlation coefficient (r) derivation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Pearson product-moment correlation coefficient (r) derivation; Empirical evidence, operationalization, and real-world application of Pearson product-moment correlation coefficient (r) derivation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Pearson product-moment correlation coefficient (r) derivation* (verified via 10-item post-reading MCQ).
+  - **Part 03: Coefficient of determination (r^2) as shared variance**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Coefficient of determination (r^2) as shared variance; Empirical evidence, operationalization, and real-world application of Coefficient of determination (r^2) as shared variance
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Coefficient of determination (r^2) as shared variance* (verified via 10-item post-reading MCQ).
+  - **Part 04: Hypothesis test and Fisher's r-to-z transformation for CIs**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Hypothesis test and Fisher's r-to-z transformation for CIs; Empirical evidence, operationalization, and real-world application of Hypothesis test and Fisher's r-to-z transformation for CIs
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Hypothesis test and Fisher's r-to-z transformation for CIs* (verified via 10-item post-reading MCQ).
+  - **Part 05: Comparing two independent correlations and two dependent correlations**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Comparing two independent correlations and two dependent correlations; Empirical evidence, operationalization, and real-world application of Comparing two independent correlations and two dependent correlations
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Comparing two independent correlations and two dependent correlations* (verified via 10-item post-reading MCQ).
+  - **Part 06: Factors attenuating Pearson r: restriction of range**
+    - *Topics:* Factors attenuating Pearson r; Applied & methodological implications of factors attenuating pearson r
+    - *Subtopics:* restriction of range; Empirical evidence and boundary conditions of factors attenuating pearson r
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Factors attenuating Pearson r: restriction of range* (verified via 10-item post-reading MCQ).
+  - **Part 07: Unreliability attenuation and Spearman's correction for attenuation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Unreliability attenuation and Spearman's correction for attenuation; Empirical evidence, operationalization, and real-world application of Unreliability attenuation and Spearman's correction for attenuation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Unreliability attenuation and Spearman's correction for attenuation* (verified via 10-item post-reading MCQ).
+  - **Part 08: Curvilinear relationships missed by Pearson r (Anscombe's quartet)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Curvilinear relationships missed by Pearson r (Anscombe's quartet); Empirical evidence, operationalization, and real-world application of Curvilinear relationships missed by Pearson r (Anscombe's quartet)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Curvilinear relationships missed by Pearson r (Anscombe's quartet)* (verified via 10-item post-reading MCQ).
+  - **Part 09: Outlier leverage and influence on Pearson correlation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Outlier leverage and influence on Pearson correlation; Empirical evidence, operationalization, and real-world application of Outlier leverage and influence on Pearson correlation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Outlier leverage and influence on Pearson correlation* (verified via 10-item post-reading MCQ).
+  - **Part 10: Spearman's rank-order correlation (rho) for monotonic trends**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Spearman's rank-order correlation (rho) for monotonic trends; Empirical evidence, operationalization, and real-world application of Spearman's rank-order correlation (rho) for monotonic trends
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Spearman's rank-order correlation (rho) for monotonic trends* (verified via 10-item post-reading MCQ).
+  - **Part 11: Kendall's tau-b and tau-c for ordinal ties and small samples**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Kendall's tau-b and tau-c for ordinal ties and small samples; Empirical evidence, operationalization, and real-world application of Kendall's tau-b and tau-c for ordinal ties and small samples
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Kendall's tau-b and tau-c for ordinal ties and small samples* (verified via 10-item post-reading MCQ).
+  - **Part 12: Point-biserial correlation (one continuous, one true dichotomy)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Point-biserial correlation (one continuous, one true dichotomy); Empirical evidence, operationalization, and real-world application of Point-biserial correlation (one continuous, one true dichotomy)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Point-biserial correlation (one continuous, one true dichotomy)* (verified via 10-item post-reading MCQ).
+  - **Part 13: Biserial correlation (one continuous, one artificially dichotomized)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Biserial correlation (one continuous, one artificially dichotomized); Empirical evidence, operationalization, and real-world application of Biserial correlation (one continuous, one artificially dichotomized)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Biserial correlation (one continuous, one artificially dichotomized)* (verified via 10-item post-reading MCQ).
+  - **Part 14: Tetrachoric and polychoric correlations for latent continuous traits**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Tetrachoric and polychoric correlations for latent continuous traits; Empirical evidence, operationalization, and real-world application of Tetrachoric and polychoric correlations for latent continuous traits
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Tetrachoric and polychoric correlations for latent continuous traits* (verified via 10-item post-reading MCQ).
+  - **Part 15: Partial correlation: controlling third variable from both X and Y**
+    - *Topics:* Partial correlation; Applied & methodological implications of partial correlation
+    - *Subtopics:* controlling third variable from both X; Y
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Partial correlation: controlling third variable from both X and Y* (verified via 10-item post-reading MCQ).
+  - **Part 16: Semipartial (part) correlation: controlling third variable from one**
+    - *Topics:* Semipartial (part) correlation; Applied & methodological implications of semipartial (part) correlation
+    - *Subtopics:* controlling third variable from one; Empirical evidence and boundary conditions of semipartial (part) correlation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Semipartial (part) correlation: controlling third variable from one* (verified via 10-item post-reading MCQ).
+  - **Part 17: Ecological fallacy and Simpson's paradox in aggregated correlations**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ecological fallacy and Simpson's paradox in aggregated correlations; Empirical evidence, operationalization, and real-world application of Ecological fallacy and Simpson's paradox in aggregated correlations
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ecological fallacy and Simpson's paradox in aggregated correlations* (verified via 10-item post-reading MCQ).
+
+### Unit 16: Simple Linear Regression and Diagnostics
+- **Stage & Progression:** Stage 4 (Regression, Moderation, Mediation, and Categorical Modeling — Intermediate to advanced / Advanced Knowledge)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Simple Linear Regression and Diagnostics* within Psychological Statistics, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 15 and mastery of earlier Stage 3–4 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Simple Linear Regression and Diagnostics* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world psychological statistics problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 15 (where applicable). Feeds directly into Unit 17.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Ordinary least squares (OLS) criterion minimizing squared residuals**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ordinary least squares (OLS) criterion minimizing squared residuals; Empirical evidence, operationalization, and real-world application of Ordinary least squares (OLS) criterion minimizing squared residuals
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ordinary least squares (OLS) criterion minimizing squared residuals* (verified via 10-item post-reading MCQ).
+  - **Part 02: Slope (b1) and intercept (b0) formulas and interpretations**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Slope (b1) and intercept (b0) formulas and interpretations; Empirical evidence, operationalization, and real-world application of Slope (b1) and intercept (b0) formulas and interpretations
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Slope (b1) and intercept (b0) formulas and interpretations* (verified via 10-item post-reading MCQ).
+  - **Part 03: Standardized regression slope (beta) equivalence to Pearson r**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Standardized regression slope (beta) equivalence to Pearson r; Empirical evidence, operationalization, and real-world application of Standardized regression slope (beta) equivalence to Pearson r
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Standardized regression slope (beta) equivalence to Pearson r* (verified via 10-item post-reading MCQ).
+  - **Part 04: Standard error of estimate (residual standard deviation)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Standard error of estimate (residual standard deviation); Empirical evidence, operationalization, and real-world application of Standard error of estimate (residual standard deviation)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Standard error of estimate (residual standard deviation)* (verified via 10-item post-reading MCQ).
+  - **Part 05: Testing slope significance (t-test and F-test equivalence)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Testing slope significance (t-test and F-test equivalence); Empirical evidence, operationalization, and real-world application of Testing slope significance (t-test and F-test equivalence)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Testing slope significance (t-test and F-test equivalence)* (verified via 10-item post-reading MCQ).
+  - **Part 06: Confidence intervals for slope and mean predicted Y**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Confidence intervals for slope and mean predicted Y; Empirical evidence, operationalization, and real-world application of Confidence intervals for slope and mean predicted Y
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Confidence intervals for slope and mean predicted Y* (verified via 10-item post-reading MCQ).
+  - **Part 07: Prediction intervals for an individual new observation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Prediction intervals for an individual new observation; Empirical evidence, operationalization, and real-world application of Prediction intervals for an individual new observation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Prediction intervals for an individual new observation* (verified via 10-item post-reading MCQ).
+  - **Part 08: Regression toward the mean in test-retest scores**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Regression toward the mean in test-retest scores; Empirical evidence, operationalization, and real-world application of Regression toward the mean in test-retest scores
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Regression toward the mean in test-retest scores* (verified via 10-item post-reading MCQ).
+  - **Part 09: LINE assumptions: Linearity, Independence, Normality, Equal variance**
+    - *Topics:* LINE assumptions; Applied & methodological implications of line assumptions
+    - *Subtopics:* Linearity; Independence; Normality; Equal variance
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *LINE assumptions: Linearity, Independence, Normality, Equal variance* (verified via 10-item post-reading MCQ).
+  - **Part 10: Residuals versus fitted values plots for non-linearity and heteroscedasticity**
+    - *Topics:* Conceptual definition and assumptions of Residuals; Conceptual definition and assumptions of fitted values plots for non-linearity and heteroscedasticity; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Residuals; Core mechanisms of fitted values plots for non-linearity and heteroscedasticity; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Residuals versus fitted values plots for non-linearity and heteroscedasticity* (verified via 10-item post-reading MCQ).
+  - **Part 11: Breusch-Pagan and White tests for heteroscedasticity**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Breusch-Pagan and White tests for heteroscedasticity; Empirical evidence, operationalization, and real-world application of Breusch-Pagan and White tests for heteroscedasticity
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Breusch-Pagan and White tests for heteroscedasticity* (verified via 10-item post-reading MCQ).
+  - **Part 12: Heteroscedasticity-consistent standard errors (HC3 sandwich estimator)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Heteroscedasticity-consistent standard errors (HC3 sandwich estimator); Empirical evidence, operationalization, and real-world application of Heteroscedasticity-consistent standard errors (HC3 sandwich estimator)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Heteroscedasticity-consistent standard errors (HC3 sandwich estimator)* (verified via 10-item post-reading MCQ).
+  - **Part 13: Durbin-Watson statistic for autocorrelation of residuals**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Durbin-Watson statistic for autocorrelation of residuals; Empirical evidence, operationalization, and real-world application of Durbin-Watson statistic for autocorrelation of residuals
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Durbin-Watson statistic for autocorrelation of residuals* (verified via 10-item post-reading MCQ).
+  - **Part 14: Leverage (hat values), Cook's distance, and DFBETAS for outliers**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Leverage (hat values), Cook's distance, and DFBETAS for outliers; Empirical evidence, operationalization, and real-world application of Leverage (hat values), Cook's distance, and DFBETAS for outliers
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Leverage (hat values), Cook's distance, and DFBETAS for outliers* (verified via 10-item post-reading MCQ).
+  - **Part 15: Extrapolation dangers beyond observed predictor range**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Extrapolation dangers beyond observed predictor range; Empirical evidence, operationalization, and real-world application of Extrapolation dangers beyond observed predictor range
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Extrapolation dangers beyond observed predictor range* (verified via 10-item post-reading MCQ).
+  - **Part 16: Variance-stabilizing transformations (log, square root, Box-Cox)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Variance-stabilizing transformations (log, square root, Box-Cox); Empirical evidence, operationalization, and real-world application of Variance-stabilizing transformations (log, square root, Box-Cox)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Variance-stabilizing transformations (log, square root, Box-Cox)* (verified via 10-item post-reading MCQ).
+  - **Part 17: Reporting simple regression equations and model fit in APA style**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Reporting simple regression equations and model fit in APA style; Empirical evidence, operationalization, and real-world application of Reporting simple regression equations and model fit in APA style
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Reporting simple regression equations and model fit in APA style* (verified via 10-item post-reading MCQ).
+
+### Unit 17: Multiple Regression and Predictor Selection
+- **Stage & Progression:** Stage 4 (Regression, Moderation, Mediation, and Categorical Modeling — Intermediate to advanced / Advanced Knowledge)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Multiple Regression and Predictor Selection* within Psychological Statistics, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 16 and mastery of earlier Stage 3–4 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Multiple Regression and Predictor Selection* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world psychological statistics problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 16 (where applicable). Feeds directly into Unit 18.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Multiple regression equation and partial regression coefficients**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Multiple regression equation and partial regression coefficients; Empirical evidence, operationalization, and real-world application of Multiple regression equation and partial regression coefficients
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Multiple regression equation and partial regression coefficients* (verified via 10-item post-reading MCQ).
+  - **Part 02: Omnibus F-test, R^2, and adjusted R^2 shrinkage formula**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Omnibus F-test, R^2, and adjusted R^2 shrinkage formula; Empirical evidence, operationalization, and real-world application of Omnibus F-test, R^2, and adjusted R^2 shrinkage formula
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Omnibus F-test, R^2, and adjusted R^2 shrinkage formula* (verified via 10-item post-reading MCQ).
+  - **Part 03: Unique variance (sr^2) versus shared variance in correlated predictors**
+    - *Topics:* Conceptual definition and assumptions of Unique variance (sr^2); Conceptual definition and assumptions of shared variance in correlated predictors; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Unique variance (sr^2); Core mechanisms of shared variance in correlated predictors; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Unique variance (sr^2) versus shared variance in correlated predictors* (verified via 10-item post-reading MCQ).
+  - **Part 04: Interpreting suppression effects when beta exceeds zero-order r**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Interpreting suppression effects when beta exceeds zero-order r; Empirical evidence, operationalization, and real-world application of Interpreting suppression effects when beta exceeds zero-order r
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Interpreting suppression effects when beta exceeds zero-order r* (verified via 10-item post-reading MCQ).
+  - **Part 05: Multicollinearity diagnostics: Tolerance and Variance Inflation Factor (VIF)**
+    - *Topics:* Multicollinearity diagnostics; Applied & methodological implications of multicollinearity diagnostics
+    - *Subtopics:* Tolerance; Variance Inflation Factor (VIF)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Multicollinearity diagnostics: Tolerance and Variance Inflation Factor (VIF)* (verified via 10-item post-reading MCQ).
+  - **Part 06: Remedies for multicollinearity: centering, composite scores, ridge**
+    - *Topics:* Remedies for multicollinearity; Applied & methodological implications of remedies for multicollinearity
+    - *Subtopics:* centering; composite scores; ridge
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Remedies for multicollinearity: centering, composite scores, ridge* (verified via 10-item post-reading MCQ).
+  - **Part 07: Dummy coding, effects coding, and Helmert coding for categorical predictors**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Dummy coding, effects coding, and Helmert coding for categorical predictors; Empirical evidence, operationalization, and real-world application of Dummy coding, effects coding, and Helmert coding for categorical predictors
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Dummy coding, effects coding, and Helmert coding for categorical predictors* (verified via 10-item post-reading MCQ).
+  - **Part 08: Reference group selection and interpreting categorical intercepts**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Reference group selection and interpreting categorical intercepts; Empirical evidence, operationalization, and real-world application of Reference group selection and interpreting categorical intercepts
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Reference group selection and interpreting categorical intercepts* (verified via 10-item post-reading MCQ).
+  - **Part 09: Hierarchical (sequential) regression and delta-R^2 F-tests**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Hierarchical (sequential) regression and delta-R^2 F-tests; Empirical evidence, operationalization, and real-world application of Hierarchical (sequential) regression and delta-R^2 F-tests
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Hierarchical (sequential) regression and delta-R^2 F-tests* (verified via 10-item post-reading MCQ).
+  - **Part 10: Stepwise regression pitfalls: overfitting and inflated Type I error**
+    - *Topics:* Stepwise regression pitfalls; Applied & methodological implications of stepwise regression pitfalls
+    - *Subtopics:* overfitting; inflated Type I error
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Stepwise regression pitfalls: overfitting and inflated Type I error* (verified via 10-item post-reading MCQ).
+  - **Part 11: Best-subsets regression and information criteria (AIC, BIC)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Best-subsets regression and information criteria (AIC, BIC); Empirical evidence, operationalization, and real-world application of Best-subsets regression and information criteria (AIC, BIC)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Best-subsets regression and information criteria (AIC, BIC)* (verified via 10-item post-reading MCQ).
+  - **Part 12: Relative importance analysis: dominance analysis and Pratt index**
+    - *Topics:* Relative importance analysis; Applied & methodological implications of relative importance analysis
+    - *Subtopics:* dominance analysis; Pratt index
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Relative importance analysis: dominance analysis and Pratt index* (verified via 10-item post-reading MCQ).
+  - **Part 13: Cross-validation (k-fold) for out-of-sample R^2 estimation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cross-validation (k-fold) for out-of-sample R^2 estimation; Empirical evidence, operationalization, and real-world application of Cross-validation (k-fold) for out-of-sample R^2 estimation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cross-validation (k-fold) for out-of-sample R^2 estimation* (verified via 10-item post-reading MCQ).
+  - **Part 14: Polynomial regression (quadratic and cubic terms) for curvilinear trends**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Polynomial regression (quadratic and cubic terms) for curvilinear trends; Empirical evidence, operationalization, and real-world application of Polynomial regression (quadratic and cubic terms) for curvilinear trends
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Polynomial regression (quadratic and cubic terms) for curvilinear trends* (verified via 10-item post-reading MCQ).
+  - **Part 15: Piecewise (spline) regression for threshold effects**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Piecewise (spline) regression for threshold effects; Empirical evidence, operationalization, and real-world application of Piecewise (spline) regression for threshold effects
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Piecewise (spline) regression for threshold effects* (verified via 10-item post-reading MCQ).
+  - **Part 16: Omitted variable bias and endogeneity in observational regression**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Omitted variable bias and endogeneity in observational regression; Empirical evidence, operationalization, and real-world application of Omitted variable bias and endogeneity in observational regression
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Omitted variable bias and endogeneity in observational regression* (verified via 10-item post-reading MCQ).
+  - **Part 17: Sample size rules of thumb versus formal power for partial R^2**
+    - *Topics:* Conceptual definition and assumptions of Sample size rules of thumb; Conceptual definition and assumptions of formal power for partial R^2; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Sample size rules of thumb; Core mechanisms of formal power for partial R^2; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sample size rules of thumb versus formal power for partial R^2* (verified via 10-item post-reading MCQ).
+
+### Unit 18: Moderation, Interaction Effects, and Probing
+- **Stage & Progression:** Stage 4 (Regression, Moderation, Mediation, and Categorical Modeling — Intermediate to advanced / Advanced Knowledge)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Moderation, Interaction Effects, and Probing* within Psychological Statistics, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 17 and mastery of earlier Stage 3–4 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Moderation, Interaction Effects, and Probing* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world psychological statistics problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 17 (where applicable). Feeds directly into Unit 19.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Conceptual distinction between moderation and mediation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Conceptual distinction between moderation and mediation; Empirical evidence, operationalization, and real-world application of Conceptual distinction between moderation and mediation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Conceptual distinction between moderation and mediation* (verified via 10-item post-reading MCQ).
+  - **Part 02: Computing interaction terms (X * M) in regression**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Computing interaction terms (X * M) in regression; Empirical evidence, operationalization, and real-world application of Computing interaction terms (X * M) in regression
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Computing interaction terms (X * M) in regression* (verified via 10-item post-reading MCQ).
+  - **Part 03: Mean-centering continuous predictors to reduce non-essential collinearity**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Mean-centering continuous predictors to reduce non-essential collinearity; Empirical evidence, operationalization, and real-world application of Mean-centering continuous predictors to reduce non-essential collinearity
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mean-centering continuous predictors to reduce non-essential collinearity* (verified via 10-item post-reading MCQ).
+  - **Part 04: Interpreting conditional first-order slopes at mean = 0**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Interpreting conditional first-order slopes at mean = 0; Empirical evidence, operationalization, and real-world application of Interpreting conditional first-order slopes at mean = 0
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Interpreting conditional first-order slopes at mean = 0* (verified via 10-item post-reading MCQ).
+  - **Part 05: Standardized solutions for interactions (avoiding wrong product standardization)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Standardized solutions for interactions (avoiding wrong product standardization); Empirical evidence, operationalization, and real-world application of Standardized solutions for interactions (avoiding wrong product standardization)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Standardized solutions for interactions (avoiding wrong product standardization)* (verified via 10-item post-reading MCQ).
+  - **Part 06: Testing categorical x continuous interactions (parallel vs non-parallel slopes)**
+    - *Topics:* Conceptual definition and assumptions of Testing categorical x continuous interactions (parallel; Conceptual definition and assumptions of non-parallel slopes); Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Testing categorical x continuous interactions (parallel; Core mechanisms of non-parallel slopes); Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Testing categorical x continuous interactions (parallel vs non-parallel slopes)* (verified via 10-item post-reading MCQ).
+  - **Part 07: Testing continuous x continuous interactions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Testing continuous x continuous interactions; Empirical evidence, operationalization, and real-world application of Testing continuous x continuous interactions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Testing continuous x continuous interactions* (verified via 10-item post-reading MCQ).
+  - **Part 08: Simple slopes analysis at -1 SD, Mean, and +1 SD**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Simple slopes analysis at -1 SD, Mean, and +1 SD; Empirical evidence, operationalization, and real-world application of Simple slopes analysis at -1 SD, Mean, and +1 SD
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Simple slopes analysis at -1 SD, Mean, and +1 SD* (verified via 10-item post-reading MCQ).
+  - **Part 09: Johnson-Neyman floodlight analysis for regions of significance**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Johnson-Neyman floodlight analysis for regions of significance; Empirical evidence, operationalization, and real-world application of Johnson-Neyman floodlight analysis for regions of significance
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Johnson-Neyman floodlight analysis for regions of significance* (verified via 10-item post-reading MCQ).
+  - **Part 10: Plotting interaction slopes with confidence bands**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Plotting interaction slopes with confidence bands; Empirical evidence, operationalization, and real-world application of Plotting interaction slopes with confidence bands
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Plotting interaction slopes with confidence bands* (verified via 10-item post-reading MCQ).
+  - **Part 11: Three-way interactions (X * W * Z) and slope difference tests**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Three-way interactions (X * W * Z) and slope difference tests; Empirical evidence, operationalization, and real-world application of Three-way interactions (X * W * Z) and slope difference tests
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Three-way interactions (X * W * Z) and slope difference tests* (verified via 10-item post-reading MCQ).
+  - **Part 12: Curvilinear-by-linear interactions and spurious interaction artifacts**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Curvilinear-by-linear interactions and spurious interaction artifacts; Empirical evidence, operationalization, and real-world application of Curvilinear-by-linear interactions and spurious interaction artifacts
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Curvilinear-by-linear interactions and spurious interaction artifacts* (verified via 10-item post-reading MCQ).
+  - **Part 13: Measurement error attenuation of product-term power**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Measurement error attenuation of product-term power; Empirical evidence, operationalization, and real-world application of Measurement error attenuation of product-term power
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Measurement error attenuation of product-term power* (verified via 10-item post-reading MCQ).
+  - **Part 14: Why interaction effects typically require 4x sample size for power**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Why interaction effects typically require 4x sample size for power; Empirical evidence, operationalization, and real-world application of Why interaction effects typically require 4x sample size for power
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Why interaction effects typically require 4x sample size for power* (verified via 10-item post-reading MCQ).
+  - **Part 15: Moderated multiple regression with heteroscedasticity-robust SEs**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Moderated multiple regression with heteroscedasticity-robust SEs; Empirical evidence, operationalization, and real-world application of Moderated multiple regression with heteroscedasticity-robust SEs
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Moderated multiple regression with heteroscedasticity-robust SEs* (verified via 10-item post-reading MCQ).
+  - **Part 16: Reporting conditional effects in PROCESS-style tables**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Reporting conditional effects in PROCESS-style tables; Empirical evidence, operationalization, and real-world application of Reporting conditional effects in PROCESS-style tables
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Reporting conditional effects in PROCESS-style tables* (verified via 10-item post-reading MCQ).
+  - **Part 17: Interpreting ecological versus individual-level moderation**
+    - *Topics:* Conceptual definition and assumptions of Interpreting ecological; Conceptual definition and assumptions of individual-level moderation; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Interpreting ecological; Core mechanisms of individual-level moderation; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Interpreting ecological versus individual-level moderation* (verified via 10-item post-reading MCQ).
+
+### Unit 19: Mediation, Path Analysis, and Indirect Effects
+- **Stage & Progression:** Stage 4 (Regression, Moderation, Mediation, and Categorical Modeling — Intermediate to advanced / Advanced Knowledge)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Mediation, Path Analysis, and Indirect Effects* within Psychological Statistics, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 18 and mastery of earlier Stage 3–4 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Mediation, Path Analysis, and Indirect Effects* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world psychological statistics problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 18 (where applicable). Feeds directly into Unit 20.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Conceptual model of mediation: total (c), direct (c'), and indirect (ab) paths**
+    - *Topics:* Conceptual model of mediation; Applied & methodological implications of conceptual model of mediation
+    - *Subtopics:* total (c); direct (c'); indirect (ab) paths
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Conceptual model of mediation: total (c), direct (c'), and indirect (ab) paths* (verified via 10-item post-reading MCQ).
+  - **Part 02: Baron and Kenny causal steps approach and its low-power limitations**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Baron and Kenny causal steps approach and its low-power limitations; Empirical evidence, operationalization, and real-world application of Baron and Kenny causal steps approach and its low-power limitations
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Baron and Kenny causal steps approach and its low-power limitations* (verified via 10-item post-reading MCQ).
+  - **Part 03: Sobel test and why normality assumption fails for product ab**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Sobel test and why normality assumption fails for product ab; Empirical evidence, operationalization, and real-world application of Sobel test and why normality assumption fails for product ab
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sobel test and why normality assumption fails for product ab* (verified via 10-item post-reading MCQ).
+  - **Part 04: Non-parametric bootstrapping for percentile and bias-corrected CIs**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Non-parametric bootstrapping for percentile and bias-corrected CIs; Empirical evidence, operationalization, and real-world application of Non-parametric bootstrapping for percentile and bias-corrected CIs
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Non-parametric bootstrapping for percentile and bias-corrected CIs* (verified via 10-item post-reading MCQ).
+  - **Part 05: Monte Carlo confidence intervals for indirect effects**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Monte Carlo confidence intervals for indirect effects; Empirical evidence, operationalization, and real-world application of Monte Carlo confidence intervals for indirect effects
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Monte Carlo confidence intervals for indirect effects* (verified via 10-item post-reading MCQ).
+  - **Part 06: Completely standardized indirect effect as effect size**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Completely standardized indirect effect as effect size; Empirical evidence, operationalization, and real-world application of Completely standardized indirect effect as effect size
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Completely standardized indirect effect as effect size* (verified via 10-item post-reading MCQ).
+  - **Part 07: Parallel multiple mediation models and specific indirect effects**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Parallel multiple mediation models and specific indirect effects; Empirical evidence, operationalization, and real-world application of Parallel multiple mediation models and specific indirect effects
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Parallel multiple mediation models and specific indirect effects* (verified via 10-item post-reading MCQ).
+  - **Part 08: Serial (sequential) mediation models across three or more stages**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Serial (sequential) mediation models across three or more stages; Empirical evidence, operationalization, and real-world application of Serial (sequential) mediation models across three or more stages
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Serial (sequential) mediation models across three or more stages* (verified via 10-item post-reading MCQ).
+  - **Part 09: Inconsistent mediation (suppression) when direct and indirect signs differ**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Inconsistent mediation (suppression) when direct and indirect signs differ; Empirical evidence, operationalization, and real-world application of Inconsistent mediation (suppression) when direct and indirect signs differ
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Inconsistent mediation (suppression) when direct and indirect signs differ* (verified via 10-item post-reading MCQ).
+  - **Part 10: Moderated mediation (conditional process models) and index of moderated mediation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Moderated mediation (conditional process models) and index of moderated mediation; Empirical evidence, operationalization, and real-world application of Moderated mediation (conditional process models) and index of moderated mediation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Moderated mediation (conditional process models) and index of moderated mediation* (verified via 10-item post-reading MCQ).
+  - **Part 11: Cross-sectional mediation pitfalls and temporal precedence failure**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cross-sectional mediation pitfalls and temporal precedence failure; Empirical evidence, operationalization, and real-world application of Cross-sectional mediation pitfalls and temporal precedence failure
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cross-sectional mediation pitfalls and temporal precedence failure* (verified via 10-item post-reading MCQ).
+  - **Part 12: Half-longitudinal and full cross-lagged panel mediation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Half-longitudinal and full cross-lagged panel mediation; Empirical evidence, operationalization, and real-world application of Half-longitudinal and full cross-lagged panel mediation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Half-longitudinal and full cross-lagged panel mediation* (verified via 10-item post-reading MCQ).
+  - **Part 13: Sequential ignorability assumption and unmeasured M-to-Y confounding**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Sequential ignorability assumption and unmeasured M-to-Y confounding; Empirical evidence, operationalization, and real-world application of Sequential ignorability assumption and unmeasured M-to-Y confounding
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sequential ignorability assumption and unmeasured M-to-Y confounding* (verified via 10-item post-reading MCQ).
+  - **Part 14: Sensitivity analysis for unmeasured confounding in mediation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Sensitivity analysis for unmeasured confounding in mediation; Empirical evidence, operationalization, and real-world application of Sensitivity analysis for unmeasured confounding in mediation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sensitivity analysis for unmeasured confounding in mediation* (verified via 10-item post-reading MCQ).
+  - **Part 15: Distinguishing mediation from confounding statistically and theoretically**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Distinguishing mediation from confounding statistically and theoretically; Empirical evidence, operationalization, and real-world application of Distinguishing mediation from confounding statistically and theoretically
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Distinguishing mediation from confounding statistically and theoretically* (verified via 10-item post-reading MCQ).
+  - **Part 16: Within-person versus between-person mediation in multilevel data**
+    - *Topics:* Conceptual definition and assumptions of Within-person; Conceptual definition and assumptions of between-person mediation in multilevel data; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Within-person; Core mechanisms of between-person mediation in multilevel data; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Within-person versus between-person mediation in multilevel data* (verified via 10-item post-reading MCQ).
+  - **Part 17: Reporting bootstrapped indirect effects accurately**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Reporting bootstrapped indirect effects accurately; Empirical evidence, operationalization, and real-world application of Reporting bootstrapped indirect effects accurately
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Reporting bootstrapped indirect effects accurately* (verified via 10-item post-reading MCQ).
+
+### Unit 20: Logistic, Ordinal, and Count Regression Models
+- **Stage & Progression:** Stage 4 (Regression, Moderation, Mediation, and Categorical Modeling — Intermediate to advanced / Advanced Knowledge)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Logistic, Ordinal, and Count Regression Models* within Psychological Statistics, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 19 and mastery of earlier Stage 3–4 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Logistic, Ordinal, and Count Regression Models* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world psychological statistics problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 19 (where applicable). Feeds directly into Unit 21.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Why OLS fails for binary outcomes (non-normal, unbounded predictions)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Why OLS fails for binary outcomes (non-normal, unbounded predictions); Empirical evidence, operationalization, and real-world application of Why OLS fails for binary outcomes (non-normal, unbounded predictions)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Why OLS fails for binary outcomes (non-normal, unbounded predictions)* (verified via 10-item post-reading MCQ).
+  - **Part 02: Probability, odds, and natural log-odds (logit) transformations**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Probability, odds, and natural log-odds (logit) transformations; Empirical evidence, operationalization, and real-world application of Probability, odds, and natural log-odds (logit) transformations
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Probability, odds, and natural log-odds (logit) transformations* (verified via 10-item post-reading MCQ).
+  - **Part 03: Binary logistic regression model and maximum likelihood estimation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Binary logistic regression model and maximum likelihood estimation; Empirical evidence, operationalization, and real-world application of Binary logistic regression model and maximum likelihood estimation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Binary logistic regression model and maximum likelihood estimation* (verified via 10-item post-reading MCQ).
+  - **Part 04: Interpreting logit coefficients versus exponentiated odds ratios (OR)**
+    - *Topics:* Conceptual definition and assumptions of Interpreting logit coefficients; Conceptual definition and assumptions of exponentiated odds ratios (OR); Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Interpreting logit coefficients; Core mechanisms of exponentiated odds ratios (OR); Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Interpreting logit coefficients versus exponentiated odds ratios (OR)* (verified via 10-item post-reading MCQ).
+  - **Part 05: Wald test versus likelihood ratio test (LRT) for nested models**
+    - *Topics:* Conceptual definition and assumptions of Wald test; Conceptual definition and assumptions of likelihood ratio test (LRT) for nested models; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Wald test; Core mechanisms of likelihood ratio test (LRT) for nested models; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Wald test versus likelihood ratio test (LRT) for nested models* (verified via 10-item post-reading MCQ).
+  - **Part 06: Deviance (-2LL), Cox-Snell R^2, and Nagelkerke pseudo-R^2**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Deviance (-2LL), Cox-Snell R^2, and Nagelkerke pseudo-R^2; Empirical evidence, operationalization, and real-world application of Deviance (-2LL), Cox-Snell R^2, and Nagelkerke pseudo-R^2
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Deviance (-2LL), Cox-Snell R^2, and Nagelkerke pseudo-R^2* (verified via 10-item post-reading MCQ).
+  - **Part 07: Hosmer-Lemeshow goodness-of-fit and calibration curves**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Hosmer-Lemeshow goodness-of-fit and calibration curves; Empirical evidence, operationalization, and real-world application of Hosmer-Lemeshow goodness-of-fit and calibration curves
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Hosmer-Lemeshow goodness-of-fit and calibration curves* (verified via 10-item post-reading MCQ).
+  - **Part 08: Classification tables, ROC curves, and Area Under the Curve (AUC)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Classification tables, ROC curves, and Area Under the Curve (AUC); Empirical evidence, operationalization, and real-world application of Classification tables, ROC curves, and Area Under the Curve (AUC)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Classification tables, ROC curves, and Area Under the Curve (AUC)* (verified via 10-item post-reading MCQ).
+  - **Part 09: Complete and quasi-complete separation and Firth's penalized likelihood**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Complete and quasi-complete separation and Firth's penalized likelihood; Empirical evidence, operationalization, and real-world application of Complete and quasi-complete separation and Firth's penalized likelihood
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Complete and quasi-complete separation and Firth's penalized likelihood* (verified via 10-item post-reading MCQ).
+  - **Part 10: Multinomial logistic regression for unordered nominal outcomes**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Multinomial logistic regression for unordered nominal outcomes; Empirical evidence, operationalization, and real-world application of Multinomial logistic regression for unordered nominal outcomes
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Multinomial logistic regression for unordered nominal outcomes* (verified via 10-item post-reading MCQ).
+  - **Part 11: Proportional odds ordinal logistic regression (cumulative logits)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Proportional odds ordinal logistic regression (cumulative logits); Empirical evidence, operationalization, and real-world application of Proportional odds ordinal logistic regression (cumulative logits)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Proportional odds ordinal logistic regression (cumulative logits)* (verified via 10-item post-reading MCQ).
+  - **Part 12: Brant test of the parallel lines assumption in ordinal regression**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Brant test of the parallel lines assumption in ordinal regression; Empirical evidence, operationalization, and real-world application of Brant test of the parallel lines assumption in ordinal regression
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Brant test of the parallel lines assumption in ordinal regression* (verified via 10-item post-reading MCQ).
+  - **Part 13: Poisson regression for count data and equidispersion assumption**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Poisson regression for count data and equidispersion assumption; Empirical evidence, operationalization, and real-world application of Poisson regression for count data and equidispersion assumption
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Poisson regression for count data and equidispersion assumption* (verified via 10-item post-reading MCQ).
+  - **Part 14: Negative binomial regression for overdispersed count outcomes**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Negative binomial regression for overdispersed count outcomes; Empirical evidence, operationalization, and real-world application of Negative binomial regression for overdispersed count outcomes
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Negative binomial regression for overdispersed count outcomes* (verified via 10-item post-reading MCQ).
+  - **Part 15: Zero-inflated Poisson and hurdle models for excess zeros**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Zero-inflated Poisson and hurdle models for excess zeros; Empirical evidence, operationalization, and real-world application of Zero-inflated Poisson and hurdle models for excess zeros
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Zero-inflated Poisson and hurdle models for excess zeros* (verified via 10-item post-reading MCQ).
+  - **Part 16: Probit regression and latent normal threshold interpretation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Probit regression and latent normal threshold interpretation; Empirical evidence, operationalization, and real-world application of Probit regression and latent normal threshold interpretation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Probit regression and latent normal threshold interpretation* (verified via 10-item post-reading MCQ).
+  - **Part 17: Marginal effects at the mean versus average marginal effects**
+    - *Topics:* Conceptual definition and assumptions of Marginal effects at the mean; Conceptual definition and assumptions of average marginal effects; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Marginal effects at the mean; Core mechanisms of average marginal effects; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Marginal effects at the mean versus average marginal effects* (verified via 10-item post-reading MCQ).
+
+### Unit 21: Exploratory and Confirmatory Factor Analysis
+- **Stage & Progression:** Stage 5 (Latent Variables, Multilevel Modeling, and Missing Data — Advanced / Critical Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Exploratory and Confirmatory Factor Analysis* within Psychological Statistics, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 20 and mastery of earlier Stage 4–5 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Exploratory and Confirmatory Factor Analysis* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world psychological statistics problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 20 (where applicable). Feeds directly into Unit 22.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Conceptual difference between PCA (components) and EFA (common factors)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Conceptual difference between PCA (components) and EFA (common factors); Empirical evidence, operationalization, and real-world application of Conceptual difference between PCA (components) and EFA (common factors)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Conceptual difference between PCA (components) and EFA (common factors)* (verified via 10-item post-reading MCQ).
+  - **Part 02: Factorability checks: KMO sampling adequacy and Bartlett's test**
+    - *Topics:* Factorability checks; Applied & methodological implications of factorability checks
+    - *Subtopics:* KMO sampling adequacy; Bartlett's test
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Factorability checks: KMO sampling adequacy and Bartlett's test* (verified via 10-item post-reading MCQ).
+  - **Part 03: Extraction methods: principal axis factoring versus maximum likelihood**
+    - *Topics:* Extraction methods; Applied & methodological implications of extraction methods
+    - *Subtopics:* principal axis factoring; maximum likelihood
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Extraction methods: principal axis factoring versus maximum likelihood* (verified via 10-item post-reading MCQ).
+  - **Part 04: Factor retention: Kaiser criterion (>1), scree plot, parallel analysis**
+    - *Topics:* Factor retention; Applied & methodological implications of factor retention
+    - *Subtopics:* Kaiser criterion (>1); scree plot; parallel analysis
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Factor retention: Kaiser criterion (>1), scree plot, parallel analysis* (verified via 10-item post-reading MCQ).
+  - **Part 05: Orthogonal (Varimax) versus oblique (Promax, Oblimin) rotation**
+    - *Topics:* Conceptual definition and assumptions of Orthogonal (Varimax); Conceptual definition and assumptions of oblique (Promax, Oblimin) rotation; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Orthogonal (Varimax); Core mechanisms of oblique (Promax, Oblimin) rotation; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Orthogonal (Varimax) versus oblique (Promax, Oblimin) rotation* (verified via 10-item post-reading MCQ).
+  - **Part 06: Pattern matrix versus structure matrix in oblique solutions**
+    - *Topics:* Conceptual definition and assumptions of Pattern matrix; Conceptual definition and assumptions of structure matrix in oblique solutions; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Pattern matrix; Core mechanisms of structure matrix in oblique solutions; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Pattern matrix versus structure matrix in oblique solutions* (verified via 10-item post-reading MCQ).
+  - **Part 07: Interpreting factor loadings, communalities, and cross-loadings**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Interpreting factor loadings, communalities, and cross-loadings; Empirical evidence, operationalization, and real-world application of Interpreting factor loadings, communalities, and cross-loadings
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Interpreting factor loadings, communalities, and cross-loadings* (verified via 10-item post-reading MCQ).
+  - **Part 08: Transitioning from EFA to Confirmatory Factor Analysis (CFA)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Transitioning from EFA to Confirmatory Factor Analysis (CFA); Empirical evidence, operationalization, and real-world application of Transitioning from EFA to Confirmatory Factor Analysis (CFA)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Transitioning from EFA to Confirmatory Factor Analysis (CFA)* (verified via 10-item post-reading MCQ).
+  - **Part 09: Model identification: t-rule, marker variable, and variance standardization**
+    - *Topics:* Model identification; Applied & methodological implications of model identification
+    - *Subtopics:* t-rule; marker variable; variance standardization
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Model identification: t-rule, marker variable, and variance standardization* (verified via 10-item post-reading MCQ).
+  - **Part 10: Global fit indices: chi-square, CFI, TLI, RMSEA (with CI), SRMR**
+    - *Topics:* Global fit indices; Applied & methodological implications of global fit indices
+    - *Subtopics:* chi-square; CFI; TLI; RMSEA (with CI); SRMR
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Global fit indices: chi-square, CFI, TLI, RMSEA (with CI), SRMR* (verified via 10-item post-reading MCQ).
+  - **Part 11: Local fit inspection: modification indices and standardized residuals**
+    - *Topics:* Local fit inspection; Applied & methodological implications of local fit inspection
+    - *Subtopics:* modification indices; standardized residuals
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Local fit inspection: modification indices and standardized residuals* (verified via 10-item post-reading MCQ).
+  - **Part 12: Convergent validity (AVE) and discriminant validity (HTMT, Fornell-Larcker)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Convergent validity (AVE) and discriminant validity (HTMT, Fornell-Larcker); Empirical evidence, operationalization, and real-world application of Convergent validity (AVE) and discriminant validity (HTMT, Fornell-Larcker)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Convergent validity (AVE) and discriminant validity (HTMT, Fornell-Larcker)* (verified via 10-item post-reading MCQ).
+  - **Part 13: Higher-order factor models versus bifactor models**
+    - *Topics:* Conceptual definition and assumptions of Higher-order factor models; Conceptual definition and assumptions of bifactor models; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Higher-order factor models; Core mechanisms of bifactor models; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Higher-order factor models versus bifactor models* (verified via 10-item post-reading MCQ).
+  - **Part 14: Multi-group CFA for configural, metric, and scalar invariance**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Multi-group CFA for configural, metric, and scalar invariance; Empirical evidence, operationalization, and real-world application of Multi-group CFA for configural, metric, and scalar invariance
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Multi-group CFA for configural, metric, and scalar invariance* (verified via 10-item post-reading MCQ).
+  - **Part 15: Partial measurement invariance when specific items differ across groups**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Partial measurement invariance when specific items differ across groups; Empirical evidence, operationalization, and real-world application of Partial measurement invariance when specific items differ across groups
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Partial measurement invariance when specific items differ across groups* (verified via 10-item post-reading MCQ).
+  - **Part 16: Ordered-categorical CFA using WLSMV for Likert items**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ordered-categorical CFA using WLSMV for Likert items; Empirical evidence, operationalization, and real-world application of Ordered-categorical CFA using WLSMV for Likert items
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ordered-categorical CFA using WLSMV for Likert items* (verified via 10-item post-reading MCQ).
+  - **Part 17: Common method bias and Harman's single-factor critique**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Common method bias and Harman's single-factor critique; Empirical evidence, operationalization, and real-world application of Common method bias and Harman's single-factor critique
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Common method bias and Harman's single-factor critique* (verified via 10-item post-reading MCQ).
+
+### Unit 22: Structural Equation Modeling (SEM)
+- **Stage & Progression:** Stage 5 (Latent Variables, Multilevel Modeling, and Missing Data — Advanced / Critical Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Structural Equation Modeling (SEM)* within Psychological Statistics, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 21 and mastery of earlier Stage 4–5 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Structural Equation Modeling (SEM)* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world psychological statistics problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 21 (where applicable). Feeds directly into Unit 23.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Combining measurement models (CFA) with structural path models**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Combining measurement models (CFA) with structural path models; Empirical evidence, operationalization, and real-world application of Combining measurement models (CFA) with structural path models
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Combining measurement models (CFA) with structural path models* (verified via 10-item post-reading MCQ).
+  - **Part 02: Exogenous versus endogenous latent variables and disturbance terms**
+    - *Topics:* Conceptual definition and assumptions of Exogenous; Conceptual definition and assumptions of endogenous latent variables and disturbance terms; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Exogenous; Core mechanisms of endogenous latent variables and disturbance terms; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Exogenous versus endogenous latent variables and disturbance terms* (verified via 10-item post-reading MCQ).
+  - **Part 03: Direct, indirect, and total effects in full latent variable models**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Direct, indirect, and total effects in full latent variable models; Empirical evidence, operationalization, and real-world application of Direct, indirect, and total effects in full latent variable models
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Direct, indirect, and total effects in full latent variable models* (verified via 10-item post-reading MCQ).
+  - **Part 04: Controlling measurement error in latent mediation and regression**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Controlling measurement error in latent mediation and regression; Empirical evidence, operationalization, and real-world application of Controlling measurement error in latent mediation and regression
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Controlling measurement error in latent mediation and regression* (verified via 10-item post-reading MCQ).
+  - **Part 05: Parceling items: benefits, risks, and unidimensionality prerequisites**
+    - *Topics:* Parceling items; Applied & methodological implications of parceling items
+    - *Subtopics:* benefits; risks; unidimensionality prerequisites
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Parceling items: benefits, risks, and unidimensionality prerequisites* (verified via 10-item post-reading MCQ).
+  - **Part 06: Nested model comparison via chi-square difference and delta-CFI**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Nested model comparison via chi-square difference and delta-CFI; Empirical evidence, operationalization, and real-world application of Nested model comparison via chi-square difference and delta-CFI
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Nested model comparison via chi-square difference and delta-CFI* (verified via 10-item post-reading MCQ).
+  - **Part 07: Satorra-Bentler scaled chi-square for non-normal continuous data**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Satorra-Bentler scaled chi-square for non-normal continuous data; Empirical evidence, operationalization, and real-world application of Satorra-Bentler scaled chi-square for non-normal continuous data
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Satorra-Bentler scaled chi-square for non-normal continuous data* (verified via 10-item post-reading MCQ).
+  - **Part 08: Bootstrapped standard errors in SEM with non-normal indicators**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Bootstrapped standard errors in SEM with non-normal indicators; Empirical evidence, operationalization, and real-world application of Bootstrapped standard errors in SEM with non-normal indicators
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Bootstrapped standard errors in SEM with non-normal indicators* (verified via 10-item post-reading MCQ).
+  - **Part 09: Equivalent models problem: different causal arrows, identical fit**
+    - *Topics:* Equivalent models problem; Applied & methodological implications of equivalent models problem
+    - *Subtopics:* different causal arrows; identical fit
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Equivalent models problem: different causal arrows, identical fit* (verified via 10-item post-reading MCQ).
+  - **Part 10: Cross-lagged panel model (CLPM) versus Random-Intercept CLPM (RI-CLPM)**
+    - *Topics:* Conceptual definition and assumptions of Cross-lagged panel model (CLPM); Conceptual definition and assumptions of Random-Intercept CLPM (RI-CLPM); Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Cross-lagged panel model (CLPM); Core mechanisms of Random-Intercept CLPM (RI-CLPM); Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cross-lagged panel model (CLPM) versus Random-Intercept CLPM (RI-CLPM)* (verified via 10-item post-reading MCQ).
+  - **Part 11: Latent growth curve modeling (LGCM) for intercept and slope trajectories**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Latent growth curve modeling (LGCM) for intercept and slope trajectories; Empirical evidence, operationalization, and real-world application of Latent growth curve modeling (LGCM) for intercept and slope trajectories
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Latent growth curve modeling (LGCM) for intercept and slope trajectories* (verified via 10-item post-reading MCQ).
+  - **Part 12: Time-invariant and time-varying covariates in latent growth models**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Time-invariant and time-varying covariates in latent growth models; Empirical evidence, operationalization, and real-world application of Time-invariant and time-varying covariates in latent growth models
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Time-invariant and time-varying covariates in latent growth models* (verified via 10-item post-reading MCQ).
+  - **Part 13: Latent interaction modeling (LMS and product-indicator approaches)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Latent interaction modeling (LMS and product-indicator approaches); Empirical evidence, operationalization, and real-world application of Latent interaction modeling (LMS and product-indicator approaches)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Latent interaction modeling (LMS and product-indicator approaches)* (verified via 10-item post-reading MCQ).
+  - **Part 14: Sample size determination in SEM: N:q rule and Monte Carlo power**
+    - *Topics:* Sample size determination in SEM; Applied & methodological implications of sample size determination in sem
+    - *Subtopics:* N:q rule; Monte Carlo power
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sample size determination in SEM: N:q rule and Monte Carlo power* (verified via 10-item post-reading MCQ).
+  - **Part 15: Full Information Maximum Likelihood (FIML) for missing data in SEM**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Full Information Maximum Likelihood (FIML) for missing data in SEM; Empirical evidence, operationalization, and real-world application of Full Information Maximum Likelihood (FIML) for missing data in SEM
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Full Information Maximum Likelihood (FIML) for missing data in SEM* (verified via 10-item post-reading MCQ).
+  - **Part 16: Handling Heywood cases (negative error variances) in SEM**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Handling Heywood cases (negative error variances) in SEM; Empirical evidence, operationalization, and real-world application of Handling Heywood cases (negative error variances) in SEM
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Handling Heywood cases (negative error variances) in SEM* (verified via 10-item post-reading MCQ).
+  - **Part 17: Transparent SEM reporting: diagrams, fit, parameter tables, syntax**
+    - *Topics:* Transparent SEM reporting; Applied & methodological implications of transparent sem reporting
+    - *Subtopics:* diagrams; fit; parameter tables; syntax
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Transparent SEM reporting: diagrams, fit, parameter tables, syntax* (verified via 10-item post-reading MCQ).
+
+### Unit 23: Multilevel / Hierarchical Linear Modeling (HLM)
+- **Stage & Progression:** Stage 5 (Latent Variables, Multilevel Modeling, and Missing Data — Advanced / Critical Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Multilevel / Hierarchical Linear Modeling (HLM)* within Psychological Statistics, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 22 and mastery of earlier Stage 4–5 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Multilevel / Hierarchical Linear Modeling (HLM)* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world psychological statistics problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 22 (where applicable). Feeds directly into Unit 24.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Nested data structures: students in classrooms, trials in participants**
+    - *Topics:* Nested data structures; Applied & methodological implications of nested data structures
+    - *Subtopics:* students in classrooms; trials in participants
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Nested data structures: students in classrooms, trials in participants* (verified via 10-item post-reading MCQ).
+  - **Part 02: Why ignoring clustering violates independence and deflates SEs**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Why ignoring clustering violates independence and deflates SEs; Empirical evidence, operationalization, and real-world application of Why ignoring clustering violates independence and deflates SEs
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Why ignoring clustering violates independence and deflates SEs* (verified via 10-item post-reading MCQ).
+  - **Part 03: Intraclass Correlation Coefficient (ICC) as proportion of between variance**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Intraclass Correlation Coefficient (ICC) as proportion of between variance; Empirical evidence, operationalization, and real-world application of Intraclass Correlation Coefficient (ICC) as proportion of between variance
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Intraclass Correlation Coefficient (ICC) as proportion of between variance* (verified via 10-item post-reading MCQ).
+  - **Part 04: Design effect (DEFF) for assessing need for multilevel modeling**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Design effect (DEFF) for assessing need for multilevel modeling; Empirical evidence, operationalization, and real-world application of Design effect (DEFF) for assessing need for multilevel modeling
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Design effect (DEFF) for assessing need for multilevel modeling* (verified via 10-item post-reading MCQ).
+  - **Part 05: Random-intercept model: Level-1 and Level-2 equations**
+    - *Topics:* Random-intercept model; Applied & methodological implications of random-intercept model
+    - *Subtopics:* Level-1; Level-2 equations
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Random-intercept model: Level-1 and Level-2 equations* (verified via 10-item post-reading MCQ).
+  - **Part 06: Random-slope model and variance-covariance of random effects**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Random-slope model and variance-covariance of random effects; Empirical evidence, operationalization, and real-world application of Random-slope model and variance-covariance of random effects
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Random-slope model and variance-covariance of random effects* (verified via 10-item post-reading MCQ).
+  - **Part 07: Cross-level interactions: Level-2 moderator of Level-1 slope**
+    - *Topics:* Cross-level interactions; Applied & methodological implications of cross-level interactions
+    - *Subtopics:* Level-2 moderator of Level-1 slope; Empirical evidence and boundary conditions of cross-level interactions
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cross-level interactions: Level-2 moderator of Level-1 slope* (verified via 10-item post-reading MCQ).
+  - **Part 08: Group-mean centering (CWC) versus grand-mean centering (CGM)**
+    - *Topics:* Conceptual definition and assumptions of Group-mean centering (CWC); Conceptual definition and assumptions of grand-mean centering (CGM); Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Group-mean centering (CWC); Core mechanisms of grand-mean centering (CGM); Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Group-mean centering (CWC) versus grand-mean centering (CGM)* (verified via 10-item post-reading MCQ).
+  - **Part 09: Disaggregating within-person and between-person effects**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Disaggregating within-person and between-person effects; Empirical evidence, operationalization, and real-world application of Disaggregating within-person and between-person effects
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Disaggregating within-person and between-person effects* (verified via 10-item post-reading MCQ).
+  - **Part 10: Maximum Likelihood (ML) versus Restricted Maximum Likelihood (REML)**
+    - *Topics:* Conceptual definition and assumptions of Maximum Likelihood (ML); Conceptual definition and assumptions of Restricted Maximum Likelihood (REML); Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Maximum Likelihood (ML); Core mechanisms of Restricted Maximum Likelihood (REML); Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Maximum Likelihood (ML) versus Restricted Maximum Likelihood (REML)* (verified via 10-item post-reading MCQ).
+  - **Part 11: Testing random effects via likelihood ratio tests (boundary correction)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Testing random effects via likelihood ratio tests (boundary correction); Empirical evidence, operationalization, and real-world application of Testing random effects via likelihood ratio tests (boundary correction)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Testing random effects via likelihood ratio tests (boundary correction)* (verified via 10-item post-reading MCQ).
+  - **Part 12: Satterthwaite and Kenward-Roger degrees of freedom approximations**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Satterthwaite and Kenward-Roger degrees of freedom approximations; Empirical evidence, operationalization, and real-world application of Satterthwaite and Kenward-Roger degrees of freedom approximations
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Satterthwaite and Kenward-Roger degrees of freedom approximations* (verified via 10-item post-reading MCQ).
+  - **Part 13: Pseudo-R^2 (Snijders-Bosker and Nakagawa-Schielzeth marginal/conditional)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Pseudo-R^2 (Snijders-Bosker and Nakagawa-Schielzeth marginal/conditional); Empirical evidence, operationalization, and real-world application of Pseudo-R^2 (Snijders-Bosker and Nakagawa-Schielzeth marginal/conditional)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Pseudo-R^2 (Snijders-Bosker and Nakagawa-Schielzeth marginal/conditional)* (verified via 10-item post-reading MCQ).
+  - **Part 14: Three-level models and cross-classified random effects (stimuli x subjects)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Three-level models and cross-classified random effects (stimuli x subjects); Empirical evidence, operationalization, and real-world application of Three-level models and cross-classified random effects (stimuli x subjects)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Three-level models and cross-classified random effects (stimuli x subjects)* (verified via 10-item post-reading MCQ).
+  - **Part 15: Generalized linear mixed models (GLMM) for nested binary/count data**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Generalized linear mixed models (GLMM) for nested binary/count data; Empirical evidence, operationalization, and real-world application of Generalized linear mixed models (GLMM) for nested binary/count data
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Generalized linear mixed models (GLMM) for nested binary/count data* (verified via 10-item post-reading MCQ).
+  - **Part 16: Longitudinal growth modeling as Level-1 time nested in Level-2 person**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Longitudinal growth modeling as Level-1 time nested in Level-2 person; Empirical evidence, operationalization, and real-world application of Longitudinal growth modeling as Level-1 time nested in Level-2 person
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Longitudinal growth modeling as Level-1 time nested in Level-2 person* (verified via 10-item post-reading MCQ).
+  - **Part 17: Convergence warnings and singular fit troubleshooting in lme4/mixed models**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Convergence warnings and singular fit troubleshooting in lme4/mixed models; Empirical evidence, operationalization, and real-world application of Convergence warnings and singular fit troubleshooting in lme4/mixed models
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Convergence warnings and singular fit troubleshooting in lme4/mixed models* (verified via 10-item post-reading MCQ).
+
+### Unit 24: Missing Data Theory and Modern Imputation
+- **Stage & Progression:** Stage 5 (Latent Variables, Multilevel Modeling, and Missing Data — Advanced / Critical Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Missing Data Theory and Modern Imputation* within Psychological Statistics, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 23 and mastery of earlier Stage 4–5 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Missing Data Theory and Modern Imputation* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world psychological statistics problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 23 (where applicable). Feeds directly into Unit 25.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Rubin's taxonomy: Missing Completely at Random (MCAR)**
+    - *Topics:* Rubin's taxonomy; Applied & methodological implications of rubin's taxonomy
+    - *Subtopics:* Missing Completely at Random (MCAR); Empirical evidence and boundary conditions of rubin's taxonomy
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Rubin's taxonomy: Missing Completely at Random (MCAR)* (verified via 10-item post-reading MCQ).
+  - **Part 02: Missing at Random (MAR) conditioned on observed variables**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Missing at Random (MAR) conditioned on observed variables; Empirical evidence, operationalization, and real-world application of Missing at Random (MAR) conditioned on observed variables
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Missing at Random (MAR) conditioned on observed variables* (verified via 10-item post-reading MCQ).
+  - **Part 03: Missing Not at Random (MNAR) and non-ignorable drop-out**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Missing Not at Random (MNAR) and non-ignorable drop-out; Empirical evidence, operationalization, and real-world application of Missing Not at Random (MNAR) and non-ignorable drop-out
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Missing Not at Random (MNAR) and non-ignorable drop-out* (verified via 10-item post-reading MCQ).
+  - **Part 04: Little's MCAR test and its limited diagnostic power**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Little's MCAR test and its limited diagnostic power; Empirical evidence, operationalization, and real-world application of Little's MCAR test and its limited diagnostic power
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Little's MCAR test and its limited diagnostic power* (verified via 10-item post-reading MCQ).
+  - **Part 05: Why listwise deletion loses power and biases non-MCAR estimates**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Why listwise deletion loses power and biases non-MCAR estimates; Empirical evidence, operationalization, and real-world application of Why listwise deletion loses power and biases non-MCAR estimates
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Why listwise deletion loses power and biases non-MCAR estimates* (verified via 10-item post-reading MCQ).
+  - **Part 06: Why mean imputation and LOCF distort variances and correlations**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Why mean imputation and LOCF distort variances and correlations; Empirical evidence, operationalization, and real-world application of Why mean imputation and LOCF distort variances and correlations
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Why mean imputation and LOCF distort variances and correlations* (verified via 10-item post-reading MCQ).
+  - **Part 07: Pairwise deletion inconsistencies across correlation matrices**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Pairwise deletion inconsistencies across correlation matrices; Empirical evidence, operationalization, and real-world application of Pairwise deletion inconsistencies across correlation matrices
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Pairwise deletion inconsistencies across correlation matrices* (verified via 10-item post-reading MCQ).
+  - **Part 08: Full Information Maximum Likelihood (FIML) direct estimation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Full Information Maximum Likelihood (FIML) direct estimation; Empirical evidence, operationalization, and real-world application of Full Information Maximum Likelihood (FIML) direct estimation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Full Information Maximum Likelihood (FIML) direct estimation* (verified via 10-item post-reading MCQ).
+  - **Part 09: Auxiliary variables in FIML to strengthen MAR plausibility**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Auxiliary variables in FIML to strengthen MAR plausibility; Empirical evidence, operationalization, and real-world application of Auxiliary variables in FIML to strengthen MAR plausibility
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Auxiliary variables in FIML to strengthen MAR plausibility* (verified via 10-item post-reading MCQ).
+  - **Part 10: Multiple Imputation (MI) three phases: impute, analyze, pool**
+    - *Topics:* Multiple Imputation (MI) three phases; Applied & methodological implications of multiple imputation (mi) three phases
+    - *Subtopics:* impute; analyze; pool
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Multiple Imputation (MI) three phases: impute, analyze, pool* (verified via 10-item post-reading MCQ).
+  - **Part 11: MICE (Multiple Imputation by Chained Equations) for mixed variable types**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of MICE (Multiple Imputation by Chained Equations) for mixed variable types; Empirical evidence, operationalization, and real-world application of MICE (Multiple Imputation by Chained Equations) for mixed variable types
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *MICE (Multiple Imputation by Chained Equations) for mixed variable types* (verified via 10-item post-reading MCQ).
+  - **Part 12: Predictive mean matching (PMM) for bounded and skewed variables**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Predictive mean matching (PMM) for bounded and skewed variables; Empirical evidence, operationalization, and real-world application of Predictive mean matching (PMM) for bounded and skewed variables
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Predictive mean matching (PMM) for bounded and skewed variables* (verified via 10-item post-reading MCQ).
+  - **Part 13: Rubin's rules for pooling parameter estimates and total variance**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Rubin's rules for pooling parameter estimates and total variance; Empirical evidence, operationalization, and real-world application of Rubin's rules for pooling parameter estimates and total variance
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Rubin's rules for pooling parameter estimates and total variance* (verified via 10-item post-reading MCQ).
+  - **Part 14: Fraction of Missing Information (FMI) and choosing number of imputations (m)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Fraction of Missing Information (FMI) and choosing number of imputations (m); Empirical evidence, operationalization, and real-world application of Fraction of Missing Information (FMI) and choosing number of imputations (m)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Fraction of Missing Information (FMI) and choosing number of imputations (m)* (verified via 10-item post-reading MCQ).
+  - **Part 15: Imputing interactions and polynomials (just-another-variable vs passive)**
+    - *Topics:* Conceptual definition and assumptions of Imputing interactions and polynomials (just-another-variable; Conceptual definition and assumptions of passive); Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Imputing interactions and polynomials (just-another-variable; Core mechanisms of passive); Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Imputing interactions and polynomials (just-another-variable vs passive)* (verified via 10-item post-reading MCQ).
+  - **Part 16: Multilevel multiple imputation for clustered missingness**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Multilevel multiple imputation for clustered missingness; Empirical evidence, operationalization, and real-world application of Multilevel multiple imputation for clustered missingness
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Multilevel multiple imputation for clustered missingness* (verified via 10-item post-reading MCQ).
+  - **Part 17: Sensitivity analyses (pattern-mixture and selection models) for MNAR**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Sensitivity analyses (pattern-mixture and selection models) for MNAR; Empirical evidence, operationalization, and real-world application of Sensitivity analyses (pattern-mixture and selection models) for MNAR
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sensitivity analyses (pattern-mixture and selection models) for MNAR* (verified via 10-item post-reading MCQ).
+
+### Unit 25: Survival Analysis, Time-Series, and Meta-Analysis
+- **Stage & Progression:** Stage 5 (Latent Variables, Multilevel Modeling, and Missing Data — Advanced / Critical Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Survival Analysis, Time-Series, and Meta-Analysis* within Psychological Statistics, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 24 and mastery of earlier Stage 4–5 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Survival Analysis, Time-Series, and Meta-Analysis* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world psychological statistics problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 24 (where applicable). Feeds directly into Unit 26.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Time-to-event data and right censoring in clinical/dropout studies**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Time-to-event data and right censoring in clinical/dropout studies; Empirical evidence, operationalization, and real-world application of Time-to-event data and right censoring in clinical/dropout studies
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Time-to-event data and right censoring in clinical/dropout studies* (verified via 10-item post-reading MCQ).
+  - **Part 02: Survival function S(t) and hazard function h(t)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Survival function S(t) and hazard function h(t); Empirical evidence, operationalization, and real-world application of Survival function S(t) and hazard function h(t)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Survival function S(t) and hazard function h(t)* (verified via 10-item post-reading MCQ).
+  - **Part 03: Kaplan-Meier product-limit estimator and log-rank test**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Kaplan-Meier product-limit estimator and log-rank test; Empirical evidence, operationalization, and real-world application of Kaplan-Meier product-limit estimator and log-rank test
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Kaplan-Meier product-limit estimator and log-rank test* (verified via 10-item post-reading MCQ).
+  - **Part 04: Cox proportional hazards regression and hazard ratios**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cox proportional hazards regression and hazard ratios; Empirical evidence, operationalization, and real-world application of Cox proportional hazards regression and hazard ratios
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cox proportional hazards regression and hazard ratios* (verified via 10-item post-reading MCQ).
+  - **Part 05: Testing the proportional hazards assumption via Schoenfeld residuals**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Testing the proportional hazards assumption via Schoenfeld residuals; Empirical evidence, operationalization, and real-world application of Testing the proportional hazards assumption via Schoenfeld residuals
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Testing the proportional hazards assumption via Schoenfeld residuals* (verified via 10-item post-reading MCQ).
+  - **Part 06: Interrupted time-series (ITS) segmented regression for policy shifts**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Interrupted time-series (ITS) segmented regression for policy shifts; Empirical evidence, operationalization, and real-world application of Interrupted time-series (ITS) segmented regression for policy shifts
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Interrupted time-series (ITS) segmented regression for policy shifts* (verified via 10-item post-reading MCQ).
+  - **Part 07: ARIMA modeling basics: autoregressive, integrated, moving average terms**
+    - *Topics:* ARIMA modeling basics; Applied & methodological implications of arima modeling basics
+    - *Subtopics:* autoregressive; integrated; moving average terms
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *ARIMA modeling basics: autoregressive, integrated, moving average terms* (verified via 10-item post-reading MCQ).
+  - **Part 08: Dynamic structural equation modeling (DSEM) for intensive longitudinal data**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Dynamic structural equation modeling (DSEM) for intensive longitudinal data; Empirical evidence, operationalization, and real-world application of Dynamic structural equation modeling (DSEM) for intensive longitudinal data
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Dynamic structural equation modeling (DSEM) for intensive longitudinal data* (verified via 10-item post-reading MCQ).
+  - **Part 09: Meta-analysis effect size metrics: Cohen's d, Hedges' g, Fisher's z, log OR**
+    - *Topics:* Meta-analysis effect size metrics; Applied & methodological implications of meta-analysis effect size metrics
+    - *Subtopics:* Cohen's d; Hedges' g; Fisher's z; log OR
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Meta-analysis effect size metrics: Cohen's d, Hedges' g, Fisher's z, log OR* (verified via 10-item post-reading MCQ).
+  - **Part 10: Inverse-variance weighting of primary studies**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Inverse-variance weighting of primary studies; Empirical evidence, operationalization, and real-world application of Inverse-variance weighting of primary studies
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Inverse-variance weighting of primary studies* (verified via 10-item post-reading MCQ).
+  - **Part 11: Fixed-effect versus random-effects meta-analysis (DerSimonian-Laird, REML)**
+    - *Topics:* Conceptual definition and assumptions of Fixed-effect; Conceptual definition and assumptions of random-effects meta-analysis (DerSimonian-Laird, REML); Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Fixed-effect; Core mechanisms of random-effects meta-analysis (DerSimonian-Laird, REML); Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Fixed-effect versus random-effects meta-analysis (DerSimonian-Laird, REML)* (verified via 10-item post-reading MCQ).
+  - **Part 12: Heterogeneity statistics: Cochran's Q, I^2, and tau^2**
+    - *Topics:* Heterogeneity statistics; Applied & methodological implications of heterogeneity statistics
+    - *Subtopics:* Cochran's Q; I^2; tau^2
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Heterogeneity statistics: Cochran's Q, I^2, and tau^2* (verified via 10-item post-reading MCQ).
+  - **Part 13: Prediction intervals in random-effects meta-analysis**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Prediction intervals in random-effects meta-analysis; Empirical evidence, operationalization, and real-world application of Prediction intervals in random-effects meta-analysis
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Prediction intervals in random-effects meta-analysis* (verified via 10-item post-reading MCQ).
+  - **Part 14: Meta-regression for continuous and categorical study moderators**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Meta-regression for continuous and categorical study moderators; Empirical evidence, operationalization, and real-world application of Meta-regression for continuous and categorical study moderators
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Meta-regression for continuous and categorical study moderators* (verified via 10-item post-reading MCQ).
+  - **Part 15: Publication bias diagnostics: funnel plots and Egger's regression**
+    - *Topics:* Publication bias diagnostics; Applied & methodological implications of publication bias diagnostics
+    - *Subtopics:* funnel plots; Egger's regression
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Publication bias diagnostics: funnel plots and Egger's regression* (verified via 10-item post-reading MCQ).
+  - **Part 16: Trim-and-fill, PET-PEESE, and selection models for bias adjustment**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Trim-and-fill, PET-PEESE, and selection models for bias adjustment; Empirical evidence, operationalization, and real-world application of Trim-and-fill, PET-PEESE, and selection models for bias adjustment
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Trim-and-fill, PET-PEESE, and selection models for bias adjustment* (verified via 10-item post-reading MCQ).
+  - **Part 17: Three-level meta-analysis for dependent effect sizes within studies**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Three-level meta-analysis for dependent effect sizes within studies; Empirical evidence, operationalization, and real-world application of Three-level meta-analysis for dependent effect sizes within studies
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Three-level meta-analysis for dependent effect sizes within studies* (verified via 10-item post-reading MCQ).
+
+### Unit 26: Bayesian Inference Foundations and Hypothesis Testing
+- **Stage & Progression:** Stage 6 (Bayesian Statistics, Computational Modeling, and Frontier Methods — Expert development / Independent Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Bayesian Inference Foundations and Hypothesis Testing* within Psychological Statistics, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 25 and mastery of earlier Stage 5–6 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Bayesian Inference Foundations and Hypothesis Testing* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world psychological statistics problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 25 (where applicable). Feeds directly into Unit 27.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Philosophical contrast: frequentist long-run error vs Bayesian belief updating**
+    - *Topics:* Philosophical contrast; Applied & methodological implications of philosophical contrast
+    - *Subtopics:* frequentist long-run error; Bayesian belief updating
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Philosophical contrast: frequentist long-run error vs Bayesian belief updating* (verified via 10-item post-reading MCQ).
+  - **Part 02: Prior distribution, likelihood function, and posterior distribution**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Prior distribution, likelihood function, and posterior distribution; Empirical evidence, operationalization, and real-world application of Prior distribution, likelihood function, and posterior distribution
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Prior distribution, likelihood function, and posterior distribution* (verified via 10-item post-reading MCQ).
+  - **Part 03: Conjugate priors (Beta-Binomial, Normal-Normal) analytical updating**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Conjugate priors (Beta-Binomial, Normal-Normal) analytical updating; Empirical evidence, operationalization, and real-world application of Conjugate priors (Beta-Binomial, Normal-Normal) analytical updating
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Conjugate priors (Beta-Binomial, Normal-Normal) analytical updating* (verified via 10-item post-reading MCQ).
+  - **Part 04: Non-informative, weakly informative, and informative priors**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Non-informative, weakly informative, and informative priors; Empirical evidence, operationalization, and real-world application of Non-informative, weakly informative, and informative priors
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Non-informative, weakly informative, and informative priors* (verified via 10-item post-reading MCQ).
+  - **Part 05: Prior predictive checks for validating plausible parameter ranges**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Prior predictive checks for validating plausible parameter ranges; Empirical evidence, operationalization, and real-world application of Prior predictive checks for validating plausible parameter ranges
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Prior predictive checks for validating plausible parameter ranges* (verified via 10-item post-reading MCQ).
+  - **Part 06: Credible intervals (ETI and Highest Density Interval) vs confidence intervals**
+    - *Topics:* Conceptual definition and assumptions of Credible intervals (ETI and Highest Density Interval); Conceptual definition and assumptions of confidence intervals; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Credible intervals (ETI and Highest Density Interval); Core mechanisms of confidence intervals; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Credible intervals (ETI and Highest Density Interval) vs confidence intervals* (verified via 10-item post-reading MCQ).
+  - **Part 07: Region of Practical Equivalence (ROPE) for accepting null hypotheses**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Region of Practical Equivalence (ROPE) for accepting null hypotheses; Empirical evidence, operationalization, and real-world application of Region of Practical Equivalence (ROPE) for accepting null hypotheses
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Region of Practical Equivalence (ROPE) for accepting null hypotheses* (verified via 10-item post-reading MCQ).
+  - **Part 08: Bayes Factor (BF10 and BF01) for relative evidence of competing models**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Bayes Factor (BF10 and BF01) for relative evidence of competing models; Empirical evidence, operationalization, and real-world application of Bayes Factor (BF10 and BF01) for relative evidence of competing models
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Bayes Factor (BF10 and BF01) for relative evidence of competing models* (verified via 10-item post-reading MCQ).
+  - **Part 09: Jeffreys's and Lee-Wagenmakers evidence thresholds for Bayes Factors**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Jeffreys's and Lee-Wagenmakers evidence thresholds for Bayes Factors; Empirical evidence, operationalization, and real-world application of Jeffreys's and Lee-Wagenmakers evidence thresholds for Bayes Factors
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Jeffreys's and Lee-Wagenmakers evidence thresholds for Bayes Factors* (verified via 10-item post-reading MCQ).
+  - **Part 10: Sensitivity of Bayes Factors to prior width (Cauchy scale)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Sensitivity of Bayes Factors to prior width (Cauchy scale); Empirical evidence, operationalization, and real-world application of Sensitivity of Bayes Factors to prior width (Cauchy scale)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sensitivity of Bayes Factors to prior width (Cauchy scale)* (verified via 10-item post-reading MCQ).
+  - **Part 11: Bayesian t-tests, ANOVA, and correlation in JASP/BayesFactor**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Bayesian t-tests, ANOVA, and correlation in JASP/BayesFactor; Empirical evidence, operationalization, and real-world application of Bayesian t-tests, ANOVA, and correlation in JASP/BayesFactor
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Bayesian t-tests, ANOVA, and correlation in JASP/BayesFactor* (verified via 10-item post-reading MCQ).
+  - **Part 12: Sequential Bayes Factor testing and optional stopping validity**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Sequential Bayes Factor testing and optional stopping validity; Empirical evidence, operationalization, and real-world application of Sequential Bayes Factor testing and optional stopping validity
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sequential Bayes Factor testing and optional stopping validity* (verified via 10-item post-reading MCQ).
+  - **Part 13: Markov Chain Monte Carlo (MCMC) sampling intuition (Gibbs, HMC/NUTS)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Markov Chain Monte Carlo (MCMC) sampling intuition (Gibbs, HMC/NUTS); Empirical evidence, operationalization, and real-world application of Markov Chain Monte Carlo (MCMC) sampling intuition (Gibbs, HMC/NUTS)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Markov Chain Monte Carlo (MCMC) sampling intuition (Gibbs, HMC/NUTS)* (verified via 10-item post-reading MCQ).
+  - **Part 14: MCMC convergence diagnostics: trace plots, R-hat, effective sample size**
+    - *Topics:* MCMC convergence diagnostics; Applied & methodological implications of mcmc convergence diagnostics
+    - *Subtopics:* trace plots; R-hat; effective sample size
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *MCMC convergence diagnostics: trace plots, R-hat, effective sample size* (verified via 10-item post-reading MCQ).
+  - **Part 15: Posterior predictive checks for evaluating model adequacy**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Posterior predictive checks for evaluating model adequacy; Empirical evidence, operationalization, and real-world application of Posterior predictive checks for evaluating model adequacy
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Posterior predictive checks for evaluating model adequacy* (verified via 10-item post-reading MCQ).
+  - **Part 16: Leave-one-out cross-validation (LOO-CV) and WAIC for Bayesian comparison**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Leave-one-out cross-validation (LOO-CV) and WAIC for Bayesian comparison; Empirical evidence, operationalization, and real-world application of Leave-one-out cross-validation (LOO-CV) and WAIC for Bayesian comparison
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Leave-one-out cross-validation (LOO-CV) and WAIC for Bayesian comparison* (verified via 10-item post-reading MCQ).
+  - **Part 17: WAMBS checklist for transparent Bayesian reporting**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of WAMBS checklist for transparent Bayesian reporting; Empirical evidence, operationalization, and real-world application of WAMBS checklist for transparent Bayesian reporting
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *WAMBS checklist for transparent Bayesian reporting* (verified via 10-item post-reading MCQ).
+
+### Unit 27: Resampling, Robust Statistics, and Machine Learning
+- **Stage & Progression:** Stage 6 (Bayesian Statistics, Computational Modeling, and Frontier Methods — Expert development / Independent Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Resampling, Robust Statistics, and Machine Learning* within Psychological Statistics, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 26 and mastery of earlier Stage 5–6 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Resampling, Robust Statistics, and Machine Learning* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world psychological statistics problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 26 (where applicable). Feeds directly into Unit 28.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Bootstrap sampling with replacement for empirical standard errors**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Bootstrap sampling with replacement for empirical standard errors; Empirical evidence, operationalization, and real-world application of Bootstrap sampling with replacement for empirical standard errors
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Bootstrap sampling with replacement for empirical standard errors* (verified via 10-item post-reading MCQ).
+  - **Part 02: BCa (bias-corrected and accelerated) bootstrap confidence intervals**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of BCa (bias-corrected and accelerated) bootstrap confidence intervals; Empirical evidence, operationalization, and real-world application of BCa (bias-corrected and accelerated) bootstrap confidence intervals
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *BCa (bias-corrected and accelerated) bootstrap confidence intervals* (verified via 10-item post-reading MCQ).
+  - **Part 03: Jackknife resampling and influence estimation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Jackknife resampling and influence estimation; Empirical evidence, operationalization, and real-world application of Jackknife resampling and influence estimation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Jackknife resampling and influence estimation* (verified via 10-item post-reading MCQ).
+  - **Part 04: Exact and Monte Carlo permutation tests for arbitrary test statistics**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Exact and Monte Carlo permutation tests for arbitrary test statistics; Empirical evidence, operationalization, and real-world application of Exact and Monte Carlo permutation tests for arbitrary test statistics
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Exact and Monte Carlo permutation tests for arbitrary test statistics* (verified via 10-item post-reading MCQ).
+  - **Part 05: Why trimmed means and M-estimators outperform raw means under contamination**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Why trimmed means and M-estimators outperform raw means under contamination; Empirical evidence, operationalization, and real-world application of Why trimmed means and M-estimators outperform raw means under contamination
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Why trimmed means and M-estimators outperform raw means under contamination* (verified via 10-item post-reading MCQ).
+  - **Part 06: Yuen's trimmed t-test and heteroscedastic trimmed ANOVA**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Yuen's trimmed t-test and heteroscedastic trimmed ANOVA; Empirical evidence, operationalization, and real-world application of Yuen's trimmed t-test and heteroscedastic trimmed ANOVA
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Yuen's trimmed t-test and heteroscedastic trimmed ANOVA* (verified via 10-item post-reading MCQ).
+  - **Part 07: Quantile regression for modeling conditional medians and tails**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Quantile regression for modeling conditional medians and tails; Empirical evidence, operationalization, and real-world application of Quantile regression for modeling conditional medians and tails
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Quantile regression for modeling conditional medians and tails* (verified via 10-item post-reading MCQ).
+  - **Part 08: Bias-variance tradeoff in predictive psychological modeling**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Bias-variance tradeoff in predictive psychological modeling; Empirical evidence, operationalization, and real-world application of Bias-variance tradeoff in predictive psychological modeling
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Bias-variance tradeoff in predictive psychological modeling* (verified via 10-item post-reading MCQ).
+  - **Part 09: Regularized regression: Ridge (L2), Lasso (L1), and Elastic Net**
+    - *Topics:* Regularized regression; Applied & methodological implications of regularized regression
+    - *Subtopics:* Ridge (L2); Lasso (L1); Elastic Net
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Regularized regression: Ridge (L2), Lasso (L1), and Elastic Net* (verified via 10-item post-reading MCQ).
+  - **Part 10: Nested cross-validation for hyperparameter tuning without leakage**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Nested cross-validation for hyperparameter tuning without leakage; Empirical evidence, operationalization, and real-world application of Nested cross-validation for hyperparameter tuning without leakage
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Nested cross-validation for hyperparameter tuning without leakage* (verified via 10-item post-reading MCQ).
+  - **Part 11: Decision trees, random forests, and gradient boosted machines**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Decision trees, random forests, and gradient boosted machines; Empirical evidence, operationalization, and real-world application of Decision trees, random forests, and gradient boosted machines
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Decision trees, random forests, and gradient boosted machines* (verified via 10-item post-reading MCQ).
+  - **Part 12: Support vector machines and neural networks on behavioral/neuroimaging data**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Support vector machines and neural networks on behavioral/neuroimaging data; Empirical evidence, operationalization, and real-world application of Support vector machines and neural networks on behavioral/neuroimaging data
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Support vector machines and neural networks on behavioral/neuroimaging data* (verified via 10-item post-reading MCQ).
+  - **Part 13: SHAP values and permutation importance for interpretable ML**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of SHAP values and permutation importance for interpretable ML; Empirical evidence, operationalization, and real-world application of SHAP values and permutation importance for interpretable ML
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *SHAP values and permutation importance for interpretable ML* (verified via 10-item post-reading MCQ).
+  - **Part 14: Algorithmic fairness, demographic parity, and bias auditing**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Algorithmic fairness, demographic parity, and bias auditing; Empirical evidence, operationalization, and real-world application of Algorithmic fairness, demographic parity, and bias auditing
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Algorithmic fairness, demographic parity, and bias auditing* (verified via 10-item post-reading MCQ).
+  - **Part 15: Explanation versus prediction (Yarkoni & Westfall) in psychology**
+    - *Topics:* Conceptual definition and assumptions of Explanation; Conceptual definition and assumptions of prediction (Yarkoni & Westfall) in psychology; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Explanation; Core mechanisms of prediction (Yarkoni & Westfall) in psychology; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Explanation versus prediction (Yarkoni & Westfall) in psychology* (verified via 10-item post-reading MCQ).
+  - **Part 16: Out-of-sample generalization across sites and demographic cohorts**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Out-of-sample generalization across sites and demographic cohorts; Empirical evidence, operationalization, and real-world application of Out-of-sample generalization across sites and demographic cohorts
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Out-of-sample generalization across sites and demographic cohorts* (verified via 10-item post-reading MCQ).
+  - **Part 17: Preventing data leakage in preprocessing and feature selection**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Preventing data leakage in preprocessing and feature selection; Empirical evidence, operationalization, and real-world application of Preventing data leakage in preprocessing and feature selection
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Preventing data leakage in preprocessing and feature selection* (verified via 10-item post-reading MCQ).
+
+### Unit 28: Causal Inference and Modern Quasi-Experimental Econometrics
+- **Stage & Progression:** Stage 6 (Bayesian Statistics, Computational Modeling, and Frontier Methods — Expert development / Independent Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Causal Inference and Modern Quasi-Experimental Econometrics* within Psychological Statistics, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 27 and mastery of earlier Stage 5–6 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Causal Inference and Modern Quasi-Experimental Econometrics* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world psychological statistics problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 27 (where applicable). Feeds directly into Unit 29.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Rubin Causal Model (potential outcomes) and fundamental problem of inference**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Rubin Causal Model (potential outcomes) and fundamental problem of inference; Empirical evidence, operationalization, and real-world application of Rubin Causal Model (potential outcomes) and fundamental problem of inference
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Rubin Causal Model (potential outcomes) and fundamental problem of inference* (verified via 10-item post-reading MCQ).
+  - **Part 02: Average Treatment Effect (ATE) versus Average Treatment Effect on Treated (ATT)**
+    - *Topics:* Conceptual definition and assumptions of Average Treatment Effect (ATE); Conceptual definition and assumptions of Average Treatment Effect on Treated (ATT); Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Average Treatment Effect (ATE); Core mechanisms of Average Treatment Effect on Treated (ATT); Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Average Treatment Effect (ATE) versus Average Treatment Effect on Treated (ATT)* (verified via 10-item post-reading MCQ).
+  - **Part 03: Stable Unit Treatment Value Assumption (SUTVA) and spillover**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Stable Unit Treatment Value Assumption (SUTVA) and spillover; Empirical evidence, operationalization, and real-world application of Stable Unit Treatment Value Assumption (SUTVA) and spillover
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Stable Unit Treatment Value Assumption (SUTVA) and spillover* (verified via 10-item post-reading MCQ).
+  - **Part 04: Directed Acyclic Graphs (DAGs): chains, forks, and colliders**
+    - *Topics:* Directed Acyclic Graphs (DAGs); Applied & methodological implications of directed acyclic graphs (dags)
+    - *Subtopics:* chains; forks; colliders
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Directed Acyclic Graphs (DAGs): chains, forks, and colliders* (verified via 10-item post-reading MCQ).
+  - **Part 05: Backdoor criterion and d-separation for selecting control variables**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Backdoor criterion and d-separation for selecting control variables; Empirical evidence, operationalization, and real-world application of Backdoor criterion and d-separation for selecting control variables
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Backdoor criterion and d-separation for selecting control variables* (verified via 10-item post-reading MCQ).
+  - **Part 06: Collider bias (Berkson's paradox) and why controlling too much harms inference**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Collider bias (Berkson's paradox) and why controlling too much harms inference; Empirical evidence, operationalization, and real-world application of Collider bias (Berkson's paradox) and why controlling too much harms inference
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Collider bias (Berkson's paradox) and why controlling too much harms inference* (verified via 10-item post-reading MCQ).
+  - **Part 07: Propensity score estimation, matching, and inverse probability weighting (IPW)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Propensity score estimation, matching, and inverse probability weighting (IPW); Empirical evidence, operationalization, and real-world application of Propensity score estimation, matching, and inverse probability weighting (IPW)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Propensity score estimation, matching, and inverse probability weighting (IPW)* (verified via 10-item post-reading MCQ).
+  - **Part 08: Assessing covariate balance using standardized mean differences**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Assessing covariate balance using standardized mean differences; Empirical evidence, operationalization, and real-world application of Assessing covariate balance using standardized mean differences
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Assessing covariate balance using standardized mean differences* (verified via 10-item post-reading MCQ).
+  - **Part 09: Difference-in-Differences (DiD) and parallel trends assumption**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Difference-in-Differences (DiD) and parallel trends assumption; Empirical evidence, operationalization, and real-world application of Difference-in-Differences (DiD) and parallel trends assumption
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Difference-in-Differences (DiD) and parallel trends assumption* (verified via 10-item post-reading MCQ).
+  - **Part 10: Staggered adoption DiD (Callaway & Sant'Anna) avoiding two-way FE bias**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Staggered adoption DiD (Callaway & Sant'Anna) avoiding two-way FE bias; Empirical evidence, operationalization, and real-world application of Staggered adoption DiD (Callaway & Sant'Anna) avoiding two-way FE bias
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Staggered adoption DiD (Callaway & Sant'Anna) avoiding two-way FE bias* (verified via 10-item post-reading MCQ).
+  - **Part 11: Regression Discontinuity Design (RDD): sharp versus fuzzy cutoffs**
+    - *Topics:* Regression Discontinuity Design (RDD); Applied & methodological implications of regression discontinuity design (rdd)
+    - *Subtopics:* sharp; fuzzy cutoffs
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Regression Discontinuity Design (RDD): sharp versus fuzzy cutoffs* (verified via 10-item post-reading MCQ).
+  - **Part 12: McCrary density test for manipulation around RDD thresholds**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of McCrary density test for manipulation around RDD thresholds; Empirical evidence, operationalization, and real-world application of McCrary density test for manipulation around RDD thresholds
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *McCrary density test for manipulation around RDD thresholds* (verified via 10-item post-reading MCQ).
+  - **Part 13: Instrumental Variables (IV) and Local Average Treatment Effect (LATE)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Instrumental Variables (IV) and Local Average Treatment Effect (LATE); Empirical evidence, operationalization, and real-world application of Instrumental Variables (IV) and Local Average Treatment Effect (LATE)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Instrumental Variables (IV) and Local Average Treatment Effect (LATE)* (verified via 10-item post-reading MCQ).
+  - **Part 14: Weak instruments diagnostics and exclusion restriction plausibility**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Weak instruments diagnostics and exclusion restriction plausibility; Empirical evidence, operationalization, and real-world application of Weak instruments diagnostics and exclusion restriction plausibility
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Weak instruments diagnostics and exclusion restriction plausibility* (verified via 10-item post-reading MCQ).
+  - **Part 15: Synthetic control method for comparative case studies**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Synthetic control method for comparative case studies; Empirical evidence, operationalization, and real-world application of Synthetic control method for comparative case studies
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Synthetic control method for comparative case studies* (verified via 10-item post-reading MCQ).
+  - **Part 16: Targeted Maximum Likelihood Estimation (TMLE) doubly robust inference**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Targeted Maximum Likelihood Estimation (TMLE) doubly robust inference; Empirical evidence, operationalization, and real-world application of Targeted Maximum Likelihood Estimation (TMLE) doubly robust inference
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Targeted Maximum Likelihood Estimation (TMLE) doubly robust inference* (verified via 10-item post-reading MCQ).
+  - **Part 17: E-values for quantifying robustness to unmeasured confounding**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of E-values for quantifying robustness to unmeasured confounding; Empirical evidence, operationalization, and real-world application of E-values for quantifying robustness to unmeasured confounding
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *E-values for quantifying robustness to unmeasured confounding* (verified via 10-item post-reading MCQ).
+
+### Unit 29: Network Psychometrics, Mixture Models, and High-Dimensional Data
+- **Stage & Progression:** Stage 6 (Bayesian Statistics, Computational Modeling, and Frontier Methods — Expert development / Independent Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Network Psychometrics, Mixture Models, and High-Dimensional Data* within Psychological Statistics, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 28 and mastery of earlier Stage 5–6 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Network Psychometrics, Mixture Models, and High-Dimensional Data* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world psychological statistics problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 28 (where applicable). Feeds directly into Unit 30.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Latent variable models versus psychological network theory**
+    - *Topics:* Conceptual definition and assumptions of Latent variable models; Conceptual definition and assumptions of psychological network theory; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Latent variable models; Core mechanisms of psychological network theory; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Latent variable models versus psychological network theory* (verified via 10-item post-reading MCQ).
+  - **Part 02: Gaussian Graphical Models (GGM) and partial correlation networks**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Gaussian Graphical Models (GGM) and partial correlation networks; Empirical evidence, operationalization, and real-world application of Gaussian Graphical Models (GGM) and partial correlation networks
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Gaussian Graphical Models (GGM) and partial correlation networks* (verified via 10-item post-reading MCQ).
+  - **Part 03: EBICglasso regularization for sparse psychological networks**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of EBICglasso regularization for sparse psychological networks; Empirical evidence, operationalization, and real-world application of EBICglasso regularization for sparse psychological networks
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *EBICglasso regularization for sparse psychological networks* (verified via 10-item post-reading MCQ).
+  - **Part 04: Centrality indices: strength, closeness, betweenness, expected influence**
+    - *Topics:* Centrality indices; Applied & methodological implications of centrality indices
+    - *Subtopics:* strength; closeness; betweenness; expected influence
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Centrality indices: strength, closeness, betweenness, expected influence* (verified via 10-item post-reading MCQ).
+  - **Part 05: Bridge centrality for comorbidity between symptom clusters**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Bridge centrality for comorbidity between symptom clusters; Empirical evidence, operationalization, and real-world application of Bridge centrality for comorbidity between symptom clusters
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Bridge centrality for comorbidity between symptom clusters* (verified via 10-item post-reading MCQ).
+  - **Part 06: Bootstrapped edge-weight accuracy and centrality stability (CS-coefficient)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Bootstrapped edge-weight accuracy and centrality stability (CS-coefficient); Empirical evidence, operationalization, and real-world application of Bootstrapped edge-weight accuracy and centrality stability (CS-coefficient)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Bootstrapped edge-weight accuracy and centrality stability (CS-coefficient)* (verified via 10-item post-reading MCQ).
+  - **Part 07: Network Comparison Test (NCT) across clinical groups**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Network Comparison Test (NCT) across clinical groups; Empirical evidence, operationalization, and real-world application of Network Comparison Test (NCT) across clinical groups
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Network Comparison Test (NCT) across clinical groups* (verified via 10-item post-reading MCQ).
+  - **Part 08: Latent Class Analysis (LCA) for categorical indicators**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Latent Class Analysis (LCA) for categorical indicators; Empirical evidence, operationalization, and real-world application of Latent Class Analysis (LCA) for categorical indicators
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Latent Class Analysis (LCA) for categorical indicators* (verified via 10-item post-reading MCQ).
+  - **Part 09: Latent Profile Analysis (LPA) for continuous indicators**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Latent Profile Analysis (LPA) for continuous indicators; Empirical evidence, operationalization, and real-world application of Latent Profile Analysis (LPA) for continuous indicators
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Latent Profile Analysis (LPA) for continuous indicators* (verified via 10-item post-reading MCQ).
+  - **Part 10: Selecting number of classes: BLRT, LMR-LRT, BIC, entropy**
+    - *Topics:* Selecting number of classes; Applied & methodological implications of selecting number of classes
+    - *Subtopics:* BLRT; LMR-LRT; BIC; entropy
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Selecting number of classes: BLRT, LMR-LRT, BIC, entropy* (verified via 10-item post-reading MCQ).
+  - **Part 11: Three-step approach for relating latent classes to distal outcomes**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Three-step approach for relating latent classes to distal outcomes; Empirical evidence, operationalization, and real-world application of Three-step approach for relating latent classes to distal outcomes
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Three-step approach for relating latent classes to distal outcomes* (verified via 10-item post-reading MCQ).
+  - **Part 12: Growth Mixture Modeling (GMM) for heterogeneous longitudinal trajectories**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Growth Mixture Modeling (GMM) for heterogeneous longitudinal trajectories; Empirical evidence, operationalization, and real-world application of Growth Mixture Modeling (GMM) for heterogeneous longitudinal trajectories
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Growth Mixture Modeling (GMM) for heterogeneous longitudinal trajectories* (verified via 10-item post-reading MCQ).
+  - **Part 13: Latent Transition Analysis (LTA) for stage-sequential movement**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Latent Transition Analysis (LTA) for stage-sequential movement; Empirical evidence, operationalization, and real-world application of Latent Transition Analysis (LTA) for stage-sequential movement
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Latent Transition Analysis (LTA) for stage-sequential movement* (verified via 10-item post-reading MCQ).
+  - **Part 14: Multiple testing in neuroimaging/genomics: FWER vs FDR (Benjamini-Hochberg)**
+    - *Topics:* Multiple testing in neuroimaging/genomics; Applied & methodological implications of multiple testing in neuroimaging/genomics
+    - *Subtopics:* FWER; FDR (Benjamini-Hochberg)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Multiple testing in neuroimaging/genomics: FWER vs FDR (Benjamini-Hochberg)* (verified via 10-item post-reading MCQ).
+  - **Part 15: Cluster-based permutation testing in EEG/fMRI mass univariate analyses**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cluster-based permutation testing in EEG/fMRI mass univariate analyses; Empirical evidence, operationalization, and real-world application of Cluster-based permutation testing in EEG/fMRI mass univariate analyses
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cluster-based permutation testing in EEG/fMRI mass univariate analyses* (verified via 10-item post-reading MCQ).
+  - **Part 16: Canonical Correlation Analysis (CCA) and Partial Least Squares (PLS)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Canonical Correlation Analysis (CCA) and Partial Least Squares (PLS); Empirical evidence, operationalization, and real-world application of Canonical Correlation Analysis (CCA) and Partial Least Squares (PLS)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Canonical Correlation Analysis (CCA) and Partial Least Squares (PLS)* (verified via 10-item post-reading MCQ).
+  - **Part 17: Reproducibility checks in high-dimensional brain-behavior associations**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Reproducibility checks in high-dimensional brain-behavior associations; Empirical evidence, operationalization, and real-world application of Reproducibility checks in high-dimensional brain-behavior associations
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Reproducibility checks in high-dimensional brain-behavior associations* (verified via 10-item post-reading MCQ).
+
+### Unit 30: Statistical Consulting, Simulation, and Reproducible Workflows
+- **Stage & Progression:** Stage 6 (Bayesian Statistics, Computational Modeling, and Frontier Methods — Expert development / Independent Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Statistical Consulting, Simulation, and Reproducible Workflows* within Psychological Statistics, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 29 and mastery of earlier Stage 5–6 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Statistical Consulting, Simulation, and Reproducible Workflows* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world psychological statistics problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 29 (where applicable). Culminates in the Stage 6 Final Competency Profile and independent capstone.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Translating vague substantive questions into testable statistical estimands**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Translating vague substantive questions into testable statistical estimands; Empirical evidence, operationalization, and real-world application of Translating vague substantive questions into testable statistical estimands
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Translating vague substantive questions into testable statistical estimands* (verified via 10-item post-reading MCQ).
+  - **Part 02: Designing Monte Carlo simulation studies to evaluate estimator performance**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Designing Monte Carlo simulation studies to evaluate estimator performance; Empirical evidence, operationalization, and real-world application of Designing Monte Carlo simulation studies to evaluate estimator performance
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Designing Monte Carlo simulation studies to evaluate estimator performance* (verified via 10-item post-reading MCQ).
+  - **Part 03: Evaluating bias, empirical SE, coverage probability, and Type I/II error**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Evaluating bias, empirical SE, coverage probability, and Type I/II error; Empirical evidence, operationalization, and real-world application of Evaluating bias, empirical SE, coverage probability, and Type I/II error
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evaluating bias, empirical SE, coverage probability, and Type I/II error* (verified via 10-item post-reading MCQ).
+  - **Part 04: Simulation-based power analysis for complex mixed and SEM designs**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Simulation-based power analysis for complex mixed and SEM designs; Empirical evidence, operationalization, and real-world application of Simulation-based power analysis for complex mixed and SEM designs
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Simulation-based power analysis for complex mixed and SEM designs* (verified via 10-item post-reading MCQ).
+  - **Part 05: Data-generating processes (DGPs) for skewed, clustered, and missing data**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Data-generating processes (DGPs) for skewed, clustered, and missing data; Empirical evidence, operationalization, and real-world application of Data-generating processes (DGPs) for skewed, clustered, and missing data
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Data-generating processes (DGPs) for skewed, clustered, and missing data* (verified via 10-item post-reading MCQ).
+  - **Part 06: Defensive data cleaning pipelines and range/consistency assertions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Defensive data cleaning pipelines and range/consistency assertions; Empirical evidence, operationalization, and real-world application of Defensive data cleaning pipelines and range/consistency assertions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Defensive data cleaning pipelines and range/consistency assertions* (verified via 10-item post-reading MCQ).
+  - **Part 07: Codebooks, metadata schemas, and FAIR data archiving**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Codebooks, metadata schemas, and FAIR data archiving; Empirical evidence, operationalization, and real-world application of Codebooks, metadata schemas, and FAIR data archiving
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Codebooks, metadata schemas, and FAIR data archiving* (verified via 10-item post-reading MCQ).
+  - **Part 08: Literate programming with R Markdown, Quarto, and Jupyter notebooks**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Literate programming with R Markdown, Quarto, and Jupyter notebooks; Empirical evidence, operationalization, and real-world application of Literate programming with R Markdown, Quarto, and Jupyter notebooks
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Literate programming with R Markdown, Quarto, and Jupyter notebooks* (verified via 10-item post-reading MCQ).
+  - **Part 09: Containerization (Docker) and package lockfiles (renv/conda) for reproducibility**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Containerization (Docker) and package lockfiles (renv/conda) for reproducibility; Empirical evidence, operationalization, and real-world application of Containerization (Docker) and package lockfiles (renv/conda) for reproducibility
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Containerization (Docker) and package lockfiles (renv/conda) for reproducibility* (verified via 10-item post-reading MCQ).
+  - **Part 10: Version control (Git) for statistical scripts and manuscript tables**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Version control (Git) for statistical scripts and manuscript tables; Empirical evidence, operationalization, and real-world application of Version control (Git) for statistical scripts and manuscript tables
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Version control (Git) for statistical scripts and manuscript tables* (verified via 10-item post-reading MCQ).
+  - **Part 11: Sensitivity multiverse analysis across defensible analytic choices**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Sensitivity multiverse analysis across defensible analytic choices; Empirical evidence, operationalization, and real-world application of Sensitivity multiverse analysis across defensible analytic choices
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sensitivity multiverse analysis across defensible analytic choices* (verified via 10-item post-reading MCQ).
+  - **Part 12: Specification curve analysis to expose researcher degrees of freedom**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Specification curve analysis to expose researcher degrees of freedom; Empirical evidence, operationalization, and real-world application of Specification curve analysis to expose researcher degrees of freedom
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Specification curve analysis to expose researcher degrees of freedom* (verified via 10-item post-reading MCQ).
+  - **Part 13: Blind data analysis using scrambled labels prior to unblinding**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Blind data analysis using scrambled labels prior to unblinding; Empirical evidence, operationalization, and real-world application of Blind data analysis using scrambled labels prior to unblinding
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Blind data analysis using scrambled labels prior to unblinding* (verified via 10-item post-reading MCQ).
+  - **Part 14: Registered Reports: peer review of statistical plan before data collection**
+    - *Topics:* Registered Reports; Applied & methodological implications of registered reports
+    - *Subtopics:* peer review of statistical plan before data collection; Empirical evidence and boundary conditions of registered reports
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Registered Reports: peer review of statistical plan before data collection* (verified via 10-item post-reading MCQ).
+  - **Part 15: Reviewing statistical claims in peer-reviewed manuscripts (GRIM, statcheck)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Reviewing statistical claims in peer-reviewed manuscripts (GRIM, statcheck); Empirical evidence, operationalization, and real-world application of Reviewing statistical claims in peer-reviewed manuscripts (GRIM, statcheck)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Reviewing statistical claims in peer-reviewed manuscripts (GRIM, statcheck)* (verified via 10-item post-reading MCQ).
+  - **Part 16: Communicating uncertainty and effect sizes to non-technical stakeholders**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Communicating uncertainty and effect sizes to non-technical stakeholders; Empirical evidence, operationalization, and real-world application of Communicating uncertainty and effect sizes to non-technical stakeholders
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Communicating uncertainty and effect sizes to non-technical stakeholders* (verified via 10-item post-reading MCQ).
+  - **Part 17: Ethical statistical practice and ASA/APA reporting standards**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ethical statistical practice and ASA/APA reporting standards; Empirical evidence, operationalization, and real-world application of Ethical statistical practice and ASA/APA reporting standards
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ethical statistical practice and ASA/APA reporting standards* (verified via 10-item post-reading MCQ).
+
+## D. Progression Map
+1. **Stage 1 (Beginner — Foundations):** Establishes core definitions, historical evolution, scope, and foundational principles.
+2. **Stage 2 (Beginner to Intermediate — Conceptual Understanding):** Develops fluency in core theories, classifications, and explanatory models.
+3. **Stage 3 (Intermediate — Technical Competence):** Builds procedural mastery in assessment, experimental/analytical methods, and applied tools.
+4. **Stage 4 (Intermediate to Advanced — Advanced Knowledge):** Introduces specialized frameworks, complex interactions, and contemporary developments.
+5. **Stage 5 (Advanced — Critical Understanding):** Trains learners to interrogate assumptions, replication debates, ethical tensions, and competing paradigms.
+6. **Stage 6 (Expert Development — Independent Competence):** Integrates all prior stages into original research design, complex case/system architecture, and scholarly leadership.
+
+## E. Assessment Framework
+- **Per-Part Micro-Assessment:** Every part concludes with a 10-question diagnostic MCQ (recall, conceptual differentiation, scenario application, and critical thinking) with immediate feedback and spaced-revision flagging.
+- **Unit-Level Formative Checks:** Short-answer syntheses, methodological error-spotting drills, and applied case formulations.
+- **Stage-Level Summative Evaluations:** Cumulative mixed-format exams (MCQs + structured essays + data/case critique) gating progression across Beginner, Intermediate, and Advanced tiers.
+- **Capstone Independent Project (Stage 6):** Original research proposal, psychometric/statistical pipeline, or applied intervention blueprint defended against peer/expert critique.
+
+## F. Final Competency Profile
+Upon completing all 6 stages (30 units, 510 parts) of **Psychological Statistics**, the learner can:
+- Articulate the historical, philosophical, and empirical foundations of Psychological Statistics using precise academic terminology.
+- Compare and synthesize competing theoretical models without conflating levels of analysis.
+- Select, execute, and interpret appropriate research, quantitative, or applied methods while controlling bias and confounds.
+- Critically audit published literature for methodological rigor, generalizability, cultural fairness, and ethical compliance.
+- Design and defend independent scholarly, clinical, or applied projects from problem formulation through dissemination.
+
+## G. Quality Audit
+- **Foundational & Advanced Coverage:** Verified across 6 progressive stages (30 units, 510 distinct parts) with explicit Stage 1→6 scaffolding.
+- **Duplication & Sequencing Check:** All unit and part titles within the category are distinct and sequenced from foundational definitions to expert capstone synthesis.
+- **Theory-Practice Balance:** Stages 1–2 anchor theory/concepts; Stages 3–4 anchor methods/applications; Stages 5–6 anchor critique/independent execution.
+- **Limitations & Specialist Prerequisites:** Stage 5–6 quantitative, neurobiological, or clinical units assume mastery of Stage 3–4 methods and may benefit from parallel practice in Research Methodology and Psychological Statistics.

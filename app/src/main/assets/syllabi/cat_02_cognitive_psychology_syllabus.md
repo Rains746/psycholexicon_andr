@@ -1,0 +1,2548 @@
+# Cognitive Psychology — Master Academic Syllabus
+
+## A. Curriculum Overview
+- **Subject Name:** Cognitive Psychology
+- **Academic Scope:** Information processing, attention, perception, memory systems, language, concepts, reasoning, decision-making, and computational cognitive science.
+- **Intended Learner Level:** Undergraduate to Doctoral / Research (progressive 6-stage mastery)
+- **Overall Purpose:** Build progressive mastery in Cognitive Psychology from foundational definitions and historical roots through theoretical frameworks, technical/methodological competence, advanced specialization, critical evaluation, and independent research or professional application.
+- **Prerequisites:** Stage 1 requires no prior specialist background beyond general academic literacy; Stages 2–6 sequentially require mastery of preceding stages.
+- **Learning Philosophy:** Spiral, mastery-oriented progression pairing conceptual depth, technical operationalization, critical debate analysis, and 10-question active-recall verification after every part.
+- **Total Stages and Units:** 6 Stages | 30 Units | 510 Parts
+
+## B. Curriculum Roadmap
+### Stage 1: Foundations, Methods, and Early Sensory Processing (Beginner | Foundations)
+*Definitions, historical evolution, core terminology, scope, and foundational principles.*
+- **Unit 1:** Origins and Paradigm Shifts in Cognitive Psychology (17 parts)
+- **Unit 2:** Methods in Cognitive Neuroscience (17 parts)
+- **Unit 3:** Sensation-to-Cognition Interface and Sensory Memory (17 parts)
+- **Unit 4:** Visual Pattern and Object Recognition (17 parts)
+- **Unit 5:** Selective Auditory and Visual Attention (17 parts)
+
+### Stage 2: Attention Dynamics, Short-Term, and Working Memory (Beginner to intermediate | Conceptual Understanding)
+*Core theories, classifications, mechanisms, and foundational analytical frameworks.*
+- **Unit 6:** Divided Attention, Automaticity, and Awareness (17 parts)
+- **Unit 7:** Short-Term Memory and Serial Position Effects (17 parts)
+- **Unit 8:** Working Memory Architecture (17 parts)
+- **Unit 9:** Long-Term Memory Encoding and Retrieval Basics (17 parts)
+- **Unit 10:** Forgetting, Interference, and Consolidation (17 parts)
+
+### Stage 3: Memory Systems, Knowledge, and Mental Representation (Intermediate | Technical Competence)
+*Research/clinical/applied methods, measurement tools, procedures, and structured applications.*
+- **Unit 11:** Declarative vs. Non-Declarative Memory Systems (17 parts)
+- **Unit 12:** Autobiographical Memory and Reconstructive Distortion (17 parts)
+- **Unit 13:** Semantic Memory and Knowledge Representation (17 parts)
+- **Unit 14:** Mental Imagery and Spatial Cognition (17 parts)
+- **Unit 15:** Language Comprehension: Phonology and Lexicon (17 parts)
+
+### Stage 4: Language, Reasoning, Judgment, and Decision Making (Intermediate to advanced | Advanced Knowledge)
+*Specialized models, complex interactions, contemporary empirical developments, and advanced methods.*
+- **Unit 16:** Sentence Processing, Discourse, and Pragmatics (17 parts)
+- **Unit 17:** Language Production, Bilingualism, and Thought (17 parts)
+- **Unit 18:** Problem Solving and Expertise (17 parts)
+- **Unit 19:** Judgment, Heuristics, and Decision Making (17 parts)
+- **Unit 20:** Deductive and Inductive Reasoning (17 parts)
+
+### Stage 5: Executive Control, Metacognition, and Computational Models (Advanced | Critical Understanding)
+*Theoretical debates, methodological limitations, replication/validity controversies, and competing paradigms.*
+- **Unit 21:** Executive Functions and Cognitive Control (17 parts)
+- **Unit 22:** Metacognition and Metamemory (17 parts)
+- **Unit 23:** Consciousness, Global Workspace, and Predictive Coding (17 parts)
+- **Unit 24:** Computational Modeling of Cognition (17 parts)
+- **Unit 25:** Numerical Cognition and Mathematical Thinking (17 parts)
+
+### Stage 6: Specialized Domains, Aging, and Translational Frontiers (Expert development | Independent Competence)
+*Original research design, professional/clinical execution, synthesis, and capstone problem-solving.*
+- **Unit 26:** Social and Affective Cognition (17 parts)
+- **Unit 27:** Cognitive Aging and Neurodegenerative Decline (17 parts)
+- **Unit 28:** Music, Timing, and Aesthetic Cognition (17 parts)
+- **Unit 29:** Cognitive Ergonomics, Human Factors, and AI (17 parts)
+- **Unit 30:** Translational Cognitive Science and Clinical Applications (17 parts)
+
+## C. Detailed Syllabus
+### Unit 1: Origins and Paradigm Shifts in Cognitive Psychology
+- **Stage & Progression:** Stage 1 (Foundations, Methods, and Early Sensory Processing — Beginner / Foundations)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Origins and Paradigm Shifts in Cognitive Psychology* within Cognitive Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** None (entry-level foundational unit).
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Origins and Paradigm Shifts in Cognitive Psychology* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world cognitive psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 1 (where applicable). Feeds directly into Unit 2.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Donders's mental chronometry and subtraction method**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Donders's mental chronometry and subtraction method; Empirical evidence, operationalization, and real-world application of Donders's mental chronometry and subtraction method
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Donders's mental chronometry and subtraction method* (verified via 10-item post-reading MCQ).
+  - **Part 02: Wundt's analytic introspection and its limits**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Wundt's analytic introspection and its limits; Empirical evidence, operationalization, and real-world application of Wundt's analytic introspection and its limits
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Wundt's analytic introspection and its limits* (verified via 10-item post-reading MCQ).
+  - **Part 03: Ebbinghaus's nonsense syllables and forgetting curve**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ebbinghaus's nonsense syllables and forgetting curve; Empirical evidence, operationalization, and real-world application of Ebbinghaus's nonsense syllables and forgetting curve
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ebbinghaus's nonsense syllables and forgetting curve* (verified via 10-item post-reading MCQ).
+  - **Part 04: Bartlett's reconstructive memory and schema theory**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Bartlett's reconstructive memory and schema theory; Empirical evidence, operationalization, and real-world application of Bartlett's reconstructive memory and schema theory
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Bartlett's reconstructive memory and schema theory* (verified via 10-item post-reading MCQ).
+  - **Part 05: Decline of radical behaviorism**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Decline of radical behaviorism; Empirical evidence, operationalization, and real-world application of Decline of radical behaviorism
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Decline of radical behaviorism* (verified via 10-item post-reading MCQ).
+  - **Part 06: Tolman's cognitive maps and latent learning**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Tolman's cognitive maps and latent learning; Empirical evidence, operationalization, and real-world application of Tolman's cognitive maps and latent learning
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Tolman's cognitive maps and latent learning* (verified via 10-item post-reading MCQ).
+  - **Part 07: Chomsky's critique of Skinner's Verbal Behavior**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Chomsky's critique of Skinner's Verbal Behavior; Empirical evidence, operationalization, and real-world application of Chomsky's critique of Skinner's Verbal Behavior
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Chomsky's critique of Skinner's Verbal Behavior* (verified via 10-item post-reading MCQ).
+  - **Part 08: 1956 MIT Symposium and the cognitive revolution**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of 1956 MIT Symposium and the cognitive revolution; Empirical evidence, operationalization, and real-world application of 1956 MIT Symposium and the cognitive revolution
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *1956 MIT Symposium and the cognitive revolution* (verified via 10-item post-reading MCQ).
+  - **Part 09: Miller's magical number seven and chunking**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Miller's magical number seven and chunking; Empirical evidence, operationalization, and real-world application of Miller's magical number seven and chunking
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Miller's magical number seven and chunking* (verified via 10-item post-reading MCQ).
+  - **Part 10: Information-processing metaphor and computer analogy**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Information-processing metaphor and computer analogy; Empirical evidence, operationalization, and real-world application of Information-processing metaphor and computer analogy
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Information-processing metaphor and computer analogy* (verified via 10-item post-reading MCQ).
+  - **Part 11: Sternberg's additive factors method**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Sternberg's additive factors method; Empirical evidence, operationalization, and real-world application of Sternberg's additive factors method
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sternberg's additive factors method* (verified via 10-item post-reading MCQ).
+  - **Part 12: Neisser's Cognitive Psychology and ecological validity debate**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Neisser's Cognitive Psychology and ecological validity debate; Empirical evidence, operationalization, and real-world application of Neisser's Cognitive Psychology and ecological validity debate
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Neisser's Cognitive Psychology and ecological validity debate* (verified via 10-item post-reading MCQ).
+  - **Part 13: Connectionism and parallel distributed processing**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Connectionism and parallel distributed processing; Empirical evidence, operationalization, and real-world application of Connectionism and parallel distributed processing
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Connectionism and parallel distributed processing* (verified via 10-item post-reading MCQ).
+  - **Part 14: Cognitive science interdisciplinary triangle**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cognitive science interdisciplinary triangle; Empirical evidence, operationalization, and real-world application of Cognitive science interdisciplinary triangle
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cognitive science interdisciplinary triangle* (verified via 10-item post-reading MCQ).
+  - **Part 15: 4E cognition: embodied, embedded, enacted, extended**
+    - *Topics:* 4E cognition; Applied & methodological implications of 4e cognition
+    - *Subtopics:* embodied; embedded; enacted; extended
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *4E cognition: embodied, embedded, enacted, extended* (verified via 10-item post-reading MCQ).
+  - **Part 16: Replication crisis in cognitive priming**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Replication crisis in cognitive priming; Empirical evidence, operationalization, and real-world application of Replication crisis in cognitive priming
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Replication crisis in cognitive priming* (verified via 10-item post-reading MCQ).
+  - **Part 17: Open-science reforms and Big Team cognitive science**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Open-science reforms and Big Team cognitive science; Empirical evidence, operationalization, and real-world application of Open-science reforms and Big Team cognitive science
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Open-science reforms and Big Team cognitive science* (verified via 10-item post-reading MCQ).
+
+### Unit 2: Methods in Cognitive Neuroscience
+- **Stage & Progression:** Stage 1 (Foundations, Methods, and Early Sensory Processing — Beginner / Foundations)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Methods in Cognitive Neuroscience* within Cognitive Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 1 and mastery of earlier Stage 1–1 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Methods in Cognitive Neuroscience* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world cognitive psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 1 (where applicable). Feeds directly into Unit 3.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Single-unit extracellular recording in animals**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Single-unit extracellular recording in animals; Empirical evidence, operationalization, and real-world application of Single-unit extracellular recording in animals
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Single-unit extracellular recording in animals* (verified via 10-item post-reading MCQ).
+  - **Part 02: Receptive field mapping in sensory cortex**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Receptive field mapping in sensory cortex; Empirical evidence, operationalization, and real-world application of Receptive field mapping in sensory cortex
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Receptive field mapping in sensory cortex* (verified via 10-item post-reading MCQ).
+  - **Part 03: Electroencephalography (EEG) frequency bands**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Electroencephalography (EEG) frequency bands; Empirical evidence, operationalization, and real-world application of Electroencephalography (EEG) frequency bands
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Electroencephalography (EEG) frequency bands* (verified via 10-item post-reading MCQ).
+  - **Part 04: Event-related potentials: P1, N1, N170, MMN**
+    - *Topics:* Event-related potentials; Applied & methodological implications of event-related potentials
+    - *Subtopics:* P1; N1; N170; MMN
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Event-related potentials: P1, N1, N170, MMN* (verified via 10-item post-reading MCQ).
+  - **Part 05: Late cognitive ERPs: P300, N400, P600, ERN**
+    - *Topics:* Late cognitive ERPs; Applied & methodological implications of late cognitive erps
+    - *Subtopics:* P300; N400; P600; ERN
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Late cognitive ERPs: P300, N400, P600, ERN* (verified via 10-item post-reading MCQ).
+  - **Part 06: Magnetoencephalography (MEG) and magnetic source imaging**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Magnetoencephalography (MEG) and magnetic source imaging; Empirical evidence, operationalization, and real-world application of Magnetoencephalography (MEG) and magnetic source imaging
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Magnetoencephalography (MEG) and magnetic source imaging* (verified via 10-item post-reading MCQ).
+  - **Part 07: Positron emission tomography (PET) and metabolic ligands**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Positron emission tomography (PET) and metabolic ligands; Empirical evidence, operationalization, and real-world application of Positron emission tomography (PET) and metabolic ligands
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Positron emission tomography (PET) and metabolic ligands* (verified via 10-item post-reading MCQ).
+  - **Part 08: Functional MRI (fMRI) and BOLD hemodynamic response**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Functional MRI (fMRI) and BOLD hemodynamic response; Empirical evidence, operationalization, and real-world application of Functional MRI (fMRI) and BOLD hemodynamic response
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Functional MRI (fMRI) and BOLD hemodynamic response* (verified via 10-item post-reading MCQ).
+  - **Part 09: Event-related vs. block fMRI designs**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Event-related vs. block fMRI designs; Empirical evidence, operationalization, and real-world application of Event-related vs. block fMRI designs
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Event-related vs. block fMRI designs* (verified via 10-item post-reading MCQ).
+  - **Part 10: Diffusion tensor imaging (DTI) and white-matter tracts**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Diffusion tensor imaging (DTI) and white-matter tracts; Empirical evidence, operationalization, and real-world application of Diffusion tensor imaging (DTI) and white-matter tracts
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Diffusion tensor imaging (DTI) and white-matter tracts* (verified via 10-item post-reading MCQ).
+  - **Part 11: Transcranial magnetic stimulation (TMS) virtual lesions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Transcranial magnetic stimulation (TMS) virtual lesions; Empirical evidence, operationalization, and real-world application of Transcranial magnetic stimulation (TMS) virtual lesions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Transcranial magnetic stimulation (TMS) virtual lesions* (verified via 10-item post-reading MCQ).
+  - **Part 12: Single-pulse vs. repetitive TMS (rTMS)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Single-pulse vs. repetitive TMS (rTMS); Empirical evidence, operationalization, and real-world application of Single-pulse vs. repetitive TMS (rTMS)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Single-pulse vs. repetitive TMS (rTMS)* (verified via 10-item post-reading MCQ).
+  - **Part 13: Transcranial direct and alternating current stimulation (tDCS/tACS)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Transcranial direct and alternating current stimulation (tDCS/tACS); Empirical evidence, operationalization, and real-world application of Transcranial direct and alternating current stimulation (tDCS/tACS)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Transcranial direct and alternating current stimulation (tDCS/tACS)* (verified via 10-item post-reading MCQ).
+  - **Part 14: Lesion-deficit neuropsychology and single vs. double dissociations**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Lesion-deficit neuropsychology and single vs. double dissociations; Empirical evidence, operationalization, and real-world application of Lesion-deficit neuropsychology and single vs. double dissociations
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Lesion-deficit neuropsychology and single vs. double dissociations* (verified via 10-item post-reading MCQ).
+  - **Part 15: Multivoxel pattern analysis (MVPA) and decoding**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Multivoxel pattern analysis (MVPA) and decoding; Empirical evidence, operationalization, and real-world application of Multivoxel pattern analysis (MVPA) and decoding
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Multivoxel pattern analysis (MVPA) and decoding* (verified via 10-item post-reading MCQ).
+  - **Part 16: Representational similarity analysis (RSA)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Representational similarity analysis (RSA); Empirical evidence, operationalization, and real-world application of Representational similarity analysis (RSA)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Representational similarity analysis (RSA)* (verified via 10-item post-reading MCQ).
+  - **Part 17: Spatial vs. temporal resolution trade-offs across methods**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Spatial vs. temporal resolution trade-offs across methods; Empirical evidence, operationalization, and real-world application of Spatial vs. temporal resolution trade-offs across methods
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Spatial vs. temporal resolution trade-offs across methods* (verified via 10-item post-reading MCQ).
+
+### Unit 3: Sensation-to-Cognition Interface and Sensory Memory
+- **Stage & Progression:** Stage 1 (Foundations, Methods, and Early Sensory Processing — Beginner / Foundations)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Sensation-to-Cognition Interface and Sensory Memory* within Cognitive Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 2 and mastery of earlier Stage 1–1 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Sensation-to-Cognition Interface and Sensory Memory* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world cognitive psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 2 (where applicable). Feeds directly into Unit 4.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Transduction vs. perceptual-cognitive encoding**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Transduction vs. perceptual-cognitive encoding; Empirical evidence, operationalization, and real-world application of Transduction vs. perceptual-cognitive encoding
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Transduction vs. perceptual-cognitive encoding* (verified via 10-item post-reading MCQ).
+  - **Part 02: Iconic memory and visual persistence**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Iconic memory and visual persistence; Empirical evidence, operationalization, and real-world application of Iconic memory and visual persistence
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Iconic memory and visual persistence* (verified via 10-item post-reading MCQ).
+  - **Part 03: Sperling's whole-report vs. partial-report paradigm**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Sperling's whole-report vs. partial-report paradigm; Empirical evidence, operationalization, and real-world application of Sperling's whole-report vs. partial-report paradigm
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sperling's whole-report vs. partial-report paradigm* (verified via 10-item post-reading MCQ).
+  - **Part 04: Decay time course of iconic memory**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Decay time course of iconic memory; Empirical evidence, operationalization, and real-world application of Decay time course of iconic memory
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Decay time course of iconic memory* (verified via 10-item post-reading MCQ).
+  - **Part 05: Backward, forward, and metacontrast masking**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Backward, forward, and metacontrast masking; Empirical evidence, operationalization, and real-world application of Backward, forward, and metacontrast masking
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Backward, forward, and metacontrast masking* (verified via 10-item post-reading MCQ).
+  - **Part 06: Echoic memory and auditory persistence**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Echoic memory and auditory persistence; Empirical evidence, operationalization, and real-world application of Echoic memory and auditory persistence
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Echoic memory and auditory persistence* (verified via 10-item post-reading MCQ).
+  - **Part 07: Darwin, Turvey, and Crowder's auditory partial report**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Darwin, Turvey, and Crowder's auditory partial report; Empirical evidence, operationalization, and real-world application of Darwin, Turvey, and Crowder's auditory partial report
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Darwin, Turvey, and Crowder's auditory partial report* (verified via 10-item post-reading MCQ).
+  - **Part 08: Modality effect and auditory suffix effect**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Modality effect and auditory suffix effect; Empirical evidence, operationalization, and real-world application of Modality effect and auditory suffix effect
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Modality effect and auditory suffix effect* (verified via 10-item post-reading MCQ).
+  - **Part 09: Mismatch negativity (MMN) as pre-attentive auditory trace**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Mismatch negativity (MMN) as pre-attentive auditory trace; Empirical evidence, operationalization, and real-world application of Mismatch negativity (MMN) as pre-attentive auditory trace
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mismatch negativity (MMN) as pre-attentive auditory trace* (verified via 10-item post-reading MCQ).
+  - **Part 10: Haptic sensory register and tactile persistence**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Haptic sensory register and tactile persistence; Empirical evidence, operationalization, and real-world application of Haptic sensory register and tactile persistence
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Haptic sensory register and tactile persistence* (verified via 10-item post-reading MCQ).
+  - **Part 11: Sensory gating and P50 suppression**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Sensory gating and P50 suppression; Empirical evidence, operationalization, and real-world application of Sensory gating and P50 suppression
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sensory gating and P50 suppression* (verified via 10-item post-reading MCQ).
+  - **Part 12: Pre-attentive feature extraction vs. focal binding**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Pre-attentive feature extraction vs. focal binding; Empirical evidence, operationalization, and real-world application of Pre-attentive feature extraction vs. focal binding
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Pre-attentive feature extraction vs. focal binding* (verified via 10-item post-reading MCQ).
+  - **Part 13: Role of sensory buffers in perceptual continuity**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Role of sensory buffers in perceptual continuity; Empirical evidence, operationalization, and real-world application of Role of sensory buffers in perceptual continuity
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Role of sensory buffers in perceptual continuity* (verified via 10-item post-reading MCQ).
+  - **Part 14: Transsaccadic memory across eye movements**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Transsaccadic memory across eye movements; Empirical evidence, operationalization, and real-world application of Transsaccadic memory across eye movements
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Transsaccadic memory across eye movements* (verified via 10-item post-reading MCQ).
+  - **Part 15: Developmental changes in sensory memory**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Developmental changes in sensory memory; Empirical evidence, operationalization, and real-world application of Developmental changes in sensory memory
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Developmental changes in sensory memory* (verified via 10-item post-reading MCQ).
+  - **Part 16: Clinical impairments in early sensory gating (schizophrenia)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Clinical impairments in early sensory gating (schizophrenia); Empirical evidence, operationalization, and real-world application of Clinical impairments in early sensory gating (schizophrenia)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Clinical impairments in early sensory gating (schizophrenia)* (verified via 10-item post-reading MCQ).
+  - **Part 17: Methodological separation of sensory trace from STM**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Methodological separation of sensory trace from STM; Empirical evidence, operationalization, and real-world application of Methodological separation of sensory trace from STM
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Methodological separation of sensory trace from STM* (verified via 10-item post-reading MCQ).
+
+### Unit 4: Visual Pattern and Object Recognition
+- **Stage & Progression:** Stage 1 (Foundations, Methods, and Early Sensory Processing — Beginner / Foundations)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Visual Pattern and Object Recognition* within Cognitive Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 3 and mastery of earlier Stage 1–1 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Visual Pattern and Object Recognition* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world cognitive psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 3 (where applicable). Feeds directly into Unit 5.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Bottom-up (data-driven) vs. top-down (conceptually driven) processing**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Bottom-up (data-driven) vs. top-down (conceptually driven) processing; Empirical evidence, operationalization, and real-world application of Bottom-up (data-driven) vs. top-down (conceptually driven) processing
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Bottom-up (data-driven) vs. top-down (conceptually driven) processing* (verified via 10-item post-reading MCQ).
+  - **Part 02: Template matching models and invariance failures**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Template matching models and invariance failures; Empirical evidence, operationalization, and real-world application of Template matching models and invariance failures
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Template matching models and invariance failures* (verified via 10-item post-reading MCQ).
+  - **Part 03: Prototype theory and statistical central tendency**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Prototype theory and statistical central tendency; Empirical evidence, operationalization, and real-world application of Prototype theory and statistical central tendency
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Prototype theory and statistical central tendency* (verified via 10-item post-reading MCQ).
+  - **Part 04: Feature analysis and Selfridge's Pandemonium model**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Feature analysis and Selfridge's Pandemonium model; Empirical evidence, operationalization, and real-world application of Feature analysis and Selfridge's Pandemonium model
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Feature analysis and Selfridge's Pandemonium model* (verified via 10-item post-reading MCQ).
+  - **Part 05: Hubel and Wiesel's simple, complex, and hypercomplex cells**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Hubel and Wiesel's simple, complex, and hypercomplex cells; Empirical evidence, operationalization, and real-world application of Hubel and Wiesel's simple, complex, and hypercomplex cells
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Hubel and Wiesel's simple, complex, and hypercomplex cells* (verified via 10-item post-reading MCQ).
+  - **Part 06: Biederman's Recognition-by-Components (RBC) theory**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Biederman's Recognition-by-Components (RBC) theory; Empirical evidence, operationalization, and real-world application of Biederman's Recognition-by-Components (RBC) theory
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Biederman's Recognition-by-Components (RBC) theory* (verified via 10-item post-reading MCQ).
+  - **Part 07: Geons and non-accidental properties**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Geons and non-accidental properties; Empirical evidence, operationalization, and real-world application of Geons and non-accidental properties
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Geons and non-accidental properties* (verified via 10-item post-reading MCQ).
+  - **Part 08: Marr's computational vision: primal sketch**
+    - *Topics:* Marr's computational vision; Applied & methodological implications of marr's computational vision
+    - *Subtopics:* primal sketch; Empirical evidence and boundary conditions of marr's computational vision
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Marr's computational vision: primal sketch* (verified via 10-item post-reading MCQ).
+  - **Part 09: Marr's 2.5D viewer-centered vs. 3D object-centered sketches**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Marr's 2.5D viewer-centered vs. 3D object-centered sketches; Empirical evidence, operationalization, and real-world application of Marr's 2.5D viewer-centered vs. 3D object-centered sketches
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Marr's 2.5D viewer-centered vs. 3D object-centered sketches* (verified via 10-item post-reading MCQ).
+  - **Part 10: Viewpoint-invariant vs. viewpoint-dependent recognition (Tarr & Bülthoff)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Viewpoint-invariant vs. viewpoint-dependent recognition (Tarr & Bülthoff); Empirical evidence, operationalization, and real-world application of Viewpoint-invariant vs. viewpoint-dependent recognition (Tarr & Bülthoff)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Viewpoint-invariant vs. viewpoint-dependent recognition (Tarr & Bülthoff)* (verified via 10-item post-reading MCQ).
+  - **Part 11: Global-to-local precedence (Navon task)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Global-to-local precedence (Navon task); Empirical evidence, operationalization, and real-world application of Global-to-local precedence (Navon task)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Global-to-local precedence (Navon task)* (verified via 10-item post-reading MCQ).
+  - **Part 12: Context effects and the word superiority effect (Reicher-Wheeler)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Context effects and the word superiority effect (Reicher-Wheeler); Empirical evidence, operationalization, and real-world application of Context effects and the word superiority effect (Reicher-Wheeler)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Context effects and the word superiority effect (Reicher-Wheeler)* (verified via 10-item post-reading MCQ).
+  - **Part 13: Holistic face perception and the Thatcher illusion**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Holistic face perception and the Thatcher illusion; Empirical evidence, operationalization, and real-world application of Holistic face perception and the Thatcher illusion
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Holistic face perception and the Thatcher illusion* (verified via 10-item post-reading MCQ).
+  - **Part 14: Face inversion effect and composite face effect**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Face inversion effect and composite face effect; Empirical evidence, operationalization, and real-world application of Face inversion effect and composite face effect
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Face inversion effect and composite face effect* (verified via 10-item post-reading MCQ).
+  - **Part 15: Fusiform face area (FFA) vs. expertise hypothesis (Greebles)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Fusiform face area (FFA) vs. expertise hypothesis (Greebles); Empirical evidence, operationalization, and real-world application of Fusiform face area (FFA) vs. expertise hypothesis (Greebles)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Fusiform face area (FFA) vs. expertise hypothesis (Greebles)* (verified via 10-item post-reading MCQ).
+  - **Part 16: Apperceptive vs. associative visual agnosia**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Apperceptive vs. associative visual agnosia; Empirical evidence, operationalization, and real-world application of Apperceptive vs. associative visual agnosia
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Apperceptive vs. associative visual agnosia* (verified via 10-item post-reading MCQ).
+  - **Part 17: Prosopagnosia: acquired and developmental forms**
+    - *Topics:* Prosopagnosia; Applied & methodological implications of prosopagnosia
+    - *Subtopics:* acquired; developmental forms
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Prosopagnosia: acquired and developmental forms* (verified via 10-item post-reading MCQ).
+
+### Unit 5: Selective Auditory and Visual Attention
+- **Stage & Progression:** Stage 1 (Foundations, Methods, and Early Sensory Processing — Beginner / Foundations)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Selective Auditory and Visual Attention* within Cognitive Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 4 and mastery of earlier Stage 1–1 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Selective Auditory and Visual Attention* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world cognitive psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 4 (where applicable). Feeds directly into Unit 6.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Cocktail party problem and Cherry's dichotic listening**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cocktail party problem and Cherry's dichotic listening; Empirical evidence, operationalization, and real-world application of Cocktail party problem and Cherry's dichotic listening
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cocktail party problem and Cherry's dichotic listening* (verified via 10-item post-reading MCQ).
+  - **Part 02: Broadbent's early-selection filter model**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Broadbent's early-selection filter model; Empirical evidence, operationalization, and real-world application of Broadbent's early-selection filter model
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Broadbent's early-selection filter model* (verified via 10-item post-reading MCQ).
+  - **Part 03: Moray's own-name breakthrough challenge**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Moray's own-name breakthrough challenge; Empirical evidence, operationalization, and real-world application of Moray's own-name breakthrough challenge
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Moray's own-name breakthrough challenge* (verified via 10-item post-reading MCQ).
+  - **Part 04: Treisman's attenuation model and dictionary units**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Treisman's attenuation model and dictionary units; Empirical evidence, operationalization, and real-world application of Treisman's attenuation model and dictionary units
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Treisman's attenuation model and dictionary units* (verified via 10-item post-reading MCQ).
+  - **Part 05: Deutsch and Norman's late-selection model**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Deutsch and Norman's late-selection model; Empirical evidence, operationalization, and real-world application of Deutsch and Norman's late-selection model
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Deutsch and Norman's late-selection model* (verified via 10-item post-reading MCQ).
+  - **Part 06: Lavie's perceptual load theory resolving early vs. late selection**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Lavie's perceptual load theory resolving early vs. late selection; Empirical evidence, operationalization, and real-world application of Lavie's perceptual load theory resolving early vs. late selection
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Lavie's perceptual load theory resolving early vs. late selection* (verified via 10-item post-reading MCQ).
+  - **Part 07: Posner's spatial cueing paradigm: valid, invalid, neutral**
+    - *Topics:* Posner's spatial cueing paradigm; Applied & methodological implications of posner's spatial cueing paradigm
+    - *Subtopics:* valid; invalid; neutral
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Posner's spatial cueing paradigm: valid, invalid, neutral* (verified via 10-item post-reading MCQ).
+  - **Part 08: Endogenous (top-down) vs. exogenous (bottom-up) orienting**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Endogenous (top-down) vs. exogenous (bottom-up) orienting; Empirical evidence, operationalization, and real-world application of Endogenous (top-down) vs. exogenous (bottom-up) orienting
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Endogenous (top-down) vs. exogenous (bottom-up) orienting* (verified via 10-item post-reading MCQ).
+  - **Part 09: Inhibition of return (IOR) in spatial search**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Inhibition of return (IOR) in spatial search; Empirical evidence, operationalization, and real-world application of Inhibition of return (IOR) in spatial search
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Inhibition of return (IOR) in spatial search* (verified via 10-item post-reading MCQ).
+  - **Part 10: Spotlight, zoom-lens, and multiple-spotlight models**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Spotlight, zoom-lens, and multiple-spotlight models; Empirical evidence, operationalization, and real-world application of Spotlight, zoom-lens, and multiple-spotlight models
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Spotlight, zoom-lens, and multiple-spotlight models* (verified via 10-item post-reading MCQ).
+  - **Part 11: Feature Integration Theory (Treisman): pre-attentive vs. focal**
+    - *Topics:* Feature Integration Theory (Treisman); Applied & methodological implications of feature integration theory (treisman)
+    - *Subtopics:* pre-attentive; . focal
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Feature Integration Theory (Treisman): pre-attentive vs. focal* (verified via 10-item post-reading MCQ).
+  - **Part 12: Illusory conjunctions under divided attention**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Illusory conjunctions under divided attention; Empirical evidence, operationalization, and real-world application of Illusory conjunctions under divided attention
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Illusory conjunctions under divided attention* (verified via 10-item post-reading MCQ).
+  - **Part 13: Visual search slopes: feature pop-out vs. conjunction search**
+    - *Topics:* Visual search slopes; Applied & methodological implications of visual search slopes
+    - *Subtopics:* feature pop-out; . conjunction search
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Visual search slopes: feature pop-out vs. conjunction search* (verified via 10-item post-reading MCQ).
+  - **Part 14: Wolfe's Guided Search model**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Wolfe's Guided Search model; Empirical evidence, operationalization, and real-world application of Wolfe's Guided Search model
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Wolfe's Guided Search model* (verified via 10-item post-reading MCQ).
+  - **Part 15: Overt vs. covert attention and eye-tracking**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Overt vs. covert attention and eye-tracking; Empirical evidence, operationalization, and real-world application of Overt vs. covert attention and eye-tracking
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Overt vs. covert attention and eye-tracking* (verified via 10-item post-reading MCQ).
+  - **Part 16: Hemispatial neglect and extinction after right parietal lesion**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Hemispatial neglect and extinction after right parietal lesion; Empirical evidence, operationalization, and real-world application of Hemispatial neglect and extinction after right parietal lesion
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Hemispatial neglect and extinction after right parietal lesion* (verified via 10-item post-reading MCQ).
+  - **Part 17: Balint's syndrome: simultanagnosia, optic ataxia, ocular apraxia**
+    - *Topics:* Balint's syndrome; Applied & methodological implications of balint's syndrome
+    - *Subtopics:* simultanagnosia; optic ataxia; ocular apraxia
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Balint's syndrome: simultanagnosia, optic ataxia, ocular apraxia* (verified via 10-item post-reading MCQ).
+
+### Unit 6: Divided Attention, Automaticity, and Awareness
+- **Stage & Progression:** Stage 2 (Attention Dynamics, Short-Term, and Working Memory — Beginner to intermediate / Conceptual Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Divided Attention, Automaticity, and Awareness* within Cognitive Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 5 and mastery of earlier Stage 1–2 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Divided Attention, Automaticity, and Awareness* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world cognitive psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 5 (where applicable). Feeds directly into Unit 7.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Kahneman's unitary capacity model and arousal**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Kahneman's unitary capacity model and arousal; Empirical evidence, operationalization, and real-world application of Kahneman's unitary capacity model and arousal
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Kahneman's unitary capacity model and arousal* (verified via 10-item post-reading MCQ).
+  - **Part 02: Wickens's multiple-resource theory (modality, stage, code)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Wickens's multiple-resource theory (modality, stage, code); Empirical evidence, operationalization, and real-world application of Wickens's multiple-resource theory (modality, stage, code)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Wickens's multiple-resource theory (modality, stage, code)* (verified via 10-item post-reading MCQ).
+  - **Part 03: Dual-task interference and task similarity**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Dual-task interference and task similarity; Empirical evidence, operationalization, and real-world application of Dual-task interference and task similarity
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Dual-task interference and task similarity* (verified via 10-item post-reading MCQ).
+  - **Part 04: Psychological refractory period (PRP) paradigm**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Psychological refractory period (PRP) paradigm; Empirical evidence, operationalization, and real-world application of Psychological refractory period (PRP) paradigm
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Psychological refractory period (PRP) paradigm* (verified via 10-item post-reading MCQ).
+  - **Part 05: Central bottleneck vs. strategic response deferment**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Central bottleneck vs. strategic response deferment; Empirical evidence, operationalization, and real-world application of Central bottleneck vs. strategic response deferment
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Central bottleneck vs. strategic response deferment* (verified via 10-item post-reading MCQ).
+  - **Part 06: Shiffrin and Schneider's controlled vs. automatic processing**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Shiffrin and Schneider's controlled vs. automatic processing; Empirical evidence, operationalization, and real-world application of Shiffrin and Schneider's controlled vs. automatic processing
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Shiffrin and Schneider's controlled vs. automatic processing* (verified via 10-item post-reading MCQ).
+  - **Part 07: Consistent vs. varied mapping in search automatization**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Consistent vs. varied mapping in search automatization; Empirical evidence, operationalization, and real-world application of Consistent vs. varied mapping in search automatization
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Consistent vs. varied mapping in search automatization* (verified via 10-item post-reading MCQ).
+  - **Part 08: Stroop interference and asymmetry of reading vs. naming**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Stroop interference and asymmetry of reading vs. naming; Empirical evidence, operationalization, and real-world application of Stroop interference and asymmetry of reading vs. naming
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Stroop interference and asymmetry of reading vs. naming* (verified via 10-item post-reading MCQ).
+  - **Part 09: Eriksen flanker task and response competition**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Eriksen flanker task and response competition; Empirical evidence, operationalization, and real-world application of Eriksen flanker task and response competition
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Eriksen flanker task and response competition* (verified via 10-item post-reading MCQ).
+  - **Part 10: Simon effect and spatial stimulus-response compatibility**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Simon effect and spatial stimulus-response compatibility; Empirical evidence, operationalization, and real-world application of Simon effect and spatial stimulus-response compatibility
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Simon effect and spatial stimulus-response compatibility* (verified via 10-item post-reading MCQ).
+  - **Part 11: Inattentional blindness (Simons & Chabris gorilla study)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Inattentional blindness (Simons & Chabris gorilla study); Empirical evidence, operationalization, and real-world application of Inattentional blindness (Simons & Chabris gorilla study)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Inattentional blindness (Simons & Chabris gorilla study)* (verified via 10-item post-reading MCQ).
+  - **Part 12: Change blindness in flicker and real-world person-swap tasks**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Change blindness in flicker and real-world person-swap tasks; Empirical evidence, operationalization, and real-world application of Change blindness in flicker and real-world person-swap tasks
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Change blindness in flicker and real-world person-swap tasks* (verified via 10-item post-reading MCQ).
+  - **Part 13: Attentional blink in Rapid Serial Visual Presentation (RSVP)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Attentional blink in Rapid Serial Visual Presentation (RSVP); Empirical evidence, operationalization, and real-world application of Attentional blink in Rapid Serial Visual Presentation (RSVP)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Attentional blink in Rapid Serial Visual Presentation (RSVP)* (verified via 10-item post-reading MCQ).
+  - **Part 14: Lag-1 sparing in the attentional blink**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Lag-1 sparing in the attentional blink; Empirical evidence, operationalization, and real-world application of Lag-1 sparing in the attentional blink
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Lag-1 sparing in the attentional blink* (verified via 10-item post-reading MCQ).
+  - **Part 15: Sustained attention and vigilance decrement (Mackworth clock)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Sustained attention and vigilance decrement (Mackworth clock); Empirical evidence, operationalization, and real-world application of Sustained attention and vigilance decrement (Mackworth clock)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sustained attention and vigilance decrement (Mackworth clock)* (verified via 10-item post-reading MCQ).
+  - **Part 16: Mind wandering, default mode network, and SART errors**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Mind wandering, default mode network, and SART errors; Empirical evidence, operationalization, and real-world application of Mind wandering, default mode network, and SART errors
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mind wandering, default mode network, and SART errors* (verified via 10-item post-reading MCQ).
+  - **Part 17: Attention restoration theory and cognitive fatigue**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Attention restoration theory and cognitive fatigue; Empirical evidence, operationalization, and real-world application of Attention restoration theory and cognitive fatigue
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Attention restoration theory and cognitive fatigue* (verified via 10-item post-reading MCQ).
+
+### Unit 7: Short-Term Memory and Serial Position Effects
+- **Stage & Progression:** Stage 2 (Attention Dynamics, Short-Term, and Working Memory — Beginner to intermediate / Conceptual Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Short-Term Memory and Serial Position Effects* within Cognitive Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 6 and mastery of earlier Stage 1–2 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Short-Term Memory and Serial Position Effects* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world cognitive psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 6 (where applicable). Feeds directly into Unit 8.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Primary vs. secondary memory (William James)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Primary vs. secondary memory (William James); Empirical evidence, operationalization, and real-world application of Primary vs. secondary memory (William James)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Primary vs. secondary memory (William James)* (verified via 10-item post-reading MCQ).
+  - **Part 02: Brown-Peterson paradigm and rapid forgetting**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Brown-Peterson paradigm and rapid forgetting; Empirical evidence, operationalization, and real-world application of Brown-Peterson paradigm and rapid forgetting
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Brown-Peterson paradigm and rapid forgetting* (verified via 10-item post-reading MCQ).
+  - **Part 03: Trace decay vs. proactive interference in Brown-Peterson**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Trace decay vs. proactive interference in Brown-Peterson; Empirical evidence, operationalization, and real-world application of Trace decay vs. proactive interference in Brown-Peterson
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Trace decay vs. proactive interference in Brown-Peterson* (verified via 10-item post-reading MCQ).
+  - **Part 04: Release from proactive interference (Wickens)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Release from proactive interference (Wickens); Empirical evidence, operationalization, and real-world application of Release from proactive interference (Wickens)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Release from proactive interference (Wickens)* (verified via 10-item post-reading MCQ).
+  - **Part 05: Waugh and Norman's probe-digit displacement model**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Waugh and Norman's probe-digit displacement model; Empirical evidence, operationalization, and real-world application of Waugh and Norman's probe-digit displacement model
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Waugh and Norman's probe-digit displacement model* (verified via 10-item post-reading MCQ).
+  - **Part 06: Miller's 7±2 capacity limit and recoding into chunks**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Miller's 7±2 capacity limit and recoding into chunks; Empirical evidence, operationalization, and real-world application of Miller's 7±2 capacity limit and recoding into chunks
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Miller's 7±2 capacity limit and recoding into chunks* (verified via 10-item post-reading MCQ).
+  - **Part 07: Cowan's 4±1 focus of attention capacity limit**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cowan's 4±1 focus of attention capacity limit; Empirical evidence, operationalization, and real-world application of Cowan's 4±1 focus of attention capacity limit
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cowan's 4±1 focus of attention capacity limit* (verified via 10-item post-reading MCQ).
+  - **Part 08: Atkinson-Shiffrin modal model: structural stores vs. control processes**
+    - *Topics:* Atkinson-Shiffrin modal model; Applied & methodological implications of atkinson-shiffrin modal model
+    - *Subtopics:* structural stores; . control processes
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Atkinson-Shiffrin modal model: structural stores vs. control processes* (verified via 10-item post-reading MCQ).
+  - **Part 09: Serial position curve: primacy and recency components**
+    - *Topics:* Serial position curve; Applied & methodological implications of serial position curve
+    - *Subtopics:* primacy; recency components
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Serial position curve: primacy and recency components* (verified via 10-item post-reading MCQ).
+  - **Part 10: Experimental dissociation of primacy (rate, word frequency) vs. recency (delay, filled interval)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Experimental dissociation of primacy (rate, word frequency) vs. recency (delay, filled interval); Empirical evidence, operationalization, and real-world application of Experimental dissociation of primacy (rate, word frequency) vs. recency (delay, filled interval)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Experimental dissociation of primacy (rate, word frequency) vs. recency (delay, filled interval)* (verified via 10-item post-reading MCQ).
+  - **Part 11: Long-term recency effects (Bjork & Whitten)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Long-term recency effects (Bjork & Whitten); Empirical evidence, operationalization, and real-world application of Long-term recency effects (Bjork & Whitten)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Long-term recency effects (Bjork & Whitten)* (verified via 10-item post-reading MCQ).
+  - **Part 12: Sternberg's high-speed memory scanning paradigm**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Sternberg's high-speed memory scanning paradigm; Empirical evidence, operationalization, and real-world application of Sternberg's high-speed memory scanning paradigm
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sternberg's high-speed memory scanning paradigm* (verified via 10-item post-reading MCQ).
+  - **Part 13: Serial exhaustive vs. self-terminating search slopes**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Serial exhaustive vs. self-terminating search slopes; Empirical evidence, operationalization, and real-world application of Serial exhaustive vs. self-terminating search slopes
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Serial exhaustive vs. self-terminating search slopes* (verified via 10-item post-reading MCQ).
+  - **Part 14: Acoustic confusion errors in verbal STM (Conrad)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Acoustic confusion errors in verbal STM (Conrad); Empirical evidence, operationalization, and real-world application of Acoustic confusion errors in verbal STM (Conrad)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Acoustic confusion errors in verbal STM (Conrad)* (verified via 10-item post-reading MCQ).
+  - **Part 15: Patient K.F. and impaired verbal STM with intact LTM**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Patient K.F. and impaired verbal STM with intact LTM; Empirical evidence, operationalization, and real-world application of Patient K.F. and impaired verbal STM with intact LTM
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Patient K.F. and impaired verbal STM with intact LTM* (verified via 10-item post-reading MCQ).
+  - **Part 16: Double dissociation between STM and LTM**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Double dissociation between STM and LTM; Empirical evidence, operationalization, and real-world application of Double dissociation between STM and LTM
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Double dissociation between STM and LTM* (verified via 10-item post-reading MCQ).
+  - **Part 17: Critiques of the unitary STM store**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Critiques of the unitary STM store; Empirical evidence, operationalization, and real-world application of Critiques of the unitary STM store
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Critiques of the unitary STM store* (verified via 10-item post-reading MCQ).
+
+### Unit 8: Working Memory Architecture
+- **Stage & Progression:** Stage 2 (Attention Dynamics, Short-Term, and Working Memory — Beginner to intermediate / Conceptual Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Working Memory Architecture* within Cognitive Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 7 and mastery of earlier Stage 1–2 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Working Memory Architecture* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world cognitive psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 7 (where applicable). Feeds directly into Unit 9.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Baddeley and Hitch's 1974 dual-task critique**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Baddeley and Hitch's 1974 dual-task critique; Empirical evidence, operationalization, and real-world application of Baddeley and Hitch's 1974 dual-task critique
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Baddeley and Hitch's 1974 dual-task critique* (verified via 10-item post-reading MCQ).
+  - **Part 02: Phonological loop: phonological store and articulatory rehearsal**
+    - *Topics:* Phonological loop; Applied & methodological implications of phonological loop
+    - *Subtopics:* phonological store; articulatory rehearsal
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Phonological loop: phonological store and articulatory rehearsal* (verified via 10-item post-reading MCQ).
+  - **Part 03: Phonological similarity effect**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Phonological similarity effect; Empirical evidence, operationalization, and real-world application of Phonological similarity effect
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Phonological similarity effect* (verified via 10-item post-reading MCQ).
+  - **Part 04: Word-length effect and speaking rate**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Word-length effect and speaking rate; Empirical evidence, operationalization, and real-world application of Word-length effect and speaking rate
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Word-length effect and speaking rate* (verified via 10-item post-reading MCQ).
+  - **Part 05: Articulatory suppression abolishing word-length effect**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Articulatory suppression abolishing word-length effect; Empirical evidence, operationalization, and real-world application of Articulatory suppression abolishing word-length effect
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Articulatory suppression abolishing word-length effect* (verified via 10-item post-reading MCQ).
+  - **Part 06: Irrelevant speech effect and changing-state hypothesis**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Irrelevant speech effect and changing-state hypothesis; Empirical evidence, operationalization, and real-world application of Irrelevant speech effect and changing-state hypothesis
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Irrelevant speech effect and changing-state hypothesis* (verified via 10-item post-reading MCQ).
+  - **Part 07: Visuospatial sketchpad: visual cache vs. inner scribe (Logie)**
+    - *Topics:* Visuospatial sketchpad; Applied & methodological implications of visuospatial sketchpad
+    - *Subtopics:* visual cache; . inner scribe (Logie)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Visuospatial sketchpad: visual cache vs. inner scribe (Logie)* (verified via 10-item post-reading MCQ).
+  - **Part 08: Mental rotation and spatial tapping interference**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Mental rotation and spatial tapping interference; Empirical evidence, operationalization, and real-world application of Mental rotation and spatial tapping interference
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mental rotation and spatial tapping interference* (verified via 10-item post-reading MCQ).
+  - **Part 09: Central executive: supervisory attentional system (Norman & Shallice)**
+    - *Topics:* Central executive; Applied & methodological implications of central executive
+    - *Subtopics:* supervisory attentional system (Norman & Shallice); Empirical evidence and boundary conditions of central executive
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Central executive: supervisory attentional system (Norman & Shallice)* (verified via 10-item post-reading MCQ).
+  - **Part 10: Miyake's unity-and-diversity: shifting, updating, inhibition**
+    - *Topics:* Miyake's unity-and-diversity; Applied & methodological implications of miyake's unity-and-diversity
+    - *Subtopics:* shifting; updating; inhibition
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Miyake's unity-and-diversity: shifting, updating, inhibition* (verified via 10-item post-reading MCQ).
+  - **Part 11: Episodic buffer as multimodal binding interface**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Episodic buffer as multimodal binding interface; Empirical evidence, operationalization, and real-world application of Episodic buffer as multimodal binding interface
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Episodic buffer as multimodal binding interface* (verified via 10-item post-reading MCQ).
+  - **Part 12: Cowan's Embedded-Processes Model of working memory**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cowan's Embedded-Processes Model of working memory; Empirical evidence, operationalization, and real-world application of Cowan's Embedded-Processes Model of working memory
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cowan's Embedded-Processes Model of working memory* (verified via 10-item post-reading MCQ).
+  - **Part 13: Engle's Executive Attention view and Operation Span (OSPAN)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Engle's Executive Attention view and Operation Span (OSPAN); Empirical evidence, operationalization, and real-world application of Engle's Executive Attention view and Operation Span (OSPAN)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Engle's Executive Attention view and Operation Span (OSPAN)* (verified via 10-item post-reading MCQ).
+  - **Part 14: Working memory capacity correlations with fluid intelligence**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Working memory capacity correlations with fluid intelligence; Empirical evidence, operationalization, and real-world application of Working memory capacity correlations with fluid intelligence
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Working memory capacity correlations with fluid intelligence* (verified via 10-item post-reading MCQ).
+  - **Part 15: Prefrontal cortex delay-period activity (Goldman-Rakic)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Prefrontal cortex delay-period activity (Goldman-Rakic); Empirical evidence, operationalization, and real-world application of Prefrontal cortex delay-period activity (Goldman-Rakic)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Prefrontal cortex delay-period activity (Goldman-Rakic)* (verified via 10-item post-reading MCQ).
+  - **Part 16: Activity-silent synaptic working memory (Stokes)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Activity-silent synaptic working memory (Stokes); Empirical evidence, operationalization, and real-world application of Activity-silent synaptic working memory (Stokes)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Activity-silent synaptic working memory (Stokes)* (verified via 10-item post-reading MCQ).
+  - **Part 17: Working memory deficits in ADHD and schizophrenia**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Working memory deficits in ADHD and schizophrenia; Empirical evidence, operationalization, and real-world application of Working memory deficits in ADHD and schizophrenia
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Working memory deficits in ADHD and schizophrenia* (verified via 10-item post-reading MCQ).
+
+### Unit 9: Long-Term Memory Encoding and Retrieval Basics
+- **Stage & Progression:** Stage 2 (Attention Dynamics, Short-Term, and Working Memory — Beginner to intermediate / Conceptual Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Long-Term Memory Encoding and Retrieval Basics* within Cognitive Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 8 and mastery of earlier Stage 1–2 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Long-Term Memory Encoding and Retrieval Basics* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world cognitive psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 8 (where applicable). Feeds directly into Unit 10.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Incidental vs. intentional learning**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Incidental vs. intentional learning; Empirical evidence, operationalization, and real-world application of Incidental vs. intentional learning
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Incidental vs. intentional learning* (verified via 10-item post-reading MCQ).
+  - **Part 02: Craik and Lockhart's Levels of Processing (structural, phonemic, semantic)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Craik and Lockhart's Levels of Processing (structural, phonemic, semantic); Empirical evidence, operationalization, and real-world application of Craik and Lockhart's Levels of Processing (structural, phonemic, semantic)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Craik and Lockhart's Levels of Processing (structural, phonemic, semantic)* (verified via 10-item post-reading MCQ).
+  - **Part 03: Self-reference effect and schema elaboration**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Self-reference effect and schema elaboration; Empirical evidence, operationalization, and real-world application of Self-reference effect and schema elaboration
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Self-reference effect and schema elaboration* (verified via 10-item post-reading MCQ).
+  - **Part 04: Elaborative rehearsal vs. maintenance rehearsal**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Elaborative rehearsal vs. maintenance rehearsal; Empirical evidence, operationalization, and real-world application of Elaborative rehearsal vs. maintenance rehearsal
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Elaborative rehearsal vs. maintenance rehearsal* (verified via 10-item post-reading MCQ).
+  - **Part 05: Critiques of circularity in Levels of Processing**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Critiques of circularity in Levels of Processing; Empirical evidence, operationalization, and real-world application of Critiques of circularity in Levels of Processing
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Critiques of circularity in Levels of Processing* (verified via 10-item post-reading MCQ).
+  - **Part 06: Transfer-Appropriate Processing (Morris, Bransford, & Franks)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Transfer-Appropriate Processing (Morris, Bransford, & Franks); Empirical evidence, operationalization, and real-world application of Transfer-Appropriate Processing (Morris, Bransford, & Franks)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Transfer-Appropriate Processing (Morris, Bransford, & Franks)* (verified via 10-item post-reading MCQ).
+  - **Part 07: Encoding Specificity Principle (Tulving & Thomson)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Encoding Specificity Principle (Tulving & Thomson); Empirical evidence, operationalization, and real-world application of Encoding Specificity Principle (Tulving & Thomson)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Encoding Specificity Principle (Tulving & Thomson)* (verified via 10-item post-reading MCQ).
+  - **Part 08: Context-dependent memory (Godden & Baddeley divers study)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Context-dependent memory (Godden & Baddeley divers study); Empirical evidence, operationalization, and real-world application of Context-dependent memory (Godden & Baddeley divers study)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Context-dependent memory (Godden & Baddeley divers study)* (verified via 10-item post-reading MCQ).
+  - **Part 09: State-dependent memory (pharmacological and physiological states)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of State-dependent memory (pharmacological and physiological states); Empirical evidence, operationalization, and real-world application of State-dependent memory (pharmacological and physiological states)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *State-dependent memory (pharmacological and physiological states)* (verified via 10-item post-reading MCQ).
+  - **Part 10: Mood-congruent vs. mood-dependent retrieval**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Mood-congruent vs. mood-dependent retrieval; Empirical evidence, operationalization, and real-world application of Mood-congruent vs. mood-dependent retrieval
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mood-congruent vs. mood-dependent retrieval* (verified via 10-item post-reading MCQ).
+  - **Part 11: Spacing effect, distributed practice, and lag effects**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Spacing effect, distributed practice, and lag effects; Empirical evidence, operationalization, and real-world application of Spacing effect, distributed practice, and lag effects
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Spacing effect, distributed practice, and lag effects* (verified via 10-item post-reading MCQ).
+  - **Part 12: Testing effect / retrieval practice (Roediger & Karpicke)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Testing effect / retrieval practice (Roediger & Karpicke); Empirical evidence, operationalization, and real-world application of Testing effect / retrieval practice (Roediger & Karpicke)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Testing effect / retrieval practice (Roediger & Karpicke)* (verified via 10-item post-reading MCQ).
+  - **Part 13: Generation effect (Slamecka & Graf)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Generation effect (Slamecka & Graf); Empirical evidence, operationalization, and real-world application of Generation effect (Slamecka & Graf)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Generation effect (Slamecka & Graf)* (verified via 10-item post-reading MCQ).
+  - **Part 14: Desirable difficulties framework (Bjork)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Desirable difficulties framework (Bjork); Empirical evidence, operationalization, and real-world application of Desirable difficulties framework (Bjork)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Desirable difficulties framework (Bjork)* (verified via 10-item post-reading MCQ).
+  - **Part 15: Dual-coding theory (Paivio) and concreteness effect**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Dual-coding theory (Paivio) and concreteness effect; Empirical evidence, operationalization, and real-world application of Dual-coding theory (Paivio) and concreteness effect
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Dual-coding theory (Paivio) and concreteness effect* (verified via 10-item post-reading MCQ).
+  - **Part 16: Mnemonic systems: method of loci, pegword, keyword**
+    - *Topics:* Mnemonic systems; Applied & methodological implications of mnemonic systems
+    - *Subtopics:* method of loci; pegword; keyword
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mnemonic systems: method of loci, pegword, keyword* (verified via 10-item post-reading MCQ).
+  - **Part 17: Metacognitive illusions during passive rereading**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Metacognitive illusions during passive rereading; Empirical evidence, operationalization, and real-world application of Metacognitive illusions during passive rereading
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Metacognitive illusions during passive rereading* (verified via 10-item post-reading MCQ).
+
+### Unit 10: Forgetting, Interference, and Consolidation
+- **Stage & Progression:** Stage 2 (Attention Dynamics, Short-Term, and Working Memory — Beginner to intermediate / Conceptual Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Forgetting, Interference, and Consolidation* within Cognitive Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 9 and mastery of earlier Stage 1–2 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Forgetting, Interference, and Consolidation* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world cognitive psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 9 (where applicable). Feeds directly into Unit 11.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Ebbinghaus forgetting curve and power-law retention**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ebbinghaus forgetting curve and power-law retention; Empirical evidence, operationalization, and real-world application of Ebbinghaus forgetting curve and power-law retention
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ebbinghaus forgetting curve and power-law retention* (verified via 10-item post-reading MCQ).
+  - **Part 02: Savings score in relearning**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Savings score in relearning; Empirical evidence, operationalization, and real-world application of Savings score in relearning
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Savings score in relearning* (verified via 10-item post-reading MCQ).
+  - **Part 03: Permastore for long-term vocabulary and algebra (Bahrick)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Permastore for long-term vocabulary and algebra (Bahrick); Empirical evidence, operationalization, and real-world application of Permastore for long-term vocabulary and algebra (Bahrick)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Permastore for long-term vocabulary and algebra (Bahrick)* (verified via 10-item post-reading MCQ).
+  - **Part 04: Trace decay theory and disuse**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Trace decay theory and disuse; Empirical evidence, operationalization, and real-world application of Trace decay theory and disuse
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Trace decay theory and disuse* (verified via 10-item post-reading MCQ).
+  - **Part 05: Proactive interference (PI) vs. retroactive interference (RI)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Proactive interference (PI) vs. retroactive interference (RI); Empirical evidence, operationalization, and real-world application of Proactive interference (PI) vs. retroactive interference (RI)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Proactive interference (PI) vs. retroactive interference (RI)* (verified via 10-item post-reading MCQ).
+  - **Part 06: Response competition and unlearning hypotheses**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Response competition and unlearning hypotheses; Empirical evidence, operationalization, and real-world application of Response competition and unlearning hypotheses
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Response competition and unlearning hypotheses* (verified via 10-item post-reading MCQ).
+  - **Part 07: Retrieval-induced forgetting (Anderson's Rp+/Rp-/Nrp paradigm)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Retrieval-induced forgetting (Anderson's Rp+/Rp-/Nrp paradigm); Empirical evidence, operationalization, and real-world application of Retrieval-induced forgetting (Anderson's Rp+/Rp-/Nrp paradigm)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Retrieval-induced forgetting (Anderson's Rp+/Rp-/Nrp paradigm)* (verified via 10-item post-reading MCQ).
+  - **Part 08: Inhibitory control vs. blocking accounts of RIF**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Inhibitory control vs. blocking accounts of RIF; Empirical evidence, operationalization, and real-world application of Inhibitory control vs. blocking accounts of RIF
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Inhibitory control vs. blocking accounts of RIF* (verified via 10-item post-reading MCQ).
+  - **Part 09: Motivated forgetting and the Think/No-Think paradigm**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Motivated forgetting and the Think/No-Think paradigm; Empirical evidence, operationalization, and real-world application of Motivated forgetting and the Think/No-Think paradigm
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Motivated forgetting and the Think/No-Think paradigm* (verified via 10-item post-reading MCQ).
+  - **Part 10: Directed forgetting: item-method vs. list-method**
+    - *Topics:* Directed forgetting; Applied & methodological implications of directed forgetting
+    - *Subtopics:* item-method; . list-method
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Directed forgetting: item-method vs. list-method* (verified via 10-item post-reading MCQ).
+  - **Part 11: Synaptic consolidation: LTP, NMDA, protein synthesis**
+    - *Topics:* Synaptic consolidation; Applied & methodological implications of synaptic consolidation
+    - *Subtopics:* LTP; NMDA; protein synthesis
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Synaptic consolidation: LTP, NMDA, protein synthesis* (verified via 10-item post-reading MCQ).
+  - **Part 12: Standard systems consolidation model vs. Multiple Trace Theory**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Standard systems consolidation model vs. Multiple Trace Theory; Empirical evidence, operationalization, and real-world application of Standard systems consolidation model vs. Multiple Trace Theory
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Standard systems consolidation model vs. Multiple Trace Theory* (verified via 10-item post-reading MCQ).
+  - **Part 13: Sleep-dependent consolidation: SWS ripples vs. REM**
+    - *Topics:* Sleep-dependent consolidation; Applied & methodological implications of sleep-dependent consolidation
+    - *Subtopics:* SWS ripples; . REM
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sleep-dependent consolidation: SWS ripples vs. REM* (verified via 10-item post-reading MCQ).
+  - **Part 14: Targeted memory reactivation (TMR) during sleep**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Targeted memory reactivation (TMR) during sleep; Empirical evidence, operationalization, and real-world application of Targeted memory reactivation (TMR) during sleep
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Targeted memory reactivation (TMR) during sleep* (verified via 10-item post-reading MCQ).
+  - **Part 15: Memory reconsolidation and lability after reactivation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Memory reconsolidation and lability after reactivation; Empirical evidence, operationalization, and real-world application of Memory reconsolidation and lability after reactivation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Memory reconsolidation and lability after reactivation* (verified via 10-item post-reading MCQ).
+  - **Part 16: Anterograde vs. retrograde amnesia and Ribot's law**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Anterograde vs. retrograde amnesia and Ribot's law; Empirical evidence, operationalization, and real-world application of Anterograde vs. retrograde amnesia and Ribot's law
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Anterograde vs. retrograde amnesia and Ribot's law* (verified via 10-item post-reading MCQ).
+  - **Part 17: Patient H.M. and medial temporal lobe amnesia**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Patient H.M. and medial temporal lobe amnesia; Empirical evidence, operationalization, and real-world application of Patient H.M. and medial temporal lobe amnesia
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Patient H.M. and medial temporal lobe amnesia* (verified via 10-item post-reading MCQ).
+
+### Unit 11: Declarative vs. Non-Declarative Memory Systems
+- **Stage & Progression:** Stage 3 (Memory Systems, Knowledge, and Mental Representation — Intermediate / Technical Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Declarative vs. Non-Declarative Memory Systems* within Cognitive Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 10 and mastery of earlier Stage 2–3 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Declarative vs. Non-Declarative Memory Systems* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world cognitive psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 10 (where applicable). Feeds directly into Unit 12.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Squire's taxonomy of long-term memory**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Squire's taxonomy of long-term memory; Empirical evidence, operationalization, and real-world application of Squire's taxonomy of long-term memory
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Squire's taxonomy of long-term memory* (verified via 10-item post-reading MCQ).
+  - **Part 02: Tulving's episodic vs. semantic memory distinction**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Tulving's episodic vs. semantic memory distinction; Empirical evidence, operationalization, and real-world application of Tulving's episodic vs. semantic memory distinction
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Tulving's episodic vs. semantic memory distinction* (verified via 10-item post-reading MCQ).
+  - **Part 03: Autonoetic vs. noetic vs. anoetic consciousness**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Autonoetic vs. noetic vs. anoetic consciousness; Empirical evidence, operationalization, and real-world application of Autonoetic vs. noetic vs. anoetic consciousness
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Autonoetic vs. noetic vs. anoetic consciousness* (verified via 10-item post-reading MCQ).
+  - **Part 04: Mental time travel: episodic future thinking (Schacter)**
+    - *Topics:* Mental time travel; Applied & methodological implications of mental time travel
+    - *Subtopics:* episodic future thinking (Schacter); Empirical evidence and boundary conditions of mental time travel
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mental time travel: episodic future thinking (Schacter)* (verified via 10-item post-reading MCQ).
+  - **Part 05: Remember/Know judgments and dual-process recognition**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Remember/Know judgments and dual-process recognition; Empirical evidence, operationalization, and real-world application of Remember/Know judgments and dual-process recognition
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Remember/Know judgments and dual-process recognition* (verified via 10-item post-reading MCQ).
+  - **Part 06: Process-Dissociation Procedure (Jacoby): recollection vs. familiarity**
+    - *Topics:* Process-Dissociation Procedure (Jacoby); Applied & methodological implications of process-dissociation procedure (jacoby)
+    - *Subtopics:* recollection; . familiarity
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Process-Dissociation Procedure (Jacoby): recollection vs. familiarity* (verified via 10-item post-reading MCQ).
+  - **Part 07: Hippocampal recollection vs. perirhinal familiarity**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Hippocampal recollection vs. perirhinal familiarity; Empirical evidence, operationalization, and real-world application of Hippocampal recollection vs. perirhinal familiarity
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Hippocampal recollection vs. perirhinal familiarity* (verified via 10-item post-reading MCQ).
+  - **Part 08: Procedural memory and basal ganglia skill acquisition**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Procedural memory and basal ganglia skill acquisition; Empirical evidence, operationalization, and real-world application of Procedural memory and basal ganglia skill acquisition
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Procedural memory and basal ganglia skill acquisition* (verified via 10-item post-reading MCQ).
+  - **Part 09: Perceptual priming and repetition suppression in cortex**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Perceptual priming and repetition suppression in cortex; Empirical evidence, operationalization, and real-world application of Perceptual priming and repetition suppression in cortex
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Perceptual priming and repetition suppression in cortex* (verified via 10-item post-reading MCQ).
+  - **Part 10: Conceptual priming and semantic activation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Conceptual priming and semantic activation; Empirical evidence, operationalization, and real-world application of Conceptual priming and semantic activation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Conceptual priming and semantic activation* (verified via 10-item post-reading MCQ).
+  - **Part 11: Mirror-reading and fragment-completion dissociations in amnesia**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Mirror-reading and fragment-completion dissociations in amnesia; Empirical evidence, operationalization, and real-world application of Mirror-reading and fragment-completion dissociations in amnesia
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mirror-reading and fragment-completion dissociations in amnesia* (verified via 10-item post-reading MCQ).
+  - **Part 12: Classical conditioning of eyeblink (cerebellum) and fear (amygdala)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Classical conditioning of eyeblink (cerebellum) and fear (amygdala); Empirical evidence, operationalization, and real-world application of Classical conditioning of eyeblink (cerebellum) and fear (amygdala)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Classical conditioning of eyeblink (cerebellum) and fear (amygdala)* (verified via 10-item post-reading MCQ).
+  - **Part 13: Non-associative learning: habituation and sensitization**
+    - *Topics:* Non-associative learning; Applied & methodological implications of non-associative learning
+    - *Subtopics:* habituation; sensitization
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Non-associative learning: habituation and sensitization* (verified via 10-item post-reading MCQ).
+  - **Part 14: Serial Reaction Time (SRT) implicit sequence learning**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Serial Reaction Time (SRT) implicit sequence learning; Empirical evidence, operationalization, and real-world application of Serial Reaction Time (SRT) implicit sequence learning
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Serial Reaction Time (SRT) implicit sequence learning* (verified via 10-item post-reading MCQ).
+  - **Part 15: Semantic dementia vs. Alzheimer's episodic-semantic dissociation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Semantic dementia vs. Alzheimer's episodic-semantic dissociation; Empirical evidence, operationalization, and real-world application of Semantic dementia vs. Alzheimer's episodic-semantic dissociation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Semantic dementia vs. Alzheimer's episodic-semantic dissociation* (verified via 10-item post-reading MCQ).
+  - **Part 16: Episodic-to-semantic transformation (semanticization)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Episodic-to-semantic transformation (semanticization); Empirical evidence, operationalization, and real-world application of Episodic-to-semantic transformation (semanticization)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Episodic-to-semantic transformation (semanticization)* (verified via 10-item post-reading MCQ).
+  - **Part 17: Critiques of strict memory-systems modularity (processing views)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Critiques of strict memory-systems modularity (processing views); Empirical evidence, operationalization, and real-world application of Critiques of strict memory-systems modularity (processing views)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Critiques of strict memory-systems modularity (processing views)* (verified via 10-item post-reading MCQ).
+
+### Unit 12: Autobiographical Memory and Reconstructive Distortion
+- **Stage & Progression:** Stage 3 (Memory Systems, Knowledge, and Mental Representation — Intermediate / Technical Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Autobiographical Memory and Reconstructive Distortion* within Cognitive Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 11 and mastery of earlier Stage 2–3 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Autobiographical Memory and Reconstructive Distortion* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world cognitive psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 11 (where applicable). Feeds directly into Unit 13.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Conway's Self-Memory System: lifetime periods, general events, ESKs**
+    - *Topics:* Conway's Self-Memory System; Applied & methodological implications of conway's self-memory system
+    - *Subtopics:* lifetime periods; general events; ESKs
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Conway's Self-Memory System: lifetime periods, general events, ESKs* (verified via 10-item post-reading MCQ).
+  - **Part 02: Working self and goal-driven memory accessibility**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Working self and goal-driven memory accessibility; Empirical evidence, operationalization, and real-world application of Working self and goal-driven memory accessibility
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Working self and goal-driven memory accessibility* (verified via 10-item post-reading MCQ).
+  - **Part 03: Reminiscence bump and cultural life scripts (Berntsen & Rubin)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Reminiscence bump and cultural life scripts (Berntsen & Rubin); Empirical evidence, operationalization, and real-world application of Reminiscence bump and cultural life scripts (Berntsen & Rubin)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Reminiscence bump and cultural life scripts (Berntsen & Rubin)* (verified via 10-item post-reading MCQ).
+  - **Part 04: Infantile amnesia: hippocampal neurogenesis, language, self-concept**
+    - *Topics:* Infantile amnesia; Applied & methodological implications of infantile amnesia
+    - *Subtopics:* hippocampal neurogenesis; language; self-concept
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Infantile amnesia: hippocampal neurogenesis, language, self-concept* (verified via 10-item post-reading MCQ).
+  - **Part 05: Flashbulb memories: Brown & Kulik vs. Neisser & Harsch Challenger study**
+    - *Topics:* Flashbulb memories; Applied & methodological implications of flashbulb memories
+    - *Subtopics:* Brown & Kulik; . Neisser & Harsch Challenger study
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Flashbulb memories: Brown & Kulik vs. Neisser & Harsch Challenger study* (verified via 10-item post-reading MCQ).
+  - **Part 06: Confidence vs. accuracy dissociation in flashbulb memories**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Confidence vs. accuracy dissociation in flashbulb memories; Empirical evidence, operationalization, and real-world application of Confidence vs. accuracy dissociation in flashbulb memories
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Confidence vs. accuracy dissociation in flashbulb memories* (verified via 10-item post-reading MCQ).
+  - **Part 07: Bartlett's War of the Ghosts and schema-driven rationalization**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Bartlett's War of the Ghosts and schema-driven rationalization; Empirical evidence, operationalization, and real-world application of Bartlett's War of the Ghosts and schema-driven rationalization
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Bartlett's War of the Ghosts and schema-driven rationalization* (verified via 10-item post-reading MCQ).
+  - **Part 08: Loftus's misinformation effect and post-event contamination**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Loftus's misinformation effect and post-event contamination; Empirical evidence, operationalization, and real-world application of Loftus's misinformation effect and post-event contamination
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Loftus's misinformation effect and post-event contamination* (verified via 10-item post-reading MCQ).
+  - **Part 09: Source monitoring framework (Johnson): external, internal, reality**
+    - *Topics:* Source monitoring framework (Johnson); Applied & methodological implications of source monitoring framework (johnson)
+    - *Subtopics:* external; internal; reality
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Source monitoring framework (Johnson): external, internal, reality* (verified via 10-item post-reading MCQ).
+  - **Part 10: Cryptomnesia and unconscious plagiarism**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cryptomnesia and unconscious plagiarism; Empirical evidence, operationalization, and real-world application of Cryptomnesia and unconscious plagiarism
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cryptomnesia and unconscious plagiarism* (verified via 10-item post-reading MCQ).
+  - **Part 11: Deese-Roediger-McDermott (DRM) false memory paradigm**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Deese-Roediger-McDermott (DRM) false memory paradigm; Empirical evidence, operationalization, and real-world application of Deese-Roediger-McDermott (DRM) false memory paradigm
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Deese-Roediger-McDermott (DRM) false memory paradigm* (verified via 10-item post-reading MCQ).
+  - **Part 12: Fuzzy-trace theory: verbatim vs. gist traces (Brainerd & Reyna)**
+    - *Topics:* Fuzzy-trace theory; Applied & methodological implications of fuzzy-trace theory
+    - *Subtopics:* verbatim; . gist traces (Brainerd & Reyna)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Fuzzy-trace theory: verbatim vs. gist traces (Brainerd & Reyna)* (verified via 10-item post-reading MCQ).
+  - **Part 13: Imagination inflation and implanted childhood events (lost in mall)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Imagination inflation and implanted childhood events (lost in mall); Empirical evidence, operationalization, and real-world application of Imagination inflation and implanted childhood events (lost in mall)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Imagination inflation and implanted childhood events (lost in mall)* (verified via 10-item post-reading MCQ).
+  - **Part 14: Recovered vs. false memory debates**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Recovered vs. false memory debates; Empirical evidence, operationalization, and real-world application of Recovered vs. false memory debates
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Recovered vs. false memory debates* (verified via 10-item post-reading MCQ).
+  - **Part 15: Eyewitness estimator variables (stress, weapon focus, cross-race)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Eyewitness estimator variables (stress, weapon focus, cross-race); Empirical evidence, operationalization, and real-world application of Eyewitness estimator variables (stress, weapon focus, cross-race)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Eyewitness estimator variables (stress, weapon focus, cross-race)* (verified via 10-item post-reading MCQ).
+  - **Part 16: Eyewitness system variables (lineup instructions, sequential, double-blind)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Eyewitness system variables (lineup instructions, sequential, double-blind); Empirical evidence, operationalization, and real-world application of Eyewitness system variables (lineup instructions, sequential, double-blind)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Eyewitness system variables (lineup instructions, sequential, double-blind)* (verified via 10-item post-reading MCQ).
+  - **Part 17: Cognitive Interview protocol for forensic recall**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cognitive Interview protocol for forensic recall; Empirical evidence, operationalization, and real-world application of Cognitive Interview protocol for forensic recall
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cognitive Interview protocol for forensic recall* (verified via 10-item post-reading MCQ).
+
+### Unit 13: Semantic Memory and Knowledge Representation
+- **Stage & Progression:** Stage 3 (Memory Systems, Knowledge, and Mental Representation — Intermediate / Technical Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Semantic Memory and Knowledge Representation* within Cognitive Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 12 and mastery of earlier Stage 2–3 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Semantic Memory and Knowledge Representation* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world cognitive psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 12 (where applicable). Feeds directly into Unit 14.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Definitional (classical) view of concepts and its failures**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Definitional (classical) view of concepts and its failures; Empirical evidence, operationalization, and real-world application of Definitional (classical) view of concepts and its failures
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Definitional (classical) view of concepts and its failures* (verified via 10-item post-reading MCQ).
+  - **Part 02: Wittgenstein's family resemblance and fuzzy boundaries**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Wittgenstein's family resemblance and fuzzy boundaries; Empirical evidence, operationalization, and real-world application of Wittgenstein's family resemblance and fuzzy boundaries
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Wittgenstein's family resemblance and fuzzy boundaries* (verified via 10-item post-reading MCQ).
+  - **Part 03: Rosch's prototype theory and graded typicality effects**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Rosch's prototype theory and graded typicality effects; Empirical evidence, operationalization, and real-world application of Rosch's prototype theory and graded typicality effects
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Rosch's prototype theory and graded typicality effects* (verified via 10-item post-reading MCQ).
+  - **Part 04: Basic-level advantage in naming, speed, and acquisition**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Basic-level advantage in naming, speed, and acquisition; Empirical evidence, operationalization, and real-world application of Basic-level advantage in naming, speed, and acquisition
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Basic-level advantage in naming, speed, and acquisition* (verified via 10-item post-reading MCQ).
+  - **Part 05: Exemplar models of categorization (Medin & Schaffer, Nosofsky)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Exemplar models of categorization (Medin & Schaffer, Nosofsky); Empirical evidence, operationalization, and real-world application of Exemplar models of categorization (Medin & Schaffer, Nosofsky)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Exemplar models of categorization (Medin & Schaffer, Nosofsky)* (verified via 10-item post-reading MCQ).
+  - **Part 06: Prototype vs. exemplar experimental dissociations**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Prototype vs. exemplar experimental dissociations; Empirical evidence, operationalization, and real-world application of Prototype vs. exemplar experimental dissociations
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Prototype vs. exemplar experimental dissociations* (verified via 10-item post-reading MCQ).
+  - **Part 07: Theory-theory and psychological essentialism (Medin & Ortony)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Theory-theory and psychological essentialism (Medin & Ortony); Empirical evidence, operationalization, and real-world application of Theory-theory and psychological essentialism (Medin & Ortony)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Theory-theory and psychological essentialism (Medin & Ortony)* (verified via 10-item post-reading MCQ).
+  - **Part 08: Collins and Quillian's hierarchical semantic network**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Collins and Quillian's hierarchical semantic network; Empirical evidence, operationalization, and real-world application of Collins and Quillian's hierarchical semantic network
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Collins and Quillian's hierarchical semantic network* (verified via 10-item post-reading MCQ).
+  - **Part 09: Cognitive economy and typicality violations in Collins & Quillian**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cognitive economy and typicality violations in Collins & Quillian; Empirical evidence, operationalization, and real-world application of Cognitive economy and typicality violations in Collins & Quillian
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cognitive economy and typicality violations in Collins & Quillian* (verified via 10-item post-reading MCQ).
+  - **Part 10: Collins and Loftus's spreading activation network**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Collins and Loftus's spreading activation network; Empirical evidence, operationalization, and real-world application of Collins and Loftus's spreading activation network
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Collins and Loftus's spreading activation network* (verified via 10-item post-reading MCQ).
+  - **Part 11: Semantic priming and lexical decision task**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Semantic priming and lexical decision task; Empirical evidence, operationalization, and real-world application of Semantic priming and lexical decision task
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Semantic priming and lexical decision task* (verified via 10-item post-reading MCQ).
+  - **Part 12: Feature comparison model (Smith, Shoben, & Rips)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Feature comparison model (Smith, Shoben, & Rips); Empirical evidence, operationalization, and real-world application of Feature comparison model (Smith, Shoben, & Rips)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Feature comparison model (Smith, Shoben, & Rips)* (verified via 10-item post-reading MCQ).
+  - **Part 13: Parallel distributed processing (PDP) semantic networks (Rogers & McClelland)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Parallel distributed processing (PDP) semantic networks (Rogers & McClelland); Empirical evidence, operationalization, and real-world application of Parallel distributed processing (PDP) semantic networks (Rogers & McClelland)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Parallel distributed processing (PDP) semantic networks (Rogers & McClelland)* (verified via 10-item post-reading MCQ).
+  - **Part 14: Hub-and-spoke model of anterior temporal lobe (Patterson & Lambon Ralph)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Hub-and-spoke model of anterior temporal lobe (Patterson & Lambon Ralph); Empirical evidence, operationalization, and real-world application of Hub-and-spoke model of anterior temporal lobe (Patterson & Lambon Ralph)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Hub-and-spoke model of anterior temporal lobe (Patterson & Lambon Ralph)* (verified via 10-item post-reading MCQ).
+  - **Part 15: Category-specific semantic deficits (living vs. non-living)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Category-specific semantic deficits (living vs. non-living); Empirical evidence, operationalization, and real-world application of Category-specific semantic deficits (living vs. non-living)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Category-specific semantic deficits (living vs. non-living)* (verified via 10-item post-reading MCQ).
+  - **Part 16: Embodied/grounded semantics and motor/sensory simulation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Embodied/grounded semantics and motor/sensory simulation; Empirical evidence, operationalization, and real-world application of Embodied/grounded semantics and motor/sensory simulation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Embodied/grounded semantics and motor/sensory simulation* (verified via 10-item post-reading MCQ).
+  - **Part 17: Scripts, frames, and event schemas (Schank & Abelson)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Scripts, frames, and event schemas (Schank & Abelson); Empirical evidence, operationalization, and real-world application of Scripts, frames, and event schemas (Schank & Abelson)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Scripts, frames, and event schemas (Schank & Abelson)* (verified via 10-item post-reading MCQ).
+
+### Unit 14: Mental Imagery and Spatial Cognition
+- **Stage & Progression:** Stage 3 (Memory Systems, Knowledge, and Mental Representation — Intermediate / Technical Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Mental Imagery and Spatial Cognition* within Cognitive Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 13 and mastery of earlier Stage 2–3 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Mental Imagery and Spatial Cognition* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world cognitive psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 13 (where applicable). Feeds directly into Unit 15.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Visual imagery vs. visual perception overlap**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Visual imagery vs. visual perception overlap; Empirical evidence, operationalization, and real-world application of Visual imagery vs. visual perception overlap
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Visual imagery vs. visual perception overlap* (verified via 10-item post-reading MCQ).
+  - **Part 02: Kosslyn's depictive/analog vs. Pylyshyn's propositional debate**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Kosslyn's depictive/analog vs. Pylyshyn's propositional debate; Empirical evidence, operationalization, and real-world application of Kosslyn's depictive/analog vs. Pylyshyn's propositional debate
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Kosslyn's depictive/analog vs. Pylyshyn's propositional debate* (verified via 10-item post-reading MCQ).
+  - **Part 03: Mental rotation (Shepard & Metzler) and angular disparity linearity**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Mental rotation (Shepard & Metzler) and angular disparity linearity; Empirical evidence, operationalization, and real-world application of Mental rotation (Shepard & Metzler) and angular disparity linearity
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mental rotation (Shepard & Metzler) and angular disparity linearity* (verified via 10-item post-reading MCQ).
+  - **Part 04: Mental scanning across Kosslyn's island map**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Mental scanning across Kosslyn's island map; Empirical evidence, operationalization, and real-world application of Mental scanning across Kosslyn's island map
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mental scanning across Kosslyn's island map* (verified via 10-item post-reading MCQ).
+  - **Part 05: Image size, visual angle, and overflow effects**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Image size, visual angle, and overflow effects; Empirical evidence, operationalization, and real-world application of Image size, visual angle, and overflow effects
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Image size, visual angle, and overflow effects* (verified via 10-item post-reading MCQ).
+  - **Part 06: Ambiguous figures and limits of mental reinterpretation (Chambers & Reisberg)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ambiguous figures and limits of mental reinterpretation (Chambers & Reisberg); Empirical evidence, operationalization, and real-world application of Ambiguous figures and limits of mental reinterpretation (Chambers & Reisberg)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ambiguous figures and limits of mental reinterpretation (Chambers & Reisberg)* (verified via 10-item post-reading MCQ).
+  - **Part 07: Top-down activation of V1 during imagery vs. TMS disruption**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Top-down activation of V1 during imagery vs. TMS disruption; Empirical evidence, operationalization, and real-world application of Top-down activation of V1 during imagery vs. TMS disruption
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Top-down activation of V1 during imagery vs. TMS disruption* (verified via 10-item post-reading MCQ).
+  - **Part 08: Individual differences: aphantasia, hyperphantasia, VVIQ**
+    - *Topics:* Individual differences; Applied & methodological implications of individual differences
+    - *Subtopics:* aphantasia; hyperphantasia; VVIQ
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Individual differences: aphantasia, hyperphantasia, VVIQ* (verified via 10-item post-reading MCQ).
+  - **Part 09: Spatial vs. object visualizers (Kozhevnikov)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Spatial vs. object visualizers (Kozhevnikov); Empirical evidence, operationalization, and real-world application of Spatial vs. object visualizers (Kozhevnikov)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Spatial vs. object visualizers (Kozhevnikov)* (verified via 10-item post-reading MCQ).
+  - **Part 10: Cognitive maps (Tolman) and hippocampal place cells (O'Keefe)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cognitive maps (Tolman) and hippocampal place cells (O'Keefe); Empirical evidence, operationalization, and real-world application of Cognitive maps (Tolman) and hippocampal place cells (O'Keefe)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cognitive maps (Tolman) and hippocampal place cells (O'Keefe)* (verified via 10-item post-reading MCQ).
+  - **Part 11: Entorhinal grid cells (Moser & Moser) and head-direction cells**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Entorhinal grid cells (Moser & Moser) and head-direction cells; Empirical evidence, operationalization, and real-world application of Entorhinal grid cells (Moser & Moser) and head-direction cells
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Entorhinal grid cells (Moser & Moser) and head-direction cells* (verified via 10-item post-reading MCQ).
+  - **Part 12: Allocentric vs. egocentric spatial reference frames**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Allocentric vs. egocentric spatial reference frames; Empirical evidence, operationalization, and real-world application of Allocentric vs. egocentric spatial reference frames
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Allocentric vs. egocentric spatial reference frames* (verified via 10-item post-reading MCQ).
+  - **Part 13: Landmark, route, and survey spatial knowledge**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Landmark, route, and survey spatial knowledge; Empirical evidence, operationalization, and real-world application of Landmark, route, and survey spatial knowledge
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Landmark, route, and survey spatial knowledge* (verified via 10-item post-reading MCQ).
+  - **Part 14: Systematic cognitive map distortions (alignment, rotation, Tversky)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Systematic cognitive map distortions (alignment, rotation, Tversky); Empirical evidence, operationalization, and real-world application of Systematic cognitive map distortions (alignment, rotation, Tversky)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Systematic cognitive map distortions (alignment, rotation, Tversky)* (verified via 10-item post-reading MCQ).
+  - **Part 15: Spatial updating and path integration**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Spatial updating and path integration; Empirical evidence, operationalization, and real-world application of Spatial updating and path integration
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Spatial updating and path integration* (verified via 10-item post-reading MCQ).
+  - **Part 16: Auditory imagery (earworms) and motor imagery**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Auditory imagery (earworms) and motor imagery; Empirical evidence, operationalization, and real-world application of Auditory imagery (earworms) and motor imagery
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Auditory imagery (earworms) and motor imagery* (verified via 10-item post-reading MCQ).
+  - **Part 17: Clinical neglect in representational imagery (Bisiach & Luzzatti)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Clinical neglect in representational imagery (Bisiach & Luzzatti); Empirical evidence, operationalization, and real-world application of Clinical neglect in representational imagery (Bisiach & Luzzatti)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Clinical neglect in representational imagery (Bisiach & Luzzatti)* (verified via 10-item post-reading MCQ).
+
+### Unit 15: Language Comprehension: Phonology and Lexicon
+- **Stage & Progression:** Stage 3 (Memory Systems, Knowledge, and Mental Representation — Intermediate / Technical Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Language Comprehension: Phonology and Lexicon* within Cognitive Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 14 and mastery of earlier Stage 2–3 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Language Comprehension: Phonology and Lexicon* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world cognitive psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 14 (where applicable). Feeds directly into Unit 16.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Hockett's design features of human language**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Hockett's design features of human language; Empirical evidence, operationalization, and real-world application of Hockett's design features of human language
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Hockett's design features of human language* (verified via 10-item post-reading MCQ).
+  - **Part 02: Phonemes, acoustic cues, and formant transitions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Phonemes, acoustic cues, and formant transitions; Empirical evidence, operationalization, and real-world application of Phonemes, acoustic cues, and formant transitions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Phonemes, acoustic cues, and formant transitions* (verified via 10-item post-reading MCQ).
+  - **Part 03: Coarticulation and the acoustic invariance problem**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Coarticulation and the acoustic invariance problem; Empirical evidence, operationalization, and real-world application of Coarticulation and the acoustic invariance problem
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Coarticulation and the acoustic invariance problem* (verified via 10-item post-reading MCQ).
+  - **Part 04: Categorical perception of speech sounds and Voice Onset Time (VOT)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Categorical perception of speech sounds and Voice Onset Time (VOT); Empirical evidence, operationalization, and real-world application of Categorical perception of speech sounds and Voice Onset Time (VOT)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Categorical perception of speech sounds and Voice Onset Time (VOT)* (verified via 10-item post-reading MCQ).
+  - **Part 05: McGurk effect and audiovisual speech integration**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of McGurk effect and audiovisual speech integration; Empirical evidence, operationalization, and real-world application of McGurk effect and audiovisual speech integration
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *McGurk effect and audiovisual speech integration* (verified via 10-item post-reading MCQ).
+  - **Part 06: Motor theory of speech perception vs. auditory accounts**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Motor theory of speech perception vs. auditory accounts; Empirical evidence, operationalization, and real-world application of Motor theory of speech perception vs. auditory accounts
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Motor theory of speech perception vs. auditory accounts* (verified via 10-item post-reading MCQ).
+  - **Part 07: Statistical segmentation of continuous speech (Saffran)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Statistical segmentation of continuous speech (Saffran); Empirical evidence, operationalization, and real-world application of Statistical segmentation of continuous speech (Saffran)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Statistical segmentation of continuous speech (Saffran)* (verified via 10-item post-reading MCQ).
+  - **Part 08: Cohort model of spoken word recognition (Marslen-Wilson)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cohort model of spoken word recognition (Marslen-Wilson); Empirical evidence, operationalization, and real-world application of Cohort model of spoken word recognition (Marslen-Wilson)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cohort model of spoken word recognition (Marslen-Wilson)* (verified via 10-item post-reading MCQ).
+  - **Part 09: TRACE connectionist model of speech perception**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of TRACE connectionist model of speech perception; Empirical evidence, operationalization, and real-world application of TRACE connectionist model of speech perception
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *TRACE connectionist model of speech perception* (verified via 10-item post-reading MCQ).
+  - **Part 10: Visual word recognition: Dual-Route Cascaded (DRC) model**
+    - *Topics:* Visual word recognition; Applied & methodological implications of visual word recognition
+    - *Subtopics:* Dual-Route Cascaded (DRC) model; Empirical evidence and boundary conditions of visual word recognition
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Visual word recognition: Dual-Route Cascaded (DRC) model* (verified via 10-item post-reading MCQ).
+  - **Part 11: Connectionist triangle model of reading (Seidenberg & McClelland)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Connectionist triangle model of reading (Seidenberg & McClelland); Empirical evidence, operationalization, and real-world application of Connectionist triangle model of reading (Seidenberg & McClelland)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Connectionist triangle model of reading (Seidenberg & McClelland)* (verified via 10-item post-reading MCQ).
+  - **Part 12: Word frequency, neighborhood density, and age-of-acquisition effects**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Word frequency, neighborhood density, and age-of-acquisition effects; Empirical evidence, operationalization, and real-world application of Word frequency, neighborhood density, and age-of-acquisition effects
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Word frequency, neighborhood density, and age-of-acquisition effects* (verified via 10-item post-reading MCQ).
+  - **Part 13: Lexical ambiguity resolution: Swinney's cross-modal priming**
+    - *Topics:* Lexical ambiguity resolution; Applied & methodological implications of lexical ambiguity resolution
+    - *Subtopics:* Swinney's cross-modal priming; Empirical evidence and boundary conditions of lexical ambiguity resolution
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Lexical ambiguity resolution: Swinney's cross-modal priming* (verified via 10-item post-reading MCQ).
+  - **Part 14: Morphological decomposition vs. whole-word storage**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Morphological decomposition vs. whole-word storage; Empirical evidence, operationalization, and real-world application of Morphological decomposition vs. whole-word storage
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Morphological decomposition vs. whole-word storage* (verified via 10-item post-reading MCQ).
+  - **Part 15: Eye-tracking metrics in reading (fixation duration, saccades, skips)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Eye-tracking metrics in reading (fixation duration, saccades, skips); Empirical evidence, operationalization, and real-world application of Eye-tracking metrics in reading (fixation duration, saccades, skips)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Eye-tracking metrics in reading (fixation duration, saccades, skips)* (verified via 10-item post-reading MCQ).
+  - **Part 16: Acquired dyslexias: phonological, surface, and deep dyslexia**
+    - *Topics:* Acquired dyslexias; Applied & methodological implications of acquired dyslexias
+    - *Subtopics:* phonological; surface; deep dyslexia
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Acquired dyslexias: phonological, surface, and deep dyslexia* (verified via 10-item post-reading MCQ).
+  - **Part 17: Developmental dyslexia and phonological core deficit**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Developmental dyslexia and phonological core deficit; Empirical evidence, operationalization, and real-world application of Developmental dyslexia and phonological core deficit
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Developmental dyslexia and phonological core deficit* (verified via 10-item post-reading MCQ).
+
+### Unit 16: Sentence Processing, Discourse, and Pragmatics
+- **Stage & Progression:** Stage 4 (Language, Reasoning, Judgment, and Decision Making — Intermediate to advanced / Advanced Knowledge)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Sentence Processing, Discourse, and Pragmatics* within Cognitive Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 15 and mastery of earlier Stage 3–4 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Sentence Processing, Discourse, and Pragmatics* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world cognitive psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 15 (where applicable). Feeds directly into Unit 17.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Phrase-structure grammar and hierarchical syntactic trees**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Phrase-structure grammar and hierarchical syntactic trees; Empirical evidence, operationalization, and real-world application of Phrase-structure grammar and hierarchical syntactic trees
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Phrase-structure grammar and hierarchical syntactic trees* (verified via 10-item post-reading MCQ).
+  - **Part 02: Temporary vs. global syntactic ambiguity**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Temporary vs. global syntactic ambiguity; Empirical evidence, operationalization, and real-world application of Temporary vs. global syntactic ambiguity
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Temporary vs. global syntactic ambiguity* (verified via 10-item post-reading MCQ).
+  - **Part 03: Garden-path model (Frazier): minimal attachment and late closure**
+    - *Topics:* Garden-path model (Frazier); Applied & methodological implications of garden-path model (frazier)
+    - *Subtopics:* minimal attachment; late closure
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Garden-path model (Frazier): minimal attachment and late closure* (verified via 10-item post-reading MCQ).
+  - **Part 04: Constraint-based models of sentence parsing (MacDonald, Tanenhaus)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Constraint-based models of sentence parsing (MacDonald, Tanenhaus); Empirical evidence, operationalization, and real-world application of Constraint-based models of sentence parsing (MacDonald, Tanenhaus)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Constraint-based models of sentence parsing (MacDonald, Tanenhaus)* (verified via 10-item post-reading MCQ).
+  - **Part 05: Visual world paradigm in incremental parsing**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Visual world paradigm in incremental parsing; Empirical evidence, operationalization, and real-world application of Visual world paradigm in incremental parsing
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Visual world paradigm in incremental parsing* (verified via 10-item post-reading MCQ).
+  - **Part 06: Syntactic complexity: object-relative vs. subject-relative clauses**
+    - *Topics:* Syntactic complexity; Applied & methodological implications of syntactic complexity
+    - *Subtopics:* object-relative; . subject-relative clauses
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Syntactic complexity: object-relative vs. subject-relative clauses* (verified via 10-item post-reading MCQ).
+  - **Part 07: N400 (semantic integration) vs. P600 (syntactic reanalysis) ERPs**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of N400 (semantic integration) vs. P600 (syntactic reanalysis) ERPs; Empirical evidence, operationalization, and real-world application of N400 (semantic integration) vs. P600 (syntactic reanalysis) ERPs
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *N400 (semantic integration) vs. P600 (syntactic reanalysis) ERPs* (verified via 10-item post-reading MCQ).
+  - **Part 08: Kintsch's Construction-Integration model of discourse**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Kintsch's Construction-Integration model of discourse; Empirical evidence, operationalization, and real-world application of Kintsch's Construction-Integration model of discourse
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Kintsch's Construction-Integration model of discourse* (verified via 10-item post-reading MCQ).
+  - **Part 09: Surface code, textbase, and situation model levels**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Surface code, textbase, and situation model levels; Empirical evidence, operationalization, and real-world application of Surface code, textbase, and situation model levels
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Surface code, textbase, and situation model levels* (verified via 10-item post-reading MCQ).
+  - **Part 10: Bridging vs. elaborative causal inferences**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Bridging vs. elaborative causal inferences; Empirical evidence, operationalization, and real-world application of Bridging vs. elaborative causal inferences
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Bridging vs. elaborative causal inferences* (verified via 10-item post-reading MCQ).
+  - **Part 11: Anaphora resolution and given-new contract**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Anaphora resolution and given-new contract; Empirical evidence, operationalization, and real-world application of Anaphora resolution and given-new contract
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Anaphora resolution and given-new contract* (verified via 10-item post-reading MCQ).
+  - **Part 12: Embodied simulation during sentence comprehension (Zwaan)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Embodied simulation during sentence comprehension (Zwaan); Empirical evidence, operationalization, and real-world application of Embodied simulation during sentence comprehension (Zwaan)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Embodied simulation during sentence comprehension (Zwaan)* (verified via 10-item post-reading MCQ).
+  - **Part 13: Grice's Cooperative Principle and conversational maxims**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Grice's Cooperative Principle and conversational maxims; Empirical evidence, operationalization, and real-world application of Grice's Cooperative Principle and conversational maxims
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Grice's Cooperative Principle and conversational maxims* (verified via 10-item post-reading MCQ).
+  - **Part 14: Conversational implicature, indirect speech acts, and irony**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Conversational implicature, indirect speech acts, and irony; Empirical evidence, operationalization, and real-world application of Conversational implicature, indirect speech acts, and irony
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Conversational implicature, indirect speech acts, and irony* (verified via 10-item post-reading MCQ).
+  - **Part 15: Metaphor comprehension: career of metaphor vs. conceptual metaphor**
+    - *Topics:* Metaphor comprehension; Applied & methodological implications of metaphor comprehension
+    - *Subtopics:* career of metaphor; . conceptual metaphor
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Metaphor comprehension: career of metaphor vs. conceptual metaphor* (verified via 10-item post-reading MCQ).
+  - **Part 16: Broca's, Wernicke's, conduction, and transcortical aphasias**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Broca's, Wernicke's, conduction, and transcortical aphasias; Empirical evidence, operationalization, and real-world application of Broca's, Wernicke's, conduction, and transcortical aphasias
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Broca's, Wernicke's, conduction, and transcortical aphasias* (verified via 10-item post-reading MCQ).
+  - **Part 17: Dual-stream neurobiology of speech (Hickok & Poeppel)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Dual-stream neurobiology of speech (Hickok & Poeppel); Empirical evidence, operationalization, and real-world application of Dual-stream neurobiology of speech (Hickok & Poeppel)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Dual-stream neurobiology of speech (Hickok & Poeppel)* (verified via 10-item post-reading MCQ).
+
+### Unit 17: Language Production, Bilingualism, and Thought
+- **Stage & Progression:** Stage 4 (Language, Reasoning, Judgment, and Decision Making — Intermediate to advanced / Advanced Knowledge)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Language Production, Bilingualism, and Thought* within Cognitive Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 16 and mastery of earlier Stage 3–4 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Language Production, Bilingualism, and Thought* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world cognitive psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 16 (where applicable). Feeds directly into Unit 18.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Levelt's speech production architecture: conceptualizer, formulator, articulator**
+    - *Topics:* Levelt's speech production architecture; Applied & methodological implications of levelt's speech production architecture
+    - *Subtopics:* conceptualizer; formulator; articulator
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Levelt's speech production architecture: conceptualizer, formulator, articulator* (verified via 10-item post-reading MCQ).
+  - **Part 02: Lemma selection vs. lexeme (phonological) encoding**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Lemma selection vs. lexeme (phonological) encoding; Empirical evidence, operationalization, and real-world application of Lemma selection vs. lexeme (phonological) encoding
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Lemma selection vs. lexeme (phonological) encoding* (verified via 10-item post-reading MCQ).
+  - **Part 03: Speech error corpora (Fromkin): Spoonerisms, perseverations, anticipations**
+    - *Topics:* Speech error corpora (Fromkin); Applied & methodological implications of speech error corpora (fromkin)
+    - *Subtopics:* Spoonerisms; perseverations; anticipations
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Speech error corpora (Fromkin): Spoonerisms, perseverations, anticipations* (verified via 10-item post-reading MCQ).
+  - **Part 04: Lexical bias effect and mixed error effect in slips of the tongue**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Lexical bias effect and mixed error effect in slips of the tongue; Empirical evidence, operationalization, and real-world application of Lexical bias effect and mixed error effect in slips of the tongue
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Lexical bias effect and mixed error effect in slips of the tongue* (verified via 10-item post-reading MCQ).
+  - **Part 05: Tip-of-the-tongue (TOT) state and partial phonological access**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Tip-of-the-tongue (TOT) state and partial phonological access; Empirical evidence, operationalization, and real-world application of Tip-of-the-tongue (TOT) state and partial phonological access
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Tip-of-the-tongue (TOT) state and partial phonological access* (verified via 10-item post-reading MCQ).
+  - **Part 06: Syntactic priming (Bock) and structural persistence**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Syntactic priming (Bock) and structural persistence; Empirical evidence, operationalization, and real-world application of Syntactic priming (Bock) and structural persistence
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Syntactic priming (Bock) and structural persistence* (verified via 10-item post-reading MCQ).
+  - **Part 07: Audience design and common ground in dialogue (Clark)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Audience design and common ground in dialogue (Clark); Empirical evidence, operationalization, and real-world application of Audience design and common ground in dialogue (Clark)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Audience design and common ground in dialogue (Clark)* (verified via 10-item post-reading MCQ).
+  - **Part 08: Bilingual lexical access: non-selective BIA+ model**
+    - *Topics:* Bilingual lexical access; Applied & methodological implications of bilingual lexical access
+    - *Subtopics:* non-selective BIA+ model; Empirical evidence and boundary conditions of bilingual lexical access
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Bilingual lexical access: non-selective BIA+ model* (verified via 10-item post-reading MCQ).
+  - **Part 09: Code-switching costs and Green's Inhibitory Control model**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Code-switching costs and Green's Inhibitory Control model; Empirical evidence, operationalization, and real-world application of Code-switching costs and Green's Inhibitory Control model
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Code-switching costs and Green's Inhibitory Control model* (verified via 10-item post-reading MCQ).
+  - **Part 10: Bilingual executive function advantage debate (Bialystok vs. Paap)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Bilingual executive function advantage debate (Bialystok vs. Paap); Empirical evidence, operationalization, and real-world application of Bilingual executive function advantage debate (Bialystok vs. Paap)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Bilingual executive function advantage debate (Bialystok vs. Paap)* (verified via 10-item post-reading MCQ).
+  - **Part 11: Critical period hypothesis and L2 neural organization**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Critical period hypothesis and L2 neural organization; Empirical evidence, operationalization, and real-world application of Critical period hypothesis and L2 neural organization
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Critical period hypothesis and L2 neural organization* (verified via 10-item post-reading MCQ).
+  - **Part 12: Sapir-Whorf linguistic relativity: determinism vs. relativity**
+    - *Topics:* Sapir-Whorf linguistic relativity; Applied & methodological implications of sapir-whorf linguistic relativity
+    - *Subtopics:* determinism; . relativity
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sapir-Whorf linguistic relativity: determinism vs. relativity* (verified via 10-item post-reading MCQ).
+  - **Part 13: Color perception across languages (Roberson, Regier, Kay)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Color perception across languages (Roberson, Regier, Kay); Empirical evidence, operationalization, and real-world application of Color perception across languages (Roberson, Regier, Kay)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Color perception across languages (Roberson, Regier, Kay)* (verified via 10-item post-reading MCQ).
+  - **Part 14: Spatial frames of reference across languages (Levinson)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Spatial frames of reference across languages (Levinson); Empirical evidence, operationalization, and real-world application of Spatial frames of reference across languages (Levinson)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Spatial frames of reference across languages (Levinson)* (verified via 10-item post-reading MCQ).
+  - **Part 15: Grammatical gender and temporal metaphors across cultures**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Grammatical gender and temporal metaphors across cultures; Empirical evidence, operationalization, and real-world application of Grammatical gender and temporal metaphors across cultures
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Grammatical gender and temporal metaphors across cultures* (verified via 10-item post-reading MCQ).
+  - **Part 16: Sign language phonology, syntax, and left-hemisphere lateralization**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Sign language phonology, syntax, and left-hemisphere lateralization; Empirical evidence, operationalization, and real-world application of Sign language phonology, syntax, and left-hemisphere lateralization
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sign language phonology, syntax, and left-hemisphere lateralization* (verified via 10-item post-reading MCQ).
+  - **Part 17: Homesign and Nicaraguan Sign Language emergence**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Homesign and Nicaraguan Sign Language emergence; Empirical evidence, operationalization, and real-world application of Homesign and Nicaraguan Sign Language emergence
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Homesign and Nicaraguan Sign Language emergence* (verified via 10-item post-reading MCQ).
+
+### Unit 18: Problem Solving and Expertise
+- **Stage & Progression:** Stage 4 (Language, Reasoning, Judgment, and Decision Making — Intermediate to advanced / Advanced Knowledge)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Problem Solving and Expertise* within Cognitive Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 17 and mastery of earlier Stage 3–4 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Problem Solving and Expertise* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world cognitive psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 17 (where applicable). Feeds directly into Unit 19.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Well-defined vs. ill-defined problems**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Well-defined vs. ill-defined problems; Empirical evidence, operationalization, and real-world application of Well-defined vs. ill-defined problems
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Well-defined vs. ill-defined problems* (verified via 10-item post-reading MCQ).
+  - **Part 02: Newell and Simon's problem space: initial, goal, operators, constraints**
+    - *Topics:* Newell and Simon's problem space; Applied & methodological implications of newell and simon's problem space
+    - *Subtopics:* initial; goal; operators; constraints
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Newell and Simon's problem space: initial, goal, operators, constraints* (verified via 10-item post-reading MCQ).
+  - **Part 03: Algorithms vs. heuristics: hill climbing, means-ends analysis, working backward**
+    - *Topics:* Algorithms vs. heuristics; Applied & methodological implications of algorithms vs. heuristics
+    - *Subtopics:* hill climbing; means-ends analysis; working backward
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Algorithms vs. heuristics: hill climbing, means-ends analysis, working backward* (verified via 10-item post-reading MCQ).
+  - **Part 04: Tower of Hanoi and Missionaries-and-Cannibals subgoal impasses**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Tower of Hanoi and Missionaries-and-Cannibals subgoal impasses; Empirical evidence, operationalization, and real-world application of Tower of Hanoi and Missionaries-and-Cannibals subgoal impasses
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Tower of Hanoi and Missionaries-and-Cannibals subgoal impasses* (verified via 10-item post-reading MCQ).
+  - **Part 05: Gestalt restructuring and productive vs. reproductive thinking**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Gestalt restructuring and productive vs. reproductive thinking; Empirical evidence, operationalization, and real-world application of Gestalt restructuring and productive vs. reproductive thinking
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Gestalt restructuring and productive vs. reproductive thinking* (verified via 10-item post-reading MCQ).
+  - **Part 06: Insight ('aha!') vs. incremental analytic problem solving**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Insight ('aha!') vs. incremental analytic problem solving; Empirical evidence, operationalization, and real-world application of Insight ('aha!') vs. incremental analytic problem solving
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Insight ('aha!') vs. incremental analytic problem solving* (verified via 10-item post-reading MCQ).
+  - **Part 07: Incubation effects and opportunistic assimilation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Incubation effects and opportunistic assimilation; Empirical evidence, operationalization, and real-world application of Incubation effects and opportunistic assimilation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Incubation effects and opportunistic assimilation* (verified via 10-item post-reading MCQ).
+  - **Part 08: Functional fixedness (Duncker's candle problem, two-string problem)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Functional fixedness (Duncker's candle problem, two-string problem); Empirical evidence, operationalization, and real-world application of Functional fixedness (Duncker's candle problem, two-string problem)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Functional fixedness (Duncker's candle problem, two-string problem)* (verified via 10-item post-reading MCQ).
+  - **Part 09: Mental set / Einstellung (Luchins water-jar problem)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Mental set / Einstellung (Luchins water-jar problem); Empirical evidence, operationalization, and real-world application of Mental set / Einstellung (Luchins water-jar problem)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mental set / Einstellung (Luchins water-jar problem)* (verified via 10-item post-reading MCQ).
+  - **Part 10: Analogical problem solving (Gick & Holyoak radiation problem)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Analogical problem solving (Gick & Holyoak radiation problem); Empirical evidence, operationalization, and real-world application of Analogical problem solving (Gick & Holyoak radiation problem)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Analogical problem solving (Gick & Holyoak radiation problem)* (verified via 10-item post-reading MCQ).
+  - **Part 11: Surface vs. structural similarity in analogical retrieval vs. mapping**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Surface vs. structural similarity in analogical retrieval vs. mapping; Empirical evidence, operationalization, and real-world application of Surface vs. structural similarity in analogical retrieval vs. mapping
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Surface vs. structural similarity in analogical retrieval vs. mapping* (verified via 10-item post-reading MCQ).
+  - **Part 12: Gentner's Structure-Mapping Theory**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Gentner's Structure-Mapping Theory; Empirical evidence, operationalization, and real-world application of Gentner's Structure-Mapping Theory
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Gentner's Structure-Mapping Theory* (verified via 10-item post-reading MCQ).
+  - **Part 13: Expertise in chess (de Groot, Chase & Simon): chunking & templates**
+    - *Topics:* Expertise in chess (de Groot, Chase & Simon); Applied & methodological implications of expertise in chess (de groot, chase & simon)
+    - *Subtopics:* chunking & templates; Empirical evidence and boundary conditions of expertise in chess (de groot, chase & simon)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Expertise in chess (de Groot, Chase & Simon): chunking & templates* (verified via 10-item post-reading MCQ).
+  - **Part 14: Deliberate practice (Ericsson) vs. domain-general intelligence (Macnamara)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Deliberate practice (Ericsson) vs. domain-general intelligence (Macnamara); Empirical evidence, operationalization, and real-world application of Deliberate practice (Ericsson) vs. domain-general intelligence (Macnamara)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Deliberate practice (Ericsson) vs. domain-general intelligence (Macnamara)* (verified via 10-item post-reading MCQ).
+  - **Part 15: Creative cognition: Geneplore model, divergent thinking, RAT**
+    - *Topics:* Creative cognition; Applied & methodological implications of creative cognition
+    - *Subtopics:* Geneplore model; divergent thinking; RAT
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Creative cognition: Geneplore model, divergent thinking, RAT* (verified via 10-item post-reading MCQ).
+  - **Part 16: Design fixation and overcoming creative blocks**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Design fixation and overcoming creative blocks; Empirical evidence, operationalization, and real-world application of Design fixation and overcoming creative blocks
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Design fixation and overcoming creative blocks* (verified via 10-item post-reading MCQ).
+  - **Part 17: Neural correlates of insight: right anterior superior temporal gyrus**
+    - *Topics:* Neural correlates of insight; Applied & methodological implications of neural correlates of insight
+    - *Subtopics:* right anterior superior temporal gyrus; Empirical evidence and boundary conditions of neural correlates of insight
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Neural correlates of insight: right anterior superior temporal gyrus* (verified via 10-item post-reading MCQ).
+
+### Unit 19: Judgment, Heuristics, and Decision Making
+- **Stage & Progression:** Stage 4 (Language, Reasoning, Judgment, and Decision Making — Intermediate to advanced / Advanced Knowledge)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Judgment, Heuristics, and Decision Making* within Cognitive Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 18 and mastery of earlier Stage 3–4 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Judgment, Heuristics, and Decision Making* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world cognitive psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 18 (where applicable). Feeds directly into Unit 20.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Expected Value vs. Expected Utility Theory (von Neumann-Morgenstern)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Expected Value vs. Expected Utility Theory (von Neumann-Morgenstern); Empirical evidence, operationalization, and real-world application of Expected Value vs. Expected Utility Theory (von Neumann-Morgenstern)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Expected Value vs. Expected Utility Theory (von Neumann-Morgenstern)* (verified via 10-item post-reading MCQ).
+  - **Part 02: Normative axioms: transitivity, independence, invariance**
+    - *Topics:* Normative axioms; Applied & methodological implications of normative axioms
+    - *Subtopics:* transitivity; independence; invariance
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Normative axioms: transitivity, independence, invariance* (verified via 10-item post-reading MCQ).
+  - **Part 03: Herbert Simon's bounded rationality and satisficing**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Herbert Simon's bounded rationality and satisficing; Empirical evidence, operationalization, and real-world application of Herbert Simon's bounded rationality and satisficing
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Herbert Simon's bounded rationality and satisficing* (verified via 10-item post-reading MCQ).
+  - **Part 04: Availability heuristic and ease-of-retrieval paradigm (Schwarz)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Availability heuristic and ease-of-retrieval paradigm (Schwarz); Empirical evidence, operationalization, and real-world application of Availability heuristic and ease-of-retrieval paradigm (Schwarz)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Availability heuristic and ease-of-retrieval paradigm (Schwarz)* (verified via 10-item post-reading MCQ).
+  - **Part 05: Representativeness heuristic and insensitivity to base rates**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Representativeness heuristic and insensitivity to base rates; Empirical evidence, operationalization, and real-world application of Representativeness heuristic and insensitivity to base rates
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Representativeness heuristic and insensitivity to base rates* (verified via 10-item post-reading MCQ).
+  - **Part 06: Conjunction fallacy (Linda problem) and law of small numbers**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Conjunction fallacy (Linda problem) and law of small numbers; Empirical evidence, operationalization, and real-world application of Conjunction fallacy (Linda problem) and law of small numbers
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Conjunction fallacy (Linda problem) and law of small numbers* (verified via 10-item post-reading MCQ).
+  - **Part 07: Anchoring and insufficient adjustment vs. selective accessibility**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Anchoring and insufficient adjustment vs. selective accessibility; Empirical evidence, operationalization, and real-world application of Anchoring and insufficient adjustment vs. selective accessibility
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Anchoring and insufficient adjustment vs. selective accessibility* (verified via 10-item post-reading MCQ).
+  - **Part 08: Hindsight bias ('I knew it all along') and outcome bias**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Hindsight bias ('I knew it all along') and outcome bias; Empirical evidence, operationalization, and real-world application of Hindsight bias ('I knew it all along') and outcome bias
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Hindsight bias ('I knew it all along') and outcome bias* (verified via 10-item post-reading MCQ).
+  - **Part 09: Prospect Theory (Kahneman & Tversky): S-shaped value function**
+    - *Topics:* Prospect Theory (Kahneman & Tversky); Applied & methodological implications of prospect theory (kahneman & tversky)
+    - *Subtopics:* S-shaped value function; Empirical evidence and boundary conditions of prospect theory (kahneman & tversky)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Prospect Theory (Kahneman & Tversky): S-shaped value function* (verified via 10-item post-reading MCQ).
+  - **Part 10: Loss aversion, diminishing sensitivity, and probability weighting**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Loss aversion, diminishing sensitivity, and probability weighting; Empirical evidence, operationalization, and real-world application of Loss aversion, diminishing sensitivity, and probability weighting
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Loss aversion, diminishing sensitivity, and probability weighting* (verified via 10-item post-reading MCQ).
+  - **Part 11: Framing effects (Asian disease problem) and mental accounting**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Framing effects (Asian disease problem) and mental accounting; Empirical evidence, operationalization, and real-world application of Framing effects (Asian disease problem) and mental accounting
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Framing effects (Asian disease problem) and mental accounting* (verified via 10-item post-reading MCQ).
+  - **Part 12: Sunk-cost fallacy, endowment effect, and status quo bias**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Sunk-cost fallacy, endowment effect, and status quo bias; Empirical evidence, operationalization, and real-world application of Sunk-cost fallacy, endowment effect, and status quo bias
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sunk-cost fallacy, endowment effect, and status quo bias* (verified via 10-item post-reading MCQ).
+  - **Part 13: Dual-process theories: Type 1 vs. Type 2 (Evans & Stanovich)**
+    - *Topics:* Dual-process theories; Applied & methodological implications of dual-process theories
+    - *Subtopics:* Type 1; . Type 2 (Evans & Stanovich)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Dual-process theories: Type 1 vs. Type 2 (Evans & Stanovich)* (verified via 10-item post-reading MCQ).
+  - **Part 14: Gigerenzer's fast-and-frugal heuristics (recognition, take-the-best)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Gigerenzer's fast-and-frugal heuristics (recognition, take-the-best); Empirical evidence, operationalization, and real-world application of Gigerenzer's fast-and-frugal heuristics (recognition, take-the-best)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Gigerenzer's fast-and-frugal heuristics (recognition, take-the-best)* (verified via 10-item post-reading MCQ).
+  - **Part 15: Ecological rationality and natural frequency formats**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ecological rationality and natural frequency formats; Empirical evidence, operationalization, and real-world application of Ecological rationality and natural frequency formats
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ecological rationality and natural frequency formats* (verified via 10-item post-reading MCQ).
+  - **Part 16: Affect heuristic and risk-as-feelings (Slovic, Loewenstein)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Affect heuristic and risk-as-feelings (Slovic, Loewenstein); Empirical evidence, operationalization, and real-world application of Affect heuristic and risk-as-feelings (Slovic, Loewenstein)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Affect heuristic and risk-as-feelings (Slovic, Loewenstein)* (verified via 10-item post-reading MCQ).
+  - **Part 17: Choice architecture, nudges, and debiasing interventions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Choice architecture, nudges, and debiasing interventions; Empirical evidence, operationalization, and real-world application of Choice architecture, nudges, and debiasing interventions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Choice architecture, nudges, and debiasing interventions* (verified via 10-item post-reading MCQ).
+
+### Unit 20: Deductive and Inductive Reasoning
+- **Stage & Progression:** Stage 4 (Language, Reasoning, Judgment, and Decision Making — Intermediate to advanced / Advanced Knowledge)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Deductive and Inductive Reasoning* within Cognitive Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 19 and mastery of earlier Stage 3–4 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Deductive and Inductive Reasoning* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world cognitive psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 19 (where applicable). Feeds directly into Unit 21.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Propositional logic: conditional rules (if P, then Q)**
+    - *Topics:* Propositional logic; Applied & methodological implications of propositional logic
+    - *Subtopics:* conditional rules (if P; then Q)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Propositional logic: conditional rules (if P, then Q)* (verified via 10-item post-reading MCQ).
+  - **Part 02: Modus ponens, modus tollens, and affirming-consequent / denying-antecedent fallacies**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Modus ponens, modus tollens, and affirming-consequent / denying-antecedent fallacies; Empirical evidence, operationalization, and real-world application of Modus ponens, modus tollens, and affirming-consequent / denying-antecedent fallacies
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Modus ponens, modus tollens, and affirming-consequent / denying-antecedent fallacies* (verified via 10-item post-reading MCQ).
+  - **Part 03: Wason four-card selection task and matching bias**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Wason four-card selection task and matching bias; Empirical evidence, operationalization, and real-world application of Wason four-card selection task and matching bias
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Wason four-card selection task and matching bias* (verified via 10-item post-reading MCQ).
+  - **Part 04: Thematic facilitation and Cosmides's social contract / cheater detection**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Thematic facilitation and Cosmides's social contract / cheater detection; Empirical evidence, operationalization, and real-world application of Thematic facilitation and Cosmides's social contract / cheater detection
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Thematic facilitation and Cosmides's social contract / cheater detection* (verified via 10-item post-reading MCQ).
+  - **Part 05: Syllogistic reasoning: atmosphere effect and conversion errors**
+    - *Topics:* Syllogistic reasoning; Applied & methodological implications of syllogistic reasoning
+    - *Subtopics:* atmosphere effect; conversion errors
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Syllogistic reasoning: atmosphere effect and conversion errors* (verified via 10-item post-reading MCQ).
+  - **Part 06: Belief bias in syllogisms (Evans)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Belief bias in syllogisms (Evans); Empirical evidence, operationalization, and real-world application of Belief bias in syllogisms (Evans)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Belief bias in syllogisms (Evans)* (verified via 10-item post-reading MCQ).
+  - **Part 07: Johnson-Laird's Mental Models Theory of deduction**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Johnson-Laird's Mental Models Theory of deduction; Empirical evidence, operationalization, and real-world application of Johnson-Laird's Mental Models Theory of deduction
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Johnson-Laird's Mental Models Theory of deduction* (verified via 10-item post-reading MCQ).
+  - **Part 08: Mental rules / natural logic (Rips, Braine) vs. mental models**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Mental rules / natural logic (Rips, Braine) vs. mental models; Empirical evidence, operationalization, and real-world application of Mental rules / natural logic (Rips, Braine) vs. mental models
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mental rules / natural logic (Rips, Braine) vs. mental models* (verified via 10-item post-reading MCQ).
+  - **Part 09: New Paradigm / Bayesian probabilistic reasoning (Oaksford & Chater)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of New Paradigm / Bayesian probabilistic reasoning (Oaksford & Chater); Empirical evidence, operationalization, and real-world application of New Paradigm / Bayesian probabilistic reasoning (Oaksford & Chater)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *New Paradigm / Bayesian probabilistic reasoning (Oaksford & Chater)* (verified via 10-item post-reading MCQ).
+  - **Part 10: Inductive generalization: similarity, typicality, diversity effects (Osherson)**
+    - *Topics:* Inductive generalization; Applied & methodological implications of inductive generalization
+    - *Subtopics:* similarity; typicality; diversity effects (Osherson)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Inductive generalization: similarity, typicality, diversity effects (Osherson)* (verified via 10-item post-reading MCQ).
+  - **Part 11: Confirmation bias and positive-test strategy (Wason 2-4-6)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Confirmation bias and positive-test strategy (Wason 2-4-6); Empirical evidence, operationalization, and real-world application of Confirmation bias and positive-test strategy (Wason 2-4-6)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Confirmation bias and positive-test strategy (Wason 2-4-6)* (verified via 10-item post-reading MCQ).
+  - **Part 12: Covariation detection and illusory correlation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Covariation detection and illusory correlation; Empirical evidence, operationalization, and real-world application of Covariation detection and illusory correlation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Covariation detection and illusory correlation* (verified via 10-item post-reading MCQ).
+  - **Part 13: Causal reasoning: power PC theory and causal Bayes nets**
+    - *Topics:* Causal reasoning; Applied & methodological implications of causal reasoning
+    - *Subtopics:* power PC theory; causal Bayes nets
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Causal reasoning: power PC theory and causal Bayes nets* (verified via 10-item post-reading MCQ).
+  - **Part 14: Counterfactual thinking: upward vs. downward, exceptionality effect**
+    - *Topics:* Counterfactual thinking; Applied & methodological implications of counterfactual thinking
+    - *Subtopics:* upward; . downward; exceptionality effect
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Counterfactual thinking: upward vs. downward, exceptionality effect* (verified via 10-item post-reading MCQ).
+  - **Part 15: Cognitive Reflection Test (Frederick) and rational thinking**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cognitive Reflection Test (Frederick) and rational thinking; Empirical evidence, operationalization, and real-world application of Cognitive Reflection Test (Frederick) and rational thinking
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cognitive Reflection Test (Frederick) and rational thinking* (verified via 10-item post-reading MCQ).
+  - **Part 16: Stanovich's distinction between algorithmic mind and reflective mind (dysrationalia)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Stanovich's distinction between algorithmic mind and reflective mind (dysrationalia); Empirical evidence, operationalization, and real-world application of Stanovich's distinction between algorithmic mind and reflective mind (dysrationalia)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Stanovich's distinction between algorithmic mind and reflective mind (dysrationalia)* (verified via 10-item post-reading MCQ).
+  - **Part 17: Neuroimaging of deductive reasoning (parietal-frontal vs. temporal)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Neuroimaging of deductive reasoning (parietal-frontal vs. temporal); Empirical evidence, operationalization, and real-world application of Neuroimaging of deductive reasoning (parietal-frontal vs. temporal)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Neuroimaging of deductive reasoning (parietal-frontal vs. temporal)* (verified via 10-item post-reading MCQ).
+
+### Unit 21: Executive Functions and Cognitive Control
+- **Stage & Progression:** Stage 5 (Executive Control, Metacognition, and Computational Models — Advanced / Critical Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Executive Functions and Cognitive Control* within Cognitive Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 20 and mastery of earlier Stage 4–5 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Executive Functions and Cognitive Control* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world cognitive psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 20 (where applicable). Feeds directly into Unit 22.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Prefrontal cortex subdivisions: DLPFC, VLPFC, ACC, OFC, frontopolar**
+    - *Topics:* Prefrontal cortex subdivisions; Applied & methodological implications of prefrontal cortex subdivisions
+    - *Subtopics:* DLPFC; VLPFC; ACC; OFC; frontopolar
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Prefrontal cortex subdivisions: DLPFC, VLPFC, ACC, OFC, frontopolar* (verified via 10-item post-reading MCQ).
+  - **Part 02: Norman and Shallice's Supervisory Attentional System (SAS)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Norman and Shallice's Supervisory Attentional System (SAS); Empirical evidence, operationalization, and real-world application of Norman and Shallice's Supervisory Attentional System (SAS)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Norman and Shallice's Supervisory Attentional System (SAS)* (verified via 10-item post-reading MCQ).
+  - **Part 03: Botvinick's conflict monitoring theory and dorsal ACC**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Botvinick's conflict monitoring theory and dorsal ACC; Empirical evidence, operationalization, and real-world application of Botvinick's conflict monitoring theory and dorsal ACC
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Botvinick's conflict monitoring theory and dorsal ACC* (verified via 10-item post-reading MCQ).
+  - **Part 04: Gratton effect (conflict adaptation) on trial-by-trial congruency**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Gratton effect (conflict adaptation) on trial-by-trial congruency; Empirical evidence, operationalization, and real-world application of Gratton effect (conflict adaptation) on trial-by-trial congruency
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Gratton effect (conflict adaptation) on trial-by-trial congruency* (verified via 10-item post-reading MCQ).
+  - **Part 05: Braver's Dual Mechanisms of Control: proactive vs. reactive**
+    - *Topics:* Braver's Dual Mechanisms of Control; Applied & methodological implications of braver's dual mechanisms of control
+    - *Subtopics:* proactive; . reactive
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Braver's Dual Mechanisms of Control: proactive vs. reactive* (verified via 10-item post-reading MCQ).
+  - **Part 06: Task-set switching: switch costs, mixing costs, backward inhibition**
+    - *Topics:* Task-set switching; Applied & methodological implications of task-set switching
+    - *Subtopics:* switch costs; mixing costs; backward inhibition
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Task-set switching: switch costs, mixing costs, backward inhibition* (verified via 10-item post-reading MCQ).
+  - **Part 07: Response inhibition: Go/No-Go and Stop-Signal Reaction Time (SSRT)**
+    - *Topics:* Response inhibition; Applied & methodological implications of response inhibition
+    - *Subtopics:* Go/No-Go; Stop-Signal Reaction Time (SSRT)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Response inhibition: Go/No-Go and Stop-Signal Reaction Time (SSRT)* (verified via 10-item post-reading MCQ).
+  - **Part 08: Right inferior frontal gyrus (rIFG) and basal ganglia hyperdirect pathway**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Right inferior frontal gyrus (rIFG) and basal ganglia hyperdirect pathway; Empirical evidence, operationalization, and real-world application of Right inferior frontal gyrus (rIFG) and basal ganglia hyperdirect pathway
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Right inferior frontal gyrus (rIFG) and basal ganglia hyperdirect pathway* (verified via 10-item post-reading MCQ).
+  - **Part 09: Error monitoring: Error-Related Negativity (ERN) and Pe**
+    - *Topics:* Error monitoring; Applied & methodological implications of error monitoring
+    - *Subtopics:* Error-Related Negativity (ERN); Pe
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Error monitoring: Error-Related Negativity (ERN) and Pe* (verified via 10-item post-reading MCQ).
+  - **Part 10: Post-error slowing and adaptive adjustment**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Post-error slowing and adaptive adjustment; Empirical evidence, operationalization, and real-world application of Post-error slowing and adaptive adjustment
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Post-error slowing and adaptive adjustment* (verified via 10-item post-reading MCQ).
+  - **Part 11: Hot vs. cool executive function (Zelazo)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Hot vs. cool executive function (Zelazo); Empirical evidence, operationalization, and real-world application of Hot vs. cool executive function (Zelazo)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Hot vs. cool executive function (Zelazo)* (verified via 10-item post-reading MCQ).
+  - **Part 12: Damasio's Somatic Marker Hypothesis and Iowa Gambling Task**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Damasio's Somatic Marker Hypothesis and Iowa Gambling Task; Empirical evidence, operationalization, and real-world application of Damasio's Somatic Marker Hypothesis and Iowa Gambling Task
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Damasio's Somatic Marker Hypothesis and Iowa Gambling Task* (verified via 10-item post-reading MCQ).
+  - **Part 13: Cognitive control training: near vs. far transfer meta-analyses**
+    - *Topics:* Cognitive control training; Applied & methodological implications of cognitive control training
+    - *Subtopics:* near; . far transfer meta-analyses
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cognitive control training: near vs. far transfer meta-analyses* (verified via 10-item post-reading MCQ).
+  - **Part 14: Dopaminergic gating and stability-flexibility trade-off (Cools)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Dopaminergic gating and stability-flexibility trade-off (Cools); Empirical evidence, operationalization, and real-world application of Dopaminergic gating and stability-flexibility trade-off (Cools)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Dopaminergic gating and stability-flexibility trade-off (Cools)* (verified via 10-item post-reading MCQ).
+  - **Part 15: Cognitive effort discounting and Expected Value of Control (Shenhav)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cognitive effort discounting and Expected Value of Control (Shenhav); Empirical evidence, operationalization, and real-world application of Cognitive effort discounting and Expected Value of Control (Shenhav)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cognitive effort discounting and Expected Value of Control (Shenhav)* (verified via 10-item post-reading MCQ).
+  - **Part 16: Dysexecutive syndrome and Wisconsin Card Sorting Test (WCST)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Dysexecutive syndrome and Wisconsin Card Sorting Test (WCST); Empirical evidence, operationalization, and real-world application of Dysexecutive syndrome and Wisconsin Card Sorting Test (WCST)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Dysexecutive syndrome and Wisconsin Card Sorting Test (WCST)* (verified via 10-item post-reading MCQ).
+  - **Part 17: Executive dysfunction across ADHD, OCD, depression, and frontal TBI**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Executive dysfunction across ADHD, OCD, depression, and frontal TBI; Empirical evidence, operationalization, and real-world application of Executive dysfunction across ADHD, OCD, depression, and frontal TBI
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Executive dysfunction across ADHD, OCD, depression, and frontal TBI* (verified via 10-item post-reading MCQ).
+
+### Unit 22: Metacognition and Metamemory
+- **Stage & Progression:** Stage 5 (Executive Control, Metacognition, and Computational Models — Advanced / Critical Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Metacognition and Metamemory* within Cognitive Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 21 and mastery of earlier Stage 4–5 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Metacognition and Metamemory* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world cognitive psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 21 (where applicable). Feeds directly into Unit 23.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Nelson and Narens's object-level vs. meta-level framework**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Nelson and Narens's object-level vs. meta-level framework; Empirical evidence, operationalization, and real-world application of Nelson and Narens's object-level vs. meta-level framework
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Nelson and Narens's object-level vs. meta-level framework* (verified via 10-item post-reading MCQ).
+  - **Part 02: Monitoring vs. control bidirectional loop**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Monitoring vs. control bidirectional loop; Empirical evidence, operationalization, and real-world application of Monitoring vs. control bidirectional loop
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Monitoring vs. control bidirectional loop* (verified via 10-item post-reading MCQ).
+  - **Part 03: Ease-of-learning (EOL) judgments before study**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ease-of-learning (EOL) judgments before study; Empirical evidence, operationalization, and real-world application of Ease-of-learning (EOL) judgments before study
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ease-of-learning (EOL) judgments before study* (verified via 10-item post-reading MCQ).
+  - **Part 04: Judgments of learning (JOLs): immediate vs. delayed-JOL accuracy**
+    - *Topics:* Judgments of learning (JOLs); Applied & methodological implications of judgments of learning (jols)
+    - *Subtopics:* immediate; . delayed-JOL accuracy
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Judgments of learning (JOLs): immediate vs. delayed-JOL accuracy* (verified via 10-item post-reading MCQ).
+  - **Part 05: Koriat's cue-utilization framework (intrinsic, extrinsic, mnemonic cues)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Koriat's cue-utilization framework (intrinsic, extrinsic, mnemonic cues); Empirical evidence, operationalization, and real-world application of Koriat's cue-utilization framework (intrinsic, extrinsic, mnemonic cues)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Koriat's cue-utilization framework (intrinsic, extrinsic, mnemonic cues)* (verified via 10-item post-reading MCQ).
+  - **Part 06: Feeling of knowing (FOK) and Hart's RJR paradigm**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Feeling of knowing (FOK) and Hart's RJR paradigm; Empirical evidence, operationalization, and real-world application of Feeling of knowing (FOK) and Hart's RJR paradigm
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Feeling of knowing (FOK) and Hart's RJR paradigm* (verified via 10-item post-reading MCQ).
+  - **Part 07: Cue-familiarity vs. partial-accessibility accounts of FOK**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cue-familiarity vs. partial-accessibility accounts of FOK; Empirical evidence, operationalization, and real-world application of Cue-familiarity vs. partial-accessibility accounts of FOK
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cue-familiarity vs. partial-accessibility accounts of FOK* (verified via 10-item post-reading MCQ).
+  - **Part 08: Tip-of-the-tongue metacognitive phenomenology**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Tip-of-the-tongue metacognitive phenomenology; Empirical evidence, operationalization, and real-world application of Tip-of-the-tongue metacognitive phenomenology
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Tip-of-the-tongue metacognitive phenomenology* (verified via 10-item post-reading MCQ).
+  - **Part 09: Confidence-accuracy calibration vs. resolution (gamma, d_a)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Confidence-accuracy calibration vs. resolution (gamma, d_a); Empirical evidence, operationalization, and real-world application of Confidence-accuracy calibration vs. resolution (gamma, d_a)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Confidence-accuracy calibration vs. resolution (gamma, d_a)* (verified via 10-item post-reading MCQ).
+  - **Part 10: Fluency illusions: font size, perceptual fluency, familiarity**
+    - *Topics:* Fluency illusions; Applied & methodological implications of fluency illusions
+    - *Subtopics:* font size; perceptual fluency; familiarity
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Fluency illusions: font size, perceptual fluency, familiarity* (verified via 10-item post-reading MCQ).
+  - **Part 11: Dunning-Kruger effect: unskilled and unaware vs. regression accounts**
+    - *Topics:* Dunning-Kruger effect; Applied & methodological implications of dunning-kruger effect
+    - *Subtopics:* unskilled; unaware; . regression accounts
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Dunning-Kruger effect: unskilled and unaware vs. regression accounts* (verified via 10-item post-reading MCQ).
+  - **Part 12: Study-time allocation: discrepancy reduction vs. region of proximal learning (Metcalfe)**
+    - *Topics:* Study-time allocation; Applied & methodological implications of study-time allocation
+    - *Subtopics:* discrepancy reduction; . region of proximal learning (Metcalfe)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Study-time allocation: discrepancy reduction vs. region of proximal learning (Metcalfe)* (verified via 10-item post-reading MCQ).
+  - **Part 13: Agenda-based regulation of study (Ariel & Dunlosky)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Agenda-based regulation of study (Ariel & Dunlosky); Empirical evidence, operationalization, and real-world application of Agenda-based regulation of study (Ariel & Dunlosky)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Agenda-based regulation of study (Ariel & Dunlosky)* (verified via 10-item post-reading MCQ).
+  - **Part 14: Metacognitive beliefs in worry and OCD (Wells)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Metacognitive beliefs in worry and OCD (Wells); Empirical evidence, operationalization, and real-world application of Metacognitive beliefs in worry and OCD (Wells)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Metacognitive beliefs in worry and OCD (Wells)* (verified via 10-item post-reading MCQ).
+  - **Part 15: Neural basis of metacognition: rostrolateral PFC (BA10) and dACC**
+    - *Topics:* Neural basis of metacognition; Applied & methodological implications of neural basis of metacognition
+    - *Subtopics:* rostrolateral PFC (BA10); dACC
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Neural basis of metacognition: rostrolateral PFC (BA10) and dACC* (verified via 10-item post-reading MCQ).
+  - **Part 16: Domain-general vs. domain-specific metacognitive efficiency (meta-d')**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Domain-general vs. domain-specific metacognitive efficiency (meta-d'); Empirical evidence, operationalization, and real-world application of Domain-general vs. domain-specific metacognitive efficiency (meta-d')
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Domain-general vs. domain-specific metacognitive efficiency (meta-d')* (verified via 10-item post-reading MCQ).
+  - **Part 17: Anosognosia and metacognitive deficits in schizophrenia and TBI**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Anosognosia and metacognitive deficits in schizophrenia and TBI; Empirical evidence, operationalization, and real-world application of Anosognosia and metacognitive deficits in schizophrenia and TBI
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Anosognosia and metacognitive deficits in schizophrenia and TBI* (verified via 10-item post-reading MCQ).
+
+### Unit 23: Consciousness, Global Workspace, and Predictive Coding
+- **Stage & Progression:** Stage 5 (Executive Control, Metacognition, and Computational Models — Advanced / Critical Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Consciousness, Global Workspace, and Predictive Coding* within Cognitive Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 22 and mastery of earlier Stage 4–5 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Consciousness, Global Workspace, and Predictive Coding* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world cognitive psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 22 (where applicable). Feeds directly into Unit 24.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Access consciousness vs. phenomenal consciousness (Block)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Access consciousness vs. phenomenal consciousness (Block); Empirical evidence, operationalization, and real-world application of Access consciousness vs. phenomenal consciousness (Block)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Access consciousness vs. phenomenal consciousness (Block)* (verified via 10-item post-reading MCQ).
+  - **Part 02: Easy problems vs. the Hard Problem of consciousness (Chalmers)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Easy problems vs. the Hard Problem of consciousness (Chalmers); Empirical evidence, operationalization, and real-world application of Easy problems vs. the Hard Problem of consciousness (Chalmers)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Easy problems vs. the Hard Problem of consciousness (Chalmers)* (verified via 10-item post-reading MCQ).
+  - **Part 03: Global Workspace Theory (Baars) and Global Neuronal Workspace (Dehaene)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Global Workspace Theory (Baars) and Global Neuronal Workspace (Dehaene); Empirical evidence, operationalization, and real-world application of Global Workspace Theory (Baars) and Global Neuronal Workspace (Dehaene)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Global Workspace Theory (Baars) and Global Neuronal Workspace (Dehaene)* (verified via 10-item post-reading MCQ).
+  - **Part 04: P3b cortical ignition vs. subliminal local sensory activation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of P3b cortical ignition vs. subliminal local sensory activation; Empirical evidence, operationalization, and real-world application of P3b cortical ignition vs. subliminal local sensory activation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *P3b cortical ignition vs. subliminal local sensory activation* (verified via 10-item post-reading MCQ).
+  - **Part 05: Integrated Information Theory (Tononi): axioms and Phi**
+    - *Topics:* Integrated Information Theory (Tononi); Applied & methodological implications of integrated information theory (tononi)
+    - *Subtopics:* axioms; Phi
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Integrated Information Theory (Tononi): axioms and Phi* (verified via 10-item post-reading MCQ).
+  - **Part 06: Higher-Order Thought (HOT) vs. First-Order sensory theories**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Higher-Order Thought (HOT) vs. First-Order sensory theories; Empirical evidence, operationalization, and real-world application of Higher-Order Thought (HOT) vs. First-Order sensory theories
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Higher-Order Thought (HOT) vs. First-Order sensory theories* (verified via 10-item post-reading MCQ).
+  - **Part 07: Recurrent Processing Theory (Lamme) in visual cortex**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Recurrent Processing Theory (Lamme) in visual cortex; Empirical evidence, operationalization, and real-world application of Recurrent Processing Theory (Lamme) in visual cortex
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Recurrent Processing Theory (Lamme) in visual cortex* (verified via 10-item post-reading MCQ).
+  - **Part 08: Experimental paradigms: binocular rivalry, CFS, masking, attentional blink**
+    - *Topics:* Experimental paradigms; Applied & methodological implications of experimental paradigms
+    - *Subtopics:* binocular rivalry; CFS; masking; attentional blink
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Experimental paradigms: binocular rivalry, CFS, masking, attentional blink* (verified via 10-item post-reading MCQ).
+  - **Part 09: No-report paradigms separating NCC from post-perceptual report**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of No-report paradigms separating NCC from post-perceptual report; Empirical evidence, operationalization, and real-world application of No-report paradigms separating NCC from post-perceptual report
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *No-report paradigms separating NCC from post-perceptual report* (verified via 10-item post-reading MCQ).
+  - **Part 10: Blindsight (Weiskrantz) and dorsal-ventral awareness dissociations**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Blindsight (Weiskrantz) and dorsal-ventral awareness dissociations; Empirical evidence, operationalization, and real-world application of Blindsight (Weiskrantz) and dorsal-ventral awareness dissociations
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Blindsight (Weiskrantz) and dorsal-ventral awareness dissociations* (verified via 10-item post-reading MCQ).
+  - **Part 11: Split-brain consciousness and left-hemisphere interpreter**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Split-brain consciousness and left-hemisphere interpreter; Empirical evidence, operationalization, and real-world application of Split-brain consciousness and left-hemisphere interpreter
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Split-brain consciousness and left-hemisphere interpreter* (verified via 10-item post-reading MCQ).
+  - **Part 12: Libet's readiness potential and conscious volition critiques (Schurger)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Libet's readiness potential and conscious volition critiques (Schurger); Empirical evidence, operationalization, and real-world application of Libet's readiness potential and conscious volition critiques (Schurger)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Libet's readiness potential and conscious volition critiques (Schurger)* (verified via 10-item post-reading MCQ).
+  - **Part 13: Predictive processing and hierarchical Bayesian brain**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Predictive processing and hierarchical Bayesian brain; Empirical evidence, operationalization, and real-world application of Predictive processing and hierarchical Bayesian brain
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Predictive processing and hierarchical Bayesian brain* (verified via 10-item post-reading MCQ).
+  - **Part 14: Free-energy principle and precision weighting (Friston, Clark)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Free-energy principle and precision weighting (Friston, Clark); Empirical evidence, operationalization, and real-world application of Free-energy principle and precision weighting (Friston, Clark)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Free-energy principle and precision weighting (Friston, Clark)* (verified via 10-item post-reading MCQ).
+  - **Part 15: Anesthesia and Perturbational Complexity Index (PCI)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Anesthesia and Perturbational Complexity Index (PCI); Empirical evidence, operationalization, and real-world application of Anesthesia and Perturbational Complexity Index (PCI)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Anesthesia and Perturbational Complexity Index (PCI)* (verified via 10-item post-reading MCQ).
+  - **Part 16: Disorders of consciousness: coma, VS/UWS, MCS, locked-in**
+    - *Topics:* Disorders of consciousness; Applied & methodological implications of disorders of consciousness
+    - *Subtopics:* coma; VS/UWS; MCS; locked-in
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Disorders of consciousness: coma, VS/UWS, MCS, locked-in* (verified via 10-item post-reading MCQ).
+  - **Part 17: Covert consciousness detection via fMRI motor imagery (Owen)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Covert consciousness detection via fMRI motor imagery (Owen); Empirical evidence, operationalization, and real-world application of Covert consciousness detection via fMRI motor imagery (Owen)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Covert consciousness detection via fMRI motor imagery (Owen)* (verified via 10-item post-reading MCQ).
+
+### Unit 24: Computational Modeling of Cognition
+- **Stage & Progression:** Stage 5 (Executive Control, Metacognition, and Computational Models — Advanced / Critical Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Computational Modeling of Cognition* within Cognitive Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 23 and mastery of earlier Stage 4–5 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Computational Modeling of Cognition* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world cognitive psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 23 (where applicable). Feeds directly into Unit 25.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Marr's three levels: computational, algorithmic, implementational**
+    - *Topics:* Marr's three levels; Applied & methodological implications of marr's three levels
+    - *Subtopics:* computational; algorithmic; implementational
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Marr's three levels: computational, algorithmic, implementational* (verified via 10-item post-reading MCQ).
+  - **Part 02: Symbolic production systems: ACT-R (Anderson) and SOAR**
+    - *Topics:* Symbolic production systems; Applied & methodological implications of symbolic production systems
+    - *Subtopics:* ACT-R (Anderson); SOAR
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Symbolic production systems: ACT-R (Anderson) and SOAR* (verified via 10-item post-reading MCQ).
+  - **Part 03: ACT-R buffers, declarative chunks, and subsymbolic activation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of ACT-R buffers, declarative chunks, and subsymbolic activation; Empirical evidence, operationalization, and real-world application of ACT-R buffers, declarative chunks, and subsymbolic activation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *ACT-R buffers, declarative chunks, and subsymbolic activation* (verified via 10-item post-reading MCQ).
+  - **Part 04: Connectionism / PDP: distributed representations and backpropagation**
+    - *Topics:* Connectionism / PDP; Applied & methodological implications of connectionism / pdp
+    - *Subtopics:* distributed representations; backpropagation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Connectionism / PDP: distributed representations and backpropagation* (verified via 10-item post-reading MCQ).
+  - **Part 05: Graceful degradation and catastrophic interference in neural nets**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Graceful degradation and catastrophic interference in neural nets; Empirical evidence, operationalization, and real-world application of Graceful degradation and catastrophic interference in neural nets
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Graceful degradation and catastrophic interference in neural nets* (verified via 10-item post-reading MCQ).
+  - **Part 06: Complementary Learning Systems (McClelland, McNaughton, O'Reilly)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Complementary Learning Systems (McClelland, McNaughton, O'Reilly); Empirical evidence, operationalization, and real-world application of Complementary Learning Systems (McClelland, McNaughton, O'Reilly)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Complementary Learning Systems (McClelland, McNaughton, O'Reilly)* (verified via 10-item post-reading MCQ).
+  - **Part 07: Hopfield networks and attractor dynamics in associative memory**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Hopfield networks and attractor dynamics in associative memory; Empirical evidence, operationalization, and real-world application of Hopfield networks and attractor dynamics in associative memory
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Hopfield networks and attractor dynamics in associative memory* (verified via 10-item post-reading MCQ).
+  - **Part 08: Sequential sampling models: Drift-Diffusion Model (Ratcliff)**
+    - *Topics:* Sequential sampling models; Applied & methodological implications of sequential sampling models
+    - *Subtopics:* Drift-Diffusion Model (Ratcliff); Empirical evidence and boundary conditions of sequential sampling models
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sequential sampling models: Drift-Diffusion Model (Ratcliff)* (verified via 10-item post-reading MCQ).
+  - **Part 09: Speed-accuracy trade-off and boundary separation vs. drift rate**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Speed-accuracy trade-off and boundary separation vs. drift rate; Empirical evidence, operationalization, and real-world application of Speed-accuracy trade-off and boundary separation vs. drift rate
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Speed-accuracy trade-off and boundary separation vs. drift rate* (verified via 10-item post-reading MCQ).
+  - **Part 10: Linear Ballistic Accumulator (LBA) model**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Linear Ballistic Accumulator (LBA) model; Empirical evidence, operationalization, and real-world application of Linear Ballistic Accumulator (LBA) model
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Linear Ballistic Accumulator (LBA) model* (verified via 10-item post-reading MCQ).
+  - **Part 11: Bayesian cognitive modeling: priors, likelihoods, rational analysis (Anderson)**
+    - *Topics:* Bayesian cognitive modeling; Applied & methodological implications of bayesian cognitive modeling
+    - *Subtopics:* priors; likelihoods; rational analysis (Anderson)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Bayesian cognitive modeling: priors, likelihoods, rational analysis (Anderson)* (verified via 10-item post-reading MCQ).
+  - **Part 12: Reinforcement learning: Rescorla-Wagner, TD error, model-based vs. model-free**
+    - *Topics:* Reinforcement learning; Applied & methodological implications of reinforcement learning
+    - *Subtopics:* Rescorla-Wagner; TD error; model-based; . model-free
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Reinforcement learning: Rescorla-Wagner, TD error, model-based vs. model-free* (verified via 10-item post-reading MCQ).
+  - **Part 13: Deep convolutional neural networks as models of ventral visual stream**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Deep convolutional neural networks as models of ventral visual stream; Empirical evidence, operationalization, and real-world application of Deep convolutional neural networks as models of ventral visual stream
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Deep convolutional neural networks as models of ventral visual stream* (verified via 10-item post-reading MCQ).
+  - **Part 14: Large Language Models (Transformers) vs. human language cognition**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Large Language Models (Transformers) vs. human language cognition; Empirical evidence, operationalization, and real-world application of Large Language Models (Transformers) vs. human language cognition
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Large Language Models (Transformers) vs. human language cognition* (verified via 10-item post-reading MCQ).
+  - **Part 15: Model comparison: AIC, BIC, cross-validation, Bayes factors**
+    - *Topics:* Model comparison; Applied & methodological implications of model comparison
+    - *Subtopics:* AIC; BIC; cross-validation; Bayes factors
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Model comparison: AIC, BIC, cross-validation, Bayes factors* (verified via 10-item post-reading MCQ).
+  - **Part 16: Parameter identifiability, recovery, and model mimicry**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Parameter identifiability, recovery, and model mimicry; Empirical evidence, operationalization, and real-world application of Parameter identifiability, recovery, and model mimicry
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Parameter identifiability, recovery, and model mimicry* (verified via 10-item post-reading MCQ).
+  - **Part 17: Goodness-of-fit vs. qualitative falsifiability**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Goodness-of-fit vs. qualitative falsifiability; Empirical evidence, operationalization, and real-world application of Goodness-of-fit vs. qualitative falsifiability
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Goodness-of-fit vs. qualitative falsifiability* (verified via 10-item post-reading MCQ).
+
+### Unit 25: Numerical Cognition and Mathematical Thinking
+- **Stage & Progression:** Stage 5 (Executive Control, Metacognition, and Computational Models — Advanced / Critical Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Numerical Cognition and Mathematical Thinking* within Cognitive Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 24 and mastery of earlier Stage 4–5 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Numerical Cognition and Mathematical Thinking* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world cognitive psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 24 (where applicable). Feeds directly into Unit 26.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Approximate Number System (ANS) and ratio-dependent Weber's law**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Approximate Number System (ANS) and ratio-dependent Weber's law; Empirical evidence, operationalization, and real-world application of Approximate Number System (ANS) and ratio-dependent Weber's law
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Approximate Number System (ANS) and ratio-dependent Weber's law* (verified via 10-item post-reading MCQ).
+  - **Part 02: Object-file system and subitizing (1–4 items)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Object-file system and subitizing (1–4 items); Empirical evidence, operationalization, and real-world application of Object-file system and subitizing (1–4 items)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Object-file system and subitizing (1–4 items)* (verified via 10-item post-reading MCQ).
+  - **Part 03: ANS acuity vs. symbolic math achievement correlations**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of ANS acuity vs. symbolic math achievement correlations; Empirical evidence, operationalization, and real-world application of ANS acuity vs. symbolic math achievement correlations
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *ANS acuity vs. symbolic math achievement correlations* (verified via 10-item post-reading MCQ).
+  - **Part 04: Dehaene's Triple-Code Model: magnitude, verbal, Arabic visual**
+    - *Topics:* Dehaene's Triple-Code Model; Applied & methodological implications of dehaene's triple-code model
+    - *Subtopics:* magnitude; verbal; Arabic visual
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Dehaene's Triple-Code Model: magnitude, verbal, Arabic visual* (verified via 10-item post-reading MCQ).
+  - **Part 05: Intraparietal sulcus (IPS) in analog magnitude representation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Intraparietal sulcus (IPS) in analog magnitude representation; Empirical evidence, operationalization, and real-world application of Intraparietal sulcus (IPS) in analog magnitude representation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Intraparietal sulcus (IPS) in analog magnitude representation* (verified via 10-item post-reading MCQ).
+  - **Part 06: Angular gyrus in verbal arithmetic fact retrieval**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Angular gyrus in verbal arithmetic fact retrieval; Empirical evidence, operationalization, and real-world application of Angular gyrus in verbal arithmetic fact retrieval
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Angular gyrus in verbal arithmetic fact retrieval* (verified via 10-item post-reading MCQ).
+  - **Part 07: SNARC effect (Spatial-Numerical Association of Response Codes)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of SNARC effect (Spatial-Numerical Association of Response Codes); Empirical evidence, operationalization, and real-world application of SNARC effect (Spatial-Numerical Association of Response Codes)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *SNARC effect (Spatial-Numerical Association of Response Codes)* (verified via 10-item post-reading MCQ).
+  - **Part 08: Mental number line: linear vs. logarithmic compression (Siegler)**
+    - *Topics:* Mental number line; Applied & methodological implications of mental number line
+    - *Subtopics:* linear; . logarithmic compression (Siegler)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mental number line: linear vs. logarithmic compression (Siegler)* (verified via 10-item post-reading MCQ).
+  - **Part 09: Distance effect and size effect in number comparison**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Distance effect and size effect in number comparison; Empirical evidence, operationalization, and real-world application of Distance effect and size effect in number comparison
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Distance effect and size effect in number comparison* (verified via 10-item post-reading MCQ).
+  - **Part 10: Cardinality principle and knower-levels in children (Wynn, Carey)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cardinality principle and knower-levels in children (Wynn, Carey); Empirical evidence, operationalization, and real-world application of Cardinality principle and knower-levels in children (Wynn, Carey)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cardinality principle and knower-levels in children (Wynn, Carey)* (verified via 10-item post-reading MCQ).
+  - **Part 11: Cross-linguistic number naming transparency (East Asian vs. English)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cross-linguistic number naming transparency (East Asian vs. English); Empirical evidence, operationalization, and real-world application of Cross-linguistic number naming transparency (East Asian vs. English)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cross-linguistic number naming transparency (East Asian vs. English)* (verified via 10-item post-reading MCQ).
+  - **Part 12: Arithmetic strategies: counting-all, counting-on, min, retrieval**
+    - *Topics:* Arithmetic strategies; Applied & methodological implications of arithmetic strategies
+    - *Subtopics:* counting-all; counting-on; min; retrieval
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Arithmetic strategies: counting-all, counting-on, min, retrieval* (verified via 10-item post-reading MCQ).
+  - **Part 13: Conceptual vs. procedural mathematical knowledge**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Conceptual vs. procedural mathematical knowledge; Empirical evidence, operationalization, and real-world application of Conceptual vs. procedural mathematical knowledge
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Conceptual vs. procedural mathematical knowledge* (verified via 10-item post-reading MCQ).
+  - **Part 14: Fraction and rational number processing bottlenecks**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Fraction and rational number processing bottlenecks; Empirical evidence, operationalization, and real-world application of Fraction and rational number processing bottlenecks
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Fraction and rational number processing bottlenecks* (verified via 10-item post-reading MCQ).
+  - **Part 15: Math anxiety and working memory capacity disruption**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Math anxiety and working memory capacity disruption; Empirical evidence, operationalization, and real-world application of Math anxiety and working memory capacity disruption
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Math anxiety and working memory capacity disruption* (verified via 10-item post-reading MCQ).
+  - **Part 16: Developmental dyscalculia: core number deficit vs. domain-general**
+    - *Topics:* Developmental dyscalculia; Applied & methodological implications of developmental dyscalculia
+    - *Subtopics:* core number deficit; . domain-general
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Developmental dyscalculia: core number deficit vs. domain-general* (verified via 10-item post-reading MCQ).
+  - **Part 17: Acquired acalculia and Gerstmann's syndrome**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Acquired acalculia and Gerstmann's syndrome; Empirical evidence, operationalization, and real-world application of Acquired acalculia and Gerstmann's syndrome
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Acquired acalculia and Gerstmann's syndrome* (verified via 10-item post-reading MCQ).
+
+### Unit 26: Social and Affective Cognition
+- **Stage & Progression:** Stage 6 (Specialized Domains, Aging, and Translational Frontiers — Expert development / Independent Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Social and Affective Cognition* within Cognitive Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 25 and mastery of earlier Stage 5–6 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Social and Affective Cognition* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world cognitive psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 25 (where applicable). Feeds directly into Unit 27.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Theory of Mind (ToM) / mentalizing network: TPJ, mPFC, precuneus**
+    - *Topics:* Theory of Mind (ToM) / mentalizing network; Applied & methodological implications of theory of mind (tom) / mentalizing network
+    - *Subtopics:* TPJ; mPFC; precuneus
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Theory of Mind (ToM) / mentalizing network: TPJ, mPFC, precuneus* (verified via 10-item post-reading MCQ).
+  - **Part 02: Implicit vs. explicit mentalizing systems**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Implicit vs. explicit mentalizing systems; Empirical evidence, operationalization, and real-world application of Implicit vs. explicit mentalizing systems
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Implicit vs. explicit mentalizing systems* (verified via 10-item post-reading MCQ).
+  - **Part 03: Mirror neuron system: action understanding vs. mentalizing**
+    - *Topics:* Mirror neuron system; Applied & methodological implications of mirror neuron system
+    - *Subtopics:* action understanding; . mentalizing
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mirror neuron system: action understanding vs. mentalizing* (verified via 10-item post-reading MCQ).
+  - **Part 04: Emotion-attention interactions: amygdala-driven capture**
+    - *Topics:* Emotion-attention interactions; Applied & methodological implications of emotion-attention interactions
+    - *Subtopics:* amygdala-driven capture; Empirical evidence and boundary conditions of emotion-attention interactions
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Emotion-attention interactions: amygdala-driven capture* (verified via 10-item post-reading MCQ).
+  - **Part 05: Emotional memory enhancement: basolateral amygdala + stress hormones**
+    - *Topics:* Emotional memory enhancement; Applied & methodological implications of emotional memory enhancement
+    - *Subtopics:* basolateral amygdala + stress hormones; Empirical evidence and boundary conditions of emotional memory enhancement
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Emotional memory enhancement: basolateral amygdala + stress hormones* (verified via 10-item post-reading MCQ).
+  - **Part 06: Weapon focus and tunnel memory trade-offs**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Weapon focus and tunnel memory trade-offs; Empirical evidence, operationalization, and real-world application of Weapon focus and tunnel memory trade-offs
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Weapon focus and tunnel memory trade-offs* (verified via 10-item post-reading MCQ).
+  - **Part 07: Mood-congruent memory and interpretive biases in depression**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Mood-congruent memory and interpretive biases in depression; Empirical evidence, operationalization, and real-world application of Mood-congruent memory and interpretive biases in depression
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mood-congruent memory and interpretive biases in depression* (verified via 10-item post-reading MCQ).
+  - **Part 08: Cognitive reappraisal vs. expressive suppression neural circuits**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cognitive reappraisal vs. expressive suppression neural circuits; Empirical evidence, operationalization, and real-world application of Cognitive reappraisal vs. expressive suppression neural circuits
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cognitive reappraisal vs. expressive suppression neural circuits* (verified via 10-item post-reading MCQ).
+  - **Part 09: Empathy (affective sharing) vs. compassion (prosocial motivation)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Empathy (affective sharing) vs. compassion (prosocial motivation); Empirical evidence, operationalization, and real-world application of Empathy (affective sharing) vs. compassion (prosocial motivation)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Empathy (affective sharing) vs. compassion (prosocial motivation)* (verified via 10-item post-reading MCQ).
+  - **Part 10: Moral judgment dual-process model (Greene): utilitarian vs. deontological**
+    - *Topics:* Moral judgment dual-process model (Greene); Applied & methodological implications of moral judgment dual-process model (greene)
+    - *Subtopics:* utilitarian; . deontological
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Moral judgment dual-process model (Greene): utilitarian vs. deontological* (verified via 10-item post-reading MCQ).
+  - **Part 11: Implicit social cognition and automatic stereotype activation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Implicit social cognition and automatic stereotype activation; Empirical evidence, operationalization, and real-world application of Implicit social cognition and automatic stereotype activation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Implicit social cognition and automatic stereotype activation* (verified via 10-item post-reading MCQ).
+  - **Part 12: Social exclusion (Cyberball) and dACC/insula overlap with physical pain**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Social exclusion (Cyberball) and dACC/insula overlap with physical pain; Empirical evidence, operationalization, and real-world application of Social exclusion (Cyberball) and dACC/insula overlap with physical pain
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Social exclusion (Cyberball) and dACC/insula overlap with physical pain* (verified via 10-item post-reading MCQ).
+  - **Part 13: Rejection sensitivity and hypervigilance**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Rejection sensitivity and hypervigilance; Empirical evidence, operationalization, and real-world application of Rejection sensitivity and hypervigilance
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Rejection sensitivity and hypervigilance* (verified via 10-item post-reading MCQ).
+  - **Part 14: Interoception, predictive affective coding, and constructed emotion (Barrett)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Interoception, predictive affective coding, and constructed emotion (Barrett); Empirical evidence, operationalization, and real-world application of Interoception, predictive affective coding, and constructed emotion (Barrett)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Interoception, predictive affective coding, and constructed emotion (Barrett)* (verified via 10-item post-reading MCQ).
+  - **Part 15: Affective forecasting errors and immune neglect**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Affective forecasting errors and immune neglect; Empirical evidence, operationalization, and real-world application of Affective forecasting errors and immune neglect
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Affective forecasting errors and immune neglect* (verified via 10-item post-reading MCQ).
+  - **Part 16: Social influence on memory conformity**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Social influence on memory conformity; Empirical evidence, operationalization, and real-world application of Social influence on memory conformity
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Social influence on memory conformity* (verified via 10-item post-reading MCQ).
+  - **Part 17: Joint action and shared task representations**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Joint action and shared task representations; Empirical evidence, operationalization, and real-world application of Joint action and shared task representations
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Joint action and shared task representations* (verified via 10-item post-reading MCQ).
+
+### Unit 27: Cognitive Aging and Neurodegenerative Decline
+- **Stage & Progression:** Stage 6 (Specialized Domains, Aging, and Translational Frontiers — Expert development / Independent Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Cognitive Aging and Neurodegenerative Decline* within Cognitive Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 26 and mastery of earlier Stage 5–6 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Cognitive Aging and Neurodegenerative Decline* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world cognitive psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 26 (where applicable). Feeds directly into Unit 28.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Cross-sectional vs. longitudinal aging trajectories (Seattle Longitudinal Study)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cross-sectional vs. longitudinal aging trajectories (Seattle Longitudinal Study); Empirical evidence, operationalization, and real-world application of Cross-sectional vs. longitudinal aging trajectories (Seattle Longitudinal Study)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cross-sectional vs. longitudinal aging trajectories (Seattle Longitudinal Study)* (verified via 10-item post-reading MCQ).
+  - **Part 02: Fluid intelligence decline vs. crystallized vocabulary preservation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Fluid intelligence decline vs. crystallized vocabulary preservation; Empirical evidence, operationalization, and real-world application of Fluid intelligence decline vs. crystallized vocabulary preservation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Fluid intelligence decline vs. crystallized vocabulary preservation* (verified via 10-item post-reading MCQ).
+  - **Part 03: Processing speed theory of cognitive aging (Salthouse)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Processing speed theory of cognitive aging (Salthouse); Empirical evidence, operationalization, and real-world application of Processing speed theory of cognitive aging (Salthouse)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Processing speed theory of cognitive aging (Salthouse)* (verified via 10-item post-reading MCQ).
+  - **Part 04: Inhibitory deficit theory (Hasher & Zacks) and irrelevant distraction**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Inhibitory deficit theory (Hasher & Zacks) and irrelevant distraction; Empirical evidence, operationalization, and real-world application of Inhibitory deficit theory (Hasher & Zacks) and irrelevant distraction
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Inhibitory deficit theory (Hasher & Zacks) and irrelevant distraction* (verified via 10-item post-reading MCQ).
+  - **Part 05: Working memory and episodic retrieval deficits vs. intact implicit memory**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Working memory and episodic retrieval deficits vs. intact implicit memory; Empirical evidence, operationalization, and real-world application of Working memory and episodic retrieval deficits vs. intact implicit memory
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Working memory and episodic retrieval deficits vs. intact implicit memory* (verified via 10-item post-reading MCQ).
+  - **Part 06: Source monitoring failures and false memory susceptibility in aging**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Source monitoring failures and false memory susceptibility in aging; Empirical evidence, operationalization, and real-world application of Source monitoring failures and false memory susceptibility in aging
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Source monitoring failures and false memory susceptibility in aging* (verified via 10-item post-reading MCQ).
+  - **Part 07: Positivity effect in aging attention and memory (Carstensen)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Positivity effect in aging attention and memory (Carstensen); Empirical evidence, operationalization, and real-world application of Positivity effect in aging attention and memory (Carstensen)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Positivity effect in aging attention and memory (Carstensen)* (verified via 10-item post-reading MCQ).
+  - **Part 08: HAROLD model (Hemispheric Asymmetry Reduction in Older Adults)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of HAROLD model (Hemispheric Asymmetry Reduction in Older Adults); Empirical evidence, operationalization, and real-world application of HAROLD model (Hemispheric Asymmetry Reduction in Older Adults)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *HAROLD model (Hemispheric Asymmetry Reduction in Older Adults)* (verified via 10-item post-reading MCQ).
+  - **Part 09: PASA shift (Posterior-Anterior Shift in Aging)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of PASA shift (Posterior-Anterior Shift in Aging); Empirical evidence, operationalization, and real-world application of PASA shift (Posterior-Anterior Shift in Aging)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *PASA shift (Posterior-Anterior Shift in Aging)* (verified via 10-item post-reading MCQ).
+  - **Part 10: CRUNCH model (Compensation-Related Utilization of Neural Circuits)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of CRUNCH model (Compensation-Related Utilization of Neural Circuits); Empirical evidence, operationalization, and real-world application of CRUNCH model (Compensation-Related Utilization of Neural Circuits)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *CRUNCH model (Compensation-Related Utilization of Neural Circuits)* (verified via 10-item post-reading MCQ).
+  - **Part 11: Cognitive reserve and brain maintenance mechanisms (Stern)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cognitive reserve and brain maintenance mechanisms (Stern); Empirical evidence, operationalization, and real-world application of Cognitive reserve and brain maintenance mechanisms (Stern)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cognitive reserve and brain maintenance mechanisms (Stern)* (verified via 10-item post-reading MCQ).
+  - **Part 12: Normal aging vs. Mild Cognitive Impairment (MCI)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Normal aging vs. Mild Cognitive Impairment (MCI); Empirical evidence, operationalization, and real-world application of Normal aging vs. Mild Cognitive Impairment (MCI)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Normal aging vs. Mild Cognitive Impairment (MCI)* (verified via 10-item post-reading MCQ).
+  - **Part 13: Alzheimer's disease: episodic encoding collapse and default mode loss**
+    - *Topics:* Alzheimer's disease; Applied & methodological implications of alzheimer's disease
+    - *Subtopics:* episodic encoding collapse; default mode loss
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Alzheimer's disease: episodic encoding collapse and default mode loss* (verified via 10-item post-reading MCQ).
+  - **Part 14: Semantic dementia: progressive loss of semantic hub**
+    - *Topics:* Semantic dementia; Applied & methodological implications of semantic dementia
+    - *Subtopics:* progressive loss of semantic hub; Empirical evidence and boundary conditions of semantic dementia
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Semantic dementia: progressive loss of semantic hub* (verified via 10-item post-reading MCQ).
+  - **Part 15: Frontotemporal dementia and Lewy body cognitive profiles**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Frontotemporal dementia and Lewy body cognitive profiles; Empirical evidence, operationalization, and real-world application of Frontotemporal dementia and Lewy body cognitive profiles
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Frontotemporal dementia and Lewy body cognitive profiles* (verified via 10-item post-reading MCQ).
+  - **Part 16: Aerobic exercise, bilingualism, and lifestyle moderators of decline**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Aerobic exercise, bilingualism, and lifestyle moderators of decline; Empirical evidence, operationalization, and real-world application of Aerobic exercise, bilingualism, and lifestyle moderators of decline
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Aerobic exercise, bilingualism, and lifestyle moderators of decline* (verified via 10-item post-reading MCQ).
+  - **Part 17: Evaluating commercial cognitive training claims critically**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Evaluating commercial cognitive training claims critically; Empirical evidence, operationalization, and real-world application of Evaluating commercial cognitive training claims critically
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evaluating commercial cognitive training claims critically* (verified via 10-item post-reading MCQ).
+
+### Unit 28: Music, Timing, and Aesthetic Cognition
+- **Stage & Progression:** Stage 6 (Specialized Domains, Aging, and Translational Frontiers — Expert development / Independent Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Music, Timing, and Aesthetic Cognition* within Cognitive Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 27 and mastery of earlier Stage 5–6 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Music, Timing, and Aesthetic Cognition* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world cognitive psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 27 (where applicable). Feeds directly into Unit 29.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Pitch, chroma, octave equivalence, and tonality in auditory cortex**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Pitch, chroma, octave equivalence, and tonality in auditory cortex; Empirical evidence, operationalization, and real-world application of Pitch, chroma, octave equivalence, and tonality in auditory cortex
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Pitch, chroma, octave equivalence, and tonality in auditory cortex* (verified via 10-item post-reading MCQ).
+  - **Part 02: Consonance, dissonance, and harmonicity processing**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Consonance, dissonance, and harmonicity processing; Empirical evidence, operationalization, and real-world application of Consonance, dissonance, and harmonicity processing
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Consonance, dissonance, and harmonicity processing* (verified via 10-item post-reading MCQ).
+  - **Part 03: Beat induction, meter, and basal ganglia-SMA motor coupling**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Beat induction, meter, and basal ganglia-SMA motor coupling; Empirical evidence, operationalization, and real-world application of Beat induction, meter, and basal ganglia-SMA motor coupling
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Beat induction, meter, and basal ganglia-SMA motor coupling* (verified via 10-item post-reading MCQ).
+  - **Part 04: Musical expectancy, prediction error, and chills (Huron, Zatorre)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Musical expectancy, prediction error, and chills (Huron, Zatorre); Empirical evidence, operationalization, and real-world application of Musical expectancy, prediction error, and chills (Huron, Zatorre)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Musical expectancy, prediction error, and chills (Huron, Zatorre)* (verified via 10-item post-reading MCQ).
+  - **Part 05: Congenital amusia ('tone deafness') and frontotemporal connectivity**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Congenital amusia ('tone deafness') and frontotemporal connectivity; Empirical evidence, operationalization, and real-world application of Congenital amusia ('tone deafness') and frontotemporal connectivity
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Congenital amusia ('tone deafness') and frontotemporal connectivity* (verified via 10-item post-reading MCQ).
+  - **Part 06: Acquired amusia vs. aphasia double dissociations**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Acquired amusia vs. aphasia double dissociations; Empirical evidence, operationalization, and real-world application of Acquired amusia vs. aphasia double dissociations
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Acquired amusia vs. aphasia double dissociations* (verified via 10-item post-reading MCQ).
+  - **Part 07: Music-language overlap: Patel's OPERA and SSIRH hypotheses**
+    - *Topics:* Music-language overlap; Applied & methodological implications of music-language overlap
+    - *Subtopics:* Patel's OPERA; SSIRH hypotheses
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Music-language overlap: Patel's OPERA and SSIRH hypotheses* (verified via 10-item post-reading MCQ).
+  - **Part 08: Musical training and near/far cognitive transfer debates**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Musical training and near/far cognitive transfer debates; Empirical evidence, operationalization, and real-world application of Musical training and near/far cognitive transfer debates
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Musical training and near/far cognitive transfer debates* (verified via 10-item post-reading MCQ).
+  - **Part 09: Interval timing: scalar expectancy (pacemaker-accumulator) model**
+    - *Topics:* Interval timing; Applied & methodological implications of interval timing
+    - *Subtopics:* scalar expectancy (pacemaker-accumulator) model; Empirical evidence and boundary conditions of interval timing
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Interval timing: scalar expectancy (pacemaker-accumulator) model* (verified via 10-item post-reading MCQ).
+  - **Part 10: Striatal beat-frequency model of timing**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Striatal beat-frequency model of timing; Empirical evidence, operationalization, and real-world application of Striatal beat-frequency model of timing
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Striatal beat-frequency model of timing* (verified via 10-item post-reading MCQ).
+  - **Part 11: Prospective vs. retrospective time estimation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Prospective vs. retrospective time estimation; Empirical evidence, operationalization, and real-world application of Prospective vs. retrospective time estimation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Prospective vs. retrospective time estimation* (verified via 10-item post-reading MCQ).
+  - **Part 12: Oddball dilation and emotion effects on subjective time**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Oddball dilation and emotion effects on subjective time; Empirical evidence, operationalization, and real-world application of Oddball dilation and emotion effects on subjective time
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Oddball dilation and emotion effects on subjective time* (verified via 10-item post-reading MCQ).
+  - **Part 13: Neuroaesthetics: fluency, optimal complexity, reward circuitry**
+    - *Topics:* Neuroaesthetics; Applied & methodological implications of neuroaesthetics
+    - *Subtopics:* fluency; optimal complexity; reward circuitry
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Neuroaesthetics: fluency, optimal complexity, reward circuitry* (verified via 10-item post-reading MCQ).
+  - **Part 14: Synesthesia: grapheme-color, cross-activation vs. disinhibited feedback**
+    - *Topics:* Synesthesia; Applied & methodological implications of synesthesia
+    - *Subtopics:* grapheme-color; cross-activation; . disinhibited feedback
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Synesthesia: grapheme-color, cross-activation vs. disinhibited feedback* (verified via 10-item post-reading MCQ).
+  - **Part 15: Savant syndrome and exceptional musical/calendrical memory**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Savant syndrome and exceptional musical/calendrical memory; Empirical evidence, operationalization, and real-world application of Savant syndrome and exceptional musical/calendrical memory
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Savant syndrome and exceptional musical/calendrical memory* (verified via 10-item post-reading MCQ).
+  - **Part 16: Preserved musical memory in Alzheimer's disease (SMA/ACC)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Preserved musical memory in Alzheimer's disease (SMA/ACC); Empirical evidence, operationalization, and real-world application of Preserved musical memory in Alzheimer's disease (SMA/ACC)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Preserved musical memory in Alzheimer's disease (SMA/ACC)* (verified via 10-item post-reading MCQ).
+  - **Part 17: Cross-cultural universals vs. variation in musical cognition**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cross-cultural universals vs. variation in musical cognition; Empirical evidence, operationalization, and real-world application of Cross-cultural universals vs. variation in musical cognition
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cross-cultural universals vs. variation in musical cognition* (verified via 10-item post-reading MCQ).
+
+### Unit 29: Cognitive Ergonomics, Human Factors, and AI
+- **Stage & Progression:** Stage 6 (Specialized Domains, Aging, and Translational Frontiers — Expert development / Independent Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Cognitive Ergonomics, Human Factors, and AI* within Cognitive Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 28 and mastery of earlier Stage 5–6 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Cognitive Ergonomics, Human Factors, and AI* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world cognitive psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 28 (where applicable). Feeds directly into Unit 30.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Information processing in complex sociotechnical systems**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Information processing in complex sociotechnical systems; Empirical evidence, operationalization, and real-world application of Information processing in complex sociotechnical systems
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Information processing in complex sociotechnical systems* (verified via 10-item post-reading MCQ).
+  - **Part 02: Endsley's Situation Awareness: perception, comprehension, projection**
+    - *Topics:* Endsley's Situation Awareness; Applied & methodological implications of endsley's situation awareness
+    - *Subtopics:* perception; comprehension; projection
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Endsley's Situation Awareness: perception, comprehension, projection* (verified via 10-item post-reading MCQ).
+  - **Part 03: Mental workload measurement: NASA-TLX, dual-task, pupilometry**
+    - *Topics:* Mental workload measurement; Applied & methodological implications of mental workload measurement
+    - *Subtopics:* NASA-TLX; dual-task; pupilometry
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mental workload measurement: NASA-TLX, dual-task, pupilometry* (verified via 10-item post-reading MCQ).
+  - **Part 04: Vigilance and sustained monitoring in aviation, radiology, security**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Vigilance and sustained monitoring in aviation, radiology, security; Empirical evidence, operationalization, and real-world application of Vigilance and sustained monitoring in aviation, radiology, security
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Vigilance and sustained monitoring in aviation, radiology, security* (verified via 10-item post-reading MCQ).
+  - **Part 05: Automation bias, complacency, and out-of-the-loop performance**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Automation bias, complacency, and out-of-the-loop performance; Empirical evidence, operationalization, and real-world application of Automation bias, complacency, and out-of-the-loop performance
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Automation bias, complacency, and out-of-the-loop performance* (verified via 10-item post-reading MCQ).
+  - **Part 06: Levels of automation and dynamic function allocation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Levels of automation and dynamic function allocation; Empirical evidence, operationalization, and real-world application of Levels of automation and dynamic function allocation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Levels of automation and dynamic function allocation* (verified via 10-item post-reading MCQ).
+  - **Part 07: Reason's human error taxonomy: slips, lapses, mistakes, violations**
+    - *Topics:* Reason's human error taxonomy; Applied & methodological implications of reason's human error taxonomy
+    - *Subtopics:* slips; lapses; mistakes; violations
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Reason's human error taxonomy: slips, lapses, mistakes, violations* (verified via 10-item post-reading MCQ).
+  - **Part 08: Norman's affordances, signifiers, constraints, and conceptual models**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Norman's affordances, signifiers, constraints, and conceptual models; Empirical evidence, operationalization, and real-world application of Norman's affordances, signifiers, constraints, and conceptual models
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Norman's affordances, signifiers, constraints, and conceptual models* (verified via 10-item post-reading MCQ).
+  - **Part 09: Cognitive Task Analysis (CTA) for eliciting expert tacit knowledge**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cognitive Task Analysis (CTA) for eliciting expert tacit knowledge; Empirical evidence, operationalization, and real-world application of Cognitive Task Analysis (CTA) for eliciting expert tacit knowledge
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cognitive Task Analysis (CTA) for eliciting expert tacit knowledge* (verified via 10-item post-reading MCQ).
+  - **Part 10: Driver distraction: hands-free phone cognitive load vs. visual**
+    - *Topics:* Driver distraction; Applied & methodological implications of driver distraction
+    - *Subtopics:* hands-free phone cognitive load; . visual
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Driver distraction: hands-free phone cognitive load vs. visual* (verified via 10-item post-reading MCQ).
+  - **Part 11: Interruptions, task resumption lags, and prospective memory failures**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Interruptions, task resumption lags, and prospective memory failures; Empirical evidence, operationalization, and real-world application of Interruptions, task resumption lags, and prospective memory failures
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Interruptions, task resumption lags, and prospective memory failures* (verified via 10-item post-reading MCQ).
+  - **Part 12: Human-AI teaming, explainability, and calibrated trust**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Human-AI teaming, explainability, and calibrated trust; Empirical evidence, operationalization, and real-world application of Human-AI teaming, explainability, and calibrated trust
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Human-AI teaming, explainability, and calibrated trust* (verified via 10-item post-reading MCQ).
+  - **Part 13: Algorithm aversion vs. algorithm appreciation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Algorithm aversion vs. algorithm appreciation; Empirical evidence, operationalization, and real-world application of Algorithm aversion vs. algorithm appreciation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Algorithm aversion vs. algorithm appreciation* (verified via 10-item post-reading MCQ).
+  - **Part 14: Cognitive offloading to smartphones, GPS, and search engines (Risko & Gilbert)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cognitive offloading to smartphones, GPS, and search engines (Risko & Gilbert); Empirical evidence, operationalization, and real-world application of Cognitive offloading to smartphones, GPS, and search engines (Risko & Gilbert)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cognitive offloading to smartphones, GPS, and search engines (Risko & Gilbert)* (verified via 10-item post-reading MCQ).
+  - **Part 15: Google effect / transactive memory with digital tools**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Google effect / transactive memory with digital tools; Empirical evidence, operationalization, and real-world application of Google effect / transactive memory with digital tools
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Google effect / transactive memory with digital tools* (verified via 10-item post-reading MCQ).
+  - **Part 16: Generative AI effects on critical thinking and writing cognition**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Generative AI effects on critical thinking and writing cognition; Empirical evidence, operationalization, and real-world application of Generative AI effects on critical thinking and writing cognition
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Generative AI effects on critical thinking and writing cognition* (verified via 10-item post-reading MCQ).
+  - **Part 17: Designing error-tolerant medical and cockpit interfaces**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Designing error-tolerant medical and cockpit interfaces; Empirical evidence, operationalization, and real-world application of Designing error-tolerant medical and cockpit interfaces
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Designing error-tolerant medical and cockpit interfaces* (verified via 10-item post-reading MCQ).
+
+### Unit 30: Translational Cognitive Science and Clinical Applications
+- **Stage & Progression:** Stage 6 (Specialized Domains, Aging, and Translational Frontiers — Expert development / Independent Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Translational Cognitive Science and Clinical Applications* within Cognitive Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 29 and mastery of earlier Stage 5–6 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Translational Cognitive Science and Clinical Applications* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world cognitive psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 29 (where applicable). Culminates in the Stage 6 Final Competency Profile and independent capstone.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Cognitive Bias Modification (CBM-A, CBM-I) for anxiety and depression**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cognitive Bias Modification (CBM-A, CBM-I) for anxiety and depression; Empirical evidence, operationalization, and real-world application of Cognitive Bias Modification (CBM-A, CBM-I) for anxiety and depression
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cognitive Bias Modification (CBM-A, CBM-I) for anxiety and depression* (verified via 10-item post-reading MCQ).
+  - **Part 02: Meta-analytic efficacy and boundary conditions of CBM**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Meta-analytic efficacy and boundary conditions of CBM; Empirical evidence, operationalization, and real-world application of Meta-analytic efficacy and boundary conditions of CBM
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Meta-analytic efficacy and boundary conditions of CBM* (verified via 10-item post-reading MCQ).
+  - **Part 03: Working memory and executive training in pediatric ADHD**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Working memory and executive training in pediatric ADHD; Empirical evidence, operationalization, and real-world application of Working memory and executive training in pediatric ADHD
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Working memory and executive training in pediatric ADHD* (verified via 10-item post-reading MCQ).
+  - **Part 04: Cognitive Remediation Therapy (CRT) in schizophrenia**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cognitive Remediation Therapy (CRT) in schizophrenia; Empirical evidence, operationalization, and real-world application of Cognitive Remediation Therapy (CRT) in schizophrenia
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cognitive Remediation Therapy (CRT) in schizophrenia* (verified via 10-item post-reading MCQ).
+  - **Part 05: Compensatory memory rehabilitation after TBI (errorless learning, PQRST)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Compensatory memory rehabilitation after TBI (errorless learning, PQRST); Empirical evidence, operationalization, and real-world application of Compensatory memory rehabilitation after TBI (errorless learning, PQRST)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Compensatory memory rehabilitation after TBI (errorless learning, PQRST)* (verified via 10-item post-reading MCQ).
+  - **Part 06: Spaced retrieval and vanishing cues in dementia care**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Spaced retrieval and vanishing cues in dementia care; Empirical evidence, operationalization, and real-world application of Spaced retrieval and vanishing cues in dementia care
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Spaced retrieval and vanishing cues in dementia care* (verified via 10-item post-reading MCQ).
+  - **Part 07: Cognitive behavioral therapy mechanisms as cognitive restructuring**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cognitive behavioral therapy mechanisms as cognitive restructuring; Empirical evidence, operationalization, and real-world application of Cognitive behavioral therapy mechanisms as cognitive restructuring
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cognitive behavioral therapy mechanisms as cognitive restructuring* (verified via 10-item post-reading MCQ).
+  - **Part 08: Exposure therapy as inhibitory memory retrieval learning**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Exposure therapy as inhibitory memory retrieval learning; Empirical evidence, operationalization, and real-world application of Exposure therapy as inhibitory memory retrieval learning
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Exposure therapy as inhibitory memory retrieval learning* (verified via 10-item post-reading MCQ).
+  - **Part 09: Applying retrieval practice, spacing, and interleaving in schools**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Applying retrieval practice, spacing, and interleaving in schools; Empirical evidence, operationalization, and real-world application of Applying retrieval practice, spacing, and interleaving in schools
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Applying retrieval practice, spacing, and interleaving in schools* (verified via 10-item post-reading MCQ).
+  - **Part 10: Medical education: diagnostic reasoning and dual-process bias mitigation**
+    - *Topics:* Medical education; Applied & methodological implications of medical education
+    - *Subtopics:* diagnostic reasoning; dual-process bias mitigation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Medical education: diagnostic reasoning and dual-process bias mitigation* (verified via 10-item post-reading MCQ).
+  - **Part 11: Forensic translation: sequential lineups, blind administration, cognitive interview**
+    - *Topics:* Forensic translation; Applied & methodological implications of forensic translation
+    - *Subtopics:* sequential lineups; blind administration; cognitive interview
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Forensic translation: sequential lineups, blind administration, cognitive interview* (verified via 10-item post-reading MCQ).
+  - **Part 12: Behavioral public policy: nudges, defaults, and sludge removal**
+    - *Topics:* Behavioral public policy; Applied & methodological implications of behavioral public policy
+    - *Subtopics:* nudges; defaults; sludge removal
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Behavioral public policy: nudges, defaults, and sludge removal* (verified via 10-item post-reading MCQ).
+  - **Part 13: Brain-computer interfaces (BCI) using P300 and motor imagery**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Brain-computer interfaces (BCI) using P300 and motor imagery; Empirical evidence, operationalization, and real-world application of Brain-computer interfaces (BCI) using P300 and motor imagery
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Brain-computer interfaces (BCI) using P300 and motor imagery* (verified via 10-item post-reading MCQ).
+  - **Part 14: Assistive cognitive technologies for aging in place**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Assistive cognitive technologies for aging in place; Empirical evidence, operationalization, and real-world application of Assistive cognitive technologies for aging in place
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Assistive cognitive technologies for aging in place* (verified via 10-item post-reading MCQ).
+  - **Part 15: Translational pitfalls: lab-to-field voltage drop**
+    - *Topics:* Translational pitfalls; Applied & methodological implications of translational pitfalls
+    - *Subtopics:* lab-to-field voltage drop; Empirical evidence and boundary conditions of translational pitfalls
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Translational pitfalls: lab-to-field voltage drop* (verified via 10-item post-reading MCQ).
+  - **Part 16: Preregistration and adversarial collaboration in applied cognition**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Preregistration and adversarial collaboration in applied cognition; Empirical evidence, operationalization, and real-world application of Preregistration and adversarial collaboration in applied cognition
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Preregistration and adversarial collaboration in applied cognition* (verified via 10-item post-reading MCQ).
+  - **Part 17: Capstone synthesis: from neural mechanisms to real-world human cognition**
+    - *Topics:* Capstone synthesis; Applied & methodological implications of capstone synthesis
+    - *Subtopics:* from neural mechanisms to real-world human cognition; Empirical evidence and boundary conditions of capstone synthesis
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Capstone synthesis: from neural mechanisms to real-world human cognition* (verified via 10-item post-reading MCQ).
+
+## D. Progression Map
+1. **Stage 1 (Beginner — Foundations):** Establishes core definitions, historical evolution, scope, and foundational principles.
+2. **Stage 2 (Beginner to Intermediate — Conceptual Understanding):** Develops fluency in core theories, classifications, and explanatory models.
+3. **Stage 3 (Intermediate — Technical Competence):** Builds procedural mastery in assessment, experimental/analytical methods, and applied tools.
+4. **Stage 4 (Intermediate to Advanced — Advanced Knowledge):** Introduces specialized frameworks, complex interactions, and contemporary developments.
+5. **Stage 5 (Advanced — Critical Understanding):** Trains learners to interrogate assumptions, replication debates, ethical tensions, and competing paradigms.
+6. **Stage 6 (Expert Development — Independent Competence):** Integrates all prior stages into original research design, complex case/system architecture, and scholarly leadership.
+
+## E. Assessment Framework
+- **Per-Part Micro-Assessment:** Every part concludes with a 10-question diagnostic MCQ (recall, conceptual differentiation, scenario application, and critical thinking) with immediate feedback and spaced-revision flagging.
+- **Unit-Level Formative Checks:** Short-answer syntheses, methodological error-spotting drills, and applied case formulations.
+- **Stage-Level Summative Evaluations:** Cumulative mixed-format exams (MCQs + structured essays + data/case critique) gating progression across Beginner, Intermediate, and Advanced tiers.
+- **Capstone Independent Project (Stage 6):** Original research proposal, psychometric/statistical pipeline, or applied intervention blueprint defended against peer/expert critique.
+
+## F. Final Competency Profile
+Upon completing all 6 stages (30 units, 510 parts) of **Cognitive Psychology**, the learner can:
+- Articulate the historical, philosophical, and empirical foundations of Cognitive Psychology using precise academic terminology.
+- Compare and synthesize competing theoretical models without conflating levels of analysis.
+- Select, execute, and interpret appropriate research, quantitative, or applied methods while controlling bias and confounds.
+- Critically audit published literature for methodological rigor, generalizability, cultural fairness, and ethical compliance.
+- Design and defend independent scholarly, clinical, or applied projects from problem formulation through dissemination.
+
+## G. Quality Audit
+- **Foundational & Advanced Coverage:** Verified across 6 progressive stages (30 units, 510 distinct parts) with explicit Stage 1→6 scaffolding.
+- **Duplication & Sequencing Check:** All unit and part titles within the category are distinct and sequenced from foundational definitions to expert capstone synthesis.
+- **Theory-Practice Balance:** Stages 1–2 anchor theory/concepts; Stages 3–4 anchor methods/applications; Stages 5–6 anchor critique/independent execution.
+- **Limitations & Specialist Prerequisites:** Stage 5–6 quantitative, neurobiological, or clinical units assume mastery of Stage 3–4 methods and may benefit from parallel practice in Research Methodology and Psychological Statistics.

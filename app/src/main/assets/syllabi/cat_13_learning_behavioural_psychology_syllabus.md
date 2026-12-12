@@ -1,0 +1,2548 @@
+# Learning & Behavioural Psychology — Master Academic Syllabus
+
+## A. Curriculum Overview
+- **Subject Name:** Learning & Behavioural Psychology
+- **Academic Scope:** Non-associative, Pavlovian, operant, choice/matching, associative models, ABA, behavioral economics, and computational RL.
+- **Intended Learner Level:** Undergraduate to Behavior Analyst / Neuroscientist (progressive 6-stage mastery)
+- **Overall Purpose:** Build progressive mastery in Learning & Behavioural Psychology from foundational definitions and historical roots through theoretical frameworks, technical/methodological competence, advanced specialization, critical evaluation, and independent research or professional application.
+- **Prerequisites:** Stage 1 requires no prior specialist background beyond general academic literacy; Stages 2–6 sequentially require mastery of preceding stages.
+- **Learning Philosophy:** Spiral, mastery-oriented progression pairing conceptual depth, technical operationalization, critical debate analysis, and 10-question active-recall verification after every part.
+- **Total Stages and Units:** 6 Stages | 30 Units | 510 Parts
+
+## B. Curriculum Roadmap
+### Stage 1: Foundations of Learning, Habituation, and Classical Conditioning (Beginner | Foundations)
+*Definitions, historical evolution, core terminology, scope, and foundational principles.*
+- **Unit 1:** Conceptual Foundations of Learning and Behavior (17 parts)
+- **Unit 2:** Non-Associative Learning: Habituation and Sensitization (17 parts)
+- **Unit 3:** Pavlovian Conditioning Procedures and Temporal Arrangements (17 parts)
+- **Unit 4:** Extinction, Inhibition, and Recovery Phenomena (17 parts)
+- **Unit 5:** Basic Mechanisms of Operant Conditioning (17 parts)
+
+### Stage 2: Schedules of Reinforcement, Choice, and Stimulus Control (Beginner to intermediate | Conceptual Understanding)
+*Core theories, classifications, mechanisms, and foundational analytical frameworks.*
+- **Unit 6:** Simple and Compound Schedules of Reinforcement (17 parts)
+- **Unit 7:** Choice Behavior and the Matching Law (17 parts)
+- **Unit 8:** Stimulus Control, Generalization, and Discrimination (17 parts)
+- **Unit 9:** Aversive Control: Escape, Avoidance, and Punishment (17 parts)
+- **Unit 10:** Biological Constraints and Comparative Learning (17 parts)
+
+### Stage 3: Associative Learning Theories, Cognitive Maps, and Memory Integration (Intermediate | Technical Competence)
+*Research/clinical/applied methods, measurement tools, procedures, and structured applications.*
+- **Unit 11:** Contiguity, Contingency, and Prediction Error Models (17 parts)
+- **Unit 12:** Spatial Learning, Cognitive Maps, and Episodic-Like Cognition (17 parts)
+- **Unit 13:** Observational Learning, Modeling, and Social Cognitive Theory (17 parts)
+- **Unit 14:** Human Associative Learning, Causal Inference, and Implicit Conditioning (17 parts)
+- **Unit 15:** Neurobiology of Learning and Synaptic Plasticity (17 parts)
+
+### Stage 4: Applied Behavior Analysis (ABA) and Clinical Behavioral Interventions (Intermediate to advanced | Advanced Knowledge)
+*Specialized models, complex interactions, contemporary empirical developments, and advanced methods.*
+- **Unit 16:** Behavioral Assessment and Functional Behavior Assessment (FBA) (17 parts)
+- **Unit 17:** Single-Case Experimental Designs in Behavioral Practice (17 parts)
+- **Unit 18:** Function-Based Interventions and Skill Acquisition (17 parts)
+- **Unit 19:** Clinical Behavior Therapy: Exposure, Activation, and Contingency Management (17 parts)
+- **Unit 20:** Verbal Behavior and Relational Frame Theory (RFT) (17 parts)
+
+### Stage 5: Computational Reinforcement Learning, Habit Neuroscience, and Complex Behavior (Advanced | Critical Understanding)
+*Theoretical debates, methodological limitations, replication/validity controversies, and competing paradigms.*
+- **Unit 21:** Computational Reinforcement Learning in Psychology and Neuroscience (17 parts)
+- **Unit 22:** Memory Reconsolidation, Extinction Enhancement, and Relapse Prevention (17 parts)
+- **Unit 23:** Behavioral Economics, Neuroeconomics, and Decision Pathology (17 parts)
+- **Unit 24:** Behavioral Momentum, Quantitative Analysis, and Behavioral Dynamics (17 parts)
+- **Unit 25:** Ethical, Legal, and Professional Standards in Behavioral Science (17 parts)
+
+### Stage 6: Mastery Synthesis, Translational Research, and Organizational/Digital Behavior (Expert development | Independent Competence)
+*Original research design, professional/clinical execution, synthesis, and capstone problem-solving.*
+- **Unit 26:** Organizational Behavior Management (OBM) and Systems Analysis (17 parts)
+- **Unit 27:** Precision Teaching, Behavioral Education, and Skill Fluency (17 parts)
+- **Unit 28:** Behavioral Pharmacology and Addiction Learning Models (17 parts)
+- **Unit 29:** Digital Habit Engineering, Persuasive Tech, and AI Agents (17 parts)
+- **Unit 30:** Translational Capstone: Designing Learning & Behavioral Protocols (17 parts)
+
+## C. Detailed Syllabus
+### Unit 1: Conceptual Foundations of Learning and Behavior
+- **Stage & Progression:** Stage 1 (Foundations of Learning, Habituation, and Classical Conditioning — Beginner / Foundations)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Conceptual Foundations of Learning and Behavior* within Learning & Behavioural Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** None (entry-level foundational unit).
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Conceptual Foundations of Learning and Behavior* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world learning & behavioural psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 1 (where applicable). Feeds directly into Unit 2.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Distinguishing learning from maturation, fatigue, and reflexes**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Distinguishing learning from maturation, fatigue, and reflexes; Empirical evidence, operationalization, and real-world application of Distinguishing learning from maturation, fatigue, and reflexes
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Distinguishing learning from maturation, fatigue, and reflexes* (verified via 10-item post-reading MCQ).
+  - **Part 02: Historical roots: Descartes's dualism and British empiricist associationism**
+    - *Topics:* Historical roots; Applied & methodological implications of historical roots
+    - *Subtopics:* Descartes's dualism; British empiricist associationism
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Historical roots: Descartes's dualism and British empiricist associationism* (verified via 10-item post-reading MCQ).
+  - **Part 03: Darwinian continuity and comparative animal learning traditions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Darwinian continuity and comparative animal learning traditions; Empirical evidence, operationalization, and real-world application of Darwinian continuity and comparative animal learning traditions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Darwinian continuity and comparative animal learning traditions* (verified via 10-item post-reading MCQ).
+  - **Part 04: Morgan's canon and parsimony in behavioral explanation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Morgan's canon and parsimony in behavioral explanation; Empirical evidence, operationalization, and real-world application of Morgan's canon and parsimony in behavioral explanation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Morgan's canon and parsimony in behavioral explanation* (verified via 10-item post-reading MCQ).
+  - **Part 05: Thorndike's puzzle box and the Law of Effect**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Thorndike's puzzle box and the Law of Effect; Empirical evidence, operationalization, and real-world application of Thorndike's puzzle box and the Law of Effect
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Thorndike's puzzle box and the Law of Effect* (verified via 10-item post-reading MCQ).
+  - **Part 06: Watson's methodological behaviorism and Little Albert**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Watson's methodological behaviorism and Little Albert; Empirical evidence, operationalization, and real-world application of Watson's methodological behaviorism and Little Albert
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Watson's methodological behaviorism and Little Albert* (verified via 10-item post-reading MCQ).
+  - **Part 07: Skinner's radical behaviorism and private events**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Skinner's radical behaviorism and private events; Empirical evidence, operationalization, and real-world application of Skinner's radical behaviorism and private events
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Skinner's radical behaviorism and private events* (verified via 10-item post-reading MCQ).
+  - **Part 08: Hull's hypothetico-deductive drive-reduction theory**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Hull's hypothetico-deductive drive-reduction theory; Empirical evidence, operationalization, and real-world application of Hull's hypothetico-deductive drive-reduction theory
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Hull's hypothetico-deductive drive-reduction theory* (verified via 10-item post-reading MCQ).
+  - **Part 09: Tolman's purposive behaviorism and intervening variables**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Tolman's purposive behaviorism and intervening variables; Empirical evidence, operationalization, and real-world application of Tolman's purposive behaviorism and intervening variables
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Tolman's purposive behaviorism and intervening variables* (verified via 10-item post-reading MCQ).
+  - **Part 10: Performance versus learning distinction in behavioral experiments**
+    - *Topics:* Conceptual definition and assumptions of Performance; Conceptual definition and assumptions of learning distinction in behavioral experiments; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Performance; Core mechanisms of learning distinction in behavioral experiments; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Performance versus learning distinction in behavioral experiments* (verified via 10-item post-reading MCQ).
+  - **Part 11: Operational definitions of behavioral rate, latency, and topography**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Operational definitions of behavioral rate, latency, and topography; Empirical evidence, operationalization, and real-world application of Operational definitions of behavioral rate, latency, and topography
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Operational definitions of behavioral rate, latency, and topography* (verified via 10-item post-reading MCQ).
+  - **Part 12: Cumulative recorders and real-time behavioral measurement**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cumulative recorders and real-time behavioral measurement; Empirical evidence, operationalization, and real-world application of Cumulative recorders and real-time behavioral measurement
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cumulative recorders and real-time behavioral measurement* (verified via 10-item post-reading MCQ).
+  - **Part 13: Single-subject experimental logic versus group-average designs**
+    - *Topics:* Conceptual definition and assumptions of Single-subject experimental logic; Conceptual definition and assumptions of group-average designs; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Single-subject experimental logic; Core mechanisms of group-average designs; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Single-subject experimental logic versus group-average designs* (verified via 10-item post-reading MCQ).
+  - **Part 14: Ontogenetic versus phylogenetic behavioral adaptation**
+    - *Topics:* Conceptual definition and assumptions of Ontogenetic; Conceptual definition and assumptions of phylogenetic behavioral adaptation; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Ontogenetic; Core mechanisms of phylogenetic behavioral adaptation; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ontogenetic versus phylogenetic behavioral adaptation* (verified via 10-item post-reading MCQ).
+  - **Part 15: Evolutionary constraints on learning and prepared associations**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Evolutionary constraints on learning and prepared associations; Empirical evidence, operationalization, and real-world application of Evolutionary constraints on learning and prepared associations
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evolutionary constraints on learning and prepared associations* (verified via 10-item post-reading MCQ).
+  - **Part 16: Ethical guidelines for animal and human conditioning research**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ethical guidelines for animal and human conditioning research; Empirical evidence, operationalization, and real-world application of Ethical guidelines for animal and human conditioning research
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ethical guidelines for animal and human conditioning research* (verified via 10-item post-reading MCQ).
+  - **Part 17: Overview of associative, non-associative, and observational paradigms**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Overview of associative, non-associative, and observational paradigms; Empirical evidence, operationalization, and real-world application of Overview of associative, non-associative, and observational paradigms
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Overview of associative, non-associative, and observational paradigms* (verified via 10-item post-reading MCQ).
+
+### Unit 2: Non-Associative Learning: Habituation and Sensitization
+- **Stage & Progression:** Stage 1 (Foundations of Learning, Habituation, and Classical Conditioning — Beginner / Foundations)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Non-Associative Learning: Habituation and Sensitization* within Learning & Behavioural Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 1 and mastery of earlier Stage 1–1 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Non-Associative Learning: Habituation and Sensitization* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world learning & behavioural psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 1 (where applicable). Feeds directly into Unit 3.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Orienting reflex and defensive reflex distinctions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Orienting reflex and defensive reflex distinctions; Empirical evidence, operationalization, and real-world application of Orienting reflex and defensive reflex distinctions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Orienting reflex and defensive reflex distinctions* (verified via 10-item post-reading MCQ).
+  - **Part 02: Habituation definition and exclusion of sensory adaptation/fatigue**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Habituation definition and exclusion of sensory adaptation/fatigue; Empirical evidence, operationalization, and real-world application of Habituation definition and exclusion of sensory adaptation/fatigue
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Habituation definition and exclusion of sensory adaptation/fatigue* (verified via 10-item post-reading MCQ).
+  - **Part 03: Dishabituation via presentation of a novel intervening stimulus**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Dishabituation via presentation of a novel intervening stimulus; Empirical evidence, operationalization, and real-world application of Dishabituation via presentation of a novel intervening stimulus
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Dishabituation via presentation of a novel intervening stimulus* (verified via 10-item post-reading MCQ).
+  - **Part 04: Spontaneous recovery of habituated responses over rest**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Spontaneous recovery of habituated responses over rest; Empirical evidence, operationalization, and real-world application of Spontaneous recovery of habituated responses over rest
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Spontaneous recovery of habituated responses over rest* (verified via 10-item post-reading MCQ).
+  - **Part 05: Short-term versus long-term habituation kinetics**
+    - *Topics:* Conceptual definition and assumptions of Short-term; Conceptual definition and assumptions of long-term habituation kinetics; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Short-term; Core mechanisms of long-term habituation kinetics; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Short-term versus long-term habituation kinetics* (verified via 10-item post-reading MCQ).
+  - **Part 06: Stimulus specificity and generalization of habituation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Stimulus specificity and generalization of habituation; Empirical evidence, operationalization, and real-world application of Stimulus specificity and generalization of habituation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Stimulus specificity and generalization of habituation* (verified via 10-item post-reading MCQ).
+  - **Part 07: Frequency and intensity effects on habituation rate**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Frequency and intensity effects on habituation rate; Empirical evidence, operationalization, and real-world application of Frequency and intensity effects on habituation rate
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Frequency and intensity effects on habituation rate* (verified via 10-item post-reading MCQ).
+  - **Part 08: Sensitization as non-specific arousal enhancement**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Sensitization as non-specific arousal enhancement; Empirical evidence, operationalization, and real-world application of Sensitization as non-specific arousal enhancement
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sensitization as non-specific arousal enhancement* (verified via 10-item post-reading MCQ).
+  - **Part 09: Pseudoconditioning versus true associative conditioning**
+    - *Topics:* Conceptual definition and assumptions of Pseudoconditioning; Conceptual definition and assumptions of true associative conditioning; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Pseudoconditioning; Core mechanisms of true associative conditioning; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Pseudoconditioning versus true associative conditioning* (verified via 10-item post-reading MCQ).
+  - **Part 10: Groves and Thompson's dual-process theory (H-system vs S-system)**
+    - *Topics:* Conceptual definition and assumptions of Groves and Thompson's dual-process theory (H-system; Conceptual definition and assumptions of S-system); Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Groves and Thompson's dual-process theory (H-system; Core mechanisms of S-system); Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Groves and Thompson's dual-process theory (H-system vs S-system)* (verified via 10-item post-reading MCQ).
+  - **Part 11: Sokolov's neuronal model comparator theory of habituation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Sokolov's neuronal model comparator theory of habituation; Empirical evidence, operationalization, and real-world application of Sokolov's neuronal model comparator theory of habituation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sokolov's neuronal model comparator theory of habituation* (verified via 10-item post-reading MCQ).
+  - **Part 12: Wagner's SOP (Sometimes Opponent Processes) model of priming**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Wagner's SOP (Sometimes Opponent Processes) model of priming; Empirical evidence, operationalization, and real-world application of Wagner's SOP (Sometimes Opponent Processes) model of priming
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Wagner's SOP (Sometimes Opponent Processes) model of priming* (verified via 10-item post-reading MCQ).
+  - **Part 13: Aplysia californica gill-withdrawal reflex synaptic mechanisms**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Aplysia californica gill-withdrawal reflex synaptic mechanisms; Empirical evidence, operationalization, and real-world application of Aplysia californica gill-withdrawal reflex synaptic mechanisms
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Aplysia californica gill-withdrawal reflex synaptic mechanisms* (verified via 10-item post-reading MCQ).
+  - **Part 14: Presynaptic calcium channel depression in habituation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Presynaptic calcium channel depression in habituation; Empirical evidence, operationalization, and real-world application of Presynaptic calcium channel depression in habituation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Presynaptic calcium channel depression in habituation* (verified via 10-item post-reading MCQ).
+  - **Part 15: Serotonergic heterosynaptic facilitation in sensitization**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Serotonergic heterosynaptic facilitation in sensitization; Empirical evidence, operationalization, and real-world application of Serotonergic heterosynaptic facilitation in sensitization
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Serotonergic heterosynaptic facilitation in sensitization* (verified via 10-item post-reading MCQ).
+  - **Part 16: Solomon and Corbit's opponent-process theory of acquired motivation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Solomon and Corbit's opponent-process theory of acquired motivation; Empirical evidence, operationalization, and real-world application of Solomon and Corbit's opponent-process theory of acquired motivation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Solomon and Corbit's opponent-process theory of acquired motivation* (verified via 10-item post-reading MCQ).
+  - **Part 17: Applications of habituation to infant cognition and drug tolerance**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Applications of habituation to infant cognition and drug tolerance; Empirical evidence, operationalization, and real-world application of Applications of habituation to infant cognition and drug tolerance
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Applications of habituation to infant cognition and drug tolerance* (verified via 10-item post-reading MCQ).
+
+### Unit 3: Pavlovian Conditioning Procedures and Temporal Arrangements
+- **Stage & Progression:** Stage 1 (Foundations of Learning, Habituation, and Classical Conditioning — Beginner / Foundations)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Pavlovian Conditioning Procedures and Temporal Arrangements* within Learning & Behavioural Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 2 and mastery of earlier Stage 1–1 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Pavlovian Conditioning Procedures and Temporal Arrangements* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world learning & behavioural psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 2 (where applicable). Feeds directly into Unit 4.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Ivan Pavlov's psychic secretions discovery and methodology**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ivan Pavlov's psychic secretions discovery and methodology; Empirical evidence, operationalization, and real-world application of Ivan Pavlov's psychic secretions discovery and methodology
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ivan Pavlov's psychic secretions discovery and methodology* (verified via 10-item post-reading MCQ).
+  - **Part 02: Unconditioned stimulus (US), unconditioned response (UR), CS, and CR**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Unconditioned stimulus (US), unconditioned response (UR), CS, and CR; Empirical evidence, operationalization, and real-world application of Unconditioned stimulus (US), unconditioned response (UR), CS, and CR
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Unconditioned stimulus (US), unconditioned response (UR), CS, and CR* (verified via 10-item post-reading MCQ).
+  - **Part 03: Delayed conditioning and optimal interstimulus interval (ISI)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Delayed conditioning and optimal interstimulus interval (ISI); Empirical evidence, operationalization, and real-world application of Delayed conditioning and optimal interstimulus interval (ISI)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Delayed conditioning and optimal interstimulus interval (ISI)* (verified via 10-item post-reading MCQ).
+  - **Part 04: Trace conditioning and hippocampal working-memory demands**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Trace conditioning and hippocampal working-memory demands; Empirical evidence, operationalization, and real-world application of Trace conditioning and hippocampal working-memory demands
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Trace conditioning and hippocampal working-memory demands* (verified via 10-item post-reading MCQ).
+  - **Part 05: Simultaneous conditioning and poor predictive utility**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Simultaneous conditioning and poor predictive utility; Empirical evidence, operationalization, and real-world application of Simultaneous conditioning and poor predictive utility
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Simultaneous conditioning and poor predictive utility* (verified via 10-item post-reading MCQ).
+  - **Part 06: Backward conditioning (US before CS) and inhibitory tendencies**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Backward conditioning (US before CS) and inhibitory tendencies; Empirical evidence, operationalization, and real-world application of Backward conditioning (US before CS) and inhibitory tendencies
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Backward conditioning (US before CS) and inhibitory tendencies* (verified via 10-item post-reading MCQ).
+  - **Part 07: Temporal conditioning with fixed US delivery intervals**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Temporal conditioning with fixed US delivery intervals; Empirical evidence, operationalization, and real-world application of Temporal conditioning with fixed US delivery intervals
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Temporal conditioning with fixed US delivery intervals* (verified via 10-item post-reading MCQ).
+  - **Part 08: Higher-order (second-order) conditioning chains**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Higher-order (second-order) conditioning chains; Empirical evidence, operationalization, and real-world application of Higher-order (second-order) conditioning chains
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Higher-order (second-order) conditioning chains* (verified via 10-item post-reading MCQ).
+  - **Part 09: Sensory preconditioning (CS2-CS1 before CS1-US)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Sensory preconditioning (CS2-CS1 before CS1-US); Empirical evidence, operationalization, and real-world application of Sensory preconditioning (CS2-CS1 before CS1-US)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sensory preconditioning (CS2-CS1 before CS1-US)* (verified via 10-item post-reading MCQ).
+  - **Part 10: Appetitive versus aversive (fear, eyeblink) Pavlovian preparations**
+    - *Topics:* Conceptual definition and assumptions of Appetitive; Conceptual definition and assumptions of aversive (fear, eyeblink) Pavlovian preparations; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Appetitive; Core mechanisms of aversive (fear, eyeblink) Pavlovian preparations; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Appetitive versus aversive (fear, eyeblink) Pavlovian preparations* (verified via 10-item post-reading MCQ).
+  - **Part 11: Conditioned suppression (CER) ratio as an index of fear**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Conditioned suppression (CER) ratio as an index of fear; Empirical evidence, operationalization, and real-world application of Conditioned suppression (CER) ratio as an index of fear
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Conditioned suppression (CER) ratio as an index of fear* (verified via 10-item post-reading MCQ).
+  - **Part 12: Autoshaping (sign-tracking) versus goal-tracking phenotypes**
+    - *Topics:* Conceptual definition and assumptions of Autoshaping (sign-tracking); Conceptual definition and assumptions of goal-tracking phenotypes; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Autoshaping (sign-tracking); Core mechanisms of goal-tracking phenotypes; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Autoshaping (sign-tracking) versus goal-tracking phenotypes* (verified via 10-item post-reading MCQ).
+  - **Part 13: Conditioned compensatory responses in drug tolerance and overdose**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Conditioned compensatory responses in drug tolerance and overdose; Empirical evidence, operationalization, and real-world application of Conditioned compensatory responses in drug tolerance and overdose
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Conditioned compensatory responses in drug tolerance and overdose* (verified via 10-item post-reading MCQ).
+  - **Part 14: Conditioned taste aversion (Garcia effect) and long-delay learning**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Conditioned taste aversion (Garcia effect) and long-delay learning; Empirical evidence, operationalization, and real-world application of Conditioned taste aversion (Garcia effect) and long-delay learning
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Conditioned taste aversion (Garcia effect) and long-delay learning* (verified via 10-item post-reading MCQ).
+  - **Part 15: Biological preparedness in phobic fear acquisition**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Biological preparedness in phobic fear acquisition; Empirical evidence, operationalization, and real-world application of Biological preparedness in phobic fear acquisition
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Biological preparedness in phobic fear acquisition* (verified via 10-item post-reading MCQ).
+  - **Part 16: Contextual conditioning to background environmental cues**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Contextual conditioning to background environmental cues; Empirical evidence, operationalization, and real-world application of Contextual conditioning to background environmental cues
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Contextual conditioning to background environmental cues* (verified via 10-item post-reading MCQ).
+  - **Part 17: Evaluating true associative learning with random control groups**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Evaluating true associative learning with random control groups; Empirical evidence, operationalization, and real-world application of Evaluating true associative learning with random control groups
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evaluating true associative learning with random control groups* (verified via 10-item post-reading MCQ).
+
+### Unit 4: Extinction, Inhibition, and Recovery Phenomena
+- **Stage & Progression:** Stage 1 (Foundations of Learning, Habituation, and Classical Conditioning — Beginner / Foundations)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Extinction, Inhibition, and Recovery Phenomena* within Learning & Behavioural Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 3 and mastery of earlier Stage 1–1 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Extinction, Inhibition, and Recovery Phenomena* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world learning & behavioural psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 3 (where applicable). Feeds directly into Unit 5.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Acquisition curves and negatively accelerated asymptotes**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Acquisition curves and negatively accelerated asymptotes; Empirical evidence, operationalization, and real-world application of Acquisition curves and negatively accelerated asymptotes
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Acquisition curves and negatively accelerated asymptotes* (verified via 10-item post-reading MCQ).
+  - **Part 02: Pavlovian extinction procedure (CS-alone presentations)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Pavlovian extinction procedure (CS-alone presentations); Empirical evidence, operationalization, and real-world application of Pavlovian extinction procedure (CS-alone presentations)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Pavlovian extinction procedure (CS-alone presentations)* (verified via 10-item post-reading MCQ).
+  - **Part 03: Why extinction represents new inhibitory learning, not erasure**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Why extinction represents new inhibitory learning, not erasure; Empirical evidence, operationalization, and real-world application of Why extinction represents new inhibitory learning, not erasure
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Why extinction represents new inhibitory learning, not erasure* (verified via 10-item post-reading MCQ).
+  - **Part 04: Spontaneous recovery after a retention interval**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Spontaneous recovery after a retention interval; Empirical evidence, operationalization, and real-world application of Spontaneous recovery after a retention interval
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Spontaneous recovery after a retention interval* (verified via 10-item post-reading MCQ).
+  - **Part 05: ABA, ABC, and AAB renewal of extinguished conditioned responses**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of ABA, ABC, and AAB renewal of extinguished conditioned responses; Empirical evidence, operationalization, and real-world application of ABA, ABC, and AAB renewal of extinguished conditioned responses
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *ABA, ABC, and AAB renewal of extinguished conditioned responses* (verified via 10-item post-reading MCQ).
+  - **Part 06: Reinstatement following unsignaled US re-exposure**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Reinstatement following unsignaled US re-exposure; Empirical evidence, operationalization, and real-world application of Reinstatement following unsignaled US re-exposure
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Reinstatement following unsignaled US re-exposure* (verified via 10-item post-reading MCQ).
+  - **Part 07: Rapid reacquisition upon resuming CS-US pairings**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Rapid reacquisition upon resuming CS-US pairings; Empirical evidence, operationalization, and real-world application of Rapid reacquisition upon resuming CS-US pairings
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Rapid reacquisition upon resuming CS-US pairings* (verified via 10-item post-reading MCQ).
+  - **Part 08: Conditioned inhibition: Pavlov's A+/AX- procedure**
+    - *Topics:* Conditioned inhibition; Applied & methodological implications of conditioned inhibition
+    - *Subtopics:* Pavlov's A+/AX- procedure; Empirical evidence and boundary conditions of conditioned inhibition
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Conditioned inhibition: Pavlov's A+/AX- procedure* (verified via 10-item post-reading MCQ).
+  - **Part 09: Explicitly unpaired and backward conditioned inhibition**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Explicitly unpaired and backward conditioned inhibition; Empirical evidence, operationalization, and real-world application of Explicitly unpaired and backward conditioned inhibition
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Explicitly unpaired and backward conditioned inhibition* (verified via 10-item post-reading MCQ).
+  - **Part 10: Testing conditioned inhibition: summation test and retardation test**
+    - *Topics:* Testing conditioned inhibition; Applied & methodological implications of testing conditioned inhibition
+    - *Subtopics:* summation test; retardation test
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Testing conditioned inhibition: summation test and retardation test* (verified via 10-item post-reading MCQ).
+  - **Part 11: External inhibition by a novel concurrent stimulus**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of External inhibition by a novel concurrent stimulus; Empirical evidence, operationalization, and real-world application of External inhibition by a novel concurrent stimulus
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *External inhibition by a novel concurrent stimulus* (verified via 10-item post-reading MCQ).
+  - **Part 12: Disinhibition of an extinguished CR by a novel distractor**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Disinhibition of an extinguished CR by a novel distractor; Empirical evidence, operationalization, and real-world application of Disinhibition of an extinguished CR by a novel distractor
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Disinhibition of an extinguished CR by a novel distractor* (verified via 10-item post-reading MCQ).
+  - **Part 13: Occasion setting (feature positive and feature negative discriminations)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Occasion setting (feature positive and feature negative discriminations); Empirical evidence, operationalization, and real-world application of Occasion setting (feature positive and feature negative discriminations)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Occasion setting (feature positive and feature negative discriminations)* (verified via 10-item post-reading MCQ).
+  - **Part 14: Modulatory versus direct excitatory properties of occasion setters**
+    - *Topics:* Conceptual definition and assumptions of Modulatory; Conceptual definition and assumptions of direct excitatory properties of occasion setters; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Modulatory; Core mechanisms of direct excitatory properties of occasion setters; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Modulatory versus direct excitatory properties of occasion setters* (verified via 10-item post-reading MCQ).
+  - **Part 15: CS-preexposure effect (latent inhibition) and attention loss**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of CS-preexposure effect (latent inhibition) and attention loss; Empirical evidence, operationalization, and real-world application of CS-preexposure effect (latent inhibition) and attention loss
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *CS-preexposure effect (latent inhibition) and attention loss* (verified via 10-item post-reading MCQ).
+  - **Part 16: US-preexposure effect and context blocking**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of US-preexposure effect and context blocking; Empirical evidence, operationalization, and real-world application of US-preexposure effect and context blocking
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *US-preexposure effect and context blocking* (verified via 10-item post-reading MCQ).
+  - **Part 17: Clinical relevance of renewal and reinstatement to relapse**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Clinical relevance of renewal and reinstatement to relapse; Empirical evidence, operationalization, and real-world application of Clinical relevance of renewal and reinstatement to relapse
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Clinical relevance of renewal and reinstatement to relapse* (verified via 10-item post-reading MCQ).
+
+### Unit 5: Basic Mechanisms of Operant Conditioning
+- **Stage & Progression:** Stage 1 (Foundations of Learning, Habituation, and Classical Conditioning — Beginner / Foundations)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Basic Mechanisms of Operant Conditioning* within Learning & Behavioural Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 4 and mastery of earlier Stage 1–1 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Basic Mechanisms of Operant Conditioning* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world learning & behavioural psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 4 (where applicable). Feeds directly into Unit 6.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Distinguishing respondent (elicited) from operant (emitted) behavior**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Distinguishing respondent (elicited) from operant (emitted) behavior; Empirical evidence, operationalization, and real-world application of Distinguishing respondent (elicited) from operant (emitted) behavior
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Distinguishing respondent (elicited) from operant (emitted) behavior* (verified via 10-item post-reading MCQ).
+  - **Part 02: Three-term contingency: Antecedent, Behavior, Consequence (ABC)**
+    - *Topics:* Three-term contingency; Applied & methodological implications of three-term contingency
+    - *Subtopics:* Antecedent; Behavior; Consequence (ABC)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Three-term contingency: Antecedent, Behavior, Consequence (ABC)* (verified via 10-item post-reading MCQ).
+  - **Part 03: Positive reinforcement: adding appetitive stimulus increases rate**
+    - *Topics:* Positive reinforcement; Applied & methodological implications of positive reinforcement
+    - *Subtopics:* adding appetitive stimulus increases rate; Empirical evidence and boundary conditions of positive reinforcement
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Positive reinforcement: adding appetitive stimulus increases rate* (verified via 10-item post-reading MCQ).
+  - **Part 04: Negative reinforcement: escape and avoidance removing aversive stimulus**
+    - *Topics:* Negative reinforcement; Applied & methodological implications of negative reinforcement
+    - *Subtopics:* escape; avoidance removing aversive stimulus
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Negative reinforcement: escape and avoidance removing aversive stimulus* (verified via 10-item post-reading MCQ).
+  - **Part 05: Positive punishment: contingent aversive stimulus decreases rate**
+    - *Topics:* Positive punishment; Applied & methodological implications of positive punishment
+    - *Subtopics:* contingent aversive stimulus decreases rate; Empirical evidence and boundary conditions of positive punishment
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Positive punishment: contingent aversive stimulus decreases rate* (verified via 10-item post-reading MCQ).
+  - **Part 06: Negative punishment: response cost and time-out from reinforcement**
+    - *Topics:* Negative punishment; Applied & methodological implications of negative punishment
+    - *Subtopics:* response cost; time-out from reinforcement
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Negative punishment: response cost and time-out from reinforcement* (verified via 10-item post-reading MCQ).
+  - **Part 07: Primary (unconditioned) versus secondary (conditioned) reinforcers**
+    - *Topics:* Conceptual definition and assumptions of Primary (unconditioned); Conceptual definition and assumptions of secondary (conditioned) reinforcers; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Primary (unconditioned); Core mechanisms of secondary (conditioned) reinforcers; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Primary (unconditioned) versus secondary (conditioned) reinforcers* (verified via 10-item post-reading MCQ).
+  - **Part 08: Generalized conditioned reinforcers (money, tokens, praise)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Generalized conditioned reinforcers (money, tokens, praise); Empirical evidence, operationalization, and real-world application of Generalized conditioned reinforcers (money, tokens, praise)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Generalized conditioned reinforcers (money, tokens, praise)* (verified via 10-item post-reading MCQ).
+  - **Part 09: Shaping by successive approximations of target topography**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Shaping by successive approximations of target topography; Empirical evidence, operationalization, and real-world application of Shaping by successive approximations of target topography
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Shaping by successive approximations of target topography* (verified via 10-item post-reading MCQ).
+  - **Part 10: Forward chaining, backward chaining, and total-task presentation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Forward chaining, backward chaining, and total-task presentation; Empirical evidence, operationalization, and real-world application of Forward chaining, backward chaining, and total-task presentation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Forward chaining, backward chaining, and total-task presentation* (verified via 10-item post-reading MCQ).
+  - **Part 11: Operant extinction and the transient extinction burst**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Operant extinction and the transient extinction burst; Empirical evidence, operationalization, and real-world application of Operant extinction and the transient extinction burst
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Operant extinction and the transient extinction burst* (verified via 10-item post-reading MCQ).
+  - **Part 12: Superstitious behavior and adventitious reinforcement schedules**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Superstitious behavior and adventitious reinforcement schedules; Empirical evidence, operationalization, and real-world application of Superstitious behavior and adventitious reinforcement schedules
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Superstitious behavior and adventitious reinforcement schedules* (verified via 10-item post-reading MCQ).
+  - **Part 13: Contiguity versus contingency in operant response strengthening**
+    - *Topics:* Conceptual definition and assumptions of Contiguity; Conceptual definition and assumptions of contingency in operant response strengthening; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Contiguity; Core mechanisms of contingency in operant response strengthening; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Contiguity versus contingency in operant response strengthening* (verified via 10-item post-reading MCQ).
+  - **Part 14: Deprivation, satiation, and establishing (motivating) operations**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Deprivation, satiation, and establishing (motivating) operations; Empirical evidence, operationalization, and real-world application of Deprivation, satiation, and establishing (motivating) operations
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Deprivation, satiation, and establishing (motivating) operations* (verified via 10-item post-reading MCQ).
+  - **Part 15: Premack principle (high-probability behavior reinforces low-probability)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Premack principle (high-probability behavior reinforces low-probability); Empirical evidence, operationalization, and real-world application of Premack principle (high-probability behavior reinforces low-probability)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Premack principle (high-probability behavior reinforces low-probability)* (verified via 10-item post-reading MCQ).
+  - **Part 16: Response deprivation (disequilibrium) hypothesis of reinforcement**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Response deprivation (disequilibrium) hypothesis of reinforcement; Empirical evidence, operationalization, and real-world application of Response deprivation (disequilibrium) hypothesis of reinforcement
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Response deprivation (disequilibrium) hypothesis of reinforcement* (verified via 10-item post-reading MCQ).
+  - **Part 17: Side effects of punishment and ethical preference for reinforcement**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Side effects of punishment and ethical preference for reinforcement; Empirical evidence, operationalization, and real-world application of Side effects of punishment and ethical preference for reinforcement
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Side effects of punishment and ethical preference for reinforcement* (verified via 10-item post-reading MCQ).
+
+### Unit 6: Simple and Compound Schedules of Reinforcement
+- **Stage & Progression:** Stage 2 (Schedules of Reinforcement, Choice, and Stimulus Control — Beginner to intermediate / Conceptual Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Simple and Compound Schedules of Reinforcement* within Learning & Behavioural Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 5 and mastery of earlier Stage 1–2 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Simple and Compound Schedules of Reinforcement* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world learning & behavioural psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 5 (where applicable). Feeds directly into Unit 7.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Continuous reinforcement (CRF) acquisition and rapid extinction**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Continuous reinforcement (CRF) acquisition and rapid extinction; Empirical evidence, operationalization, and real-world application of Continuous reinforcement (CRF) acquisition and rapid extinction
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Continuous reinforcement (CRF) acquisition and rapid extinction* (verified via 10-item post-reading MCQ).
+  - **Part 02: Partial reinforcement extinction effect (PREE) and discrimination hypothesis**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Partial reinforcement extinction effect (PREE) and discrimination hypothesis; Empirical evidence, operationalization, and real-world application of Partial reinforcement extinction effect (PREE) and discrimination hypothesis
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Partial reinforcement extinction effect (PREE) and discrimination hypothesis* (verified via 10-item post-reading MCQ).
+  - **Part 03: Fixed Ratio (FR) schedules and post-reinforcement pauses**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Fixed Ratio (FR) schedules and post-reinforcement pauses; Empirical evidence, operationalization, and real-world application of Fixed Ratio (FR) schedules and post-reinforcement pauses
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Fixed Ratio (FR) schedules and post-reinforcement pauses* (verified via 10-item post-reading MCQ).
+  - **Part 04: Ratio strain when FR requirement increases too abruptly**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ratio strain when FR requirement increases too abruptly; Empirical evidence, operationalization, and real-world application of Ratio strain when FR requirement increases too abruptly
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ratio strain when FR requirement increases too abruptly* (verified via 10-item post-reading MCQ).
+  - **Part 05: Variable Ratio (VR) schedules and high steady response rates**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Variable Ratio (VR) schedules and high steady response rates; Empirical evidence, operationalization, and real-world application of Variable Ratio (VR) schedules and high steady response rates
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Variable Ratio (VR) schedules and high steady response rates* (verified via 10-item post-reading MCQ).
+  - **Part 06: Fixed Interval (FI) schedules and characteristic scalloped curves**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Fixed Interval (FI) schedules and characteristic scalloped curves; Empirical evidence, operationalization, and real-world application of Fixed Interval (FI) schedules and characteristic scalloped curves
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Fixed Interval (FI) schedules and characteristic scalloped curves* (verified via 10-item post-reading MCQ).
+  - **Part 07: Variable Interval (VI) schedules and steady moderate responding**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Variable Interval (VI) schedules and steady moderate responding; Empirical evidence, operationalization, and real-world application of Variable Interval (VI) schedules and steady moderate responding
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Variable Interval (VI) schedules and steady moderate responding* (verified via 10-item post-reading MCQ).
+  - **Part 08: Limited hold contingencies on interval schedules**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Limited hold contingencies on interval schedules; Empirical evidence, operationalization, and real-world application of Limited hold contingencies on interval schedules
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Limited hold contingencies on interval schedules* (verified via 10-item post-reading MCQ).
+  - **Part 09: Differential reinforcement of low rates (DRL) and high rates (DRH)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Differential reinforcement of low rates (DRL) and high rates (DRH); Empirical evidence, operationalization, and real-world application of Differential reinforcement of low rates (DRL) and high rates (DRH)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Differential reinforcement of low rates (DRL) and high rates (DRH)* (verified via 10-item post-reading MCQ).
+  - **Part 10: Differential reinforcement of other (DRO) and incompatible (DRI) behavior**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Differential reinforcement of other (DRO) and incompatible (DRI) behavior; Empirical evidence, operationalization, and real-world application of Differential reinforcement of other (DRO) and incompatible (DRI) behavior
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Differential reinforcement of other (DRO) and incompatible (DRI) behavior* (verified via 10-item post-reading MCQ).
+  - **Part 11: Fixed Time (FT) and Variable Time (VT) non-contingent schedules**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Fixed Time (FT) and Variable Time (VT) non-contingent schedules; Empirical evidence, operationalization, and real-world application of Fixed Time (FT) and Variable Time (VT) non-contingent schedules
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Fixed Time (FT) and Variable Time (VT) non-contingent schedules* (verified via 10-item post-reading MCQ).
+  - **Part 12: Multiple schedules and behavioral contrast across components**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Multiple schedules and behavioral contrast across components; Empirical evidence, operationalization, and real-world application of Multiple schedules and behavioral contrast across components
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Multiple schedules and behavioral contrast across components* (verified via 10-item post-reading MCQ).
+  - **Part 13: Mixed schedules without discriminative stimuli**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Mixed schedules without discriminative stimuli; Empirical evidence, operationalization, and real-world application of Mixed schedules without discriminative stimuli
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mixed schedules without discriminative stimuli* (verified via 10-item post-reading MCQ).
+  - **Part 14: Tandem and chained schedules for sequential behavioral links**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Tandem and chained schedules for sequential behavioral links; Empirical evidence, operationalization, and real-world application of Tandem and chained schedules for sequential behavioral links
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Tandem and chained schedules for sequential behavioral links* (verified via 10-item post-reading MCQ).
+  - **Part 15: Progressive ratio schedules as a metric of reinforcer efficacy**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Progressive ratio schedules as a metric of reinforcer efficacy; Empirical evidence, operationalization, and real-world application of Progressive ratio schedules as a metric of reinforcer efficacy
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Progressive ratio schedules as a metric of reinforcer efficacy* (verified via 10-item post-reading MCQ).
+  - **Part 16: Delay of reinforcement gradients and temporal discounting**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Delay of reinforcement gradients and temporal discounting; Empirical evidence, operationalization, and real-world application of Delay of reinforcement gradients and temporal discounting
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Delay of reinforcement gradients and temporal discounting* (verified via 10-item post-reading MCQ).
+  - **Part 17: Translating schedule mechanics to workplace pay and digital engagement**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Translating schedule mechanics to workplace pay and digital engagement; Empirical evidence, operationalization, and real-world application of Translating schedule mechanics to workplace pay and digital engagement
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Translating schedule mechanics to workplace pay and digital engagement* (verified via 10-item post-reading MCQ).
+
+### Unit 7: Choice Behavior and the Matching Law
+- **Stage & Progression:** Stage 2 (Schedules of Reinforcement, Choice, and Stimulus Control — Beginner to intermediate / Conceptual Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Choice Behavior and the Matching Law* within Learning & Behavioural Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 6 and mastery of earlier Stage 1–2 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Choice Behavior and the Matching Law* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world learning & behavioural psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 6 (where applicable). Feeds directly into Unit 8.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Concurrent schedules of reinforcement and changeover responses**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Concurrent schedules of reinforcement and changeover responses; Empirical evidence, operationalization, and real-world application of Concurrent schedules of reinforcement and changeover responses
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Concurrent schedules of reinforcement and changeover responses* (verified via 10-item post-reading MCQ).
+  - **Part 02: Changeover delay (COD) to prevent superstitious switching**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Changeover delay (COD) to prevent superstitious switching; Empirical evidence, operationalization, and real-world application of Changeover delay (COD) to prevent superstitious switching
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Changeover delay (COD) to prevent superstitious switching* (verified via 10-item post-reading MCQ).
+  - **Part 03: Herrnstein's strict Matching Law (B1 / (B1 + B2) = R1 / (R1 + R2))**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Herrnstein's strict Matching Law (B1 / (B1 + B2) = R1 / (R1 + R2)); Empirical evidence, operationalization, and real-world application of Herrnstein's strict Matching Law (B1 / (B1 + B2) = R1 / (R1 + R2))
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Herrnstein's strict Matching Law (B1 / (B1 + B2) = R1 / (R1 + R2))* (verified via 10-item post-reading MCQ).
+  - **Part 04: Generalized Matching Law: sensitivity (a) and bias (b) parameters**
+    - *Topics:* Generalized Matching Law; Applied & methodological implications of generalized matching law
+    - *Subtopics:* sensitivity (a); bias (b) parameters
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Generalized Matching Law: sensitivity (a) and bias (b) parameters* (verified via 10-item post-reading MCQ).
+  - **Part 05: Undermatching, overmatching, and response bias interpretation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Undermatching, overmatching, and response bias interpretation; Empirical evidence, operationalization, and real-world application of Undermatching, overmatching, and response bias interpretation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Undermatching, overmatching, and response bias interpretation* (verified via 10-item post-reading MCQ).
+  - **Part 06: Single-operant Matching Law and Herrnstein's hyperbola**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Single-operant Matching Law and Herrnstein's hyperbola; Empirical evidence, operationalization, and real-world application of Single-operant Matching Law and Herrnstein's hyperbola
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Single-operant Matching Law and Herrnstein's hyperbola* (verified via 10-item post-reading MCQ).
+  - **Part 07: Melioration theory versus momentary maximization vs molar maximization**
+    - *Topics:* Conceptual definition and assumptions of Melioration theory; Conceptual definition and assumptions of momentary maximization; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Melioration theory; Core mechanisms of momentary maximization; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Melioration theory versus momentary maximization vs molar maximization* (verified via 10-item post-reading MCQ).
+  - **Part 08: Concurrent-chains schedules for studying preference and commitment**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Concurrent-chains schedules for studying preference and commitment; Empirical evidence, operationalization, and real-world application of Concurrent-chains schedules for studying preference and commitment
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Concurrent-chains schedules for studying preference and commitment* (verified via 10-item post-reading MCQ).
+  - **Part 09: Self-control versus impulsivity (Ainslie-Rachlin model)**
+    - *Topics:* Conceptual definition and assumptions of Self-control; Conceptual definition and assumptions of impulsivity (Ainslie-Rachlin model); Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Self-control; Core mechanisms of impulsivity (Ainslie-Rachlin model); Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Self-control versus impulsivity (Ainslie-Rachlin model)* (verified via 10-item post-reading MCQ).
+  - **Part 10: Hyperbolic delay discounting curve and preference reversals**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Hyperbolic delay discounting curve and preference reversals; Empirical evidence, operationalization, and real-world application of Hyperbolic delay discounting curve and preference reversals
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Hyperbolic delay discounting curve and preference reversals* (verified via 10-item post-reading MCQ).
+  - **Part 11: Precommitment strategies to lock in larger-later rewards**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Precommitment strategies to lock in larger-later rewards; Empirical evidence, operationalization, and real-world application of Precommitment strategies to lock in larger-later rewards
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Precommitment strategies to lock in larger-later rewards* (verified via 10-item post-reading MCQ).
+  - **Part 12: Behavioral economics: unit price, demand elasticity, and Pmax**
+    - *Topics:* Behavioral economics; Applied & methodological implications of behavioral economics
+    - *Subtopics:* unit price; demand elasticity; Pmax
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Behavioral economics: unit price, demand elasticity, and Pmax* (verified via 10-item post-reading MCQ).
+  - **Part 13: Substitutes, complements, and independent reinforcers**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Substitutes, complements, and independent reinforcers; Empirical evidence, operationalization, and real-world application of Substitutes, complements, and independent reinforcers
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Substitutes, complements, and independent reinforcers* (verified via 10-item post-reading MCQ).
+  - **Part 14: Open versus closed economies in laboratory and clinical settings**
+    - *Topics:* Conceptual definition and assumptions of Open; Conceptual definition and assumptions of closed economies in laboratory and clinical settings; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Open; Core mechanisms of closed economies in laboratory and clinical settings; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Open versus closed economies in laboratory and clinical settings* (verified via 10-item post-reading MCQ).
+  - **Part 15: Probability discounting and risk sensitivity**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Probability discounting and risk sensitivity; Empirical evidence, operationalization, and real-world application of Probability discounting and risk sensitivity
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Probability discounting and risk sensitivity* (verified via 10-item post-reading MCQ).
+  - **Part 16: Social discounting across interpersonal closeness**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Social discounting across interpersonal closeness; Empirical evidence, operationalization, and real-world application of Social discounting across interpersonal closeness
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Social discounting across interpersonal closeness* (verified via 10-item post-reading MCQ).
+  - **Part 17: Clinical applications of discounting to substance use and gambling**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Clinical applications of discounting to substance use and gambling; Empirical evidence, operationalization, and real-world application of Clinical applications of discounting to substance use and gambling
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Clinical applications of discounting to substance use and gambling* (verified via 10-item post-reading MCQ).
+
+### Unit 8: Stimulus Control, Generalization, and Discrimination
+- **Stage & Progression:** Stage 2 (Schedules of Reinforcement, Choice, and Stimulus Control — Beginner to intermediate / Conceptual Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Stimulus Control, Generalization, and Discrimination* within Learning & Behavioural Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 7 and mastery of earlier Stage 1–2 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Stimulus Control, Generalization, and Discrimination* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world learning & behavioural psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 7 (where applicable). Feeds directly into Unit 9.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Discriminative stimulus (SD) versus S-delta (S-triangle) functions**
+    - *Topics:* Conceptual definition and assumptions of Discriminative stimulus (SD); Conceptual definition and assumptions of S-delta (S-triangle) functions; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Discriminative stimulus (SD); Core mechanisms of S-delta (S-triangle) functions; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Discriminative stimulus (SD) versus S-delta (S-triangle) functions* (verified via 10-item post-reading MCQ).
+  - **Part 02: Stimulus generalization gradients across physical continua**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Stimulus generalization gradients across physical continua; Empirical evidence, operationalization, and real-world application of Stimulus generalization gradients across physical continua
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Stimulus generalization gradients across physical continua* (verified via 10-item post-reading MCQ).
+  - **Part 03: Flat versus steep gradients as indices of stimulus control**
+    - *Topics:* Conceptual definition and assumptions of Flat; Conceptual definition and assumptions of steep gradients as indices of stimulus control; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Flat; Core mechanisms of steep gradients as indices of stimulus control; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Flat versus steep gradients as indices of stimulus control* (verified via 10-item post-reading MCQ).
+  - **Part 04: Excitatory versus inhibitory generalization gradients**
+    - *Topics:* Conceptual definition and assumptions of Excitatory; Conceptual definition and assumptions of inhibitory generalization gradients; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Excitatory; Core mechanisms of inhibitory generalization gradients; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Excitatory versus inhibitory generalization gradients* (verified via 10-item post-reading MCQ).
+  - **Part 05: Intradimensional versus interdimensional discrimination training**
+    - *Topics:* Conceptual definition and assumptions of Intradimensional; Conceptual definition and assumptions of interdimensional discrimination training; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Intradimensional; Core mechanisms of interdimensional discrimination training; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Intradimensional versus interdimensional discrimination training* (verified via 10-item post-reading MCQ).
+  - **Part 06: Peak shift phenomenon following S+/S- discrimination**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Peak shift phenomenon following S+/S- discrimination; Empirical evidence, operationalization, and real-world application of Peak shift phenomenon following S+/S- discrimination
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Peak shift phenomenon following S+/S- discrimination* (verified via 10-item post-reading MCQ).
+  - **Part 07: Spence's gradient-interaction account of peak shift**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Spence's gradient-interaction account of peak shift; Empirical evidence, operationalization, and real-world application of Spence's gradient-interaction account of peak shift
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Spence's gradient-interaction account of peak shift* (verified via 10-item post-reading MCQ).
+  - **Part 08: Errorless discrimination learning (Terrace) via fading**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Errorless discrimination learning (Terrace) via fading; Empirical evidence, operationalization, and real-world application of Errorless discrimination learning (Terrace) via fading
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Errorless discrimination learning (Terrace) via fading* (verified via 10-item post-reading MCQ).
+  - **Part 09: Transposition versus absolute stimulus theory**
+    - *Topics:* Conceptual definition and assumptions of Transposition; Conceptual definition and assumptions of absolute stimulus theory; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Transposition; Core mechanisms of absolute stimulus theory; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Transposition versus absolute stimulus theory* (verified via 10-item post-reading MCQ).
+  - **Part 10: Blocking and overshadowing in compound stimulus control**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Blocking and overshadowing in compound stimulus control; Empirical evidence, operationalization, and real-world application of Blocking and overshadowing in compound stimulus control
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Blocking and overshadowing in compound stimulus control* (verified via 10-item post-reading MCQ).
+  - **Part 11: Stimulus equivalence: reflexivity, symmetry, and transitivity**
+    - *Topics:* Stimulus equivalence; Applied & methodological implications of stimulus equivalence
+    - *Subtopics:* reflexivity; symmetry; transitivity
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Stimulus equivalence: reflexivity, symmetry, and transitivity* (verified via 10-item post-reading MCQ).
+  - **Part 12: Matching-to-sample (MTS) and arbitrary relational framing**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Matching-to-sample (MTS) and arbitrary relational framing; Empirical evidence, operationalization, and real-world application of Matching-to-sample (MTS) and arbitrary relational framing
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Matching-to-sample (MTS) and arbitrary relational framing* (verified via 10-item post-reading MCQ).
+  - **Part 13: Concept formation and natural category discrimination in animals**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Concept formation and natural category discrimination in animals; Empirical evidence, operationalization, and real-world application of Concept formation and natural category discrimination in animals
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Concept formation and natural category discrimination in animals* (verified via 10-item post-reading MCQ).
+  - **Part 14: Attention and selective stimulus control (stimulus overselectivity)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Attention and selective stimulus control (stimulus overselectivity); Empirical evidence, operationalization, and real-world application of Attention and selective stimulus control (stimulus overselectivity)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Attention and selective stimulus control (stimulus overselectivity)* (verified via 10-item post-reading MCQ).
+  - **Part 15: Prompting, prompt fading, and transfer of stimulus control**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Prompting, prompt fading, and transfer of stimulus control; Empirical evidence, operationalization, and real-world application of Prompting, prompt fading, and transfer of stimulus control
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Prompting, prompt fading, and transfer of stimulus control* (verified via 10-item post-reading MCQ).
+  - **Part 16: Contextual control over conditional discriminations**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Contextual control over conditional discriminations; Empirical evidence, operationalization, and real-world application of Contextual control over conditional discriminations
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Contextual control over conditional discriminations* (verified via 10-item post-reading MCQ).
+  - **Part 17: Measuring stimulus control in developmental and neurocognitive disorders**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Measuring stimulus control in developmental and neurocognitive disorders; Empirical evidence, operationalization, and real-world application of Measuring stimulus control in developmental and neurocognitive disorders
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Measuring stimulus control in developmental and neurocognitive disorders* (verified via 10-item post-reading MCQ).
+
+### Unit 9: Aversive Control: Escape, Avoidance, and Punishment
+- **Stage & Progression:** Stage 2 (Schedules of Reinforcement, Choice, and Stimulus Control — Beginner to intermediate / Conceptual Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Aversive Control: Escape, Avoidance, and Punishment* within Learning & Behavioural Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 8 and mastery of earlier Stage 1–2 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Aversive Control: Escape, Avoidance, and Punishment* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world learning & behavioural psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 8 (where applicable). Feeds directly into Unit 10.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Escape conditioning and negative reinforcement contingencies**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Escape conditioning and negative reinforcement contingencies; Empirical evidence, operationalization, and real-world application of Escape conditioning and negative reinforcement contingencies
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Escape conditioning and negative reinforcement contingencies* (verified via 10-item post-reading MCQ).
+  - **Part 02: Discriminated (signaled) avoidance conditioning**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Discriminated (signaled) avoidance conditioning; Empirical evidence, operationalization, and real-world application of Discriminated (signaled) avoidance conditioning
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Discriminated (signaled) avoidance conditioning* (verified via 10-item post-reading MCQ).
+  - **Part 03: Sidman (free-operant) unsignaled avoidance and shock-shock intervals**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Sidman (free-operant) unsignaled avoidance and shock-shock intervals; Empirical evidence, operationalization, and real-world application of Sidman (free-operant) unsignaled avoidance and shock-shock intervals
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sidman (free-operant) unsignaled avoidance and shock-shock intervals* (verified via 10-item post-reading MCQ).
+  - **Part 04: Mowrer's two-factor theory of avoidance (classical + operant)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Mowrer's two-factor theory of avoidance (classical + operant); Empirical evidence, operationalization, and real-world application of Mowrer's two-factor theory of avoidance (classical + operant)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mowrer's two-factor theory of avoidance (classical + operant)* (verified via 10-item post-reading MCQ).
+  - **Part 05: Critiques of two-factor theory: persistence despite fear reduction**
+    - *Topics:* Critiques of two-factor theory; Applied & methodological implications of critiques of two-factor theory
+    - *Subtopics:* persistence despite fear reduction; Empirical evidence and boundary conditions of critiques of two-factor theory
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Critiques of two-factor theory: persistence despite fear reduction* (verified via 10-item post-reading MCQ).
+  - **Part 06: One-factor cognitive expectancy theory (Seligman & Johnston)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of One-factor cognitive expectancy theory (Seligman & Johnston); Empirical evidence, operationalization, and real-world application of One-factor cognitive expectancy theory (Seligman & Johnston)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *One-factor cognitive expectancy theory (Seligman & Johnston)* (verified via 10-item post-reading MCQ).
+  - **Part 07: Species-specific defense reactions (SSDRs) in Bolles's theory**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Species-specific defense reactions (SSDRs) in Bolles's theory; Empirical evidence, operationalization, and real-world application of Species-specific defense reactions (SSDRs) in Bolles's theory
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Species-specific defense reactions (SSDRs) in Bolles's theory* (verified via 10-item post-reading MCQ).
+  - **Part 08: Flooding (response prevention) for extinguishing avoidance**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Flooding (response prevention) for extinguishing avoidance; Empirical evidence, operationalization, and real-world application of Flooding (response prevention) for extinguishing avoidance
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Flooding (response prevention) for extinguishing avoidance* (verified via 10-item post-reading MCQ).
+  - **Part 09: Learned helplessness paradigm (Maier & Seligman triadic design)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Learned helplessness paradigm (Maier & Seligman triadic design); Empirical evidence, operationalization, and real-world application of Learned helplessness paradigm (Maier & Seligman triadic design)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Learned helplessness paradigm (Maier & Seligman triadic design)* (verified via 10-item post-reading MCQ).
+  - **Part 10: Neurobiological reframing: dorsal raphe vs ventromedial prefrontal control**
+    - *Topics:* Neurobiological reframing; Applied & methodological implications of neurobiological reframing
+    - *Subtopics:* dorsal raphe; ventromedial prefrontal control
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Neurobiological reframing: dorsal raphe vs ventromedial prefrontal control* (verified via 10-item post-reading MCQ).
+  - **Part 11: Determinants of punishment efficacy: immediacy, intensity, schedule**
+    - *Topics:* Determinants of punishment efficacy; Applied & methodological implications of determinants of punishment efficacy
+    - *Subtopics:* immediacy; intensity; schedule
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Determinants of punishment efficacy: immediacy, intensity, schedule* (verified via 10-item post-reading MCQ).
+  - **Part 12: Discriminative punishment and recovery after punishment removal**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Discriminative punishment and recovery after punishment removal; Empirical evidence, operationalization, and real-world application of Discriminative punishment and recovery after punishment removal
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Discriminative punishment and recovery after punishment removal* (verified via 10-item post-reading MCQ).
+  - **Part 13: Punishment-induced aggression and escape/avoidance of the punisher**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Punishment-induced aggression and escape/avoidance of the punisher; Empirical evidence, operationalization, and real-world application of Punishment-induced aggression and escape/avoidance of the punisher
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Punishment-induced aggression and escape/avoidance of the punisher* (verified via 10-item post-reading MCQ).
+  - **Part 14: Conditioned punishment and reprimands**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Conditioned punishment and reprimands; Empirical evidence, operationalization, and real-world application of Conditioned punishment and reprimands
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Conditioned punishment and reprimands* (verified via 10-item post-reading MCQ).
+  - **Part 15: Behavioral contrast under localized punishment**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Behavioral contrast under localized punishment; Empirical evidence, operationalization, and real-world application of Behavioral contrast under localized punishment
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Behavioral contrast under localized punishment* (verified via 10-item post-reading MCQ).
+  - **Part 16: Ethical and empirical guidelines for aversive procedures in ABA**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ethical and empirical guidelines for aversive procedures in ABA; Empirical evidence, operationalization, and real-world application of Ethical and empirical guidelines for aversive procedures in ABA
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ethical and empirical guidelines for aversive procedures in ABA* (verified via 10-item post-reading MCQ).
+  - **Part 17: Alternative non-aversive functional interventions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Alternative non-aversive functional interventions; Empirical evidence, operationalization, and real-world application of Alternative non-aversive functional interventions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Alternative non-aversive functional interventions* (verified via 10-item post-reading MCQ).
+
+### Unit 10: Biological Constraints and Comparative Learning
+- **Stage & Progression:** Stage 2 (Schedules of Reinforcement, Choice, and Stimulus Control — Beginner to intermediate / Conceptual Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Biological Constraints and Comparative Learning* within Learning & Behavioural Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 9 and mastery of earlier Stage 1–2 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Biological Constraints and Comparative Learning* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world learning & behavioural psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 9 (where applicable). Feeds directly into Unit 11.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Critique of equipotentiality premise in early learning theory**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Critique of equipotentiality premise in early learning theory; Empirical evidence, operationalization, and real-world application of Critique of equipotentiality premise in early learning theory
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Critique of equipotentiality premise in early learning theory* (verified via 10-item post-reading MCQ).
+  - **Part 02: Breland and Breland's instinctive drift in operant training**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Breland and Breland's instinctive drift in operant training; Empirical evidence, operationalization, and real-world application of Breland and Breland's instinctive drift in operant training
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Breland and Breland's instinctive drift in operant training* (verified via 10-item post-reading MCQ).
+  - **Part 03: Garcia and Koelling's bright-noisy water vs saccharin-illness study**
+    - *Topics:* Conceptual definition and assumptions of Garcia and Koelling's bright-noisy water; Conceptual definition and assumptions of saccharin-illness study; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Garcia and Koelling's bright-noisy water; Core mechanisms of saccharin-illness study; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Garcia and Koelling's bright-noisy water vs saccharin-illness study* (verified via 10-item post-reading MCQ).
+  - **Part 04: Belongingness between cue modality and reinforcer type**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Belongingness between cue modality and reinforcer type; Empirical evidence, operationalization, and real-world application of Belongingness between cue modality and reinforcer type
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Belongingness between cue modality and reinforcer type* (verified via 10-item post-reading MCQ).
+  - **Part 05: Fear module and prepared evolutionary learning (Mineka & Ohman)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Fear module and prepared evolutionary learning (Mineka & Ohman); Empirical evidence, operationalization, and real-world application of Fear module and prepared evolutionary learning (Mineka & Ohman)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Fear module and prepared evolutionary learning (Mineka & Ohman)* (verified via 10-item post-reading MCQ).
+  - **Part 06: Contrapreparedness and difficulty training defensive behaviors as operants**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Contrapreparedness and difficulty training defensive behaviors as operants; Empirical evidence, operationalization, and real-world application of Contrapreparedness and difficulty training defensive behaviors as operants
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Contrapreparedness and difficulty training defensive behaviors as operants* (verified via 10-item post-reading MCQ).
+  - **Part 07: Timberlake's behavior systems theory of conditioning**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Timberlake's behavior systems theory of conditioning; Empirical evidence, operationalization, and real-world application of Timberlake's behavior systems theory of conditioning
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Timberlake's behavior systems theory of conditioning* (verified via 10-item post-reading MCQ).
+  - **Part 08: Sexual conditioning and mate-choice learning across species**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Sexual conditioning and mate-choice learning across species; Empirical evidence, operationalization, and real-world application of Sexual conditioning and mate-choice learning across species
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sexual conditioning and mate-choice learning across species* (verified via 10-item post-reading MCQ).
+  - **Part 09: Imprinting (Lorenz) and critical/sensitive developmental windows**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Imprinting (Lorenz) and critical/sensitive developmental windows; Empirical evidence, operationalization, and real-world application of Imprinting (Lorenz) and critical/sensitive developmental windows
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Imprinting (Lorenz) and critical/sensitive developmental windows* (verified via 10-item post-reading MCQ).
+  - **Part 10: Birdsong acquisition: sensory template and sensorimotor phases**
+    - *Topics:* Birdsong acquisition; Applied & methodological implications of birdsong acquisition
+    - *Subtopics:* sensory template; sensorimotor phases
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Birdsong acquisition: sensory template and sensorimotor phases* (verified via 10-item post-reading MCQ).
+  - **Part 11: Optimal foraging theory and patch-leaving rules (marginal value theorem)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Optimal foraging theory and patch-leaving rules (marginal value theorem); Empirical evidence, operationalization, and real-world application of Optimal foraging theory and patch-leaving rules (marginal value theorem)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Optimal foraging theory and patch-leaving rules (marginal value theorem)* (verified via 10-item post-reading MCQ).
+  - **Part 12: Spatial memory and food-caching in corvids and scatter-hoarders**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Spatial memory and food-caching in corvids and scatter-hoarders; Empirical evidence, operationalization, and real-world application of Spatial memory and food-caching in corvids and scatter-hoarders
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Spatial memory and food-caching in corvids and scatter-hoarders* (verified via 10-item post-reading MCQ).
+  - **Part 13: Tool use and causal problem-solving in New Caledonian crows and primates**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Tool use and causal problem-solving in New Caledonian crows and primates; Empirical evidence, operationalization, and real-world application of Tool use and causal problem-solving in New Caledonian crows and primates
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Tool use and causal problem-solving in New Caledonian crows and primates* (verified via 10-item post-reading MCQ).
+  - **Part 14: Social learning vs true imitation vs stimulus enhancement**
+    - *Topics:* Conceptual definition and assumptions of Social learning; Conceptual definition and assumptions of true imitation; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Social learning; Core mechanisms of true imitation; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Social learning vs true imitation vs stimulus enhancement* (verified via 10-item post-reading MCQ).
+  - **Part 15: Transgenerational cultural transmission in non-human animals**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Transgenerational cultural transmission in non-human animals; Empirical evidence, operationalization, and real-world application of Transgenerational cultural transmission in non-human animals
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Transgenerational cultural transmission in non-human animals* (verified via 10-item post-reading MCQ).
+  - **Part 16: Evolutionary game theory and reciprocity in animal cooperation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Evolutionary game theory and reciprocity in animal cooperation; Empirical evidence, operationalization, and real-world application of Evolutionary game theory and reciprocity in animal cooperation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evolutionary game theory and reciprocity in animal cooperation* (verified via 10-item post-reading MCQ).
+  - **Part 17: Integrating ecological validity into laboratory learning paradigms**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Integrating ecological validity into laboratory learning paradigms; Empirical evidence, operationalization, and real-world application of Integrating ecological validity into laboratory learning paradigms
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Integrating ecological validity into laboratory learning paradigms* (verified via 10-item post-reading MCQ).
+
+### Unit 11: Contiguity, Contingency, and Prediction Error Models
+- **Stage & Progression:** Stage 3 (Associative Learning Theories, Cognitive Maps, and Memory Integration — Intermediate / Technical Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Contiguity, Contingency, and Prediction Error Models* within Learning & Behavioural Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 10 and mastery of earlier Stage 2–3 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Contiguity, Contingency, and Prediction Error Models* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world learning & behavioural psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 10 (where applicable). Feeds directly into Unit 12.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Rescorla's truly random control and contingency (delta-P) metric**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Rescorla's truly random control and contingency (delta-P) metric; Empirical evidence, operationalization, and real-world application of Rescorla's truly random control and contingency (delta-P) metric
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Rescorla's truly random control and contingency (delta-P) metric* (verified via 10-item post-reading MCQ).
+  - **Part 02: Kamin's blocking effect: prior learning prevents new cue association**
+    - *Topics:* Kamin's blocking effect; Applied & methodological implications of kamin's blocking effect
+    - *Subtopics:* prior learning prevents new cue association; Empirical evidence and boundary conditions of kamin's blocking effect
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Kamin's blocking effect: prior learning prevents new cue association* (verified via 10-item post-reading MCQ).
+  - **Part 03: Overshadowing when salient cues outcompete weaker cues**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Overshadowing when salient cues outcompete weaker cues; Empirical evidence, operationalization, and real-world application of Overshadowing when salient cues outcompete weaker cues
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Overshadowing when salient cues outcompete weaker cues* (verified via 10-item post-reading MCQ).
+  - **Part 04: Rescorla-Wagner model equation: delta-V = alpha * beta * (lambda - V_total)**
+    - *Topics:* Rescorla-Wagner model equation; Applied & methodological implications of rescorla-wagner model equation
+    - *Subtopics:* delta-V = alpha * beta * (lambda - V_total); Empirical evidence and boundary conditions of rescorla-wagner model equation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Rescorla-Wagner model equation: delta-V = alpha * beta * (lambda - V_total)* (verified via 10-item post-reading MCQ).
+  - **Part 05: How Rescorla-Wagner explains acquisition, extinction, and blocking**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of How Rescorla-Wagner explains acquisition, extinction, and blocking; Empirical evidence, operationalization, and real-world application of How Rescorla-Wagner explains acquisition, extinction, and blocking
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *How Rescorla-Wagner explains acquisition, extinction, and blocking* (verified via 10-item post-reading MCQ).
+  - **Part 06: Overexpectation effect predicted by Rescorla-Wagner**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Overexpectation effect predicted by Rescorla-Wagner; Empirical evidence, operationalization, and real-world application of Overexpectation effect predicted by Rescorla-Wagner
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Overexpectation effect predicted by Rescorla-Wagner* (verified via 10-item post-reading MCQ).
+  - **Part 07: Superconditioning when an excitor pairs with a conditioned inhibitor**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Superconditioning when an excitor pairs with a conditioned inhibitor; Empirical evidence, operationalization, and real-world application of Superconditioning when an excitor pairs with a conditioned inhibitor
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Superconditioning when an excitor pairs with a conditioned inhibitor* (verified via 10-item post-reading MCQ).
+  - **Part 08: Failures of Rescorla-Wagner: latent inhibition and extinction recovery**
+    - *Topics:* Failures of Rescorla-Wagner; Applied & methodological implications of failures of rescorla-wagner
+    - *Subtopics:* latent inhibition; extinction recovery
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Failures of Rescorla-Wagner: latent inhibition and extinction recovery* (verified via 10-item post-reading MCQ).
+  - **Part 09: Mackintosh's attentional model: learning rate rises for good predictors**
+    - *Topics:* Mackintosh's attentional model; Applied & methodological implications of mackintosh's attentional model
+    - *Subtopics:* learning rate rises for good predictors; Empirical evidence and boundary conditions of mackintosh's attentional model
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mackintosh's attentional model: learning rate rises for good predictors* (verified via 10-item post-reading MCQ).
+  - **Part 10: Pearce-Hall model: attention rises when outcome is surprising**
+    - *Topics:* Pearce-Hall model; Applied & methodological implications of pearce-hall model
+    - *Subtopics:* attention rises when outcome is surprising; Empirical evidence and boundary conditions of pearce-hall model
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Pearce-Hall model: attention rises when outcome is surprising* (verified via 10-item post-reading MCQ).
+  - **Part 11: Hybrid attentional-associative models (Le Pelley)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Hybrid attentional-associative models (Le Pelley); Empirical evidence, operationalization, and real-world application of Hybrid attentional-associative models (Le Pelley)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Hybrid attentional-associative models (Le Pelley)* (verified via 10-item post-reading MCQ).
+  - **Part 12: Comparator hypothesis (Miller & Matzel): performance vs acquisition deficits**
+    - *Topics:* Comparator hypothesis (Miller & Matzel); Applied & methodological implications of comparator hypothesis (miller & matzel)
+    - *Subtopics:* performance; acquisition deficits
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Comparator hypothesis (Miller & Matzel): performance vs acquisition deficits* (verified via 10-item post-reading MCQ).
+  - **Part 13: Configural theory (Pearce) versus elemental representations**
+    - *Topics:* Conceptual definition and assumptions of Configural theory (Pearce); Conceptual definition and assumptions of elemental representations; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Configural theory (Pearce); Core mechanisms of elemental representations; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Configural theory (Pearce) versus elemental representations* (verified via 10-item post-reading MCQ).
+  - **Part 14: Temporal Difference (TD) reinforcement learning model**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Temporal Difference (TD) reinforcement learning model; Empirical evidence, operationalization, and real-world application of Temporal Difference (TD) reinforcement learning model
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Temporal Difference (TD) reinforcement learning model* (verified via 10-item post-reading MCQ).
+  - **Part 15: Midbrain dopamine neurons encoding reward prediction error (Schultz)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Midbrain dopamine neurons encoding reward prediction error (Schultz); Empirical evidence, operationalization, and real-world application of Midbrain dopamine neurons encoding reward prediction error (Schultz)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Midbrain dopamine neurons encoding reward prediction error (Schultz)* (verified via 10-item post-reading MCQ).
+  - **Part 16: Model-free versus model-based reinforcement learning systems**
+    - *Topics:* Conceptual definition and assumptions of Model-free; Conceptual definition and assumptions of model-based reinforcement learning systems; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Model-free; Core mechanisms of model-based reinforcement learning systems; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Model-free versus model-based reinforcement learning systems* (verified via 10-item post-reading MCQ).
+  - **Part 17: Computational fitting of Rescorla-Wagner parameters to human choice**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Computational fitting of Rescorla-Wagner parameters to human choice; Empirical evidence, operationalization, and real-world application of Computational fitting of Rescorla-Wagner parameters to human choice
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Computational fitting of Rescorla-Wagner parameters to human choice* (verified via 10-item post-reading MCQ).
+
+### Unit 12: Spatial Learning, Cognitive Maps, and Episodic-Like Cognition
+- **Stage & Progression:** Stage 3 (Associative Learning Theories, Cognitive Maps, and Memory Integration — Intermediate / Technical Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Spatial Learning, Cognitive Maps, and Episodic-Like Cognition* within Learning & Behavioural Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 11 and mastery of earlier Stage 2–3 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Spatial Learning, Cognitive Maps, and Episodic-Like Cognition* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world learning & behavioural psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 11 (where applicable). Feeds directly into Unit 13.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Tolman's latent learning in unrewarded maze exploration**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Tolman's latent learning in unrewarded maze exploration; Empirical evidence, operationalization, and real-world application of Tolman's latent learning in unrewarded maze exploration
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Tolman's latent learning in unrewarded maze exploration* (verified via 10-item post-reading MCQ).
+  - **Part 02: Place learning versus response learning in T-mazes**
+    - *Topics:* Conceptual definition and assumptions of Place learning; Conceptual definition and assumptions of response learning in T-mazes; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Place learning; Core mechanisms of response learning in T-mazes; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Place learning versus response learning in T-mazes* (verified via 10-item post-reading MCQ).
+  - **Part 03: Radial arm maze (Olton) separating working and reference memory**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Radial arm maze (Olton) separating working and reference memory; Empirical evidence, operationalization, and real-world application of Radial arm maze (Olton) separating working and reference memory
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Radial arm maze (Olton) separating working and reference memory* (verified via 10-item post-reading MCQ).
+  - **Part 04: Morris water maze for allocentric spatial navigation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Morris water maze for allocentric spatial navigation; Empirical evidence, operationalization, and real-world application of Morris water maze for allocentric spatial navigation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Morris water maze for allocentric spatial navigation* (verified via 10-item post-reading MCQ).
+  - **Part 05: O'Keefe's hippocampal place cells and spatial firing fields**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of O'Keefe's hippocampal place cells and spatial firing fields; Empirical evidence, operationalization, and real-world application of O'Keefe's hippocampal place cells and spatial firing fields
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *O'Keefe's hippocampal place cells and spatial firing fields* (verified via 10-item post-reading MCQ).
+  - **Part 06: Moser and Moser's entorhinal grid cells, head-direction, and border cells**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Moser and Moser's entorhinal grid cells, head-direction, and border cells; Empirical evidence, operationalization, and real-world application of Moser and Moser's entorhinal grid cells, head-direction, and border cells
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Moser and Moser's entorhinal grid cells, head-direction, and border cells* (verified via 10-item post-reading MCQ).
+  - **Part 07: Path integration (dead reckoning) using idiothetic cues**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Path integration (dead reckoning) using idiothetic cues; Empirical evidence, operationalization, and real-world application of Path integration (dead reckoning) using idiothetic cues
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Path integration (dead reckoning) using idiothetic cues* (verified via 10-item post-reading MCQ).
+  - **Part 08: Landmark-based piloting and geometric module theories**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Landmark-based piloting and geometric module theories; Empirical evidence, operationalization, and real-world application of Landmark-based piloting and geometric module theories
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Landmark-based piloting and geometric module theories* (verified via 10-item post-reading MCQ).
+  - **Part 09: Shortcut taking and cognitive graph versus Euclidean map debates**
+    - *Topics:* Conceptual definition and assumptions of Shortcut taking and cognitive graph; Conceptual definition and assumptions of Euclidean map debates; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Shortcut taking and cognitive graph; Core mechanisms of Euclidean map debates; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Shortcut taking and cognitive graph versus Euclidean map debates* (verified via 10-item post-reading MCQ).
+  - **Part 10: Episodic-like memory in scrub jays (what-where-when)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Episodic-like memory in scrub jays (what-where-when); Empirical evidence, operationalization, and real-world application of Episodic-like memory in scrub jays (what-where-when)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Episodic-like memory in scrub jays (what-where-when)* (verified via 10-item post-reading MCQ).
+  - **Part 11: Transitive inference and serial order representation in animals**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Transitive inference and serial order representation in animals; Empirical evidence, operationalization, and real-world application of Transitive inference and serial order representation in animals
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Transitive inference and serial order representation in animals* (verified via 10-item post-reading MCQ).
+  - **Part 12: Metacognition and uncertainty monitoring in primates and rats**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Metacognition and uncertainty monitoring in primates and rats; Empirical evidence, operationalization, and real-world application of Metacognition and uncertainty monitoring in primates and rats
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Metacognition and uncertainty monitoring in primates and rats* (verified via 10-item post-reading MCQ).
+  - **Part 13: Timing and scalar expectancy theory (Gibbon's pacemaker-accumulator)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Timing and scalar expectancy theory (Gibbon's pacemaker-accumulator); Empirical evidence, operationalization, and real-world application of Timing and scalar expectancy theory (Gibbon's pacemaker-accumulator)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Timing and scalar expectancy theory (Gibbon's pacemaker-accumulator)* (verified via 10-item post-reading MCQ).
+  - **Part 14: Weber's law in interval timing (scalar property)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Weber's law in interval timing (scalar property); Empirical evidence, operationalization, and real-world application of Weber's law in interval timing (scalar property)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Weber's law in interval timing (scalar property)* (verified via 10-item post-reading MCQ).
+  - **Part 15: Numerical cognition: approximate number system across species**
+    - *Topics:* Numerical cognition; Applied & methodological implications of numerical cognition
+    - *Subtopics:* approximate number system across species; Empirical evidence and boundary conditions of numerical cognition
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Numerical cognition: approximate number system across species* (verified via 10-item post-reading MCQ).
+  - **Part 16: Foraging memory and win-stay vs win-shift strategies**
+    - *Topics:* Conceptual definition and assumptions of Foraging memory and win-stay; Conceptual definition and assumptions of win-shift strategies; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Foraging memory and win-stay; Core mechanisms of win-shift strategies; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Foraging memory and win-stay vs win-shift strategies* (verified via 10-item post-reading MCQ).
+  - **Part 17: Bridging associative conditioning and cognitive map frameworks**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Bridging associative conditioning and cognitive map frameworks; Empirical evidence, operationalization, and real-world application of Bridging associative conditioning and cognitive map frameworks
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Bridging associative conditioning and cognitive map frameworks* (verified via 10-item post-reading MCQ).
+
+### Unit 13: Observational Learning, Modeling, and Social Cognitive Theory
+- **Stage & Progression:** Stage 3 (Associative Learning Theories, Cognitive Maps, and Memory Integration — Intermediate / Technical Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Observational Learning, Modeling, and Social Cognitive Theory* within Learning & Behavioural Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 12 and mastery of earlier Stage 2–3 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Observational Learning, Modeling, and Social Cognitive Theory* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world learning & behavioural psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 12 (where applicable). Feeds directly into Unit 14.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Thorndike and Watson's early skepticism of imitation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Thorndike and Watson's early skepticism of imitation; Empirical evidence, operationalization, and real-world application of Thorndike and Watson's early skepticism of imitation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Thorndike and Watson's early skepticism of imitation* (verified via 10-item post-reading MCQ).
+  - **Part 02: Miller and Dollard's social learning and matched-dependent behavior**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Miller and Dollard's social learning and matched-dependent behavior; Empirical evidence, operationalization, and real-world application of Miller and Dollard's social learning and matched-dependent behavior
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Miller and Dollard's social learning and matched-dependent behavior* (verified via 10-item post-reading MCQ).
+  - **Part 03: Bandura's Bobo doll experiments: acquisition vs performance**
+    - *Topics:* Bandura's Bobo doll experiments; Applied & methodological implications of bandura's bobo doll experiments
+    - *Subtopics:* acquisition; performance
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Bandura's Bobo doll experiments: acquisition vs performance* (verified via 10-item post-reading MCQ).
+  - **Part 04: Four component processes: attention, retention, reproduction, motivation**
+    - *Topics:* Four component processes; Applied & methodological implications of four component processes
+    - *Subtopics:* attention; retention; reproduction; motivation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Four component processes: attention, retention, reproduction, motivation* (verified via 10-item post-reading MCQ).
+  - **Part 05: Vicarious reinforcement and vicarious punishment**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Vicarious reinforcement and vicarious punishment; Empirical evidence, operationalization, and real-world application of Vicarious reinforcement and vicarious punishment
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Vicarious reinforcement and vicarious punishment* (verified via 10-item post-reading MCQ).
+  - **Part 06: Model characteristics: status, similarity, competence, warmth**
+    - *Topics:* Model characteristics; Applied & methodological implications of model characteristics
+    - *Subtopics:* status; similarity; competence; warmth
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Model characteristics: status, similarity, competence, warmth* (verified via 10-item post-reading MCQ).
+  - **Part 07: Mirror neuron systems and motor resonance hypotheses**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Mirror neuron systems and motor resonance hypotheses; Empirical evidence, operationalization, and real-world application of Mirror neuron systems and motor resonance hypotheses
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mirror neuron systems and motor resonance hypotheses* (verified via 10-item post-reading MCQ).
+  - **Part 08: Emulation versus true imitation versus over-imitation in children**
+    - *Topics:* Conceptual definition and assumptions of Emulation; Conceptual definition and assumptions of true imitation; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Emulation; Core mechanisms of true imitation; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Emulation versus true imitation versus over-imitation in children* (verified via 10-item post-reading MCQ).
+  - **Part 09: Social referencing in infancy and observational fear learning**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Social referencing in infancy and observational fear learning; Empirical evidence, operationalization, and real-world application of Social referencing in infancy and observational fear learning
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Social referencing in infancy and observational fear learning* (verified via 10-item post-reading MCQ).
+  - **Part 10: Self-efficacy beliefs: mastery, vicarious experience, persuasion, arousal**
+    - *Topics:* Self-efficacy beliefs; Applied & methodological implications of self-efficacy beliefs
+    - *Subtopics:* mastery; vicarious experience; persuasion; arousal
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Self-efficacy beliefs: mastery, vicarious experience, persuasion, arousal* (verified via 10-item post-reading MCQ).
+  - **Part 11: Triadic reciprocal determinism (person, behavior, environment)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Triadic reciprocal determinism (person, behavior, environment); Empirical evidence, operationalization, and real-world application of Triadic reciprocal determinism (person, behavior, environment)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Triadic reciprocal determinism (person, behavior, environment)* (verified via 10-item post-reading MCQ).
+  - **Part 12: Self-regulation: self-monitoring, self-judgment, self-reaction**
+    - *Topics:* Self-regulation; Applied & methodological implications of self-regulation
+    - *Subtopics:* self-monitoring; self-judgment; self-reaction
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Self-regulation: self-monitoring, self-judgment, self-reaction* (verified via 10-item post-reading MCQ).
+  - **Part 13: Moral disengagement mechanisms in social cognitive theory**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Moral disengagement mechanisms in social cognitive theory; Empirical evidence, operationalization, and real-world application of Moral disengagement mechanisms in social cognitive theory
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Moral disengagement mechanisms in social cognitive theory* (verified via 10-item post-reading MCQ).
+  - **Part 14: Media violence, prosocial modeling, and public health entertainment-education**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Media violence, prosocial modeling, and public health entertainment-education; Empirical evidence, operationalization, and real-world application of Media violence, prosocial modeling, and public health entertainment-education
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Media violence, prosocial modeling, and public health entertainment-education* (verified via 10-item post-reading MCQ).
+  - **Part 15: Peer modeling and mastery vs coping models in classrooms**
+    - *Topics:* Conceptual definition and assumptions of Peer modeling and mastery; Conceptual definition and assumptions of coping models in classrooms; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Peer modeling and mastery; Core mechanisms of coping models in classrooms; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Peer modeling and mastery vs coping models in classrooms* (verified via 10-item post-reading MCQ).
+  - **Part 16: Video modeling and video self-modeling in clinical interventions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Video modeling and video self-modeling in clinical interventions; Empirical evidence, operationalization, and real-world application of Video modeling and video self-modeling in clinical interventions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Video modeling and video self-modeling in clinical interventions* (verified via 10-item post-reading MCQ).
+  - **Part 17: Evaluating social learning claims in modern replication studies**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Evaluating social learning claims in modern replication studies; Empirical evidence, operationalization, and real-world application of Evaluating social learning claims in modern replication studies
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evaluating social learning claims in modern replication studies* (verified via 10-item post-reading MCQ).
+
+### Unit 14: Human Associative Learning, Causal Inference, and Implicit Conditioning
+- **Stage & Progression:** Stage 3 (Associative Learning Theories, Cognitive Maps, and Memory Integration — Intermediate / Technical Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Human Associative Learning, Causal Inference, and Implicit Conditioning* within Learning & Behavioural Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 13 and mastery of earlier Stage 2–3 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Human Associative Learning, Causal Inference, and Implicit Conditioning* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world learning & behavioural psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 13 (where applicable). Feeds directly into Unit 15.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Contingency judgment tasks and illusory correlation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Contingency judgment tasks and illusory correlation; Empirical evidence, operationalization, and real-world application of Contingency judgment tasks and illusory correlation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Contingency judgment tasks and illusory correlation* (verified via 10-item post-reading MCQ).
+  - **Part 02: Cue competition (blocking, overshadowing) in human causal learning**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cue competition (blocking, overshadowing) in human causal learning; Empirical evidence, operationalization, and real-world application of Cue competition (blocking, overshadowing) in human causal learning
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cue competition (blocking, overshadowing) in human causal learning* (verified via 10-item post-reading MCQ).
+  - **Part 03: Power PC theory (Cheng) of causal induction**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Power PC theory (Cheng) of causal induction; Empirical evidence, operationalization, and real-world application of Power PC theory (Cheng) of causal induction
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Power PC theory (Cheng) of causal induction* (verified via 10-item post-reading MCQ).
+  - **Part 04: Bayesian causal inference versus associative error-correction debates**
+    - *Topics:* Conceptual definition and assumptions of Bayesian causal inference; Conceptual definition and assumptions of associative error-correction debates; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Bayesian causal inference; Core mechanisms of associative error-correction debates; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Bayesian causal inference versus associative error-correction debates* (verified via 10-item post-reading MCQ).
+  - **Part 05: Evaluative conditioning: transferring valence via CS-US pairing**
+    - *Topics:* Evaluative conditioning; Applied & methodological implications of evaluative conditioning
+    - *Subtopics:* transferring valence via CS-US pairing; Empirical evidence and boundary conditions of evaluative conditioning
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evaluative conditioning: transferring valence via CS-US pairing* (verified via 10-item post-reading MCQ).
+  - **Part 06: Resistance of evaluative conditioning to extinction and contingency awareness**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Resistance of evaluative conditioning to extinction and contingency awareness; Empirical evidence, operationalization, and real-world application of Resistance of evaluative conditioning to extinction and contingency awareness
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Resistance of evaluative conditioning to extinction and contingency awareness* (verified via 10-item post-reading MCQ).
+  - **Part 07: Implicit attitudes and conditioned affective priming**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Implicit attitudes and conditioned affective priming; Empirical evidence, operationalization, and real-world application of Implicit attitudes and conditioned affective priming
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Implicit attitudes and conditioned affective priming* (verified via 10-item post-reading MCQ).
+  - **Part 08: Eyeblink conditioning in humans and cerebellar-brainstem circuits**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Eyeblink conditioning in humans and cerebellar-brainstem circuits; Empirical evidence, operationalization, and real-world application of Eyeblink conditioning in humans and cerebellar-brainstem circuits
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Eyeblink conditioning in humans and cerebellar-brainstem circuits* (verified via 10-item post-reading MCQ).
+  - **Part 09: Skin conductance response (SCR) and fear-potentiated startle in humans**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Skin conductance response (SCR) and fear-potentiated startle in humans; Empirical evidence, operationalization, and real-world application of Skin conductance response (SCR) and fear-potentiated startle in humans
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Skin conductance response (SCR) and fear-potentiated startle in humans* (verified via 10-item post-reading MCQ).
+  - **Part 10: Instructed fear versus experiential Pavlovian fear conditioning**
+    - *Topics:* Conceptual definition and assumptions of Instructed fear; Conceptual definition and assumptions of experiential Pavlovian fear conditioning; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Instructed fear; Core mechanisms of experiential Pavlovian fear conditioning; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Instructed fear versus experiential Pavlovian fear conditioning* (verified via 10-item post-reading MCQ).
+  - **Part 11: Social fear learning via observation and verbal warnings**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Social fear learning via observation and verbal warnings; Empirical evidence, operationalization, and real-world application of Social fear learning via observation and verbal warnings
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Social fear learning via observation and verbal warnings* (verified via 10-item post-reading MCQ).
+  - **Part 12: Habit formation versus goal-directed action (outcome devaluation)**
+    - *Topics:* Conceptual definition and assumptions of Habit formation; Conceptual definition and assumptions of goal-directed action (outcome devaluation); Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Habit formation; Core mechanisms of goal-directed action (outcome devaluation); Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Habit formation versus goal-directed action (outcome devaluation)* (verified via 10-item post-reading MCQ).
+  - **Part 13: Overtraining effects shifting behavior from dorsomedial to dorsolateral striatum**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Overtraining effects shifting behavior from dorsomedial to dorsolateral striatum; Empirical evidence, operationalization, and real-world application of Overtraining effects shifting behavior from dorsomedial to dorsolateral striatum
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Overtraining effects shifting behavior from dorsomedial to dorsolateral striatum* (verified via 10-item post-reading MCQ).
+  - **Part 14: Pavlovian-to-instrumental transfer (PIT): general and specific**
+    - *Topics:* Pavlovian-to-instrumental transfer (PIT); Applied & methodological implications of pavlovian-to-instrumental transfer (pit)
+    - *Subtopics:* general; specific
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Pavlovian-to-instrumental transfer (PIT): general and specific* (verified via 10-item post-reading MCQ).
+  - **Part 15: Habit slips and cue-triggered relapse in everyday human behavior**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Habit slips and cue-triggered relapse in everyday human behavior; Empirical evidence, operationalization, and real-world application of Habit slips and cue-triggered relapse in everyday human behavior
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Habit slips and cue-triggered relapse in everyday human behavior* (verified via 10-item post-reading MCQ).
+  - **Part 16: Reconsolidation updating in human fear memory**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Reconsolidation updating in human fear memory; Empirical evidence, operationalization, and real-world application of Reconsolidation updating in human fear memory
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Reconsolidation updating in human fear memory* (verified via 10-item post-reading MCQ).
+  - **Part 17: Individual differences in sign-tracking and compulsivity**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Individual differences in sign-tracking and compulsivity; Empirical evidence, operationalization, and real-world application of Individual differences in sign-tracking and compulsivity
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Individual differences in sign-tracking and compulsivity* (verified via 10-item post-reading MCQ).
+
+### Unit 15: Neurobiology of Learning and Synaptic Plasticity
+- **Stage & Progression:** Stage 3 (Associative Learning Theories, Cognitive Maps, and Memory Integration — Intermediate / Technical Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Neurobiology of Learning and Synaptic Plasticity* within Learning & Behavioural Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 14 and mastery of earlier Stage 2–3 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Neurobiology of Learning and Synaptic Plasticity* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world learning & behavioural psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 14 (where applicable). Feeds directly into Unit 16.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Hebbian learning rule: cells that fire together wire together**
+    - *Topics:* Hebbian learning rule; Applied & methodological implications of hebbian learning rule
+    - *Subtopics:* cells that fire together wire together; Empirical evidence and boundary conditions of hebbian learning rule
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Hebbian learning rule: cells that fire together wire together* (verified via 10-item post-reading MCQ).
+  - **Part 02: Long-Term Potentiation (LTP) in the hippocampal Schaffer collaterals**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Long-Term Potentiation (LTP) in the hippocampal Schaffer collaterals; Empirical evidence, operationalization, and real-world application of Long-Term Potentiation (LTP) in the hippocampal Schaffer collaterals
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Long-Term Potentiation (LTP) in the hippocampal Schaffer collaterals* (verified via 10-item post-reading MCQ).
+  - **Part 03: NMDA receptor as a molecular coincidence detector**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of NMDA receptor as a molecular coincidence detector; Empirical evidence, operationalization, and real-world application of NMDA receptor as a molecular coincidence detector
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *NMDA receptor as a molecular coincidence detector* (verified via 10-item post-reading MCQ).
+  - **Part 04: AMPA receptor trafficking and early vs late LTP**
+    - *Topics:* Conceptual definition and assumptions of AMPA receptor trafficking and early; Conceptual definition and assumptions of late LTP; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of AMPA receptor trafficking and early; Core mechanisms of late LTP; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *AMPA receptor trafficking and early vs late LTP* (verified via 10-item post-reading MCQ).
+  - **Part 05: CREB, immediate early genes, and protein synthesis in consolidation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of CREB, immediate early genes, and protein synthesis in consolidation; Empirical evidence, operationalization, and real-world application of CREB, immediate early genes, and protein synthesis in consolidation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *CREB, immediate early genes, and protein synthesis in consolidation* (verified via 10-item post-reading MCQ).
+  - **Part 06: Long-Term Depression (LTD) and synaptic pruning in learning**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Long-Term Depression (LTD) and synaptic pruning in learning; Empirical evidence, operationalization, and real-world application of Long-Term Depression (LTD) and synaptic pruning in learning
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Long-Term Depression (LTD) and synaptic pruning in learning* (verified via 10-item post-reading MCQ).
+  - **Part 07: Spike-timing-dependent plasticity (STDP) millisecond windows**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Spike-timing-dependent plasticity (STDP) millisecond windows; Empirical evidence, operationalization, and real-world application of Spike-timing-dependent plasticity (STDP) millisecond windows
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Spike-timing-dependent plasticity (STDP) millisecond windows* (verified via 10-item post-reading MCQ).
+  - **Part 08: Basolateral and central amygdala circuitry in fear conditioning**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Basolateral and central amygdala circuitry in fear conditioning; Empirical evidence, operationalization, and real-world application of Basolateral and central amygdala circuitry in fear conditioning
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Basolateral and central amygdala circuitry in fear conditioning* (verified via 10-item post-reading MCQ).
+  - **Part 09: Infralimbic prefrontal cortex and intercalated cells in fear extinction**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Infralimbic prefrontal cortex and intercalated cells in fear extinction; Empirical evidence, operationalization, and real-world application of Infralimbic prefrontal cortex and intercalated cells in fear extinction
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Infralimbic prefrontal cortex and intercalated cells in fear extinction* (verified via 10-item post-reading MCQ).
+  - **Part 10: Cerebellar Purkinje cells and climbing fibers in motor conditioning**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cerebellar Purkinje cells and climbing fibers in motor conditioning; Empirical evidence, operationalization, and real-world application of Cerebellar Purkinje cells and climbing fibers in motor conditioning
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cerebellar Purkinje cells and climbing fibers in motor conditioning* (verified via 10-item post-reading MCQ).
+  - **Part 11: Ventral tegmental area (VTA) and nucleus accumbens in reward learning**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ventral tegmental area (VTA) and nucleus accumbens in reward learning; Empirical evidence, operationalization, and real-world application of Ventral tegmental area (VTA) and nucleus accumbens in reward learning
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ventral tegmental area (VTA) and nucleus accumbens in reward learning* (verified via 10-item post-reading MCQ).
+  - **Part 12: Dorsal striatum (caudate-putamen) in procedural and habit learning**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Dorsal striatum (caudate-putamen) in procedural and habit learning; Empirical evidence, operationalization, and real-world application of Dorsal striatum (caudate-putamen) in procedural and habit learning
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Dorsal striatum (caudate-putamen) in procedural and habit learning* (verified via 10-item post-reading MCQ).
+  - **Part 13: Systems consolidation and sleep-dependent memory replay**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Systems consolidation and sleep-dependent memory replay; Empirical evidence, operationalization, and real-world application of Systems consolidation and sleep-dependent memory replay
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Systems consolidation and sleep-dependent memory replay* (verified via 10-item post-reading MCQ).
+  - **Part 14: Stress hormones (cortisol, norepinephrine) modulating consolidation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Stress hormones (cortisol, norepinephrine) modulating consolidation; Empirical evidence, operationalization, and real-world application of Stress hormones (cortisol, norepinephrine) modulating consolidation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Stress hormones (cortisol, norepinephrine) modulating consolidation* (verified via 10-item post-reading MCQ).
+  - **Part 15: Neurogenesis in dentate gyrus and pattern separation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Neurogenesis in dentate gyrus and pattern separation; Empirical evidence, operationalization, and real-world application of Neurogenesis in dentate gyrus and pattern separation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Neurogenesis in dentate gyrus and pattern separation* (verified via 10-item post-reading MCQ).
+  - **Part 16: Optogenetic and chemogenetic tagging of memory engrams**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Optogenetic and chemogenetic tagging of memory engrams; Empirical evidence, operationalization, and real-world application of Optogenetic and chemogenetic tagging of memory engrams
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Optogenetic and chemogenetic tagging of memory engrams* (verified via 10-item post-reading MCQ).
+  - **Part 17: Translating synaptic plasticity findings to cognitive enhancers**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Translating synaptic plasticity findings to cognitive enhancers; Empirical evidence, operationalization, and real-world application of Translating synaptic plasticity findings to cognitive enhancers
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Translating synaptic plasticity findings to cognitive enhancers* (verified via 10-item post-reading MCQ).
+
+### Unit 16: Behavioral Assessment and Functional Behavior Assessment (FBA)
+- **Stage & Progression:** Stage 4 (Applied Behavior Analysis (ABA) and Clinical Behavioral Interventions — Intermediate to advanced / Advanced Knowledge)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Behavioral Assessment and Functional Behavior Assessment (FBA)* within Learning & Behavioural Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 15 and mastery of earlier Stage 3–4 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Behavioral Assessment and Functional Behavior Assessment (FBA)* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world learning & behavioural psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 15 (where applicable). Feeds directly into Unit 17.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Seven dimensions of Applied Behavior Analysis (Baer, Wolf, Risley)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Seven dimensions of Applied Behavior Analysis (Baer, Wolf, Risley); Empirical evidence, operationalization, and real-world application of Seven dimensions of Applied Behavior Analysis (Baer, Wolf, Risley)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Seven dimensions of Applied Behavior Analysis (Baer, Wolf, Risley)* (verified via 10-item post-reading MCQ).
+  - **Part 02: Target behavior selection and social validity criteria**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Target behavior selection and social validity criteria; Empirical evidence, operationalization, and real-world application of Target behavior selection and social validity criteria
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Target behavior selection and social validity criteria* (verified via 10-item post-reading MCQ).
+  - **Part 03: Pinpointing observable, measurable behavioral definitions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Pinpointing observable, measurable behavioral definitions; Empirical evidence, operationalization, and real-world application of Pinpointing observable, measurable behavioral definitions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Pinpointing observable, measurable behavioral definitions* (verified via 10-item post-reading MCQ).
+  - **Part 04: Event recording, duration, latency, and interresponse time (IRT)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Event recording, duration, latency, and interresponse time (IRT); Empirical evidence, operationalization, and real-world application of Event recording, duration, latency, and interresponse time (IRT)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Event recording, duration, latency, and interresponse time (IRT)* (verified via 10-item post-reading MCQ).
+  - **Part 05: Partial-interval, whole-interval, and momentary time sampling**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Partial-interval, whole-interval, and momentary time sampling; Empirical evidence, operationalization, and real-world application of Partial-interval, whole-interval, and momentary time sampling
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Partial-interval, whole-interval, and momentary time sampling* (verified via 10-item post-reading MCQ).
+  - **Part 06: Scatterplot assessment for temporal patterns of challenging behavior**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Scatterplot assessment for temporal patterns of challenging behavior; Empirical evidence, operationalization, and real-world application of Scatterplot assessment for temporal patterns of challenging behavior
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Scatterplot assessment for temporal patterns of challenging behavior* (verified via 10-item post-reading MCQ).
+  - **Part 07: Indirect FBA: structured interviews (FAI) and rating scales (QABF, MAS)**
+    - *Topics:* Indirect FBA; Applied & methodological implications of indirect fba
+    - *Subtopics:* structured interviews (FAI); rating scales (QABF; MAS)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Indirect FBA: structured interviews (FAI) and rating scales (QABF, MAS)* (verified via 10-item post-reading MCQ).
+  - **Part 08: Descriptive ABC narrative and structured observational data**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Descriptive ABC narrative and structured observational data; Empirical evidence, operationalization, and real-world application of Descriptive ABC narrative and structured observational data
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Descriptive ABC narrative and structured observational data* (verified via 10-item post-reading MCQ).
+  - **Part 09: Conditional probability analysis in descriptive assessment**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Conditional probability analysis in descriptive assessment; Empirical evidence, operationalization, and real-world application of Conditional probability analysis in descriptive assessment
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Conditional probability analysis in descriptive assessment* (verified via 10-item post-reading MCQ).
+  - **Part 10: Iwata's analog Functional Analysis (FA) five conditions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Iwata's analog Functional Analysis (FA) five conditions; Empirical evidence, operationalization, and real-world application of Iwata's analog Functional Analysis (FA) five conditions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Iwata's analog Functional Analysis (FA) five conditions* (verified via 10-item post-reading MCQ).
+  - **Part 11: Interpreting differentiated versus undifferentiated FA graphs**
+    - *Topics:* Conceptual definition and assumptions of Interpreting differentiated; Conceptual definition and assumptions of undifferentiated FA graphs; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Interpreting differentiated; Core mechanisms of undifferentiated FA graphs; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Interpreting differentiated versus undifferentiated FA graphs* (verified via 10-item post-reading MCQ).
+  - **Part 12: Latency-based, brief, and trial-based functional analyses**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Latency-based, brief, and trial-based functional analyses; Empirical evidence, operationalization, and real-world application of Latency-based, brief, and trial-based functional analyses
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Latency-based, brief, and trial-based functional analyses* (verified via 10-item post-reading MCQ).
+  - **Part 13: Synthesized contingency analysis (IISCA) debates**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Synthesized contingency analysis (IISCA) debates; Empirical evidence, operationalization, and real-world application of Synthesized contingency analysis (IISCA) debates
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Synthesized contingency analysis (IISCA) debates* (verified via 10-item post-reading MCQ).
+  - **Part 14: Four major behavioral functions: attention, escape, tangible, automatic**
+    - *Topics:* Four major behavioral functions; Applied & methodological implications of four major behavioral functions
+    - *Subtopics:* attention; escape; tangible; automatic
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Four major behavioral functions: attention, escape, tangible, automatic* (verified via 10-item post-reading MCQ).
+  - **Part 15: Setting events and motivating operations in behavior plans**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Setting events and motivating operations in behavior plans; Empirical evidence, operationalization, and real-world application of Setting events and motivating operations in behavior plans
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Setting events and motivating operations in behavior plans* (verified via 10-item post-reading MCQ).
+  - **Part 16: Interobserver agreement (IOA): total, interval-by-interval, kappa**
+    - *Topics:* Interobserver agreement (IOA); Applied & methodological implications of interobserver agreement (ioa)
+    - *Subtopics:* total; interval-by-interval; kappa
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Interobserver agreement (IOA): total, interval-by-interval, kappa* (verified via 10-item post-reading MCQ).
+  - **Part 17: Treatment integrity (procedural fidelity) monitoring**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Treatment integrity (procedural fidelity) monitoring; Empirical evidence, operationalization, and real-world application of Treatment integrity (procedural fidelity) monitoring
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Treatment integrity (procedural fidelity) monitoring* (verified via 10-item post-reading MCQ).
+
+### Unit 17: Single-Case Experimental Designs in Behavioral Practice
+- **Stage & Progression:** Stage 4 (Applied Behavior Analysis (ABA) and Clinical Behavioral Interventions — Intermediate to advanced / Advanced Knowledge)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Single-Case Experimental Designs in Behavioral Practice* within Learning & Behavioural Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 16 and mastery of earlier Stage 3–4 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Single-Case Experimental Designs in Behavioral Practice* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world learning & behavioural psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 16 (where applicable). Feeds directly into Unit 18.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Logic of baseline steady-state responding and prediction**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Logic of baseline steady-state responding and prediction; Empirical evidence, operationalization, and real-world application of Logic of baseline steady-state responding and prediction
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Logic of baseline steady-state responding and prediction* (verified via 10-item post-reading MCQ).
+  - **Part 02: Visual analysis: level, trend, variability, immediacy, overlap**
+    - *Topics:* Visual analysis; Applied & methodological implications of visual analysis
+    - *Subtopics:* level; trend; variability; immediacy; overlap
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Visual analysis: level, trend, variability, immediacy, overlap* (verified via 10-item post-reading MCQ).
+  - **Part 03: Percentage of Non-overlapping Data (PND) and Tau-U metrics**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Percentage of Non-overlapping Data (PND) and Tau-U metrics; Empirical evidence, operationalization, and real-world application of Percentage of Non-overlapping Data (PND) and Tau-U metrics
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Percentage of Non-overlapping Data (PND) and Tau-U metrics* (verified via 10-item post-reading MCQ).
+  - **Part 04: ABAB withdrawal/reversal design and ethical limits on irreversible skills**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of ABAB withdrawal/reversal design and ethical limits on irreversible skills; Empirical evidence, operationalization, and real-world application of ABAB withdrawal/reversal design and ethical limits on irreversible skills
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *ABAB withdrawal/reversal design and ethical limits on irreversible skills* (verified via 10-item post-reading MCQ).
+  - **Part 05: Multiple-baseline designs across behaviors, settings, and participants**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Multiple-baseline designs across behaviors, settings, and participants; Empirical evidence, operationalization, and real-world application of Multiple-baseline designs across behaviors, settings, and participants
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Multiple-baseline designs across behaviors, settings, and participants* (verified via 10-item post-reading MCQ).
+  - **Part 06: Multiple-probe design for complex chained skills**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Multiple-probe design for complex chained skills; Empirical evidence, operationalization, and real-world application of Multiple-probe design for complex chained skills
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Multiple-probe design for complex chained skills* (verified via 10-item post-reading MCQ).
+  - **Part 07: Changing-criterion design for gradual shaping goals**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Changing-criterion design for gradual shaping goals; Empirical evidence, operationalization, and real-world application of Changing-criterion design for gradual shaping goals
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Changing-criterion design for gradual shaping goals* (verified via 10-item post-reading MCQ).
+  - **Part 08: Alternating treatments (multielement) design for comparing interventions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Alternating treatments (multielement) design for comparing interventions; Empirical evidence, operationalization, and real-world application of Alternating treatments (multielement) design for comparing interventions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Alternating treatments (multielement) design for comparing interventions* (verified via 10-item post-reading MCQ).
+  - **Part 09: Simultaneous treatments design for assessing client preference**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Simultaneous treatments design for assessing client preference; Empirical evidence, operationalization, and real-world application of Simultaneous treatments design for assessing client preference
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Simultaneous treatments design for assessing client preference* (verified via 10-item post-reading MCQ).
+  - **Part 10: Combined designs (e.g., multiple-baseline with embedded reversal)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Combined designs (e.g., multiple-baseline with embedded reversal); Empirical evidence, operationalization, and real-world application of Combined designs (e.g., multiple-baseline with embedded reversal)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Combined designs (e.g., multiple-baseline with embedded reversal)* (verified via 10-item post-reading MCQ).
+  - **Part 11: Controlling threats to internal validity in single-case research**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Controlling threats to internal validity in single-case research; Empirical evidence, operationalization, and real-world application of Controlling threats to internal validity in single-case research
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Controlling threats to internal validity in single-case research* (verified via 10-item post-reading MCQ).
+  - **Part 12: What Works Clearinghouse (WWC) standards for single-case design**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of What Works Clearinghouse (WWC) standards for single-case design; Empirical evidence, operationalization, and real-world application of What Works Clearinghouse (WWC) standards for single-case design
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *What Works Clearinghouse (WWC) standards for single-case design* (verified via 10-item post-reading MCQ).
+  - **Part 13: Randomization tests for single-case experimental data**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Randomization tests for single-case experimental data; Empirical evidence, operationalization, and real-world application of Randomization tests for single-case experimental data
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Randomization tests for single-case experimental data* (verified via 10-item post-reading MCQ).
+  - **Part 14: Generalized vs idiosyncratic effects across participants**
+    - *Topics:* Conceptual definition and assumptions of Generalized; Conceptual definition and assumptions of idiosyncratic effects across participants; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Generalized; Core mechanisms of idiosyncratic effects across participants; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Generalized vs idiosyncratic effects across participants* (verified via 10-item post-reading MCQ).
+  - **Part 15: Evaluating clinical significance and social validity**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Evaluating clinical significance and social validity; Empirical evidence, operationalization, and real-world application of Evaluating clinical significance and social validity
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evaluating clinical significance and social validity* (verified via 10-item post-reading MCQ).
+  - **Part 16: Graphing conventions in single-case behavioral publications**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Graphing conventions in single-case behavioral publications; Empirical evidence, operationalization, and real-world application of Graphing conventions in single-case behavioral publications
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Graphing conventions in single-case behavioral publications* (verified via 10-item post-reading MCQ).
+  - **Part 17: Synthesizing single-case studies in behavioral meta-analyses**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Synthesizing single-case studies in behavioral meta-analyses; Empirical evidence, operationalization, and real-world application of Synthesizing single-case studies in behavioral meta-analyses
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Synthesizing single-case studies in behavioral meta-analyses* (verified via 10-item post-reading MCQ).
+
+### Unit 18: Function-Based Interventions and Skill Acquisition
+- **Stage & Progression:** Stage 4 (Applied Behavior Analysis (ABA) and Clinical Behavioral Interventions — Intermediate to advanced / Advanced Knowledge)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Function-Based Interventions and Skill Acquisition* within Learning & Behavioural Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 17 and mastery of earlier Stage 3–4 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Function-Based Interventions and Skill Acquisition* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world learning & behavioural psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 17 (where applicable). Feeds directly into Unit 19.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Antecedent interventions: non-contingent reinforcement (NCR)**
+    - *Topics:* Antecedent interventions; Applied & methodological implications of antecedent interventions
+    - *Subtopics:* non-contingent reinforcement (NCR); Empirical evidence and boundary conditions of antecedent interventions
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Antecedent interventions: non-contingent reinforcement (NCR)* (verified via 10-item post-reading MCQ).
+  - **Part 02: High-probability instructional sequence (behavioral momentum)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of High-probability instructional sequence (behavioral momentum); Empirical evidence, operationalization, and real-world application of High-probability instructional sequence (behavioral momentum)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *High-probability instructional sequence (behavioral momentum)* (verified via 10-item post-reading MCQ).
+  - **Part 03: Choice-making, visual schedules, and environmental enrichment**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Choice-making, visual schedules, and environmental enrichment; Empirical evidence, operationalization, and real-world application of Choice-making, visual schedules, and environmental enrichment
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Choice-making, visual schedules, and environmental enrichment* (verified via 10-item post-reading MCQ).
+  - **Part 04: Functional Communication Training (FCT) replacing problem behavior**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Functional Communication Training (FCT) replacing problem behavior; Empirical evidence, operationalization, and real-world application of Functional Communication Training (FCT) replacing problem behavior
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Functional Communication Training (FCT) replacing problem behavior* (verified via 10-item post-reading MCQ).
+  - **Part 05: Schedule thinning in FCT using delay tolerances and multiple schedules**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Schedule thinning in FCT using delay tolerances and multiple schedules; Empirical evidence, operationalization, and real-world application of Schedule thinning in FCT using delay tolerances and multiple schedules
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Schedule thinning in FCT using delay tolerances and multiple schedules* (verified via 10-item post-reading MCQ).
+  - **Part 06: Differential reinforcement procedures (DRA, DRI, DRO, DRL) in practice**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Differential reinforcement procedures (DRA, DRI, DRO, DRL) in practice; Empirical evidence, operationalization, and real-world application of Differential reinforcement procedures (DRA, DRI, DRO, DRL) in practice
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Differential reinforcement procedures (DRA, DRI, DRO, DRL) in practice* (verified via 10-item post-reading MCQ).
+  - **Part 07: Discrete Trial Training (DTT): SD, prompt, response, consequence, ITI**
+    - *Topics:* Discrete Trial Training (DTT); Applied & methodological implications of discrete trial training (dtt)
+    - *Subtopics:* SD; prompt; response; consequence; ITI
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Discrete Trial Training (DTT): SD, prompt, response, consequence, ITI* (verified via 10-item post-reading MCQ).
+  - **Part 08: Naturalistic Developmental Behavioral Interventions (NDBI) and PRT**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Naturalistic Developmental Behavioral Interventions (NDBI) and PRT; Empirical evidence, operationalization, and real-world application of Naturalistic Developmental Behavioral Interventions (NDBI) and PRT
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Naturalistic Developmental Behavioral Interventions (NDBI) and PRT* (verified via 10-item post-reading MCQ).
+  - **Part 09: Incidental teaching and mand training in natural environments**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Incidental teaching and mand training in natural environments; Empirical evidence, operationalization, and real-world application of Incidental teaching and mand training in natural environments
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Incidental teaching and mand training in natural environments* (verified via 10-item post-reading MCQ).
+  - **Part 10: Errorless teaching: most-to-least and least-to-most prompting**
+    - *Topics:* Errorless teaching; Applied & methodological implications of errorless teaching
+    - *Subtopics:* most-to-least; least-to-most prompting
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Errorless teaching: most-to-least and least-to-most prompting* (verified via 10-item post-reading MCQ).
+  - **Part 11: Constant and progressive time-delay prompting procedures**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Constant and progressive time-delay prompting procedures; Empirical evidence, operationalization, and real-world application of Constant and progressive time-delay prompting procedures
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Constant and progressive time-delay prompting procedures* (verified via 10-item post-reading MCQ).
+  - **Part 12: Task analysis and chaining for daily living and vocational skills**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Task analysis and chaining for daily living and vocational skills; Empirical evidence, operationalization, and real-world application of Task analysis and chaining for daily living and vocational skills
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Task analysis and chaining for daily living and vocational skills* (verified via 10-item post-reading MCQ).
+  - **Part 13: Token economies: backup reinforcers, exchange ratios, fading**
+    - *Topics:* Token economies; Applied & methodological implications of token economies
+    - *Subtopics:* backup reinforcers; exchange ratios; fading
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Token economies: backup reinforcers, exchange ratios, fading* (verified via 10-item post-reading MCQ).
+  - **Part 14: Behavioral contracts and group contingencies (dependent, independent, interdependent)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Behavioral contracts and group contingencies (dependent, independent, interdependent); Empirical evidence, operationalization, and real-world application of Behavioral contracts and group contingencies (dependent, independent, interdependent)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Behavioral contracts and group contingencies (dependent, independent, interdependent)* (verified via 10-item post-reading MCQ).
+  - **Part 15: Good Behavior Game as a classroom universal prevention tool**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Good Behavior Game as a classroom universal prevention tool; Empirical evidence, operationalization, and real-world application of Good Behavior Game as a classroom universal prevention tool
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Good Behavior Game as a classroom universal prevention tool* (verified via 10-item post-reading MCQ).
+  - **Part 16: Programming for generalization (Stokes & Baer nine strategies)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Programming for generalization (Stokes & Baer nine strategies); Empirical evidence, operationalization, and real-world application of Programming for generalization (Stokes & Baer nine strategies)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Programming for generalization (Stokes & Baer nine strategies)* (verified via 10-item post-reading MCQ).
+  - **Part 17: Maintenance planning and thinning reinforcement to natural schedules**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Maintenance planning and thinning reinforcement to natural schedules; Empirical evidence, operationalization, and real-world application of Maintenance planning and thinning reinforcement to natural schedules
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Maintenance planning and thinning reinforcement to natural schedules* (verified via 10-item post-reading MCQ).
+
+### Unit 19: Clinical Behavior Therapy: Exposure, Activation, and Contingency Management
+- **Stage & Progression:** Stage 4 (Applied Behavior Analysis (ABA) and Clinical Behavioral Interventions — Intermediate to advanced / Advanced Knowledge)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Clinical Behavior Therapy: Exposure, Activation, and Contingency Management* within Learning & Behavioural Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 18 and mastery of earlier Stage 3–4 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Clinical Behavior Therapy: Exposure, Activation, and Contingency Management* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world learning & behavioural psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 18 (where applicable). Feeds directly into Unit 20.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Systematic desensitization (Wolpe) and reciprocal inhibition**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Systematic desensitization (Wolpe) and reciprocal inhibition; Empirical evidence, operationalization, and real-world application of Systematic desensitization (Wolpe) and reciprocal inhibition
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Systematic desensitization (Wolpe) and reciprocal inhibition* (verified via 10-item post-reading MCQ).
+  - **Part 02: In vivo, imaginal, and interoceptive exposure hierarchies**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of In vivo, imaginal, and interoceptive exposure hierarchies; Empirical evidence, operationalization, and real-world application of In vivo, imaginal, and interoceptive exposure hierarchies
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *In vivo, imaginal, and interoceptive exposure hierarchies* (verified via 10-item post-reading MCQ).
+  - **Part 03: Habituation model versus inhibitory learning model of exposure (Craske)**
+    - *Topics:* Conceptual definition and assumptions of Habituation model; Conceptual definition and assumptions of inhibitory learning model of exposure (Craske); Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Habituation model; Core mechanisms of inhibitory learning model of exposure (Craske); Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Habituation model versus inhibitory learning model of exposure (Craske)* (verified via 10-item post-reading MCQ).
+  - **Part 04: Expectancy violation, deepened extinction, and variability in exposure**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Expectancy violation, deepened extinction, and variability in exposure; Empirical evidence, operationalization, and real-world application of Expectancy violation, deepened extinction, and variability in exposure
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Expectancy violation, deepened extinction, and variability in exposure* (verified via 10-item post-reading MCQ).
+  - **Part 05: Safety behaviors as blockers of fear extinction**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Safety behaviors as blockers of fear extinction; Empirical evidence, operationalization, and real-world application of Safety behaviors as blockers of fear extinction
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Safety behaviors as blockers of fear extinction* (verified via 10-item post-reading MCQ).
+  - **Part 06: Exposure and Response Prevention (ERP) for OCD**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Exposure and Response Prevention (ERP) for OCD; Empirical evidence, operationalization, and real-world application of Exposure and Response Prevention (ERP) for OCD
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Exposure and Response Prevention (ERP) for OCD* (verified via 10-item post-reading MCQ).
+  - **Part 07: Behavioral Activation (BA) for depression: TRAP to TRAC**
+    - *Topics:* Behavioral Activation (BA) for depression; Applied & methodological implications of behavioral activation (ba) for depression
+    - *Subtopics:* TRAP to TRAC; Empirical evidence and boundary conditions of behavioral activation (ba) for depression
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Behavioral Activation (BA) for depression: TRAP to TRAC* (verified via 10-item post-reading MCQ).
+  - **Part 08: Activity scheduling and targeting avoidance/rumination**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Activity scheduling and targeting avoidance/rumination; Empirical evidence, operationalization, and real-world application of Activity scheduling and targeting avoidance/rumination
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Activity scheduling and targeting avoidance/rumination* (verified via 10-item post-reading MCQ).
+  - **Part 09: Contingency Management (CM) with voucher/prize reinforcement in SUD**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Contingency Management (CM) with voucher/prize reinforcement in SUD; Empirical evidence, operationalization, and real-world application of Contingency Management (CM) with voucher/prize reinforcement in SUD
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Contingency Management (CM) with voucher/prize reinforcement in SUD* (verified via 10-item post-reading MCQ).
+  - **Part 10: Habit Reversal Training (HRT): awareness, competing response, social support**
+    - *Topics:* Habit Reversal Training (HRT); Applied & methodological implications of habit reversal training (hrt)
+    - *Subtopics:* awareness; competing response; social support
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Habit Reversal Training (HRT): awareness, competing response, social support* (verified via 10-item post-reading MCQ).
+  - **Part 11: Comprehensive Behavioral Intervention for Tics (CBIT)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Comprehensive Behavioral Intervention for Tics (CBIT); Empirical evidence, operationalization, and real-world application of Comprehensive Behavioral Intervention for Tics (CBIT)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Comprehensive Behavioral Intervention for Tics (CBIT)* (verified via 10-item post-reading MCQ).
+  - **Part 12: Behavioral parent training (Hanf two-stage model, PMT)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Behavioral parent training (Hanf two-stage model, PMT); Empirical evidence, operationalization, and real-world application of Behavioral parent training (Hanf two-stage model, PMT)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Behavioral parent training (Hanf two-stage model, PMT)* (verified via 10-item post-reading MCQ).
+  - **Part 13: Biofeedback and applied relaxation as operant physiological control**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Biofeedback and applied relaxation as operant physiological control; Empirical evidence, operationalization, and real-world application of Biofeedback and applied relaxation as operant physiological control
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Biofeedback and applied relaxation as operant physiological control* (verified via 10-item post-reading MCQ).
+  - **Part 14: Sleep restriction and stimulus control therapy for insomnia (CBT-I)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Sleep restriction and stimulus control therapy for insomnia (CBT-I); Empirical evidence, operationalization, and real-world application of Sleep restriction and stimulus control therapy for insomnia (CBT-I)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sleep restriction and stimulus control therapy for insomnia (CBT-I)* (verified via 10-item post-reading MCQ).
+  - **Part 15: Acceptance-based exposure and psychological flexibility**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Acceptance-based exposure and psychological flexibility; Empirical evidence, operationalization, and real-world application of Acceptance-based exposure and psychological flexibility
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Acceptance-based exposure and psychological flexibility* (verified via 10-item post-reading MCQ).
+  - **Part 16: Ethical considerations in behavioral clinical practice**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ethical considerations in behavioral clinical practice; Empirical evidence, operationalization, and real-world application of Ethical considerations in behavioral clinical practice
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ethical considerations in behavioral clinical practice* (verified via 10-item post-reading MCQ).
+  - **Part 17: Measuring behavioral outcomes in routine clinical care**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Measuring behavioral outcomes in routine clinical care; Empirical evidence, operationalization, and real-world application of Measuring behavioral outcomes in routine clinical care
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Measuring behavioral outcomes in routine clinical care* (verified via 10-item post-reading MCQ).
+
+### Unit 20: Verbal Behavior and Relational Frame Theory (RFT)
+- **Stage & Progression:** Stage 4 (Applied Behavior Analysis (ABA) and Clinical Behavioral Interventions — Intermediate to advanced / Advanced Knowledge)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Verbal Behavior and Relational Frame Theory (RFT)* within Learning & Behavioural Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 19 and mastery of earlier Stage 3–4 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Verbal Behavior and Relational Frame Theory (RFT)* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world learning & behavioural psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 19 (where applicable). Feeds directly into Unit 21.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Skinner's functional taxonomy of verbal operants**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Skinner's functional taxonomy of verbal operants; Empirical evidence, operationalization, and real-world application of Skinner's functional taxonomy of verbal operants
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Skinner's functional taxonomy of verbal operants* (verified via 10-item post-reading MCQ).
+  - **Part 02: Mands: controlled by motivating operations and specific reinforcement**
+    - *Topics:* Mands; Applied & methodological implications of mands
+    - *Subtopics:* controlled by motivating operations; specific reinforcement
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mands: controlled by motivating operations and specific reinforcement* (verified via 10-item post-reading MCQ).
+  - **Part 03: Tacts: controlled by non-verbal discriminative stimuli and generalized praise**
+    - *Topics:* Tacts; Applied & methodological implications of tacts
+    - *Subtopics:* controlled by non-verbal discriminative stimuli; generalized praise
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Tacts: controlled by non-verbal discriminative stimuli and generalized praise* (verified via 10-item post-reading MCQ).
+  - **Part 04: Echoics, intraverbals, textuals, and transcription operants**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Echoics, intraverbals, textuals, and transcription operants; Empirical evidence, operationalization, and real-world application of Echoics, intraverbals, textuals, and transcription operants
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Echoics, intraverbals, textuals, and transcription operants* (verified via 10-item post-reading MCQ).
+  - **Part 05: Autoclitics as secondary verbal behavior modifying listener reaction**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Autoclitics as secondary verbal behavior modifying listener reaction; Empirical evidence, operationalization, and real-world application of Autoclitics as secondary verbal behavior modifying listener reaction
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Autoclitics as secondary verbal behavior modifying listener reaction* (verified via 10-item post-reading MCQ).
+  - **Part 06: Multiple control and convergent/divergent verbal topographies**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Multiple control and convergent/divergent verbal topographies; Empirical evidence, operationalization, and real-world application of Multiple control and convergent/divergent verbal topographies
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Multiple control and convergent/divergent verbal topographies* (verified via 10-item post-reading MCQ).
+  - **Part 07: Naming and bidirectional naming in language development**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Naming and bidirectional naming in language development; Empirical evidence, operationalization, and real-world application of Naming and bidirectional naming in language development
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Naming and bidirectional naming in language development* (verified via 10-item post-reading MCQ).
+  - **Part 08: Derived stimulus relations beyond direct reinforcement**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Derived stimulus relations beyond direct reinforcement; Empirical evidence, operationalization, and real-world application of Derived stimulus relations beyond direct reinforcement
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Derived stimulus relations beyond direct reinforcement* (verified via 10-item post-reading MCQ).
+  - **Part 09: Relational Frame Theory (RFT): mutual entailment and combinatorial entailment**
+    - *Topics:* Relational Frame Theory (RFT); Applied & methodological implications of relational frame theory (rft)
+    - *Subtopics:* mutual entailment; combinatorial entailment
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Relational Frame Theory (RFT): mutual entailment and combinatorial entailment* (verified via 10-item post-reading MCQ).
+  - **Part 10: Transformation of stimulus function across relational networks**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Transformation of stimulus function across relational networks; Empirical evidence, operationalization, and real-world application of Transformation of stimulus function across relational networks
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Transformation of stimulus function across relational networks* (verified via 10-item post-reading MCQ).
+  - **Part 11: Types of relational frames: coordination, distinction, comparison, temporal, deictic**
+    - *Topics:* Types of relational frames; Applied & methodological implications of types of relational frames
+    - *Subtopics:* coordination; distinction; comparison; temporal; deictic
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Types of relational frames: coordination, distinction, comparison, temporal, deictic* (verified via 10-item post-reading MCQ).
+  - **Part 12: Rule-governed behavior versus contingency-shaped behavior**
+    - *Topics:* Conceptual definition and assumptions of Rule-governed behavior; Conceptual definition and assumptions of contingency-shaped behavior; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Rule-governed behavior; Core mechanisms of contingency-shaped behavior; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Rule-governed behavior versus contingency-shaped behavior* (verified via 10-item post-reading MCQ).
+  - **Part 13: Pliance, tracking, and augmenting in rule-governed behavior**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Pliance, tracking, and augmenting in rule-governed behavior; Empirical evidence, operationalization, and real-world application of Pliance, tracking, and augmenting in rule-governed behavior
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Pliance, tracking, and augmenting in rule-governed behavior* (verified via 10-item post-reading MCQ).
+  - **Part 14: Insensitivity to changing contingencies under rigid rule-following**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Insensitivity to changing contingencies under rigid rule-following; Empirical evidence, operationalization, and real-world application of Insensitivity to changing contingencies under rigid rule-following
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Insensitivity to changing contingencies under rigid rule-following* (verified via 10-item post-reading MCQ).
+  - **Part 15: Deictic framing (I-You, Here-There, Now-Then) and perspective-taking**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Deictic framing (I-You, Here-There, Now-Then) and perspective-taking; Empirical evidence, operationalization, and real-world application of Deictic framing (I-You, Here-There, Now-Then) and perspective-taking
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Deictic framing (I-You, Here-There, Now-Then) and perspective-taking* (verified via 10-item post-reading MCQ).
+  - **Part 16: RFT foundations of Acceptance and Commitment Therapy (ACT)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of RFT foundations of Acceptance and Commitment Therapy (ACT); Empirical evidence, operationalization, and real-world application of RFT foundations of Acceptance and Commitment Therapy (ACT)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *RFT foundations of Acceptance and Commitment Therapy (ACT)* (verified via 10-item post-reading MCQ).
+  - **Part 17: Evaluating RFT versus developmental psycholinguistic accounts**
+    - *Topics:* Conceptual definition and assumptions of Evaluating RFT; Conceptual definition and assumptions of developmental psycholinguistic accounts; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Evaluating RFT; Core mechanisms of developmental psycholinguistic accounts; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evaluating RFT versus developmental psycholinguistic accounts* (verified via 10-item post-reading MCQ).
+
+### Unit 21: Computational Reinforcement Learning in Psychology and Neuroscience
+- **Stage & Progression:** Stage 5 (Computational Reinforcement Learning, Habit Neuroscience, and Complex Behavior — Advanced / Critical Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Computational Reinforcement Learning in Psychology and Neuroscience* within Learning & Behavioural Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 20 and mastery of earlier Stage 4–5 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Computational Reinforcement Learning in Psychology and Neuroscience* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world learning & behavioural psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 20 (where applicable). Feeds directly into Unit 22.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Markov Decision Processes (MDPs): states, actions, transitions, rewards**
+    - *Topics:* Markov Decision Processes (MDPs); Applied & methodological implications of markov decision processes (mdps)
+    - *Subtopics:* states; actions; transitions; rewards
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Markov Decision Processes (MDPs): states, actions, transitions, rewards* (verified via 10-item post-reading MCQ).
+  - **Part 02: Value functions V(s) and action-value functions Q(s,a)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Value functions V(s) and action-value functions Q(s,a); Empirical evidence, operationalization, and real-world application of Value functions V(s) and action-value functions Q(s,a)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Value functions V(s) and action-value functions Q(s,a)* (verified via 10-item post-reading MCQ).
+  - **Part 03: Bellman optimality equations and dynamic programming**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Bellman optimality equations and dynamic programming; Empirical evidence, operationalization, and real-world application of Bellman optimality equations and dynamic programming
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Bellman optimality equations and dynamic programming* (verified via 10-item post-reading MCQ).
+  - **Part 04: Temporal Difference (TD) learning: SARSA vs Q-learning**
+    - *Topics:* Temporal Difference (TD) learning; Applied & methodological implications of temporal difference (td) learning
+    - *Subtopics:* SARSA; Q-learning
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Temporal Difference (TD) learning: SARSA vs Q-learning* (verified via 10-item post-reading MCQ).
+  - **Part 05: Actor-critic architecture and basal ganglia functional anatomy**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Actor-critic architecture and basal ganglia functional anatomy; Empirical evidence, operationalization, and real-world application of Actor-critic architecture and basal ganglia functional anatomy
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Actor-critic architecture and basal ganglia functional anatomy* (verified via 10-item post-reading MCQ).
+  - **Part 06: Exploration-exploitation tradeoff: epsilon-greedy, softmax, UCB**
+    - *Topics:* Exploration-exploitation tradeoff; Applied & methodological implications of exploration-exploitation tradeoff
+    - *Subtopics:* epsilon-greedy; softmax; UCB
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Exploration-exploitation tradeoff: epsilon-greedy, softmax, UCB* (verified via 10-item post-reading MCQ).
+  - **Part 07: Directed versus random exploration in human decision tasks**
+    - *Topics:* Conceptual definition and assumptions of Directed; Conceptual definition and assumptions of random exploration in human decision tasks; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Directed; Core mechanisms of random exploration in human decision tasks; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Directed versus random exploration in human decision tasks* (verified via 10-item post-reading MCQ).
+  - **Part 08: Two-step task (Daw) dissociating model-free and model-based control**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Two-step task (Daw) dissociating model-free and model-based control; Empirical evidence, operationalization, and real-world application of Two-step task (Daw) dissociating model-free and model-based control
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Two-step task (Daw) dissociating model-free and model-based control* (verified via 10-item post-reading MCQ).
+  - **Part 09: Successor representation bridging model-free speed and model-based flexibility**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Successor representation bridging model-free speed and model-based flexibility; Empirical evidence, operationalization, and real-world application of Successor representation bridging model-free speed and model-based flexibility
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Successor representation bridging model-free speed and model-based flexibility* (verified via 10-item post-reading MCQ).
+  - **Part 10: Inverse reinforcement learning for inferring hidden reward functions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Inverse reinforcement learning for inferring hidden reward functions; Empirical evidence, operationalization, and real-world application of Inverse reinforcement learning for inferring hidden reward functions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Inverse reinforcement learning for inferring hidden reward functions* (verified via 10-item post-reading MCQ).
+  - **Part 11: Hierarchical reinforcement learning and temporally extended options**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Hierarchical reinforcement learning and temporally extended options; Empirical evidence, operationalization, and real-world application of Hierarchical reinforcement learning and temporally extended options
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Hierarchical reinforcement learning and temporally extended options* (verified via 10-item post-reading MCQ).
+  - **Part 12: Meta-reinforcement learning in prefrontal cortex circuits**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Meta-reinforcement learning in prefrontal cortex circuits; Empirical evidence, operationalization, and real-world application of Meta-reinforcement learning in prefrontal cortex circuits
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Meta-reinforcement learning in prefrontal cortex circuits* (verified via 10-item post-reading MCQ).
+  - **Part 13: Reward prediction error vs state prediction error**
+    - *Topics:* Conceptual definition and assumptions of Reward prediction error; Conceptual definition and assumptions of state prediction error; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Reward prediction error; Core mechanisms of state prediction error; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Reward prediction error vs state prediction error* (verified via 10-item post-reading MCQ).
+  - **Part 14: Dopamine ramping versus phasic prediction error debates**
+    - *Topics:* Conceptual definition and assumptions of Dopamine ramping; Conceptual definition and assumptions of phasic prediction error debates; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Dopamine ramping; Core mechanisms of phasic prediction error debates; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Dopamine ramping versus phasic prediction error debates* (verified via 10-item post-reading MCQ).
+  - **Part 15: Computational psychiatry: altered learning rates in anxiety and addiction**
+    - *Topics:* Computational psychiatry; Applied & methodological implications of computational psychiatry
+    - *Subtopics:* altered learning rates in anxiety; addiction
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Computational psychiatry: altered learning rates in anxiety and addiction* (verified via 10-item post-reading MCQ).
+  - **Part 16: Model comparison using AIC, BIC, and exceedance probability**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Model comparison using AIC, BIC, and exceedance probability; Empirical evidence, operationalization, and real-world application of Model comparison using AIC, BIC, and exceedance probability
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Model comparison using AIC, BIC, and exceedance probability* (verified via 10-item post-reading MCQ).
+  - **Part 17: Parameter recovery and model identifiability checks**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Parameter recovery and model identifiability checks; Empirical evidence, operationalization, and real-world application of Parameter recovery and model identifiability checks
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Parameter recovery and model identifiability checks* (verified via 10-item post-reading MCQ).
+
+### Unit 22: Memory Reconsolidation, Extinction Enhancement, and Relapse Prevention
+- **Stage & Progression:** Stage 5 (Computational Reinforcement Learning, Habit Neuroscience, and Complex Behavior — Advanced / Critical Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Memory Reconsolidation, Extinction Enhancement, and Relapse Prevention* within Learning & Behavioural Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 21 and mastery of earlier Stage 4–5 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Memory Reconsolidation, Extinction Enhancement, and Relapse Prevention* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world learning & behavioural psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 21 (where applicable). Feeds directly into Unit 23.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Nader's discovery of protein-synthesis-dependent reconsolidation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Nader's discovery of protein-synthesis-dependent reconsolidation; Empirical evidence, operationalization, and real-world application of Nader's discovery of protein-synthesis-dependent reconsolidation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Nader's discovery of protein-synthesis-dependent reconsolidation* (verified via 10-item post-reading MCQ).
+  - **Part 02: Retrieval-induced lability and the reconsolidation time window**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Retrieval-induced lability and the reconsolidation time window; Empirical evidence, operationalization, and real-world application of Retrieval-induced lability and the reconsolidation time window
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Retrieval-induced lability and the reconsolidation time window* (verified via 10-item post-reading MCQ).
+  - **Part 03: Boundary conditions for reconsolidation: prediction error and memory age**
+    - *Topics:* Boundary conditions for reconsolidation; Applied & methodological implications of boundary conditions for reconsolidation
+    - *Subtopics:* prediction error; memory age
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Boundary conditions for reconsolidation: prediction error and memory age* (verified via 10-item post-reading MCQ).
+  - **Part 04: Behavioral retrieval-extinction (Monfils-Schiller) paradigm**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Behavioral retrieval-extinction (Monfils-Schiller) paradigm; Empirical evidence, operationalization, and real-world application of Behavioral retrieval-extinction (Monfils-Schiller) paradigm
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Behavioral retrieval-extinction (Monfils-Schiller) paradigm* (verified via 10-item post-reading MCQ).
+  - **Part 05: Pharmacological disruption of reconsolidation (propranolol trials)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Pharmacological disruption of reconsolidation (propranolol trials); Empirical evidence, operationalization, and real-world application of Pharmacological disruption of reconsolidation (propranolol trials)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Pharmacological disruption of reconsolidation (propranolol trials)* (verified via 10-item post-reading MCQ).
+  - **Part 06: Cognitive enhancers for extinction: D-cycloserine (DCS) partial NMDA agonist**
+    - *Topics:* Cognitive enhancers for extinction; Applied & methodological implications of cognitive enhancers for extinction
+    - *Subtopics:* D-cycloserine (DCS) partial NMDA agonist; Empirical evidence and boundary conditions of cognitive enhancers for extinction
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cognitive enhancers for extinction: D-cycloserine (DCS) partial NMDA agonist* (verified via 10-item post-reading MCQ).
+  - **Part 07: Context-dependent vs context-independent extinction strategies**
+    - *Topics:* Conceptual definition and assumptions of Context-dependent; Conceptual definition and assumptions of context-independent extinction strategies; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Context-dependent; Core mechanisms of context-independent extinction strategies; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Context-dependent vs context-independent extinction strategies* (verified via 10-item post-reading MCQ).
+  - **Part 08: Memory-updating failures and methodological replication debates**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Memory-updating failures and methodological replication debates; Empirical evidence, operationalization, and real-world application of Memory-updating failures and methodological replication debates
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Memory-updating failures and methodological replication debates* (verified via 10-item post-reading MCQ).
+  - **Part 09: Stress-induced reinstatement and corticotropin-releasing factor**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Stress-induced reinstatement and corticotropin-releasing factor; Empirical evidence, operationalization, and real-world application of Stress-induced reinstatement and corticotropin-releasing factor
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Stress-induced reinstatement and corticotropin-releasing factor* (verified via 10-item post-reading MCQ).
+  - **Part 10: Cue-induced craving and incubation of drug craving over abstinence**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cue-induced craving and incubation of drug craving over abstinence; Empirical evidence, operationalization, and real-world application of Cue-induced craving and incubation of drug craving over abstinence
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cue-induced craving and incubation of drug craving over abstinence* (verified via 10-item post-reading MCQ).
+  - **Part 11: Sign-tracking vs goal-tracking biomarkers of addiction vulnerability**
+    - *Topics:* Conceptual definition and assumptions of Sign-tracking; Conceptual definition and assumptions of goal-tracking biomarkers of addiction vulnerability; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Sign-tracking; Core mechanisms of goal-tracking biomarkers of addiction vulnerability; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sign-tracking vs goal-tracking biomarkers of addiction vulnerability* (verified via 10-item post-reading MCQ).
+  - **Part 12: Incentive salience theory (Robinson & Berridge): wanting vs liking**
+    - *Topics:* Incentive salience theory (Robinson & Berridge); Applied & methodological implications of incentive salience theory (robinson & berridge)
+    - *Subtopics:* wanting; liking
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Incentive salience theory (Robinson & Berridge): wanting vs liking* (verified via 10-item post-reading MCQ).
+  - **Part 13: Habitual drug seeking and dorsal striatal control transition**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Habitual drug seeking and dorsal striatal control transition; Empirical evidence, operationalization, and real-world application of Habitual drug seeking and dorsal striatal control transition
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Habitual drug seeking and dorsal striatal control transition* (verified via 10-item post-reading MCQ).
+  - **Part 14: Counterconditioning versus standard extinction efficacy**
+    - *Topics:* Conceptual definition and assumptions of Counterconditioning; Conceptual definition and assumptions of standard extinction efficacy; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Counterconditioning; Core mechanisms of standard extinction efficacy; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Counterconditioning versus standard extinction efficacy* (verified via 10-item post-reading MCQ).
+  - **Part 15: Novelty-facilitated extinction and attentional bias modification**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Novelty-facilitated extinction and attentional bias modification; Empirical evidence, operationalization, and real-world application of Novelty-facilitated extinction and attentional bias modification
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Novelty-facilitated extinction and attentional bias modification* (verified via 10-item post-reading MCQ).
+  - **Part 16: Translational gaps between rodent fear/drug models and human clinics**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Translational gaps between rodent fear/drug models and human clinics; Empirical evidence, operationalization, and real-world application of Translational gaps between rodent fear/drug models and human clinics
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Translational gaps between rodent fear/drug models and human clinics* (verified via 10-item post-reading MCQ).
+  - **Part 17: Designing multi-pronged relapse-prevention protocols**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Designing multi-pronged relapse-prevention protocols; Empirical evidence, operationalization, and real-world application of Designing multi-pronged relapse-prevention protocols
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Designing multi-pronged relapse-prevention protocols* (verified via 10-item post-reading MCQ).
+
+### Unit 23: Behavioral Economics, Neuroeconomics, and Decision Pathology
+- **Stage & Progression:** Stage 5 (Computational Reinforcement Learning, Habit Neuroscience, and Complex Behavior — Advanced / Critical Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Behavioral Economics, Neuroeconomics, and Decision Pathology* within Learning & Behavioural Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 22 and mastery of earlier Stage 4–5 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Behavioral Economics, Neuroeconomics, and Decision Pathology* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world learning & behavioural psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 22 (where applicable). Feeds directly into Unit 24.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Demand curve modeling: Hursh & Silberberg exponential demand equation**
+    - *Topics:* Demand curve modeling; Applied & methodological implications of demand curve modeling
+    - *Subtopics:* Hursh & Silberberg exponential demand equation; Empirical evidence and boundary conditions of demand curve modeling
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Demand curve modeling: Hursh & Silberberg exponential demand equation* (verified via 10-item post-reading MCQ).
+  - **Part 02: Essential value (alpha) as a scale-free metric of reinforcer strength**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Essential value (alpha) as a scale-free metric of reinforcer strength; Empirical evidence, operationalization, and real-world application of Essential value (alpha) as a scale-free metric of reinforcer strength
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Essential value (alpha) as a scale-free metric of reinforcer strength* (verified via 10-item post-reading MCQ).
+  - **Part 03: Cross-price elasticity distinguishing substitutes from complements**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cross-price elasticity distinguishing substitutes from complements; Empirical evidence, operationalization, and real-world application of Cross-price elasticity distinguishing substitutes from complements
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cross-price elasticity distinguishing substitutes from complements* (verified via 10-item post-reading MCQ).
+  - **Part 04: Reinforcer pathology theory: excessive valuation + steep discounting**
+    - *Topics:* Reinforcer pathology theory; Applied & methodological implications of reinforcer pathology theory
+    - *Subtopics:* excessive valuation + steep discounting; Empirical evidence and boundary conditions of reinforcer pathology theory
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Reinforcer pathology theory: excessive valuation + steep discounting* (verified via 10-item post-reading MCQ).
+  - **Part 05: Episodic future thinking (EFT) to attenuate delay discounting**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Episodic future thinking (EFT) to attenuate delay discounting; Empirical evidence, operationalization, and real-world application of Episodic future thinking (EFT) to attenuate delay discounting
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Episodic future thinking (EFT) to attenuate delay discounting* (verified via 10-item post-reading MCQ).
+  - **Part 06: Nudges, choice architecture, and default options in behavioral policy**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Nudges, choice architecture, and default options in behavioral policy; Empirical evidence, operationalization, and real-world application of Nudges, choice architecture, and default options in behavioral policy
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Nudges, choice architecture, and default options in behavioral policy* (verified via 10-item post-reading MCQ).
+  - **Part 07: Loss aversion and prospect theory value function vs operant behavior**
+    - *Topics:* Conceptual definition and assumptions of Loss aversion and prospect theory value function; Conceptual definition and assumptions of operant behavior; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Loss aversion and prospect theory value function; Core mechanisms of operant behavior; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Loss aversion and prospect theory value function vs operant behavior* (verified via 10-item post-reading MCQ).
+  - **Part 08: Sunk cost fallacy in humans and non-human animals**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Sunk cost fallacy in humans and non-human animals; Empirical evidence, operationalization, and real-world application of Sunk cost fallacy in humans and non-human animals
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sunk cost fallacy in humans and non-human animals* (verified via 10-item post-reading MCQ).
+  - **Part 09: Framing effects in risky choice and behavioral economics**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Framing effects in risky choice and behavioral economics; Empirical evidence, operationalization, and real-world application of Framing effects in risky choice and behavioral economics
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Framing effects in risky choice and behavioral economics* (verified via 10-item post-reading MCQ).
+  - **Part 10: Effort discounting and cognitive/physical effort allocation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Effort discounting and cognitive/physical effort allocation; Empirical evidence, operationalization, and real-world application of Effort discounting and cognitive/physical effort allocation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Effort discounting and cognitive/physical effort allocation* (verified via 10-item post-reading MCQ).
+  - **Part 11: Social reward learning and prosocial reinforcement**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Social reward learning and prosocial reinforcement; Empirical evidence, operationalization, and real-world application of Social reward learning and prosocial reinforcement
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Social reward learning and prosocial reinforcement* (verified via 10-item post-reading MCQ).
+  - **Part 12: Neuroeconomics of value computation in ventromedial PFC and striatum**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Neuroeconomics of value computation in ventromedial PFC and striatum; Empirical evidence, operationalization, and real-world application of Neuroeconomics of value computation in ventromedial PFC and striatum
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Neuroeconomics of value computation in ventromedial PFC and striatum* (verified via 10-item post-reading MCQ).
+  - **Part 13: Contingency management optimization using behavioral economics**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Contingency management optimization using behavioral economics; Empirical evidence, operationalization, and real-world application of Contingency management optimization using behavioral economics
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Contingency management optimization using behavioral economics* (verified via 10-item post-reading MCQ).
+  - **Part 14: Digital behavioral economics: variable-ratio loops in apps and gaming**
+    - *Topics:* Digital behavioral economics; Applied & methodological implications of digital behavioral economics
+    - *Subtopics:* variable-ratio loops in apps; gaming
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Digital behavioral economics: variable-ratio loops in apps and gaming* (verified via 10-item post-reading MCQ).
+  - **Part 15: Gambling disorder: near-miss effects and intermittent reinforcement**
+    - *Topics:* Gambling disorder; Applied & methodological implications of gambling disorder
+    - *Subtopics:* near-miss effects; intermittent reinforcement
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Gambling disorder: near-miss effects and intermittent reinforcement* (verified via 10-item post-reading MCQ).
+  - **Part 16: Token economy design in closed versus open clinical systems**
+    - *Topics:* Conceptual definition and assumptions of Token economy design in closed; Conceptual definition and assumptions of open clinical systems; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Token economy design in closed; Core mechanisms of open clinical systems; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Token economy design in closed versus open clinical systems* (verified via 10-item post-reading MCQ).
+  - **Part 17: Policy applications of behavioral economics to health behaviors**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Policy applications of behavioral economics to health behaviors; Empirical evidence, operationalization, and real-world application of Policy applications of behavioral economics to health behaviors
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Policy applications of behavioral economics to health behaviors* (verified via 10-item post-reading MCQ).
+
+### Unit 24: Behavioral Momentum, Quantitative Analysis, and Behavioral Dynamics
+- **Stage & Progression:** Stage 5 (Computational Reinforcement Learning, Habit Neuroscience, and Complex Behavior — Advanced / Critical Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Behavioral Momentum, Quantitative Analysis, and Behavioral Dynamics* within Learning & Behavioural Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 23 and mastery of earlier Stage 4–5 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Behavioral Momentum, Quantitative Analysis, and Behavioral Dynamics* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world learning & behavioural psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 23 (where applicable). Feeds directly into Unit 25.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Nevin's Behavioral Momentum Theory (BMT) physics metaphor**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Nevin's Behavioral Momentum Theory (BMT) physics metaphor; Empirical evidence, operationalization, and real-world application of Nevin's Behavioral Momentum Theory (BMT) physics metaphor
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Nevin's Behavioral Momentum Theory (BMT) physics metaphor* (verified via 10-item post-reading MCQ).
+  - **Part 02: Response rate (velocity) vs resistance to change (behavioral mass)**
+    - *Topics:* Conceptual definition and assumptions of Response rate (velocity); Conceptual definition and assumptions of resistance to change (behavioral mass); Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Response rate (velocity); Core mechanisms of resistance to change (behavioral mass); Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Response rate (velocity) vs resistance to change (behavioral mass)* (verified via 10-item post-reading MCQ).
+  - **Part 03: Pavlovian stimulus-reinforcer relation determining resistance to change**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Pavlovian stimulus-reinforcer relation determining resistance to change; Empirical evidence, operationalization, and real-world application of Pavlovian stimulus-reinforcer relation determining resistance to change
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Pavlovian stimulus-reinforcer relation determining resistance to change* (verified via 10-item post-reading MCQ).
+  - **Part 04: Why high-rate schedules with poor stimulus-reinforcer ties disrupt easily**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Why high-rate schedules with poor stimulus-reinforcer ties disrupt easily; Empirical evidence, operationalization, and real-world application of Why high-rate schedules with poor stimulus-reinforcer ties disrupt easily
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Why high-rate schedules with poor stimulus-reinforcer ties disrupt easily* (verified via 10-item post-reading MCQ).
+  - **Part 05: Resurgence of extinguished target behavior when alternative reinforcement stops**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Resurgence of extinguished target behavior when alternative reinforcement stops; Empirical evidence, operationalization, and real-world application of Resurgence of extinguished target behavior when alternative reinforcement stops
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Resurgence of extinguished target behavior when alternative reinforcement stops* (verified via 10-item post-reading MCQ).
+  - **Part 06: Behavioral momentum account of relapse and clinical resurgence**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Behavioral momentum account of relapse and clinical resurgence; Empirical evidence, operationalization, and real-world application of Behavioral momentum account of relapse and clinical resurgence
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Behavioral momentum account of relapse and clinical resurgence* (verified via 10-item post-reading MCQ).
+  - **Part 07: Mitigating resurgence via thin schedules and context cues**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Mitigating resurgence via thin schedules and context cues; Empirical evidence, operationalization, and real-world application of Mitigating resurgence via thin schedules and context cues
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mitigating resurgence via thin schedules and context cues* (verified via 10-item post-reading MCQ).
+  - **Part 08: Shahan and Craig's Resurgence as Choice (RaC) quantitative model**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Shahan and Craig's Resurgence as Choice (RaC) quantitative model; Empirical evidence, operationalization, and real-world application of Shahan and Craig's Resurgence as Choice (RaC) quantitative model
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Shahan and Craig's Resurgence as Choice (RaC) quantitative model* (verified via 10-item post-reading MCQ).
+  - **Part 09: Killeen's Mathematical Principles of Reinforcement (MPR)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Killeen's Mathematical Principles of Reinforcement (MPR); Empirical evidence, operationalization, and real-world application of Killeen's Mathematical Principles of Reinforcement (MPR)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Killeen's Mathematical Principles of Reinforcement (MPR)* (verified via 10-item post-reading MCQ).
+  - **Part 10: Activation, coupling, and response-time constraints in MPR**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Activation, coupling, and response-time constraints in MPR; Empirical evidence, operationalization, and real-world application of Activation, coupling, and response-time constraints in MPR
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Activation, coupling, and response-time constraints in MPR* (verified via 10-item post-reading MCQ).
+  - **Part 11: Concatenated generalized matching law across multiple dimensions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Concatenated generalized matching law across multiple dimensions; Empirical evidence, operationalization, and real-world application of Concatenated generalized matching law across multiple dimensions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Concatenated generalized matching law across multiple dimensions* (verified via 10-item post-reading MCQ).
+  - **Part 12: Dynamic behavioral systems and nonlinear transitions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Dynamic behavioral systems and nonlinear transitions; Empirical evidence, operationalization, and real-world application of Dynamic behavioral systems and nonlinear transitions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Dynamic behavioral systems and nonlinear transitions* (verified via 10-item post-reading MCQ).
+  - **Part 13: Schedule-induced (adjunctive) behavior such as polydipsia**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Schedule-induced (adjunctive) behavior such as polydipsia; Empirical evidence, operationalization, and real-world application of Schedule-induced (adjunctive) behavior such as polydipsia
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Schedule-induced (adjunctive) behavior such as polydipsia* (verified via 10-item post-reading MCQ).
+  - **Part 14: Behavioral variability as an operant dimension (Page & Neuringer)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Behavioral variability as an operant dimension (Page & Neuringer); Empirical evidence, operationalization, and real-world application of Behavioral variability as an operant dimension (Page & Neuringer)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Behavioral variability as an operant dimension (Page & Neuringer)* (verified via 10-item post-reading MCQ).
+  - **Part 15: Lag schedules for reinforcing novel behavioral topographies**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Lag schedules for reinforcing novel behavioral topographies; Empirical evidence, operationalization, and real-world application of Lag schedules for reinforcing novel behavioral topographies
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Lag schedules for reinforcing novel behavioral topographies* (verified via 10-item post-reading MCQ).
+  - **Part 16: Quantitative models of foraging and optimal stopping**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Quantitative models of foraging and optimal stopping; Empirical evidence, operationalization, and real-world application of Quantitative models of foraging and optimal stopping
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Quantitative models of foraging and optimal stopping* (verified via 10-item post-reading MCQ).
+  - **Part 17: Translating quantitative behavior analysis into clinical algorithms**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Translating quantitative behavior analysis into clinical algorithms; Empirical evidence, operationalization, and real-world application of Translating quantitative behavior analysis into clinical algorithms
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Translating quantitative behavior analysis into clinical algorithms* (verified via 10-item post-reading MCQ).
+
+### Unit 25: Ethical, Legal, and Professional Standards in Behavioral Science
+- **Stage & Progression:** Stage 5 (Computational Reinforcement Learning, Habit Neuroscience, and Complex Behavior — Advanced / Critical Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Ethical, Legal, and Professional Standards in Behavioral Science* within Learning & Behavioural Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 24 and mastery of earlier Stage 4–5 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Ethical, Legal, and Professional Standards in Behavioral Science* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world learning & behavioural psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 24 (where applicable). Feeds directly into Unit 26.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: BACB Ethics Code for Behavior Analysts core principles**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of BACB Ethics Code for Behavior Analysts core principles; Empirical evidence, operationalization, and real-world application of BACB Ethics Code for Behavior Analysts core principles
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *BACB Ethics Code for Behavior Analysts core principles* (verified via 10-item post-reading MCQ).
+  - **Part 02: History of behavioral abuses (e.g., Sunland Miami) and legal reforms**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of History of behavioral abuses (e.g., Sunland Miami) and legal reforms; Empirical evidence, operationalization, and real-world application of History of behavioral abuses (e.g., Sunland Miami) and legal reforms
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *History of behavioral abuses (e.g., Sunland Miami) and legal reforms* (verified via 10-item post-reading MCQ).
+  - **Part 03: Least restrictive alternative and right to effective treatment**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Least restrictive alternative and right to effective treatment; Empirical evidence, operationalization, and real-world application of Least restrictive alternative and right to effective treatment
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Least restrictive alternative and right to effective treatment* (verified via 10-item post-reading MCQ).
+  - **Part 04: Informed consent, assent, and cultural humility in ABA**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Informed consent, assent, and cultural humility in ABA; Empirical evidence, operationalization, and real-world application of Informed consent, assent, and cultural humility in ABA
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Informed consent, assent, and cultural humility in ABA* (verified via 10-item post-reading MCQ).
+  - **Part 05: Neurodiversity-affirming critiques of traditional compliance-focused ABA**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Neurodiversity-affirming critiques of traditional compliance-focused ABA; Empirical evidence, operationalization, and real-world application of Neurodiversity-affirming critiques of traditional compliance-focused ABA
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Neurodiversity-affirming critiques of traditional compliance-focused ABA* (verified via 10-item post-reading MCQ).
+  - **Part 06: Selecting socially valid goals vs normalizing harmless stimming**
+    - *Topics:* Conceptual definition and assumptions of Selecting socially valid goals; Conceptual definition and assumptions of normalizing harmless stimming; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Selecting socially valid goals; Core mechanisms of normalizing harmless stimming; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Selecting socially valid goals vs normalizing harmless stimming* (verified via 10-item post-reading MCQ).
+  - **Part 07: Client dignity, privacy, and trauma-informed behavioral care**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Client dignity, privacy, and trauma-informed behavioral care; Empirical evidence, operationalization, and real-world application of Client dignity, privacy, and trauma-informed behavioral care
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Client dignity, privacy, and trauma-informed behavioral care* (verified via 10-item post-reading MCQ).
+  - **Part 08: Supervision standards, competency-based training, and mentorship**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Supervision standards, competency-based training, and mentorship; Empirical evidence, operationalization, and real-world application of Supervision standards, competency-based training, and mentorship
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Supervision standards, competency-based training, and mentorship* (verified via 10-item post-reading MCQ).
+  - **Part 09: 3Rs (Replacement, Reduction, Refinement) in animal learning labs**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of 3Rs (Replacement, Reduction, Refinement) in animal learning labs; Empirical evidence, operationalization, and real-world application of 3Rs (Replacement, Reduction, Refinement) in animal learning labs
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *3Rs (Replacement, Reduction, Refinement) in animal learning labs* (verified via 10-item post-reading MCQ).
+  - **Part 10: IACUC oversight, analgesia, and humane endpoints in aversive protocols**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of IACUC oversight, analgesia, and humane endpoints in aversive protocols; Empirical evidence, operationalization, and real-world application of IACUC oversight, analgesia, and humane endpoints in aversive protocols
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *IACUC oversight, analgesia, and humane endpoints in aversive protocols* (verified via 10-item post-reading MCQ).
+  - **Part 11: Minimizing food/water restriction stress in operant chambers**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Minimizing food/water restriction stress in operant chambers; Empirical evidence, operationalization, and real-world application of Minimizing food/water restriction stress in operant chambers
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Minimizing food/water restriction stress in operant chambers* (verified via 10-item post-reading MCQ).
+  - **Part 12: Dual relationships and conflicts of interest in clinical/OBM consulting**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Dual relationships and conflicts of interest in clinical/OBM consulting; Empirical evidence, operationalization, and real-world application of Dual relationships and conflicts of interest in clinical/OBM consulting
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Dual relationships and conflicts of interest in clinical/OBM consulting* (verified via 10-item post-reading MCQ).
+  - **Part 13: Evidence-based practice vs fad behavioral therapies (e.g., facilitated communication)**
+    - *Topics:* Conceptual definition and assumptions of Evidence-based practice; Conceptual definition and assumptions of fad behavioral therapies (e.g., facilitated communication); Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Evidence-based practice; Core mechanisms of fad behavioral therapies (e.g., facilitated communication); Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evidence-based practice vs fad behavioral therapies (e.g., facilitated communication)* (verified via 10-item post-reading MCQ).
+  - **Part 14: Scope of competence and interdisciplinary collaboration**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Scope of competence and interdisciplinary collaboration; Empirical evidence, operationalization, and real-world application of Scope of competence and interdisciplinary collaboration
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Scope of competence and interdisciplinary collaboration* (verified via 10-item post-reading MCQ).
+  - **Part 15: Data integrity, falsification prevention, and transparent reporting**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Data integrity, falsification prevention, and transparent reporting; Empirical evidence, operationalization, and real-world application of Data integrity, falsification prevention, and transparent reporting
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Data integrity, falsification prevention, and transparent reporting* (verified via 10-item post-reading MCQ).
+  - **Part 16: Public communication of behavioral principles without coercion framing**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Public communication of behavioral principles without coercion framing; Empirical evidence, operationalization, and real-world application of Public communication of behavioral principles without coercion framing
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Public communication of behavioral principles without coercion framing* (verified via 10-item post-reading MCQ).
+  - **Part 17: Future directions in ethical behavioral technology**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Future directions in ethical behavioral technology; Empirical evidence, operationalization, and real-world application of Future directions in ethical behavioral technology
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Future directions in ethical behavioral technology* (verified via 10-item post-reading MCQ).
+
+### Unit 26: Organizational Behavior Management (OBM) and Systems Analysis
+- **Stage & Progression:** Stage 6 (Mastery Synthesis, Translational Research, and Organizational/Digital Behavior — Expert development / Independent Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Organizational Behavior Management (OBM) and Systems Analysis* within Learning & Behavioural Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 25 and mastery of earlier Stage 5–6 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Organizational Behavior Management (OBM) and Systems Analysis* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world learning & behavioural psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 25 (where applicable). Feeds directly into Unit 27.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: History and scope of Organizational Behavior Management**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of History and scope of Organizational Behavior Management; Empirical evidence, operationalization, and real-world application of History and scope of Organizational Behavior Management
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *History and scope of Organizational Behavior Management* (verified via 10-item post-reading MCQ).
+  - **Part 02: Performance Diagnostic Checklist (PDC) for identifying root causes**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Performance Diagnostic Checklist (PDC) for identifying root causes; Empirical evidence, operationalization, and real-world application of Performance Diagnostic Checklist (PDC) for identifying root causes
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Performance Diagnostic Checklist (PDC) for identifying root causes* (verified via 10-item post-reading MCQ).
+  - **Part 03: Pinpointing organizational results versus employee behaviors**
+    - *Topics:* Conceptual definition and assumptions of Pinpointing organizational results; Conceptual definition and assumptions of employee behaviors; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Pinpointing organizational results; Core mechanisms of employee behaviors; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Pinpointing organizational results versus employee behaviors* (verified via 10-item post-reading MCQ).
+  - **Part 04: Behavioral Systems Analysis (BSA): Rummler-Brache three levels**
+    - *Topics:* Behavioral Systems Analysis (BSA); Applied & methodological implications of behavioral systems analysis (bsa)
+    - *Subtopics:* Rummler-Brache three levels; Empirical evidence and boundary conditions of behavioral systems analysis (bsa)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Behavioral Systems Analysis (BSA): Rummler-Brache three levels* (verified via 10-item post-reading MCQ).
+  - **Part 05: Feedback interventions: graphic, verbal, immediate, and public/private**
+    - *Topics:* Feedback interventions; Applied & methodological implications of feedback interventions
+    - *Subtopics:* graphic; verbal; immediate; public/private
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Feedback interventions: graphic, verbal, immediate, and public/private* (verified via 10-item post-reading MCQ).
+  - **Part 06: Behavior-Based Safety (BBS) programs and injury reduction**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Behavior-Based Safety (BBS) programs and injury reduction; Empirical evidence, operationalization, and real-world application of Behavior-Based Safety (BBS) programs and injury reduction
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Behavior-Based Safety (BBS) programs and injury reduction* (verified via 10-item post-reading MCQ).
+  - **Part 07: Monetary incentives, lottery contingencies, and pay-for-performance**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Monetary incentives, lottery contingencies, and pay-for-performance; Empirical evidence, operationalization, and real-world application of Monetary incentives, lottery contingencies, and pay-for-performance
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Monetary incentives, lottery contingencies, and pay-for-performance* (verified via 10-item post-reading MCQ).
+  - **Part 08: Evaluating unintended side effects of quota-based incentives**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Evaluating unintended side effects of quota-based incentives; Empirical evidence, operationalization, and real-world application of Evaluating unintended side effects of quota-based incentives
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evaluating unintended side effects of quota-based incentives* (verified via 10-item post-reading MCQ).
+  - **Part 09: Staff training: Behavioral Skills Training (BST) four steps**
+    - *Topics:* Staff training; Applied & methodological implications of staff training
+    - *Subtopics:* Behavioral Skills Training (BST) four steps; Empirical evidence and boundary conditions of staff training
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Staff training: Behavioral Skills Training (BST) four steps* (verified via 10-item post-reading MCQ).
+  - **Part 10: Pyramidal training models for scaling staff competencies**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Pyramidal training models for scaling staff competencies; Empirical evidence, operationalization, and real-world application of Pyramidal training models for scaling staff competencies
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Pyramidal training models for scaling staff competencies* (verified via 10-item post-reading MCQ).
+  - **Part 11: Reducing staff burnout and turnover via positive reinforcement**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Reducing staff burnout and turnover via positive reinforcement; Empirical evidence, operationalization, and real-world application of Reducing staff burnout and turnover via positive reinforcement
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Reducing staff burnout and turnover via positive reinforcement* (verified via 10-item post-reading MCQ).
+  - **Part 12: Task clarification, job aids, and environmental engineering**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Task clarification, job aids, and environmental engineering; Empirical evidence, operationalization, and real-world application of Task clarification, job aids, and environmental engineering
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Task clarification, job aids, and environmental engineering* (verified via 10-item post-reading MCQ).
+  - **Part 13: Behavioral economics in consumer choice and organizational productivity**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Behavioral economics in consumer choice and organizational productivity; Empirical evidence, operationalization, and real-world application of Behavioral economics in consumer choice and organizational productivity
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Behavioral economics in consumer choice and organizational productivity* (verified via 10-item post-reading MCQ).
+  - **Part 14: Process mapping and metacontingencies in cultural systems**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Process mapping and metacontingencies in cultural systems; Empirical evidence, operationalization, and real-world application of Process mapping and metacontingencies in cultural systems
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Process mapping and metacontingencies in cultural systems* (verified via 10-item post-reading MCQ).
+  - **Part 15: Single-case and interrupted time-series evaluation in organizations**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Single-case and interrupted time-series evaluation in organizations; Empirical evidence, operationalization, and real-world application of Single-case and interrupted time-series evaluation in organizations
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Single-case and interrupted time-series evaluation in organizations* (verified via 10-item post-reading MCQ).
+  - **Part 16: Ethical boundaries of performance monitoring in workplaces**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ethical boundaries of performance monitoring in workplaces; Empirical evidence, operationalization, and real-world application of Ethical boundaries of performance monitoring in workplaces
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ethical boundaries of performance monitoring in workplaces* (verified via 10-item post-reading MCQ).
+  - **Part 17: Designing sustainable OBM maintenance systems**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Designing sustainable OBM maintenance systems; Empirical evidence, operationalization, and real-world application of Designing sustainable OBM maintenance systems
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Designing sustainable OBM maintenance systems* (verified via 10-item post-reading MCQ).
+
+### Unit 27: Precision Teaching, Behavioral Education, and Skill Fluency
+- **Stage & Progression:** Stage 6 (Mastery Synthesis, Translational Research, and Organizational/Digital Behavior — Expert development / Independent Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Precision Teaching, Behavioral Education, and Skill Fluency* within Learning & Behavioural Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 26 and mastery of earlier Stage 5–6 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Precision Teaching, Behavioral Education, and Skill Fluency* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world learning & behavioural psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 26 (where applicable). Feeds directly into Unit 28.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Ogden Lindsley and the origins of Precision Teaching**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ogden Lindsley and the origins of Precision Teaching; Empirical evidence, operationalization, and real-world application of Ogden Lindsley and the origins of Precision Teaching
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ogden Lindsley and the origins of Precision Teaching* (verified via 10-item post-reading MCQ).
+  - **Part 02: Standard Celeration Chart (semilogarithmic) reading and plotting**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Standard Celeration Chart (semilogarithmic) reading and plotting; Empirical evidence, operationalization, and real-world application of Standard Celeration Chart (semilogarithmic) reading and plotting
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Standard Celeration Chart (semilogarithmic) reading and plotting* (verified via 10-item post-reading MCQ).
+  - **Part 03: Celeration as a measure of learning speed (count/min/week)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Celeration as a measure of learning speed (count/min/week); Empirical evidence, operationalization, and real-world application of Celeration as a measure of learning speed (count/min/week)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Celeration as a measure of learning speed (count/min/week)* (verified via 10-item post-reading MCQ).
+  - **Part 04: Behavioral fluency: accuracy plus speed (RESAA outcomes)**
+    - *Topics:* Behavioral fluency; Applied & methodological implications of behavioral fluency
+    - *Subtopics:* accuracy plus speed (RESAA outcomes); Empirical evidence and boundary conditions of behavioral fluency
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Behavioral fluency: accuracy plus speed (RESAA outcomes)* (verified via 10-item post-reading MCQ).
+  - **Part 05: Retention, endurance, stability, application, and adduction**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Retention, endurance, stability, application, and adduction; Empirical evidence, operationalization, and real-world application of Retention, endurance, stability, application, and adduction
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Retention, endurance, stability, application, and adduction* (verified via 10-item post-reading MCQ).
+  - **Part 06: SAFMEDS (Say All Fast a Minute Every Day Shuffled) practice**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of SAFMEDS (Say All Fast a Minute Every Day Shuffled) practice; Empirical evidence, operationalization, and real-world application of SAFMEDS (Say All Fast a Minute Every Day Shuffled) practice
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *SAFMEDS (Say All Fast a Minute Every Day Shuffled) practice* (verified via 10-item post-reading MCQ).
+  - **Part 07: Direct Instruction (Engelmann) scripted mastery and choral responding**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Direct Instruction (Engelmann) scripted mastery and choral responding; Empirical evidence, operationalization, and real-world application of Direct Instruction (Engelmann) scripted mastery and choral responding
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Direct Instruction (Engelmann) scripted mastery and choral responding* (verified via 10-item post-reading MCQ).
+  - **Part 08: Personalized System of Instruction (Keller Plan) mastery learning**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Personalized System of Instruction (Keller Plan) mastery learning; Empirical evidence, operationalization, and real-world application of Personalized System of Instruction (Keller Plan) mastery learning
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Personalized System of Instruction (Keller Plan) mastery learning* (verified via 10-item post-reading MCQ).
+  - **Part 09: Programmed instruction and adaptive computer-assisted learning**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Programmed instruction and adaptive computer-assisted learning; Empirical evidence, operationalization, and real-world application of Programmed instruction and adaptive computer-assisted learning
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Programmed instruction and adaptive computer-assisted learning* (verified via 10-item post-reading MCQ).
+  - **Part 10: Peer-mediated tutoring and classwide peer tutoring models**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Peer-mediated tutoring and classwide peer tutoring models; Empirical evidence, operationalization, and real-world application of Peer-mediated tutoring and classwide peer tutoring models
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Peer-mediated tutoring and classwide peer tutoring models* (verified via 10-item post-reading MCQ).
+  - **Part 11: Response cards and active student responding (ASR)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Response cards and active student responding (ASR); Empirical evidence, operationalization, and real-world application of Response cards and active student responding (ASR)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Response cards and active student responding (ASR)* (verified via 10-item post-reading MCQ).
+  - **Part 12: Interspersal training (known-to-unknown ratio) for motivation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Interspersal training (known-to-unknown ratio) for motivation; Empirical evidence, operationalization, and real-world application of Interspersal training (known-to-unknown ratio) for motivation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Interspersal training (known-to-unknown ratio) for motivation* (verified via 10-item post-reading MCQ).
+  - **Part 13: Behaviorally informed classroom management (PBIS three-tier framework)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Behaviorally informed classroom management (PBIS three-tier framework); Empirical evidence, operationalization, and real-world application of Behaviorally informed classroom management (PBIS three-tier framework)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Behaviorally informed classroom management (PBIS three-tier framework)* (verified via 10-item post-reading MCQ).
+  - **Part 14: Check-In/Check-Out (CICO) Tier 2 school behavioral intervention**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Check-In/Check-Out (CICO) Tier 2 school behavioral intervention; Empirical evidence, operationalization, and real-world application of Check-In/Check-Out (CICO) Tier 2 school behavioral intervention
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Check-In/Check-Out (CICO) Tier 2 school behavioral intervention* (verified via 10-item post-reading MCQ).
+  - **Part 15: Evaluating educational gains using celeration multipliers**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Evaluating educational gains using celeration multipliers; Empirical evidence, operationalization, and real-world application of Evaluating educational gains using celeration multipliers
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evaluating educational gains using celeration multipliers* (verified via 10-item post-reading MCQ).
+  - **Part 16: Integrating Precision Teaching with cognitive load theory**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Integrating Precision Teaching with cognitive load theory; Empirical evidence, operationalization, and real-world application of Integrating Precision Teaching with cognitive load theory
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Integrating Precision Teaching with cognitive load theory* (verified via 10-item post-reading MCQ).
+  - **Part 17: Scaling behavioral education tools in low-resource schools**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Scaling behavioral education tools in low-resource schools; Empirical evidence, operationalization, and real-world application of Scaling behavioral education tools in low-resource schools
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Scaling behavioral education tools in low-resource schools* (verified via 10-item post-reading MCQ).
+
+### Unit 28: Behavioral Pharmacology and Addiction Learning Models
+- **Stage & Progression:** Stage 6 (Mastery Synthesis, Translational Research, and Organizational/Digital Behavior — Expert development / Independent Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Behavioral Pharmacology and Addiction Learning Models* within Learning & Behavioural Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 27 and mastery of earlier Stage 5–6 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Behavioral Pharmacology and Addiction Learning Models* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world learning & behavioural psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 27 (where applicable). Feeds directly into Unit 29.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Behavioral pharmacology principles: drug as discriminative stimulus**
+    - *Topics:* Behavioral pharmacology principles; Applied & methodological implications of behavioral pharmacology principles
+    - *Subtopics:* drug as discriminative stimulus; Empirical evidence and boundary conditions of behavioral pharmacology principles
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Behavioral pharmacology principles: drug as discriminative stimulus* (verified via 10-item post-reading MCQ).
+  - **Part 02: Drugs as unconditioned stimuli and positive/negative reinforcers**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Drugs as unconditioned stimuli and positive/negative reinforcers; Empirical evidence, operationalization, and real-world application of Drugs as unconditioned stimuli and positive/negative reinforcers
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Drugs as unconditioned stimuli and positive/negative reinforcers* (verified via 10-item post-reading MCQ).
+  - **Part 03: Drug self-administration (fixed ratio and progressive ratio) paradigms**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Drug self-administration (fixed ratio and progressive ratio) paradigms; Empirical evidence, operationalization, and real-world application of Drug self-administration (fixed ratio and progressive ratio) paradigms
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Drug self-administration (fixed ratio and progressive ratio) paradigms* (verified via 10-item post-reading MCQ).
+  - **Part 04: Conditioned place preference (CPP) and conditioned place aversion**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Conditioned place preference (CPP) and conditioned place aversion; Empirical evidence, operationalization, and real-world application of Conditioned place preference (CPP) and conditioned place aversion
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Conditioned place preference (CPP) and conditioned place aversion* (verified via 10-item post-reading MCQ).
+  - **Part 05: Drug discrimination procedures for characterizing receptor mechanisms**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Drug discrimination procedures for characterizing receptor mechanisms; Empirical evidence, operationalization, and real-world application of Drug discrimination procedures for characterizing receptor mechanisms
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Drug discrimination procedures for characterizing receptor mechanisms* (verified via 10-item post-reading MCQ).
+  - **Part 06: Behavioral tolerance: context-dependent Pavlovian compensation**
+    - *Topics:* Behavioral tolerance; Applied & methodological implications of behavioral tolerance
+    - *Subtopics:* context-dependent Pavlovian compensation; Empirical evidence and boundary conditions of behavioral tolerance
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Behavioral tolerance: context-dependent Pavlovian compensation* (verified via 10-item post-reading MCQ).
+  - **Part 07: Behavioral sensitization (reverse tolerance) to psychostimulants**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Behavioral sensitization (reverse tolerance) to psychostimulants; Empirical evidence, operationalization, and real-world application of Behavioral sensitization (reverse tolerance) to psychostimulants
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Behavioral sensitization (reverse tolerance) to psychostimulants* (verified via 10-item post-reading MCQ).
+  - **Part 08: Withdrawal-driven negative reinforcement and opponent processes**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Withdrawal-driven negative reinforcement and opponent processes; Empirical evidence, operationalization, and real-world application of Withdrawal-driven negative reinforcement and opponent processes
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Withdrawal-driven negative reinforcement and opponent processes* (verified via 10-item post-reading MCQ).
+  - **Part 09: Reinstatement models: drug-primed, cue-induced, stress-induced**
+    - *Topics:* Reinstatement models; Applied & methodological implications of reinstatement models
+    - *Subtopics:* drug-primed; cue-induced; stress-induced
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Reinstatement models: drug-primed, cue-induced, stress-induced* (verified via 10-item post-reading MCQ).
+  - **Part 10: Delay discounting and impulsive choice induced by chronic drug exposure**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Delay discounting and impulsive choice induced by chronic drug exposure; Empirical evidence, operationalization, and real-world application of Delay discounting and impulsive choice induced by chronic drug exposure
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Delay discounting and impulsive choice induced by chronic drug exposure* (verified via 10-item post-reading MCQ).
+  - **Part 11: Rate-dependency effects of stimulants on schedule-controlled behavior**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Rate-dependency effects of stimulants on schedule-controlled behavior; Empirical evidence, operationalization, and real-world application of Rate-dependency effects of stimulants on schedule-controlled behavior
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Rate-dependency effects of stimulants on schedule-controlled behavior* (verified via 10-item post-reading MCQ).
+  - **Part 12: Behavioral economic demand for substances vs alternative reinforcers**
+    - *Topics:* Conceptual definition and assumptions of Behavioral economic demand for substances; Conceptual definition and assumptions of alternative reinforcers; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Behavioral economic demand for substances; Core mechanisms of alternative reinforcers; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Behavioral economic demand for substances vs alternative reinforcers* (verified via 10-item post-reading MCQ).
+  - **Part 13: Environmental enrichment as a protective factor against self-administration**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Environmental enrichment as a protective factor against self-administration; Empirical evidence, operationalization, and real-world application of Environmental enrichment as a protective factor against self-administration
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Environmental enrichment as a protective factor against self-administration* (verified via 10-item post-reading MCQ).
+  - **Part 14: Translating animal reinstatement models to human craving reduction**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Translating animal reinstatement models to human craving reduction; Empirical evidence, operationalization, and real-world application of Translating animal reinstatement models to human craving reduction
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Translating animal reinstatement models to human craving reduction* (verified via 10-item post-reading MCQ).
+  - **Part 15: Evaluating pharmacotherapies (naltrexone, varenicline) via behavioral assays**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Evaluating pharmacotherapies (naltrexone, varenicline) via behavioral assays; Empirical evidence, operationalization, and real-world application of Evaluating pharmacotherapies (naltrexone, varenicline) via behavioral assays
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evaluating pharmacotherapies (naltrexone, varenicline) via behavioral assays* (verified via 10-item post-reading MCQ).
+  - **Part 16: Behavioral toxicity and side-effect screening in preclinical models**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Behavioral toxicity and side-effect screening in preclinical models; Empirical evidence, operationalization, and real-world application of Behavioral toxicity and side-effect screening in preclinical models
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Behavioral toxicity and side-effect screening in preclinical models* (verified via 10-item post-reading MCQ).
+  - **Part 17: Ethical and regulatory frameworks in addiction behavioral pharmacology**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ethical and regulatory frameworks in addiction behavioral pharmacology; Empirical evidence, operationalization, and real-world application of Ethical and regulatory frameworks in addiction behavioral pharmacology
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ethical and regulatory frameworks in addiction behavioral pharmacology* (verified via 10-item post-reading MCQ).
+
+### Unit 29: Digital Habit Engineering, Persuasive Tech, and AI Agents
+- **Stage & Progression:** Stage 6 (Mastery Synthesis, Translational Research, and Organizational/Digital Behavior — Expert development / Independent Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Digital Habit Engineering, Persuasive Tech, and AI Agents* within Learning & Behavioural Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 28 and mastery of earlier Stage 5–6 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Digital Habit Engineering, Persuasive Tech, and AI Agents* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world learning & behavioural psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 28 (where applicable). Feeds directly into Unit 30.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Operant schedules embedded in social media, feeds, and video games**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Operant schedules embedded in social media, feeds, and video games; Empirical evidence, operationalization, and real-world application of Operant schedules embedded in social media, feeds, and video games
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Operant schedules embedded in social media, feeds, and video games* (verified via 10-item post-reading MCQ).
+  - **Part 02: Variable-ratio rewards, streaks, and loss-aversion notifications**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Variable-ratio rewards, streaks, and loss-aversion notifications; Empirical evidence, operationalization, and real-world application of Variable-ratio rewards, streaks, and loss-aversion notifications
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Variable-ratio rewards, streaks, and loss-aversion notifications* (verified via 10-item post-reading MCQ).
+  - **Part 03: Fogg Behavior Model (Motivation, Ability, Prompt) and habit loops**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Fogg Behavior Model (Motivation, Ability, Prompt) and habit loops; Empirical evidence, operationalization, and real-world application of Fogg Behavior Model (Motivation, Ability, Prompt) and habit loops
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Fogg Behavior Model (Motivation, Ability, Prompt) and habit loops* (verified via 10-item post-reading MCQ).
+  - **Part 04: Hook model (trigger, action, variable reward, investment)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Hook model (trigger, action, variable reward, investment); Empirical evidence, operationalization, and real-world application of Hook model (trigger, action, variable reward, investment)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Hook model (trigger, action, variable reward, investment)* (verified via 10-item post-reading MCQ).
+  - **Part 05: Dark patterns versus ethical persuasive design**
+    - *Topics:* Conceptual definition and assumptions of Dark patterns; Conceptual definition and assumptions of ethical persuasive design; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Dark patterns; Core mechanisms of ethical persuasive design; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Dark patterns versus ethical persuasive design* (verified via 10-item post-reading MCQ).
+  - **Part 06: Digital behavioral interventions (JITAI: Just-in-Time Adaptive Interventions)**
+    - *Topics:* Digital behavioral interventions (JITAI; Applied & methodological implications of digital behavioral interventions (jitai
+    - *Subtopics:* Just-in-Time Adaptive Interventions); Empirical evidence and boundary conditions of digital behavioral interventions (jitai
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Digital behavioral interventions (JITAI: Just-in-Time Adaptive Interventions)* (verified via 10-item post-reading MCQ).
+  - **Part 07: Micro-randomized trials (MRTs) for optimizing digital prompts**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Micro-randomized trials (MRTs) for optimizing digital prompts; Empirical evidence, operationalization, and real-world application of Micro-randomized trials (MRTs) for optimizing digital prompts
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Micro-randomized trials (MRTs) for optimizing digital prompts* (verified via 10-item post-reading MCQ).
+  - **Part 08: Reinforcement learning algorithms personalizing health/learning apps**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Reinforcement learning algorithms personalizing health/learning apps; Empirical evidence, operationalization, and real-world application of Reinforcement learning algorithms personalizing health/learning apps
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Reinforcement learning algorithms personalizing health/learning apps* (verified via 10-item post-reading MCQ).
+  - **Part 09: Reward shaping and curriculum learning in artificial RL agents**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Reward shaping and curriculum learning in artificial RL agents; Empirical evidence, operationalization, and real-world application of Reward shaping and curriculum learning in artificial RL agents
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Reward shaping and curriculum learning in artificial RL agents* (verified via 10-item post-reading MCQ).
+  - **Part 10: Reward hacking and specification gaming in AI vs animal shaping**
+    - *Topics:* Conceptual definition and assumptions of Reward hacking and specification gaming in AI; Conceptual definition and assumptions of animal shaping; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Reward hacking and specification gaming in AI; Core mechanisms of animal shaping; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Reward hacking and specification gaming in AI vs animal shaping* (verified via 10-item post-reading MCQ).
+  - **Part 11: Human-in-the-loop reinforcement learning (RLHF) parallels to shaping**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Human-in-the-loop reinforcement learning (RLHF) parallels to shaping; Empirical evidence, operationalization, and real-world application of Human-in-the-loop reinforcement learning (RLHF) parallels to shaping
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Human-in-the-loop reinforcement learning (RLHF) parallels to shaping* (verified via 10-item post-reading MCQ).
+  - **Part 12: Digital contingency management for smoking cessation and exercise**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Digital contingency management for smoking cessation and exercise; Empirical evidence, operationalization, and real-world application of Digital contingency management for smoking cessation and exercise
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Digital contingency management for smoking cessation and exercise* (verified via 10-item post-reading MCQ).
+  - **Part 13: Habit-breaking app design: friction engineering and stimulus control**
+    - *Topics:* Habit-breaking app design; Applied & methodological implications of habit-breaking app design
+    - *Subtopics:* friction engineering; stimulus control
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Habit-breaking app design: friction engineering and stimulus control* (verified via 10-item post-reading MCQ).
+  - **Part 14: Evaluating attention economy harms through behavioral science**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Evaluating attention economy harms through behavioral science; Empirical evidence, operationalization, and real-world application of Evaluating attention economy harms through behavioral science
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evaluating attention economy harms through behavioral science* (verified via 10-item post-reading MCQ).
+  - **Part 15: Privacy and autonomy risks in algorithmic behavioral nudging**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Privacy and autonomy risks in algorithmic behavioral nudging; Empirical evidence, operationalization, and real-world application of Privacy and autonomy risks in algorithmic behavioral nudging
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Privacy and autonomy risks in algorithmic behavioral nudging* (verified via 10-item post-reading MCQ).
+  - **Part 16: Cross-disciplinary collaboration between behaviorists and UX engineers**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cross-disciplinary collaboration between behaviorists and UX engineers; Empirical evidence, operationalization, and real-world application of Cross-disciplinary collaboration between behaviorists and UX engineers
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cross-disciplinary collaboration between behaviorists and UX engineers* (verified via 10-item post-reading MCQ).
+  - **Part 17: Future of human-AI co-adaptation and operant feedback**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Future of human-AI co-adaptation and operant feedback; Empirical evidence, operationalization, and real-world application of Future of human-AI co-adaptation and operant feedback
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Future of human-AI co-adaptation and operant feedback* (verified via 10-item post-reading MCQ).
+
+### Unit 30: Translational Capstone: Designing Learning & Behavioral Protocols
+- **Stage & Progression:** Stage 6 (Mastery Synthesis, Translational Research, and Organizational/Digital Behavior — Expert development / Independent Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Translational Capstone: Designing Learning & Behavioral Protocols* within Learning & Behavioural Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 29 and mastery of earlier Stage 5–6 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Translational Capstone: Designing Learning & Behavioral Protocols* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world learning & behavioural psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 29 (where applicable). Culminates in the Stage 6 Final Competency Profile and independent capstone.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Integrating Pavlovian, operant, and cognitive-computational levels**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Integrating Pavlovian, operant, and cognitive-computational levels; Empirical evidence, operationalization, and real-world application of Integrating Pavlovian, operant, and cognitive-computational levels
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Integrating Pavlovian, operant, and cognitive-computational levels* (verified via 10-item post-reading MCQ).
+  - **Part 02: Conducting a comprehensive literature synthesis in learning science**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Conducting a comprehensive literature synthesis in learning science; Empirical evidence, operationalization, and real-world application of Conducting a comprehensive literature synthesis in learning science
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Conducting a comprehensive literature synthesis in learning science* (verified via 10-item post-reading MCQ).
+  - **Part 03: Formulating falsifiable competing hypotheses (e.g., associative vs propositional)**
+    - *Topics:* Conceptual definition and assumptions of Formulating falsifiable competing hypotheses (e.g., associative; Conceptual definition and assumptions of propositional); Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Formulating falsifiable competing hypotheses (e.g., associative; Core mechanisms of propositional); Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Formulating falsifiable competing hypotheses (e.g., associative vs propositional)* (verified via 10-item post-reading MCQ).
+  - **Part 04: Selecting optimal animal, human laboratory, or clinical single-case designs**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Selecting optimal animal, human laboratory, or clinical single-case designs; Empirical evidence, operationalization, and real-world application of Selecting optimal animal, human laboratory, or clinical single-case designs
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Selecting optimal animal, human laboratory, or clinical single-case designs* (verified via 10-item post-reading MCQ).
+  - **Part 05: Specifying stimulus parameters, schedules, and control conditions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Specifying stimulus parameters, schedules, and control conditions; Empirical evidence, operationalization, and real-world application of Specifying stimulus parameters, schedules, and control conditions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Specifying stimulus parameters, schedules, and control conditions* (verified via 10-item post-reading MCQ).
+  - **Part 06: Designing computational RL or quantitative behavioral data analysis plans**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Designing computational RL or quantitative behavioral data analysis plans; Empirical evidence, operationalization, and real-world application of Designing computational RL or quantitative behavioral data analysis plans
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Designing computational RL or quantitative behavioral data analysis plans* (verified via 10-item post-reading MCQ).
+  - **Part 07: Pre-registering behavioral experiments and primary outcome metrics**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Pre-registering behavioral experiments and primary outcome metrics; Empirical evidence, operationalization, and real-world application of Pre-registering behavioral experiments and primary outcome metrics
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Pre-registering behavioral experiments and primary outcome metrics* (verified via 10-item post-reading MCQ).
+  - **Part 08: Ensuring high procedural fidelity and IOA in applied protocols**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ensuring high procedural fidelity and IOA in applied protocols; Empirical evidence, operationalization, and real-world application of Ensuring high procedural fidelity and IOA in applied protocols
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ensuring high procedural fidelity and IOA in applied protocols* (verified via 10-item post-reading MCQ).
+  - **Part 09: Embedding generalization, maintenance, and relapse-prevention components**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Embedding generalization, maintenance, and relapse-prevention components; Empirical evidence, operationalization, and real-world application of Embedding generalization, maintenance, and relapse-prevention components
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Embedding generalization, maintenance, and relapse-prevention components* (verified via 10-item post-reading MCQ).
+  - **Part 10: Incorporating social validity and stakeholder feedback loops**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Incorporating social validity and stakeholder feedback loops; Empirical evidence, operationalization, and real-world application of Incorporating social validity and stakeholder feedback loops
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Incorporating social validity and stakeholder feedback loops* (verified via 10-item post-reading MCQ).
+  - **Part 11: Addressing ethical, cultural, and neurodiversity considerations**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Addressing ethical, cultural, and neurodiversity considerations; Empirical evidence, operationalization, and real-world application of Addressing ethical, cultural, and neurodiversity considerations
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Addressing ethical, cultural, and neurodiversity considerations* (verified via 10-item post-reading MCQ).
+  - **Part 12: Troubleshooting unexpected extinction bursts, resurgence, or ratio strain**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Troubleshooting unexpected extinction bursts, resurgence, or ratio strain; Empirical evidence, operationalization, and real-world application of Troubleshooting unexpected extinction bursts, resurgence, or ratio strain
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Troubleshooting unexpected extinction bursts, resurgence, or ratio strain* (verified via 10-item post-reading MCQ).
+  - **Part 13: Writing grant-ready translational learning research proposals**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Writing grant-ready translational learning research proposals; Empirical evidence, operationalization, and real-world application of Writing grant-ready translational learning research proposals
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Writing grant-ready translational learning research proposals* (verified via 10-item post-reading MCQ).
+  - **Part 14: Preparing clear cumulative records, celeration charts, and model fits**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Preparing clear cumulative records, celeration charts, and model fits; Empirical evidence, operationalization, and real-world application of Preparing clear cumulative records, celeration charts, and model fits
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Preparing clear cumulative records, celeration charts, and model fits* (verified via 10-item post-reading MCQ).
+  - **Part 15: Defending theoretical interpretations against alternative explanations**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Defending theoretical interpretations against alternative explanations; Empirical evidence, operationalization, and real-world application of Defending theoretical interpretations against alternative explanations
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Defending theoretical interpretations against alternative explanations* (verified via 10-item post-reading MCQ).
+  - **Part 16: Disseminating behavioral science to clinicians, educators, and policymakers**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Disseminating behavioral science to clinicians, educators, and policymakers; Empirical evidence, operationalization, and real-world application of Disseminating behavioral science to clinicians, educators, and policymakers
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Disseminating behavioral science to clinicians, educators, and policymakers* (verified via 10-item post-reading MCQ).
+  - **Part 17: Capstone portfolio review across basic, clinical, and applied domains**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Capstone portfolio review across basic, clinical, and applied domains; Empirical evidence, operationalization, and real-world application of Capstone portfolio review across basic, clinical, and applied domains
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Capstone portfolio review across basic, clinical, and applied domains* (verified via 10-item post-reading MCQ).
+
+## D. Progression Map
+1. **Stage 1 (Beginner — Foundations):** Establishes core definitions, historical evolution, scope, and foundational principles.
+2. **Stage 2 (Beginner to Intermediate — Conceptual Understanding):** Develops fluency in core theories, classifications, and explanatory models.
+3. **Stage 3 (Intermediate — Technical Competence):** Builds procedural mastery in assessment, experimental/analytical methods, and applied tools.
+4. **Stage 4 (Intermediate to Advanced — Advanced Knowledge):** Introduces specialized frameworks, complex interactions, and contemporary developments.
+5. **Stage 5 (Advanced — Critical Understanding):** Trains learners to interrogate assumptions, replication debates, ethical tensions, and competing paradigms.
+6. **Stage 6 (Expert Development — Independent Competence):** Integrates all prior stages into original research design, complex case/system architecture, and scholarly leadership.
+
+## E. Assessment Framework
+- **Per-Part Micro-Assessment:** Every part concludes with a 10-question diagnostic MCQ (recall, conceptual differentiation, scenario application, and critical thinking) with immediate feedback and spaced-revision flagging.
+- **Unit-Level Formative Checks:** Short-answer syntheses, methodological error-spotting drills, and applied case formulations.
+- **Stage-Level Summative Evaluations:** Cumulative mixed-format exams (MCQs + structured essays + data/case critique) gating progression across Beginner, Intermediate, and Advanced tiers.
+- **Capstone Independent Project (Stage 6):** Original research proposal, psychometric/statistical pipeline, or applied intervention blueprint defended against peer/expert critique.
+
+## F. Final Competency Profile
+Upon completing all 6 stages (30 units, 510 parts) of **Learning & Behavioural Psychology**, the learner can:
+- Articulate the historical, philosophical, and empirical foundations of Learning & Behavioural Psychology using precise academic terminology.
+- Compare and synthesize competing theoretical models without conflating levels of analysis.
+- Select, execute, and interpret appropriate research, quantitative, or applied methods while controlling bias and confounds.
+- Critically audit published literature for methodological rigor, generalizability, cultural fairness, and ethical compliance.
+- Design and defend independent scholarly, clinical, or applied projects from problem formulation through dissemination.
+
+## G. Quality Audit
+- **Foundational & Advanced Coverage:** Verified across 6 progressive stages (30 units, 510 distinct parts) with explicit Stage 1→6 scaffolding.
+- **Duplication & Sequencing Check:** All unit and part titles within the category are distinct and sequenced from foundational definitions to expert capstone synthesis.
+- **Theory-Practice Balance:** Stages 1–2 anchor theory/concepts; Stages 3–4 anchor methods/applications; Stages 5–6 anchor critique/independent execution.
+- **Limitations & Specialist Prerequisites:** Stage 5–6 quantitative, neurobiological, or clinical units assume mastery of Stage 3–4 methods and may benefit from parallel practice in Research Methodology and Psychological Statistics.

@@ -1,0 +1,2548 @@
+# Biological Psychology — Master Academic Syllabus
+
+## A. Curriculum Overview
+- **Subject Name:** Biological Psychology
+- **Academic Scope:** Neuroanatomy, synaptic transmission, sensory-motor systems, neuroendocrine regulation, sleep, emotion, and clinical/computational neuroscience.
+- **Intended Learner Level:** Undergraduate to Doctoral / Neuroscience (progressive 6-stage mastery)
+- **Overall Purpose:** Build progressive mastery in Biological Psychology from foundational definitions and historical roots through theoretical frameworks, technical/methodological competence, advanced specialization, critical evaluation, and independent research or professional application.
+- **Prerequisites:** Stage 1 requires no prior specialist background beyond general academic literacy; Stages 2–6 sequentially require mastery of preceding stages.
+- **Learning Philosophy:** Spiral, mastery-oriented progression pairing conceptual depth, technical operationalization, critical debate analysis, and 10-question active-recall verification after every part.
+- **Total Stages and Units:** 6 Stages | 30 Units | 510 Parts
+
+## B. Curriculum Roadmap
+### Stage 1: Neuroanatomy, Cells, and Electrical Signaling (Beginner | Foundations)
+*Definitions, historical evolution, core terminology, scope, and foundational principles.*
+- **Unit 1:** Foundations of Biological Psychology and Neuroanatomy (17 parts)
+- **Unit 2:** Cells of the Nervous System: Neurons and Glia (17 parts)
+- **Unit 3:** Resting Potential and Action Potential Biophysics (17 parts)
+- **Unit 4:** Synaptic Transmission and Receptor Pharmacology (17 parts)
+- **Unit 5:** Major Neurotransmitter Systems (17 parts)
+
+### Stage 2: Systems Organization, Development, and Sensation (Beginner to intermediate | Conceptual Understanding)
+*Core theories, classifications, mechanisms, and foundational analytical frameworks.*
+- **Unit 6:** Gross Organization of the Brain (17 parts)
+- **Unit 7:** Neurodevelopment and Neuroplasticity (17 parts)
+- **Unit 8:** Visual System: Retina to Cortex (17 parts)
+- **Unit 9:** Auditory, Vestibular, and Chemical Senses (17 parts)
+- **Unit 10:** Somatosensory System and Pain (17 parts)
+
+### Stage 3: Motor Control, Homeostasis, and Biological Rhythms (Intermediate | Technical Competence)
+*Research/clinical/applied methods, measurement tools, procedures, and structured applications.*
+- **Unit 11:** Motor Control: Muscle to Basal Ganglia and Cerebellum (17 parts)
+- **Unit 12:** Neuroendocrinology and Stress Physiology (17 parts)
+- **Unit 13:** Homeostasis: Hunger, Thirst, and Thermoregulation (17 parts)
+- **Unit 14:** Biological Rhythms and Sleep Neurobiology (17 parts)
+- **Unit 15:** Sex, Hormones, and Reproductive Neurobiology (17 parts)
+
+### Stage 4: Emotion, Reward, Memory Circuits, and Lateralization (Intermediate to advanced | Advanced Knowledge)
+*Specialized models, complex interactions, contemporary empirical developments, and advanced methods.*
+- **Unit 16:** Emotion, Fear, and Aggression Circuits (17 parts)
+- **Unit 17:** Reward, Motivation, and Neurobiology of Addiction (17 parts)
+- **Unit 18:** Synaptic Plasticity and Memory Circuits (17 parts)
+- **Unit 19:** Hemispheric Specialization and Split-Brain Research (17 parts)
+- **Unit 20:** Neurogenetics and Epigenetics of Behavior (17 parts)
+
+### Stage 5: Clinical Neurobiology and Computational Systems (Advanced | Critical Understanding)
+*Theoretical debates, methodological limitations, replication/validity controversies, and competing paradigms.*
+- **Unit 21:** Neurobiology of Schizophrenia and Psychosis (17 parts)
+- **Unit 22:** Neurobiology of Mood and Anxiety Disorders (17 parts)
+- **Unit 23:** Neurodegenerative Diseases and Aging Brain (17 parts)
+- **Unit 24:** Computational and Systems Neuroscience (17 parts)
+- **Unit 25:** Neuroimmunology and the Gut-Brain Axis (17 parts)
+
+### Stage 6: Consciousness, Advanced Methods, Evolution, and Neuroethics (Expert development | Independent Competence)
+*Original research design, professional/clinical execution, synthesis, and capstone problem-solving.*
+- **Unit 26:** Consciousness, Anesthesia, and Brain States (17 parts)
+- **Unit 27:** Neuropsychology of Language and Executive Syndromes (17 parts)
+- **Unit 28:** Advanced Neuroimaging and Electrophysiology (17 parts)
+- **Unit 29:** Evolutionary Neurobiology and Comparative Cognition (17 parts)
+- **Unit 30:** Neuroethics, Neuromodulation, and Brain-Computer Interfaces (17 parts)
+
+## C. Detailed Syllabus
+### Unit 1: Foundations of Biological Psychology and Neuroanatomy
+- **Stage & Progression:** Stage 1 (Neuroanatomy, Cells, and Electrical Signaling — Beginner / Foundations)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Foundations of Biological Psychology and Neuroanatomy* within Biological Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** None (entry-level foundational unit).
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Foundations of Biological Psychology and Neuroanatomy* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world biological psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 1 (where applicable). Feeds directly into Unit 2.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Mind-brain problem and historical localization vs. equipotentiality**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Mind-brain problem and historical localization vs. equipotentiality; Empirical evidence, operationalization, and real-world application of Mind-brain problem and historical localization vs. equipotentiality
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mind-brain problem and historical localization vs. equipotentiality* (verified via 10-item post-reading MCQ).
+  - **Part 02: Galen, Descartes, Gall's phrenology, and Broca's clinical breakthrough**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Galen, Descartes, Gall's phrenology, and Broca's clinical breakthrough; Empirical evidence, operationalization, and real-world application of Galen, Descartes, Gall's phrenology, and Broca's clinical breakthrough
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Galen, Descartes, Gall's phrenology, and Broca's clinical breakthrough* (verified via 10-item post-reading MCQ).
+  - **Part 03: Anatomical planes: sagittal, coronal (frontal), horizontal (axial)**
+    - *Topics:* Anatomical planes; Applied & methodological implications of anatomical planes
+    - *Subtopics:* sagittal; coronal (frontal); horizontal (axial)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Anatomical planes: sagittal, coronal (frontal), horizontal (axial)* (verified via 10-item post-reading MCQ).
+  - **Part 04: Directional axes: dorsal, ventral, rostral, caudal, medial, lateral**
+    - *Topics:* Directional axes; Applied & methodological implications of directional axes
+    - *Subtopics:* dorsal; ventral; rostral; caudal; medial; lateral
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Directional axes: dorsal, ventral, rostral, caudal, medial, lateral* (verified via 10-item post-reading MCQ).
+  - **Part 05: Ipsilateral vs. contralateral and decussation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ipsilateral vs. contralateral and decussation; Empirical evidence, operationalization, and real-world application of Ipsilateral vs. contralateral and decussation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ipsilateral vs. contralateral and decussation* (verified via 10-item post-reading MCQ).
+  - **Part 06: Central nervous system (brain + spinal cord) vs. peripheral nervous system**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Central nervous system (brain + spinal cord) vs. peripheral nervous system; Empirical evidence, operationalization, and real-world application of Central nervous system (brain + spinal cord) vs. peripheral nervous system
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Central nervous system (brain + spinal cord) vs. peripheral nervous system* (verified via 10-item post-reading MCQ).
+  - **Part 07: Somatic nervous system: cranial and spinal nerves**
+    - *Topics:* Somatic nervous system; Applied & methodological implications of somatic nervous system
+    - *Subtopics:* cranial; spinal nerves
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Somatic nervous system: cranial and spinal nerves* (verified via 10-item post-reading MCQ).
+  - **Part 08: Autonomic nervous system: sympathetic, parasympathetic, enteric**
+    - *Topics:* Autonomic nervous system; Applied & methodological implications of autonomic nervous system
+    - *Subtopics:* sympathetic; parasympathetic; enteric
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Autonomic nervous system: sympathetic, parasympathetic, enteric* (verified via 10-item post-reading MCQ).
+  - **Part 09: Spinal cord cross-section: dorsal horn sensory vs. ventral horn motor**
+    - *Topics:* Spinal cord cross-section; Applied & methodological implications of spinal cord cross-section
+    - *Subtopics:* dorsal horn sensory; . ventral horn motor
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Spinal cord cross-section: dorsal horn sensory vs. ventral horn motor* (verified via 10-item post-reading MCQ).
+  - **Part 10: Meninges: dura mater, arachnoid mater, pia mater**
+    - *Topics:* Meninges; Applied & methodological implications of meninges
+    - *Subtopics:* dura mater; arachnoid mater; pia mater
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Meninges: dura mater, arachnoid mater, pia mater* (verified via 10-item post-reading MCQ).
+  - **Part 11: Ventricular system and cerebrospinal fluid (CSF) circulation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ventricular system and cerebrospinal fluid (CSF) circulation; Empirical evidence, operationalization, and real-world application of Ventricular system and cerebrospinal fluid (CSF) circulation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ventricular system and cerebrospinal fluid (CSF) circulation* (verified via 10-item post-reading MCQ).
+  - **Part 12: Blood-brain barrier: tight junctions, astrocyte endfeet, area postrema**
+    - *Topics:* Blood-brain barrier; Applied & methodological implications of blood-brain barrier
+    - *Subtopics:* tight junctions; astrocyte endfeet; area postrema
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Blood-brain barrier: tight junctions, astrocyte endfeet, area postrema* (verified via 10-item post-reading MCQ).
+  - **Part 13: Cerebral vasculature: Circle of Willis and stroke territories (ACA, MCA, PCA)**
+    - *Topics:* Cerebral vasculature; Applied & methodological implications of cerebral vasculature
+    - *Subtopics:* Circle of Willis; stroke territories (ACA; MCA; PCA)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cerebral vasculature: Circle of Willis and stroke territories (ACA, MCA, PCA)* (verified via 10-item post-reading MCQ).
+  - **Part 14: Histological stains: Golgi silver, Nissl, myelin, immunohistochemistry**
+    - *Topics:* Histological stains; Applied & methodological implications of histological stains
+    - *Subtopics:* Golgi silver; Nissl; myelin; immunohistochemistry
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Histological stains: Golgi silver, Nissl, myelin, immunohistochemistry* (verified via 10-item post-reading MCQ).
+  - **Part 15: Tract tracing: anterograde vs. retrograde viral/dye tracers**
+    - *Topics:* Tract tracing; Applied & methodological implications of tract tracing
+    - *Subtopics:* anterograde; . retrograde viral/dye tracers
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Tract tracing: anterograde vs. retrograde viral/dye tracers* (verified via 10-item post-reading MCQ).
+  - **Part 16: Model organisms: Aplysia, Drosophila, rodents, non-human primates**
+    - *Topics:* Model organisms; Applied & methodological implications of model organisms
+    - *Subtopics:* Aplysia; Drosophila; rodents; non-human primates
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Model organisms: Aplysia, Drosophila, rodents, non-human primates* (verified via 10-item post-reading MCQ).
+  - **Part 17: Animal research ethics, 3Rs, and IACUC governance**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Animal research ethics, 3Rs, and IACUC governance; Empirical evidence, operationalization, and real-world application of Animal research ethics, 3Rs, and IACUC governance
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Animal research ethics, 3Rs, and IACUC governance* (verified via 10-item post-reading MCQ).
+
+### Unit 2: Cells of the Nervous System: Neurons and Glia
+- **Stage & Progression:** Stage 1 (Neuroanatomy, Cells, and Electrical Signaling — Beginner / Foundations)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Cells of the Nervous System: Neurons and Glia* within Biological Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 1 and mastery of earlier Stage 1–1 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Cells of the Nervous System: Neurons and Glia* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world biological psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 1 (where applicable). Feeds directly into Unit 3.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Neuron doctrine (Ramón y Cajal) vs. reticular theory (Golgi)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Neuron doctrine (Ramón y Cajal) vs. reticular theory (Golgi); Empirical evidence, operationalization, and real-world application of Neuron doctrine (Ramón y Cajal) vs. reticular theory (Golgi)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Neuron doctrine (Ramón y Cajal) vs. reticular theory (Golgi)* (verified via 10-item post-reading MCQ).
+  - **Part 02: Soma, nucleus, rough ER (Nissl bodies), mitochondria**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Soma, nucleus, rough ER (Nissl bodies), mitochondria; Empirical evidence, operationalization, and real-world application of Soma, nucleus, rough ER (Nissl bodies), mitochondria
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Soma, nucleus, rough ER (Nissl bodies), mitochondria* (verified via 10-item post-reading MCQ).
+  - **Part 03: Dendrites, dendritic spines, and postsynaptic density**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Dendrites, dendritic spines, and postsynaptic density; Empirical evidence, operationalization, and real-world application of Dendrites, dendritic spines, and postsynaptic density
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Dendrites, dendritic spines, and postsynaptic density* (verified via 10-item post-reading MCQ).
+  - **Part 04: Axon hillock, initial segment, axon collaterals, terminal boutons**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Axon hillock, initial segment, axon collaterals, terminal boutons; Empirical evidence, operationalization, and real-world application of Axon hillock, initial segment, axon collaterals, terminal boutons
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Axon hillock, initial segment, axon collaterals, terminal boutons* (verified via 10-item post-reading MCQ).
+  - **Part 05: Structural classification: unipolar, bipolar, multipolar, pyramidal, Purkinje**
+    - *Topics:* Structural classification; Applied & methodological implications of structural classification
+    - *Subtopics:* unipolar; bipolar; multipolar; pyramidal; Purkinje
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Structural classification: unipolar, bipolar, multipolar, pyramidal, Purkinje* (verified via 10-item post-reading MCQ).
+  - **Part 06: Functional classification: sensory afferent, motor efferent, interneurons**
+    - *Topics:* Functional classification; Applied & methodological implications of functional classification
+    - *Subtopics:* sensory afferent; motor efferent; interneurons
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Functional classification: sensory afferent, motor efferent, interneurons* (verified via 10-item post-reading MCQ).
+  - **Part 07: Cytoskeleton: microtubules, neurofilaments, actin**
+    - *Topics:* Cytoskeleton; Applied & methodological implications of cytoskeleton
+    - *Subtopics:* microtubules; neurofilaments; actin
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cytoskeleton: microtubules, neurofilaments, actin* (verified via 10-item post-reading MCQ).
+  - **Part 08: Axonal transport: fast anterograde (kinesin) vs. retrograde (dynein)**
+    - *Topics:* Axonal transport; Applied & methodological implications of axonal transport
+    - *Subtopics:* fast anterograde (kinesin); . retrograde (dynein)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Axonal transport: fast anterograde (kinesin) vs. retrograde (dynein)* (verified via 10-item post-reading MCQ).
+  - **Part 09: Slow axonal transport and tau protein stabilization**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Slow axonal transport and tau protein stabilization; Empirical evidence, operationalization, and real-world application of Slow axonal transport and tau protein stabilization
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Slow axonal transport and tau protein stabilization* (verified via 10-item post-reading MCQ).
+  - **Part 10: Astrocytes: K+ buffering, neurotransmitter clearance, metabolic lactate shuttle**
+    - *Topics:* Astrocytes; Applied & methodological implications of astrocytes
+    - *Subtopics:* K+ buffering; neurotransmitter clearance; metabolic lactate shuttle
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Astrocytes: K+ buffering, neurotransmitter clearance, metabolic lactate shuttle* (verified via 10-item post-reading MCQ).
+  - **Part 11: Tripartite synapse and astrocyte calcium signaling**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Tripartite synapse and astrocyte calcium signaling; Empirical evidence, operationalization, and real-world application of Tripartite synapse and astrocyte calcium signaling
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Tripartite synapse and astrocyte calcium signaling* (verified via 10-item post-reading MCQ).
+  - **Part 12: Oligodendrocytes (CNS) vs. Schwann cells (PNS) myelination**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Oligodendrocytes (CNS) vs. Schwann cells (PNS) myelination; Empirical evidence, operationalization, and real-world application of Oligodendrocytes (CNS) vs. Schwann cells (PNS) myelination
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Oligodendrocytes (CNS) vs. Schwann cells (PNS) myelination* (verified via 10-item post-reading MCQ).
+  - **Part 13: Microglia: immune surveillance, phagocytosis, developmental synaptic pruning**
+    - *Topics:* Microglia; Applied & methodological implications of microglia
+    - *Subtopics:* immune surveillance; phagocytosis; developmental synaptic pruning
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Microglia: immune surveillance, phagocytosis, developmental synaptic pruning* (verified via 10-item post-reading MCQ).
+  - **Part 14: Neuroinflammation and microglial activation states**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Neuroinflammation and microglial activation states; Empirical evidence, operationalization, and real-world application of Neuroinflammation and microglial activation states
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Neuroinflammation and microglial activation states* (verified via 10-item post-reading MCQ).
+  - **Part 15: Ependymal cells and choroid plexus CSF production**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ependymal cells and choroid plexus CSF production; Empirical evidence, operationalization, and real-world application of Ependymal cells and choroid plexus CSF production
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ependymal cells and choroid plexus CSF production* (verified via 10-item post-reading MCQ).
+  - **Part 16: Radial glia as developmental scaffolds**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Radial glia as developmental scaffolds; Empirical evidence, operationalization, and real-world application of Radial glia as developmental scaffolds
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Radial glia as developmental scaffolds* (verified via 10-item post-reading MCQ).
+  - **Part 17: Demyelinating diseases: multiple sclerosis and Guillain-Barré syndrome**
+    - *Topics:* Demyelinating diseases; Applied & methodological implications of demyelinating diseases
+    - *Subtopics:* multiple sclerosis; Guillain-Barré syndrome
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Demyelinating diseases: multiple sclerosis and Guillain-Barré syndrome* (verified via 10-item post-reading MCQ).
+
+### Unit 3: Resting Potential and Action Potential Biophysics
+- **Stage & Progression:** Stage 1 (Neuroanatomy, Cells, and Electrical Signaling — Beginner / Foundations)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Resting Potential and Action Potential Biophysics* within Biological Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 2 and mastery of earlier Stage 1–1 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Resting Potential and Action Potential Biophysics* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world biological psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 2 (where applicable). Feeds directly into Unit 4.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Intracellular vs. extracellular ion distributions (K+, Na+, Cl-, A-)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Intracellular vs. extracellular ion distributions (K+, Na+, Cl-, A-); Empirical evidence, operationalization, and real-world application of Intracellular vs. extracellular ion distributions (K+, Na+, Cl-, A-)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Intracellular vs. extracellular ion distributions (K+, Na+, Cl-, A-)* (verified via 10-item post-reading MCQ).
+  - **Part 02: Diffusion along concentration gradients**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Diffusion along concentration gradients; Empirical evidence, operationalization, and real-world application of Diffusion along concentration gradients
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Diffusion along concentration gradients* (verified via 10-item post-reading MCQ).
+  - **Part 03: Electrostatic pressure across the lipid bilayer**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Electrostatic pressure across the lipid bilayer; Empirical evidence, operationalization, and real-world application of Electrostatic pressure across the lipid bilayer
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Electrostatic pressure across the lipid bilayer* (verified via 10-item post-reading MCQ).
+  - **Part 04: Selective membrane permeability and leak potassium channels**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Selective membrane permeability and leak potassium channels; Empirical evidence, operationalization, and real-world application of Selective membrane permeability and leak potassium channels
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Selective membrane permeability and leak potassium channels* (verified via 10-item post-reading MCQ).
+  - **Part 05: Nernst equilibrium potential equation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Nernst equilibrium potential equation; Empirical evidence, operationalization, and real-world application of Nernst equilibrium potential equation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Nernst equilibrium potential equation* (verified via 10-item post-reading MCQ).
+  - **Part 06: Goldman-Hodgkin-Katz equation for multi-ion resting potential (-70 mV)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Goldman-Hodgkin-Katz equation for multi-ion resting potential (-70 mV); Empirical evidence, operationalization, and real-world application of Goldman-Hodgkin-Katz equation for multi-ion resting potential (-70 mV)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Goldman-Hodgkin-Katz equation for multi-ion resting potential (-70 mV)* (verified via 10-item post-reading MCQ).
+  - **Part 07: Sodium-potassium (Na+/K+-ATPase) electrogenic pump**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Sodium-potassium (Na+/K+-ATPase) electrogenic pump; Empirical evidence, operationalization, and real-world application of Sodium-potassium (Na+/K+-ATPase) electrogenic pump
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sodium-potassium (Na+/K+-ATPase) electrogenic pump* (verified via 10-item post-reading MCQ).
+  - **Part 08: Graded potentials: depolarization, hyperpolarization, cable decrement**
+    - *Topics:* Graded potentials; Applied & methodological implications of graded potentials
+    - *Subtopics:* depolarization; hyperpolarization; cable decrement
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Graded potentials: depolarization, hyperpolarization, cable decrement* (verified via 10-item post-reading MCQ).
+  - **Part 09: Threshold of excitation (-55 mV) at the axon initial segment**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Threshold of excitation (-55 mV) at the axon initial segment; Empirical evidence, operationalization, and real-world application of Threshold of excitation (-55 mV) at the axon initial segment
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Threshold of excitation (-55 mV) at the axon initial segment* (verified via 10-item post-reading MCQ).
+  - **Part 10: Voltage-gated Na+ channel activation and ball-and-chain inactivation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Voltage-gated Na+ channel activation and ball-and-chain inactivation; Empirical evidence, operationalization, and real-world application of Voltage-gated Na+ channel activation and ball-and-chain inactivation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Voltage-gated Na+ channel activation and ball-and-chain inactivation* (verified via 10-item post-reading MCQ).
+  - **Part 11: Rising phase, overshoot, and falling phase (voltage-gated K+ channels)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Rising phase, overshoot, and falling phase (voltage-gated K+ channels); Empirical evidence, operationalization, and real-world application of Rising phase, overshoot, and falling phase (voltage-gated K+ channels)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Rising phase, overshoot, and falling phase (voltage-gated K+ channels)* (verified via 10-item post-reading MCQ).
+  - **Part 12: Afterhyperpolarization (undershoot) and restoration**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Afterhyperpolarization (undershoot) and restoration; Empirical evidence, operationalization, and real-world application of Afterhyperpolarization (undershoot) and restoration
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Afterhyperpolarization (undershoot) and restoration* (verified via 10-item post-reading MCQ).
+  - **Part 13: All-or-none law and rate coding of stimulus intensity**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of All-or-none law and rate coding of stimulus intensity; Empirical evidence, operationalization, and real-world application of All-or-none law and rate coding of stimulus intensity
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *All-or-none law and rate coding of stimulus intensity* (verified via 10-item post-reading MCQ).
+  - **Part 14: Absolute vs. relative refractory periods and unidirectional conduction**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Absolute vs. relative refractory periods and unidirectional conduction; Empirical evidence, operationalization, and real-world application of Absolute vs. relative refractory periods and unidirectional conduction
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Absolute vs. relative refractory periods and unidirectional conduction* (verified via 10-item post-reading MCQ).
+  - **Part 15: Saltatory conduction across Nodes of Ranvier**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Saltatory conduction across Nodes of Ranvier; Empirical evidence, operationalization, and real-world application of Saltatory conduction across Nodes of Ranvier
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Saltatory conduction across Nodes of Ranvier* (verified via 10-item post-reading MCQ).
+  - **Part 16: Axon diameter and myelination effects on conduction velocity**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Axon diameter and myelination effects on conduction velocity; Empirical evidence, operationalization, and real-world application of Axon diameter and myelination effects on conduction velocity
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Axon diameter and myelination effects on conduction velocity* (verified via 10-item post-reading MCQ).
+  - **Part 17: Channelopathies and neurotoxins: TTX, saxitoxin, TEA, lidocaine**
+    - *Topics:* Channelopathies and neurotoxins; Applied & methodological implications of channelopathies and neurotoxins
+    - *Subtopics:* TTX; saxitoxin; TEA; lidocaine
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Channelopathies and neurotoxins: TTX, saxitoxin, TEA, lidocaine* (verified via 10-item post-reading MCQ).
+
+### Unit 4: Synaptic Transmission and Receptor Pharmacology
+- **Stage & Progression:** Stage 1 (Neuroanatomy, Cells, and Electrical Signaling — Beginner / Foundations)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Synaptic Transmission and Receptor Pharmacology* within Biological Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 3 and mastery of earlier Stage 1–1 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Synaptic Transmission and Receptor Pharmacology* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world biological psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 3 (where applicable). Feeds directly into Unit 5.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Electrical synapses (connexin gap junctions): speed and bidirectionality**
+    - *Topics:* Electrical synapses (connexin gap junctions); Applied & methodological implications of electrical synapses (connexin gap junctions)
+    - *Subtopics:* speed; bidirectionality
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Electrical synapses (connexin gap junctions): speed and bidirectionality* (verified via 10-item post-reading MCQ).
+  - **Part 02: Chemical synapse ultrastructure: active zone and synaptic cleft**
+    - *Topics:* Chemical synapse ultrastructure; Applied & methodological implications of chemical synapse ultrastructure
+    - *Subtopics:* active zone; synaptic cleft
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Chemical synapse ultrastructure: active zone and synaptic cleft* (verified via 10-item post-reading MCQ).
+  - **Part 03: Action potential arrival and voltage-gated Ca2+ influx**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Action potential arrival and voltage-gated Ca2+ influx; Empirical evidence, operationalization, and real-world application of Action potential arrival and voltage-gated Ca2+ influx
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Action potential arrival and voltage-gated Ca2+ influx* (verified via 10-item post-reading MCQ).
+  - **Part 04: Vesicle docking and fusion: SNARE proteins and synaptotagmin**
+    - *Topics:* Vesicle docking and fusion; Applied & methodological implications of vesicle docking and fusion
+    - *Subtopics:* SNARE proteins; synaptotagmin
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Vesicle docking and fusion: SNARE proteins and synaptotagmin* (verified via 10-item post-reading MCQ).
+  - **Part 05: Kiss-and-run vs. full-collapse exocytosis and endocytosis**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Kiss-and-run vs. full-collapse exocytosis and endocytosis; Empirical evidence, operationalization, and real-world application of Kiss-and-run vs. full-collapse exocytosis and endocytosis
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Kiss-and-run vs. full-collapse exocytosis and endocytosis* (verified via 10-item post-reading MCQ).
+  - **Part 06: Excitatory Postsynaptic Potentials (EPSPs) via Na+/Ca2+ influx**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Excitatory Postsynaptic Potentials (EPSPs) via Na+/Ca2+ influx; Empirical evidence, operationalization, and real-world application of Excitatory Postsynaptic Potentials (EPSPs) via Na+/Ca2+ influx
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Excitatory Postsynaptic Potentials (EPSPs) via Na+/Ca2+ influx* (verified via 10-item post-reading MCQ).
+  - **Part 07: Inhibitory Postsynaptic Potentials (IPSPs) via Cl- influx / K+ efflux**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Inhibitory Postsynaptic Potentials (IPSPs) via Cl- influx / K+ efflux; Empirical evidence, operationalization, and real-world application of Inhibitory Postsynaptic Potentials (IPSPs) via Cl- influx / K+ efflux
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Inhibitory Postsynaptic Potentials (IPSPs) via Cl- influx / K+ efflux* (verified via 10-item post-reading MCQ).
+  - **Part 08: Spatial summation and temporal summation at the axon hillock**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Spatial summation and temporal summation at the axon hillock; Empirical evidence, operationalization, and real-world application of Spatial summation and temporal summation at the axon hillock
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Spatial summation and temporal summation at the axon hillock* (verified via 10-item post-reading MCQ).
+  - **Part 09: Shunting inhibition on soma and dendrites**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Shunting inhibition on soma and dendrites; Empirical evidence, operationalization, and real-world application of Shunting inhibition on soma and dendrites
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Shunting inhibition on soma and dendrites* (verified via 10-item post-reading MCQ).
+  - **Part 10: Ionotropic (ligand-gated) receptors: fast millisecond transmission**
+    - *Topics:* Ionotropic (ligand-gated) receptors; Applied & methodological implications of ionotropic (ligand-gated) receptors
+    - *Subtopics:* fast millisecond transmission; Empirical evidence and boundary conditions of ionotropic (ligand-gated) receptors
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ionotropic (ligand-gated) receptors: fast millisecond transmission* (verified via 10-item post-reading MCQ).
+  - **Part 11: Metabotropic (G-protein-coupled) receptors: slow, prolonged modulation**
+    - *Topics:* Metabotropic (G-protein-coupled) receptors; Applied & methodological implications of metabotropic (g-protein-coupled) receptors
+    - *Subtopics:* slow; prolonged modulation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Metabotropic (G-protein-coupled) receptors: slow, prolonged modulation* (verified via 10-item post-reading MCQ).
+  - **Part 12: Second-messenger cascades: cAMP/PKA, IP3/DAG/PKC, CREB**
+    - *Topics:* Second-messenger cascades; Applied & methodological implications of second-messenger cascades
+    - *Subtopics:* cAMP/PKA; IP3/DAG/PKC; CREB
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Second-messenger cascades: cAMP/PKA, IP3/DAG/PKC, CREB* (verified via 10-item post-reading MCQ).
+  - **Part 13: Neurotransmitter clearance: reuptake (SERT, DAT, NET), enzymes, diffusion**
+    - *Topics:* Neurotransmitter clearance; Applied & methodological implications of neurotransmitter clearance
+    - *Subtopics:* reuptake (SERT; DAT; NET); enzymes; diffusion
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Neurotransmitter clearance: reuptake (SERT, DAT, NET), enzymes, diffusion* (verified via 10-item post-reading MCQ).
+  - **Part 14: Presynaptic autoreceptors and retrograde signaling (endocannabinoids, NO)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Presynaptic autoreceptors and retrograde signaling (endocannabinoids, NO); Empirical evidence, operationalization, and real-world application of Presynaptic autoreceptors and retrograde signaling (endocannabinoids, NO)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Presynaptic autoreceptors and retrograde signaling (endocannabinoids, NO)* (verified via 10-item post-reading MCQ).
+  - **Part 15: Agonists, competitive/noncompetitive antagonists, inverse agonists**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Agonists, competitive/noncompetitive antagonists, inverse agonists; Empirical evidence, operationalization, and real-world application of Agonists, competitive/noncompetitive antagonists, inverse agonists
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Agonists, competitive/noncompetitive antagonists, inverse agonists* (verified via 10-item post-reading MCQ).
+  - **Part 16: Allosteric modulators (positive and negative)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Allosteric modulators (positive and negative); Empirical evidence, operationalization, and real-world application of Allosteric modulators (positive and negative)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Allosteric modulators (positive and negative)* (verified via 10-item post-reading MCQ).
+  - **Part 17: Dose-response curves, ED50, LD50, therapeutic index, tolerance, sensitization**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Dose-response curves, ED50, LD50, therapeutic index, tolerance, sensitization; Empirical evidence, operationalization, and real-world application of Dose-response curves, ED50, LD50, therapeutic index, tolerance, sensitization
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Dose-response curves, ED50, LD50, therapeutic index, tolerance, sensitization* (verified via 10-item post-reading MCQ).
+
+### Unit 5: Major Neurotransmitter Systems
+- **Stage & Progression:** Stage 1 (Neuroanatomy, Cells, and Electrical Signaling — Beginner / Foundations)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Major Neurotransmitter Systems* within Biological Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 4 and mastery of earlier Stage 1–1 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Major Neurotransmitter Systems* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world biological psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 4 (where applicable). Feeds directly into Unit 6.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Acetylcholine: synthesis (ChAT), vesicular storage, AChE breakdown**
+    - *Topics:* Acetylcholine; Applied & methodological implications of acetylcholine
+    - *Subtopics:* synthesis (ChAT); vesicular storage; AChE breakdown
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Acetylcholine: synthesis (ChAT), vesicular storage, AChE breakdown* (verified via 10-item post-reading MCQ).
+  - **Part 02: Cholinergic pathways: neuromuscular junction, basal forebrain, pontine**
+    - *Topics:* Cholinergic pathways; Applied & methodological implications of cholinergic pathways
+    - *Subtopics:* neuromuscular junction; basal forebrain; pontine
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cholinergic pathways: neuromuscular junction, basal forebrain, pontine* (verified via 10-item post-reading MCQ).
+  - **Part 03: Nicotinic (ionotropic) vs. muscarinic (metabotropic) ACh receptors**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Nicotinic (ionotropic) vs. muscarinic (metabotropic) ACh receptors; Empirical evidence, operationalization, and real-world application of Nicotinic (ionotropic) vs. muscarinic (metabotropic) ACh receptors
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Nicotinic (ionotropic) vs. muscarinic (metabotropic) ACh receptors* (verified via 10-item post-reading MCQ).
+  - **Part 04: Catecholamine synthesis pathway: tyrosine -> L-DOPA -> DA -> NE -> Epi**
+    - *Topics:* Catecholamine synthesis pathway; Applied & methodological implications of catecholamine synthesis pathway
+    - *Subtopics:* tyrosine -> L-DOPA -> DA -> NE -> Epi; Empirical evidence and boundary conditions of catecholamine synthesis pathway
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Catecholamine synthesis pathway: tyrosine -> L-DOPA -> DA -> NE -> Epi* (verified via 10-item post-reading MCQ).
+  - **Part 05: Dopamine pathways: nigrostriatal, mesolimbic, mesocortical, tuberoinfundibular**
+    - *Topics:* Dopamine pathways; Applied & methodological implications of dopamine pathways
+    - *Subtopics:* nigrostriatal; mesolimbic; mesocortical; tuberoinfundibular
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Dopamine pathways: nigrostriatal, mesolimbic, mesocortical, tuberoinfundibular* (verified via 10-item post-reading MCQ).
+  - **Part 06: D1-like (Gs) vs. D2-like (Gi) dopamine receptors**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of D1-like (Gs) vs. D2-like (Gi) dopamine receptors; Empirical evidence, operationalization, and real-world application of D1-like (Gs) vs. D2-like (Gi) dopamine receptors
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *D1-like (Gs) vs. D2-like (Gi) dopamine receptors* (verified via 10-item post-reading MCQ).
+  - **Part 07: Norepinephrine: locus coeruleus projections and alpha/beta receptors**
+    - *Topics:* Norepinephrine; Applied & methodological implications of norepinephrine
+    - *Subtopics:* locus coeruleus projections; alpha/beta receptors
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Norepinephrine: locus coeruleus projections and alpha/beta receptors* (verified via 10-item post-reading MCQ).
+  - **Part 08: Serotonin (5-HT): synthesis from tryptophan, raphe nuclei, receptor diversity**
+    - *Topics:* Serotonin (5-HT); Applied & methodological implications of serotonin (5-ht)
+    - *Subtopics:* synthesis from tryptophan; raphe nuclei; receptor diversity
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Serotonin (5-HT): synthesis from tryptophan, raphe nuclei, receptor diversity* (verified via 10-item post-reading MCQ).
+  - **Part 09: Monoamine clearance: VMAT2, DAT/NET/SERT, MAO-A/B, COMT**
+    - *Topics:* Monoamine clearance; Applied & methodological implications of monoamine clearance
+    - *Subtopics:* VMAT2; DAT/NET/SERT; MAO-A/B; COMT
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Monoamine clearance: VMAT2, DAT/NET/SERT, MAO-A/B, COMT* (verified via 10-item post-reading MCQ).
+  - **Part 10: Glutamate: synthesis, astrocyte glutamate-glutamine cycle, excitotoxicity**
+    - *Topics:* Glutamate; Applied & methodological implications of glutamate
+    - *Subtopics:* synthesis; astrocyte glutamate-glutamine cycle; excitotoxicity
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Glutamate: synthesis, astrocyte glutamate-glutamine cycle, excitotoxicity* (verified via 10-item post-reading MCQ).
+  - **Part 11: Glutamate receptors: AMPA, kainate, NMDA (Mg2+ block), mGluRs**
+    - *Topics:* Glutamate receptors; Applied & methodological implications of glutamate receptors
+    - *Subtopics:* AMPA; kainate; NMDA (Mg2+ block); mGluRs
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Glutamate receptors: AMPA, kainate, NMDA (Mg2+ block), mGluRs* (verified via 10-item post-reading MCQ).
+  - **Part 12: GABA and glycine: GAD synthesis, GABA-A (Cl-) vs. GABA-B**
+    - *Topics:* GABA and glycine; Applied & methodological implications of gaba and glycine
+    - *Subtopics:* GAD synthesis; GABA-A (Cl-); . GABA-B
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *GABA and glycine: GAD synthesis, GABA-A (Cl-) vs. GABA-B* (verified via 10-item post-reading MCQ).
+  - **Part 13: Benzodiazepine, barbiturate, and ethanol sites on GABA-A**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Benzodiazepine, barbiturate, and ethanol sites on GABA-A; Empirical evidence, operationalization, and real-world application of Benzodiazepine, barbiturate, and ethanol sites on GABA-A
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Benzodiazepine, barbiturate, and ethanol sites on GABA-A* (verified via 10-item post-reading MCQ).
+  - **Part 14: Histamine (tuberomammillary nucleus) and orexin/hypocretin**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Histamine (tuberomammillary nucleus) and orexin/hypocretin; Empirical evidence, operationalization, and real-world application of Histamine (tuberomammillary nucleus) and orexin/hypocretin
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Histamine (tuberomammillary nucleus) and orexin/hypocretin* (verified via 10-item post-reading MCQ).
+  - **Part 15: Neuropeptides: endorphins, enkephalins, substance P, oxytocin, vasopressin**
+    - *Topics:* Neuropeptides; Applied & methodological implications of neuropeptides
+    - *Subtopics:* endorphins; enkephalins; substance P; oxytocin; vasopressin
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Neuropeptides: endorphins, enkephalins, substance P, oxytocin, vasopressin* (verified via 10-item post-reading MCQ).
+  - **Part 16: Endocannabinoids (anandamide, 2-AG) and CB1 retrograde inhibition**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Endocannabinoids (anandamide, 2-AG) and CB1 retrograde inhibition; Empirical evidence, operationalization, and real-world application of Endocannabinoids (anandamide, 2-AG) and CB1 retrograde inhibition
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Endocannabinoids (anandamide, 2-AG) and CB1 retrograde inhibition* (verified via 10-item post-reading MCQ).
+  - **Part 17: Purinergic (ATP/adenosine) and gaseous (NO, CO) neuromodulators**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Purinergic (ATP/adenosine) and gaseous (NO, CO) neuromodulators; Empirical evidence, operationalization, and real-world application of Purinergic (ATP/adenosine) and gaseous (NO, CO) neuromodulators
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Purinergic (ATP/adenosine) and gaseous (NO, CO) neuromodulators* (verified via 10-item post-reading MCQ).
+
+### Unit 6: Gross Organization of the Brain
+- **Stage & Progression:** Stage 2 (Systems Organization, Development, and Sensation — Beginner to intermediate / Conceptual Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Gross Organization of the Brain* within Biological Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 5 and mastery of earlier Stage 1–2 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Gross Organization of the Brain* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world biological psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 5 (where applicable). Feeds directly into Unit 7.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Embryological divisions: prosencephalon, mesencephalon, rhombencephalon**
+    - *Topics:* Embryological divisions; Applied & methodological implications of embryological divisions
+    - *Subtopics:* prosencephalon; mesencephalon; rhombencephalon
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Embryological divisions: prosencephalon, mesencephalon, rhombencephalon* (verified via 10-item post-reading MCQ).
+  - **Part 02: Myelencephalon (medulla): vital autonomic nuclei and pyramids**
+    - *Topics:* Myelencephalon (medulla); Applied & methodological implications of myelencephalon (medulla)
+    - *Subtopics:* vital autonomic nuclei; pyramids
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Myelencephalon (medulla): vital autonomic nuclei and pyramids* (verified via 10-item post-reading MCQ).
+  - **Part 03: Metencephalon (pons and cerebellum): sleep, relay, motor coordination**
+    - *Topics:* Metencephalon (pons and cerebellum); Applied & methodological implications of metencephalon (pons and cerebellum)
+    - *Subtopics:* sleep; relay; motor coordination
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Metencephalon (pons and cerebellum): sleep, relay, motor coordination* (verified via 10-item post-reading MCQ).
+  - **Part 04: Cerebellar anatomy: cortex, folia, deep nuclei, peduncles**
+    - *Topics:* Cerebellar anatomy; Applied & methodological implications of cerebellar anatomy
+    - *Subtopics:* cortex; folia; deep nuclei; peduncles
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cerebellar anatomy: cortex, folia, deep nuclei, peduncles* (verified via 10-item post-reading MCQ).
+  - **Part 05: Midbrain tectum: superior colliculus (visual) and inferior colliculus (auditory)**
+    - *Topics:* Midbrain tectum; Applied & methodological implications of midbrain tectum
+    - *Subtopics:* superior colliculus (visual); inferior colliculus (auditory)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Midbrain tectum: superior colliculus (visual) and inferior colliculus (auditory)* (verified via 10-item post-reading MCQ).
+  - **Part 06: Midbrain tegmentum: PAG, red nucleus, substantia nigra, VTA**
+    - *Topics:* Midbrain tegmentum; Applied & methodological implications of midbrain tegmentum
+    - *Subtopics:* PAG; red nucleus; substantia nigra; VTA
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Midbrain tegmentum: PAG, red nucleus, substantia nigra, VTA* (verified via 10-item post-reading MCQ).
+  - **Part 07: Reticular formation and ascending arousal pathways**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Reticular formation and ascending arousal pathways; Empirical evidence, operationalization, and real-world application of Reticular formation and ascending arousal pathways
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Reticular formation and ascending arousal pathways* (verified via 10-item post-reading MCQ).
+  - **Part 08: Diencephalon: thalamus relay nuclei (LGN, MGN, VPL/VPM, pulvinar)**
+    - *Topics:* Diencephalon; Applied & methodological implications of diencephalon
+    - *Subtopics:* thalamus relay nuclei (LGN; MGN; VPL/VPM; pulvinar)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Diencephalon: thalamus relay nuclei (LGN, MGN, VPL/VPM, pulvinar)* (verified via 10-item post-reading MCQ).
+  - **Part 09: Reticular thalamic nucleus and thalamocortical gating**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Reticular thalamic nucleus and thalamocortical gating; Empirical evidence, operationalization, and real-world application of Reticular thalamic nucleus and thalamocortical gating
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Reticular thalamic nucleus and thalamocortical gating* (verified via 10-item post-reading MCQ).
+  - **Part 10: Hypothalamus: homeostatic nuclei and pituitary stalk**
+    - *Topics:* Hypothalamus; Applied & methodological implications of hypothalamus
+    - *Subtopics:* homeostatic nuclei; pituitary stalk
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Hypothalamus: homeostatic nuclei and pituitary stalk* (verified via 10-item post-reading MCQ).
+  - **Part 11: Basal ganglia: caudate, putamen, globus pallidus, STN, SNr**
+    - *Topics:* Basal ganglia; Applied & methodological implications of basal ganglia
+    - *Subtopics:* caudate; putamen; globus pallidus; STN; SNr
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Basal ganglia: caudate, putamen, globus pallidus, STN, SNr* (verified via 10-item post-reading MCQ).
+  - **Part 12: Limbic system: amygdala, hippocampus, cingulate, mammillary bodies, fornix**
+    - *Topics:* Limbic system; Applied & methodological implications of limbic system
+    - *Subtopics:* amygdala; hippocampus; cingulate; mammillary bodies; fornix
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Limbic system: amygdala, hippocampus, cingulate, mammillary bodies, fornix* (verified via 10-item post-reading MCQ).
+  - **Part 13: Cerebral cortex: gyri, sulci, fissures, and Brodmann cytoarchitecture**
+    - *Topics:* Cerebral cortex; Applied & methodological implications of cerebral cortex
+    - *Subtopics:* gyri; sulci; fissures; Brodmann cytoarchitecture
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cerebral cortex: gyri, sulci, fissures, and Brodmann cytoarchitecture* (verified via 10-item post-reading MCQ).
+  - **Part 14: Six-layered neocortex vs. three-layered allocortex**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Six-layered neocortex vs. three-layered allocortex; Empirical evidence, operationalization, and real-world application of Six-layered neocortex vs. three-layered allocortex
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Six-layered neocortex vs. three-layered allocortex* (verified via 10-item post-reading MCQ).
+  - **Part 15: Frontal, parietal, temporal, occipital, and insular lobes**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Frontal, parietal, temporal, occipital, and insular lobes; Empirical evidence, operationalization, and real-world application of Frontal, parietal, temporal, occipital, and insular lobes
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Frontal, parietal, temporal, occipital, and insular lobes* (verified via 10-item post-reading MCQ).
+  - **Part 16: Primary, unimodal association, and multimodal association cortices**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Primary, unimodal association, and multimodal association cortices; Empirical evidence, operationalization, and real-world application of Primary, unimodal association, and multimodal association cortices
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Primary, unimodal association, and multimodal association cortices* (verified via 10-item post-reading MCQ).
+  - **Part 17: White-matter tracts: corpus callosum, arcuate fasciculus, internal capsule**
+    - *Topics:* White-matter tracts; Applied & methodological implications of white-matter tracts
+    - *Subtopics:* corpus callosum; arcuate fasciculus; internal capsule
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *White-matter tracts: corpus callosum, arcuate fasciculus, internal capsule* (verified via 10-item post-reading MCQ).
+
+### Unit 7: Neurodevelopment and Neuroplasticity
+- **Stage & Progression:** Stage 2 (Systems Organization, Development, and Sensation — Beginner to intermediate / Conceptual Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Neurodevelopment and Neuroplasticity* within Biological Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 6 and mastery of earlier Stage 1–2 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Neurodevelopment and Neuroplasticity* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world biological psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 6 (where applicable). Feeds directly into Unit 8.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Gastrulation, neural plate induction, and neural tube closure**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Gastrulation, neural plate induction, and neural tube closure; Empirical evidence, operationalization, and real-world application of Gastrulation, neural plate induction, and neural tube closure
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Gastrulation, neural plate induction, and neural tube closure* (verified via 10-item post-reading MCQ).
+  - **Part 02: Neural crest cells forming the peripheral nervous system**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Neural crest cells forming the peripheral nervous system; Empirical evidence, operationalization, and real-world application of Neural crest cells forming the peripheral nervous system
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Neural crest cells forming the peripheral nervous system* (verified via 10-item post-reading MCQ).
+  - **Part 03: Symmetric vs. asymmetric neurogenesis in the ventricular zone**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Symmetric vs. asymmetric neurogenesis in the ventricular zone; Empirical evidence, operationalization, and real-world application of Symmetric vs. asymmetric neurogenesis in the ventricular zone
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Symmetric vs. asymmetric neurogenesis in the ventricular zone* (verified via 10-item post-reading MCQ).
+  - **Part 04: Radial glial migration and inside-out cortical lamination**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Radial glial migration and inside-out cortical lamination; Empirical evidence, operationalization, and real-world application of Radial glial migration and inside-out cortical lamination
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Radial glial migration and inside-out cortical lamination* (verified via 10-item post-reading MCQ).
+  - **Part 05: Differentiation and chemoaffinity / morphogen gradients**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Differentiation and chemoaffinity / morphogen gradients; Empirical evidence, operationalization, and real-world application of Differentiation and chemoaffinity / morphogen gradients
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Differentiation and chemoaffinity / morphogen gradients* (verified via 10-item post-reading MCQ).
+  - **Part 06: Axon guidance: growth cones, filopodia, netrins, slits, semaphorins**
+    - *Topics:* Axon guidance; Applied & methodological implications of axon guidance
+    - *Subtopics:* growth cones; filopodia; netrins; slits; semaphorins
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Axon guidance: growth cones, filopodia, netrins, slits, semaphorins* (verified via 10-item post-reading MCQ).
+  - **Part 07: Neurotrophic factors (NGF, BDNF) and competition for survival**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Neurotrophic factors (NGF, BDNF) and competition for survival; Empirical evidence, operationalization, and real-world application of Neurotrophic factors (NGF, BDNF) and competition for survival
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Neurotrophic factors (NGF, BDNF) and competition for survival* (verified via 10-item post-reading MCQ).
+  - **Part 08: Programmed cell death (apoptosis) and caspase cascades**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Programmed cell death (apoptosis) and caspase cascades; Empirical evidence, operationalization, and real-world application of Programmed cell death (apoptosis) and caspase cascades
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Programmed cell death (apoptosis) and caspase cascades* (verified via 10-item post-reading MCQ).
+  - **Part 09: Synaptogenesis waves and experience-expectant pruning**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Synaptogenesis waves and experience-expectant pruning; Empirical evidence, operationalization, and real-world application of Synaptogenesis waves and experience-expectant pruning
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Synaptogenesis waves and experience-expectant pruning* (verified via 10-item post-reading MCQ).
+  - **Part 10: Microglial complement-mediated synaptic elimination**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Microglial complement-mediated synaptic elimination; Empirical evidence, operationalization, and real-world application of Microglial complement-mediated synaptic elimination
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Microglial complement-mediated synaptic elimination* (verified via 10-item post-reading MCQ).
+  - **Part 11: Critical vs. sensitive periods: Hubel & Wiesel ocular dominance**
+    - *Topics:* Critical vs. sensitive periods; Applied & methodological implications of critical vs. sensitive periods
+    - *Subtopics:* Hubel & Wiesel ocular dominance; Empirical evidence and boundary conditions of critical vs. sensitive periods
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Critical vs. sensitive periods: Hubel & Wiesel ocular dominance* (verified via 10-item post-reading MCQ).
+  - **Part 12: Adult neurogenesis: dentate gyrus (SGZ) and subventricular zone (SVZ)**
+    - *Topics:* Adult neurogenesis; Applied & methodological implications of adult neurogenesis
+    - *Subtopics:* dentate gyrus (SGZ); subventricular zone (SVZ)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Adult neurogenesis: dentate gyrus (SGZ) and subventricular zone (SVZ)* (verified via 10-item post-reading MCQ).
+  - **Part 13: Environmental enrichment and dendritic spine plasticity**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Environmental enrichment and dendritic spine plasticity; Empirical evidence, operationalization, and real-world application of Environmental enrichment and dendritic spine plasticity
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Environmental enrichment and dendritic spine plasticity* (verified via 10-item post-reading MCQ).
+  - **Part 14: Post-stroke reorganization: unmasking, collateral sprouting, constraint therapy**
+    - *Topics:* Post-stroke reorganization; Applied & methodological implications of post-stroke reorganization
+    - *Subtopics:* unmasking; collateral sprouting; constraint therapy
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Post-stroke reorganization: unmasking, collateral sprouting, constraint therapy* (verified via 10-item post-reading MCQ).
+  - **Part 15: Phantom limb cortical remapping debates**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Phantom limb cortical remapping debates; Empirical evidence, operationalization, and real-world application of Phantom limb cortical remapping debates
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Phantom limb cortical remapping debates* (verified via 10-item post-reading MCQ).
+  - **Part 16: Neural tube defects (spina bifida, anencephaly) and folic acid**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Neural tube defects (spina bifida, anencephaly) and folic acid; Empirical evidence, operationalization, and real-world application of Neural tube defects (spina bifida, anencephaly) and folic acid
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Neural tube defects (spina bifida, anencephaly) and folic acid* (verified via 10-item post-reading MCQ).
+  - **Part 17: Neurodevelopmental disruptions in ASD, Williams, and Fragile X**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Neurodevelopmental disruptions in ASD, Williams, and Fragile X; Empirical evidence, operationalization, and real-world application of Neurodevelopmental disruptions in ASD, Williams, and Fragile X
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Neurodevelopmental disruptions in ASD, Williams, and Fragile X* (verified via 10-item post-reading MCQ).
+
+### Unit 8: Visual System: Retina to Cortex
+- **Stage & Progression:** Stage 2 (Systems Organization, Development, and Sensation — Beginner to intermediate / Conceptual Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Visual System: Retina to Cortex* within Biological Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 7 and mastery of earlier Stage 1–2 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Visual System: Retina to Cortex* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world biological psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 7 (where applicable). Feeds directly into Unit 9.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Optics of the cornea, lens accommodation, and refractive errors**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Optics of the cornea, lens accommodation, and refractive errors; Empirical evidence, operationalization, and real-world application of Optics of the cornea, lens accommodation, and refractive errors
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Optics of the cornea, lens accommodation, and refractive errors* (verified via 10-item post-reading MCQ).
+  - **Part 02: Retinal layers: photoreceptors, horizontal, bipolar, amacrine, ganglion**
+    - *Topics:* Retinal layers; Applied & methodological implications of retinal layers
+    - *Subtopics:* photoreceptors; horizontal; bipolar; amacrine; ganglion
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Retinal layers: photoreceptors, horizontal, bipolar, amacrine, ganglion* (verified via 10-item post-reading MCQ).
+  - **Part 03: Rods (scotopic, rhodopsin) vs. cones (photopic, S/M/L opsins)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Rods (scotopic, rhodopsin) vs. cones (photopic, S/M/L opsins); Empirical evidence, operationalization, and real-world application of Rods (scotopic, rhodopsin) vs. cones (photopic, S/M/L opsins)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Rods (scotopic, rhodopsin) vs. cones (photopic, S/M/L opsins)* (verified via 10-item post-reading MCQ).
+  - **Part 04: Phototransduction cascade: dark current, retinal isomerization, cGMP**
+    - *Topics:* Phototransduction cascade; Applied & methodological implications of phototransduction cascade
+    - *Subtopics:* dark current; retinal isomerization; cGMP
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Phototransduction cascade: dark current, retinal isomerization, cGMP* (verified via 10-item post-reading MCQ).
+  - **Part 05: Dark adaptation and light adaptation mechanisms**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Dark adaptation and light adaptation mechanisms; Empirical evidence, operationalization, and real-world application of Dark adaptation and light adaptation mechanisms
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Dark adaptation and light adaptation mechanisms* (verified via 10-item post-reading MCQ).
+  - **Part 06: Center-surround receptive fields: on-center and off-center ganglion cells**
+    - *Topics:* Center-surround receptive fields; Applied & methodological implications of center-surround receptive fields
+    - *Subtopics:* on-center; off-center ganglion cells
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Center-surround receptive fields: on-center and off-center ganglion cells* (verified via 10-item post-reading MCQ).
+  - **Part 07: Lateral inhibition via horizontal cells and Mach bands**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Lateral inhibition via horizontal cells and Mach bands; Empirical evidence, operationalization, and real-world application of Lateral inhibition via horizontal cells and Mach bands
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Lateral inhibition via horizontal cells and Mach bands* (verified via 10-item post-reading MCQ).
+  - **Part 08: M (magnocellular), P (parvocellular), and K (koniocellular) ganglion pathways**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of M (magnocellular), P (parvocellular), and K (koniocellular) ganglion pathways; Empirical evidence, operationalization, and real-world application of M (magnocellular), P (parvocellular), and K (koniocellular) ganglion pathways
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *M (magnocellular), P (parvocellular), and K (koniocellular) ganglion pathways* (verified via 10-item post-reading MCQ).
+  - **Part 09: Optic nerve, optic chiasm decussation, and visual field defects**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Optic nerve, optic chiasm decussation, and visual field defects; Empirical evidence, operationalization, and real-world application of Optic nerve, optic chiasm decussation, and visual field defects
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Optic nerve, optic chiasm decussation, and visual field defects* (verified via 10-item post-reading MCQ).
+  - **Part 10: Lateral Geniculate Nucleus (LGN) six-layered organization**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Lateral Geniculate Nucleus (LGN) six-layered organization; Empirical evidence, operationalization, and real-world application of Lateral Geniculate Nucleus (LGN) six-layered organization
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Lateral Geniculate Nucleus (LGN) six-layered organization* (verified via 10-item post-reading MCQ).
+  - **Part 11: Primary visual cortex (V1 / striate): retinotopy and cortical magnification**
+    - *Topics:* Primary visual cortex (V1 / striate); Applied & methodological implications of primary visual cortex (v1 / striate)
+    - *Subtopics:* retinotopy; cortical magnification
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Primary visual cortex (V1 / striate): retinotopy and cortical magnification* (verified via 10-item post-reading MCQ).
+  - **Part 12: V1 ocular dominance columns, orientation columns, and cytochrome blobs**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of V1 ocular dominance columns, orientation columns, and cytochrome blobs; Empirical evidence, operationalization, and real-world application of V1 ocular dominance columns, orientation columns, and cytochrome blobs
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *V1 ocular dominance columns, orientation columns, and cytochrome blobs* (verified via 10-item post-reading MCQ).
+  - **Part 13: Color vision: Young-Helmholtz trichromacy, Hering opponent-process, V4**
+    - *Topics:* Color vision; Applied & methodological implications of color vision
+    - *Subtopics:* Young-Helmholtz trichromacy; Hering opponent-process; V4
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Color vision: Young-Helmholtz trichromacy, Hering opponent-process, V4* (verified via 10-item post-reading MCQ).
+  - **Part 14: Dorsal ('where/how') stream to posterior parietal cortex**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Dorsal ('where/how') stream to posterior parietal cortex; Empirical evidence, operationalization, and real-world application of Dorsal ('where/how') stream to posterior parietal cortex
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Dorsal ('where/how') stream to posterior parietal cortex* (verified via 10-item post-reading MCQ).
+  - **Part 15: Ventral ('what') stream to inferior temporal cortex**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ventral ('what') stream to inferior temporal cortex; Empirical evidence, operationalization, and real-world application of Ventral ('what') stream to inferior temporal cortex
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ventral ('what') stream to inferior temporal cortex* (verified via 10-item post-reading MCQ).
+  - **Part 16: Specialized extrastriate areas: MT/V5 (motion), FFA (faces), PPA (places)**
+    - *Topics:* Specialized extrastriate areas; Applied & methodological implications of specialized extrastriate areas
+    - *Subtopics:* MT/V5 (motion); FFA (faces); PPA (places)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Specialized extrastriate areas: MT/V5 (motion), FFA (faces), PPA (places)* (verified via 10-item post-reading MCQ).
+  - **Part 17: Visual deficits: blindsight, achromatopsia, akinetopsia, visual agnosia**
+    - *Topics:* Visual deficits; Applied & methodological implications of visual deficits
+    - *Subtopics:* blindsight; achromatopsia; akinetopsia; visual agnosia
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Visual deficits: blindsight, achromatopsia, akinetopsia, visual agnosia* (verified via 10-item post-reading MCQ).
+
+### Unit 9: Auditory, Vestibular, and Chemical Senses
+- **Stage & Progression:** Stage 2 (Systems Organization, Development, and Sensation — Beginner to intermediate / Conceptual Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Auditory, Vestibular, and Chemical Senses* within Biological Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 8 and mastery of earlier Stage 1–2 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Auditory, Vestibular, and Chemical Senses* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world biological psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 8 (where applicable). Feeds directly into Unit 10.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Physical acoustics: frequency (Hz), amplitude (dB), complexity (timbre)**
+    - *Topics:* Physical acoustics; Applied & methodological implications of physical acoustics
+    - *Subtopics:* frequency (Hz); amplitude (dB); complexity (timbre)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Physical acoustics: frequency (Hz), amplitude (dB), complexity (timbre)* (verified via 10-item post-reading MCQ).
+  - **Part 02: Outer ear pinna filtering and middle ear ossicle impedance matching**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Outer ear pinna filtering and middle ear ossicle impedance matching; Empirical evidence, operationalization, and real-world application of Outer ear pinna filtering and middle ear ossicle impedance matching
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Outer ear pinna filtering and middle ear ossicle impedance matching* (verified via 10-item post-reading MCQ).
+  - **Part 03: Cochlea: scala vestibuli, media, tympani, and organ of Corti**
+    - *Topics:* Cochlea; Applied & methodological implications of cochlea
+    - *Subtopics:* scala vestibuli; media; tympani; organ of Corti
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cochlea: scala vestibuli, media, tympani, and organ of Corti* (verified via 10-item post-reading MCQ).
+  - **Part 04: Basilar membrane tonotopic gradient (base high, apex low)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Basilar membrane tonotopic gradient (base high, apex low); Empirical evidence, operationalization, and real-world application of Basilar membrane tonotopic gradient (base high, apex low)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Basilar membrane tonotopic gradient (base high, apex low)* (verified via 10-item post-reading MCQ).
+  - **Part 05: Inner vs. outer hair cell mechanotransduction (tip links, K+ influx)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Inner vs. outer hair cell mechanotransduction (tip links, K+ influx); Empirical evidence, operationalization, and real-world application of Inner vs. outer hair cell mechanotransduction (tip links, K+ influx)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Inner vs. outer hair cell mechanotransduction (tip links, K+ influx)* (verified via 10-item post-reading MCQ).
+  - **Part 06: Place theory vs. frequency/volley theory of pitch coding**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Place theory vs. frequency/volley theory of pitch coding; Empirical evidence, operationalization, and real-world application of Place theory vs. frequency/volley theory of pitch coding
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Place theory vs. frequency/volley theory of pitch coding* (verified via 10-item post-reading MCQ).
+  - **Part 07: Binaural localization: interaural time difference (MSO) and level difference (LSO)**
+    - *Topics:* Binaural localization; Applied & methodological implications of binaural localization
+    - *Subtopics:* interaural time difference (MSO); level difference (LSO)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Binaural localization: interaural time difference (MSO) and level difference (LSO)* (verified via 10-item post-reading MCQ).
+  - **Part 08: Central auditory pathway: cochlear nucleus, superior olive, IC, MGN, A1**
+    - *Topics:* Central auditory pathway; Applied & methodological implications of central auditory pathway
+    - *Subtopics:* cochlear nucleus; superior olive; IC; MGN; A1
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Central auditory pathway: cochlear nucleus, superior olive, IC, MGN, A1* (verified via 10-item post-reading MCQ).
+  - **Part 09: Tonotopic organization and dorsal/ventral auditory streams**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Tonotopic organization and dorsal/ventral auditory streams; Empirical evidence, operationalization, and real-world application of Tonotopic organization and dorsal/ventral auditory streams
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Tonotopic organization and dorsal/ventral auditory streams* (verified via 10-item post-reading MCQ).
+  - **Part 10: Conductive vs. sensorineural hearing loss and cochlear implants**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Conductive vs. sensorineural hearing loss and cochlear implants; Empirical evidence, operationalization, and real-world application of Conductive vs. sensorineural hearing loss and cochlear implants
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Conductive vs. sensorineural hearing loss and cochlear implants* (verified via 10-item post-reading MCQ).
+  - **Part 11: Vestibular apparatus: semicircular canals (angular) and otoliths (linear)**
+    - *Topics:* Vestibular apparatus; Applied & methodological implications of vestibular apparatus
+    - *Subtopics:* semicircular canals (angular); otoliths (linear)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Vestibular apparatus: semicircular canals (angular) and otoliths (linear)* (verified via 10-item post-reading MCQ).
+  - **Part 12: Vestibulo-ocular reflex (VOR) and motion sickness**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Vestibulo-ocular reflex (VOR) and motion sickness; Empirical evidence, operationalization, and real-world application of Vestibulo-ocular reflex (VOR) and motion sickness
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Vestibulo-ocular reflex (VOR) and motion sickness* (verified via 10-item post-reading MCQ).
+  - **Part 13: Olfactory epithelium, GPCR odorant receptors, combinatorial coding**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Olfactory epithelium, GPCR odorant receptors, combinatorial coding; Empirical evidence, operationalization, and real-world application of Olfactory epithelium, GPCR odorant receptors, combinatorial coding
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Olfactory epithelium, GPCR odorant receptors, combinatorial coding* (verified via 10-item post-reading MCQ).
+  - **Part 14: Olfactory bulb glomeruli, mitral cells, and direct piriform/amygdala projections**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Olfactory bulb glomeruli, mitral cells, and direct piriform/amygdala projections; Empirical evidence, operationalization, and real-world application of Olfactory bulb glomeruli, mitral cells, and direct piriform/amygdala projections
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Olfactory bulb glomeruli, mitral cells, and direct piriform/amygdala projections* (verified via 10-item post-reading MCQ).
+  - **Part 15: Gustatory papillae and taste buds: sweet, umami, bitter, salty, sour**
+    - *Topics:* Gustatory papillae and taste buds; Applied & methodological implications of gustatory papillae and taste buds
+    - *Subtopics:* sweet; umami; bitter; salty; sour
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Gustatory papillae and taste buds: sweet, umami, bitter, salty, sour* (verified via 10-item post-reading MCQ).
+  - **Part 16: Central taste pathway: nucleus of solitary tract, VPM, anterior insula**
+    - *Topics:* Central taste pathway; Applied & methodological implications of central taste pathway
+    - *Subtopics:* nucleus of solitary tract; VPM; anterior insula
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Central taste pathway: nucleus of solitary tract, VPM, anterior insula* (verified via 10-item post-reading MCQ).
+  - **Part 17: Anosmia, ageusia, and flavor integration in orbitofrontal cortex**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Anosmia, ageusia, and flavor integration in orbitofrontal cortex; Empirical evidence, operationalization, and real-world application of Anosmia, ageusia, and flavor integration in orbitofrontal cortex
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Anosmia, ageusia, and flavor integration in orbitofrontal cortex* (verified via 10-item post-reading MCQ).
+
+### Unit 10: Somatosensory System and Pain
+- **Stage & Progression:** Stage 2 (Systems Organization, Development, and Sensation — Beginner to intermediate / Conceptual Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Somatosensory System and Pain* within Biological Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 9 and mastery of earlier Stage 1–2 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Somatosensory System and Pain* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world biological psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 9 (where applicable). Feeds directly into Unit 11.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Cutaneous mechanoreceptors: Meissner, Merkel, Pacinian, Ruffini**
+    - *Topics:* Cutaneous mechanoreceptors; Applied & methodological implications of cutaneous mechanoreceptors
+    - *Subtopics:* Meissner; Merkel; Pacinian; Ruffini
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cutaneous mechanoreceptors: Meissner, Merkel, Pacinian, Ruffini* (verified via 10-item post-reading MCQ).
+  - **Part 02: Slowly adapting vs. rapidly adapting receptor properties**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Slowly adapting vs. rapidly adapting receptor properties; Empirical evidence, operationalization, and real-world application of Slowly adapting vs. rapidly adapting receptor properties
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Slowly adapting vs. rapidly adapting receptor properties* (verified via 10-item post-reading MCQ).
+  - **Part 03: Thermoreceptors (TRP channels) and proprioceptors (spindles, GTOs)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Thermoreceptors (TRP channels) and proprioceptors (spindles, GTOs); Empirical evidence, operationalization, and real-world application of Thermoreceptors (TRP channels) and proprioceptors (spindles, GTOs)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Thermoreceptors (TRP channels) and proprioceptors (spindles, GTOs)* (verified via 10-item post-reading MCQ).
+  - **Part 04: Dermatomes and peripheral nerve territories**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Dermatomes and peripheral nerve territories; Empirical evidence, operationalization, and real-world application of Dermatomes and peripheral nerve territories
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Dermatomes and peripheral nerve territories* (verified via 10-item post-reading MCQ).
+  - **Part 05: Dorsal column–medial lemniscal pathway (fine touch, vibration, proprioception)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Dorsal column–medial lemniscal pathway (fine touch, vibration, proprioception); Empirical evidence, operationalization, and real-world application of Dorsal column–medial lemniscal pathway (fine touch, vibration, proprioception)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Dorsal column–medial lemniscal pathway (fine touch, vibration, proprioception)* (verified via 10-item post-reading MCQ).
+  - **Part 06: Anterolateral / spinothalamic tract (pain, temperature, crude touch)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Anterolateral / spinothalamic tract (pain, temperature, crude touch); Empirical evidence, operationalization, and real-world application of Anterolateral / spinothalamic tract (pain, temperature, crude touch)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Anterolateral / spinothalamic tract (pain, temperature, crude touch)* (verified via 10-item post-reading MCQ).
+  - **Part 07: Thalamic VPL/VPM relays to primary somatosensory cortex (S1)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Thalamic VPL/VPM relays to primary somatosensory cortex (S1); Empirical evidence, operationalization, and real-world application of Thalamic VPL/VPM relays to primary somatosensory cortex (S1)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Thalamic VPL/VPM relays to primary somatosensory cortex (S1)* (verified via 10-item post-reading MCQ).
+  - **Part 08: Somatotopic homunculus in S1 and experience-dependent reorganization**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Somatotopic homunculus in S1 and experience-dependent reorganization; Empirical evidence, operationalization, and real-world application of Somatotopic homunculus in S1 and experience-dependent reorganization
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Somatotopic homunculus in S1 and experience-dependent reorganization* (verified via 10-item post-reading MCQ).
+  - **Part 09: Posterior parietal cortex (S2/PPC) and tactile agnosia (astereognosis)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Posterior parietal cortex (S2/PPC) and tactile agnosia (astereognosis); Empirical evidence, operationalization, and real-world application of Posterior parietal cortex (S2/PPC) and tactile agnosia (astereognosis)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Posterior parietal cortex (S2/PPC) and tactile agnosia (astereognosis)* (verified via 10-item post-reading MCQ).
+  - **Part 10: Nociceptors: A-delta (fast sharp) vs. C-fibers (slow dull)**
+    - *Topics:* Nociceptors; Applied & methodological implications of nociceptors
+    - *Subtopics:* A-delta (fast sharp); . C-fibers (slow dull)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Nociceptors: A-delta (fast sharp) vs. C-fibers (slow dull)* (verified via 10-item post-reading MCQ).
+  - **Part 11: Sensory-discriminative (S1) vs. affective-motivational (ACC, insula) pain**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Sensory-discriminative (S1) vs. affective-motivational (ACC, insula) pain; Empirical evidence, operationalization, and real-world application of Sensory-discriminative (S1) vs. affective-motivational (ACC, insula) pain
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sensory-discriminative (S1) vs. affective-motivational (ACC, insula) pain* (verified via 10-item post-reading MCQ).
+  - **Part 12: Melzack and Wall's Gate Control Theory of pain**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Melzack and Wall's Gate Control Theory of pain; Empirical evidence, operationalization, and real-world application of Melzack and Wall's Gate Control Theory of pain
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Melzack and Wall's Gate Control Theory of pain* (verified via 10-item post-reading MCQ).
+  - **Part 13: Descending pain analgesia: PAG -> RVM -> dorsal horn enkephalins**
+    - *Topics:* Descending pain analgesia; Applied & methodological implications of descending pain analgesia
+    - *Subtopics:* PAG -> RVM -> dorsal horn enkephalins; Empirical evidence and boundary conditions of descending pain analgesia
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Descending pain analgesia: PAG -> RVM -> dorsal horn enkephalins* (verified via 10-item post-reading MCQ).
+  - **Part 14: Endogenous opioids and endocannabinoid pain modulation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Endogenous opioids and endocannabinoid pain modulation; Empirical evidence, operationalization, and real-world application of Endogenous opioids and endocannabinoid pain modulation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Endogenous opioids and endocannabinoid pain modulation* (verified via 10-item post-reading MCQ).
+  - **Part 15: Neuropathic pain, wind-up, and central sensitization**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Neuropathic pain, wind-up, and central sensitization; Empirical evidence, operationalization, and real-world application of Neuropathic pain, wind-up, and central sensitization
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Neuropathic pain, wind-up, and central sensitization* (verified via 10-item post-reading MCQ).
+  - **Part 16: Phantom limb pain and mirror box therapy**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Phantom limb pain and mirror box therapy; Empirical evidence, operationalization, and real-world application of Phantom limb pain and mirror box therapy
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Phantom limb pain and mirror box therapy* (verified via 10-item post-reading MCQ).
+  - **Part 17: Placebo analgesia and congenital insensitivity to pain (SCN9A)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Placebo analgesia and congenital insensitivity to pain (SCN9A); Empirical evidence, operationalization, and real-world application of Placebo analgesia and congenital insensitivity to pain (SCN9A)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Placebo analgesia and congenital insensitivity to pain (SCN9A)* (verified via 10-item post-reading MCQ).
+
+### Unit 11: Motor Control: Muscle to Basal Ganglia and Cerebellum
+- **Stage & Progression:** Stage 3 (Motor Control, Homeostasis, and Biological Rhythms — Intermediate / Technical Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Motor Control: Muscle to Basal Ganglia and Cerebellum* within Biological Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 10 and mastery of earlier Stage 2–3 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Motor Control: Muscle to Basal Ganglia and Cerebellum* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world biological psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 10 (where applicable). Feeds directly into Unit 12.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Skeletal muscle sarcomere, actin-myosin sliding filament, Ca2+**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Skeletal muscle sarcomere, actin-myosin sliding filament, Ca2+; Empirical evidence, operationalization, and real-world application of Skeletal muscle sarcomere, actin-myosin sliding filament, Ca2+
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Skeletal muscle sarcomere, actin-myosin sliding filament, Ca2+* (verified via 10-item post-reading MCQ).
+  - **Part 02: Neuromuscular junction: nicotinic ACh and endplate potential**
+    - *Topics:* Neuromuscular junction; Applied & methodological implications of neuromuscular junction
+    - *Subtopics:* nicotinic ACh; endplate potential
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Neuromuscular junction: nicotinic ACh and endplate potential* (verified via 10-item post-reading MCQ).
+  - **Part 03: Alpha motor neurons, motor units, and Henneman's size principle**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Alpha motor neurons, motor units, and Henneman's size principle; Empirical evidence, operationalization, and real-world application of Alpha motor neurons, motor units, and Henneman's size principle
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Alpha motor neurons, motor units, and Henneman's size principle* (verified via 10-item post-reading MCQ).
+  - **Part 04: Gamma motor neurons and muscle spindle sensitivity adjustment**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Gamma motor neurons and muscle spindle sensitivity adjustment; Empirical evidence, operationalization, and real-world application of Gamma motor neurons and muscle spindle sensitivity adjustment
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Gamma motor neurons and muscle spindle sensitivity adjustment* (verified via 10-item post-reading MCQ).
+  - **Part 05: Spinal reflexes: monosynaptic stretch reflex and Golgi tendon inverse**
+    - *Topics:* Spinal reflexes; Applied & methodological implications of spinal reflexes
+    - *Subtopics:* monosynaptic stretch reflex; Golgi tendon inverse
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Spinal reflexes: monosynaptic stretch reflex and Golgi tendon inverse* (verified via 10-item post-reading MCQ).
+  - **Part 06: Polysynaptic flexor withdrawal and crossed-extensor reflexes**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Polysynaptic flexor withdrawal and crossed-extensor reflexes; Empirical evidence, operationalization, and real-world application of Polysynaptic flexor withdrawal and crossed-extensor reflexes
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Polysynaptic flexor withdrawal and crossed-extensor reflexes* (verified via 10-item post-reading MCQ).
+  - **Part 07: Spinal central pattern generators (CPGs) for rhythmic locomotion**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Spinal central pattern generators (CPGs) for rhythmic locomotion; Empirical evidence, operationalization, and real-world application of Spinal central pattern generators (CPGs) for rhythmic locomotion
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Spinal central pattern generators (CPGs) for rhythmic locomotion* (verified via 10-item post-reading MCQ).
+  - **Part 08: Primary motor cortex (M1), Betz cells, and motor homunculus**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Primary motor cortex (M1), Betz cells, and motor homunculus; Empirical evidence, operationalization, and real-world application of Primary motor cortex (M1), Betz cells, and motor homunculus
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Primary motor cortex (M1), Betz cells, and motor homunculus* (verified via 10-item post-reading MCQ).
+  - **Part 09: Population vector coding of movement direction (Georgopoulos)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Population vector coding of movement direction (Georgopoulos); Empirical evidence, operationalization, and real-world application of Population vector coding of movement direction (Georgopoulos)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Population vector coding of movement direction (Georgopoulos)* (verified via 10-item post-reading MCQ).
+  - **Part 10: Premotor cortex, supplementary motor area (SMA), and motor planning**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Premotor cortex, supplementary motor area (SMA), and motor planning; Empirical evidence, operationalization, and real-world application of Premotor cortex, supplementary motor area (SMA), and motor planning
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Premotor cortex, supplementary motor area (SMA), and motor planning* (verified via 10-item post-reading MCQ).
+  - **Part 11: Mirror neurons in macaque F5 and human homologs**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Mirror neurons in macaque F5 and human homologs; Empirical evidence, operationalization, and real-world application of Mirror neurons in macaque F5 and human homologs
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mirror neurons in macaque F5 and human homologs* (verified via 10-item post-reading MCQ).
+  - **Part 12: Lateral corticospinal (pyramidal) vs. ventromedial brainstem tracts**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Lateral corticospinal (pyramidal) vs. ventromedial brainstem tracts; Empirical evidence, operationalization, and real-world application of Lateral corticospinal (pyramidal) vs. ventromedial brainstem tracts
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Lateral corticospinal (pyramidal) vs. ventromedial brainstem tracts* (verified via 10-item post-reading MCQ).
+  - **Part 13: Basal ganglia direct ('go') vs. indirect ('no-go') pathways**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Basal ganglia direct ('go') vs. indirect ('no-go') pathways; Empirical evidence, operationalization, and real-world application of Basal ganglia direct ('go') vs. indirect ('no-go') pathways
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Basal ganglia direct ('go') vs. indirect ('no-go') pathways* (verified via 10-item post-reading MCQ).
+  - **Part 14: Parkinson's disease (nigrostriatal loss) and L-DOPA / DBS**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Parkinson's disease (nigrostriatal loss) and L-DOPA / DBS; Empirical evidence, operationalization, and real-world application of Parkinson's disease (nigrostriatal loss) and L-DOPA / DBS
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Parkinson's disease (nigrostriatal loss) and L-DOPA / DBS* (verified via 10-item post-reading MCQ).
+  - **Part 15: Huntington's disease (indirect pathway degeneration) and chorea**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Huntington's disease (indirect pathway degeneration) and chorea; Empirical evidence, operationalization, and real-world application of Huntington's disease (indirect pathway degeneration) and chorea
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Huntington's disease (indirect pathway degeneration) and chorea* (verified via 10-item post-reading MCQ).
+  - **Part 16: Cerebellar microcircuitry: mossy/climbing fibers, granule, Purkinje cells**
+    - *Topics:* Cerebellar microcircuitry; Applied & methodological implications of cerebellar microcircuitry
+    - *Subtopics:* mossy/climbing fibers; granule; Purkinje cells
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cerebellar microcircuitry: mossy/climbing fibers, granule, Purkinje cells* (verified via 10-item post-reading MCQ).
+  - **Part 17: Motor apraxia, cerebellar ataxia, and eyeblink motor learning**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Motor apraxia, cerebellar ataxia, and eyeblink motor learning; Empirical evidence, operationalization, and real-world application of Motor apraxia, cerebellar ataxia, and eyeblink motor learning
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Motor apraxia, cerebellar ataxia, and eyeblink motor learning* (verified via 10-item post-reading MCQ).
+
+### Unit 12: Neuroendocrinology and Stress Physiology
+- **Stage & Progression:** Stage 3 (Motor Control, Homeostasis, and Biological Rhythms — Intermediate / Technical Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Neuroendocrinology and Stress Physiology* within Biological Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 11 and mastery of earlier Stage 2–3 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Neuroendocrinology and Stress Physiology* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world biological psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 11 (where applicable). Feeds directly into Unit 13.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Endocrine vs. paracrine vs. synaptic signaling**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Endocrine vs. paracrine vs. synaptic signaling; Empirical evidence, operationalization, and real-world application of Endocrine vs. paracrine vs. synaptic signaling
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Endocrine vs. paracrine vs. synaptic signaling* (verified via 10-item post-reading MCQ).
+  - **Part 02: Steroid/thyroid (intracellular) vs. peptide/monoamine (membrane) hormones**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Steroid/thyroid (intracellular) vs. peptide/monoamine (membrane) hormones; Empirical evidence, operationalization, and real-world application of Steroid/thyroid (intracellular) vs. peptide/monoamine (membrane) hormones
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Steroid/thyroid (intracellular) vs. peptide/monoamine (membrane) hormones* (verified via 10-item post-reading MCQ).
+  - **Part 03: Posterior pituitary: magnocellular oxytocin and vasopressin (ADH)**
+    - *Topics:* Posterior pituitary; Applied & methodological implications of posterior pituitary
+    - *Subtopics:* magnocellular oxytocin; vasopressin (ADH)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Posterior pituitary: magnocellular oxytocin and vasopressin (ADH)* (verified via 10-item post-reading MCQ).
+  - **Part 04: Anterior pituitary: hypothalamic releasing/inhibiting portal hormones**
+    - *Topics:* Anterior pituitary; Applied & methodological implications of anterior pituitary
+    - *Subtopics:* hypothalamic releasing/inhibiting portal hormones; Empirical evidence and boundary conditions of anterior pituitary
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Anterior pituitary: hypothalamic releasing/inhibiting portal hormones* (verified via 10-item post-reading MCQ).
+  - **Part 05: Thyroid, adrenal cortex, and gonadal negative feedback loops**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Thyroid, adrenal cortex, and gonadal negative feedback loops; Empirical evidence, operationalization, and real-world application of Thyroid, adrenal cortex, and gonadal negative feedback loops
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Thyroid, adrenal cortex, and gonadal negative feedback loops* (verified via 10-item post-reading MCQ).
+  - **Part 06: Sympathetic-adrenomedullary (SAM) axis: epinephrine and norepinephrine**
+    - *Topics:* Sympathetic-adrenomedullary (SAM) axis; Applied & methodological implications of sympathetic-adrenomedullary (sam) axis
+    - *Subtopics:* epinephrine; norepinephrine
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sympathetic-adrenomedullary (SAM) axis: epinephrine and norepinephrine* (verified via 10-item post-reading MCQ).
+  - **Part 07: HPA axis: PVN CRH -> anterior pituitary ACTH -> adrenal cortisol**
+    - *Topics:* HPA axis; Applied & methodological implications of hpa axis
+    - *Subtopics:* PVN CRH -> anterior pituitary ACTH -> adrenal cortisol; Empirical evidence and boundary conditions of hpa axis
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *HPA axis: PVN CRH -> anterior pituitary ACTH -> adrenal cortisol* (verified via 10-item post-reading MCQ).
+  - **Part 08: Glucocorticoid receptors (MR high-affinity vs. GR low-affinity)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Glucocorticoid receptors (MR high-affinity vs. GR low-affinity); Empirical evidence, operationalization, and real-world application of Glucocorticoid receptors (MR high-affinity vs. GR low-affinity)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Glucocorticoid receptors (MR high-affinity vs. GR low-affinity)* (verified via 10-item post-reading MCQ).
+  - **Part 09: Acute adaptive stress response vs. chronic stress wear-and-tear**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Acute adaptive stress response vs. chronic stress wear-and-tear; Empirical evidence, operationalization, and real-world application of Acute adaptive stress response vs. chronic stress wear-and-tear
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Acute adaptive stress response vs. chronic stress wear-and-tear* (verified via 10-item post-reading MCQ).
+  - **Part 10: Allostasis and allostatic load (McEwen)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Allostasis and allostatic load (McEwen); Empirical evidence, operationalization, and real-world application of Allostasis and allostatic load (McEwen)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Allostasis and allostatic load (McEwen)* (verified via 10-item post-reading MCQ).
+  - **Part 11: Chronic stress dendritic retraction in hippocampal CA3 and mPFC**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Chronic stress dendritic retraction in hippocampal CA3 and mPFC; Empirical evidence, operationalization, and real-world application of Chronic stress dendritic retraction in hippocampal CA3 and mPFC
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Chronic stress dendritic retraction in hippocampal CA3 and mPFC* (verified via 10-item post-reading MCQ).
+  - **Part 12: Chronic stress dendritic hypertrophy in basolateral amygdala**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Chronic stress dendritic hypertrophy in basolateral amygdala; Empirical evidence, operationalization, and real-world application of Chronic stress dendritic hypertrophy in basolateral amygdala
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Chronic stress dendritic hypertrophy in basolateral amygdala* (verified via 10-item post-reading MCQ).
+  - **Part 13: Glucocorticoid neurotoxicity cascade and neurogenesis suppression**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Glucocorticoid neurotoxicity cascade and neurogenesis suppression; Empirical evidence, operationalization, and real-world application of Glucocorticoid neurotoxicity cascade and neurogenesis suppression
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Glucocorticoid neurotoxicity cascade and neurogenesis suppression* (verified via 10-item post-reading MCQ).
+  - **Part 14: Psychoneuroimmunology: pro-inflammatory cytokines (IL-1β, IL-6, TNF-α)**
+    - *Topics:* Psychoneuroimmunology; Applied & methodological implications of psychoneuroimmunology
+    - *Subtopics:* pro-inflammatory cytokines (IL-1β; IL-6; TNF-α)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Psychoneuroimmunology: pro-inflammatory cytokines (IL-1β, IL-6, TNF-α)* (verified via 10-item post-reading MCQ).
+  - **Part 15: Vagal afferent signaling and sickness behavior**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Vagal afferent signaling and sickness behavior; Empirical evidence, operationalization, and real-world application of Vagal afferent signaling and sickness behavior
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Vagal afferent signaling and sickness behavior* (verified via 10-item post-reading MCQ).
+  - **Part 16: Early life adversity and epigenetic programming of GR expression**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Early life adversity and epigenetic programming of GR expression; Empirical evidence, operationalization, and real-world application of Early life adversity and epigenetic programming of GR expression
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Early life adversity and epigenetic programming of GR expression* (verified via 10-item post-reading MCQ).
+  - **Part 17: Neuroendocrine profiles in MDD (hypercortisolemia) vs. PTSD (hypocortisolemia)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Neuroendocrine profiles in MDD (hypercortisolemia) vs. PTSD (hypocortisolemia); Empirical evidence, operationalization, and real-world application of Neuroendocrine profiles in MDD (hypercortisolemia) vs. PTSD (hypocortisolemia)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Neuroendocrine profiles in MDD (hypercortisolemia) vs. PTSD (hypocortisolemia)* (verified via 10-item post-reading MCQ).
+
+### Unit 13: Homeostasis: Hunger, Thirst, and Thermoregulation
+- **Stage & Progression:** Stage 3 (Motor Control, Homeostasis, and Biological Rhythms — Intermediate / Technical Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Homeostasis: Hunger, Thirst, and Thermoregulation* within Biological Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 12 and mastery of earlier Stage 2–3 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Homeostasis: Hunger, Thirst, and Thermoregulation* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world biological psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 12 (where applicable). Feeds directly into Unit 14.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Homeostasis, set-point vs. settling-point models**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Homeostasis, set-point vs. settling-point models; Empirical evidence, operationalization, and real-world application of Homeostasis, set-point vs. settling-point models
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Homeostasis, set-point vs. settling-point models* (verified via 10-item post-reading MCQ).
+  - **Part 02: Digestion phases: cephalic, gastric, intestinal, and nutrient storage**
+    - *Topics:* Digestion phases; Applied & methodological implications of digestion phases
+    - *Subtopics:* cephalic; gastric; intestinal; nutrient storage
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Digestion phases: cephalic, gastric, intestinal, and nutrient storage* (verified via 10-item post-reading MCQ).
+  - **Part 03: Short-term satiety signals: gastric distension, vagus, CCK, PYY, GLP-1**
+    - *Topics:* Short-term satiety signals; Applied & methodological implications of short-term satiety signals
+    - *Subtopics:* gastric distension; vagus; CCK; PYY; GLP-1
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Short-term satiety signals: gastric distension, vagus, CCK, PYY, GLP-1* (verified via 10-item post-reading MCQ).
+  - **Part 04: Long-term adiposity signals: leptin and insulin**
+    - *Topics:* Long-term adiposity signals; Applied & methodological implications of long-term adiposity signals
+    - *Subtopics:* leptin; insulin
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Long-term adiposity signals: leptin and insulin* (verified via 10-item post-reading MCQ).
+  - **Part 05: Ghrelin from stomach as an orexigenic hunger hormone**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ghrelin from stomach as an orexigenic hunger hormone; Empirical evidence, operationalization, and real-world application of Ghrelin from stomach as an orexigenic hunger hormone
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ghrelin from stomach as an orexigenic hunger hormone* (verified via 10-item post-reading MCQ).
+  - **Part 06: Arcuate nucleus of hypothalamus: NPY/AgRP vs. POMC/CART neurons**
+    - *Topics:* Arcuate nucleus of hypothalamus; Applied & methodological implications of arcuate nucleus of hypothalamus
+    - *Subtopics:* NPY/AgRP; . POMC/CART neurons
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Arcuate nucleus of hypothalamus: NPY/AgRP vs. POMC/CART neurons* (verified via 10-item post-reading MCQ).
+  - **Part 07: Melanocortin (MC4R) pathway to paraventricular and lateral hypothalamus**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Melanocortin (MC4R) pathway to paraventricular and lateral hypothalamus; Empirical evidence, operationalization, and real-world application of Melanocortin (MC4R) pathway to paraventricular and lateral hypothalamus
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Melanocortin (MC4R) pathway to paraventricular and lateral hypothalamus* (verified via 10-item post-reading MCQ).
+  - **Part 08: Lateral hypothalamus (orexin/MCH) vs. ventromedial hypothalamus**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Lateral hypothalamus (orexin/MCH) vs. ventromedial hypothalamus; Empirical evidence, operationalization, and real-world application of Lateral hypothalamus (orexin/MCH) vs. ventromedial hypothalamus
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Lateral hypothalamus (orexin/MCH) vs. ventromedial hypothalamus* (verified via 10-item post-reading MCQ).
+  - **Part 09: Hedonic eating: mesolimbic dopamine and opioid reward interactions**
+    - *Topics:* Hedonic eating; Applied & methodological implications of hedonic eating
+    - *Subtopics:* mesolimbic dopamine; opioid reward interactions
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Hedonic eating: mesolimbic dopamine and opioid reward interactions* (verified via 10-item post-reading MCQ).
+  - **Part 10: Osmometric thirst: OVLT/SFO osmoreceptors and ADH release**
+    - *Topics:* Osmometric thirst; Applied & methodological implications of osmometric thirst
+    - *Subtopics:* OVLT/SFO osmoreceptors; ADH release
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Osmometric thirst: OVLT/SFO osmoreceptors and ADH release* (verified via 10-item post-reading MCQ).
+  - **Part 11: Volumetric thirst: baroreceptors and renin-angiotensin II system**
+    - *Topics:* Volumetric thirst; Applied & methodological implications of volumetric thirst
+    - *Subtopics:* baroreceptors; renin-angiotensin II system
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Volumetric thirst: baroreceptors and renin-angiotensin II system* (verified via 10-item post-reading MCQ).
+  - **Part 12: Endotherms vs. ectotherms and metabolic heat balance**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Endotherms vs. ectotherms and metabolic heat balance; Empirical evidence, operationalization, and real-world application of Endotherms vs. ectotherms and metabolic heat balance
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Endotherms vs. ectotherms and metabolic heat balance* (verified via 10-item post-reading MCQ).
+  - **Part 13: Preoptic area / anterior hypothalamus (POA/AH) thermoregulation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Preoptic area / anterior hypothalamus (POA/AH) thermoregulation; Empirical evidence, operationalization, and real-world application of Preoptic area / anterior hypothalamus (POA/AH) thermoregulation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Preoptic area / anterior hypothalamus (POA/AH) thermoregulation* (verified via 10-item post-reading MCQ).
+  - **Part 14: Behavioral and autonomic thermoregulatory effectors**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Behavioral and autonomic thermoregulatory effectors; Empirical evidence, operationalization, and real-world application of Behavioral and autonomic thermoregulatory effectors
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Behavioral and autonomic thermoregulatory effectors* (verified via 10-item post-reading MCQ).
+  - **Part 15: Fever pathophysiology: PGE2 resetting hypothalamic set-point**
+    - *Topics:* Fever pathophysiology; Applied & methodological implications of fever pathophysiology
+    - *Subtopics:* PGE2 resetting hypothalamic set-point; Empirical evidence and boundary conditions of fever pathophysiology
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Fever pathophysiology: PGE2 resetting hypothalamic set-point* (verified via 10-item post-reading MCQ).
+  - **Part 16: Obesity neurobiology, leptin resistance, and GLP-1 agonist mechanisms**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Obesity neurobiology, leptin resistance, and GLP-1 agonist mechanisms; Empirical evidence, operationalization, and real-world application of Obesity neurobiology, leptin resistance, and GLP-1 agonist mechanisms
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Obesity neurobiology, leptin resistance, and GLP-1 agonist mechanisms* (verified via 10-item post-reading MCQ).
+  - **Part 17: Anorexia nervosa, bulimia, and Prader-Willi syndrome neurobiology**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Anorexia nervosa, bulimia, and Prader-Willi syndrome neurobiology; Empirical evidence, operationalization, and real-world application of Anorexia nervosa, bulimia, and Prader-Willi syndrome neurobiology
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Anorexia nervosa, bulimia, and Prader-Willi syndrome neurobiology* (verified via 10-item post-reading MCQ).
+
+### Unit 14: Biological Rhythms and Sleep Neurobiology
+- **Stage & Progression:** Stage 3 (Motor Control, Homeostasis, and Biological Rhythms — Intermediate / Technical Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Biological Rhythms and Sleep Neurobiology* within Biological Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 13 and mastery of earlier Stage 2–3 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Biological Rhythms and Sleep Neurobiology* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world biological psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 13 (where applicable). Feeds directly into Unit 15.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Endogenous circadian rhythms and zeitgebers (light, temperature, social)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Endogenous circadian rhythms and zeitgebers (light, temperature, social); Empirical evidence, operationalization, and real-world application of Endogenous circadian rhythms and zeitgebers (light, temperature, social)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Endogenous circadian rhythms and zeitgebers (light, temperature, social)* (verified via 10-item post-reading MCQ).
+  - **Part 02: Suprachiasmatic nucleus (SCN) lesion and transplant proof**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Suprachiasmatic nucleus (SCN) lesion and transplant proof; Empirical evidence, operationalization, and real-world application of Suprachiasmatic nucleus (SCN) lesion and transplant proof
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Suprachiasmatic nucleus (SCN) lesion and transplant proof* (verified via 10-item post-reading MCQ).
+  - **Part 03: Retinohypothalamic tract and melanopsin ipRGCs**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Retinohypothalamic tract and melanopsin ipRGCs; Empirical evidence, operationalization, and real-world application of Retinohypothalamic tract and melanopsin ipRGCs
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Retinohypothalamic tract and melanopsin ipRGCs* (verified via 10-item post-reading MCQ).
+  - **Part 04: Molecular circadian clock: CLOCK/BMAL1 and PER/CRY feedback loop**
+    - *Topics:* Molecular circadian clock; Applied & methodological implications of molecular circadian clock
+    - *Subtopics:* CLOCK/BMAL1; PER/CRY feedback loop
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Molecular circadian clock: CLOCK/BMAL1 and PER/CRY feedback loop* (verified via 10-item post-reading MCQ).
+  - **Part 05: Pineal gland melatonin synthesis and dim-light onset**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Pineal gland melatonin synthesis and dim-light onset; Empirical evidence, operationalization, and real-world application of Pineal gland melatonin synthesis and dim-light onset
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Pineal gland melatonin synthesis and dim-light onset* (verified via 10-item post-reading MCQ).
+  - **Part 06: Polysomnography: EEG, EOG, EMG across sleep stages**
+    - *Topics:* Polysomnography; Applied & methodological implications of polysomnography
+    - *Subtopics:* EEG; EOG; EMG across sleep stages
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Polysomnography: EEG, EOG, EMG across sleep stages* (verified via 10-item post-reading MCQ).
+  - **Part 07: NREM stages: N1 (theta), N2 (sleep spindles, K-complexes), N3 (delta SWS)**
+    - *Topics:* NREM stages; Applied & methodological implications of nrem stages
+    - *Subtopics:* N1 (theta); N2 (sleep spindles; K-complexes); N3 (delta SWS)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *NREM stages: N1 (theta), N2 (sleep spindles, K-complexes), N3 (delta SWS)* (verified via 10-item post-reading MCQ).
+  - **Part 08: REM sleep: desynchronized EEG, rapid eye movements, muscle atonia, PGO waves**
+    - *Topics:* REM sleep; Applied & methodological implications of rem sleep
+    - *Subtopics:* desynchronized EEG; rapid eye movements; muscle atonia; PGO waves
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *REM sleep: desynchronized EEG, rapid eye movements, muscle atonia, PGO waves* (verified via 10-item post-reading MCQ).
+  - **Part 09: Ultradian 90-minute NREM-REM cycles across the night**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ultradian 90-minute NREM-REM cycles across the night; Empirical evidence, operationalization, and real-world application of Ultradian 90-minute NREM-REM cycles across the night
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ultradian 90-minute NREM-REM cycles across the night* (verified via 10-item post-reading MCQ).
+  - **Part 10: Two-process model of sleep regulation: Process S (adenosine) + Process C**
+    - *Topics:* Two-process model of sleep regulation; Applied & methodological implications of two-process model of sleep regulation
+    - *Subtopics:* Process S (adenosine) + Process C; Empirical evidence and boundary conditions of two-process model of sleep regulation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Two-process model of sleep regulation: Process S (adenosine) + Process C* (verified via 10-item post-reading MCQ).
+  - **Part 11: Ascending arousal systems: monoamines, ACh, histamine, orexin**
+    - *Topics:* Ascending arousal systems; Applied & methodological implications of ascending arousal systems
+    - *Subtopics:* monoamines; ACh; histamine; orexin
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ascending arousal systems: monoamines, ACh, histamine, orexin* (verified via 10-item post-reading MCQ).
+  - **Part 12: Flip-flop switch: VLPO (GABA/galanin) vs. arousal nuclei**
+    - *Topics:* Flip-flop switch; Applied & methodological implications of flip-flop switch
+    - *Subtopics:* VLPO (GABA/galanin); . arousal nuclei
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Flip-flop switch: VLPO (GABA/galanin) vs. arousal nuclei* (verified via 10-item post-reading MCQ).
+  - **Part 13: REM-on (SLD/subcoeruleus) and REM-off (vlPAG/LPT) brainstem switch**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of REM-on (SLD/subcoeruleus) and REM-off (vlPAG/LPT) brainstem switch; Empirical evidence, operationalization, and real-world application of REM-on (SLD/subcoeruleus) and REM-off (vlPAG/LPT) brainstem switch
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *REM-on (SLD/subcoeruleus) and REM-off (vlPAG/LPT) brainstem switch* (verified via 10-item post-reading MCQ).
+  - **Part 14: Glymphatic waste clearance during slow-wave sleep**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Glymphatic waste clearance during slow-wave sleep; Empirical evidence, operationalization, and real-world application of Glymphatic waste clearance during slow-wave sleep
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Glymphatic waste clearance during slow-wave sleep* (verified via 10-item post-reading MCQ).
+  - **Part 15: Sleep-dependent memory consolidation and synaptic homeostasis (SHY)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Sleep-dependent memory consolidation and synaptic homeostasis (SHY); Empirical evidence, operationalization, and real-world application of Sleep-dependent memory consolidation and synaptic homeostasis (SHY)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sleep-dependent memory consolidation and synaptic homeostasis (SHY)* (verified via 10-item post-reading MCQ).
+  - **Part 16: Insomnia, sleep apnea, and narcolepsy with cataplexy (orexin loss)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Insomnia, sleep apnea, and narcolepsy with cataplexy (orexin loss); Empirical evidence, operationalization, and real-world application of Insomnia, sleep apnea, and narcolepsy with cataplexy (orexin loss)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Insomnia, sleep apnea, and narcolepsy with cataplexy (orexin loss)* (verified via 10-item post-reading MCQ).
+  - **Part 17: REM sleep behavior disorder (RBD) and circadian rhythm disorders**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of REM sleep behavior disorder (RBD) and circadian rhythm disorders; Empirical evidence, operationalization, and real-world application of REM sleep behavior disorder (RBD) and circadian rhythm disorders
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *REM sleep behavior disorder (RBD) and circadian rhythm disorders* (verified via 10-item post-reading MCQ).
+
+### Unit 15: Sex, Hormones, and Reproductive Neurobiology
+- **Stage & Progression:** Stage 3 (Motor Control, Homeostasis, and Biological Rhythms — Intermediate / Technical Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Sex, Hormones, and Reproductive Neurobiology* within Biological Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 14 and mastery of earlier Stage 2–3 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Sex, Hormones, and Reproductive Neurobiology* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world biological psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 14 (where applicable). Feeds directly into Unit 16.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Chromosomal (XX/XY, SRY gene), gonadal, and phenotypic sex determination**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Chromosomal (XX/XY, SRY gene), gonadal, and phenotypic sex determination; Empirical evidence, operationalization, and real-world application of Chromosomal (XX/XY, SRY gene), gonadal, and phenotypic sex determination
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Chromosomal (XX/XY, SRY gene), gonadal, and phenotypic sex determination* (verified via 10-item post-reading MCQ).
+  - **Part 02: Organizational vs. activational effects of steroid hormones**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Organizational vs. activational effects of steroid hormones; Empirical evidence, operationalization, and real-world application of Organizational vs. activational effects of steroid hormones
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Organizational vs. activational effects of steroid hormones* (verified via 10-item post-reading MCQ).
+  - **Part 03: Aromatization hypothesis: testosterone -> estradiol in rodent brain**
+    - *Topics:* Aromatization hypothesis; Applied & methodological implications of aromatization hypothesis
+    - *Subtopics:* testosterone -> estradiol in rodent brain; Empirical evidence and boundary conditions of aromatization hypothesis
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Aromatization hypothesis: testosterone -> estradiol in rodent brain* (verified via 10-item post-reading MCQ).
+  - **Part 04: Sexually dimorphic nucleus of the preoptic area (SDN-POA / INAH-3)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Sexually dimorphic nucleus of the preoptic area (SDN-POA / INAH-3); Empirical evidence, operationalization, and real-world application of Sexually dimorphic nucleus of the preoptic area (SDN-POA / INAH-3)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sexually dimorphic nucleus of the preoptic area (SDN-POA / INAH-3)* (verified via 10-item post-reading MCQ).
+  - **Part 05: Bed nucleus of the stria terminalis (BNST) and spinal nucleus of bulbocavernosus**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Bed nucleus of the stria terminalis (BNST) and spinal nucleus of bulbocavernosus; Empirical evidence, operationalization, and real-world application of Bed nucleus of the stria terminalis (BNST) and spinal nucleus of bulbocavernosus
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Bed nucleus of the stria terminalis (BNST) and spinal nucleus of bulbocavernosus* (verified via 10-item post-reading MCQ).
+  - **Part 06: HPG axis: kisspeptin, GnRH pulsatility, LH/FSH, estradiol/progesterone/testosterone**
+    - *Topics:* HPG axis; Applied & methodological implications of hpg axis
+    - *Subtopics:* kisspeptin; GnRH pulsatility; LH/FSH; estradiol/progesterone/testosterone
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *HPG axis: kisspeptin, GnRH pulsatility, LH/FSH, estradiol/progesterone/testosterone* (verified via 10-item post-reading MCQ).
+  - **Part 07: Neural control of male sexual behavior (mPOA, amygdala, spinal)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Neural control of male sexual behavior (mPOA, amygdala, spinal); Empirical evidence, operationalization, and real-world application of Neural control of male sexual behavior (mPOA, amygdala, spinal)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Neural control of male sexual behavior (mPOA, amygdala, spinal)* (verified via 10-item post-reading MCQ).
+  - **Part 08: Neural control of female sexual behavior (VMH, lordosis, progesterone)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Neural control of female sexual behavior (VMH, lordosis, progesterone); Empirical evidence, operationalization, and real-world application of Neural control of female sexual behavior (VMH, lordosis, progesterone)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Neural control of female sexual behavior (VMH, lordosis, progesterone)* (verified via 10-item post-reading MCQ).
+  - **Part 09: Oxytocin and vasopressin (V1aR) in pair bonding (prairie vs. montane voles)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Oxytocin and vasopressin (V1aR) in pair bonding (prairie vs. montane voles); Empirical evidence, operationalization, and real-world application of Oxytocin and vasopressin (V1aR) in pair bonding (prairie vs. montane voles)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Oxytocin and vasopressin (V1aR) in pair bonding (prairie vs. montane voles)* (verified via 10-item post-reading MCQ).
+  - **Part 10: Maternal behavior circuitry: mPOA, VTA, NAc, prolactin, oxytocin**
+    - *Topics:* Maternal behavior circuitry; Applied & methodological implications of maternal behavior circuitry
+    - *Subtopics:* mPOA; VTA; NAc; prolactin; oxytocin
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Maternal behavior circuitry: mPOA, VTA, NAc, prolactin, oxytocin* (verified via 10-item post-reading MCQ).
+  - **Part 11: Paternal behavior hormonal and neural plasticity**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Paternal behavior hormonal and neural plasticity; Empirical evidence, operationalization, and real-world application of Paternal behavior hormonal and neural plasticity
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Paternal behavior hormonal and neural plasticity* (verified via 10-item post-reading MCQ).
+  - **Part 12: Congenital adrenal hyperplasia (CAH) and androgen insensitivity syndrome (CAIS)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Congenital adrenal hyperplasia (CAH) and androgen insensitivity syndrome (CAIS); Empirical evidence, operationalization, and real-world application of Congenital adrenal hyperplasia (CAH) and androgen insensitivity syndrome (CAIS)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Congenital adrenal hyperplasia (CAH) and androgen insensitivity syndrome (CAIS)* (verified via 10-item post-reading MCQ).
+  - **Part 13: Sexual orientation neurobiology: twin studies, genetics, INAH-3, prenatal hypotheses**
+    - *Topics:* Sexual orientation neurobiology; Applied & methodological implications of sexual orientation neurobiology
+    - *Subtopics:* twin studies; genetics; INAH-3; prenatal hypotheses
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sexual orientation neurobiology: twin studies, genetics, INAH-3, prenatal hypotheses* (verified via 10-item post-reading MCQ).
+  - **Part 14: Gender identity neuroanatomical studies and limitations**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Gender identity neuroanatomical studies and limitations; Empirical evidence, operationalization, and real-world application of Gender identity neuroanatomical studies and limitations
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Gender identity neuroanatomical studies and limitations* (verified via 10-item post-reading MCQ).
+  - **Part 15: Menstrual cycle, PMDD, and postpartum hormonal mood sensitivity**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Menstrual cycle, PMDD, and postpartum hormonal mood sensitivity; Empirical evidence, operationalization, and real-world application of Menstrual cycle, PMDD, and postpartum hormonal mood sensitivity
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Menstrual cycle, PMDD, and postpartum hormonal mood sensitivity* (verified via 10-item post-reading MCQ).
+  - **Part 16: Critique of binary 'male vs. female brain' vs. Joel's mosaic brain model**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Critique of binary 'male vs. female brain' vs. Joel's mosaic brain model; Empirical evidence, operationalization, and real-world application of Critique of binary 'male vs. female brain' vs. Joel's mosaic brain model
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Critique of binary 'male vs. female brain' vs. Joel's mosaic brain model* (verified via 10-item post-reading MCQ).
+  - **Part 17: Hormone therapy and neurocognitive aging**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Hormone therapy and neurocognitive aging; Empirical evidence, operationalization, and real-world application of Hormone therapy and neurocognitive aging
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Hormone therapy and neurocognitive aging* (verified via 10-item post-reading MCQ).
+
+### Unit 16: Emotion, Fear, and Aggression Circuits
+- **Stage & Progression:** Stage 4 (Emotion, Reward, Memory Circuits, and Lateralization — Intermediate to advanced / Advanced Knowledge)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Emotion, Fear, and Aggression Circuits* within Biological Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 15 and mastery of earlier Stage 3–4 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Emotion, Fear, and Aggression Circuits* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world biological psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 15 (where applicable). Feeds directly into Unit 17.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Autonomic specificity vs. undifferentiated arousal debates**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Autonomic specificity vs. undifferentiated arousal debates; Empirical evidence, operationalization, and real-world application of Autonomic specificity vs. undifferentiated arousal debates
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Autonomic specificity vs. undifferentiated arousal debates* (verified via 10-item post-reading MCQ).
+  - **Part 02: James-Lange, Cannon-Bard, and Schachter-Singer two-factor theories**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of James-Lange, Cannon-Bard, and Schachter-Singer two-factor theories; Empirical evidence, operationalization, and real-world application of James-Lange, Cannon-Bard, and Schachter-Singer two-factor theories
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *James-Lange, Cannon-Bard, and Schachter-Singer two-factor theories* (verified via 10-item post-reading MCQ).
+  - **Part 03: Papez circuit and MacLean's limbic system critique**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Papez circuit and MacLean's limbic system critique; Empirical evidence, operationalization, and real-world application of Papez circuit and MacLean's limbic system critique
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Papez circuit and MacLean's limbic system critique* (verified via 10-item post-reading MCQ).
+  - **Part 04: Klüver-Bucy syndrome and temporal-amygdala lesions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Klüver-Bucy syndrome and temporal-amygdala lesions; Empirical evidence, operationalization, and real-world application of Klüver-Bucy syndrome and temporal-amygdala lesions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Klüver-Bucy syndrome and temporal-amygdala lesions* (verified via 10-item post-reading MCQ).
+  - **Part 05: Amygdala subnuclei: lateral (LA), basolateral (BLA), central (CeA)**
+    - *Topics:* Amygdala subnuclei; Applied & methodological implications of amygdala subnuclei
+    - *Subtopics:* lateral (LA); basolateral (BLA); central (CeA)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Amygdala subnuclei: lateral (LA), basolateral (BLA), central (CeA)* (verified via 10-item post-reading MCQ).
+  - **Part 06: LeDoux's low road (thalamo-amygdala) vs. high road (thalamo-cortico-amygdala)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of LeDoux's low road (thalamo-amygdala) vs. high road (thalamo-cortico-amygdala); Empirical evidence, operationalization, and real-world application of LeDoux's low road (thalamo-amygdala) vs. high road (thalamo-cortico-amygdala)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *LeDoux's low road (thalamo-amygdala) vs. high road (thalamo-cortico-amygdala)* (verified via 10-item post-reading MCQ).
+  - **Part 07: Pavlovian fear conditioning and LTP in lateral amygdala**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Pavlovian fear conditioning and LTP in lateral amygdala; Empirical evidence, operationalization, and real-world application of Pavlovian fear conditioning and LTP in lateral amygdala
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Pavlovian fear conditioning and LTP in lateral amygdala* (verified via 10-item post-reading MCQ).
+  - **Part 08: Fear extinction: infralimbic/vmPFC intercalated GABAergic inhibition**
+    - *Topics:* Fear extinction; Applied & methodological implications of fear extinction
+    - *Subtopics:* infralimbic/vmPFC intercalated GABAergic inhibition; Empirical evidence and boundary conditions of fear extinction
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Fear extinction: infralimbic/vmPFC intercalated GABAergic inhibition* (verified via 10-item post-reading MCQ).
+  - **Part 09: Patient S.M. (Urbach-Wiethe) and bilateral amygdala calcification**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Patient S.M. (Urbach-Wiethe) and bilateral amygdala calcification; Empirical evidence, operationalization, and real-world application of Patient S.M. (Urbach-Wiethe) and bilateral amygdala calcification
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Patient S.M. (Urbach-Wiethe) and bilateral amygdala calcification* (verified via 10-item post-reading MCQ).
+  - **Part 10: Anterior insula in disgust, pain empathy, and interoception**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Anterior insula in disgust, pain empathy, and interoception; Empirical evidence, operationalization, and real-world application of Anterior insula in disgust, pain empathy, and interoception
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Anterior insula in disgust, pain empathy, and interoception* (verified via 10-item post-reading MCQ).
+  - **Part 11: Orbitofrontal and ventromedial PFC in emotion valuation (Phineas Gage)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Orbitofrontal and ventromedial PFC in emotion valuation (Phineas Gage); Empirical evidence, operationalization, and real-world application of Orbitofrontal and ventromedial PFC in emotion valuation (Phineas Gage)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Orbitofrontal and ventromedial PFC in emotion valuation (Phineas Gage)* (verified via 10-item post-reading MCQ).
+  - **Part 12: Basic emotion vs. psychological constructionist (Barrett) neuroimaging**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Basic emotion vs. psychological constructionist (Barrett) neuroimaging; Empirical evidence, operationalization, and real-world application of Basic emotion vs. psychological constructionist (Barrett) neuroimaging
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Basic emotion vs. psychological constructionist (Barrett) neuroimaging* (verified via 10-item post-reading MCQ).
+  - **Part 13: Neural circuits of defensive vs. predatory aggression (PAG, hypothalamus)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Neural circuits of defensive vs. predatory aggression (PAG, hypothalamus); Empirical evidence, operationalization, and real-world application of Neural circuits of defensive vs. predatory aggression (PAG, hypothalamus)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Neural circuits of defensive vs. predatory aggression (PAG, hypothalamus)* (verified via 10-item post-reading MCQ).
+  - **Part 14: Serotonin (5-HT1A/1B), MAOA, and impulsive aggression**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Serotonin (5-HT1A/1B), MAOA, and impulsive aggression; Empirical evidence, operationalization, and real-world application of Serotonin (5-HT1A/1B), MAOA, and impulsive aggression
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Serotonin (5-HT1A/1B), MAOA, and impulsive aggression* (verified via 10-item post-reading MCQ).
+  - **Part 15: Testosterone, cortisol ratio, and status-driven aggression**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Testosterone, cortisol ratio, and status-driven aggression; Empirical evidence, operationalization, and real-world application of Testosterone, cortisol ratio, and status-driven aggression
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Testosterone, cortisol ratio, and status-driven aggression* (verified via 10-item post-reading MCQ).
+  - **Part 16: Vagal tone, heart-rate variability, and polyvagal theory critiques**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Vagal tone, heart-rate variability, and polyvagal theory critiques; Empirical evidence, operationalization, and real-world application of Vagal tone, heart-rate variability, and polyvagal theory critiques
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Vagal tone, heart-rate variability, and polyvagal theory critiques* (verified via 10-item post-reading MCQ).
+  - **Part 17: Emotion regulation circuitry: dlPFC/vlPFC top-down amygdala dampening**
+    - *Topics:* Emotion regulation circuitry; Applied & methodological implications of emotion regulation circuitry
+    - *Subtopics:* dlPFC/vlPFC top-down amygdala dampening; Empirical evidence and boundary conditions of emotion regulation circuitry
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Emotion regulation circuitry: dlPFC/vlPFC top-down amygdala dampening* (verified via 10-item post-reading MCQ).
+
+### Unit 17: Reward, Motivation, and Neurobiology of Addiction
+- **Stage & Progression:** Stage 4 (Emotion, Reward, Memory Circuits, and Lateralization — Intermediate to advanced / Advanced Knowledge)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Reward, Motivation, and Neurobiology of Addiction* within Biological Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 16 and mastery of earlier Stage 3–4 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Reward, Motivation, and Neurobiology of Addiction* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world biological psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 16 (where applicable). Feeds directly into Unit 18.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Olds and Milner's intracranial self-stimulation along medial forebrain bundle**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Olds and Milner's intracranial self-stimulation along medial forebrain bundle; Empirical evidence, operationalization, and real-world application of Olds and Milner's intracranial self-stimulation along medial forebrain bundle
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Olds and Milner's intracranial self-stimulation along medial forebrain bundle* (verified via 10-item post-reading MCQ).
+  - **Part 02: Mesolimbic dopamine pathway: VTA to nucleus accumbens shell and core**
+    - *Topics:* Mesolimbic dopamine pathway; Applied & methodological implications of mesolimbic dopamine pathway
+    - *Subtopics:* VTA to nucleus accumbens shell; core
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mesolimbic dopamine pathway: VTA to nucleus accumbens shell and core* (verified via 10-item post-reading MCQ).
+  - **Part 03: Berridge's dissociation: 'wanting' (dopamine) vs. 'liking' (opioid/endocannabinoid hotspots)**
+    - *Topics:* Berridge's dissociation; Applied & methodological implications of berridge's dissociation
+    - *Subtopics:* 'wanting' (dopamine); . 'liking' (opioid/endocannabinoid hotspots)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Berridge's dissociation: 'wanting' (dopamine) vs. 'liking' (opioid/endocannabinoid hotspots)* (verified via 10-item post-reading MCQ).
+  - **Part 04: Schultz's reward prediction error (RPE) phasic dopamine coding**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Schultz's reward prediction error (RPE) phasic dopamine coding; Empirical evidence, operationalization, and real-world application of Schultz's reward prediction error (RPE) phasic dopamine coding
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Schultz's reward prediction error (RPE) phasic dopamine coding* (verified via 10-item post-reading MCQ).
+  - **Part 05: Lateral habenula as anti-reward / negative RPE signal**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Lateral habenula as anti-reward / negative RPE signal; Empirical evidence, operationalization, and real-world application of Lateral habenula as anti-reward / negative RPE signal
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Lateral habenula as anti-reward / negative RPE signal* (verified via 10-item post-reading MCQ).
+  - **Part 06: Transition from goal-directed (ventral/DMS) to habitual (DLS) drug seeking**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Transition from goal-directed (ventral/DMS) to habitual (DLS) drug seeking; Empirical evidence, operationalization, and real-world application of Transition from goal-directed (ventral/DMS) to habitual (DLS) drug seeking
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Transition from goal-directed (ventral/DMS) to habitual (DLS) drug seeking* (verified via 10-item post-reading MCQ).
+  - **Part 07: Stimulants: cocaine (DAT block) vs. amphetamine (VMAT2/DAT reversal)**
+    - *Topics:* Stimulants; Applied & methodological implications of stimulants
+    - *Subtopics:* cocaine (DAT block); . amphetamine (VMAT2/DAT reversal)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Stimulants: cocaine (DAT block) vs. amphetamine (VMAT2/DAT reversal)* (verified via 10-item post-reading MCQ).
+  - **Part 08: Opioids: mu-opioid disinhibition of VTA dopamine and respiratory depression**
+    - *Topics:* Opioids; Applied & methodological implications of opioids
+    - *Subtopics:* mu-opioid disinhibition of VTA dopamine; respiratory depression
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Opioids: mu-opioid disinhibition of VTA dopamine and respiratory depression* (verified via 10-item post-reading MCQ).
+  - **Part 09: Alcohol: GABA-A positive modulation, NMDA inhibition, beta-endorphin**
+    - *Topics:* Alcohol; Applied & methodological implications of alcohol
+    - *Subtopics:* GABA-A positive modulation; NMDA inhibition; beta-endorphin
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Alcohol: GABA-A positive modulation, NMDA inhibition, beta-endorphin* (verified via 10-item post-reading MCQ).
+  - **Part 10: Nicotine: alpha4beta2 nAChRs in VTA and rapid desensitization**
+    - *Topics:* Nicotine; Applied & methodological implications of nicotine
+    - *Subtopics:* alpha4beta2 nAChRs in VTA; rapid desensitization
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Nicotine: alpha4beta2 nAChRs in VTA and rapid desensitization* (verified via 10-item post-reading MCQ).
+  - **Part 11: Cannabis: THC partial agonism at CB1 receptors**
+    - *Topics:* Cannabis; Applied & methodological implications of cannabis
+    - *Subtopics:* THC partial agonism at CB1 receptors; Empirical evidence and boundary conditions of cannabis
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cannabis: THC partial agonism at CB1 receptors* (verified via 10-item post-reading MCQ).
+  - **Part 12: Koob's allostatic opponent-process model: binge, withdrawal (CRF/dynorphin), craving**
+    - *Topics:* Koob's allostatic opponent-process model; Applied & methodological implications of koob's allostatic opponent-process model
+    - *Subtopics:* binge; withdrawal (CRF/dynorphin); craving
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Koob's allostatic opponent-process model: binge, withdrawal (CRF/dynorphin), craving* (verified via 10-item post-reading MCQ).
+  - **Part 13: Incentive-sensitization theory and long-lasting cue reactivity**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Incentive-sensitization theory and long-lasting cue reactivity; Empirical evidence, operationalization, and real-world application of Incentive-sensitization theory and long-lasting cue reactivity
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Incentive-sensitization theory and long-lasting cue reactivity* (verified via 10-item post-reading MCQ).
+  - **Part 14: Prefrontal hypofrontality and impaired inhibitory control in addiction**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Prefrontal hypofrontality and impaired inhibitory control in addiction; Empirical evidence, operationalization, and real-world application of Prefrontal hypofrontality and impaired inhibitory control in addiction
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Prefrontal hypofrontality and impaired inhibitory control in addiction* (verified via 10-item post-reading MCQ).
+  - **Part 15: Genetic vulnerability (ADH1B/ALDH2, CHRNA5, polygenic risk)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Genetic vulnerability (ADH1B/ALDH2, CHRNA5, polygenic risk); Empirical evidence, operationalization, and real-world application of Genetic vulnerability (ADH1B/ALDH2, CHRNA5, polygenic risk)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Genetic vulnerability (ADH1B/ALDH2, CHRNA5, polygenic risk)* (verified via 10-item post-reading MCQ).
+  - **Part 16: Pharmacotherapies: methadone, buprenorphine, naltrexone, acamprosate, varenicline**
+    - *Topics:* Pharmacotherapies; Applied & methodological implications of pharmacotherapies
+    - *Subtopics:* methadone; buprenorphine; naltrexone; acamprosate; varenicline
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Pharmacotherapies: methadone, buprenorphine, naltrexone, acamprosate, varenicline* (verified via 10-item post-reading MCQ).
+  - **Part 17: Behavioral addictions (gambling) sharing striatal-prefrontal circuitry**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Behavioral addictions (gambling) sharing striatal-prefrontal circuitry; Empirical evidence, operationalization, and real-world application of Behavioral addictions (gambling) sharing striatal-prefrontal circuitry
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Behavioral addictions (gambling) sharing striatal-prefrontal circuitry* (verified via 10-item post-reading MCQ).
+
+### Unit 18: Synaptic Plasticity and Memory Circuits
+- **Stage & Progression:** Stage 4 (Emotion, Reward, Memory Circuits, and Lateralization — Intermediate to advanced / Advanced Knowledge)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Synaptic Plasticity and Memory Circuits* within Biological Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 17 and mastery of earlier Stage 3–4 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Synaptic Plasticity and Memory Circuits* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world biological psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 17 (where applicable). Feeds directly into Unit 19.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Hebb's postulate ('cells that fire together, wire together')**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Hebb's postulate ('cells that fire together, wire together'); Empirical evidence, operationalization, and real-world application of Hebb's postulate ('cells that fire together, wire together')
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Hebb's postulate ('cells that fire together, wire together')* (verified via 10-item post-reading MCQ).
+  - **Part 02: Lashley's failed search for the engram vs. Thompson's cerebellar localization**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Lashley's failed search for the engram vs. Thompson's cerebellar localization; Empirical evidence, operationalization, and real-world application of Lashley's failed search for the engram vs. Thompson's cerebellar localization
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Lashley's failed search for the engram vs. Thompson's cerebellar localization* (verified via 10-item post-reading MCQ).
+  - **Part 03: Aplysia habituation (Ca2+ channel depression) and sensitization (5-HT/PKA/CREB)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Aplysia habituation (Ca2+ channel depression) and sensitization (5-HT/PKA/CREB); Empirical evidence, operationalization, and real-world application of Aplysia habituation (Ca2+ channel depression) and sensitization (5-HT/PKA/CREB)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Aplysia habituation (Ca2+ channel depression) and sensitization (5-HT/PKA/CREB)* (verified via 10-item post-reading MCQ).
+  - **Part 04: Hippocampal trisynaptic circuit: entorhinal -> dentate gyrus -> CA3 -> CA1**
+    - *Topics:* Hippocampal trisynaptic circuit; Applied & methodological implications of hippocampal trisynaptic circuit
+    - *Subtopics:* entorhinal -> dentate gyrus -> CA3 -> CA1; Empirical evidence and boundary conditions of hippocampal trisynaptic circuit
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Hippocampal trisynaptic circuit: entorhinal -> dentate gyrus -> CA3 -> CA1* (verified via 10-item post-reading MCQ).
+  - **Part 05: Bliss and Lømo's discovery of Long-Term Potentiation (LTP)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Bliss and Lømo's discovery of Long-Term Potentiation (LTP); Empirical evidence, operationalization, and real-world application of Bliss and Lømo's discovery of Long-Term Potentiation (LTP)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Bliss and Lømo's discovery of Long-Term Potentiation (LTP)* (verified via 10-item post-reading MCQ).
+  - **Part 06: Properties of LTP: cooperativity, associativity, input specificity**
+    - *Topics:* Properties of LTP; Applied & methodological implications of properties of ltp
+    - *Subtopics:* cooperativity; associativity; input specificity
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Properties of LTP: cooperativity, associativity, input specificity* (verified via 10-item post-reading MCQ).
+  - **Part 07: NMDA receptor as molecular coincidence detector (glutamate + depolarization)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of NMDA receptor as molecular coincidence detector (glutamate + depolarization); Empirical evidence, operationalization, and real-world application of NMDA receptor as molecular coincidence detector (glutamate + depolarization)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *NMDA receptor as molecular coincidence detector (glutamate + depolarization)* (verified via 10-item post-reading MCQ).
+  - **Part 08: Ca2+ influx -> CaMKII autophosphorylation -> AMPA receptor insertion**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ca2+ influx -> CaMKII autophosphorylation -> AMPA receptor insertion; Empirical evidence, operationalization, and real-world application of Ca2+ influx -> CaMKII autophosphorylation -> AMPA receptor insertion
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ca2+ influx -> CaMKII autophosphorylation -> AMPA receptor insertion* (verified via 10-item post-reading MCQ).
+  - **Part 09: Early-LTP vs. Late-LTP: PKA, MAPK, CREB, new protein synthesis**
+    - *Topics:* Early-LTP vs. Late-LTP; Applied & methodological implications of early-ltp vs. late-ltp
+    - *Subtopics:* PKA; MAPK; CREB; new protein synthesis
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Early-LTP vs. Late-LTP: PKA, MAPK, CREB, new protein synthesis* (verified via 10-item post-reading MCQ).
+  - **Part 10: Structural plasticity: dendritic spine enlargement and actin remodeling**
+    - *Topics:* Structural plasticity; Applied & methodological implications of structural plasticity
+    - *Subtopics:* dendritic spine enlargement; actin remodeling
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Structural plasticity: dendritic spine enlargement and actin remodeling* (verified via 10-item post-reading MCQ).
+  - **Part 11: Long-Term Depression (LTD) and synaptic scaling / homeostatic plasticity**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Long-Term Depression (LTD) and synaptic scaling / homeostatic plasticity; Empirical evidence, operationalization, and real-world application of Long-Term Depression (LTD) and synaptic scaling / homeostatic plasticity
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Long-Term Depression (LTD) and synaptic scaling / homeostatic plasticity* (verified via 10-item post-reading MCQ).
+  - **Part 12: Engram tagging and optogenetic memory reactivation (Tonegawa)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Engram tagging and optogenetic memory reactivation (Tonegawa); Empirical evidence, operationalization, and real-world application of Engram tagging and optogenetic memory reactivation (Tonegawa)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Engram tagging and optogenetic memory reactivation (Tonegawa)* (verified via 10-item post-reading MCQ).
+  - **Part 13: Pattern separation (dentate gyrus) vs. pattern completion (CA3 recurrent)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Pattern separation (dentate gyrus) vs. pattern completion (CA3 recurrent); Empirical evidence, operationalization, and real-world application of Pattern separation (dentate gyrus) vs. pattern completion (CA3 recurrent)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Pattern separation (dentate gyrus) vs. pattern completion (CA3 recurrent)* (verified via 10-item post-reading MCQ).
+  - **Part 14: Place cells, grid cells, and sharp-wave ripple replay**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Place cells, grid cells, and sharp-wave ripple replay; Empirical evidence, operationalization, and real-world application of Place cells, grid cells, and sharp-wave ripple replay
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Place cells, grid cells, and sharp-wave ripple replay* (verified via 10-item post-reading MCQ).
+  - **Part 15: Systems consolidation: hippocampal indexing vs. neocortical transfer**
+    - *Topics:* Systems consolidation; Applied & methodological implications of systems consolidation
+    - *Subtopics:* hippocampal indexing; . neocortical transfer
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Systems consolidation: hippocampal indexing vs. neocortical transfer* (verified via 10-item post-reading MCQ).
+  - **Part 16: Basal ganglia-striatal procedural learning vs. cerebellar eyeblink**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Basal ganglia-striatal procedural learning vs. cerebellar eyeblink; Empirical evidence, operationalization, and real-world application of Basal ganglia-striatal procedural learning vs. cerebellar eyeblink
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Basal ganglia-striatal procedural learning vs. cerebellar eyeblink* (verified via 10-item post-reading MCQ).
+  - **Part 17: Pharmacological enhancement/impairment of LTP and memory**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Pharmacological enhancement/impairment of LTP and memory; Empirical evidence, operationalization, and real-world application of Pharmacological enhancement/impairment of LTP and memory
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Pharmacological enhancement/impairment of LTP and memory* (verified via 10-item post-reading MCQ).
+
+### Unit 19: Hemispheric Specialization and Split-Brain Research
+- **Stage & Progression:** Stage 4 (Emotion, Reward, Memory Circuits, and Lateralization — Intermediate to advanced / Advanced Knowledge)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Hemispheric Specialization and Split-Brain Research* within Biological Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 18 and mastery of earlier Stage 3–4 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Hemispheric Specialization and Split-Brain Research* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world biological psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 18 (where applicable). Feeds directly into Unit 20.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Gross anatomical asymmetries: planum temporale, Yakovlevian torque**
+    - *Topics:* Gross anatomical asymmetries; Applied & methodological implications of gross anatomical asymmetries
+    - *Subtopics:* planum temporale; Yakovlevian torque
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Gross anatomical asymmetries: planum temporale, Yakovlevian torque* (verified via 10-item post-reading MCQ).
+  - **Part 02: Wada (sodium amobarbital) test for preoperative language lateralization**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Wada (sodium amobarbital) test for preoperative language lateralization; Empirical evidence, operationalization, and real-world application of Wada (sodium amobarbital) test for preoperative language lateralization
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Wada (sodium amobarbital) test for preoperative language lateralization* (verified via 10-item post-reading MCQ).
+  - **Part 03: Dichotic listening right-ear advantage and tachistoscopic hemifield paradigms**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Dichotic listening right-ear advantage and tachistoscopic hemifield paradigms; Empirical evidence, operationalization, and real-world application of Dichotic listening right-ear advantage and tachistoscopic hemifield paradigms
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Dichotic listening right-ear advantage and tachistoscopic hemifield paradigms* (verified via 10-item post-reading MCQ).
+  - **Part 04: Corpus callosum and anterior commissure interhemispheric transfer**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Corpus callosum and anterior commissure interhemispheric transfer; Empirical evidence, operationalization, and real-world application of Corpus callosum and anterior commissure interhemispheric transfer
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Corpus callosum and anterior commissure interhemispheric transfer* (verified via 10-item post-reading MCQ).
+  - **Part 05: Sperry and Gazzaniga's callosotomy (split-brain) experiments**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Sperry and Gazzaniga's callosotomy (split-brain) experiments; Empirical evidence, operationalization, and real-world application of Sperry and Gazzaniga's callosotomy (split-brain) experiments
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sperry and Gazzaniga's callosotomy (split-brain) experiments* (verified via 10-item post-reading MCQ).
+  - **Part 06: Cross-cueing strategies and subcortical transfer in split-brain patients**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cross-cueing strategies and subcortical transfer in split-brain patients; Empirical evidence, operationalization, and real-world application of Cross-cueing strategies and subcortical transfer in split-brain patients
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cross-cueing strategies and subcortical transfer in split-brain patients* (verified via 10-item post-reading MCQ).
+  - **Part 07: Left-hemisphere interpreter and post-hoc confabulation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Left-hemisphere interpreter and post-hoc confabulation; Empirical evidence, operationalization, and real-world application of Left-hemisphere interpreter and post-hoc confabulation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Left-hemisphere interpreter and post-hoc confabulation* (verified via 10-item post-reading MCQ).
+  - **Part 08: Right-hemisphere superiority in face perception, prosody, spatial relations**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Right-hemisphere superiority in face perception, prosody, spatial relations; Empirical evidence, operationalization, and real-world application of Right-hemisphere superiority in face perception, prosody, spatial relations
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Right-hemisphere superiority in face perception, prosody, spatial relations* (verified via 10-item post-reading MCQ).
+  - **Part 09: Global (right) vs. local (left) visual processing asymmetries**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Global (right) vs. local (left) visual processing asymmetries; Empirical evidence, operationalization, and real-world application of Global (right) vs. local (left) visual processing asymmetries
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Global (right) vs. local (left) visual processing asymmetries* (verified via 10-item post-reading MCQ).
+  - **Part 10: Callosal agenesis and developmental compensatory plasticity**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Callosal agenesis and developmental compensatory plasticity; Empirical evidence, operationalization, and real-world application of Callosal agenesis and developmental compensatory plasticity
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Callosal agenesis and developmental compensatory plasticity* (verified via 10-item post-reading MCQ).
+  - **Part 11: Handedness genetics and atypical language lateralization**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Handedness genetics and atypical language lateralization; Empirical evidence, operationalization, and real-world application of Handedness genetics and atypical language lateralization
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Handedness genetics and atypical language lateralization* (verified via 10-item post-reading MCQ).
+  - **Part 12: Split-brain debates on unity of consciousness (Pinto et al.)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Split-brain debates on unity of consciousness (Pinto et al.); Empirical evidence, operationalization, and real-world application of Split-brain debates on unity of consciousness (Pinto et al.)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Split-brain debates on unity of consciousness (Pinto et al.)* (verified via 10-item post-reading MCQ).
+  - **Part 13: Cross-hemispheric recruitment during high cognitive load (Banich)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cross-hemispheric recruitment during high cognitive load (Banich); Empirical evidence, operationalization, and real-world application of Cross-hemispheric recruitment during high cognitive load (Banich)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cross-hemispheric recruitment during high cognitive load (Banich)* (verified via 10-item post-reading MCQ).
+  - **Part 14: Lateralization in non-human species (songbirds, chicks, primates)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Lateralization in non-human species (songbirds, chicks, primates); Empirical evidence, operationalization, and real-world application of Lateralization in non-human species (songbirds, chicks, primates)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Lateralization in non-human species (songbirds, chicks, primates)* (verified via 10-item post-reading MCQ).
+  - **Part 15: Evolutionary advantages of avoiding bilateral motor conflict**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Evolutionary advantages of avoiding bilateral motor conflict; Empirical evidence, operationalization, and real-world application of Evolutionary advantages of avoiding bilateral motor conflict
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evolutionary advantages of avoiding bilateral motor conflict* (verified via 10-item post-reading MCQ).
+  - **Part 16: Debunking pop-neuroscience left-brain/right-brain personality myths**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Debunking pop-neuroscience left-brain/right-brain personality myths; Empirical evidence, operationalization, and real-world application of Debunking pop-neuroscience left-brain/right-brain personality myths
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Debunking pop-neuroscience left-brain/right-brain personality myths* (verified via 10-item post-reading MCQ).
+  - **Part 17: Hemispherectomy recovery in pediatric intractable epilepsy**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Hemispherectomy recovery in pediatric intractable epilepsy; Empirical evidence, operationalization, and real-world application of Hemispherectomy recovery in pediatric intractable epilepsy
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Hemispherectomy recovery in pediatric intractable epilepsy* (verified via 10-item post-reading MCQ).
+
+### Unit 20: Neurogenetics and Epigenetics of Behavior
+- **Stage & Progression:** Stage 4 (Emotion, Reward, Memory Circuits, and Lateralization — Intermediate to advanced / Advanced Knowledge)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Neurogenetics and Epigenetics of Behavior* within Biological Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 19 and mastery of earlier Stage 3–4 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Neurogenetics and Epigenetics of Behavior* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world biological psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 19 (where applicable). Feeds directly into Unit 21.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Classical behavioral genetics: MZ vs. DZ twins, adoption designs**
+    - *Topics:* Classical behavioral genetics; Applied & methodological implications of classical behavioral genetics
+    - *Subtopics:* MZ; . DZ twins; adoption designs
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Classical behavioral genetics: MZ vs. DZ twins, adoption designs* (verified via 10-item post-reading MCQ).
+  - **Part 02: Additive (A), shared environmental (C), non-shared (E) variance**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Additive (A), shared environmental (C), non-shared (E) variance; Empirical evidence, operationalization, and real-world application of Additive (A), shared environmental (C), non-shared (E) variance
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Additive (A), shared environmental (C), non-shared (E) variance* (verified via 10-item post-reading MCQ).
+  - **Part 03: Genome-Wide Association Studies (GWAS) and polygenic architecture**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Genome-Wide Association Studies (GWAS) and polygenic architecture; Empirical evidence, operationalization, and real-world application of Genome-Wide Association Studies (GWAS) and polygenic architecture
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Genome-Wide Association Studies (GWAS) and polygenic architecture* (verified via 10-item post-reading MCQ).
+  - **Part 04: Polygenic Risk Scores (PRS) and predictive limitations across ancestries**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Polygenic Risk Scores (PRS) and predictive limitations across ancestries; Empirical evidence, operationalization, and real-world application of Polygenic Risk Scores (PRS) and predictive limitations across ancestries
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Polygenic Risk Scores (PRS) and predictive limitations across ancestries* (verified via 10-item post-reading MCQ).
+  - **Part 05: Missing heritability: rare variants, structural CNVs, epistasis**
+    - *Topics:* Missing heritability; Applied & methodological implications of missing heritability
+    - *Subtopics:* rare variants; structural CNVs; epistasis
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Missing heritability: rare variants, structural CNVs, epistasis* (verified via 10-item post-reading MCQ).
+  - **Part 06: Gene-environment correlation (rGE) vs. Gene-environment interaction (GxE)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Gene-environment correlation (rGE) vs. Gene-environment interaction (GxE); Empirical evidence, operationalization, and real-world application of Gene-environment correlation (rGE) vs. Gene-environment interaction (GxE)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Gene-environment correlation (rGE) vs. Gene-environment interaction (GxE)* (verified via 10-item post-reading MCQ).
+  - **Part 07: Candidate gene (5-HTTLPR, MAOA) replication failures vs. genome-wide GxE**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Candidate gene (5-HTTLPR, MAOA) replication failures vs. genome-wide GxE; Empirical evidence, operationalization, and real-world application of Candidate gene (5-HTTLPR, MAOA) replication failures vs. genome-wide GxE
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Candidate gene (5-HTTLPR, MAOA) replication failures vs. genome-wide GxE* (verified via 10-item post-reading MCQ).
+  - **Part 08: Epigenetic mechanisms: DNA methylation (CpG), histone acetylation/methylation**
+    - *Topics:* Epigenetic mechanisms; Applied & methodological implications of epigenetic mechanisms
+    - *Subtopics:* DNA methylation (CpG); histone acetylation/methylation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Epigenetic mechanisms: DNA methylation (CpG), histone acetylation/methylation* (verified via 10-item post-reading MCQ).
+  - **Part 09: Non-coding RNAs (miRNAs) in post-transcriptional neural regulation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Non-coding RNAs (miRNAs) in post-transcriptional neural regulation; Empirical evidence, operationalization, and real-world application of Non-coding RNAs (miRNAs) in post-transcriptional neural regulation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Non-coding RNAs (miRNAs) in post-transcriptional neural regulation* (verified via 10-item post-reading MCQ).
+  - **Part 10: Meaney's maternal licking/grooming rat studies: NGFI-A and GR promoter**
+    - *Topics:* Meaney's maternal licking/grooming rat studies; Applied & methodological implications of meaney's maternal licking/grooming rat studies
+    - *Subtopics:* NGFI-A; GR promoter
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Meaney's maternal licking/grooming rat studies: NGFI-A and GR promoter* (verified via 10-item post-reading MCQ).
+  - **Part 11: Cross-fostering designs separating genetic from epigenetic maternal care**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cross-fostering designs separating genetic from epigenetic maternal care; Empirical evidence, operationalization, and real-world application of Cross-fostering designs separating genetic from epigenetic maternal care
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cross-fostering designs separating genetic from epigenetic maternal care* (verified via 10-item post-reading MCQ).
+  - **Part 12: Human early trauma and hippocampal GR methylation (McGowan et al.)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Human early trauma and hippocampal GR methylation (McGowan et al.); Empirical evidence, operationalization, and real-world application of Human early trauma and hippocampal GR methylation (McGowan et al.)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Human early trauma and hippocampal GR methylation (McGowan et al.)* (verified via 10-item post-reading MCQ).
+  - **Part 13: Transgenerational epigenetic inheritance: biological barriers & evidence**
+    - *Topics:* Transgenerational epigenetic inheritance; Applied & methodological implications of transgenerational epigenetic inheritance
+    - *Subtopics:* biological barriers & evidence; Empirical evidence and boundary conditions of transgenerational epigenetic inheritance
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Transgenerational epigenetic inheritance: biological barriers & evidence* (verified via 10-item post-reading MCQ).
+  - **Part 14: Optogenetics: channelrhodopsin-2 (ChR2), halorhodopsin, Cre-driver lines**
+    - *Topics:* Optogenetics; Applied & methodological implications of optogenetics
+    - *Subtopics:* channelrhodopsin-2 (ChR2); halorhodopsin; Cre-driver lines
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Optogenetics: channelrhodopsin-2 (ChR2), halorhodopsin, Cre-driver lines* (verified via 10-item post-reading MCQ).
+  - **Part 15: Chemogenetics (DREADDs: hM3Dq, hM4Di) for circuit modulation**
+    - *Topics:* Chemogenetics (DREADDs; Applied & methodological implications of chemogenetics (dreadds
+    - *Subtopics:* hM3Dq; hM4Di) for circuit modulation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Chemogenetics (DREADDs: hM3Dq, hM4Di) for circuit modulation* (verified via 10-item post-reading MCQ).
+  - **Part 16: CRISPR-Cas9 and single-cell RNA-seq (transcriptomics) in neuroscience**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of CRISPR-Cas9 and single-cell RNA-seq (transcriptomics) in neuroscience; Empirical evidence, operationalization, and real-world application of CRISPR-Cas9 and single-cell RNA-seq (transcriptomics) in neuroscience
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *CRISPR-Cas9 and single-cell RNA-seq (transcriptomics) in neuroscience* (verified via 10-item post-reading MCQ).
+  - **Part 17: Ethical issues in behavioral neurogenetics and embryo screening**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ethical issues in behavioral neurogenetics and embryo screening; Empirical evidence, operationalization, and real-world application of Ethical issues in behavioral neurogenetics and embryo screening
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ethical issues in behavioral neurogenetics and embryo screening* (verified via 10-item post-reading MCQ).
+
+### Unit 21: Neurobiology of Schizophrenia and Psychosis
+- **Stage & Progression:** Stage 5 (Clinical Neurobiology and Computational Systems — Advanced / Critical Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Neurobiology of Schizophrenia and Psychosis* within Biological Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 20 and mastery of earlier Stage 4–5 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Neurobiology of Schizophrenia and Psychosis* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world biological psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 20 (where applicable). Feeds directly into Unit 22.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Clinical dimensions: positive, negative, and cognitive symptoms**
+    - *Topics:* Clinical dimensions; Applied & methodological implications of clinical dimensions
+    - *Subtopics:* positive; negative; cognitive symptoms
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Clinical dimensions: positive, negative, and cognitive symptoms* (verified via 10-item post-reading MCQ).
+  - **Part 02: Classical dopamine hypothesis: D2 antagonists and amphetamine psychosis**
+    - *Topics:* Classical dopamine hypothesis; Applied & methodological implications of classical dopamine hypothesis
+    - *Subtopics:* D2 antagonists; amphetamine psychosis
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Classical dopamine hypothesis: D2 antagonists and amphetamine psychosis* (verified via 10-item post-reading MCQ).
+  - **Part 03: Modern dopamine model: presynaptic hyperdopaminergia in associative striatum**
+    - *Topics:* Modern dopamine model; Applied & methodological implications of modern dopamine model
+    - *Subtopics:* presynaptic hyperdopaminergia in associative striatum; Empirical evidence and boundary conditions of modern dopamine model
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Modern dopamine model: presynaptic hyperdopaminergia in associative striatum* (verified via 10-item post-reading MCQ).
+  - **Part 04: Mesocortical D1 hypofunction and negative/cognitive symptoms**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Mesocortical D1 hypofunction and negative/cognitive symptoms; Empirical evidence, operationalization, and real-world application of Mesocortical D1 hypofunction and negative/cognitive symptoms
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mesocortical D1 hypofunction and negative/cognitive symptoms* (verified via 10-item post-reading MCQ).
+  - **Part 05: Glutamate / NMDA hypofunction model (PCP, ketamine challenge)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Glutamate / NMDA hypofunction model (PCP, ketamine challenge); Empirical evidence, operationalization, and real-world application of Glutamate / NMDA hypofunction model (PCP, ketamine challenge)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Glutamate / NMDA hypofunction model (PCP, ketamine challenge)* (verified via 10-item post-reading MCQ).
+  - **Part 06: Parvalbumin-positive GABAergic interneurons and gamma-oscillation deficits**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Parvalbumin-positive GABAergic interneurons and gamma-oscillation deficits; Empirical evidence, operationalization, and real-world application of Parvalbumin-positive GABAergic interneurons and gamma-oscillation deficits
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Parvalbumin-positive GABAergic interneurons and gamma-oscillation deficits* (verified via 10-item post-reading MCQ).
+  - **Part 07: Neurodevelopmental two-hit model and obstetric/infection risk**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Neurodevelopmental two-hit model and obstetric/infection risk; Empirical evidence, operationalization, and real-world application of Neurodevelopmental two-hit model and obstetric/infection risk
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Neurodevelopmental two-hit model and obstetric/infection risk* (verified via 10-item post-reading MCQ).
+  - **Part 08: Adolescent synaptic over-pruning and complement component 4 (C4A)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Adolescent synaptic over-pruning and complement component 4 (C4A); Empirical evidence, operationalization, and real-world application of Adolescent synaptic over-pruning and complement component 4 (C4A)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Adolescent synaptic over-pruning and complement component 4 (C4A)* (verified via 10-item post-reading MCQ).
+  - **Part 09: Structural MRI: ventricular enlargement, hippocampal and frontal thinning**
+    - *Topics:* Structural MRI; Applied & methodological implications of structural mri
+    - *Subtopics:* ventricular enlargement; hippocampal; frontal thinning
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Structural MRI: ventricular enlargement, hippocampal and frontal thinning* (verified via 10-item post-reading MCQ).
+  - **Part 10: Aberrant salience theory of delusions (Kapur)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Aberrant salience theory of delusions (Kapur); Empirical evidence, operationalization, and real-world application of Aberrant salience theory of delusions (Kapur)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Aberrant salience theory of delusions (Kapur)* (verified via 10-item post-reading MCQ).
+  - **Part 11: Corollary discharge failure in auditory verbal hallucinations**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Corollary discharge failure in auditory verbal hallucinations; Empirical evidence, operationalization, and real-world application of Corollary discharge failure in auditory verbal hallucinations
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Corollary discharge failure in auditory verbal hallucinations* (verified via 10-item post-reading MCQ).
+  - **Part 12: Genetics: 22q11.2 deletion and >280 GWAS risk loci**
+    - *Topics:* Genetics; Applied & methodological implications of genetics
+    - *Subtopics:* 22q11.2 deletion; >280 GWAS risk loci
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Genetics: 22q11.2 deletion and >280 GWAS risk loci* (verified via 10-item post-reading MCQ).
+  - **Part 13: Cannabis (high-THC) interaction with adolescent psychosis risk**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cannabis (high-THC) interaction with adolescent psychosis risk; Empirical evidence, operationalization, and real-world application of Cannabis (high-THC) interaction with adolescent psychosis risk
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cannabis (high-THC) interaction with adolescent psychosis risk* (verified via 10-item post-reading MCQ).
+  - **Part 14: First-generation vs. second-generation antipsychotics (D2, 5-HT2A)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of First-generation vs. second-generation antipsychotics (D2, 5-HT2A); Empirical evidence, operationalization, and real-world application of First-generation vs. second-generation antipsychotics (D2, 5-HT2A)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *First-generation vs. second-generation antipsychotics (D2, 5-HT2A)* (verified via 10-item post-reading MCQ).
+  - **Part 15: Clozapine unique efficacy and muscarinic/trace-amine novel targets**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Clozapine unique efficacy and muscarinic/trace-amine novel targets; Empirical evidence, operationalization, and real-world application of Clozapine unique efficacy and muscarinic/trace-amine novel targets
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Clozapine unique efficacy and muscarinic/trace-amine novel targets* (verified via 10-item post-reading MCQ).
+  - **Part 16: Tardive dyskinesia and metabolic side-effect mechanisms**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Tardive dyskinesia and metabolic side-effect mechanisms; Empirical evidence, operationalization, and real-world application of Tardive dyskinesia and metabolic side-effect mechanisms
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Tardive dyskinesia and metabolic side-effect mechanisms* (verified via 10-item post-reading MCQ).
+  - **Part 17: Prodromal biomarkers and early circuit preservation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Prodromal biomarkers and early circuit preservation; Empirical evidence, operationalization, and real-world application of Prodromal biomarkers and early circuit preservation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Prodromal biomarkers and early circuit preservation* (verified via 10-item post-reading MCQ).
+
+### Unit 22: Neurobiology of Mood and Anxiety Disorders
+- **Stage & Progression:** Stage 5 (Clinical Neurobiology and Computational Systems — Advanced / Critical Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Neurobiology of Mood and Anxiety Disorders* within Biological Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 21 and mastery of earlier Stage 4–5 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Neurobiology of Mood and Anxiety Disorders* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world biological psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 21 (where applicable). Feeds directly into Unit 23.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Monoamine hypothesis of depression: historical evidence and critical gaps**
+    - *Topics:* Monoamine hypothesis of depression; Applied & methodological implications of monoamine hypothesis of depression
+    - *Subtopics:* historical evidence; critical gaps
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Monoamine hypothesis of depression: historical evidence and critical gaps* (verified via 10-item post-reading MCQ).
+  - **Part 02: Neurotrophic / neuroplasticity model: BDNF, TrkB, synaptogenesis**
+    - *Topics:* Neurotrophic / neuroplasticity model; Applied & methodological implications of neurotrophic / neuroplasticity model
+    - *Subtopics:* BDNF; TrkB; synaptogenesis
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Neurotrophic / neuroplasticity model: BDNF, TrkB, synaptogenesis* (verified via 10-item post-reading MCQ).
+  - **Part 03: Hippocampal volume reduction and neurogenesis in chronic MDD**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Hippocampal volume reduction and neurogenesis in chronic MDD; Empirical evidence, operationalization, and real-world application of Hippocampal volume reduction and neurogenesis in chronic MDD
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Hippocampal volume reduction and neurogenesis in chronic MDD* (verified via 10-item post-reading MCQ).
+  - **Part 04: Ketamine / esketamine rapid antidepressant action (NMDA -> AMPA -> mTOR)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ketamine / esketamine rapid antidepressant action (NMDA -> AMPA -> mTOR); Empirical evidence, operationalization, and real-world application of Ketamine / esketamine rapid antidepressant action (NMDA -> AMPA -> mTOR)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ketamine / esketamine rapid antidepressant action (NMDA -> AMPA -> mTOR)* (verified via 10-item post-reading MCQ).
+  - **Part 05: Subgenual anterior cingulate cortex (sgACC / BA25) hyperactivity**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Subgenual anterior cingulate cortex (sgACC / BA25) hyperactivity; Empirical evidence, operationalization, and real-world application of Subgenual anterior cingulate cortex (sgACC / BA25) hyperactivity
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Subgenual anterior cingulate cortex (sgACC / BA25) hyperactivity* (verified via 10-item post-reading MCQ).
+  - **Part 06: Triple network dysfunction: DMN hyperconnectivity, salience, CEN**
+    - *Topics:* Triple network dysfunction; Applied & methodological implications of triple network dysfunction
+    - *Subtopics:* DMN hyperconnectivity; salience; CEN
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Triple network dysfunction: DMN hyperconnectivity, salience, CEN* (verified via 10-item post-reading MCQ).
+  - **Part 07: HPA-axis dysregulation and inflammatory cytokine-kynurenine pathway**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of HPA-axis dysregulation and inflammatory cytokine-kynurenine pathway; Empirical evidence, operationalization, and real-world application of HPA-axis dysregulation and inflammatory cytokine-kynurenine pathway
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *HPA-axis dysregulation and inflammatory cytokine-kynurenine pathway* (verified via 10-item post-reading MCQ).
+  - **Part 08: Bipolar disorder: lithium targets (GSK-3β, inositol monophosphatase)**
+    - *Topics:* Bipolar disorder; Applied & methodological implications of bipolar disorder
+    - *Subtopics:* lithium targets (GSK-3β; inositol monophosphatase)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Bipolar disorder: lithium targets (GSK-3β, inositol monophosphatase)* (verified via 10-item post-reading MCQ).
+  - **Part 09: Circadian rhythm instability and mitochondrial dysfunction in bipolar**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Circadian rhythm instability and mitochondrial dysfunction in bipolar; Empirical evidence, operationalization, and real-world application of Circadian rhythm instability and mitochondrial dysfunction in bipolar
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Circadian rhythm instability and mitochondrial dysfunction in bipolar* (verified via 10-item post-reading MCQ).
+  - **Part 10: Phasic fear (central amygdala) vs. sustained anxiety (BNST)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Phasic fear (central amygdala) vs. sustained anxiety (BNST); Empirical evidence, operationalization, and real-world application of Phasic fear (central amygdala) vs. sustained anxiety (BNST)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Phasic fear (central amygdala) vs. sustained anxiety (BNST)* (verified via 10-item post-reading MCQ).
+  - **Part 11: OCD cortico-striato-thalamo-cortical (CSTC) loop hyperactivity**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of OCD cortico-striato-thalamo-cortical (CSTC) loop hyperactivity; Empirical evidence, operationalization, and real-world application of OCD cortico-striato-thalamo-cortical (CSTC) loop hyperactivity
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *OCD cortico-striato-thalamo-cortical (CSTC) loop hyperactivity* (verified via 10-item post-reading MCQ).
+  - **Part 12: PTSD circuitry: amygdala hyperactivity, vmPFC hypoactivity, fear extinction failure**
+    - *Topics:* PTSD circuitry; Applied & methodological implications of ptsd circuitry
+    - *Subtopics:* amygdala hyperactivity; vmPFC hypoactivity; fear extinction failure
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *PTSD circuitry: amygdala hyperactivity, vmPFC hypoactivity, fear extinction failure* (verified via 10-item post-reading MCQ).
+  - **Part 13: PTSD hippocampal pattern separation deficits and cortisol supersuppression**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of PTSD hippocampal pattern separation deficits and cortisol supersuppression; Empirical evidence, operationalization, and real-world application of PTSD hippocampal pattern separation deficits and cortisol supersuppression
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *PTSD hippocampal pattern separation deficits and cortisol supersuppression* (verified via 10-item post-reading MCQ).
+  - **Part 14: Panic disorder: chemosensitive brainstem, PAG, and locus coeruleus**
+    - *Topics:* Panic disorder; Applied & methodological implications of panic disorder
+    - *Subtopics:* chemosensitive brainstem; PAG; locus coeruleus
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Panic disorder: chemosensitive brainstem, PAG, and locus coeruleus* (verified via 10-item post-reading MCQ).
+  - **Part 15: Neuromodulation: ECT neuroplasticity, rTMS (DLPFC-sgACC), VNS, DBS**
+    - *Topics:* Neuromodulation; Applied & methodological implications of neuromodulation
+    - *Subtopics:* ECT neuroplasticity; rTMS (DLPFC-sgACC); VNS; DBS
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Neuromodulation: ECT neuroplasticity, rTMS (DLPFC-sgACC), VNS, DBS* (verified via 10-item post-reading MCQ).
+  - **Part 16: Psychedelic neurobiology: psilocybin 5-HT2A, DMN entropy, spine growth**
+    - *Topics:* Psychedelic neurobiology; Applied & methodological implications of psychedelic neurobiology
+    - *Subtopics:* psilocybin 5-HT2A; DMN entropy; spine growth
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Psychedelic neurobiology: psilocybin 5-HT2A, DMN entropy, spine growth* (verified via 10-item post-reading MCQ).
+  - **Part 17: Precision psychiatry biomarker challenges**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Precision psychiatry biomarker challenges; Empirical evidence, operationalization, and real-world application of Precision psychiatry biomarker challenges
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Precision psychiatry biomarker challenges* (verified via 10-item post-reading MCQ).
+
+### Unit 23: Neurodegenerative Diseases and Aging Brain
+- **Stage & Progression:** Stage 5 (Clinical Neurobiology and Computational Systems — Advanced / Critical Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Neurodegenerative Diseases and Aging Brain* within Biological Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 22 and mastery of earlier Stage 4–5 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Neurodegenerative Diseases and Aging Brain* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world biological psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 22 (where applicable). Feeds directly into Unit 24.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Normal brain aging vs. pathological neurodegeneration**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Normal brain aging vs. pathological neurodegeneration; Empirical evidence, operationalization, and real-world application of Normal brain aging vs. pathological neurodegeneration
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Normal brain aging vs. pathological neurodegeneration* (verified via 10-item post-reading MCQ).
+  - **Part 02: Alzheimer's disease: amyloid precursor protein (APP), Aβ plaques**
+    - *Topics:* Alzheimer's disease; Applied & methodological implications of alzheimer's disease
+    - *Subtopics:* amyloid precursor protein (APP); Aβ plaques
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Alzheimer's disease: amyloid precursor protein (APP), Aβ plaques* (verified via 10-item post-reading MCQ).
+  - **Part 03: Hyperphosphorylated tau neurofibrillary tangles and Braak staging**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Hyperphosphorylated tau neurofibrillary tangles and Braak staging; Empirical evidence, operationalization, and real-world application of Hyperphosphorylated tau neurofibrillary tangles and Braak staging
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Hyperphosphorylated tau neurofibrillary tangles and Braak staging* (verified via 10-item post-reading MCQ).
+  - **Part 04: Cholinergic basal forebrain (nucleus basalis of Meynert) degeneration**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cholinergic basal forebrain (nucleus basalis of Meynert) degeneration; Empirical evidence, operationalization, and real-world application of Cholinergic basal forebrain (nucleus basalis of Meynert) degeneration
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cholinergic basal forebrain (nucleus basalis of Meynert) degeneration* (verified via 10-item post-reading MCQ).
+  - **Part 05: APOE4 genetic risk: lipid transport, BBB breakdown, microglial clearance**
+    - *Topics:* APOE4 genetic risk; Applied & methodological implications of apoe4 genetic risk
+    - *Subtopics:* lipid transport; BBB breakdown; microglial clearance
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *APOE4 genetic risk: lipid transport, BBB breakdown, microglial clearance* (verified via 10-item post-reading MCQ).
+  - **Part 06: Early vs. autosomal dominant (PSEN1, PSEN2, APP) Alzheimer's**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Early vs. autosomal dominant (PSEN1, PSEN2, APP) Alzheimer's; Empirical evidence, operationalization, and real-world application of Early vs. autosomal dominant (PSEN1, PSEN2, APP) Alzheimer's
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Early vs. autosomal dominant (PSEN1, PSEN2, APP) Alzheimer's* (verified via 10-item post-reading MCQ).
+  - **Part 07: Parkinson's disease: alpha-synuclein Lewy bodies and SNpc dopamine loss**
+    - *Topics:* Parkinson's disease; Applied & methodological implications of parkinson's disease
+    - *Subtopics:* alpha-synuclein Lewy bodies; SNpc dopamine loss
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Parkinson's disease: alpha-synuclein Lewy bodies and SNpc dopamine loss* (verified via 10-item post-reading MCQ).
+  - **Part 08: Braak gut-to-brain vagal propagation hypothesis in Parkinson's**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Braak gut-to-brain vagal propagation hypothesis in Parkinson's; Empirical evidence, operationalization, and real-world application of Braak gut-to-brain vagal propagation hypothesis in Parkinson's
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Braak gut-to-brain vagal propagation hypothesis in Parkinson's* (verified via 10-item post-reading MCQ).
+  - **Part 09: Huntington's disease: HTT CAG trinucleotide expansion and toxic gain**
+    - *Topics:* Huntington's disease; Applied & methodological implications of huntington's disease
+    - *Subtopics:* HTT CAG trinucleotide expansion; toxic gain
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Huntington's disease: HTT CAG trinucleotide expansion and toxic gain* (verified via 10-item post-reading MCQ).
+  - **Part 10: Frontotemporal lobar degeneration (tau vs. TDP-43 pathology)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Frontotemporal lobar degeneration (tau vs. TDP-43 pathology); Empirical evidence, operationalization, and real-world application of Frontotemporal lobar degeneration (tau vs. TDP-43 pathology)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Frontotemporal lobar degeneration (tau vs. TDP-43 pathology)* (verified via 10-item post-reading MCQ).
+  - **Part 11: Amyotrophic lateral sclerosis (ALS) upper and lower motor neuron loss**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Amyotrophic lateral sclerosis (ALS) upper and lower motor neuron loss; Empirical evidence, operationalization, and real-world application of Amyotrophic lateral sclerosis (ALS) upper and lower motor neuron loss
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Amyotrophic lateral sclerosis (ALS) upper and lower motor neuron loss* (verified via 10-item post-reading MCQ).
+  - **Part 12: Prion-like templated misfolding across connected networks**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Prion-like templated misfolding across connected networks; Empirical evidence, operationalization, and real-world application of Prion-like templated misfolding across connected networks
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Prion-like templated misfolding across connected networks* (verified via 10-item post-reading MCQ).
+  - **Part 13: Chronic traumatic encephalopathy (CTE) perivascular tau pathology**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Chronic traumatic encephalopathy (CTE) perivascular tau pathology; Empirical evidence, operationalization, and real-world application of Chronic traumatic encephalopathy (CTE) perivascular tau pathology
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Chronic traumatic encephalopathy (CTE) perivascular tau pathology* (verified via 10-item post-reading MCQ).
+  - **Part 14: Fluid and imaging biomarkers: amyloid/tau PET, CSF, plasma p-tau217, NfL**
+    - *Topics:* Fluid and imaging biomarkers; Applied & methodological implications of fluid and imaging biomarkers
+    - *Subtopics:* amyloid/tau PET; CSF; plasma p-tau217; NfL
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Fluid and imaging biomarkers: amyloid/tau PET, CSF, plasma p-tau217, NfL* (verified via 10-item post-reading MCQ).
+  - **Part 15: Symptomatic drugs (donepezil, memantine, L-DOPA) vs. anti-amyloid mAbs**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Symptomatic drugs (donepezil, memantine, L-DOPA) vs. anti-amyloid mAbs; Empirical evidence, operationalization, and real-world application of Symptomatic drugs (donepezil, memantine, L-DOPA) vs. anti-amyloid mAbs
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Symptomatic drugs (donepezil, memantine, L-DOPA) vs. anti-amyloid mAbs* (verified via 10-item post-reading MCQ).
+  - **Part 16: Lifestyle moderators: vascular health, sleep, exercise, cognitive reserve**
+    - *Topics:* Lifestyle moderators; Applied & methodological implications of lifestyle moderators
+    - *Subtopics:* vascular health; sleep; exercise; cognitive reserve
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Lifestyle moderators: vascular health, sleep, exercise, cognitive reserve* (verified via 10-item post-reading MCQ).
+  - **Part 17: Ethical dilemmas of preclinical biomarker disclosure**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ethical dilemmas of preclinical biomarker disclosure; Empirical evidence, operationalization, and real-world application of Ethical dilemmas of preclinical biomarker disclosure
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ethical dilemmas of preclinical biomarker disclosure* (verified via 10-item post-reading MCQ).
+
+### Unit 24: Computational and Systems Neuroscience
+- **Stage & Progression:** Stage 5 (Clinical Neurobiology and Computational Systems — Advanced / Critical Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Computational and Systems Neuroscience* within Biological Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 23 and mastery of earlier Stage 4–5 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Computational and Systems Neuroscience* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world biological psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 23 (where applicable). Feeds directly into Unit 25.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Hodgkin-Huxley differential equations of membrane conductances**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Hodgkin-Huxley differential equations of membrane conductances; Empirical evidence, operationalization, and real-world application of Hodgkin-Huxley differential equations of membrane conductances
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Hodgkin-Huxley differential equations of membrane conductances* (verified via 10-item post-reading MCQ).
+  - **Part 02: Leaky integrate-and-fire and Izhikevich spiking neuron models**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Leaky integrate-and-fire and Izhikevich spiking neuron models; Empirical evidence, operationalization, and real-world application of Leaky integrate-and-fire and Izhikevich spiking neuron models
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Leaky integrate-and-fire and Izhikevich spiking neuron models* (verified via 10-item post-reading MCQ).
+  - **Part 03: Neural coding: rate coding, temporal spike-timing coding, sparse coding**
+    - *Topics:* Neural coding; Applied & methodological implications of neural coding
+    - *Subtopics:* rate coding; temporal spike-timing coding; sparse coding
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Neural coding: rate coding, temporal spike-timing coding, sparse coding* (verified via 10-item post-reading MCQ).
+  - **Part 04: Population vector and neural manifold / state-space dynamics**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Population vector and neural manifold / state-space dynamics; Empirical evidence, operationalization, and real-world application of Population vector and neural manifold / state-space dynamics
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Population vector and neural manifold / state-space dynamics* (verified via 10-item post-reading MCQ).
+  - **Part 05: Information theory in neuroscience: Shannon entropy and mutual information**
+    - *Topics:* Information theory in neuroscience; Applied & methodological implications of information theory in neuroscience
+    - *Subtopics:* Shannon entropy; mutual information
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Information theory in neuroscience: Shannon entropy and mutual information* (verified via 10-item post-reading MCQ).
+  - **Part 06: Canonical cortical microcircuit and layer-specific feed-forward/feedback**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Canonical cortical microcircuit and layer-specific feed-forward/feedback; Empirical evidence, operationalization, and real-world application of Canonical cortical microcircuit and layer-specific feed-forward/feedback
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Canonical cortical microcircuit and layer-specific feed-forward/feedback* (verified via 10-item post-reading MCQ).
+  - **Part 07: Predictive coding architectures: error units vs. prediction units**
+    - *Topics:* Predictive coding architectures; Applied & methodological implications of predictive coding architectures
+    - *Subtopics:* error units; . prediction units
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Predictive coding architectures: error units vs. prediction units* (verified via 10-item post-reading MCQ).
+  - **Part 08: Neural oscillations: delta, theta, alpha, beta, gamma functions**
+    - *Topics:* Neural oscillations; Applied & methodological implications of neural oscillations
+    - *Subtopics:* delta; theta; alpha; beta; gamma functions
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Neural oscillations: delta, theta, alpha, beta, gamma functions* (verified via 10-item post-reading MCQ).
+  - **Part 09: Cross-frequency theta-gamma phase-amplitude coupling**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cross-frequency theta-gamma phase-amplitude coupling; Empirical evidence, operationalization, and real-world application of Cross-frequency theta-gamma phase-amplitude coupling
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cross-frequency theta-gamma phase-amplitude coupling* (verified via 10-item post-reading MCQ).
+  - **Part 10: Large-scale resting-state networks: DMN, FPN, Salience, Dorsal Attention**
+    - *Topics:* Large-scale resting-state networks; Applied & methodological implications of large-scale resting-state networks
+    - *Subtopics:* DMN; FPN; Salience; Dorsal Attention
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Large-scale resting-state networks: DMN, FPN, Salience, Dorsal Attention* (verified via 10-item post-reading MCQ).
+  - **Part 11: Graph theory connectomics: small-worldness, degree, hubs, rich-club**
+    - *Topics:* Graph theory connectomics; Applied & methodological implications of graph theory connectomics
+    - *Subtopics:* small-worldness; degree; hubs; rich-club
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Graph theory connectomics: small-worldness, degree, hubs, rich-club* (verified via 10-item post-reading MCQ).
+  - **Part 12: Attractor networks: continuous ring attractors (head direction) and discrete**
+    - *Topics:* Attractor networks; Applied & methodological implications of attractor networks
+    - *Subtopics:* continuous ring attractors (head direction); discrete
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Attractor networks: continuous ring attractors (head direction) and discrete* (verified via 10-item post-reading MCQ).
+  - **Part 13: Dynamic Causal Modeling (DCM) vs. Granger causality**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Dynamic Causal Modeling (DCM) vs. Granger causality; Empirical evidence, operationalization, and real-world application of Dynamic Causal Modeling (DCM) vs. Granger causality
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Dynamic Causal Modeling (DCM) vs. Granger causality* (verified via 10-item post-reading MCQ).
+  - **Part 14: Oscillatory coherence and communication-through-coherence (Fries)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Oscillatory coherence and communication-through-coherence (Fries); Empirical evidence, operationalization, and real-world application of Oscillatory coherence and communication-through-coherence (Fries)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Oscillatory coherence and communication-through-coherence (Fries)* (verified via 10-item post-reading MCQ).
+  - **Part 15: Whole-brain biophysical network models (The Virtual Brain)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Whole-brain biophysical network models (The Virtual Brain); Empirical evidence, operationalization, and real-world application of Whole-brain biophysical network models (The Virtual Brain)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Whole-brain biophysical network models (The Virtual Brain)* (verified via 10-item post-reading MCQ).
+  - **Part 16: Neuromorphic hardware and energy-efficient spiking AI**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Neuromorphic hardware and energy-efficient spiking AI; Empirical evidence, operationalization, and real-world application of Neuromorphic hardware and energy-efficient spiking AI
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Neuromorphic hardware and energy-efficient spiking AI* (verified via 10-item post-reading MCQ).
+  - **Part 17: Bridging micro-scale biophysics with macro-scale cognition**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Bridging micro-scale biophysics with macro-scale cognition; Empirical evidence, operationalization, and real-world application of Bridging micro-scale biophysics with macro-scale cognition
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Bridging micro-scale biophysics with macro-scale cognition* (verified via 10-item post-reading MCQ).
+
+### Unit 25: Neuroimmunology and the Gut-Brain Axis
+- **Stage & Progression:** Stage 5 (Clinical Neurobiology and Computational Systems — Advanced / Critical Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Neuroimmunology and the Gut-Brain Axis* within Biological Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 24 and mastery of earlier Stage 4–5 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Neuroimmunology and the Gut-Brain Axis* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world biological psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 24 (where applicable). Feeds directly into Unit 26.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Privilege vs. active immune surveillance in the central nervous system**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Privilege vs. active immune surveillance in the central nervous system; Empirical evidence, operationalization, and real-world application of Privilege vs. active immune surveillance in the central nervous system
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Privilege vs. active immune surveillance in the central nervous system* (verified via 10-item post-reading MCQ).
+  - **Part 02: Meningeal lymphatics (Louveau/Kipnis) and glymphatic drainage**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Meningeal lymphatics (Louveau/Kipnis) and glymphatic drainage; Empirical evidence, operationalization, and real-world application of Meningeal lymphatics (Louveau/Kipnis) and glymphatic drainage
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Meningeal lymphatics (Louveau/Kipnis) and glymphatic drainage* (verified via 10-item post-reading MCQ).
+  - **Part 03: Blood-brain barrier breakdown under stress, aging, and trauma**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Blood-brain barrier breakdown under stress, aging, and trauma; Empirical evidence, operationalization, and real-world application of Blood-brain barrier breakdown under stress, aging, and trauma
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Blood-brain barrier breakdown under stress, aging, and trauma* (verified via 10-item post-reading MCQ).
+  - **Part 04: Microglial resting surveillance vs. pro-inflammatory phenotypes**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Microglial resting surveillance vs. pro-inflammatory phenotypes; Empirical evidence, operationalization, and real-world application of Microglial resting surveillance vs. pro-inflammatory phenotypes
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Microglial resting surveillance vs. pro-inflammatory phenotypes* (verified via 10-item post-reading MCQ).
+  - **Part 05: Complement cascade (C1q, C3) in developmental and neurodegenerative pruning**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Complement cascade (C1q, C3) in developmental and neurodegenerative pruning; Empirical evidence, operationalization, and real-world application of Complement cascade (C1q, C3) in developmental and neurodegenerative pruning
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Complement cascade (C1q, C3) in developmental and neurodegenerative pruning* (verified via 10-item post-reading MCQ).
+  - **Part 06: Peripheral cytokines crossing BBB or signaling via vagal afferents**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Peripheral cytokines crossing BBB or signaling via vagal afferents; Empirical evidence, operationalization, and real-world application of Peripheral cytokines crossing BBB or signaling via vagal afferents
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Peripheral cytokines crossing BBB or signaling via vagal afferents* (verified via 10-item post-reading MCQ).
+  - **Part 07: IDO enzyme, tryptophan depletion, and kynurenine/quinolinic neurotoxicity**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of IDO enzyme, tryptophan depletion, and kynurenine/quinolinic neurotoxicity; Empirical evidence, operationalization, and real-world application of IDO enzyme, tryptophan depletion, and kynurenine/quinolinic neurotoxicity
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *IDO enzyme, tryptophan depletion, and kynurenine/quinolinic neurotoxicity* (verified via 10-item post-reading MCQ).
+  - **Part 08: Autoimmune encephalitis (anti-NMDAR) mimicking acute psychosis**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Autoimmune encephalitis (anti-NMDAR) mimicking acute psychosis; Empirical evidence, operationalization, and real-world application of Autoimmune encephalitis (anti-NMDAR) mimicking acute psychosis
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Autoimmune encephalitis (anti-NMDAR) mimicking acute psychosis* (verified via 10-item post-reading MCQ).
+  - **Part 09: Enteric nervous system ('second brain') and vagal bidirectional loops**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Enteric nervous system ('second brain') and vagal bidirectional loops; Empirical evidence, operationalization, and real-world application of Enteric nervous system ('second brain') and vagal bidirectional loops
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Enteric nervous system ('second brain') and vagal bidirectional loops* (verified via 10-item post-reading MCQ).
+  - **Part 10: Gut microbiome metabolites: short-chain fatty acids (butyrate), GABA, 5-HT**
+    - *Topics:* Gut microbiome metabolites; Applied & methodological implications of gut microbiome metabolites
+    - *Subtopics:* short-chain fatty acids (butyrate); GABA; 5-HT
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Gut microbiome metabolites: short-chain fatty acids (butyrate), GABA, 5-HT* (verified via 10-item post-reading MCQ).
+  - **Part 11: Germ-free rodent studies: HPA hyperreactivity and social deficits**
+    - *Topics:* Germ-free rodent studies; Applied & methodological implications of germ-free rodent studies
+    - *Subtopics:* HPA hyperreactivity; social deficits
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Germ-free rodent studies: HPA hyperreactivity and social deficits* (verified via 10-item post-reading MCQ).
+  - **Part 12: Antibiotic, diet, and stress perturbations of microbiome-brain signaling**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Antibiotic, diet, and stress perturbations of microbiome-brain signaling; Empirical evidence, operationalization, and real-world application of Antibiotic, diet, and stress perturbations of microbiome-brain signaling
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Antibiotic, diet, and stress perturbations of microbiome-brain signaling* (verified via 10-item post-reading MCQ).
+  - **Part 13: Neuroinflammation in major depressive disorder and treatment resistance**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Neuroinflammation in major depressive disorder and treatment resistance; Empirical evidence, operationalization, and real-world application of Neuroinflammation in major depressive disorder and treatment resistance
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Neuroinflammation in major depressive disorder and treatment resistance* (verified via 10-item post-reading MCQ).
+  - **Part 14: Microbiome and alpha-synuclein pathology in Parkinson's disease**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Microbiome and alpha-synuclein pathology in Parkinson's disease; Empirical evidence, operationalization, and real-world application of Microbiome and alpha-synuclein pathology in Parkinson's disease
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Microbiome and alpha-synuclein pathology in Parkinson's disease* (verified via 10-item post-reading MCQ).
+  - **Part 15: Sleep deprivation, microglial astrocytic phagocytosis, and BBB leaks**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Sleep deprivation, microglial astrocytic phagocytosis, and BBB leaks; Empirical evidence, operationalization, and real-world application of Sleep deprivation, microglial astrocytic phagocytosis, and BBB leaks
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sleep deprivation, microglial astrocytic phagocytosis, and BBB leaks* (verified via 10-item post-reading MCQ).
+  - **Part 16: Clinical trials of anti-inflammatory adjuncts and psychobiotics**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Clinical trials of anti-inflammatory adjuncts and psychobiotics; Empirical evidence, operationalization, and real-world application of Clinical trials of anti-inflammatory adjuncts and psychobiotics
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Clinical trials of anti-inflammatory adjuncts and psychobiotics* (verified via 10-item post-reading MCQ).
+  - **Part 17: Separating rigorous neuroimmune mechanisms from microbiome hype**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Separating rigorous neuroimmune mechanisms from microbiome hype; Empirical evidence, operationalization, and real-world application of Separating rigorous neuroimmune mechanisms from microbiome hype
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Separating rigorous neuroimmune mechanisms from microbiome hype* (verified via 10-item post-reading MCQ).
+
+### Unit 26: Consciousness, Anesthesia, and Brain States
+- **Stage & Progression:** Stage 6 (Consciousness, Advanced Methods, Evolution, and Neuroethics — Expert development / Independent Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Consciousness, Anesthesia, and Brain States* within Biological Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 25 and mastery of earlier Stage 5–6 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Consciousness, Anesthesia, and Brain States* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world biological psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 25 (where applicable). Feeds directly into Unit 27.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Thalamocortical loops and nonspecific intralaminar thalamic nuclei**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Thalamocortical loops and nonspecific intralaminar thalamic nuclei; Empirical evidence, operationalization, and real-world application of Thalamocortical loops and nonspecific intralaminar thalamic nuclei
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Thalamocortical loops and nonspecific intralaminar thalamic nuclei* (verified via 10-item post-reading MCQ).
+  - **Part 02: Brainstem ascending reticular activating system (ARAS) lesion syndromes**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Brainstem ascending reticular activating system (ARAS) lesion syndromes; Empirical evidence, operationalization, and real-world application of Brainstem ascending reticular activating system (ARAS) lesion syndromes
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Brainstem ascending reticular activating system (ARAS) lesion syndromes* (verified via 10-item post-reading MCQ).
+  - **Part 03: Propofol, etomidate, and barbiturates: GABA-A potentiation**
+    - *Topics:* Propofol, etomidate, and barbiturates; Applied & methodological implications of propofol, etomidate, and barbiturates
+    - *Subtopics:* GABA-A potentiation; Empirical evidence and boundary conditions of propofol, etomidate, and barbiturates
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Propofol, etomidate, and barbiturates: GABA-A potentiation* (verified via 10-item post-reading MCQ).
+  - **Part 04: Ketamine and nitrous oxide: NMDA antagonism and cortical dissociation**
+    - *Topics:* Ketamine and nitrous oxide; Applied & methodological implications of ketamine and nitrous oxide
+    - *Subtopics:* NMDA antagonism; cortical dissociation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ketamine and nitrous oxide: NMDA antagonism and cortical dissociation* (verified via 10-item post-reading MCQ).
+  - **Part 05: Volatile anesthetics and two-pore-domain K+ channels**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Volatile anesthetics and two-pore-domain K+ channels; Empirical evidence, operationalization, and real-world application of Volatile anesthetics and two-pore-domain K+ channels
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Volatile anesthetics and two-pore-domain K+ channels* (verified via 10-item post-reading MCQ).
+  - **Part 06: Loss of frontoparietal feedback connectivity under anesthesia**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Loss of frontoparietal feedback connectivity under anesthesia; Empirical evidence, operationalization, and real-world application of Loss of frontoparietal feedback connectivity under anesthesia
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Loss of frontoparietal feedback connectivity under anesthesia* (verified via 10-item post-reading MCQ).
+  - **Part 07: Perturbational Complexity Index (PCI — Massimini) via TMS-EEG**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Perturbational Complexity Index (PCI — Massimini) via TMS-EEG; Empirical evidence, operationalization, and real-world application of Perturbational Complexity Index (PCI — Massimini) via TMS-EEG
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Perturbational Complexity Index (PCI — Massimini) via TMS-EEG* (verified via 10-item post-reading MCQ).
+  - **Part 08: Slow-wave sleep vs. general anesthesia vs. coma**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Slow-wave sleep vs. general anesthesia vs. coma; Empirical evidence, operationalization, and real-world application of Slow-wave sleep vs. general anesthesia vs. coma
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Slow-wave sleep vs. general anesthesia vs. coma* (verified via 10-item post-reading MCQ).
+  - **Part 09: Vegetative state (UWS) vs. Minimally Conscious State (MCS)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Vegetative state (UWS) vs. Minimally Conscious State (MCS); Empirical evidence, operationalization, and real-world application of Vegetative state (UWS) vs. Minimally Conscious State (MCS)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Vegetative state (UWS) vs. Minimally Conscious State (MCS)* (verified via 10-item post-reading MCQ).
+  - **Part 10: Cognitive motor dissociation (covert consciousness) on fMRI/EEG**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cognitive motor dissociation (covert consciousness) on fMRI/EEG; Empirical evidence, operationalization, and real-world application of Cognitive motor dissociation (covert consciousness) on fMRI/EEG
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cognitive motor dissociation (covert consciousness) on fMRI/EEG* (verified via 10-item post-reading MCQ).
+  - **Part 11: Psychedelic neuroscience: psilocybin, LSD, DMT at 5-HT2A**
+    - *Topics:* Psychedelic neuroscience; Applied & methodological implications of psychedelic neuroscience
+    - *Subtopics:* psilocybin; LSD; DMT at 5-HT2A
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Psychedelic neuroscience: psilocybin, LSD, DMT at 5-HT2A* (verified via 10-item post-reading MCQ).
+  - **Part 12: DMN disintegration, global hyperconnectivity, and Entropic Brain Hypothesis**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of DMN disintegration, global hyperconnectivity, and Entropic Brain Hypothesis; Empirical evidence, operationalization, and real-world application of DMN disintegration, global hyperconnectivity, and Entropic Brain Hypothesis
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *DMN disintegration, global hyperconnectivity, and Entropic Brain Hypothesis* (verified via 10-item post-reading MCQ).
+  - **Part 13: Near-death experiences: terminal hypoxia and cortical spreading depolarization**
+    - *Topics:* Near-death experiences; Applied & methodological implications of near-death experiences
+    - *Subtopics:* terminal hypoxia; cortical spreading depolarization
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Near-death experiences: terminal hypoxia and cortical spreading depolarization* (verified via 10-item post-reading MCQ).
+  - **Part 14: Absence seizures and generalized spike-wave consciousness disruption**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Absence seizures and generalized spike-wave consciousness disruption; Empirical evidence, operationalization, and real-world application of Absence seizures and generalized spike-wave consciousness disruption
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Absence seizures and generalized spike-wave consciousness disruption* (verified via 10-item post-reading MCQ).
+  - **Part 15: Lucid dreaming: hybrid REM + dorsolateral prefrontal gamma**
+    - *Topics:* Lucid dreaming; Applied & methodological implications of lucid dreaming
+    - *Subtopics:* hybrid REM + dorsolateral prefrontal gamma; Empirical evidence and boundary conditions of lucid dreaming
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Lucid dreaming: hybrid REM + dorsolateral prefrontal gamma* (verified via 10-item post-reading MCQ).
+  - **Part 16: Global Neuronal Workspace vs. IIT empirical adversarial tests**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Global Neuronal Workspace vs. IIT empirical adversarial tests; Empirical evidence, operationalization, and real-world application of Global Neuronal Workspace vs. IIT empirical adversarial tests
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Global Neuronal Workspace vs. IIT empirical adversarial tests* (verified via 10-item post-reading MCQ).
+  - **Part 17: Neuroethics of end-of-life decisions with covert awareness**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Neuroethics of end-of-life decisions with covert awareness; Empirical evidence, operationalization, and real-world application of Neuroethics of end-of-life decisions with covert awareness
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Neuroethics of end-of-life decisions with covert awareness* (verified via 10-item post-reading MCQ).
+
+### Unit 27: Neuropsychology of Language and Executive Syndromes
+- **Stage & Progression:** Stage 6 (Consciousness, Advanced Methods, Evolution, and Neuroethics — Expert development / Independent Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Neuropsychology of Language and Executive Syndromes* within Biological Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 26 and mastery of earlier Stage 5–6 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Neuropsychology of Language and Executive Syndromes* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world biological psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 26 (where applicable). Feeds directly into Unit 28.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Wernicke-Geschwind classical model and its modern revision**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Wernicke-Geschwind classical model and its modern revision; Empirical evidence, operationalization, and real-world application of Wernicke-Geschwind classical model and its modern revision
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Wernicke-Geschwind classical model and its modern revision* (verified via 10-item post-reading MCQ).
+  - **Part 02: Hickok & Poeppel dual-stream speech model: ventral vs. dorsal**
+    - *Topics:* Hickok & Poeppel dual-stream speech model; Applied & methodological implications of hickok & poeppel dual-stream speech model
+    - *Subtopics:* ventral; . dorsal
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Hickok & Poeppel dual-stream speech model: ventral vs. dorsal* (verified via 10-item post-reading MCQ).
+  - **Part 03: Broca's aphasia: nonfluent agrammatic speech and apraxia**
+    - *Topics:* Broca's aphasia; Applied & methodological implications of broca's aphasia
+    - *Subtopics:* nonfluent agrammatic speech; apraxia
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Broca's aphasia: nonfluent agrammatic speech and apraxia* (verified via 10-item post-reading MCQ).
+  - **Part 04: Wernicke's aphasia: fluent paraphasic speech and comprehension loss**
+    - *Topics:* Wernicke's aphasia; Applied & methodological implications of wernicke's aphasia
+    - *Subtopics:* fluent paraphasic speech; comprehension loss
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Wernicke's aphasia: fluent paraphasic speech and comprehension loss* (verified via 10-item post-reading MCQ).
+  - **Part 05: Conduction aphasia (arcuate fasciculus) and repetition deficit**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Conduction aphasia (arcuate fasciculus) and repetition deficit; Empirical evidence, operationalization, and real-world application of Conduction aphasia (arcuate fasciculus) and repetition deficit
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Conduction aphasia (arcuate fasciculus) and repetition deficit* (verified via 10-item post-reading MCQ).
+  - **Part 06: Anomic, global, and transcortical motor/sensory aphasias**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Anomic, global, and transcortical motor/sensory aphasias; Empirical evidence, operationalization, and real-world application of Anomic, global, and transcortical motor/sensory aphasias
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Anomic, global, and transcortical motor/sensory aphasias* (verified via 10-item post-reading MCQ).
+  - **Part 07: Primary progressive aphasias (PPA): nonfluent, semantic, logopenic**
+    - *Topics:* Primary progressive aphasias (PPA); Applied & methodological implications of primary progressive aphasias (ppa)
+    - *Subtopics:* nonfluent; semantic; logopenic
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Primary progressive aphasias (PPA): nonfluent, semantic, logopenic* (verified via 10-item post-reading MCQ).
+  - **Part 08: Alexia without agraphia (pure alexia) as splenium disconnection**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Alexia without agraphia (pure alexia) as splenium disconnection; Empirical evidence, operationalization, and real-world application of Alexia without agraphia (pure alexia) as splenium disconnection
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Alexia without agraphia (pure alexia) as splenium disconnection* (verified via 10-item post-reading MCQ).
+  - **Part 09: Right-hemisphere aprosodia and pragmatic discourse deficits**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Right-hemisphere aprosodia and pragmatic discourse deficits; Empirical evidence, operationalization, and real-world application of Right-hemisphere aprosodia and pragmatic discourse deficits
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Right-hemisphere aprosodia and pragmatic discourse deficits* (verified via 10-item post-reading MCQ).
+  - **Part 10: Dorsolateral prefrontal syndrome: dysexecutive planning and perseveration**
+    - *Topics:* Dorsolateral prefrontal syndrome; Applied & methodological implications of dorsolateral prefrontal syndrome
+    - *Subtopics:* dysexecutive planning; perseveration
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Dorsolateral prefrontal syndrome: dysexecutive planning and perseveration* (verified via 10-item post-reading MCQ).
+  - **Part 11: Orbitofrontal syndrome: disinhibition, utilization behavior, sociopathy**
+    - *Topics:* Orbitofrontal syndrome; Applied & methodological implications of orbitofrontal syndrome
+    - *Subtopics:* disinhibition; utilization behavior; sociopathy
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Orbitofrontal syndrome: disinhibition, utilization behavior, sociopathy* (verified via 10-item post-reading MCQ).
+  - **Part 12: Medial frontal / anterior cingulate syndrome: akinetic mutism**
+    - *Topics:* Medial frontal / anterior cingulate syndrome; Applied & methodological implications of medial frontal / anterior cingulate syndrome
+    - *Subtopics:* akinetic mutism; Empirical evidence and boundary conditions of medial frontal / anterior cingulate syndrome
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Medial frontal / anterior cingulate syndrome: akinetic mutism* (verified via 10-item post-reading MCQ).
+  - **Part 13: Korsakoff's syndrome: thiamine deficiency, mammillary bodies, confabulation**
+    - *Topics:* Korsakoff's syndrome; Applied & methodological implications of korsakoff's syndrome
+    - *Subtopics:* thiamine deficiency; mammillary bodies; confabulation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Korsakoff's syndrome: thiamine deficiency, mammillary bodies, confabulation* (verified via 10-item post-reading MCQ).
+  - **Part 14: Transient global amnesia vs. functional psychogenic amnesia**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Transient global amnesia vs. functional psychogenic amnesia; Empirical evidence, operationalization, and real-world application of Transient global amnesia vs. functional psychogenic amnesia
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Transient global amnesia vs. functional psychogenic amnesia* (verified via 10-item post-reading MCQ).
+  - **Part 15: Visual agnosias, optic ataxia, and tactile agnosia**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Visual agnosias, optic ataxia, and tactile agnosia; Empirical evidence, operationalization, and real-world application of Visual agnosias, optic ataxia, and tactile agnosia
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Visual agnosias, optic ataxia, and tactile agnosia* (verified via 10-item post-reading MCQ).
+  - **Part 16: Awake craniotomy and direct electrical stimulation (DES) language mapping**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Awake craniotomy and direct electrical stimulation (DES) language mapping; Empirical evidence, operationalization, and real-world application of Awake craniotomy and direct electrical stimulation (DES) language mapping
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Awake craniotomy and direct electrical stimulation (DES) language mapping* (verified via 10-item post-reading MCQ).
+  - **Part 17: Principles of neurorehabilitation and speech-language plasticity**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Principles of neurorehabilitation and speech-language plasticity; Empirical evidence, operationalization, and real-world application of Principles of neurorehabilitation and speech-language plasticity
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Principles of neurorehabilitation and speech-language plasticity* (verified via 10-item post-reading MCQ).
+
+### Unit 28: Advanced Neuroimaging and Electrophysiology
+- **Stage & Progression:** Stage 6 (Consciousness, Advanced Methods, Evolution, and Neuroethics — Expert development / Independent Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Advanced Neuroimaging and Electrophysiology* within Biological Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 27 and mastery of earlier Stage 5–6 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Advanced Neuroimaging and Electrophysiology* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world biological psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 27 (where applicable). Feeds directly into Unit 29.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: MRI physics intuition: B0, RF pulses, T1/T2 relaxation, k-space**
+    - *Topics:* MRI physics intuition; Applied & methodological implications of mri physics intuition
+    - *Subtopics:* B0; RF pulses; T1/T2 relaxation; k-space
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *MRI physics intuition: B0, RF pulses, T1/T2 relaxation, k-space* (verified via 10-item post-reading MCQ).
+  - **Part 02: fMRI preprocessing: slice timing, motion realignment, normalization, smoothing**
+    - *Topics:* fMRI preprocessing; Applied & methodological implications of fmri preprocessing
+    - *Subtopics:* slice timing; motion realignment; normalization; smoothing
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *fMRI preprocessing: slice timing, motion realignment, normalization, smoothing* (verified via 10-item post-reading MCQ).
+  - **Part 03: General Linear Model (GLM) and canonical hemodynamic response function**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of General Linear Model (GLM) and canonical hemodynamic response function; Empirical evidence, operationalization, and real-world application of General Linear Model (GLM) and canonical hemodynamic response function
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *General Linear Model (GLM) and canonical hemodynamic response function* (verified via 10-item post-reading MCQ).
+  - **Part 04: Multiple comparisons problem: FWE, FDR, cluster-extent (Eklund et al.)**
+    - *Topics:* Multiple comparisons problem; Applied & methodological implications of multiple comparisons problem
+    - *Subtopics:* FWE; FDR; cluster-extent (Eklund et al.)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Multiple comparisons problem: FWE, FDR, cluster-extent (Eklund et al.)* (verified via 10-item post-reading MCQ).
+  - **Part 05: Threshold-Free Cluster Enhancement (TFCE) and permutation testing**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Threshold-Free Cluster Enhancement (TFCE) and permutation testing; Empirical evidence, operationalization, and real-world application of Threshold-Free Cluster Enhancement (TFCE) and permutation testing
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Threshold-Free Cluster Enhancement (TFCE) and permutation testing* (verified via 10-item post-reading MCQ).
+  - **Part 06: Resting-state functional connectivity: seed-based, ICA, global signal debate**
+    - *Topics:* Resting-state functional connectivity; Applied & methodological implications of resting-state functional connectivity
+    - *Subtopics:* seed-based; ICA; global signal debate
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Resting-state functional connectivity: seed-based, ICA, global signal debate* (verified via 10-item post-reading MCQ).
+  - **Part 07: Multivoxel Pattern Analysis (MVPA) and avoiding cross-validation leakage**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Multivoxel Pattern Analysis (MVPA) and avoiding cross-validation leakage; Empirical evidence, operationalization, and real-world application of Multivoxel Pattern Analysis (MVPA) and avoiding cross-validation leakage
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Multivoxel Pattern Analysis (MVPA) and avoiding cross-validation leakage* (verified via 10-item post-reading MCQ).
+  - **Part 08: 7-Tesla laminar/layer-specific fMRI resolving cortical depth**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of 7-Tesla laminar/layer-specific fMRI resolving cortical depth; Empirical evidence, operationalization, and real-world application of 7-Tesla laminar/layer-specific fMRI resolving cortical depth
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *7-Tesla laminar/layer-specific fMRI resolving cortical depth* (verified via 10-item post-reading MCQ).
+  - **Part 09: EEG/MEG inverse problem and source reconstruction (beamforming, MNE)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of EEG/MEG inverse problem and source reconstruction (beamforming, MNE); Empirical evidence, operationalization, and real-world application of EEG/MEG inverse problem and source reconstruction (beamforming, MNE)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *EEG/MEG inverse problem and source reconstruction (beamforming, MNE)* (verified via 10-item post-reading MCQ).
+  - **Part 10: Time-frequency wavelet decomposition and phase-locking value**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Time-frequency wavelet decomposition and phase-locking value; Empirical evidence, operationalization, and real-world application of Time-frequency wavelet decomposition and phase-locking value
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Time-frequency wavelet decomposition and phase-locking value* (verified via 10-item post-reading MCQ).
+  - **Part 11: Simultaneous EEG-fMRI integration**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Simultaneous EEG-fMRI integration; Empirical evidence, operationalization, and real-world application of Simultaneous EEG-fMRI integration
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Simultaneous EEG-fMRI integration* (verified via 10-item post-reading MCQ).
+  - **Part 12: Two-photon calcium imaging (GCaMP) in awake behaving mice**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Two-photon calcium imaging (GCaMP) in awake behaving mice; Empirical evidence, operationalization, and real-world application of Two-photon calcium imaging (GCaMP) in awake behaving mice
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Two-photon calcium imaging (GCaMP) in awake behaving mice* (verified via 10-item post-reading MCQ).
+  - **Part 13: Neuropixels high-density silicon probes recording thousands of neurons**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Neuropixels high-density silicon probes recording thousands of neurons; Empirical evidence, operationalization, and real-world application of Neuropixels high-density silicon probes recording thousands of neurons
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Neuropixels high-density silicon probes recording thousands of neurons* (verified via 10-item post-reading MCQ).
+  - **Part 14: Fiber photometry with genetically encoded neuromodulator sensors (dLight, GRAB)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Fiber photometry with genetically encoded neuromodulator sensors (dLight, GRAB); Empirical evidence, operationalization, and real-world application of Fiber photometry with genetically encoded neuromodulator sensors (dLight, GRAB)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Fiber photometry with genetically encoded neuromodulator sensors (dLight, GRAB)* (verified via 10-item post-reading MCQ).
+  - **Part 15: Brain-wide association studies (BWAS — Marek et al.): sample size reality**
+    - *Topics:* Brain-wide association studies (BWAS — Marek et al.); Applied & methodological implications of brain-wide association studies (bwas — marek et al.)
+    - *Subtopics:* sample size reality; Empirical evidence and boundary conditions of brain-wide association studies (bwas — marek et al.)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Brain-wide association studies (BWAS — Marek et al.): sample size reality* (verified via 10-item post-reading MCQ).
+  - **Part 16: BIDS (Brain Imaging Data Structure) and fMRIPrep reproducibility**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of BIDS (Brain Imaging Data Structure) and fMRIPrep reproducibility; Empirical evidence, operationalization, and real-world application of BIDS (Brain Imaging Data Structure) and fMRIPrep reproducibility
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *BIDS (Brain Imaging Data Structure) and fMRIPrep reproducibility* (verified via 10-item post-reading MCQ).
+  - **Part 17: Multiverse pipelines and preregistered neuroimaging analysis**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Multiverse pipelines and preregistered neuroimaging analysis; Empirical evidence, operationalization, and real-world application of Multiverse pipelines and preregistered neuroimaging analysis
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Multiverse pipelines and preregistered neuroimaging analysis* (verified via 10-item post-reading MCQ).
+
+### Unit 29: Evolutionary Neurobiology and Comparative Cognition
+- **Stage & Progression:** Stage 6 (Consciousness, Advanced Methods, Evolution, and Neuroethics — Expert development / Independent Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Evolutionary Neurobiology and Comparative Cognition* within Biological Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 28 and mastery of earlier Stage 5–6 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Evolutionary Neurobiology and Comparative Cognition* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world biological psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 28 (where applicable). Feeds directly into Unit 30.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Phylogenetic conservation vs. divergent brain specializations**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Phylogenetic conservation vs. divergent brain specializations; Empirical evidence, operationalization, and real-world application of Phylogenetic conservation vs. divergent brain specializations
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Phylogenetic conservation vs. divergent brain specializations* (verified via 10-item post-reading MCQ).
+  - **Part 02: Encephalization Quotient (EQ) and allometric brain-body scaling**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Encephalization Quotient (EQ) and allometric brain-body scaling; Empirical evidence, operationalization, and real-world application of Encephalization Quotient (EQ) and allometric brain-body scaling
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Encephalization Quotient (EQ) and allometric brain-body scaling* (verified via 10-item post-reading MCQ).
+  - **Part 03: Isotropic fractionator: primate vs. rodent neuronal scaling (Herculano-Houzel)**
+    - *Topics:* Isotropic fractionator; Applied & methodological implications of isotropic fractionator
+    - *Subtopics:* primate; . rodent neuronal scaling (Herculano-Houzel)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Isotropic fractionator: primate vs. rodent neuronal scaling (Herculano-Houzel)* (verified via 10-item post-reading MCQ).
+  - **Part 04: Evolution of the six-layered mammalian neocortex from reptilian dorsal pallium**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Evolution of the six-layered mammalian neocortex from reptilian dorsal pallium; Empirical evidence, operationalization, and real-world application of Evolution of the six-layered mammalian neocortex from reptilian dorsal pallium
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evolution of the six-layered mammalian neocortex from reptilian dorsal pallium* (verified via 10-item post-reading MCQ).
+  - **Part 05: Prefrontal cortex expansion and metabolic costs in hominins**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Prefrontal cortex expansion and metabolic costs in hominins; Empirical evidence, operationalization, and real-world application of Prefrontal cortex expansion and metabolic costs in hominins
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Prefrontal cortex expansion and metabolic costs in hominins* (verified via 10-item post-reading MCQ).
+  - **Part 06: Social Brain Hypothesis (Dunbar) vs. ecological foraging hypotheses**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Social Brain Hypothesis (Dunbar) vs. ecological foraging hypotheses; Empirical evidence, operationalization, and real-world application of Social Brain Hypothesis (Dunbar) vs. ecological foraging hypotheses
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Social Brain Hypothesis (Dunbar) vs. ecological foraging hypotheses* (verified via 10-item post-reading MCQ).
+  - **Part 07: Cooking hypothesis (Wrangham/Herculano-Houzel) lifting metabolic ceilings**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cooking hypothesis (Wrangham/Herculano-Houzel) lifting metabolic ceilings; Empirical evidence, operationalization, and real-world application of Cooking hypothesis (Wrangham/Herculano-Houzel) lifting metabolic ceilings
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cooking hypothesis (Wrangham/Herculano-Houzel) lifting metabolic ceilings* (verified via 10-item post-reading MCQ).
+  - **Part 08: Avian pallium (nidopallium caudolaterale): convergent executive cortex**
+    - *Topics:* Avian pallium (nidopallium caudolaterale); Applied & methodological implications of avian pallium (nidopallium caudolaterale)
+    - *Subtopics:* convergent executive cortex; Empirical evidence and boundary conditions of avian pallium (nidopallium caudolaterale)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Avian pallium (nidopallium caudolaterale): convergent executive cortex* (verified via 10-item post-reading MCQ).
+  - **Part 09: Corvid and parrot tool use, episodic memory, and dense forebrain neurons**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Corvid and parrot tool use, episodic memory, and dense forebrain neurons; Empirical evidence, operationalization, and real-world application of Corvid and parrot tool use, episodic memory, and dense forebrain neurons
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Corvid and parrot tool use, episodic memory, and dense forebrain neurons* (verified via 10-item post-reading MCQ).
+  - **Part 10: Cephalopod (octopus) distributed nervous system and arm autonomy**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cephalopod (octopus) distributed nervous system and arm autonomy; Empirical evidence, operationalization, and real-world application of Cephalopod (octopus) distributed nervous system and arm autonomy
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cephalopod (octopus) distributed nervous system and arm autonomy* (verified via 10-item post-reading MCQ).
+  - **Part 11: Comparative vocal learning: songbirds, parrots, cetaceans, humans**
+    - *Topics:* Comparative vocal learning; Applied & methodological implications of comparative vocal learning
+    - *Subtopics:* songbirds; parrots; cetaceans; humans
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Comparative vocal learning: songbirds, parrots, cetaceans, humans* (verified via 10-item post-reading MCQ).
+  - **Part 12: FOXP2 gene and cortico-basal ganglia motor-speech adaptations**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of FOXP2 gene and cortico-basal ganglia motor-speech adaptations; Empirical evidence, operationalization, and real-world application of FOXP2 gene and cortico-basal ganglia motor-speech adaptations
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *FOXP2 gene and cortico-basal ganglia motor-speech adaptations* (verified via 10-item post-reading MCQ).
+  - **Part 13: Mirror self-recognition across apes, dolphins, elephants, magpies**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Mirror self-recognition across apes, dolphins, elephants, magpies; Empirical evidence, operationalization, and real-world application of Mirror self-recognition across apes, dolphins, elephants, magpies
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mirror self-recognition across apes, dolphins, elephants, magpies* (verified via 10-item post-reading MCQ).
+  - **Part 14: Domestication syndrome and neural crest cell migration hypothesis**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Domestication syndrome and neural crest cell migration hypothesis; Empirical evidence, operationalization, and real-world application of Domestication syndrome and neural crest cell migration hypothesis
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Domestication syndrome and neural crest cell migration hypothesis* (verified via 10-item post-reading MCQ).
+  - **Part 15: Evolutionary trade-offs: childbirth obstetric dilemma and altriciality**
+    - *Topics:* Evolutionary trade-offs; Applied & methodological implications of evolutionary trade-offs
+    - *Subtopics:* childbirth obstetric dilemma; altriciality
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evolutionary trade-offs: childbirth obstetric dilemma and altriciality* (verified via 10-item post-reading MCQ).
+  - **Part 16: Evolutionary mismatch in modern sleep, stress, and addiction**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Evolutionary mismatch in modern sleep, stress, and addiction; Empirical evidence, operationalization, and real-world application of Evolutionary mismatch in modern sleep, stress, and addiction
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evolutionary mismatch in modern sleep, stress, and addiction* (verified via 10-item post-reading MCQ).
+  - **Part 17: Paleoneurology: endocasts of Australopithecus, Homo erectus, Neanderthals**
+    - *Topics:* Paleoneurology; Applied & methodological implications of paleoneurology
+    - *Subtopics:* endocasts of Australopithecus; Homo erectus; Neanderthals
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Paleoneurology: endocasts of Australopithecus, Homo erectus, Neanderthals* (verified via 10-item post-reading MCQ).
+
+### Unit 30: Neuroethics, Neuromodulation, and Brain-Computer Interfaces
+- **Stage & Progression:** Stage 6 (Consciousness, Advanced Methods, Evolution, and Neuroethics — Expert development / Independent Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Neuroethics, Neuromodulation, and Brain-Computer Interfaces* within Biological Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 29 and mastery of earlier Stage 5–6 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Neuroethics, Neuromodulation, and Brain-Computer Interfaces* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world biological psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 29 (where applicable). Culminates in the Stage 6 Final Competency Profile and independent capstone.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Deep Brain Stimulation (DBS) mechanisms in Parkinson's, essential tremor, dystonia**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Deep Brain Stimulation (DBS) mechanisms in Parkinson's, essential tremor, dystonia; Empirical evidence, operationalization, and real-world application of Deep Brain Stimulation (DBS) mechanisms in Parkinson's, essential tremor, dystonia
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Deep Brain Stimulation (DBS) mechanisms in Parkinson's, essential tremor, dystonia* (verified via 10-item post-reading MCQ).
+  - **Part 02: Investigational DBS for refractory OCD, MDD, and Tourette's**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Investigational DBS for refractory OCD, MDD, and Tourette's; Empirical evidence, operationalization, and real-world application of Investigational DBS for refractory OCD, MDD, and Tourette's
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Investigational DBS for refractory OCD, MDD, and Tourette's* (verified via 10-item post-reading MCQ).
+  - **Part 03: Closed-loop responsive neurostimulation (RNS) for focal epilepsy**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Closed-loop responsive neurostimulation (RNS) for focal epilepsy; Empirical evidence, operationalization, and real-world application of Closed-loop responsive neurostimulation (RNS) for focal epilepsy
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Closed-loop responsive neurostimulation (RNS) for focal epilepsy* (verified via 10-item post-reading MCQ).
+  - **Part 04: Focused ultrasound (FUS) noninvasive thalamotomy and BBB opening**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Focused ultrasound (FUS) noninvasive thalamotomy and BBB opening; Empirical evidence, operationalization, and real-world application of Focused ultrasound (FUS) noninvasive thalamotomy and BBB opening
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Focused ultrasound (FUS) noninvasive thalamotomy and BBB opening* (verified via 10-item post-reading MCQ).
+  - **Part 05: Invasive BCIs: Utah array, ECoG grids, Stentrode, Neuralink threads**
+    - *Topics:* Invasive BCIs; Applied & methodological implications of invasive bcis
+    - *Subtopics:* Utah array; ECoG grids; Stentrode; Neuralink threads
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Invasive BCIs: Utah array, ECoG grids, Stentrode, Neuralink threads* (verified via 10-item post-reading MCQ).
+  - **Part 06: Non-invasive BCIs: EEG motor imagery, SSVEP, fNIRS**
+    - *Topics:* Non-invasive BCIs; Applied & methodological implications of non-invasive bcis
+    - *Subtopics:* EEG motor imagery; SSVEP; fNIRS
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Non-invasive BCIs: EEG motor imagery, SSVEP, fNIRS* (verified via 10-item post-reading MCQ).
+  - **Part 07: Neural speech prostheses decoding phonemes from ventral motor cortex**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Neural speech prostheses decoding phonemes from ventral motor cortex; Empirical evidence, operationalization, and real-world application of Neural speech prostheses decoding phonemes from ventral motor cortex
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Neural speech prostheses decoding phonemes from ventral motor cortex* (verified via 10-item post-reading MCQ).
+  - **Part 08: Bidirectional BCIs restoring tactile sensation via S1 microstimulation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Bidirectional BCIs restoring tactile sensation via S1 microstimulation; Empirical evidence, operationalization, and real-world application of Bidirectional BCIs restoring tactile sensation via S1 microstimulation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Bidirectional BCIs restoring tactile sensation via S1 microstimulation* (verified via 10-item post-reading MCQ).
+  - **Part 09: Cognitive enhancement pharmacology: modafinil, methylphenidate, ethics**
+    - *Topics:* Cognitive enhancement pharmacology; Applied & methodological implications of cognitive enhancement pharmacology
+    - *Subtopics:* modafinil; methylphenidate; ethics
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cognitive enhancement pharmacology: modafinil, methylphenidate, ethics* (verified via 10-item post-reading MCQ).
+  - **Part 10: DIY tDCS safety risks and regulatory gaps**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of DIY tDCS safety risks and regulatory gaps; Empirical evidence, operationalization, and real-world application of DIY tDCS safety risks and regulatory gaps
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *DIY tDCS safety risks and regulatory gaps* (verified via 10-item post-reading MCQ).
+  - **Part 11: Neurorights: mental privacy, cognitive liberty, personal identity, agency**
+    - *Topics:* Neurorights; Applied & methodological implications of neurorights
+    - *Subtopics:* mental privacy; cognitive liberty; personal identity; agency
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Neurorights: mental privacy, cognitive liberty, personal identity, agency* (verified via 10-item post-reading MCQ).
+  - **Part 12: Neuroimaging in law: lie detection inadmissibility and culpability**
+    - *Topics:* Neuroimaging in law; Applied & methodological implications of neuroimaging in law
+    - *Subtopics:* lie detection inadmissibility; culpability
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Neuroimaging in law: lie detection inadmissibility and culpability* (verified via 10-item post-reading MCQ).
+  - **Part 13: Incidental findings management in healthy research scans**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Incidental findings management in healthy research scans; Empirical evidence, operationalization, and real-world application of Incidental findings management in healthy research scans
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Incidental findings management in healthy research scans* (verified via 10-item post-reading MCQ).
+  - **Part 14: Brain organoids ('mini-brains') and human-animal neural chimeras**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Brain organoids ('mini-brains') and human-animal neural chimeras; Empirical evidence, operationalization, and real-world application of Brain organoids ('mini-brains') and human-animal neural chimeras
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Brain organoids ('mini-brains') and human-animal neural chimeras* (verified via 10-item post-reading MCQ).
+  - **Part 15: Dual-use military neurotechnology concerns**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Dual-use military neurotechnology concerns; Empirical evidence, operationalization, and real-world application of Dual-use military neurotechnology concerns
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Dual-use military neurotechnology concerns* (verified via 10-item post-reading MCQ).
+  - **Part 16: Equitable global access to expensive neurotherapies**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Equitable global access to expensive neurotherapies; Empirical evidence, operationalization, and real-world application of Equitable global access to expensive neurotherapies
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Equitable global access to expensive neurotherapies* (verified via 10-item post-reading MCQ).
+  - **Part 17: Capstone synthesis: responsible translation of brain science to society**
+    - *Topics:* Capstone synthesis; Applied & methodological implications of capstone synthesis
+    - *Subtopics:* responsible translation of brain science to society; Empirical evidence and boundary conditions of capstone synthesis
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Capstone synthesis: responsible translation of brain science to society* (verified via 10-item post-reading MCQ).
+
+## D. Progression Map
+1. **Stage 1 (Beginner — Foundations):** Establishes core definitions, historical evolution, scope, and foundational principles.
+2. **Stage 2 (Beginner to Intermediate — Conceptual Understanding):** Develops fluency in core theories, classifications, and explanatory models.
+3. **Stage 3 (Intermediate — Technical Competence):** Builds procedural mastery in assessment, experimental/analytical methods, and applied tools.
+4. **Stage 4 (Intermediate to Advanced — Advanced Knowledge):** Introduces specialized frameworks, complex interactions, and contemporary developments.
+5. **Stage 5 (Advanced — Critical Understanding):** Trains learners to interrogate assumptions, replication debates, ethical tensions, and competing paradigms.
+6. **Stage 6 (Expert Development — Independent Competence):** Integrates all prior stages into original research design, complex case/system architecture, and scholarly leadership.
+
+## E. Assessment Framework
+- **Per-Part Micro-Assessment:** Every part concludes with a 10-question diagnostic MCQ (recall, conceptual differentiation, scenario application, and critical thinking) with immediate feedback and spaced-revision flagging.
+- **Unit-Level Formative Checks:** Short-answer syntheses, methodological error-spotting drills, and applied case formulations.
+- **Stage-Level Summative Evaluations:** Cumulative mixed-format exams (MCQs + structured essays + data/case critique) gating progression across Beginner, Intermediate, and Advanced tiers.
+- **Capstone Independent Project (Stage 6):** Original research proposal, psychometric/statistical pipeline, or applied intervention blueprint defended against peer/expert critique.
+
+## F. Final Competency Profile
+Upon completing all 6 stages (30 units, 510 parts) of **Biological Psychology**, the learner can:
+- Articulate the historical, philosophical, and empirical foundations of Biological Psychology using precise academic terminology.
+- Compare and synthesize competing theoretical models without conflating levels of analysis.
+- Select, execute, and interpret appropriate research, quantitative, or applied methods while controlling bias and confounds.
+- Critically audit published literature for methodological rigor, generalizability, cultural fairness, and ethical compliance.
+- Design and defend independent scholarly, clinical, or applied projects from problem formulation through dissemination.
+
+## G. Quality Audit
+- **Foundational & Advanced Coverage:** Verified across 6 progressive stages (30 units, 510 distinct parts) with explicit Stage 1→6 scaffolding.
+- **Duplication & Sequencing Check:** All unit and part titles within the category are distinct and sequenced from foundational definitions to expert capstone synthesis.
+- **Theory-Practice Balance:** Stages 1–2 anchor theory/concepts; Stages 3–4 anchor methods/applications; Stages 5–6 anchor critique/independent execution.
+- **Limitations & Specialist Prerequisites:** Stage 5–6 quantitative, neurobiological, or clinical units assume mastery of Stage 3–4 methods and may benefit from parallel practice in Research Methodology and Psychological Statistics.

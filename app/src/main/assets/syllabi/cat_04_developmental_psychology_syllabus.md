@@ -1,0 +1,2548 @@
+# Developmental Psychology — Master Academic Syllabus
+
+## A. Curriculum Overview
+- **Subject Name:** Developmental Psychology
+- **Academic Scope:** Prenatal to late-life biological, cognitive, socioemotional, moral, and contextual development across the lifespan.
+- **Intended Learner Level:** Undergraduate to Doctoral / Applied Developmental (progressive 6-stage mastery)
+- **Overall Purpose:** Build progressive mastery in Developmental Psychology from foundational definitions and historical roots through theoretical frameworks, technical/methodological competence, advanced specialization, critical evaluation, and independent research or professional application.
+- **Prerequisites:** Stage 1 requires no prior specialist background beyond general academic literacy; Stages 2–6 sequentially require mastery of preceding stages.
+- **Learning Philosophy:** Spiral, mastery-oriented progression pairing conceptual depth, technical operationalization, critical debate analysis, and 10-question active-recall verification after every part.
+- **Total Stages and Units:** 6 Stages | 30 Units | 510 Parts
+
+## B. Curriculum Roadmap
+### Stage 1: Foundations, Prenatal Growth, and Infancy (Beginner | Foundations)
+*Definitions, historical evolution, core terminology, scope, and foundational principles.*
+- **Unit 1:** Foundations and Theories of Human Development (17 parts)
+- **Unit 2:** Genetics, Prenatal Development, and Teratology (17 parts)
+- **Unit 3:** Birth, Newborn Capacities, and Early Brain Growth (17 parts)
+- **Unit 4:** Infancy: Physical, Motor, and Perceptual Development (17 parts)
+- **Unit 5:** Piagetian Cognitive Development: Infancy and Childhood (17 parts)
+
+### Stage 2: Cognitive, Linguistic, and Early Socioemotional Growth (Beginner to intermediate | Conceptual Understanding)
+*Core theories, classifications, mechanisms, and foundational analytical frameworks.*
+- **Unit 6:** Sociocultural, Core-Knowledge, and Information-Processing Views (17 parts)
+- **Unit 7:** Language Acquisition in Infancy and Early Childhood (17 parts)
+- **Unit 8:** Attachment, Temperament, and Early Socioemotional Growth (17 parts)
+- **Unit 9:** Early Childhood: Play, Peers, and Self-Concept (17 parts)
+- **Unit 10:** Middle Childhood: Schooling, Moral Reasoning, and Peers (17 parts)
+
+### Stage 3: Adolescence, Adulthood, and Lifespan Aging (Intermediate | Technical Competence)
+*Research/clinical/applied methods, measurement tools, procedures, and structured applications.*
+- **Unit 11:** Adolescence: Puberty, Identity, and Risk (17 parts)
+- **Unit 12:** Emerging Adulthood and Early Adult Transitions (17 parts)
+- **Unit 13:** Middle Adulthood: Continuity, Change, and Generativity (17 parts)
+- **Unit 14:** Late Adulthood, Aging, and End-of-Life (17 parts)
+- **Unit 15:** Theory of Mind and Social-Cognitive Development (17 parts)
+
+### Stage 4: Developmental Mechanisms, Ecology, and Longitudinal Methods (Intermediate to advanced | Advanced Knowledge)
+*Specialized models, complex interactions, contemporary empirical developments, and advanced methods.*
+- **Unit 16:** Developmental Psychopathology Framework (17 parts)
+- **Unit 17:** Developmental Cognitive Neuroscience (17 parts)
+- **Unit 18:** Moral, Prosocial, and Epistemic Development (17 parts)
+- **Unit 19:** Development of Executive Function and Self-Regulation (17 parts)
+- **Unit 20:** Family Systems, Culture, and Context in Development (17 parts)
+
+### Stage 5: Quantitative Modeling, Genetics, and Neurodevelopmental Disorders (Advanced | Critical Understanding)
+*Theoretical debates, methodological limitations, replication/validity controversies, and competing paradigms.*
+- **Unit 21:** Quantitative & Longitudinal Methods in Development (17 parts)
+- **Unit 22:** Gene-Environment Interplay and Behavioral Epigenetics (17 parts)
+- **Unit 23:** Neurodevelopmental Disorders: ASD and ADHD (17 parts)
+- **Unit 24:** Learning Disorders and Intellectual Disability (17 parts)
+- **Unit 25:** Developmental Perspectives on Trauma and Attachment Disorders (17 parts)
+
+### Stage 6: Identity, Computational Models, Global Science, and Policy (Expert development | Independent Competence)
+*Original research design, professional/clinical execution, synthesis, and capstone problem-solving.*
+- **Unit 26:** Gender, Sexuality, and Identity Across the Lifespan (17 parts)
+- **Unit 27:** Computational and Dynamic Systems Models of Development (17 parts)
+- **Unit 28:** Cross-Cultural and Global Developmental Science (17 parts)
+- **Unit 29:** Adolescent Psychopathology and Prevention Science (17 parts)
+- **Unit 30:** Policy, Advocacy, and Translational Developmental Science (17 parts)
+
+## C. Detailed Syllabus
+### Unit 1: Foundations and Theories of Human Development
+- **Stage & Progression:** Stage 1 (Foundations, Prenatal Growth, and Infancy — Beginner / Foundations)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Foundations and Theories of Human Development* within Developmental Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** None (entry-level foundational unit).
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Foundations and Theories of Human Development* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world developmental psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 1 (where applicable). Feeds directly into Unit 2.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Domains of development: physical, cognitive, socioemotional**
+    - *Topics:* Domains of development; Applied & methodological implications of domains of development
+    - *Subtopics:* physical; cognitive; socioemotional
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Domains of development: physical, cognitive, socioemotional* (verified via 10-item post-reading MCQ).
+  - **Part 02: Continuous (quantitative) vs. discontinuous (qualitative stage) change**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Continuous (quantitative) vs. discontinuous (qualitative stage) change; Empirical evidence, operationalization, and real-world application of Continuous (quantitative) vs. discontinuous (qualitative stage) change
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Continuous (quantitative) vs. discontinuous (qualitative stage) change* (verified via 10-item post-reading MCQ).
+  - **Part 03: Universal vs. context-specific developmental pathways**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Universal vs. context-specific developmental pathways; Empirical evidence, operationalization, and real-world application of Universal vs. context-specific developmental pathways
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Universal vs. context-specific developmental pathways* (verified via 10-item post-reading MCQ).
+  - **Part 04: Nature-nurture interplay and probabilistic epigenesis (Gottlieb)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Nature-nurture interplay and probabilistic epigenesis (Gottlieb); Empirical evidence, operationalization, and real-world application of Nature-nurture interplay and probabilistic epigenesis (Gottlieb)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Nature-nurture interplay and probabilistic epigenesis (Gottlieb)* (verified via 10-item post-reading MCQ).
+  - **Part 05: Passive, evocative, and active gene-environment correlations**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Passive, evocative, and active gene-environment correlations; Empirical evidence, operationalization, and real-world application of Passive, evocative, and active gene-environment correlations
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Passive, evocative, and active gene-environment correlations* (verified via 10-item post-reading MCQ).
+  - **Part 06: Normative age-graded, history-graded, and non-normative influences**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Normative age-graded, history-graded, and non-normative influences; Empirical evidence, operationalization, and real-world application of Normative age-graded, history-graded, and non-normative influences
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Normative age-graded, history-graded, and non-normative influences* (verified via 10-item post-reading MCQ).
+  - **Part 07: Developmental research designs: cross-sectional vs. longitudinal**
+    - *Topics:* Developmental research designs; Applied & methodological implications of developmental research designs
+    - *Subtopics:* cross-sectional; . longitudinal
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Developmental research designs: cross-sectional vs. longitudinal* (verified via 10-item post-reading MCQ).
+  - **Part 08: Sequential designs separating age from cohort effects**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Sequential designs separating age from cohort effects; Empirical evidence, operationalization, and real-world application of Sequential designs separating age from cohort effects
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sequential designs separating age from cohort effects* (verified via 10-item post-reading MCQ).
+  - **Part 09: Microgenetic designs capturing strategy change in real time**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Microgenetic designs capturing strategy change in real time; Empirical evidence, operationalization, and real-world application of Microgenetic designs capturing strategy change in real time
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Microgenetic designs capturing strategy change in real time* (verified via 10-item post-reading MCQ).
+  - **Part 10: Freud's psychosexual vs. Erikson's psychosocial stage frameworks**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Freud's psychosexual vs. Erikson's psychosocial stage frameworks; Empirical evidence, operationalization, and real-world application of Freud's psychosexual vs. Erikson's psychosocial stage frameworks
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Freud's psychosexual vs. Erikson's psychosocial stage frameworks* (verified via 10-item post-reading MCQ).
+  - **Part 11: Watson, Skinner, and Bandura's social-cognitive learning views**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Watson, Skinner, and Bandura's social-cognitive learning views; Empirical evidence, operationalization, and real-world application of Watson, Skinner, and Bandura's social-cognitive learning views
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Watson, Skinner, and Bandura's social-cognitive learning views* (verified via 10-item post-reading MCQ).
+  - **Part 12: Piaget's constructivism and Vygotsky's sociocultural theory**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Piaget's constructivism and Vygotsky's sociocultural theory; Empirical evidence, operationalization, and real-world application of Piaget's constructivism and Vygotsky's sociocultural theory
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Piaget's constructivism and Vygotsky's sociocultural theory* (verified via 10-item post-reading MCQ).
+  - **Part 13: Information-processing and evolutionary developmental perspectives**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Information-processing and evolutionary developmental perspectives; Empirical evidence, operationalization, and real-world application of Information-processing and evolutionary developmental perspectives
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Information-processing and evolutionary developmental perspectives* (verified via 10-item post-reading MCQ).
+  - **Part 14: Dynamic systems theory (Thelen)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Dynamic systems theory (Thelen); Empirical evidence, operationalization, and real-world application of Dynamic systems theory (Thelen)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Dynamic systems theory (Thelen)* (verified via 10-item post-reading MCQ).
+  - **Part 15: Bronfenbrenner's bioecological model (micro to chrono)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Bronfenbrenner's bioecological model (micro to chrono); Empirical evidence, operationalization, and real-world application of Bronfenbrenner's bioecological model (micro to chrono)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Bronfenbrenner's bioecological model (micro to chrono)* (verified via 10-item post-reading MCQ).
+  - **Part 16: Cultural pathways and critique of WEIRD developmental norms**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cultural pathways and critique of WEIRD developmental norms; Empirical evidence, operationalization, and real-world application of Cultural pathways and critique of WEIRD developmental norms
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cultural pathways and critique of WEIRD developmental norms* (verified via 10-item post-reading MCQ).
+  - **Part 17: Ethical standards in research with infants, children, and minors**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ethical standards in research with infants, children, and minors; Empirical evidence, operationalization, and real-world application of Ethical standards in research with infants, children, and minors
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ethical standards in research with infants, children, and minors* (verified via 10-item post-reading MCQ).
+
+### Unit 2: Genetics, Prenatal Development, and Teratology
+- **Stage & Progression:** Stage 1 (Foundations, Prenatal Growth, and Infancy — Beginner / Foundations)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Genetics, Prenatal Development, and Teratology* within Developmental Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 1 and mastery of earlier Stage 1–1 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Genetics, Prenatal Development, and Teratology* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world developmental psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 1 (where applicable). Feeds directly into Unit 3.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Meiosis, conception, and monozygotic vs. dizygotic twinning**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Meiosis, conception, and monozygotic vs. dizygotic twinning; Empirical evidence, operationalization, and real-world application of Meiosis, conception, and monozygotic vs. dizygotic twinning
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Meiosis, conception, and monozygotic vs. dizygotic twinning* (verified via 10-item post-reading MCQ).
+  - **Part 02: Dominant-recessive, polygenic, and X-linked inheritance**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Dominant-recessive, polygenic, and X-linked inheritance; Empirical evidence, operationalization, and real-world application of Dominant-recessive, polygenic, and X-linked inheritance
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Dominant-recessive, polygenic, and X-linked inheritance* (verified via 10-item post-reading MCQ).
+  - **Part 03: Chromosomal abnormalities: Trisomy 21, Turner, Klinefelter**
+    - *Topics:* Chromosomal abnormalities; Applied & methodological implications of chromosomal abnormalities
+    - *Subtopics:* Trisomy 21; Turner; Klinefelter
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Chromosomal abnormalities: Trisomy 21, Turner, Klinefelter* (verified via 10-item post-reading MCQ).
+  - **Part 04: Germinal period (weeks 1–2): blastocyst and implantation**
+    - *Topics:* Germinal period (weeks 1–2); Applied & methodological implications of germinal period (weeks 1–2)
+    - *Subtopics:* blastocyst; implantation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Germinal period (weeks 1–2): blastocyst and implantation* (verified via 10-item post-reading MCQ).
+  - **Part 05: Embryonic period (weeks 3–8): ectoderm, mesoderm, endoderm, organogenesis**
+    - *Topics:* Embryonic period (weeks 3–8); Applied & methodological implications of embryonic period (weeks 3–8)
+    - *Subtopics:* ectoderm; mesoderm; endoderm; organogenesis
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Embryonic period (weeks 3–8): ectoderm, mesoderm, endoderm, organogenesis* (verified via 10-item post-reading MCQ).
+  - **Part 06: Fetal period (weeks 9–birth): growth, viability, sensory maturation**
+    - *Topics:* Fetal period (weeks 9–birth); Applied & methodological implications of fetal period (weeks 9–birth)
+    - *Subtopics:* growth; viability; sensory maturation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Fetal period (weeks 9–birth): growth, viability, sensory maturation* (verified via 10-item post-reading MCQ).
+  - **Part 07: Cephalocaudal and proximodistal growth gradients**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cephalocaudal and proximodistal growth gradients; Empirical evidence, operationalization, and real-world application of Cephalocaudal and proximodistal growth gradients
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cephalocaudal and proximodistal growth gradients* (verified via 10-item post-reading MCQ).
+  - **Part 08: Prenatal brain development: neural tube, neurogenesis, migration**
+    - *Topics:* Prenatal brain development; Applied & methodological implications of prenatal brain development
+    - *Subtopics:* neural tube; neurogenesis; migration
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Prenatal brain development: neural tube, neurogenesis, migration* (verified via 10-item post-reading MCQ).
+  - **Part 09: Teratology principles: critical periods, dose, genetics, timing**
+    - *Topics:* Teratology principles; Applied & methodological implications of teratology principles
+    - *Subtopics:* critical periods; dose; genetics; timing
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Teratology principles: critical periods, dose, genetics, timing* (verified via 10-item post-reading MCQ).
+  - **Part 10: Alcohol teratogenicity and Fetal Alcohol Spectrum Disorders (FASD)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Alcohol teratogenicity and Fetal Alcohol Spectrum Disorders (FASD); Empirical evidence, operationalization, and real-world application of Alcohol teratogenicity and Fetal Alcohol Spectrum Disorders (FASD)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Alcohol teratogenicity and Fetal Alcohol Spectrum Disorders (FASD)* (verified via 10-item post-reading MCQ).
+  - **Part 11: Tobacco, opioids (NAS), cannabis, and prescription teratogens**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Tobacco, opioids (NAS), cannabis, and prescription teratogens; Empirical evidence, operationalization, and real-world application of Tobacco, opioids (NAS), cannabis, and prescription teratogens
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Tobacco, opioids (NAS), cannabis, and prescription teratogens* (verified via 10-item post-reading MCQ).
+  - **Part 12: Infectious teratogens: Zika, rubella, CMV, toxoplasmosis**
+    - *Topics:* Infectious teratogens; Applied & methodological implications of infectious teratogens
+    - *Subtopics:* Zika; rubella; CMV; toxoplasmosis
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Infectious teratogens: Zika, rubella, CMV, toxoplasmosis* (verified via 10-item post-reading MCQ).
+  - **Part 13: Environmental toxins: lead, mercury, air pollution**
+    - *Topics:* Environmental toxins; Applied & methodological implications of environmental toxins
+    - *Subtopics:* lead; mercury; air pollution
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Environmental toxins: lead, mercury, air pollution* (verified via 10-item post-reading MCQ).
+  - **Part 14: Maternal nutrition, folic acid, and gestational diabetes**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Maternal nutrition, folic acid, and gestational diabetes; Empirical evidence, operationalization, and real-world application of Maternal nutrition, folic acid, and gestational diabetes
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Maternal nutrition, folic acid, and gestational diabetes* (verified via 10-item post-reading MCQ).
+  - **Part 15: Maternal prenatal stress, cortisol, and fetal programming (Barker)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Maternal prenatal stress, cortisol, and fetal programming (Barker); Empirical evidence, operationalization, and real-world application of Maternal prenatal stress, cortisol, and fetal programming (Barker)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Maternal prenatal stress, cortisol, and fetal programming (Barker)* (verified via 10-item post-reading MCQ).
+  - **Part 16: Prenatal sensory learning: fetal hearing and amniotic flavor preference**
+    - *Topics:* Prenatal sensory learning; Applied & methodological implications of prenatal sensory learning
+    - *Subtopics:* fetal hearing; amniotic flavor preference
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Prenatal sensory learning: fetal hearing and amniotic flavor preference* (verified via 10-item post-reading MCQ).
+  - **Part 17: Genetic counseling and prenatal screening ethics**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Genetic counseling and prenatal screening ethics; Empirical evidence, operationalization, and real-world application of Genetic counseling and prenatal screening ethics
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Genetic counseling and prenatal screening ethics* (verified via 10-item post-reading MCQ).
+
+### Unit 3: Birth, Newborn Capacities, and Early Brain Growth
+- **Stage & Progression:** Stage 1 (Foundations, Prenatal Growth, and Infancy — Beginner / Foundations)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Birth, Newborn Capacities, and Early Brain Growth* within Developmental Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 2 and mastery of earlier Stage 1–1 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Birth, Newborn Capacities, and Early Brain Growth* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world developmental psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 2 (where applicable). Feeds directly into Unit 4.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Three stages of labor and birth physiology**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Three stages of labor and birth physiology; Empirical evidence, operationalization, and real-world application of Three stages of labor and birth physiology
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Three stages of labor and birth physiology* (verified via 10-item post-reading MCQ).
+  - **Part 02: Birth interventions: cesarean section, induction, pain management**
+    - *Topics:* Birth interventions; Applied & methodological implications of birth interventions
+    - *Subtopics:* cesarean section; induction; pain management
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Birth interventions: cesarean section, induction, pain management* (verified via 10-item post-reading MCQ).
+  - **Part 03: Birth complications: anoxia/hypoxia and breech delivery**
+    - *Topics:* Birth complications; Applied & methodological implications of birth complications
+    - *Subtopics:* anoxia/hypoxia; breech delivery
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Birth complications: anoxia/hypoxia and breech delivery* (verified via 10-item post-reading MCQ).
+  - **Part 04: Apgar scale at 1 and 5 minutes**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Apgar scale at 1 and 5 minutes; Empirical evidence, operationalization, and real-world application of Apgar scale at 1 and 5 minutes
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Apgar scale at 1 and 5 minutes* (verified via 10-item post-reading MCQ).
+  - **Part 05: Brazelton Neonatal Behavioral Assessment Scale (NBAS)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Brazelton Neonatal Behavioral Assessment Scale (NBAS); Empirical evidence, operationalization, and real-world application of Brazelton Neonatal Behavioral Assessment Scale (NBAS)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Brazelton Neonatal Behavioral Assessment Scale (NBAS)* (verified via 10-item post-reading MCQ).
+  - **Part 06: Preterm and small-for-gestational-age infant outcomes**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Preterm and small-for-gestational-age infant outcomes; Empirical evidence, operationalization, and real-world application of Preterm and small-for-gestational-age infant outcomes
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Preterm and small-for-gestational-age infant outcomes* (verified via 10-item post-reading MCQ).
+  - **Part 07: NICU developmental care and Kangaroo Mother Care**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of NICU developmental care and Kangaroo Mother Care; Empirical evidence, operationalization, and real-world application of NICU developmental care and Kangaroo Mother Care
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *NICU developmental care and Kangaroo Mother Care* (verified via 10-item post-reading MCQ).
+  - **Part 08: Primitive reflexes: Moro, rooting, sucking, palmar grasp, Babinski, stepping**
+    - *Topics:* Primitive reflexes; Applied & methodological implications of primitive reflexes
+    - *Subtopics:* Moro; rooting; sucking; palmar grasp; Babinski; stepping
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Primitive reflexes: Moro, rooting, sucking, palmar grasp, Babinski, stepping* (verified via 10-item post-reading MCQ).
+  - **Part 09: Newborn sleep-wake states and SIDS prevention (Back to Sleep)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Newborn sleep-wake states and SIDS prevention (Back to Sleep); Empirical evidence, operationalization, and real-world application of Newborn sleep-wake states and SIDS prevention (Back to Sleep)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Newborn sleep-wake states and SIDS prevention (Back to Sleep)* (verified via 10-item post-reading MCQ).
+  - **Part 10: Early brain growth: synaptogenesis and transient exuberance**
+    - *Topics:* Early brain growth; Applied & methodological implications of early brain growth
+    - *Subtopics:* synaptogenesis; transient exuberance
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Early brain growth: synaptogenesis and transient exuberance* (verified via 10-item post-reading MCQ).
+  - **Part 11: Experience-expectant vs. experience-dependent plasticity (Greenough)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Experience-expectant vs. experience-dependent plasticity (Greenough); Empirical evidence, operationalization, and real-world application of Experience-expectant vs. experience-dependent plasticity (Greenough)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Experience-expectant vs. experience-dependent plasticity (Greenough)* (verified via 10-item post-reading MCQ).
+  - **Part 12: Synaptic pruning and myelination schedules**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Synaptic pruning and myelination schedules; Empirical evidence, operationalization, and real-world application of Synaptic pruning and myelination schedules
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Synaptic pruning and myelination schedules* (verified via 10-item post-reading MCQ).
+  - **Part 13: Postpartum depression impacts on early parent-infant synchrony**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Postpartum depression impacts on early parent-infant synchrony; Empirical evidence, operationalization, and real-world application of Postpartum depression impacts on early parent-infant synchrony
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Postpartum depression impacts on early parent-infant synchrony* (verified via 10-item post-reading MCQ).
+  - **Part 14: Newborn sensory preferences: sweet taste, mother's scent/voice**
+    - *Topics:* Newborn sensory preferences; Applied & methodological implications of newborn sensory preferences
+    - *Subtopics:* sweet taste; mother's scent/voice
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Newborn sensory preferences: sweet taste, mother's scent/voice* (verified via 10-item post-reading MCQ).
+  - **Part 15: Early soothing, swaddling, and infant colic**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Early soothing, swaddling, and infant colic; Empirical evidence, operationalization, and real-world application of Early soothing, swaddling, and infant colic
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Early soothing, swaddling, and infant colic* (verified via 10-item post-reading MCQ).
+  - **Part 16: Paid parental leave policies and infant health outcomes**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Paid parental leave policies and infant health outcomes; Empirical evidence, operationalization, and real-world application of Paid parental leave policies and infant health outcomes
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Paid parental leave policies and infant health outcomes* (verified via 10-item post-reading MCQ).
+  - **Part 17: Transition to parenthood and coparenting adjustment**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Transition to parenthood and coparenting adjustment; Empirical evidence, operationalization, and real-world application of Transition to parenthood and coparenting adjustment
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Transition to parenthood and coparenting adjustment* (verified via 10-item post-reading MCQ).
+
+### Unit 4: Infancy: Physical, Motor, and Perceptual Development
+- **Stage & Progression:** Stage 1 (Foundations, Prenatal Growth, and Infancy — Beginner / Foundations)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Infancy: Physical, Motor, and Perceptual Development* within Developmental Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 3 and mastery of earlier Stage 1–1 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Infancy: Physical, Motor, and Perceptual Development* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world developmental psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 3 (where applicable). Feeds directly into Unit 5.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Rapid height/weight trajectories and nutrition (breastfeeding/formula)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Rapid height/weight trajectories and nutrition (breastfeeding/formula); Empirical evidence, operationalization, and real-world application of Rapid height/weight trajectories and nutrition (breastfeeding/formula)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Rapid height/weight trajectories and nutrition (breastfeeding/formula)* (verified via 10-item post-reading MCQ).
+  - **Part 02: Malnutrition, stunting, and non-organic failure to thrive**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Malnutrition, stunting, and non-organic failure to thrive; Empirical evidence, operationalization, and real-world application of Malnutrition, stunting, and non-organic failure to thrive
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Malnutrition, stunting, and non-organic failure to thrive* (verified via 10-item post-reading MCQ).
+  - **Part 03: Gross motor milestones: head control, sitting, crawling, walking**
+    - *Topics:* Gross motor milestones; Applied & methodological implications of gross motor milestones
+    - *Subtopics:* head control; sitting; crawling; walking
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Gross motor milestones: head control, sitting, crawling, walking* (verified via 10-item post-reading MCQ).
+  - **Part 04: Fine motor milestones: ulnar grasp to pincer grasp**
+    - *Topics:* Fine motor milestones; Applied & methodological implications of fine motor milestones
+    - *Subtopics:* ulnar grasp to pincer grasp; Empirical evidence and boundary conditions of fine motor milestones
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Fine motor milestones: ulnar grasp to pincer grasp* (verified via 10-item post-reading MCQ).
+  - **Part 05: Dynamic systems theory of motor skill acquisition (Thelen)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Dynamic systems theory of motor skill acquisition (Thelen); Empirical evidence, operationalization, and real-world application of Dynamic systems theory of motor skill acquisition (Thelen)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Dynamic systems theory of motor skill acquisition (Thelen)* (verified via 10-item post-reading MCQ).
+  - **Part 06: Cultural variations in infant motor practice (e.g., sitting/walking)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cultural variations in infant motor practice (e.g., sitting/walking); Empirical evidence, operationalization, and real-world application of Cultural variations in infant motor practice (e.g., sitting/walking)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cultural variations in infant motor practice (e.g., sitting/walking)* (verified via 10-item post-reading MCQ).
+  - **Part 07: Infant perception methods: preferential looking and habituation**
+    - *Topics:* Infant perception methods; Applied & methodological implications of infant perception methods
+    - *Subtopics:* preferential looking; habituation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Infant perception methods: preferential looking and habituation* (verified via 10-item post-reading MCQ).
+  - **Part 08: High-amplitude sucking and evoked potentials (ERP/fNIRS)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of High-amplitude sucking and evoked potentials (ERP/fNIRS); Empirical evidence, operationalization, and real-world application of High-amplitude sucking and evoked potentials (ERP/fNIRS)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *High-amplitude sucking and evoked potentials (ERP/fNIRS)* (verified via 10-item post-reading MCQ).
+  - **Part 09: Visual acuity, color vision, and contrast sensitivity maturation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Visual acuity, color vision, and contrast sensitivity maturation; Empirical evidence, operationalization, and real-world application of Visual acuity, color vision, and contrast sensitivity maturation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Visual acuity, color vision, and contrast sensitivity maturation* (verified via 10-item post-reading MCQ).
+  - **Part 10: Face perception: newborn tracking to holistic/other-race narrowing**
+    - *Topics:* Face perception; Applied & methodological implications of face perception
+    - *Subtopics:* newborn tracking to holistic/other-race narrowing; Empirical evidence and boundary conditions of face perception
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Face perception: newborn tracking to holistic/other-race narrowing* (verified via 10-item post-reading MCQ).
+  - **Part 11: Depth perception: kinetic, binocular, pictorial cues, visual cliff**
+    - *Topics:* Depth perception; Applied & methodological implications of depth perception
+    - *Subtopics:* kinetic; binocular; pictorial cues; visual cliff
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Depth perception: kinetic, binocular, pictorial cues, visual cliff* (verified via 10-item post-reading MCQ).
+  - **Part 12: Gibson and Walk's visual cliff and crawling experience (Campos)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Gibson and Walk's visual cliff and crawling experience (Campos); Empirical evidence, operationalization, and real-world application of Gibson and Walk's visual cliff and crawling experience (Campos)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Gibson and Walk's visual cliff and crawling experience (Campos)* (verified via 10-item post-reading MCQ).
+  - **Part 13: Auditory localization and music/rhythm sensitivity**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Auditory localization and music/rhythm sensitivity; Empirical evidence, operationalization, and real-world application of Auditory localization and music/rhythm sensitivity
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Auditory localization and music/rhythm sensitivity* (verified via 10-item post-reading MCQ).
+  - **Part 14: Intermodal perception: matching sight, sound, and touch**
+    - *Topics:* Intermodal perception; Applied & methodological implications of intermodal perception
+    - *Subtopics:* matching sight; sound; touch
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Intermodal perception: matching sight, sound, and touch* (verified via 10-item post-reading MCQ).
+  - **Part 15: Gibson's differentiation theory and affordances**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Gibson's differentiation theory and affordances; Empirical evidence, operationalization, and real-world application of Gibson's differentiation theory and affordances
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Gibson's differentiation theory and affordances* (verified via 10-item post-reading MCQ).
+  - **Part 16: Motor-cognitive cascades: how sitting/walking unlocks object/social learning**
+    - *Topics:* Motor-cognitive cascades; Applied & methodological implications of motor-cognitive cascades
+    - *Subtopics:* how sitting/walking unlocks object/social learning; Empirical evidence and boundary conditions of motor-cognitive cascades
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Motor-cognitive cascades: how sitting/walking unlocks object/social learning* (verified via 10-item post-reading MCQ).
+  - **Part 17: Early motor screening for cerebral palsy and developmental delay**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Early motor screening for cerebral palsy and developmental delay; Empirical evidence, operationalization, and real-world application of Early motor screening for cerebral palsy and developmental delay
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Early motor screening for cerebral palsy and developmental delay* (verified via 10-item post-reading MCQ).
+
+### Unit 5: Piagetian Cognitive Development: Infancy and Childhood
+- **Stage & Progression:** Stage 1 (Foundations, Prenatal Growth, and Infancy — Beginner / Foundations)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Piagetian Cognitive Development: Infancy and Childhood* within Developmental Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 4 and mastery of earlier Stage 1–1 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Piagetian Cognitive Development: Infancy and Childhood* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world developmental psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 4 (where applicable). Feeds directly into Unit 6.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Schemes, adaptation (assimilation and accommodation), and equilibration**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Schemes, adaptation (assimilation and accommodation), and equilibration; Empirical evidence, operationalization, and real-world application of Schemes, adaptation (assimilation and accommodation), and equilibration
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Schemes, adaptation (assimilation and accommodation), and equilibration* (verified via 10-item post-reading MCQ).
+  - **Part 02: Sensorimotor stage (0–2): six substages from reflexes to mental representation**
+    - *Topics:* Sensorimotor stage (0–2); Applied & methodological implications of sensorimotor stage (0–2)
+    - *Subtopics:* six substages from reflexes to mental representation; Empirical evidence and boundary conditions of sensorimotor stage (0–2)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sensorimotor stage (0–2): six substages from reflexes to mental representation* (verified via 10-item post-reading MCQ).
+  - **Part 03: Primary, secondary, and tertiary circular reactions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Primary, secondary, and tertiary circular reactions; Empirical evidence, operationalization, and real-world application of Primary, secondary, and tertiary circular reactions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Primary, secondary, and tertiary circular reactions* (verified via 10-item post-reading MCQ).
+  - **Part 04: Intentional means-end behavior**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Intentional means-end behavior; Empirical evidence, operationalization, and real-world application of Intentional means-end behavior
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Intentional means-end behavior* (verified via 10-item post-reading MCQ).
+  - **Part 05: Object permanence development and the A-not-B error**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Object permanence development and the A-not-B error; Empirical evidence, operationalization, and real-world application of Object permanence development and the A-not-B error
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Object permanence development and the A-not-B error* (verified via 10-item post-reading MCQ).
+  - **Part 06: Deferred imitation and invisible displacement**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Deferred imitation and invisible displacement; Empirical evidence, operationalization, and real-world application of Deferred imitation and invisible displacement
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Deferred imitation and invisible displacement* (verified via 10-item post-reading MCQ).
+  - **Part 07: Preoperational stage (2–7): symbolic function and make-believe play**
+    - *Topics:* Preoperational stage (2–7); Applied & methodological implications of preoperational stage (2–7)
+    - *Subtopics:* symbolic function; make-believe play
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Preoperational stage (2–7): symbolic function and make-believe play* (verified via 10-item post-reading MCQ).
+  - **Part 08: Egocentrism (three-mountains task) and animistic thinking**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Egocentrism (three-mountains task) and animistic thinking; Empirical evidence, operationalization, and real-world application of Egocentrism (three-mountains task) and animistic thinking
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Egocentrism (three-mountains task) and animistic thinking* (verified via 10-item post-reading MCQ).
+  - **Part 09: Centration and focus on appearance over transformation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Centration and focus on appearance over transformation; Empirical evidence, operationalization, and real-world application of Centration and focus on appearance over transformation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Centration and focus on appearance over transformation* (verified via 10-item post-reading MCQ).
+  - **Part 10: Conservation tasks (liquid, number, mass, length) and irreversibility**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Conservation tasks (liquid, number, mass, length) and irreversibility; Empirical evidence, operationalization, and real-world application of Conservation tasks (liquid, number, mass, length) and irreversibility
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Conservation tasks (liquid, number, mass, length) and irreversibility* (verified via 10-item post-reading MCQ).
+  - **Part 11: Hierarchical classification and class inclusion failures**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Hierarchical classification and class inclusion failures; Empirical evidence, operationalization, and real-world application of Hierarchical classification and class inclusion failures
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Hierarchical classification and class inclusion failures* (verified via 10-item post-reading MCQ).
+  - **Part 12: Concrete operational stage (7–11): decentration and reversibility**
+    - *Topics:* Concrete operational stage (7–11); Applied & methodological implications of concrete operational stage (7–11)
+    - *Subtopics:* decentration; reversibility
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Concrete operational stage (7–11): decentration and reversibility* (verified via 10-item post-reading MCQ).
+  - **Part 13: Seriation, transitive inference, and spatial cognitive maps**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Seriation, transitive inference, and spatial cognitive maps; Empirical evidence, operationalization, and real-world application of Seriation, transitive inference, and spatial cognitive maps
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Seriation, transitive inference, and spatial cognitive maps* (verified via 10-item post-reading MCQ).
+  - **Part 14: Horizontal decalage in operational mastery**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Horizontal decalage in operational mastery; Empirical evidence, operationalization, and real-world application of Horizontal decalage in operational mastery
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Horizontal decalage in operational mastery* (verified via 10-item post-reading MCQ).
+  - **Part 15: Formal operational stage (11+): hypothetico-deductive reasoning**
+    - *Topics:* Formal operational stage (11+); Applied & methodological implications of formal operational stage (11+)
+    - *Subtopics:* hypothetico-deductive reasoning; Empirical evidence and boundary conditions of formal operational stage (11+)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Formal operational stage (11+): hypothetico-deductive reasoning* (verified via 10-item post-reading MCQ).
+  - **Part 16: Propositional thought and combinatorial logic (pendulum problem)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Propositional thought and combinatorial logic (pendulum problem); Empirical evidence, operationalization, and real-world application of Propositional thought and combinatorial logic (pendulum problem)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Propositional thought and combinatorial logic (pendulum problem)* (verified via 10-item post-reading MCQ).
+  - **Part 17: Critiques of Piaget: underestimated infants, stage rigidity, cultural schooling**
+    - *Topics:* Critiques of Piaget; Applied & methodological implications of critiques of piaget
+    - *Subtopics:* underestimated infants; stage rigidity; cultural schooling
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Critiques of Piaget: underestimated infants, stage rigidity, cultural schooling* (verified via 10-item post-reading MCQ).
+
+### Unit 6: Sociocultural, Core-Knowledge, and Information-Processing Views
+- **Stage & Progression:** Stage 2 (Cognitive, Linguistic, and Early Socioemotional Growth — Beginner to intermediate / Conceptual Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Sociocultural, Core-Knowledge, and Information-Processing Views* within Developmental Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 5 and mastery of earlier Stage 1–2 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Sociocultural, Core-Knowledge, and Information-Processing Views* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world developmental psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 5 (where applicable). Feeds directly into Unit 7.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Vygotsky's sociocultural theory: culture as cognitive engine**
+    - *Topics:* Vygotsky's sociocultural theory; Applied & methodological implications of vygotsky's sociocultural theory
+    - *Subtopics:* culture as cognitive engine; Empirical evidence and boundary conditions of vygotsky's sociocultural theory
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Vygotsky's sociocultural theory: culture as cognitive engine* (verified via 10-item post-reading MCQ).
+  - **Part 02: Social origins of higher mental functions (intermental to intramental)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Social origins of higher mental functions (intermental to intramental); Empirical evidence, operationalization, and real-world application of Social origins of higher mental functions (intermental to intramental)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Social origins of higher mental functions (intermental to intramental)* (verified via 10-item post-reading MCQ).
+  - **Part 03: Zone of Proximal Development (ZPD) and dynamic assessment**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Zone of Proximal Development (ZPD) and dynamic assessment; Empirical evidence, operationalization, and real-world application of Zone of Proximal Development (ZPD) and dynamic assessment
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Zone of Proximal Development (ZPD) and dynamic assessment* (verified via 10-item post-reading MCQ).
+  - **Part 04: Scaffolding and guided participation (Rogoff)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Scaffolding and guided participation (Rogoff); Empirical evidence, operationalization, and real-world application of Scaffolding and guided participation (Rogoff)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Scaffolding and guided participation (Rogoff)* (verified via 10-item post-reading MCQ).
+  - **Part 05: Private speech vs. Piaget's egocentric speech (Berk)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Private speech vs. Piaget's egocentric speech (Berk); Empirical evidence, operationalization, and real-world application of Private speech vs. Piaget's egocentric speech (Berk)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Private speech vs. Piaget's egocentric speech (Berk)* (verified via 10-item post-reading MCQ).
+  - **Part 06: Make-believe play as ZPD for self-regulation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Make-believe play as ZPD for self-regulation; Empirical evidence, operationalization, and real-world application of Make-believe play as ZPD for self-regulation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Make-believe play as ZPD for self-regulation* (verified via 10-item post-reading MCQ).
+  - **Part 07: Core-knowledge perspective (Spelke): naive physics, number, agency, geometry**
+    - *Topics:* Core-knowledge perspective (Spelke); Applied & methodological implications of core-knowledge perspective (spelke)
+    - *Subtopics:* naive physics; number; agency; geometry
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Core-knowledge perspective (Spelke): naive physics, number, agency, geometry* (verified via 10-item post-reading MCQ).
+  - **Part 08: Baillargeon's violation-of-expectation (VOE) studies on object permanence**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Baillargeon's violation-of-expectation (VOE) studies on object permanence; Empirical evidence, operationalization, and real-world application of Baillargeon's violation-of-expectation (VOE) studies on object permanence
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Baillargeon's violation-of-expectation (VOE) studies on object permanence* (verified via 10-item post-reading MCQ).
+  - **Part 09: Critiques of VOE: perceptual novelty vs. conceptual reasoning**
+    - *Topics:* Critiques of VOE; Applied & methodological implications of critiques of voe
+    - *Subtopics:* perceptual novelty; . conceptual reasoning
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Critiques of VOE: perceptual novelty vs. conceptual reasoning* (verified via 10-item post-reading MCQ).
+  - **Part 10: Information-processing gains: processing speed and working memory span**
+    - *Topics:* Information-processing gains; Applied & methodological implications of information-processing gains
+    - *Subtopics:* processing speed; working memory span
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Information-processing gains: processing speed and working memory span* (verified via 10-item post-reading MCQ).
+  - **Part 11: Attention development: sustained, selective, and planning**
+    - *Topics:* Attention development; Applied & methodological implications of attention development
+    - *Subtopics:* sustained; selective; planning
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Attention development: sustained, selective, and planning* (verified via 10-item post-reading MCQ).
+  - **Part 12: Rovee-Collier's mobile conjugate reinforcement in infant memory**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Rovee-Collier's mobile conjugate reinforcement in infant memory; Empirical evidence, operationalization, and real-world application of Rovee-Collier's mobile conjugate reinforcement in infant memory
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Rovee-Collier's mobile conjugate reinforcement in infant memory* (verified via 10-item post-reading MCQ).
+  - **Part 13: Infantile amnesia mechanisms**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Infantile amnesia mechanisms; Empirical evidence, operationalization, and real-world application of Infantile amnesia mechanisms
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Infantile amnesia mechanisms* (verified via 10-item post-reading MCQ).
+  - **Part 14: Memory strategies: rehearsal, organization, elaboration**
+    - *Topics:* Memory strategies; Applied & methodological implications of memory strategies
+    - *Subtopics:* rehearsal; organization; elaboration
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Memory strategies: rehearsal, organization, elaboration* (verified via 10-item post-reading MCQ).
+  - **Part 15: Utilization deficiencies and production deficiencies**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Utilization deficiencies and production deficiencies; Empirical evidence, operationalization, and real-world application of Utilization deficiencies and production deficiencies
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Utilization deficiencies and production deficiencies* (verified via 10-item post-reading MCQ).
+  - **Part 16: Autobiographical memory emergence via caregiver reminiscing (Fivush)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Autobiographical memory emergence via caregiver reminiscing (Fivush); Empirical evidence, operationalization, and real-world application of Autobiographical memory emergence via caregiver reminiscing (Fivush)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Autobiographical memory emergence via caregiver reminiscing (Fivush)* (verified via 10-item post-reading MCQ).
+  - **Part 17: Children's eyewitness memory and suggestibility (Ceci & Bruck)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Children's eyewitness memory and suggestibility (Ceci & Bruck); Empirical evidence, operationalization, and real-world application of Children's eyewitness memory and suggestibility (Ceci & Bruck)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Children's eyewitness memory and suggestibility (Ceci & Bruck)* (verified via 10-item post-reading MCQ).
+
+### Unit 7: Language Acquisition in Infancy and Early Childhood
+- **Stage & Progression:** Stage 2 (Cognitive, Linguistic, and Early Socioemotional Growth — Beginner to intermediate / Conceptual Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Language Acquisition in Infancy and Early Childhood* within Developmental Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 6 and mastery of earlier Stage 1–2 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Language Acquisition in Infancy and Early Childhood* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world developmental psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 6 (where applicable). Feeds directly into Unit 8.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Behaviorist (Skinner) vs. Nativist (Chomsky LAD/UG) vs. Interactionist debates**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Behaviorist (Skinner) vs. Nativist (Chomsky LAD/UG) vs. Interactionist debates; Empirical evidence, operationalization, and real-world application of Behaviorist (Skinner) vs. Nativist (Chomsky LAD/UG) vs. Interactionist debates
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Behaviorist (Skinner) vs. Nativist (Chomsky LAD/UG) vs. Interactionist debates* (verified via 10-item post-reading MCQ).
+  - **Part 02: Statistical learning of transitional probabilities (Saffran)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Statistical learning of transitional probabilities (Saffran); Empirical evidence, operationalization, and real-world application of Statistical learning of transitional probabilities (Saffran)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Statistical learning of transitional probabilities (Saffran)* (verified via 10-item post-reading MCQ).
+  - **Part 03: Universal phoneme discrimination and perceptual narrowing (Werker)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Universal phoneme discrimination and perceptual narrowing (Werker); Empirical evidence, operationalization, and real-world application of Universal phoneme discrimination and perceptual narrowing (Werker)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Universal phoneme discrimination and perceptual narrowing (Werker)* (verified via 10-item post-reading MCQ).
+  - **Part 04: Infant-directed speech (motherese) acoustic and attentional functions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Infant-directed speech (motherese) acoustic and attentional functions; Empirical evidence, operationalization, and real-world application of Infant-directed speech (motherese) acoustic and attentional functions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Infant-directed speech (motherese) acoustic and attentional functions* (verified via 10-item post-reading MCQ).
+  - **Part 05: Prelinguistic milestones: cooing, canonical babbling, gestures**
+    - *Topics:* Prelinguistic milestones; Applied & methodological implications of prelinguistic milestones
+    - *Subtopics:* cooing; canonical babbling; gestures
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Prelinguistic milestones: cooing, canonical babbling, gestures* (verified via 10-item post-reading MCQ).
+  - **Part 06: Joint attention and pointing (imperative vs. declarative)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Joint attention and pointing (imperative vs. declarative); Empirical evidence, operationalization, and real-world application of Joint attention and pointing (imperative vs. declarative)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Joint attention and pointing (imperative vs. declarative)* (verified via 10-item post-reading MCQ).
+  - **Part 07: First words (~12 months), holophrases, and vocabulary spurt**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of First words (~12 months), holophrases, and vocabulary spurt; Empirical evidence, operationalization, and real-world application of First words (~12 months), holophrases, and vocabulary spurt
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *First words (~12 months), holophrases, and vocabulary spurt* (verified via 10-item post-reading MCQ).
+  - **Part 08: Underextension and overextension errors**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Underextension and overextension errors; Empirical evidence, operationalization, and real-world application of Underextension and overextension errors
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Underextension and overextension errors* (verified via 10-item post-reading MCQ).
+  - **Part 09: Fast mapping and word-learning constraints (whole-object, mutual exclusivity)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Fast mapping and word-learning constraints (whole-object, mutual exclusivity); Empirical evidence, operationalization, and real-world application of Fast mapping and word-learning constraints (whole-object, mutual exclusivity)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Fast mapping and word-learning constraints (whole-object, mutual exclusivity)* (verified via 10-item post-reading MCQ).
+  - **Part 10: Syntactic bootstrapping (using grammar to infer verb meaning)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Syntactic bootstrapping (using grammar to infer verb meaning); Empirical evidence, operationalization, and real-world application of Syntactic bootstrapping (using grammar to infer verb meaning)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Syntactic bootstrapping (using grammar to infer verb meaning)* (verified via 10-item post-reading MCQ).
+  - **Part 11: Telegraphic speech and semantic relations**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Telegraphic speech and semantic relations; Empirical evidence, operationalization, and real-world application of Telegraphic speech and semantic relations
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Telegraphic speech and semantic relations* (verified via 10-item post-reading MCQ).
+  - **Part 12: Brown's 14 grammatical morphemes and wug test (Berko)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Brown's 14 grammatical morphemes and wug test (Berko); Empirical evidence, operationalization, and real-world application of Brown's 14 grammatical morphemes and wug test (Berko)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Brown's 14 grammatical morphemes and wug test (Berko)* (verified via 10-item post-reading MCQ).
+  - **Part 13: Overregularization ('goed', 'foots') and U-shaped development**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Overregularization ('goed', 'foots') and U-shaped development; Empirical evidence, operationalization, and real-world application of Overregularization ('goed', 'foots') and U-shaped development
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Overregularization ('goed', 'foots') and U-shaped development* (verified via 10-item post-reading MCQ).
+  - **Part 14: Pragmatic growth: turn-taking, referential communication, politeness**
+    - *Topics:* Pragmatic growth; Applied & methodological implications of pragmatic growth
+    - *Subtopics:* turn-taking; referential communication; politeness
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Pragmatic growth: turn-taking, referential communication, politeness* (verified via 10-item post-reading MCQ).
+  - **Part 15: Bilingual acquisition: simultaneous vs. sequential, code-mixing**
+    - *Topics:* Bilingual acquisition; Applied & methodological implications of bilingual acquisition
+    - *Subtopics:* simultaneous; . sequential; code-mixing
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Bilingual acquisition: simultaneous vs. sequential, code-mixing* (verified via 10-item post-reading MCQ).
+  - **Part 16: Hart & Risley / language environment quality vs. quantity debates**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Hart & Risley / language environment quality vs. quantity debates; Empirical evidence, operationalization, and real-world application of Hart & Risley / language environment quality vs. quantity debates
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Hart & Risley / language environment quality vs. quantity debates* (verified via 10-item post-reading MCQ).
+  - **Part 17: Specific Language Impairment / Developmental Language Disorder (DLD)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Specific Language Impairment / Developmental Language Disorder (DLD); Empirical evidence, operationalization, and real-world application of Specific Language Impairment / Developmental Language Disorder (DLD)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Specific Language Impairment / Developmental Language Disorder (DLD)* (verified via 10-item post-reading MCQ).
+
+### Unit 8: Attachment, Temperament, and Early Socioemotional Growth
+- **Stage & Progression:** Stage 2 (Cognitive, Linguistic, and Early Socioemotional Growth — Beginner to intermediate / Conceptual Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Attachment, Temperament, and Early Socioemotional Growth* within Developmental Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 7 and mastery of earlier Stage 1–2 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Attachment, Temperament, and Early Socioemotional Growth* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world developmental psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 7 (where applicable). Feeds directly into Unit 9.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Bowlby's ethological attachment theory and evolutionary survival**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Bowlby's ethological attachment theory and evolutionary survival; Empirical evidence, operationalization, and real-world application of Bowlby's ethological attachment theory and evolutionary survival
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Bowlby's ethological attachment theory and evolutionary survival* (verified via 10-item post-reading MCQ).
+  - **Part 02: Harlow's contact comfort studies with rhesus monkeys**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Harlow's contact comfort studies with rhesus monkeys; Empirical evidence, operationalization, and real-world application of Harlow's contact comfort studies with rhesus monkeys
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Harlow's contact comfort studies with rhesus monkeys* (verified via 10-item post-reading MCQ).
+  - **Part 03: Four phases of attachment: preattachment to goal-corrected partnership**
+    - *Topics:* Four phases of attachment; Applied & methodological implications of four phases of attachment
+    - *Subtopics:* preattachment to goal-corrected partnership; Empirical evidence and boundary conditions of four phases of attachment
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Four phases of attachment: preattachment to goal-corrected partnership* (verified via 10-item post-reading MCQ).
+  - **Part 04: Internal working models of self and caregiver**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Internal working models of self and caregiver; Empirical evidence, operationalization, and real-world application of Internal working models of self and caregiver
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Internal working models of self and caregiver* (verified via 10-item post-reading MCQ).
+  - **Part 05: Ainsworth's Strange Situation procedure**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ainsworth's Strange Situation procedure; Empirical evidence, operationalization, and real-world application of Ainsworth's Strange Situation procedure
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ainsworth's Strange Situation procedure* (verified via 10-item post-reading MCQ).
+  - **Part 06: Attachment patterns: secure, insecure-avoidant, insecure-resistant, disorganized**
+    - *Topics:* Attachment patterns; Applied & methodological implications of attachment patterns
+    - *Subtopics:* secure; insecure-avoidant; insecure-resistant; disorganized
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Attachment patterns: secure, insecure-avoidant, insecure-resistant, disorganized* (verified via 10-item post-reading MCQ).
+  - **Part 07: Caregiver sensitivity, mind-mindedness, and frightened/frightening behavior**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Caregiver sensitivity, mind-mindedness, and frightened/frightening behavior; Empirical evidence, operationalization, and real-world application of Caregiver sensitivity, mind-mindedness, and frightened/frightening behavior
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Caregiver sensitivity, mind-mindedness, and frightened/frightening behavior* (verified via 10-item post-reading MCQ).
+  - **Part 08: Cross-cultural attachment distributions and interpretations (van IJzendoorn)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cross-cultural attachment distributions and interpretations (van IJzendoorn); Empirical evidence, operationalization, and real-world application of Cross-cultural attachment distributions and interpretations (van IJzendoorn)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cross-cultural attachment distributions and interpretations (van IJzendoorn)* (verified via 10-item post-reading MCQ).
+  - **Part 09: Father-infant attachment and rough-and-tumble play**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Father-infant attachment and rough-and-tumble play; Empirical evidence, operationalization, and real-world application of Father-infant attachment and rough-and-tumble play
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Father-infant attachment and rough-and-tumble play* (verified via 10-item post-reading MCQ).
+  - **Part 10: Childcare quality and NICHD Study of Early Child Care**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Childcare quality and NICHD Study of Early Child Care; Empirical evidence, operationalization, and real-world application of Childcare quality and NICHD Study of Early Child Care
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Childcare quality and NICHD Study of Early Child Care* (verified via 10-item post-reading MCQ).
+  - **Part 11: Bucharest Early Intervention Project: institutional deprivation & foster timing**
+    - *Topics:* Bucharest Early Intervention Project; Applied & methodological implications of bucharest early intervention project
+    - *Subtopics:* institutional deprivation & foster timing; Empirical evidence and boundary conditions of bucharest early intervention project
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Bucharest Early Intervention Project: institutional deprivation & foster timing* (verified via 10-item post-reading MCQ).
+  - **Part 12: Thomas and Chess's nine temperament dimensions (easy, difficult, slow-to-warm)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Thomas and Chess's nine temperament dimensions (easy, difficult, slow-to-warm); Empirical evidence, operationalization, and real-world application of Thomas and Chess's nine temperament dimensions (easy, difficult, slow-to-warm)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Thomas and Chess's nine temperament dimensions (easy, difficult, slow-to-warm)* (verified via 10-item post-reading MCQ).
+  - **Part 13: Goodness-of-fit model between temperament and parenting**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Goodness-of-fit model between temperament and parenting; Empirical evidence, operationalization, and real-world application of Goodness-of-fit model between temperament and parenting
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Goodness-of-fit model between temperament and parenting* (verified via 10-item post-reading MCQ).
+  - **Part 14: Rothbart's reactivity and effortful control model**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Rothbart's reactivity and effortful control model; Empirical evidence, operationalization, and real-world application of Rothbart's reactivity and effortful control model
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Rothbart's reactivity and effortful control model* (verified via 10-item post-reading MCQ).
+  - **Part 15: Kagan's behavioral inhibition and physiological stability**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Kagan's behavioral inhibition and physiological stability; Empirical evidence, operationalization, and real-world application of Kagan's behavioral inhibition and physiological stability
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Kagan's behavioral inhibition and physiological stability* (verified via 10-item post-reading MCQ).
+  - **Part 16: Early primary emotions vs. self-conscious emotions (shame, guilt, pride)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Early primary emotions vs. self-conscious emotions (shame, guilt, pride); Empirical evidence, operationalization, and real-world application of Early primary emotions vs. self-conscious emotions (shame, guilt, pride)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Early primary emotions vs. self-conscious emotions (shame, guilt, pride)* (verified via 10-item post-reading MCQ).
+  - **Part 17: Social referencing and early emotion regulation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Social referencing and early emotion regulation; Empirical evidence, operationalization, and real-world application of Social referencing and early emotion regulation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Social referencing and early emotion regulation* (verified via 10-item post-reading MCQ).
+
+### Unit 9: Early Childhood: Play, Peers, and Self-Concept
+- **Stage & Progression:** Stage 2 (Cognitive, Linguistic, and Early Socioemotional Growth — Beginner to intermediate / Conceptual Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Early Childhood: Play, Peers, and Self-Concept* within Developmental Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 8 and mastery of earlier Stage 1–2 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Early Childhood: Play, Peers, and Self-Concept* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world developmental psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 8 (where applicable). Feeds directly into Unit 10.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Physical growth, brain lateralization, and handedness emergence**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Physical growth, brain lateralization, and handedness emergence; Empirical evidence, operationalization, and real-world application of Physical growth, brain lateralization, and handedness emergence
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Physical growth, brain lateralization, and handedness emergence* (verified via 10-item post-reading MCQ).
+  - **Part 02: Parten's social stages of play: unoccupied to cooperative**
+    - *Topics:* Parten's social stages of play; Applied & methodological implications of parten's social stages of play
+    - *Subtopics:* unoccupied to cooperative; Empirical evidence and boundary conditions of parten's social stages of play
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Parten's social stages of play: unoccupied to cooperative* (verified via 10-item post-reading MCQ).
+  - **Part 03: Cognitive play types: functional, constructive, sociodramatic, rough-and-tumble**
+    - *Topics:* Cognitive play types; Applied & methodological implications of cognitive play types
+    - *Subtopics:* functional; constructive; sociodramatic; rough-; -tumble
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cognitive play types: functional, constructive, sociodramatic, rough-and-tumble* (verified via 10-item post-reading MCQ).
+  - **Part 04: Developmental benefits of sociodramatic play vs. adult-structured time**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Developmental benefits of sociodramatic play vs. adult-structured time; Empirical evidence, operationalization, and real-world application of Developmental benefits of sociodramatic play vs. adult-structured time
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Developmental benefits of sociodramatic play vs. adult-structured time* (verified via 10-item post-reading MCQ).
+  - **Part 05: Baumrind's parenting styles: authoritative, authoritarian, permissive, uninvolved**
+    - *Topics:* Baumrind's parenting styles; Applied & methodological implications of baumrind's parenting styles
+    - *Subtopics:* authoritative; authoritarian; permissive; uninvolved
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Baumrind's parenting styles: authoritative, authoritarian, permissive, uninvolved* (verified via 10-item post-reading MCQ).
+  - **Part 06: Warmth/responsiveness and demandingness/control orthogonal dimensions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Warmth/responsiveness and demandingness/control orthogonal dimensions; Empirical evidence, operationalization, and real-world application of Warmth/responsiveness and demandingness/control orthogonal dimensions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Warmth/responsiveness and demandingness/control orthogonal dimensions* (verified via 10-item post-reading MCQ).
+  - **Part 07: Cultural nuances in parenting styles (e.g., Chao's training/guan)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cultural nuances in parenting styles (e.g., Chao's training/guan); Empirical evidence, operationalization, and real-world application of Cultural nuances in parenting styles (e.g., Chao's training/guan)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cultural nuances in parenting styles (e.g., Chao's training/guan)* (verified via 10-item post-reading MCQ).
+  - **Part 08: Physical punishment research: spanking harms (Gershoff meta-analysis)**
+    - *Topics:* Physical punishment research; Applied & methodological implications of physical punishment research
+    - *Subtopics:* spanking harms (Gershoff meta-analysis); Empirical evidence and boundary conditions of physical punishment research
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Physical punishment research: spanking harms (Gershoff meta-analysis)* (verified via 10-item post-reading MCQ).
+  - **Part 09: Early self-concept: mirror self-recognition (rouge test) and categorical self**
+    - *Topics:* Early self-concept; Applied & methodological implications of early self-concept
+    - *Subtopics:* mirror self-recognition (rouge test); categorical self
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Early self-concept: mirror self-recognition (rouge test) and categorical self* (verified via 10-item post-reading MCQ).
+  - **Part 10: Self-esteem in preschoolers: unrealistically positive bias**
+    - *Topics:* Self-esteem in preschoolers; Applied & methodological implications of self-esteem in preschoolers
+    - *Subtopics:* unrealistically positive bias; Empirical evidence and boundary conditions of self-esteem in preschoolers
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Self-esteem in preschoolers: unrealistically positive bias* (verified via 10-item post-reading MCQ).
+  - **Part 11: Gender identity, gender-schema theory (Bem), and Kohlberg's constancy**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Gender identity, gender-schema theory (Bem), and Kohlberg's constancy; Empirical evidence, operationalization, and real-world application of Gender identity, gender-schema theory (Bem), and Kohlberg's constancy
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Gender identity, gender-schema theory (Bem), and Kohlberg's constancy* (verified via 10-item post-reading MCQ).
+  - **Part 12: Biological and social-cognitive influences on gender-typed play**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Biological and social-cognitive influences on gender-typed play; Empirical evidence, operationalization, and real-world application of Biological and social-cognitive influences on gender-typed play
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Biological and social-cognitive influences on gender-typed play* (verified via 10-item post-reading MCQ).
+  - **Part 13: Empathy, sympathy, and early prosocial sharing**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Empathy, sympathy, and early prosocial sharing; Empirical evidence, operationalization, and real-world application of Empathy, sympathy, and early prosocial sharing
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Empathy, sympathy, and early prosocial sharing* (verified via 10-item post-reading MCQ).
+  - **Part 14: Aggression subtypes: instrumental/proactive vs. hostile/reactive vs. relational**
+    - *Topics:* Aggression subtypes; Applied & methodological implications of aggression subtypes
+    - *Subtopics:* instrumental/proactive; . hostile/reactive; . relational
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Aggression subtypes: instrumental/proactive vs. hostile/reactive vs. relational* (verified via 10-item post-reading MCQ).
+  - **Part 15: Early peer preferences and friendship selection**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Early peer preferences and friendship selection; Empirical evidence, operationalization, and real-world application of Early peer preferences and friendship selection
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Early peer preferences and friendship selection* (verified via 10-item post-reading MCQ).
+  - **Part 16: Screen media effects on sleep, language, and executive function**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Screen media effects on sleep, language, and executive function; Empirical evidence, operationalization, and real-world application of Screen media effects on sleep, language, and executive function
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Screen media effects on sleep, language, and executive function* (verified via 10-item post-reading MCQ).
+  - **Part 17: High-quality preschool (Perry Preschool, Abecedarian) long-term effects**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of High-quality preschool (Perry Preschool, Abecedarian) long-term effects; Empirical evidence, operationalization, and real-world application of High-quality preschool (Perry Preschool, Abecedarian) long-term effects
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *High-quality preschool (Perry Preschool, Abecedarian) long-term effects* (verified via 10-item post-reading MCQ).
+
+### Unit 10: Middle Childhood: Schooling, Moral Reasoning, and Peers
+- **Stage & Progression:** Stage 2 (Cognitive, Linguistic, and Early Socioemotional Growth — Beginner to intermediate / Conceptual Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Middle Childhood: Schooling, Moral Reasoning, and Peers* within Developmental Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 9 and mastery of earlier Stage 1–2 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Middle Childhood: Schooling, Moral Reasoning, and Peers* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world developmental psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 9 (where applicable). Feeds directly into Unit 11.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Physical growth, motor agility, and childhood obesity/asthma trends**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Physical growth, motor agility, and childhood obesity/asthma trends; Empirical evidence, operationalization, and real-world application of Physical growth, motor agility, and childhood obesity/asthma trends
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Physical growth, motor agility, and childhood obesity/asthma trends* (verified via 10-item post-reading MCQ).
+  - **Part 02: Erikson's industry vs. inferiority**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Erikson's industry vs. inferiority; Empirical evidence, operationalization, and real-world application of Erikson's industry vs. inferiority
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Erikson's industry vs. inferiority* (verified via 10-item post-reading MCQ).
+  - **Part 03: Differentiated self-concept and social comparison (Big-Fish-Little-Pond)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Differentiated self-concept and social comparison (Big-Fish-Little-Pond); Empirical evidence, operationalization, and real-world application of Differentiated self-concept and social comparison (Big-Fish-Little-Pond)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Differentiated self-concept and social comparison (Big-Fish-Little-Pond)* (verified via 10-item post-reading MCQ).
+  - **Part 04: Self-esteem trajectories and domain-specific competence**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Self-esteem trajectories and domain-specific competence; Empirical evidence, operationalization, and real-world application of Self-esteem trajectories and domain-specific competence
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Self-esteem trajectories and domain-specific competence* (verified via 10-item post-reading MCQ).
+  - **Part 05: Piaget's heteronomous vs. autonomous morality**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Piaget's heteronomous vs. autonomous morality; Empirical evidence, operationalization, and real-world application of Piaget's heteronomous vs. autonomous morality
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Piaget's heteronomous vs. autonomous morality* (verified via 10-item post-reading MCQ).
+  - **Part 06: Kohlberg's moral stages: preconventional, conventional, postconventional**
+    - *Topics:* Kohlberg's moral stages; Applied & methodological implications of kohlberg's moral stages
+    - *Subtopics:* preconventional; conventional; postconventional
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Kohlberg's moral stages: preconventional, conventional, postconventional* (verified via 10-item post-reading MCQ).
+  - **Part 07: Gilligan's ethic of care critique and Turiel's social domain theory**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Gilligan's ethic of care critique and Turiel's social domain theory; Empirical evidence, operationalization, and real-world application of Gilligan's ethic of care critique and Turiel's social domain theory
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Gilligan's ethic of care critique and Turiel's social domain theory* (verified via 10-item post-reading MCQ).
+  - **Part 08: Peer sociometric categories: popular, rejected (aggressive vs. withdrawn), neglected, controversial**
+    - *Topics:* Peer sociometric categories; Applied & methodological implications of peer sociometric categories
+    - *Subtopics:* popular; rejected (aggressive; . withdrawn); neglected; controversial
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Peer sociometric categories: popular, rejected (aggressive vs. withdrawn), neglected, controversial* (verified via 10-item post-reading MCQ).
+  - **Part 09: Friendship quality, reciprocity, and trust in middle childhood**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Friendship quality, reciprocity, and trust in middle childhood; Empirical evidence, operationalization, and real-world application of Friendship quality, reciprocity, and trust in middle childhood
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Friendship quality, reciprocity, and trust in middle childhood* (verified via 10-item post-reading MCQ).
+  - **Part 10: Bullying, cyberbullying, and whole-school prevention (KiVa)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Bullying, cyberbullying, and whole-school prevention (KiVa); Empirical evidence, operationalization, and real-world application of Bullying, cyberbullying, and whole-school prevention (KiVa)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Bullying, cyberbullying, and whole-school prevention (KiVa)* (verified via 10-item post-reading MCQ).
+  - **Part 11: Emotional understanding: mixed emotions, display rules, problem-centered coping**
+    - *Topics:* Emotional understanding; Applied & methodological implications of emotional understanding
+    - *Subtopics:* mixed emotions; display rules; problem-centered coping
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Emotional understanding: mixed emotions, display rules, problem-centered coping* (verified via 10-item post-reading MCQ).
+  - **Part 12: Attribution retraining and mastery vs. learned-helplessness patterns**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Attribution retraining and mastery vs. learned-helplessness patterns; Empirical evidence, operationalization, and real-world application of Attribution retraining and mastery vs. learned-helplessness patterns
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Attribution retraining and mastery vs. learned-helplessness patterns* (verified via 10-item post-reading MCQ).
+  - **Part 13: Sibling rivalry, warmth, and deidentification**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Sibling rivalry, warmth, and deidentification; Empirical evidence, operationalization, and real-world application of Sibling rivalry, warmth, and deidentification
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sibling rivalry, warmth, and deidentification* (verified via 10-item post-reading MCQ).
+  - **Part 14: Divorce impacts: immediate disruption vs. long-term conflict moderators**
+    - *Topics:* Divorce impacts; Applied & methodological implications of divorce impacts
+    - *Subtopics:* immediate disruption; . long-term conflict moderators
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Divorce impacts: immediate disruption vs. long-term conflict moderators* (verified via 10-item post-reading MCQ).
+  - **Part 15: Blended families, single-parent resilience, and diverse family forms**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Blended families, single-parent resilience, and diverse family forms; Empirical evidence, operationalization, and real-world application of Blended families, single-parent resilience, and diverse family forms
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Blended families, single-parent resilience, and diverse family forms* (verified via 10-item post-reading MCQ).
+  - **Part 16: After-school care, extracurriculars, and academic self-efficacy**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of After-school care, extracurriculars, and academic self-efficacy; Empirical evidence, operationalization, and real-world application of After-school care, extracurriculars, and academic self-efficacy
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *After-school care, extracurriculars, and academic self-efficacy* (verified via 10-item post-reading MCQ).
+  - **Part 17: Early signs of internalizing anxiety and externalizing conduct problems**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Early signs of internalizing anxiety and externalizing conduct problems; Empirical evidence, operationalization, and real-world application of Early signs of internalizing anxiety and externalizing conduct problems
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Early signs of internalizing anxiety and externalizing conduct problems* (verified via 10-item post-reading MCQ).
+
+### Unit 11: Adolescence: Puberty, Identity, and Risk
+- **Stage & Progression:** Stage 3 (Adolescence, Adulthood, and Lifespan Aging — Intermediate / Technical Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Adolescence: Puberty, Identity, and Risk* within Developmental Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 10 and mastery of earlier Stage 2–3 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Adolescence: Puberty, Identity, and Risk* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world developmental psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 10 (where applicable). Feeds directly into Unit 12.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Endocrine cascade of puberty: HPG axis, adrenarche, gonadarche**
+    - *Topics:* Endocrine cascade of puberty; Applied & methodological implications of endocrine cascade of puberty
+    - *Subtopics:* HPG axis; adrenarche; gonadarche
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Endocrine cascade of puberty: HPG axis, adrenarche, gonadarche* (verified via 10-item post-reading MCQ).
+  - **Part 02: Primary and secondary sexual characteristics and secular trend**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Primary and secondary sexual characteristics and secular trend; Empirical evidence, operationalization, and real-world application of Primary and secondary sexual characteristics and secular trend
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Primary and secondary sexual characteristics and secular trend* (verified via 10-item post-reading MCQ).
+  - **Part 03: Pubertal timing: early vs. late maturation risks for girls and boys**
+    - *Topics:* Pubertal timing; Applied & methodological implications of pubertal timing
+    - *Subtopics:* early; . late maturation risks for girls; boys
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Pubertal timing: early vs. late maturation risks for girls and boys* (verified via 10-item post-reading MCQ).
+  - **Part 04: Adolescent brain remodeling: prefrontal synaptic pruning and myelination**
+    - *Topics:* Adolescent brain remodeling; Applied & methodological implications of adolescent brain remodeling
+    - *Subtopics:* prefrontal synaptic pruning; myelination
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Adolescent brain remodeling: prefrontal synaptic pruning and myelination* (verified via 10-item post-reading MCQ).
+  - **Part 05: Dual-systems / imbalance model: hyper-reactive ventral striatum vs. maturing PFC**
+    - *Topics:* Dual-systems / imbalance model; Applied & methodological implications of dual-systems / imbalance model
+    - *Subtopics:* hyper-reactive ventral striatum; . maturing PFC
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Dual-systems / imbalance model: hyper-reactive ventral striatum vs. maturing PFC* (verified via 10-item post-reading MCQ).
+  - **Part 06: Sleep phase delay and mismatch with early high-school start times**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Sleep phase delay and mismatch with early high-school start times; Empirical evidence, operationalization, and real-world application of Sleep phase delay and mismatch with early high-school start times
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sleep phase delay and mismatch with early high-school start times* (verified via 10-item post-reading MCQ).
+  - **Part 07: Elkind's adolescent egocentrism: imaginary audience and personal fable**
+    - *Topics:* Elkind's adolescent egocentrism; Applied & methodological implications of elkind's adolescent egocentrism
+    - *Subtopics:* imaginary audience; personal fable
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Elkind's adolescent egocentrism: imaginary audience and personal fable* (verified via 10-item post-reading MCQ).
+  - **Part 08: Erikson's identity vs. role confusion**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Erikson's identity vs. role confusion; Empirical evidence, operationalization, and real-world application of Erikson's identity vs. role confusion
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Erikson's identity vs. role confusion* (verified via 10-item post-reading MCQ).
+  - **Part 09: Marcia's identity statuses: diffusion, foreclosure, moratorium, achievement**
+    - *Topics:* Marcia's identity statuses; Applied & methodological implications of marcia's identity statuses
+    - *Subtopics:* diffusion; foreclosure; moratorium; achievement
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Marcia's identity statuses: diffusion, foreclosure, moratorium, achievement* (verified via 10-item post-reading MCQ).
+  - **Part 10: Ethnic-racial identity development (Phinney, Umaña-Taylor)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ethnic-racial identity development (Phinney, Umaña-Taylor); Empirical evidence, operationalization, and real-world application of Ethnic-racial identity development (Phinney, Umaña-Taylor)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ethnic-racial identity development (Phinney, Umaña-Taylor)* (verified via 10-item post-reading MCQ).
+  - **Part 11: Sexual orientation and gender identity milestones**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Sexual orientation and gender identity milestones; Empirical evidence, operationalization, and real-world application of Sexual orientation and gender identity milestones
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sexual orientation and gender identity milestones* (verified via 10-item post-reading MCQ).
+  - **Part 12: Parent-adolescent renegotiation: autonomy, disclosure, parental monitoring**
+    - *Topics:* Parent-adolescent renegotiation; Applied & methodological implications of parent-adolescent renegotiation
+    - *Subtopics:* autonomy; disclosure; parental monitoring
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Parent-adolescent renegotiation: autonomy, disclosure, parental monitoring* (verified via 10-item post-reading MCQ).
+  - **Part 13: Cliques, crowds, and romantic relationship emergence**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cliques, crowds, and romantic relationship emergence; Empirical evidence, operationalization, and real-world application of Cliques, crowds, and romantic relationship emergence
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cliques, crowds, and romantic relationship emergence* (verified via 10-item post-reading MCQ).
+  - **Part 14: Peer influence, deviancy training, and susceptibility in peer presence (Steinberg)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Peer influence, deviancy training, and susceptibility in peer presence (Steinberg); Empirical evidence, operationalization, and real-world application of Peer influence, deviancy training, and susceptibility in peer presence (Steinberg)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Peer influence, deviancy training, and susceptibility in peer presence (Steinberg)* (verified via 10-item post-reading MCQ).
+  - **Part 15: Adolescent risk-taking, substance experimentation, and driving**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Adolescent risk-taking, substance experimentation, and driving; Empirical evidence, operationalization, and real-world application of Adolescent risk-taking, substance experimentation, and driving
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Adolescent risk-taking, substance experimentation, and driving* (verified via 10-item post-reading MCQ).
+  - **Part 16: Adolescent depression, eating disorders, NSSI, and suicide risk**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Adolescent depression, eating disorders, NSSI, and suicide risk; Empirical evidence, operationalization, and real-world application of Adolescent depression, eating disorders, NSSI, and suicide risk
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Adolescent depression, eating disorders, NSSI, and suicide risk* (verified via 10-item post-reading MCQ).
+  - **Part 17: Positive youth development and school connectedness**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Positive youth development and school connectedness; Empirical evidence, operationalization, and real-world application of Positive youth development and school connectedness
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Positive youth development and school connectedness* (verified via 10-item post-reading MCQ).
+
+### Unit 12: Emerging Adulthood and Early Adult Transitions
+- **Stage & Progression:** Stage 3 (Adolescence, Adulthood, and Lifespan Aging — Intermediate / Technical Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Emerging Adulthood and Early Adult Transitions* within Developmental Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 11 and mastery of earlier Stage 2–3 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Emerging Adulthood and Early Adult Transitions* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world developmental psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 11 (where applicable). Feeds directly into Unit 13.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Arnett's Emerging Adulthood (18–29): five defining features**
+    - *Topics:* Arnett's Emerging Adulthood (18–29); Applied & methodological implications of arnett's emerging adulthood (18–29)
+    - *Subtopics:* five defining features; Empirical evidence and boundary conditions of arnett's emerging adulthood (18–29)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Arnett's Emerging Adulthood (18–29): five defining features* (verified via 10-item post-reading MCQ).
+  - **Part 02: Socioeconomic and cultural boundaries of emerging adulthood**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Socioeconomic and cultural boundaries of emerging adulthood; Empirical evidence, operationalization, and real-world application of Socioeconomic and cultural boundaries of emerging adulthood
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Socioeconomic and cultural boundaries of emerging adulthood* (verified via 10-item post-reading MCQ).
+  - **Part 03: Postformal cognitive development: Perry's relativism and commitment**
+    - *Topics:* Postformal cognitive development; Applied & methodological implications of postformal cognitive development
+    - *Subtopics:* Perry's relativism; commitment
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Postformal cognitive development: Perry's relativism and commitment* (verified via 10-item post-reading MCQ).
+  - **Part 04: Labouvie-Vief's pragmatic, dialectical, and affective-cognitive integration**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Labouvie-Vief's pragmatic, dialectical, and affective-cognitive integration; Empirical evidence, operationalization, and real-world application of Labouvie-Vief's pragmatic, dialectical, and affective-cognitive integration
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Labouvie-Vief's pragmatic, dialectical, and affective-cognitive integration* (verified via 10-item post-reading MCQ).
+  - **Part 05: Physical peak, fertility, and emergence of lifestyle risk habits**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Physical peak, fertility, and emergence of lifestyle risk habits; Empirical evidence, operationalization, and real-world application of Physical peak, fertility, and emergence of lifestyle risk habits
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Physical peak, fertility, and emergence of lifestyle risk habits* (verified via 10-item post-reading MCQ).
+  - **Part 06: Adult attachment styles (Hazan & Shaver, Bartholomew's 4-category)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Adult attachment styles (Hazan & Shaver, Bartholomew's 4-category); Empirical evidence, operationalization, and real-world application of Adult attachment styles (Hazan & Shaver, Bartholomew's 4-category)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Adult attachment styles (Hazan & Shaver, Bartholomew's 4-category)* (verified via 10-item post-reading MCQ).
+  - **Part 07: Sternberg's Triangular Theory of Love: intimacy, passion, commitment**
+    - *Topics:* Sternberg's Triangular Theory of Love; Applied & methodological implications of sternberg's triangular theory of love
+    - *Subtopics:* intimacy; passion; commitment
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sternberg's Triangular Theory of Love: intimacy, passion, commitment* (verified via 10-item post-reading MCQ).
+  - **Part 08: Mate selection, assortative mating, and online dating dynamics**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Mate selection, assortative mating, and online dating dynamics; Empirical evidence, operationalization, and real-world application of Mate selection, assortative mating, and online dating dynamics
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mate selection, assortative mating, and online dating dynamics* (verified via 10-item post-reading MCQ).
+  - **Part 09: Cohabitation, delayed marriage, and singlehood trends**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cohabitation, delayed marriage, and singlehood trends; Empirical evidence, operationalization, and real-world application of Cohabitation, delayed marriage, and singlehood trends
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cohabitation, delayed marriage, and singlehood trends* (verified via 10-item post-reading MCQ).
+  - **Part 10: Transition to parenthood: marital satisfaction shifts and division of labor**
+    - *Topics:* Transition to parenthood; Applied & methodological implications of transition to parenthood
+    - *Subtopics:* marital satisfaction shifts; division of labor
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Transition to parenthood: marital satisfaction shifts and division of labor* (verified via 10-item post-reading MCQ).
+  - **Part 11: Career exploration: Super's stages and Holland's RIASEC fit**
+    - *Topics:* Career exploration; Applied & methodological implications of career exploration
+    - *Subtopics:* Super's stages; Holland's RIASEC fit
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Career exploration: Super's stages and Holland's RIASEC fit* (verified via 10-item post-reading MCQ).
+  - **Part 12: School-to-work transition and 'forgotten half' non-college youth**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of School-to-work transition and 'forgotten half' non-college youth; Empirical evidence, operationalization, and real-world application of School-to-work transition and 'forgotten half' non-college youth
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *School-to-work transition and 'forgotten half' non-college youth* (verified via 10-item post-reading MCQ).
+  - **Part 13: Work-family conflict and dual-earner family adaptations**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Work-family conflict and dual-earner family adaptations; Empirical evidence, operationalization, and real-world application of Work-family conflict and dual-earner family adaptations
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Work-family conflict and dual-earner family adaptations* (verified via 10-item post-reading MCQ).
+  - **Part 14: Friendship networks and social convoy in young adulthood**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Friendship networks and social convoy in young adulthood; Empirical evidence, operationalization, and real-world application of Friendship networks and social convoy in young adulthood
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Friendship networks and social convoy in young adulthood* (verified via 10-item post-reading MCQ).
+  - **Part 15: Mental health onset peak (mood, anxiety, psychosis) in early 20s**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Mental health onset peak (mood, anxiety, psychosis) in early 20s; Empirical evidence, operationalization, and real-world application of Mental health onset peak (mood, anxiety, psychosis) in early 20s
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mental health onset peak (mood, anxiety, psychosis) in early 20s* (verified via 10-item post-reading MCQ).
+  - **Part 16: Quarter-life reassessment and identity consolidation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Quarter-life reassessment and identity consolidation; Empirical evidence, operationalization, and real-world application of Quarter-life reassessment and identity consolidation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Quarter-life reassessment and identity consolidation* (verified via 10-item post-reading MCQ).
+  - **Part 17: Cultural expectations of filial piety vs. residential independence**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cultural expectations of filial piety vs. residential independence; Empirical evidence, operationalization, and real-world application of Cultural expectations of filial piety vs. residential independence
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cultural expectations of filial piety vs. residential independence* (verified via 10-item post-reading MCQ).
+
+### Unit 13: Middle Adulthood: Continuity, Change, and Generativity
+- **Stage & Progression:** Stage 3 (Adolescence, Adulthood, and Lifespan Aging — Intermediate / Technical Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Middle Adulthood: Continuity, Change, and Generativity* within Developmental Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 12 and mastery of earlier Stage 2–3 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Middle Adulthood: Continuity, Change, and Generativity* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world developmental psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 12 (where applicable). Feeds directly into Unit 14.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Physical transitions: presbyopia, presbycusis, muscle/bone loss**
+    - *Topics:* Physical transitions; Applied & methodological implications of physical transitions
+    - *Subtopics:* presbyopia; presbycusis; muscle/bone loss
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Physical transitions: presbyopia, presbycusis, muscle/bone loss* (verified via 10-item post-reading MCQ).
+  - **Part 02: Menopause (vasomotor, bone, mood) and male climacteric / andropause**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Menopause (vasomotor, bone, mood) and male climacteric / andropause; Empirical evidence, operationalization, and real-world application of Menopause (vasomotor, bone, mood) and male climacteric / andropause
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Menopause (vasomotor, bone, mood) and male climacteric / andropause* (verified via 10-item post-reading MCQ).
+  - **Part 03: Chronic disease emergence: hypertension, diabetes, cardiovascular risk**
+    - *Topics:* Chronic disease emergence; Applied & methodological implications of chronic disease emergence
+    - *Subtopics:* hypertension; diabetes; cardiovascular risk
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Chronic disease emergence: hypertension, diabetes, cardiovascular risk* (verified via 10-item post-reading MCQ).
+  - **Part 04: Fluid vs. crystallized intelligence trajectories (Horn & Cattell)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Fluid vs. crystallized intelligence trajectories (Horn & Cattell); Empirical evidence, operationalization, and real-world application of Fluid vs. crystallized intelligence trajectories (Horn & Cattell)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Fluid vs. crystallized intelligence trajectories (Horn & Cattell)* (verified via 10-item post-reading MCQ).
+  - **Part 05: Practical problem solving, expertise, and executive peak in midlife**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Practical problem solving, expertise, and executive peak in midlife; Empirical evidence, operationalization, and real-world application of Practical problem solving, expertise, and executive peak in midlife
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Practical problem solving, expertise, and executive peak in midlife* (verified via 10-item post-reading MCQ).
+  - **Part 06: Midlife crisis myth vs. normative midlife reflection (Lachman)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Midlife crisis myth vs. normative midlife reflection (Lachman); Empirical evidence, operationalization, and real-world application of Midlife crisis myth vs. normative midlife reflection (Lachman)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Midlife crisis myth vs. normative midlife reflection (Lachman)* (verified via 10-item post-reading MCQ).
+  - **Part 07: Erikson's generativity vs. stagnation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Erikson's generativity vs. stagnation; Empirical evidence, operationalization, and real-world application of Erikson's generativity vs. stagnation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Erikson's generativity vs. stagnation* (verified via 10-item post-reading MCQ).
+  - **Part 08: McAdams's generative life narratives and redemption sequences**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of McAdams's generative life narratives and redemption sequences; Empirical evidence, operationalization, and real-world application of McAdams's generative life narratives and redemption sequences
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *McAdams's generative life narratives and redemption sequences* (verified via 10-item post-reading MCQ).
+  - **Part 09: Levinson's seasons of life vs. Vaillant's Grant Study predictors of thriving**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Levinson's seasons of life vs. Vaillant's Grant Study predictors of thriving; Empirical evidence, operationalization, and real-world application of Levinson's seasons of life vs. Vaillant's Grant Study predictors of thriving
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Levinson's seasons of life vs. Vaillant's Grant Study predictors of thriving* (verified via 10-item post-reading MCQ).
+  - **Part 10: Big Five personality maturation: conscientiousness and agreeableness gains**
+    - *Topics:* Big Five personality maturation; Applied & methodological implications of big five personality maturation
+    - *Subtopics:* conscientiousness; agreeableness gains
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Big Five personality maturation: conscientiousness and agreeableness gains* (verified via 10-item post-reading MCQ).
+  - **Part 11: Possible selves and adjusting life goals**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Possible selves and adjusting life goals; Empirical evidence, operationalization, and real-world application of Possible selves and adjusting life goals
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Possible selves and adjusting life goals* (verified via 10-item post-reading MCQ).
+  - **Part 12: Sandwich generation: caring for aging parents and launching adult children**
+    - *Topics:* Sandwich generation; Applied & methodological implications of sandwich generation
+    - *Subtopics:* caring for aging parents; launching adult children
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sandwich generation: caring for aging parents and launching adult children* (verified via 10-item post-reading MCQ).
+  - **Part 13: Empty nest transition and marital satisfaction recovery**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Empty nest transition and marital satisfaction recovery; Empirical evidence, operationalization, and real-world application of Empty nest transition and marital satisfaction recovery
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Empty nest transition and marital satisfaction recovery* (verified via 10-item post-reading MCQ).
+  - **Part 14: Midlife divorce ('gray divorce' precursors) and remarriage**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Midlife divorce ('gray divorce' precursors) and remarriage; Empirical evidence, operationalization, and real-world application of Midlife divorce ('gray divorce' precursors) and remarriage
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Midlife divorce ('gray divorce' precursors) and remarriage* (verified via 10-item post-reading MCQ).
+  - **Part 15: Grandparenthood styles: remote, companionate, involved, custodial**
+    - *Topics:* Grandparenthood styles; Applied & methodological implications of grandparenthood styles
+    - *Subtopics:* remote; companionate; involved; custodial
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Grandparenthood styles: remote, companionate, involved, custodial* (verified via 10-item post-reading MCQ).
+  - **Part 16: Career plateauing, mentoring younger workers, and burnout**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Career plateauing, mentoring younger workers, and burnout; Empirical evidence, operationalization, and real-world application of Career plateauing, mentoring younger workers, and burnout
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Career plateauing, mentoring younger workers, and burnout* (verified via 10-item post-reading MCQ).
+  - **Part 17: SES disparities in midlife health and 'deaths of despair'**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of SES disparities in midlife health and 'deaths of despair'; Empirical evidence, operationalization, and real-world application of SES disparities in midlife health and 'deaths of despair'
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *SES disparities in midlife health and 'deaths of despair'* (verified via 10-item post-reading MCQ).
+
+### Unit 14: Late Adulthood, Aging, and End-of-Life
+- **Stage & Progression:** Stage 3 (Adolescence, Adulthood, and Lifespan Aging — Intermediate / Technical Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Late Adulthood, Aging, and End-of-Life* within Developmental Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 13 and mastery of earlier Stage 2–3 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Late Adulthood, Aging, and End-of-Life* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world developmental psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 13 (where applicable). Feeds directly into Unit 15.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Demographics of global aging and 'young-old' vs. 'oldest-old'**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Demographics of global aging and 'young-old' vs. 'oldest-old'; Empirical evidence, operationalization, and real-world application of Demographics of global aging and 'young-old' vs. 'oldest-old'
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Demographics of global aging and 'young-old' vs. 'oldest-old'* (verified via 10-item post-reading MCQ).
+  - **Part 02: Primary (senescence) vs. secondary aging**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Primary (senescence) vs. secondary aging; Empirical evidence, operationalization, and real-world application of Primary (senescence) vs. secondary aging
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Primary (senescence) vs. secondary aging* (verified via 10-item post-reading MCQ).
+  - **Part 03: Biological aging theories: telomeres, free radicals, cellular senescence, cross-linking**
+    - *Topics:* Biological aging theories; Applied & methodological implications of biological aging theories
+    - *Subtopics:* telomeres; free radicals; cellular senescence; cross-linking
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Biological aging theories: telomeres, free radicals, cellular senescence, cross-linking* (verified via 10-item post-reading MCQ).
+  - **Part 04: Sensory decline, slower processing speed, and driving safety**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Sensory decline, slower processing speed, and driving safety; Empirical evidence, operationalization, and real-world application of Sensory decline, slower processing speed, and driving safety
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sensory decline, slower processing speed, and driving safety* (verified via 10-item post-reading MCQ).
+  - **Part 05: Baltes's Selection, Optimization, and Compensation (SOC) model**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Baltes's Selection, Optimization, and Compensation (SOC) model; Empirical evidence, operationalization, and real-world application of Baltes's Selection, Optimization, and Compensation (SOC) model
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Baltes's Selection, Optimization, and Compensation (SOC) model* (verified via 10-item post-reading MCQ).
+  - **Part 06: Socioemotional Selectivity Theory (Carstensen): shrinking time horizon**
+    - *Topics:* Socioemotional Selectivity Theory (Carstensen); Applied & methodological implications of socioemotional selectivity theory (carstensen)
+    - *Subtopics:* shrinking time horizon; Empirical evidence and boundary conditions of socioemotional selectivity theory (carstensen)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Socioemotional Selectivity Theory (Carstensen): shrinking time horizon* (verified via 10-item post-reading MCQ).
+  - **Part 07: Positivity effect in attention and memory of older adults**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Positivity effect in attention and memory of older adults; Empirical evidence, operationalization, and real-world application of Positivity effect in attention and memory of older adults
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Positivity effect in attention and memory of older adults* (verified via 10-item post-reading MCQ).
+  - **Part 08: Erikson's ego integrity vs. despair and life review**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Erikson's ego integrity vs. despair and life review; Empirical evidence, operationalization, and real-world application of Erikson's ego integrity vs. despair and life review
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Erikson's ego integrity vs. despair and life review* (verified via 10-item post-reading MCQ).
+  - **Part 09: Wisdom across lifespan: Berlin paradigm and emotional balance**
+    - *Topics:* Wisdom across lifespan; Applied & methodological implications of wisdom across lifespan
+    - *Subtopics:* Berlin paradigm; emotional balance
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Wisdom across lifespan: Berlin paradigm and emotional balance* (verified via 10-item post-reading MCQ).
+  - **Part 10: Rowe and Kahn's Successful Aging critique (ableism/privilege)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Rowe and Kahn's Successful Aging critique (ableism/privilege); Empirical evidence, operationalization, and real-world application of Rowe and Kahn's Successful Aging critique (ableism/privilege)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Rowe and Kahn's Successful Aging critique (ableism/privilege)* (verified via 10-item post-reading MCQ).
+  - **Part 11: Retirement adjustment, volunteering, and civic engagement**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Retirement adjustment, volunteering, and civic engagement; Empirical evidence, operationalization, and real-world application of Retirement adjustment, volunteering, and civic engagement
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Retirement adjustment, volunteering, and civic engagement* (verified via 10-item post-reading MCQ).
+  - **Part 12: Aging in place vs. assisted living and nursing home autonomy**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Aging in place vs. assisted living and nursing home autonomy; Empirical evidence, operationalization, and real-world application of Aging in place vs. assisted living and nursing home autonomy
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Aging in place vs. assisted living and nursing home autonomy* (verified via 10-item post-reading MCQ).
+  - **Part 13: Social isolation, widowhood, and elder abuse prevention**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Social isolation, widowhood, and elder abuse prevention; Empirical evidence, operationalization, and real-world application of Social isolation, widowhood, and elder abuse prevention
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Social isolation, widowhood, and elder abuse prevention* (verified via 10-item post-reading MCQ).
+  - **Part 14: Kübler-Ross five-stage critique vs. Stroebe & Schut Dual-Process Model of grief**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Kübler-Ross five-stage critique vs. Stroebe & Schut Dual-Process Model of grief; Empirical evidence, operationalization, and real-world application of Kübler-Ross five-stage critique vs. Stroebe & Schut Dual-Process Model of grief
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Kübler-Ross five-stage critique vs. Stroebe & Schut Dual-Process Model of grief* (verified via 10-item post-reading MCQ).
+  - **Part 15: Advance directives, palliative care, hospice, and death anxiety**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Advance directives, palliative care, hospice, and death anxiety; Empirical evidence, operationalization, and real-world application of Advance directives, palliative care, hospice, and death anxiety
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Advance directives, palliative care, hospice, and death anxiety* (verified via 10-item post-reading MCQ).
+  - **Part 16: Prolonged grief disorder vs. resilient bereavement**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Prolonged grief disorder vs. resilient bereavement; Empirical evidence, operationalization, and real-world application of Prolonged grief disorder vs. resilient bereavement
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Prolonged grief disorder vs. resilient bereavement* (verified via 10-item post-reading MCQ).
+  - **Part 17: Cross-cultural mourning rituals and ancestor/continuing bonds**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cross-cultural mourning rituals and ancestor/continuing bonds; Empirical evidence, operationalization, and real-world application of Cross-cultural mourning rituals and ancestor/continuing bonds
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cross-cultural mourning rituals and ancestor/continuing bonds* (verified via 10-item post-reading MCQ).
+
+### Unit 15: Theory of Mind and Social-Cognitive Development
+- **Stage & Progression:** Stage 3 (Adolescence, Adulthood, and Lifespan Aging — Intermediate / Technical Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Theory of Mind and Social-Cognitive Development* within Developmental Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 14 and mastery of earlier Stage 2–3 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Theory of Mind and Social-Cognitive Development* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world developmental psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 14 (where applicable). Feeds directly into Unit 16.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Premack and Woodruff's Theory of Mind origins**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Premack and Woodruff's Theory of Mind origins; Empirical evidence, operationalization, and real-world application of Premack and Woodruff's Theory of Mind origins
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Premack and Woodruff's Theory of Mind origins* (verified via 10-item post-reading MCQ).
+  - **Part 02: False-belief understanding: Sally-Anne and Smarties unexpected contents**
+    - *Topics:* False-belief understanding; Applied & methodological implications of false-belief understanding
+    - *Subtopics:* Sally-Anne; Smarties unexpected contents
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *False-belief understanding: Sally-Anne and Smarties unexpected contents* (verified via 10-item post-reading MCQ).
+  - **Part 03: Developmental shift between ages 3 and 5 on explicit false belief**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Developmental shift between ages 3 and 5 on explicit false belief; Empirical evidence, operationalization, and real-world application of Developmental shift between ages 3 and 5 on explicit false belief
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Developmental shift between ages 3 and 5 on explicit false belief* (verified via 10-item post-reading MCQ).
+  - **Part 04: Implicit false-belief looking in infants (Onishi & Baillargeon)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Implicit false-belief looking in infants (Onishi & Baillargeon); Empirical evidence, operationalization, and real-world application of Implicit false-belief looking in infants (Onishi & Baillargeon)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Implicit false-belief looking in infants (Onishi & Baillargeon)* (verified via 10-item post-reading MCQ).
+  - **Part 05: Reconciling implicit infant success with explicit 4-year-old transition**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Reconciling implicit infant success with explicit 4-year-old transition; Empirical evidence, operationalization, and real-world application of Reconciling implicit infant success with explicit 4-year-old transition
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Reconciling implicit infant success with explicit 4-year-old transition* (verified via 10-item post-reading MCQ).
+  - **Part 06: Wellman's Theory of Mind Scale: diverse desires to hidden emotion**
+    - *Topics:* Wellman's Theory of Mind Scale; Applied & methodological implications of wellman's theory of mind scale
+    - *Subtopics:* diverse desires to hidden emotion; Empirical evidence and boundary conditions of wellman's theory of mind scale
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Wellman's Theory of Mind Scale: diverse desires to hidden emotion* (verified via 10-item post-reading MCQ).
+  - **Part 07: Role of executive function (inhibitory control) in false belief**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Role of executive function (inhibitory control) in false belief; Empirical evidence, operationalization, and real-world application of Role of executive function (inhibitory control) in false belief
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Role of executive function (inhibitory control) in false belief* (verified via 10-item post-reading MCQ).
+  - **Part 08: Role of language, mental-state verbs, and family mind-minded talk**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Role of language, mental-state verbs, and family mind-minded talk; Empirical evidence, operationalization, and real-world application of Role of language, mental-state verbs, and family mind-minded talk
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Role of language, mental-state verbs, and family mind-minded talk* (verified via 10-item post-reading MCQ).
+  - **Part 09: Sibling effects on accelerated ToM acquisition**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Sibling effects on accelerated ToM acquisition; Empirical evidence, operationalization, and real-world application of Sibling effects on accelerated ToM acquisition
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sibling effects on accelerated ToM acquisition* (verified via 10-item post-reading MCQ).
+  - **Part 10: Second-order false belief ('John thinks that Mary thinks...')**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Second-order false belief ('John thinks that Mary thinks...'); Empirical evidence, operationalization, and real-world application of Second-order false belief ('John thinks that Mary thinks...')
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Second-order false belief ('John thinks that Mary thinks...')* (verified via 10-item post-reading MCQ).
+  - **Part 11: Faux pas detection, white lies, irony, and sarcasm in middle childhood**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Faux pas detection, white lies, irony, and sarcasm in middle childhood; Empirical evidence, operationalization, and real-world application of Faux pas detection, white lies, irony, and sarcasm in middle childhood
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Faux pas detection, white lies, irony, and sarcasm in middle childhood* (verified via 10-item post-reading MCQ).
+  - **Part 12: Atypical ToM development in Autism Spectrum Disorder (double empathy problem)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Atypical ToM development in Autism Spectrum Disorder (double empathy problem); Empirical evidence, operationalization, and real-world application of Atypical ToM development in Autism Spectrum Disorder (double empathy problem)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Atypical ToM development in Autism Spectrum Disorder (double empathy problem)* (verified via 10-item post-reading MCQ).
+  - **Part 13: Deaf children of hearing vs. deaf parents: conversational access natural experiment**
+    - *Topics:* Deaf children of hearing vs. deaf parents; Applied & methodological implications of deaf children of hearing vs. deaf parents
+    - *Subtopics:* conversational access natural experiment; Empirical evidence and boundary conditions of deaf children of hearing vs. deaf parents
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Deaf children of hearing vs. deaf parents: conversational access natural experiment* (verified via 10-item post-reading MCQ).
+  - **Part 14: Machiavellianism, moral judgment, and ToM in bullying**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Machiavellianism, moral judgment, and ToM in bullying; Empirical evidence, operationalization, and real-world application of Machiavellianism, moral judgment, and ToM in bullying
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Machiavellianism, moral judgment, and ToM in bullying* (verified via 10-item post-reading MCQ).
+  - **Part 15: ToM maturation in adolescence and perspective taking**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of ToM maturation in adolescence and perspective taking; Empirical evidence, operationalization, and real-world application of ToM maturation in adolescence and perspective taking
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *ToM maturation in adolescence and perspective taking* (verified via 10-item post-reading MCQ).
+  - **Part 16: Age-related changes in cognitive vs. affective ToM in late adulthood**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Age-related changes in cognitive vs. affective ToM in late adulthood; Empirical evidence, operationalization, and real-world application of Age-related changes in cognitive vs. affective ToM in late adulthood
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Age-related changes in cognitive vs. affective ToM in late adulthood* (verified via 10-item post-reading MCQ).
+  - **Part 17: Maturation of the mentalizing brain network (TPJ, mPFC, STS)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Maturation of the mentalizing brain network (TPJ, mPFC, STS); Empirical evidence, operationalization, and real-world application of Maturation of the mentalizing brain network (TPJ, mPFC, STS)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Maturation of the mentalizing brain network (TPJ, mPFC, STS)* (verified via 10-item post-reading MCQ).
+
+### Unit 16: Developmental Psychopathology Framework
+- **Stage & Progression:** Stage 4 (Developmental Mechanisms, Ecology, and Longitudinal Methods — Intermediate to advanced / Advanced Knowledge)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Developmental Psychopathology Framework* within Developmental Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 15 and mastery of earlier Stage 3–4 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Developmental Psychopathology Framework* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world developmental psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 15 (where applicable). Feeds directly into Unit 17.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Cicchetti and Sroufe's core principles of developmental psychopathology**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cicchetti and Sroufe's core principles of developmental psychopathology; Empirical evidence, operationalization, and real-world application of Cicchetti and Sroufe's core principles of developmental psychopathology
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cicchetti and Sroufe's core principles of developmental psychopathology* (verified via 10-item post-reading MCQ).
+  - **Part 02: Equifinality (multiple pathways to one outcome)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Equifinality (multiple pathways to one outcome); Empirical evidence, operationalization, and real-world application of Equifinality (multiple pathways to one outcome)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Equifinality (multiple pathways to one outcome)* (verified via 10-item post-reading MCQ).
+  - **Part 03: Multifinality (one risk leading to diverse outcomes)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Multifinality (one risk leading to diverse outcomes); Empirical evidence, operationalization, and real-world application of Multifinality (one risk leading to diverse outcomes)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Multifinality (one risk leading to diverse outcomes)* (verified via 10-item post-reading MCQ).
+  - **Part 04: Developmental cascades: competence or symptoms spilling across domains**
+    - *Topics:* Developmental cascades; Applied & methodological implications of developmental cascades
+    - *Subtopics:* competence or symptoms spilling across domains; Empirical evidence and boundary conditions of developmental cascades
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Developmental cascades: competence or symptoms spilling across domains* (verified via 10-item post-reading MCQ).
+  - **Part 05: Risk factors, cumulative risk indices, and protective/promotive factors**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Risk factors, cumulative risk indices, and protective/promotive factors; Empirical evidence, operationalization, and real-world application of Risk factors, cumulative risk indices, and protective/promotive factors
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Risk factors, cumulative risk indices, and protective/promotive factors* (verified via 10-item post-reading MCQ).
+  - **Part 06: Masten's 'ordinary magic': everyday adaptive systems in resilience**
+    - *Topics:* Masten's 'ordinary magic'; Applied & methodological implications of masten's 'ordinary magic'
+    - *Subtopics:* everyday adaptive systems in resilience; Empirical evidence and boundary conditions of masten's 'ordinary magic'
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Masten's 'ordinary magic': everyday adaptive systems in resilience* (verified via 10-item post-reading MCQ).
+  - **Part 07: Diathesis-stress vs. Differential Susceptibility ('orchid vs. dandelion' — Belsky)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Diathesis-stress vs. Differential Susceptibility ('orchid vs. dandelion' — Belsky); Empirical evidence, operationalization, and real-world application of Diathesis-stress vs. Differential Susceptibility ('orchid vs. dandelion' — Belsky)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Diathesis-stress vs. Differential Susceptibility ('orchid vs. dandelion' — Belsky)* (verified via 10-item post-reading MCQ).
+  - **Part 08: Vantage sensitivity (positive-only susceptibility)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Vantage sensitivity (positive-only susceptibility); Empirical evidence, operationalization, and real-world application of Vantage sensitivity (positive-only susceptibility)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Vantage sensitivity (positive-only susceptibility)* (verified via 10-item post-reading MCQ).
+  - **Part 09: Internalizing vs. externalizing trajectories across childhood**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Internalizing vs. externalizing trajectories across childhood; Empirical evidence, operationalization, and real-world application of Internalizing vs. externalizing trajectories across childhood
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Internalizing vs. externalizing trajectories across childhood* (verified via 10-item post-reading MCQ).
+  - **Part 10: Moffitt's taxonomy: life-course-persistent vs. adolescence-limited antisocial**
+    - *Topics:* Moffitt's taxonomy; Applied & methodological implications of moffitt's taxonomy
+    - *Subtopics:* life-course-persistent; . adolescence-limited antisocial
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Moffitt's taxonomy: life-course-persistent vs. adolescence-limited antisocial* (verified via 10-item post-reading MCQ).
+  - **Part 11: Adverse Childhood Experiences (ACEs) and dose-response health risk**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Adverse Childhood Experiences (ACEs) and dose-response health risk; Empirical evidence, operationalization, and real-world application of Adverse Childhood Experiences (ACEs) and dose-response health risk
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Adverse Childhood Experiences (ACEs) and dose-response health risk* (verified via 10-item post-reading MCQ).
+  - **Part 12: Toxic stress biology: HPA, inflammation, epigenetic scars**
+    - *Topics:* Toxic stress biology; Applied & methodological implications of toxic stress biology
+    - *Subtopics:* HPA; inflammation; epigenetic scars
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Toxic stress biology: HPA, inflammation, epigenetic scars* (verified via 10-item post-reading MCQ).
+  - **Part 13: Coercive family cycles (Patterson) in early conduct problems**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Coercive family cycles (Patterson) in early conduct problems; Empirical evidence, operationalization, and real-world application of Coercive family cycles (Patterson) in early conduct problems
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Coercive family cycles (Patterson) in early conduct problems* (verified via 10-item post-reading MCQ).
+  - **Part 14: Gene-environment interplay in depression and antisociality**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Gene-environment interplay in depression and antisociality; Empirical evidence, operationalization, and real-world application of Gene-environment interplay in depression and antisociality
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Gene-environment interplay in depression and antisociality* (verified via 10-item post-reading MCQ).
+  - **Part 15: Prevention science: Head Start, Nurse-Family Partnership, Fast Track**
+    - *Topics:* Prevention science; Applied & methodological implications of prevention science
+    - *Subtopics:* Head Start; Nurse-Family Partnership; Fast Track
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Prevention science: Head Start, Nurse-Family Partnership, Fast Track* (verified via 10-item post-reading MCQ).
+  - **Part 16: Person-centered vs. variable-centered trajectory modeling**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Person-centered vs. variable-centered trajectory modeling; Empirical evidence, operationalization, and real-world application of Person-centered vs. variable-centered trajectory modeling
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Person-centered vs. variable-centered trajectory modeling* (verified via 10-item post-reading MCQ).
+  - **Part 17: Critiques of deficit-focused risk research (strengths-based resilience)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Critiques of deficit-focused risk research (strengths-based resilience); Empirical evidence, operationalization, and real-world application of Critiques of deficit-focused risk research (strengths-based resilience)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Critiques of deficit-focused risk research (strengths-based resilience)* (verified via 10-item post-reading MCQ).
+
+### Unit 17: Developmental Cognitive Neuroscience
+- **Stage & Progression:** Stage 4 (Developmental Mechanisms, Ecology, and Longitudinal Methods — Intermediate to advanced / Advanced Knowledge)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Developmental Cognitive Neuroscience* within Developmental Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 16 and mastery of earlier Stage 3–4 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Developmental Cognitive Neuroscience* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world developmental psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 16 (where applicable). Feeds directly into Unit 18.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Johnson's three frameworks: maturational, skill-learning, interactive specialization**
+    - *Topics:* Johnson's three frameworks; Applied & methodological implications of johnson's three frameworks
+    - *Subtopics:* maturational; skill-learning; interactive specialization
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Johnson's three frameworks: maturational, skill-learning, interactive specialization* (verified via 10-item post-reading MCQ).
+  - **Part 02: Cortical thickness trajectories: inverted-U pruning peaks by region**
+    - *Topics:* Cortical thickness trajectories; Applied & methodological implications of cortical thickness trajectories
+    - *Subtopics:* inverted-U pruning peaks by region; Empirical evidence and boundary conditions of cortical thickness trajectories
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cortical thickness trajectories: inverted-U pruning peaks by region* (verified via 10-item post-reading MCQ).
+  - **Part 03: White-matter volume linear increases and myelination into late 20s**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of White-matter volume linear increases and myelination into late 20s; Empirical evidence, operationalization, and real-world application of White-matter volume linear increases and myelination into late 20s
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *White-matter volume linear increases and myelination into late 20s* (verified via 10-item post-reading MCQ).
+  - **Part 04: Maturation of frontoparietal control and default mode networks**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Maturation of frontoparietal control and default mode networks; Empirical evidence, operationalization, and real-world application of Maturation of frontoparietal control and default mode networks
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Maturation of frontoparietal control and default mode networks* (verified via 10-item post-reading MCQ).
+  - **Part 05: Infant neuroimaging tools: ERP, fNIRS, awake infant fMRI**
+    - *Topics:* Infant neuroimaging tools; Applied & methodological implications of infant neuroimaging tools
+    - *Subtopics:* ERP; fNIRS; awake infant fMRI
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Infant neuroimaging tools: ERP, fNIRS, awake infant fMRI* (verified via 10-item post-reading MCQ).
+  - **Part 06: Development of face specialization in fusiform face area (FFA)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Development of face specialization in fusiform face area (FFA); Empirical evidence, operationalization, and real-world application of Development of face specialization in fusiform face area (FFA)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Development of face specialization in fusiform face area (FFA)* (verified via 10-item post-reading MCQ).
+  - **Part 07: Visual word form area (VWFA) recycling during reading acquisition**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Visual word form area (VWFA) recycling during reading acquisition; Empirical evidence, operationalization, and real-world application of Visual word form area (VWFA) recycling during reading acquisition
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Visual word form area (VWFA) recycling during reading acquisition* (verified via 10-item post-reading MCQ).
+  - **Part 08: Intraparietal sulcus (IPS) maturation in symbolic/non-symbolic number**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Intraparietal sulcus (IPS) maturation in symbolic/non-symbolic number; Empirical evidence, operationalization, and real-world application of Intraparietal sulcus (IPS) maturation in symbolic/non-symbolic number
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Intraparietal sulcus (IPS) maturation in symbolic/non-symbolic number* (verified via 10-item post-reading MCQ).
+  - **Part 09: Development of cognitive control: flanker, Go/No-Go, antisaccade**
+    - *Topics:* Development of cognitive control; Applied & methodological implications of development of cognitive control
+    - *Subtopics:* flanker; Go/No-Go; antisaccade
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Development of cognitive control: flanker, Go/No-Go, antisaccade* (verified via 10-item post-reading MCQ).
+  - **Part 10: Adolescent ventral striatum sensitivity to social reward and peers**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Adolescent ventral striatum sensitivity to social reward and peers; Empirical evidence, operationalization, and real-world application of Adolescent ventral striatum sensitivity to social reward and peers
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Adolescent ventral striatum sensitivity to social reward and peers* (verified via 10-item post-reading MCQ).
+  - **Part 11: Amygdala-mPFC connectivity shift from positive to negative valence**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Amygdala-mPFC connectivity shift from positive to negative valence; Empirical evidence, operationalization, and real-world application of Amygdala-mPFC connectivity shift from positive to negative valence
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Amygdala-mPFC connectivity shift from positive to negative valence* (verified via 10-item post-reading MCQ).
+  - **Part 12: Sensitive periods in visual, auditory, and emotional circuitry**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Sensitive periods in visual, auditory, and emotional circuitry; Empirical evidence, operationalization, and real-world application of Sensitive periods in visual, auditory, and emotional circuitry
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sensitive periods in visual, auditory, and emotional circuitry* (verified via 10-item post-reading MCQ).
+  - **Part 13: Early institutional deprivation effects on white matter and EEG power**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Early institutional deprivation effects on white matter and EEG power; Empirical evidence, operationalization, and real-world application of Early institutional deprivation effects on white matter and EEG power
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Early institutional deprivation effects on white matter and EEG power* (verified via 10-item post-reading MCQ).
+  - **Part 14: Socioeconomic status correlates of hippocampal and language-area surface**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Socioeconomic status correlates of hippocampal and language-area surface; Empirical evidence, operationalization, and real-world application of Socioeconomic status correlates of hippocampal and language-area surface
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Socioeconomic status correlates of hippocampal and language-area surface* (verified via 10-item post-reading MCQ).
+  - **Part 15: Neuroplasticity and intervention-induced cortical changes (reading, math)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Neuroplasticity and intervention-induced cortical changes (reading, math); Empirical evidence, operationalization, and real-world application of Neuroplasticity and intervention-induced cortical changes (reading, math)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Neuroplasticity and intervention-induced cortical changes (reading, math)* (verified via 10-item post-reading MCQ).
+  - **Part 16: Methodological challenges: head motion artifacts in pediatric MRI**
+    - *Topics:* Methodological challenges; Applied & methodological implications of methodological challenges
+    - *Subtopics:* head motion artifacts in pediatric MRI; Empirical evidence and boundary conditions of methodological challenges
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Methodological challenges: head motion artifacts in pediatric MRI* (verified via 10-item post-reading MCQ).
+  - **Part 17: ABCD Study (11,800 youth) longitudinal neuroimaging findings**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of ABCD Study (11,800 youth) longitudinal neuroimaging findings; Empirical evidence, operationalization, and real-world application of ABCD Study (11,800 youth) longitudinal neuroimaging findings
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *ABCD Study (11,800 youth) longitudinal neuroimaging findings* (verified via 10-item post-reading MCQ).
+
+### Unit 18: Moral, Prosocial, and Epistemic Development
+- **Stage & Progression:** Stage 4 (Developmental Mechanisms, Ecology, and Longitudinal Methods — Intermediate to advanced / Advanced Knowledge)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Moral, Prosocial, and Epistemic Development* within Developmental Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 17 and mastery of earlier Stage 3–4 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Moral, Prosocial, and Epistemic Development* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world developmental psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 17 (where applicable). Feeds directly into Unit 19.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Infant sociomoral preferences: Hamlin & Wynn helper/hinderer studies**
+    - *Topics:* Infant sociomoral preferences; Applied & methodological implications of infant sociomoral preferences
+    - *Subtopics:* Hamlin & Wynn helper/hinderer studies; Empirical evidence and boundary conditions of infant sociomoral preferences
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Infant sociomoral preferences: Hamlin & Wynn helper/hinderer studies* (verified via 10-item post-reading MCQ).
+  - **Part 02: Early instrumental helping (14 months — Warneken & Tomasello)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Early instrumental helping (14 months — Warneken & Tomasello); Empirical evidence, operationalization, and real-world application of Early instrumental helping (14 months — Warneken & Tomasello)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Early instrumental helping (14 months — Warneken & Tomasello)* (verified via 10-item post-reading MCQ).
+  - **Part 03: Sharing, costly altruism, and inequity aversion (advantageous vs. disadvantageous)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Sharing, costly altruism, and inequity aversion (advantageous vs. disadvantageous); Empirical evidence, operationalization, and real-world application of Sharing, costly altruism, and inequity aversion (advantageous vs. disadvantageous)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sharing, costly altruism, and inequity aversion (advantageous vs. disadvantageous)* (verified via 10-item post-reading MCQ).
+  - **Part 04: Hoffman's empathy development: global distress to empathic concern**
+    - *Topics:* Hoffman's empathy development; Applied & methodological implications of hoffman's empathy development
+    - *Subtopics:* global distress to empathic concern; Empirical evidence and boundary conditions of hoffman's empathy development
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Hoffman's empathy development: global distress to empathic concern* (verified via 10-item post-reading MCQ).
+  - **Part 05: Damon's distributive justice stages: self-interest, equality, merit, equity**
+    - *Topics:* Damon's distributive justice stages; Applied & methodological implications of damon's distributive justice stages
+    - *Subtopics:* self-interest; equality; merit; equity
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Damon's distributive justice stages: self-interest, equality, merit, equity* (verified via 10-item post-reading MCQ).
+  - **Part 06: Turiel's Social Domain Theory: moral, social-conventional, personal**
+    - *Topics:* Turiel's Social Domain Theory; Applied & methodological implications of turiel's social domain theory
+    - *Subtopics:* moral; social-conventional; personal
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Turiel's Social Domain Theory: moral, social-conventional, personal* (verified via 10-item post-reading MCQ).
+  - **Part 07: Moral disengagement mechanisms (Bandura) in youth**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Moral disengagement mechanisms (Bandura) in youth; Empirical evidence, operationalization, and real-world application of Moral disengagement mechanisms (Bandura) in youth
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Moral disengagement mechanisms (Bandura) in youth* (verified via 10-item post-reading MCQ).
+  - **Part 08: Development of lying, truth-telling, and strategic politeness (Talwar & Lee)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Development of lying, truth-telling, and strategic politeness (Talwar & Lee); Empirical evidence, operationalization, and real-world application of Development of lying, truth-telling, and strategic politeness (Talwar & Lee)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Development of lying, truth-telling, and strategic politeness (Talwar & Lee)* (verified via 10-item post-reading MCQ).
+  - **Part 09: Selective trust in informants: accuracy, consensus, benevolence (Harris)**
+    - *Topics:* Selective trust in informants; Applied & methodological implications of selective trust in informants
+    - *Subtopics:* accuracy; consensus; benevolence (Harris)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Selective trust in informants: accuracy, consensus, benevolence (Harris)* (verified via 10-item post-reading MCQ).
+  - **Part 10: Epistemic vigilance and testimony evaluation in childhood**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Epistemic vigilance and testimony evaluation in childhood; Empirical evidence, operationalization, and real-world application of Epistemic vigilance and testimony evaluation in childhood
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Epistemic vigilance and testimony evaluation in childhood* (verified via 10-item post-reading MCQ).
+  - **Part 11: In-group bias and minimal-group prejudice emergence in preschoolers**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of In-group bias and minimal-group prejudice emergence in preschoolers; Empirical evidence, operationalization, and real-world application of In-group bias and minimal-group prejudice emergence in preschoolers
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *In-group bias and minimal-group prejudice emergence in preschoolers* (verified via 10-item post-reading MCQ).
+  - **Part 12: Developmental intergroup theory (Bigler & Liben)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Developmental intergroup theory (Bigler & Liben); Empirical evidence, operationalization, and real-world application of Developmental intergroup theory (Bigler & Liben)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Developmental intergroup theory (Bigler & Liben)* (verified via 10-item post-reading MCQ).
+  - **Part 13: Gratitude, forgiveness, and civic/political socialization**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Gratitude, forgiveness, and civic/political socialization; Empirical evidence, operationalization, and real-world application of Gratitude, forgiveness, and civic/political socialization
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Gratitude, forgiveness, and civic/political socialization* (verified via 10-item post-reading MCQ).
+  - **Part 14: Cross-cultural moral development: duty, harmony, autonomy**
+    - *Topics:* Cross-cultural moral development; Applied & methodological implications of cross-cultural moral development
+    - *Subtopics:* duty; harmony; autonomy
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cross-cultural moral development: duty, harmony, autonomy* (verified via 10-item post-reading MCQ).
+  - **Part 15: Prosocial media and school-climate interventions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Prosocial media and school-climate interventions; Empirical evidence, operationalization, and real-world application of Prosocial media and school-climate interventions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Prosocial media and school-climate interventions* (verified via 10-item post-reading MCQ).
+  - **Part 16: Moral identity integration in adolescence**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Moral identity integration in adolescence; Empirical evidence, operationalization, and real-world application of Moral identity integration in adolescence
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Moral identity integration in adolescence* (verified via 10-item post-reading MCQ).
+  - **Part 17: Neurodevelopmental correlates of moral sensitivity (Decety)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Neurodevelopmental correlates of moral sensitivity (Decety); Empirical evidence, operationalization, and real-world application of Neurodevelopmental correlates of moral sensitivity (Decety)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Neurodevelopmental correlates of moral sensitivity (Decety)* (verified via 10-item post-reading MCQ).
+
+### Unit 19: Development of Executive Function and Self-Regulation
+- **Stage & Progression:** Stage 4 (Developmental Mechanisms, Ecology, and Longitudinal Methods — Intermediate to advanced / Advanced Knowledge)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Development of Executive Function and Self-Regulation* within Developmental Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 18 and mastery of earlier Stage 3–4 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Development of Executive Function and Self-Regulation* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world developmental psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 18 (where applicable). Feeds directly into Unit 20.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Miyake's three-factor EF model and developmental differentiation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Miyake's three-factor EF model and developmental differentiation; Empirical evidence, operationalization, and real-world application of Miyake's three-factor EF model and developmental differentiation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Miyake's three-factor EF model and developmental differentiation* (verified via 10-item post-reading MCQ).
+  - **Part 02: Diamond's integrative model of working memory, inhibition, flexibility**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Diamond's integrative model of working memory, inhibition, flexibility; Empirical evidence, operationalization, and real-world application of Diamond's integrative model of working memory, inhibition, flexibility
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Diamond's integrative model of working memory, inhibition, flexibility* (verified via 10-item post-reading MCQ).
+  - **Part 03: A-not-B error as early inhibitory + working memory interaction**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of A-not-B error as early inhibitory + working memory interaction; Empirical evidence, operationalization, and real-world application of A-not-B error as early inhibitory + working memory interaction
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *A-not-B error as early inhibitory + working memory interaction* (verified via 10-item post-reading MCQ).
+  - **Part 04: Zelazo's Dimensional Change Card Sort (DCCS) and rule-use complexity**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Zelazo's Dimensional Change Card Sort (DCCS) and rule-use complexity; Empirical evidence, operationalization, and real-world application of Zelazo's Dimensional Change Card Sort (DCCS) and rule-use complexity
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Zelazo's Dimensional Change Card Sort (DCCS) and rule-use complexity* (verified via 10-item post-reading MCQ).
+  - **Part 05: Mischel's delay of gratification (marshmallow test) and hot/cool systems**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Mischel's delay of gratification (marshmallow test) and hot/cool systems; Empirical evidence, operationalization, and real-world application of Mischel's delay of gratification (marshmallow test) and hot/cool systems
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mischel's delay of gratification (marshmallow test) and hot/cool systems* (verified via 10-item post-reading MCQ).
+  - **Part 06: Modern replications of delay of gratification: SES and trust moderators (Watts, Kidd)**
+    - *Topics:* Modern replications of delay of gratification; Applied & methodological implications of modern replications of delay of gratification
+    - *Subtopics:* SES; trust moderators (Watts; Kidd)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Modern replications of delay of gratification: SES and trust moderators (Watts, Kidd)* (verified via 10-item post-reading MCQ).
+  - **Part 07: Effortful control (temperament) vs. executive function (cognitive)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Effortful control (temperament) vs. executive function (cognitive); Empirical evidence, operationalization, and real-world application of Effortful control (temperament) vs. executive function (cognitive)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Effortful control (temperament) vs. executive function (cognitive)* (verified via 10-item post-reading MCQ).
+  - **Part 08: From caregiver co-regulation to child autonomous self-regulation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of From caregiver co-regulation to child autonomous self-regulation; Empirical evidence, operationalization, and real-world application of From caregiver co-regulation to child autonomous self-regulation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *From caregiver co-regulation to child autonomous self-regulation* (verified via 10-item post-reading MCQ).
+  - **Part 09: Language, private speech, and symbolic distancing in self-control**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Language, private speech, and symbolic distancing in self-control; Empirical evidence, operationalization, and real-world application of Language, private speech, and symbolic distancing in self-control
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Language, private speech, and symbolic distancing in self-control* (verified via 10-item post-reading MCQ).
+  - **Part 10: Bilingualism and childhood executive function debate**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Bilingualism and childhood executive function debate; Empirical evidence, operationalization, and real-world application of Bilingualism and childhood executive function debate
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Bilingualism and childhood executive function debate* (verified via 10-item post-reading MCQ).
+  - **Part 11: Poverty, chaos, and chronic stress impacts on developing EF**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Poverty, chaos, and chronic stress impacts on developing EF; Empirical evidence, operationalization, and real-world application of Poverty, chaos, and chronic stress impacts on developing EF
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Poverty, chaos, and chronic stress impacts on developing EF* (verified via 10-item post-reading MCQ).
+  - **Part 12: Sleep sufficiency and physical activity boosting EF**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Sleep sufficiency and physical activity boosting EF; Empirical evidence, operationalization, and real-world application of Sleep sufficiency and physical activity boosting EF
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sleep sufficiency and physical activity boosting EF* (verified via 10-item post-reading MCQ).
+  - **Part 13: Classroom curricula: Tools of the Mind, Montessori, mindfulness**
+    - *Topics:* Classroom curricula; Applied & methodological implications of classroom curricula
+    - *Subtopics:* Tools of the Mind; Montessori; mindfulness
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Classroom curricula: Tools of the Mind, Montessori, mindfulness* (verified via 10-item post-reading MCQ).
+  - **Part 14: Computerized EF training: near transfer vs. failed far transfer**
+    - *Topics:* Computerized EF training; Applied & methodological implications of computerized ef training
+    - *Subtopics:* near transfer; . failed far transfer
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Computerized EF training: near transfer vs. failed far transfer* (verified via 10-item post-reading MCQ).
+  - **Part 15: Hot EF and risky decision making in adolescence**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Hot EF and risky decision making in adolescence; Empirical evidence, operationalization, and real-world application of Hot EF and risky decision making in adolescence
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Hot EF and risky decision making in adolescence* (verified via 10-item post-reading MCQ).
+  - **Part 16: EF as transdiagnostic predictor of academic, health, and wealth outcomes (Dunedin)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of EF as transdiagnostic predictor of academic, health, and wealth outcomes (Dunedin); Empirical evidence, operationalization, and real-world application of EF as transdiagnostic predictor of academic, health, and wealth outcomes (Dunedin)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *EF as transdiagnostic predictor of academic, health, and wealth outcomes (Dunedin)* (verified via 10-item post-reading MCQ).
+  - **Part 17: Cultural variations in self-regulation demands (East Asia vs. West)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cultural variations in self-regulation demands (East Asia vs. West); Empirical evidence, operationalization, and real-world application of Cultural variations in self-regulation demands (East Asia vs. West)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cultural variations in self-regulation demands (East Asia vs. West)* (verified via 10-item post-reading MCQ).
+
+### Unit 20: Family Systems, Culture, and Context in Development
+- **Stage & Progression:** Stage 4 (Developmental Mechanisms, Ecology, and Longitudinal Methods — Intermediate to advanced / Advanced Knowledge)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Family Systems, Culture, and Context in Development* within Developmental Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 19 and mastery of earlier Stage 3–4 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Family Systems, Culture, and Context in Development* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world developmental psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 19 (where applicable). Feeds directly into Unit 21.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Minuchin's family systems: subsystems, boundaries, alliances, triangulation**
+    - *Topics:* Minuchin's family systems; Applied & methodological implications of minuchin's family systems
+    - *Subtopics:* subsystems; boundaries; alliances; triangulation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Minuchin's family systems: subsystems, boundaries, alliances, triangulation* (verified via 10-item post-reading MCQ).
+  - **Part 02: Bidirectional parent-child effects (Bell) and child-driven evocation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Bidirectional parent-child effects (Bell) and child-driven evocation; Empirical evidence, operationalization, and real-world application of Bidirectional parent-child effects (Bell) and child-driven evocation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Bidirectional parent-child effects (Bell) and child-driven evocation* (verified via 10-item post-reading MCQ).
+  - **Part 03: Coparenting quality, gatekeeping, and spillover hypothesis**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Coparenting quality, gatekeeping, and spillover hypothesis; Empirical evidence, operationalization, and real-world application of Coparenting quality, gatekeeping, and spillover hypothesis
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Coparenting quality, gatekeeping, and spillover hypothesis* (verified via 10-item post-reading MCQ).
+  - **Part 04: Father involvement: play, cognitive stimulation, economic/emotional**
+    - *Topics:* Father involvement; Applied & methodological implications of father involvement
+    - *Subtopics:* play; cognitive stimulation; economic/emotional
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Father involvement: play, cognitive stimulation, economic/emotional* (verified via 10-item post-reading MCQ).
+  - **Part 05: Diverse family structures: single, adoptive, LGBTQ+, multigenerational**
+    - *Topics:* Diverse family structures; Applied & methodological implications of diverse family structures
+    - *Subtopics:* single; adoptive; LGBTQ+; multigenerational
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Diverse family structures: single, adoptive, LGBTQ+, multigenerational* (verified via 10-item post-reading MCQ).
+  - **Part 06: Socioeconomic status: Family Stress Model vs. Family Investment Model**
+    - *Topics:* Socioeconomic status; Applied & methodological implications of socioeconomic status
+    - *Subtopics:* Family Stress Model; . Family Investment Model
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Socioeconomic status: Family Stress Model vs. Family Investment Model* (verified via 10-item post-reading MCQ).
+  - **Part 07: Neighborhood collective efficacy, violence exposure, and green space**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Neighborhood collective efficacy, violence exposure, and green space; Empirical evidence, operationalization, and real-world application of Neighborhood collective efficacy, violence exposure, and green space
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Neighborhood collective efficacy, violence exposure, and green space* (verified via 10-item post-reading MCQ).
+  - **Part 08: School climate, teacher-student relationships, and ability tracking**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of School climate, teacher-student relationships, and ability tracking; Empirical evidence, operationalization, and real-world application of School climate, teacher-student relationships, and ability tracking
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *School climate, teacher-student relationships, and ability tracking* (verified via 10-item post-reading MCQ).
+  - **Part 09: Peer culture, deviancy training, and protective friendships**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Peer culture, deviancy training, and protective friendships; Empirical evidence, operationalization, and real-world application of Peer culture, deviancy training, and protective friendships
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Peer culture, deviancy training, and protective friendships* (verified via 10-item post-reading MCQ).
+  - **Part 10: Cultural pathways: independence vs. interdependence (Keller, Greenfield)**
+    - *Topics:* Cultural pathways; Applied & methodological implications of cultural pathways
+    - *Subtopics:* independence; . interdependence (Keller; Greenfield)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cultural pathways: independence vs. interdependence (Keller, Greenfield)* (verified via 10-item post-reading MCQ).
+  - **Part 11: Ethnotheories of parenting, sleep, feeding, and discipline**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ethnotheories of parenting, sleep, feeding, and discipline; Empirical evidence, operationalization, and real-world application of Ethnotheories of parenting, sleep, feeding, and discipline
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ethnotheories of parenting, sleep, feeding, and discipline* (verified via 10-item post-reading MCQ).
+  - **Part 12: Acculturation, language brokering, and immigrant paradox**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Acculturation, language brokering, and immigrant paradox; Empirical evidence, operationalization, and real-world application of Acculturation, language brokering, and immigrant paradox
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Acculturation, language brokering, and immigrant paradox* (verified via 10-item post-reading MCQ).
+  - **Part 13: Racial-ethnic socialization: cultural pride vs. preparation for bias**
+    - *Topics:* Racial-ethnic socialization; Applied & methodological implications of racial-ethnic socialization
+    - *Subtopics:* cultural pride; . preparation for bias
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Racial-ethnic socialization: cultural pride vs. preparation for bias* (verified via 10-item post-reading MCQ).
+  - **Part 14: Digital ecology: smartphones, social media, gaming, sleep displacement**
+    - *Topics:* Digital ecology; Applied & methodological implications of digital ecology
+    - *Subtopics:* smartphones; social media; gaming; sleep displacement
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Digital ecology: smartphones, social media, gaming, sleep displacement* (verified via 10-item post-reading MCQ).
+  - **Part 15: Foster care stability, kinship care, and post-institutional recovery**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Foster care stability, kinship care, and post-institutional recovery; Empirical evidence, operationalization, and real-world application of Foster care stability, kinship care, and post-institutional recovery
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Foster care stability, kinship care, and post-institutional recovery* (verified via 10-item post-reading MCQ).
+  - **Part 16: Armed conflict, refugee displacement, and humanitarian child support**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Armed conflict, refugee displacement, and humanitarian child support; Empirical evidence, operationalization, and real-world application of Armed conflict, refugee displacement, and humanitarian child support
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Armed conflict, refugee displacement, and humanitarian child support* (verified via 10-item post-reading MCQ).
+  - **Part 17: Ecological interventions targeting family, school, and neighborhood jointly**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ecological interventions targeting family, school, and neighborhood jointly; Empirical evidence, operationalization, and real-world application of Ecological interventions targeting family, school, and neighborhood jointly
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ecological interventions targeting family, school, and neighborhood jointly* (verified via 10-item post-reading MCQ).
+
+### Unit 21: Quantitative & Longitudinal Methods in Development
+- **Stage & Progression:** Stage 5 (Quantitative Modeling, Genetics, and Neurodevelopmental Disorders — Advanced / Critical Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Quantitative & Longitudinal Methods in Development* within Developmental Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 20 and mastery of earlier Stage 4–5 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Quantitative & Longitudinal Methods in Development* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world developmental psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 20 (where applicable). Feeds directly into Unit 22.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Age-period-cohort confounding and sequential solutions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Age-period-cohort confounding and sequential solutions; Empirical evidence, operationalization, and real-world application of Age-period-cohort confounding and sequential solutions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Age-period-cohort confounding and sequential solutions* (verified via 10-item post-reading MCQ).
+  - **Part 02: Attrition bias, selective mortality, and practice effects**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Attrition bias, selective mortality, and practice effects; Empirical evidence, operationalization, and real-world application of Attrition bias, selective mortality, and practice effects
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Attrition bias, selective mortality, and practice effects* (verified via 10-item post-reading MCQ).
+  - **Part 03: Missing data handling in longitudinal cohorts (FIML, Multiple Imputation)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Missing data handling in longitudinal cohorts (FIML, Multiple Imputation); Empirical evidence, operationalization, and real-world application of Missing data handling in longitudinal cohorts (FIML, Multiple Imputation)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Missing data handling in longitudinal cohorts (FIML, Multiple Imputation)* (verified via 10-item post-reading MCQ).
+  - **Part 04: Testing longitudinal measurement invariance across ages**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Testing longitudinal measurement invariance across ages; Empirical evidence, operationalization, and real-world application of Testing longitudinal measurement invariance across ages
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Testing longitudinal measurement invariance across ages* (verified via 10-item post-reading MCQ).
+  - **Part 05: Latent Growth Curve Modeling (LGCM): random intercepts and slopes**
+    - *Topics:* Latent Growth Curve Modeling (LGCM); Applied & methodological implications of latent growth curve modeling (lgcm)
+    - *Subtopics:* random intercepts; slopes
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Latent Growth Curve Modeling (LGCM): random intercepts and slopes* (verified via 10-item post-reading MCQ).
+  - **Part 06: Nonlinear growth: quadratic, piecewise, and latent basis models**
+    - *Topics:* Nonlinear growth; Applied & methodological implications of nonlinear growth
+    - *Subtopics:* quadratic; piecewise; latent basis models
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Nonlinear growth: quadratic, piecewise, and latent basis models* (verified via 10-item post-reading MCQ).
+  - **Part 07: Growth Mixture Modeling (GMM) and latent class trajectory analysis**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Growth Mixture Modeling (GMM) and latent class trajectory analysis; Empirical evidence, operationalization, and real-world application of Growth Mixture Modeling (GMM) and latent class trajectory analysis
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Growth Mixture Modeling (GMM) and latent class trajectory analysis* (verified via 10-item post-reading MCQ).
+  - **Part 08: Cross-Lagged Panel Model (CLPM) limitations vs. Random-Intercept CLPM (RI-CLPM)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cross-Lagged Panel Model (CLPM) limitations vs. Random-Intercept CLPM (RI-CLPM); Empirical evidence, operationalization, and real-world application of Cross-Lagged Panel Model (CLPM) limitations vs. Random-Intercept CLPM (RI-CLPM)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cross-Lagged Panel Model (CLPM) limitations vs. Random-Intercept CLPM (RI-CLPM)* (verified via 10-item post-reading MCQ).
+  - **Part 09: Latent Change Score (LCS) models**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Latent Change Score (LCS) models; Empirical evidence, operationalization, and real-world application of Latent Change Score (LCS) models
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Latent Change Score (LCS) models* (verified via 10-item post-reading MCQ).
+  - **Part 10: Multilevel modeling for siblings/students nested in families/schools**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Multilevel modeling for siblings/students nested in families/schools; Empirical evidence, operationalization, and real-world application of Multilevel modeling for siblings/students nested in families/schools
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Multilevel modeling for siblings/students nested in families/schools* (verified via 10-item post-reading MCQ).
+  - **Part 11: Microgenetic trial-by-trial strategy change coding**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Microgenetic trial-by-trial strategy change coding; Empirical evidence, operationalization, and real-world application of Microgenetic trial-by-trial strategy change coding
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Microgenetic trial-by-trial strategy change coding* (verified via 10-item post-reading MCQ).
+  - **Part 12: Observational coding: event vs. interval sampling, Cohen's kappa, drift**
+    - *Topics:* Observational coding; Applied & methodological implications of observational coding
+    - *Subtopics:* event; . interval sampling; Cohen's kappa; drift
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Observational coding: event vs. interval sampling, Cohen's kappa, drift* (verified via 10-item post-reading MCQ).
+  - **Part 13: Actor-Partner Interdependence Model (APIM) in parent-child dyads**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Actor-Partner Interdependence Model (APIM) in parent-child dyads; Empirical evidence, operationalization, and real-world application of Actor-Partner Interdependence Model (APIM) in parent-child dyads
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Actor-Partner Interdependence Model (APIM) in parent-child dyads* (verified via 10-item post-reading MCQ).
+  - **Part 14: Multi-informant discrepancy analysis (Kraemer's satellite model)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Multi-informant discrepancy analysis (Kraemer's satellite model); Empirical evidence, operationalization, and real-world application of Multi-informant discrepancy analysis (Kraemer's satellite model)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Multi-informant discrepancy analysis (Kraemer's satellite model)* (verified via 10-item post-reading MCQ).
+  - **Part 15: Natural experiments: adoption, sibling-comparison, regression discontinuity**
+    - *Topics:* Natural experiments; Applied & methodological implications of natural experiments
+    - *Subtopics:* adoption; sibling-comparison; regression discontinuity
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Natural experiments: adoption, sibling-comparison, regression discontinuity* (verified via 10-item post-reading MCQ).
+  - **Part 16: Survival / event-history analysis for developmental milestones**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Survival / event-history analysis for developmental milestones; Empirical evidence, operationalization, and real-world application of Survival / event-history analysis for developmental milestones
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Survival / event-history analysis for developmental milestones* (verified via 10-item post-reading MCQ).
+  - **Part 17: Preregistration and secondary data analysis ethics in large cohorts**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Preregistration and secondary data analysis ethics in large cohorts; Empirical evidence, operationalization, and real-world application of Preregistration and secondary data analysis ethics in large cohorts
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Preregistration and secondary data analysis ethics in large cohorts* (verified via 10-item post-reading MCQ).
+
+### Unit 22: Gene-Environment Interplay and Behavioral Epigenetics
+- **Stage & Progression:** Stage 5 (Quantitative Modeling, Genetics, and Neurodevelopmental Disorders — Advanced / Critical Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Gene-Environment Interplay and Behavioral Epigenetics* within Developmental Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 21 and mastery of earlier Stage 4–5 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Gene-Environment Interplay and Behavioral Epigenetics* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world developmental psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 21 (where applicable). Feeds directly into Unit 23.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Heritability estimation: Falconer's formula and ACE twin modeling**
+    - *Topics:* Heritability estimation; Applied & methodological implications of heritability estimation
+    - *Subtopics:* Falconer's formula; ACE twin modeling
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Heritability estimation: Falconer's formula and ACE twin modeling* (verified via 10-item post-reading MCQ).
+  - **Part 02: Clarifying what heritability does and does NOT mean for individuals**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Clarifying what heritability does and does NOT mean for individuals; Empirical evidence, operationalization, and real-world application of Clarifying what heritability does and does NOT mean for individuals
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Clarifying what heritability does and does NOT mean for individuals* (verified via 10-item post-reading MCQ).
+  - **Part 03: Passive, evocative, and active gene-environment correlations (rGE)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Passive, evocative, and active gene-environment correlations (rGE); Empirical evidence, operationalization, and real-world application of Passive, evocative, and active gene-environment correlations (rGE)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Passive, evocative, and active gene-environment correlations (rGE)* (verified via 10-item post-reading MCQ).
+  - **Part 04: Scarr and McCartney's developmental shift from passive to active rGE**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Scarr and McCartney's developmental shift from passive to active rGE; Empirical evidence, operationalization, and real-world application of Scarr and McCartney's developmental shift from passive to active rGE
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Scarr and McCartney's developmental shift from passive to active rGE* (verified via 10-item post-reading MCQ).
+  - **Part 05: Children-of-twins and adoption designs isolating rearing environment**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Children-of-twins and adoption designs isolating rearing environment; Empirical evidence, operationalization, and real-world application of Children-of-twins and adoption designs isolating rearing environment
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Children-of-twins and adoption designs isolating rearing environment* (verified via 10-item post-reading MCQ).
+  - **Part 06: Sibling-comparison designs controlling shared family genetics/SES**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Sibling-comparison designs controlling shared family genetics/SES; Empirical evidence, operationalization, and real-world application of Sibling-comparison designs controlling shared family genetics/SES
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sibling-comparison designs controlling shared family genetics/SES* (verified via 10-item post-reading MCQ).
+  - **Part 07: Diathesis-stress vs. differential susceptibility vs. vantage sensitivity**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Diathesis-stress vs. differential susceptibility vs. vantage sensitivity; Empirical evidence, operationalization, and real-world application of Diathesis-stress vs. differential susceptibility vs. vantage sensitivity
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Diathesis-stress vs. differential susceptibility vs. vantage sensitivity* (verified via 10-item post-reading MCQ).
+  - **Part 08: Candidate gene GxE failures vs. polygenic score GxE (PGS x E)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Candidate gene GxE failures vs. polygenic score GxE (PGS x E); Empirical evidence, operationalization, and real-world application of Candidate gene GxE failures vs. polygenic score GxE (PGS x E)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Candidate gene GxE failures vs. polygenic score GxE (PGS x E)* (verified via 10-item post-reading MCQ).
+  - **Part 09: Genetic nurture: non-transmitted parental alleles shaping environment (Kong)**
+    - *Topics:* Genetic nurture; Applied & methodological implications of genetic nurture
+    - *Subtopics:* non-transmitted parental alleles shaping environment (Kong); Empirical evidence and boundary conditions of genetic nurture
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Genetic nurture: non-transmitted parental alleles shaping environment (Kong)* (verified via 10-item post-reading MCQ).
+  - **Part 10: Epigenetics: DNA methylation and histone modification in development**
+    - *Topics:* Epigenetics; Applied & methodological implications of epigenetics
+    - *Subtopics:* DNA methylation; histone modification in development
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Epigenetics: DNA methylation and histone modification in development* (verified via 10-item post-reading MCQ).
+  - **Part 11: Epigenetic clocks (Horvath, GrimAge) and accelerated aging after trauma**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Epigenetic clocks (Horvath, GrimAge) and accelerated aging after trauma; Empirical evidence, operationalization, and real-world application of Epigenetic clocks (Horvath, GrimAge) and accelerated aging after trauma
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Epigenetic clocks (Horvath, GrimAge) and accelerated aging after trauma* (verified via 10-item post-reading MCQ).
+  - **Part 12: Telomere shortening under chronic childhood adversity**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Telomere shortening under chronic childhood adversity; Empirical evidence, operationalization, and real-world application of Telomere shortening under chronic childhood adversity
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Telomere shortening under chronic childhood adversity* (verified via 10-item post-reading MCQ).
+  - **Part 13: Prenatal maternal immune activation and neurodevelopmental risk**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Prenatal maternal immune activation and neurodevelopmental risk; Empirical evidence, operationalization, and real-world application of Prenatal maternal immune activation and neurodevelopmental risk
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Prenatal maternal immune activation and neurodevelopmental risk* (verified via 10-item post-reading MCQ).
+  - **Part 14: Infant gut microbiome colonization and neurodevelopment**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Infant gut microbiome colonization and neurodevelopment; Empirical evidence, operationalization, and real-world application of Infant gut microbiome colonization and neurodevelopment
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Infant gut microbiome colonization and neurodevelopment* (verified via 10-item post-reading MCQ).
+  - **Part 15: Peripheral tissue (blood/saliva) vs. brain tissue epigenetic caveats**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Peripheral tissue (blood/saliva) vs. brain tissue epigenetic caveats; Empirical evidence, operationalization, and real-world application of Peripheral tissue (blood/saliva) vs. brain tissue epigenetic caveats
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Peripheral tissue (blood/saliva) vs. brain tissue epigenetic caveats* (verified via 10-item post-reading MCQ).
+  - **Part 16: Developmental plasticity windows for reversing early epigenetic marks**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Developmental plasticity windows for reversing early epigenetic marks; Empirical evidence, operationalization, and real-world application of Developmental plasticity windows for reversing early epigenetic marks
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Developmental plasticity windows for reversing early epigenetic marks* (verified via 10-item post-reading MCQ).
+  - **Part 17: Ethical safeguards against polygenic embryo selection and labeling**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ethical safeguards against polygenic embryo selection and labeling; Empirical evidence, operationalization, and real-world application of Ethical safeguards against polygenic embryo selection and labeling
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ethical safeguards against polygenic embryo selection and labeling* (verified via 10-item post-reading MCQ).
+
+### Unit 23: Neurodevelopmental Disorders: ASD and ADHD
+- **Stage & Progression:** Stage 5 (Quantitative Modeling, Genetics, and Neurodevelopmental Disorders — Advanced / Critical Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Neurodevelopmental Disorders: ASD and ADHD* within Developmental Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 22 and mastery of earlier Stage 4–5 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Neurodevelopmental Disorders: ASD and ADHD* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world developmental psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 22 (where applicable). Feeds directly into Unit 24.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Autism Spectrum Disorder (ASD): DSM-5-TR social and RRB criteria**
+    - *Topics:* Autism Spectrum Disorder (ASD); Applied & methodological implications of autism spectrum disorder (asd)
+    - *Subtopics:* DSM-5-TR social; RRB criteria
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Autism Spectrum Disorder (ASD): DSM-5-TR social and RRB criteria* (verified via 10-item post-reading MCQ).
+  - **Part 02: Developmental history, early red flags (joint attention, pointing, eye contact)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Developmental history, early red flags (joint attention, pointing, eye contact); Empirical evidence, operationalization, and real-world application of Developmental history, early red flags (joint attention, pointing, eye contact)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Developmental history, early red flags (joint attention, pointing, eye contact)* (verified via 10-item post-reading MCQ).
+  - **Part 03: Diagnostic gold standards: ADOS-2 and ADI-R**
+    - *Topics:* Diagnostic gold standards; Applied & methodological implications of diagnostic gold standards
+    - *Subtopics:* ADOS-2; ADI-R
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Diagnostic gold standards: ADOS-2 and ADI-R* (verified via 10-item post-reading MCQ).
+  - **Part 04: Cognitive theories of ASD: ToM, Weak Central Coherence, Executive, Predictive Coding**
+    - *Topics:* Cognitive theories of ASD; Applied & methodological implications of cognitive theories of asd
+    - *Subtopics:* ToM; Weak Central Coherence; Executive; Predictive Coding
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cognitive theories of ASD: ToM, Weak Central Coherence, Executive, Predictive Coding* (verified via 10-item post-reading MCQ).
+  - **Part 05: Double empathy problem (Milton) and autistic camouflaging/masking**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Double empathy problem (Milton) and autistic camouflaging/masking; Empirical evidence, operationalization, and real-world application of Double empathy problem (Milton) and autistic camouflaging/masking
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Double empathy problem (Milton) and autistic camouflaging/masking* (verified via 10-item post-reading MCQ).
+  - **Part 06: Infant-sibling prospective studies: eye-tracking and EEG prodromal markers**
+    - *Topics:* Infant-sibling prospective studies; Applied & methodological implications of infant-sibling prospective studies
+    - *Subtopics:* eye-tracking; EEG prodromal markers
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Infant-sibling prospective studies: eye-tracking and EEG prodromal markers* (verified via 10-item post-reading MCQ).
+  - **Part 07: Genetics of ASD: de novo rare CNVs/SNVs vs. common polygenic variation**
+    - *Topics:* Genetics of ASD; Applied & methodological implications of genetics of asd
+    - *Subtopics:* de novo rare CNVs/SNVs; . common polygenic variation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Genetics of ASD: de novo rare CNVs/SNVs vs. common polygenic variation* (verified via 10-item post-reading MCQ).
+  - **Part 08: Neurobiology: early brain overgrowth, minicolumn, E/I balance**
+    - *Topics:* Neurobiology; Applied & methodological implications of neurobiology
+    - *Subtopics:* early brain overgrowth; minicolumn; E/I balance
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Neurobiology: early brain overgrowth, minicolumn, E/I balance* (verified via 10-item post-reading MCQ).
+  - **Part 09: Evidence-based NDBIs: Early Start Denver Model (ESDM), JASPER, PRT**
+    - *Topics:* Evidence-based NDBIs; Applied & methodological implications of evidence-based ndbis
+    - *Subtopics:* Early Start Denver Model (ESDM); JASPER; PRT
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evidence-based NDBIs: Early Start Denver Model (ESDM), JASPER, PRT* (verified via 10-item post-reading MCQ).
+  - **Part 10: Neurodiversity-affirming critiques of compliance-heavy ABA**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Neurodiversity-affirming critiques of compliance-heavy ABA; Empirical evidence, operationalization, and real-world application of Neurodiversity-affirming critiques of compliance-heavy ABA
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Neurodiversity-affirming critiques of compliance-heavy ABA* (verified via 10-item post-reading MCQ).
+  - **Part 11: ADHD: inattentive, hyperactive-impulsive, combined presentations**
+    - *Topics:* ADHD; Applied & methodological implications of adhd
+    - *Subtopics:* inattentive; hyperactive-impulsive; combined presentations
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *ADHD: inattentive, hyperactive-impulsive, combined presentations* (verified via 10-item post-reading MCQ).
+  - **Part 12: Cognitive models: executive dysfunction, delay aversion, state regulation**
+    - *Topics:* Cognitive models; Applied & methodological implications of cognitive models
+    - *Subtopics:* executive dysfunction; delay aversion; state regulation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cognitive models: executive dysfunction, delay aversion, state regulation* (verified via 10-item post-reading MCQ).
+  - **Part 13: Frontostriatal, cerebellar, and default-mode interference in ADHD**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Frontostriatal, cerebellar, and default-mode interference in ADHD; Empirical evidence, operationalization, and real-world application of Frontostriatal, cerebellar, and default-mode interference in ADHD
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Frontostriatal, cerebellar, and default-mode interference in ADHD* (verified via 10-item post-reading MCQ).
+  - **Part 14: Longitudinal trajectories of ADHD into adolescence and adulthood**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Longitudinal trajectories of ADHD into adolescence and adulthood; Empirical evidence, operationalization, and real-world application of Longitudinal trajectories of ADHD into adolescence and adulthood
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Longitudinal trajectories of ADHD into adolescence and adulthood* (verified via 10-item post-reading MCQ).
+  - **Part 15: Multimodal treatment: behavioral parent training, classroom, stimulants/non-stimulants**
+    - *Topics:* Multimodal treatment; Applied & methodological implications of multimodal treatment
+    - *Subtopics:* behavioral parent training; classroom; stimulants/non-stimulants
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Multimodal treatment: behavioral parent training, classroom, stimulants/non-stimulants* (verified via 10-item post-reading MCQ).
+  - **Part 16: Comorbidity of ASD, ADHD, anxiety, epilepsy, and sleep disorders**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Comorbidity of ASD, ADHD, anxiety, epilepsy, and sleep disorders; Empirical evidence, operationalization, and real-world application of Comorbidity of ASD, ADHD, anxiety, epilepsy, and sleep disorders
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Comorbidity of ASD, ADHD, anxiety, epilepsy, and sleep disorders* (verified via 10-item post-reading MCQ).
+  - **Part 17: Transition to adulthood, employment, and supported independence**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Transition to adulthood, employment, and supported independence; Empirical evidence, operationalization, and real-world application of Transition to adulthood, employment, and supported independence
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Transition to adulthood, employment, and supported independence* (verified via 10-item post-reading MCQ).
+
+### Unit 24: Learning Disorders and Intellectual Disability
+- **Stage & Progression:** Stage 5 (Quantitative Modeling, Genetics, and Neurodevelopmental Disorders — Advanced / Critical Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Learning Disorders and Intellectual Disability* within Developmental Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 23 and mastery of earlier Stage 4–5 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Learning Disorders and Intellectual Disability* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world developmental psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 23 (where applicable). Feeds directly into Unit 25.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Specific Learning Disorder (SLD) conceptual evolution**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Specific Learning Disorder (SLD) conceptual evolution; Empirical evidence, operationalization, and real-world application of Specific Learning Disorder (SLD) conceptual evolution
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Specific Learning Disorder (SLD) conceptual evolution* (verified via 10-item post-reading MCQ).
+  - **Part 02: IQ-achievement discrepancy model flaws vs. Response to Intervention (RTI)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of IQ-achievement discrepancy model flaws vs. Response to Intervention (RTI); Empirical evidence, operationalization, and real-world application of IQ-achievement discrepancy model flaws vs. Response to Intervention (RTI)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *IQ-achievement discrepancy model flaws vs. Response to Intervention (RTI)* (verified via 10-item post-reading MCQ).
+  - **Part 03: Developmental dyslexia: phonological core deficit and RAN double deficit**
+    - *Topics:* Developmental dyslexia; Applied & methodological implications of developmental dyslexia
+    - *Subtopics:* phonological core deficit; RAN double deficit
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Developmental dyslexia: phonological core deficit and RAN double deficit* (verified via 10-item post-reading MCQ).
+  - **Part 04: Neurobiology of dyslexia: left temporoparietal and occipitotemporal underactivation**
+    - *Topics:* Neurobiology of dyslexia; Applied & methodological implications of neurobiology of dyslexia
+    - *Subtopics:* left temporoparietal; occipitotemporal underactivation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Neurobiology of dyslexia: left temporoparietal and occipitotemporal underactivation* (verified via 10-item post-reading MCQ).
+  - **Part 05: Evidence-based reading intervention: explicit systematic phonics**
+    - *Topics:* Evidence-based reading intervention; Applied & methodological implications of evidence-based reading intervention
+    - *Subtopics:* explicit systematic phonics; Empirical evidence and boundary conditions of evidence-based reading intervention
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evidence-based reading intervention: explicit systematic phonics* (verified via 10-item post-reading MCQ).
+  - **Part 06: Developmental dyscalculia: core magnitude vs. visuospatial working memory**
+    - *Topics:* Developmental dyscalculia; Applied & methodological implications of developmental dyscalculia
+    - *Subtopics:* core magnitude; . visuospatial working memory
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Developmental dyscalculia: core magnitude vs. visuospatial working memory* (verified via 10-item post-reading MCQ).
+  - **Part 07: Dysgraphia and Developmental Coordination Disorder (DCD / dyspraxia)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Dysgraphia and Developmental Coordination Disorder (DCD / dyspraxia); Empirical evidence, operationalization, and real-world application of Dysgraphia and Developmental Coordination Disorder (DCD / dyspraxia)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Dysgraphia and Developmental Coordination Disorder (DCD / dyspraxia)* (verified via 10-item post-reading MCQ).
+  - **Part 08: Speech-sound disorders, stuttering, and childhood apraxia of speech**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Speech-sound disorders, stuttering, and childhood apraxia of speech; Empirical evidence, operationalization, and real-world application of Speech-sound disorders, stuttering, and childhood apraxia of speech
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Speech-sound disorders, stuttering, and childhood apraxia of speech* (verified via 10-item post-reading MCQ).
+  - **Part 09: Intellectual Disability (ID): intellectual + adaptive functioning (conceptual, social, practical)**
+    - *Topics:* Intellectual Disability (ID); Applied & methodological implications of intellectual disability (id)
+    - *Subtopics:* intellectual + adaptive functioning (conceptual; social; practical)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Intellectual Disability (ID): intellectual + adaptive functioning (conceptual, social, practical)* (verified via 10-item post-reading MCQ).
+  - **Part 10: Down syndrome (Trisomy 21): language vs. visuospatial profile and early Alzheimer's**
+    - *Topics:* Down syndrome (Trisomy 21); Applied & methodological implications of down syndrome (trisomy 21)
+    - *Subtopics:* language; . visuospatial profile; early Alzheimer's
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Down syndrome (Trisomy 21): language vs. visuospatial profile and early Alzheimer's* (verified via 10-item post-reading MCQ).
+  - **Part 11: Fragile X syndrome: FMR1 CGG repeat and social anxiety/autism overlap**
+    - *Topics:* Fragile X syndrome; Applied & methodological implications of fragile x syndrome
+    - *Subtopics:* FMR1 CGG repeat; social anxiety/autism overlap
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Fragile X syndrome: FMR1 CGG repeat and social anxiety/autism overlap* (verified via 10-item post-reading MCQ).
+  - **Part 12: Williams syndrome: hypersociability, language, severe visuospatial deficit**
+    - *Topics:* Williams syndrome; Applied & methodological implications of williams syndrome
+    - *Subtopics:* hypersociability; language; severe visuospatial deficit
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Williams syndrome: hypersociability, language, severe visuospatial deficit* (verified via 10-item post-reading MCQ).
+  - **Part 13: Phenylketonuria (PKU) as triumph of newborn screening and dietary prevention**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Phenylketonuria (PKU) as triumph of newborn screening and dietary prevention; Empirical evidence, operationalization, and real-world application of Phenylketonuria (PKU) as triumph of newborn screening and dietary prevention
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Phenylketonuria (PKU) as triumph of newborn screening and dietary prevention* (verified via 10-item post-reading MCQ).
+  - **Part 14: 22q11.2 deletion syndrome and psychosis risk**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of 22q11.2 deletion syndrome and psychosis risk; Empirical evidence, operationalization, and real-world application of 22q11.2 deletion syndrome and psychosis risk
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *22q11.2 deletion syndrome and psychosis risk* (verified via 10-item post-reading MCQ).
+  - **Part 15: Assistive technology: text-to-speech, speech-to-text, AAC devices**
+    - *Topics:* Assistive technology; Applied & methodological implications of assistive technology
+    - *Subtopics:* text-to-speech; speech-to-text; AAC devices
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Assistive technology: text-to-speech, speech-to-text, AAC devices* (verified via 10-item post-reading MCQ).
+  - **Part 16: Inclusive education, Least Restrictive Environment, and UDL**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Inclusive education, Least Restrictive Environment, and UDL; Empirical evidence, operationalization, and real-world application of Inclusive education, Least Restrictive Environment, and UDL
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Inclusive education, Least Restrictive Environment, and UDL* (verified via 10-item post-reading MCQ).
+  - **Part 17: Family adaptation and advocacy across the lifespan**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Family adaptation and advocacy across the lifespan; Empirical evidence, operationalization, and real-world application of Family adaptation and advocacy across the lifespan
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Family adaptation and advocacy across the lifespan* (verified via 10-item post-reading MCQ).
+
+### Unit 25: Developmental Perspectives on Trauma and Attachment Disorders
+- **Stage & Progression:** Stage 5 (Quantitative Modeling, Genetics, and Neurodevelopmental Disorders — Advanced / Critical Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Developmental Perspectives on Trauma and Attachment Disorders* within Developmental Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 24 and mastery of earlier Stage 4–5 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Developmental Perspectives on Trauma and Attachment Disorders* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world developmental psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 24 (where applicable). Feeds directly into Unit 26.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Maltreatment subtypes: physical, sexual, emotional abuse, and neglect**
+    - *Topics:* Maltreatment subtypes; Applied & methodological implications of maltreatment subtypes
+    - *Subtopics:* physical; sexual; emotional abuse; neglect
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Maltreatment subtypes: physical, sexual, emotional abuse, and neglect* (verified via 10-item post-reading MCQ).
+  - **Part 02: Distinct neurocognitive profiles of threat (abuse) vs. deprivation (neglect) — McLaughlin**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Distinct neurocognitive profiles of threat (abuse) vs. deprivation (neglect) — McLaughlin; Empirical evidence, operationalization, and real-world application of Distinct neurocognitive profiles of threat (abuse) vs. deprivation (neglect) — McLaughlin
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Distinct neurocognitive profiles of threat (abuse) vs. deprivation (neglect) — McLaughlin* (verified via 10-item post-reading MCQ).
+  - **Part 03: Reactive Attachment Disorder (RAD) vs. Disinhibited Social Engagement (DSED)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Reactive Attachment Disorder (RAD) vs. Disinhibited Social Engagement (DSED); Empirical evidence, operationalization, and real-world application of Reactive Attachment Disorder (RAD) vs. Disinhibited Social Engagement (DSED)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Reactive Attachment Disorder (RAD) vs. Disinhibited Social Engagement (DSED)* (verified via 10-item post-reading MCQ).
+  - **Part 04: Developmental Trauma Disorder debates and Complex PTSD in youth**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Developmental Trauma Disorder debates and Complex PTSD in youth; Empirical evidence, operationalization, and real-world application of Developmental Trauma Disorder debates and Complex PTSD in youth
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Developmental Trauma Disorder debates and Complex PTSD in youth* (verified via 10-item post-reading MCQ).
+  - **Part 05: Dissociation as an adaptive peritraumatic defense turning maladaptive**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Dissociation as an adaptive peritraumatic defense turning maladaptive; Empirical evidence, operationalization, and real-world application of Dissociation as an adaptive peritraumatic defense turning maladaptive
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Dissociation as an adaptive peritraumatic defense turning maladaptive* (verified via 10-item post-reading MCQ).
+  - **Part 06: HPA-axis blunting vs. hyperreactivity after chronic maltreatment**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of HPA-axis blunting vs. hyperreactivity after chronic maltreatment; Empirical evidence, operationalization, and real-world application of HPA-axis blunting vs. hyperreactivity after chronic maltreatment
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *HPA-axis blunting vs. hyperreactivity after chronic maltreatment* (verified via 10-item post-reading MCQ).
+  - **Part 07: Amygdala-PFC maturation acceleration ('stress acceleration' — Callaghan & Tottenham)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Amygdala-PFC maturation acceleration ('stress acceleration' — Callaghan & Tottenham); Empirical evidence, operationalization, and real-world application of Amygdala-PFC maturation acceleration ('stress acceleration' — Callaghan & Tottenham)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Amygdala-PFC maturation acceleration ('stress acceleration' — Callaghan & Tottenham)* (verified via 10-item post-reading MCQ).
+  - **Part 08: Attachment-based interventions: Attachment and Biobehavioral Catch-up (ABC — Dozier)**
+    - *Topics:* Attachment-based interventions; Applied & methodological implications of attachment-based interventions
+    - *Subtopics:* Attachment; Biobehavioral Catch-up (ABC — Dozier)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Attachment-based interventions: Attachment and Biobehavioral Catch-up (ABC — Dozier)* (verified via 10-item post-reading MCQ).
+  - **Part 09: Circle of Security and Child-Parent Psychotherapy (CPP — Lieberman)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Circle of Security and Child-Parent Psychotherapy (CPP — Lieberman); Empirical evidence, operationalization, and real-world application of Circle of Security and Child-Parent Psychotherapy (CPP — Lieberman)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Circle of Security and Child-Parent Psychotherapy (CPP — Lieberman)* (verified via 10-item post-reading MCQ).
+  - **Part 10: Trauma-Focused CBT (TF-CBT) for children and non-offending caregivers**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Trauma-Focused CBT (TF-CBT) for children and non-offending caregivers; Empirical evidence, operationalization, and real-world application of Trauma-Focused CBT (TF-CBT) for children and non-offending caregivers
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Trauma-Focused CBT (TF-CBT) for children and non-offending caregivers* (verified via 10-item post-reading MCQ).
+  - **Part 11: Parent-Child Interaction Therapy (PCIT) for trauma-related externalizing**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Parent-Child Interaction Therapy (PCIT) for trauma-related externalizing; Empirical evidence, operationalization, and real-world application of Parent-Child Interaction Therapy (PCIT) for trauma-related externalizing
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Parent-Child Interaction Therapy (PCIT) for trauma-related externalizing* (verified via 10-item post-reading MCQ).
+  - **Part 12: Intergenerational transmission of trauma: parenting, stress, epigenetic paths**
+    - *Topics:* Intergenerational transmission of trauma; Applied & methodological implications of intergenerational transmission of trauma
+    - *Subtopics:* parenting; stress; epigenetic paths
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Intergenerational transmission of trauma: parenting, stress, epigenetic paths* (verified via 10-item post-reading MCQ).
+  - **Part 13: Child forensic interviewing (NICHD protocol) to prevent suggestibility**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Child forensic interviewing (NICHD protocol) to prevent suggestibility; Empirical evidence, operationalization, and real-world application of Child forensic interviewing (NICHD protocol) to prevent suggestibility
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Child forensic interviewing (NICHD protocol) to prevent suggestibility* (verified via 10-item post-reading MCQ).
+  - **Part 14: Foster care placement instability and kinship care protection**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Foster care placement instability and kinship care protection; Empirical evidence, operationalization, and real-world application of Foster care placement instability and kinship care protection
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Foster care placement instability and kinship care protection* (verified via 10-item post-reading MCQ).
+  - **Part 15: Childhood bereavement and prolonged grief interventions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Childhood bereavement and prolonged grief interventions; Empirical evidence, operationalization, and real-world application of Childhood bereavement and prolonged grief interventions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Childhood bereavement and prolonged grief interventions* (verified via 10-item post-reading MCQ).
+  - **Part 16: Resilience factors: at least one stable, supportive adult relationship**
+    - *Topics:* Resilience factors; Applied & methodological implications of resilience factors
+    - *Subtopics:* at least one stable; supportive adult relationship
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Resilience factors: at least one stable, supportive adult relationship* (verified via 10-item post-reading MCQ).
+  - **Part 17: Secondary traumatic stress in child welfare and pediatric clinicians**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Secondary traumatic stress in child welfare and pediatric clinicians; Empirical evidence, operationalization, and real-world application of Secondary traumatic stress in child welfare and pediatric clinicians
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Secondary traumatic stress in child welfare and pediatric clinicians* (verified via 10-item post-reading MCQ).
+
+### Unit 26: Gender, Sexuality, and Identity Across the Lifespan
+- **Stage & Progression:** Stage 6 (Identity, Computational Models, Global Science, and Policy — Expert development / Independent Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Gender, Sexuality, and Identity Across the Lifespan* within Developmental Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 25 and mastery of earlier Stage 5–6 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Gender, Sexuality, and Identity Across the Lifespan* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world developmental psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 25 (where applicable). Feeds directly into Unit 27.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Biological, cognitive-developmental, and social-cognitive gender theories**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Biological, cognitive-developmental, and social-cognitive gender theories; Empirical evidence, operationalization, and real-world application of Biological, cognitive-developmental, and social-cognitive gender theories
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Biological, cognitive-developmental, and social-cognitive gender theories* (verified via 10-item post-reading MCQ).
+  - **Part 02: Gender-schema theory and gender stereotyping flexibility**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Gender-schema theory and gender stereotyping flexibility; Empirical evidence, operationalization, and real-world application of Gender-schema theory and gender stereotyping flexibility
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Gender-schema theory and gender stereotyping flexibility* (verified via 10-item post-reading MCQ).
+  - **Part 03: Gender identity development in cisgender, transgender, and nonbinary youth**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Gender identity development in cisgender, transgender, and nonbinary youth; Empirical evidence, operationalization, and real-world application of Gender identity development in cisgender, transgender, and nonbinary youth
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Gender identity development in cisgender, transgender, and nonbinary youth* (verified via 10-item post-reading MCQ).
+  - **Part 04: Social transition and developmental trajectories of gender dysphoria**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Social transition and developmental trajectories of gender dysphoria; Empirical evidence, operationalization, and real-world application of Social transition and developmental trajectories of gender dysphoria
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Social transition and developmental trajectories of gender dysphoria* (verified via 10-item post-reading MCQ).
+  - **Part 05: Affirmative vs. watchful-waiting clinical debates and longitudinal data**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Affirmative vs. watchful-waiting clinical debates and longitudinal data; Empirical evidence, operationalization, and real-world application of Affirmative vs. watchful-waiting clinical debates and longitudinal data
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Affirmative vs. watchful-waiting clinical debates and longitudinal data* (verified via 10-item post-reading MCQ).
+  - **Part 06: Puberty blockers and gender-affirming medical care: developmental evidence**
+    - *Topics:* Puberty blockers and gender-affirming medical care; Applied & methodological implications of puberty blockers and gender-affirming medical care
+    - *Subtopics:* developmental evidence; Empirical evidence and boundary conditions of puberty blockers and gender-affirming medical care
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Puberty blockers and gender-affirming medical care: developmental evidence* (verified via 10-item post-reading MCQ).
+  - **Part 07: Sexual orientation milestones: attraction, self-labeling, disclosure**
+    - *Topics:* Sexual orientation milestones; Applied & methodological implications of sexual orientation milestones
+    - *Subtopics:* attraction; self-labeling; disclosure
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sexual orientation milestones: attraction, self-labeling, disclosure* (verified via 10-item post-reading MCQ).
+  - **Part 08: Meyer's Minority Stress Model in LGBTQ+ youth and adults**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Meyer's Minority Stress Model in LGBTQ+ youth and adults; Empirical evidence, operationalization, and real-world application of Meyer's Minority Stress Model in LGBTQ+ youth and adults
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Meyer's Minority Stress Model in LGBTQ+ youth and adults* (verified via 10-item post-reading MCQ).
+  - **Part 09: Intersectionality in identity (race, ethnicity, class, disability, gender)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Intersectionality in identity (race, ethnicity, class, disability, gender); Empirical evidence, operationalization, and real-world application of Intersectionality in identity (race, ethnicity, class, disability, gender)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Intersectionality in identity (race, ethnicity, class, disability, gender)* (verified via 10-item post-reading MCQ).
+  - **Part 10: Racial-ethnic identity centrality and buffering against discrimination**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Racial-ethnic identity centrality and buffering against discrimination; Empirical evidence, operationalization, and real-world application of Racial-ethnic identity centrality and buffering against discrimination
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Racial-ethnic identity centrality and buffering against discrimination* (verified via 10-item post-reading MCQ).
+  - **Part 11: Masculinity norms, emotional restriction, and adolescent boys' well-being**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Masculinity norms, emotional restriction, and adolescent boys' well-being; Empirical evidence, operationalization, and real-world application of Masculinity norms, emotional restriction, and adolescent boys' well-being
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Masculinity norms, emotional restriction, and adolescent boys' well-being* (verified via 10-item post-reading MCQ).
+  - **Part 12: Body image, pubertal objectification, and eating pathology in youth**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Body image, pubertal objectification, and eating pathology in youth; Empirical evidence, operationalization, and real-world application of Body image, pubertal objectification, and eating pathology in youth
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Body image, pubertal objectification, and eating pathology in youth* (verified via 10-item post-reading MCQ).
+  - **Part 13: Parenting outcomes in same-sex and LGBTQ+ parented families (longitudinal consensus)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Parenting outcomes in same-sex and LGBTQ+ parented families (longitudinal consensus); Empirical evidence, operationalization, and real-world application of Parenting outcomes in same-sex and LGBTQ+ parented families (longitudinal consensus)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Parenting outcomes in same-sex and LGBTQ+ parented families (longitudinal consensus)* (verified via 10-item post-reading MCQ).
+  - **Part 14: Protective school policies: Gay-Straight Alliances (GSAs) and anti-bullying**
+    - *Topics:* Protective school policies; Applied & methodological implications of protective school policies
+    - *Subtopics:* Gay-Straight Alliances (GSAs); anti-bullying
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Protective school policies: Gay-Straight Alliances (GSAs) and anti-bullying* (verified via 10-item post-reading MCQ).
+  - **Part 15: Midlife and older LGBTQ+ adults: aging, health disparities, chosen family**
+    - *Topics:* Midlife and older LGBTQ+ adults; Applied & methodological implications of midlife and older lgbtq+ adults
+    - *Subtopics:* aging; health disparities; chosen family
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Midlife and older LGBTQ+ adults: aging, health disparities, chosen family* (verified via 10-item post-reading MCQ).
+  - **Part 16: Methodological rigor in longitudinal gender/sexuality research**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Methodological rigor in longitudinal gender/sexuality research; Empirical evidence, operationalization, and real-world application of Methodological rigor in longitudinal gender/sexuality research
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Methodological rigor in longitudinal gender/sexuality research* (verified via 10-item post-reading MCQ).
+  - **Part 17: Ethics of supporting youth autonomy and family systems**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ethics of supporting youth autonomy and family systems; Empirical evidence, operationalization, and real-world application of Ethics of supporting youth autonomy and family systems
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ethics of supporting youth autonomy and family systems* (verified via 10-item post-reading MCQ).
+
+### Unit 27: Computational and Dynamic Systems Models of Development
+- **Stage & Progression:** Stage 6 (Identity, Computational Models, Global Science, and Policy — Expert development / Independent Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Computational and Dynamic Systems Models of Development* within Developmental Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 26 and mastery of earlier Stage 5–6 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Computational and Dynamic Systems Models of Development* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world developmental psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 26 (where applicable). Feeds directly into Unit 28.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Thelen and Smith's dynamic systems: attractors, phase transitions, order parameters**
+    - *Topics:* Thelen and Smith's dynamic systems; Applied & methodological implications of thelen and smith's dynamic systems
+    - *Subtopics:* attractors; phase transitions; order parameters
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Thelen and Smith's dynamic systems: attractors, phase transitions, order parameters* (verified via 10-item post-reading MCQ).
+  - **Part 02: Catastrophe theory and discontinuous behavioral jumps**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Catastrophe theory and discontinuous behavioral jumps; Empirical evidence, operationalization, and real-world application of Catastrophe theory and discontinuous behavioral jumps
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Catastrophe theory and discontinuous behavioral jumps* (verified via 10-item post-reading MCQ).
+  - **Part 03: Connectionist models of U-shaped learning (past-tense morphology)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Connectionist models of U-shaped learning (past-tense morphology); Empirical evidence, operationalization, and real-world application of Connectionist models of U-shaped learning (past-tense morphology)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Connectionist models of U-shaped learning (past-tense morphology)* (verified via 10-item post-reading MCQ).
+  - **Part 04: Cascade-correlation neural networks simulating Piagetian stage leaps**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cascade-correlation neural networks simulating Piagetian stage leaps; Empirical evidence, operationalization, and real-world application of Cascade-correlation neural networks simulating Piagetian stage leaps
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cascade-correlation neural networks simulating Piagetian stage leaps* (verified via 10-item post-reading MCQ).
+  - **Part 05: Computational models of the A-not-B error (Munakata, Schöner)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Computational models of the A-not-B error (Munakata, Schöner); Empirical evidence, operationalization, and real-world application of Computational models of the A-not-B error (Munakata, Schöner)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Computational models of the A-not-B error (Munakata, Schöner)* (verified via 10-item post-reading MCQ).
+  - **Part 06: Bayesian rational constructivism in infant and child inference (Gopnik)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Bayesian rational constructivism in infant and child inference (Gopnik); Empirical evidence, operationalization, and real-world application of Bayesian rational constructivism in infant and child inference (Gopnik)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Bayesian rational constructivism in infant and child inference (Gopnik)* (verified via 10-item post-reading MCQ).
+  - **Part 07: How children learn causal structure from sparse data and play**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of How children learn causal structure from sparse data and play; Empirical evidence, operationalization, and real-world application of How children learn causal structure from sparse data and play
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *How children learn causal structure from sparse data and play* (verified via 10-item post-reading MCQ).
+  - **Part 08: Exploration-exploitation trade-offs: why children explore more than adults (Gopnik)**
+    - *Topics:* Exploration-exploitation trade-offs; Applied & methodological implications of exploration-exploitation trade-offs
+    - *Subtopics:* why children explore more than adults (Gopnik); Empirical evidence and boundary conditions of exploration-exploitation trade-offs
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Exploration-exploitation trade-offs: why children explore more than adults (Gopnik)* (verified via 10-item post-reading MCQ).
+  - **Part 09: Simulated annealing metaphor for childhood plasticity**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Simulated annealing metaphor for childhood plasticity; Empirical evidence, operationalization, and real-world application of Simulated annealing metaphor for childhood plasticity
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Simulated annealing metaphor for childhood plasticity* (verified via 10-item post-reading MCQ).
+  - **Part 10: Computational models of word learning and vocabulary spurt**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Computational models of word learning and vocabulary spurt; Empirical evidence, operationalization, and real-world application of Computational models of word learning and vocabulary spurt
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Computational models of word learning and vocabulary spurt* (verified via 10-item post-reading MCQ).
+  - **Part 11: Agent-based modeling of peer network homophily and influence**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Agent-based modeling of peer network homophily and influence; Empirical evidence, operationalization, and real-world application of Agent-based modeling of peer network homophily and influence
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Agent-based modeling of peer network homophily and influence* (verified via 10-item post-reading MCQ).
+  - **Part 12: Developmental robotics: embodied AI learning like human infants**
+    - *Topics:* Developmental robotics; Applied & methodological implications of developmental robotics
+    - *Subtopics:* embodied AI learning like human infants; Empirical evidence and boundary conditions of developmental robotics
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Developmental robotics: embodied AI learning like human infants* (verified via 10-item post-reading MCQ).
+  - **Part 13: Predicting individual developmental trajectories with machine learning**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Predicting individual developmental trajectories with machine learning; Empirical evidence, operationalization, and real-world application of Predicting individual developmental trajectories with machine learning
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Predicting individual developmental trajectories with machine learning* (verified via 10-item post-reading MCQ).
+  - **Part 14: Overfitting and fairness caveats in clinical developmental prediction**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Overfitting and fairness caveats in clinical developmental prediction; Empirical evidence, operationalization, and real-world application of Overfitting and fairness caveats in clinical developmental prediction
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Overfitting and fairness caveats in clinical developmental prediction* (verified via 10-item post-reading MCQ).
+  - **Part 15: Formalizing developmental cascades as dynamical equations**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Formalizing developmental cascades as dynamical equations; Empirical evidence, operationalization, and real-world application of Formalizing developmental cascades as dynamical equations
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Formalizing developmental cascades as dynamical equations* (verified via 10-item post-reading MCQ).
+  - **Part 16: Bridging computational models with neuroimaging and behavioral data**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Bridging computational models with neuroimaging and behavioral data; Empirical evidence, operationalization, and real-world application of Bridging computational models with neuroimaging and behavioral data
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Bridging computational models with neuroimaging and behavioral data* (verified via 10-item post-reading MCQ).
+  - **Part 17: Limits of purely computational analogies for lived human development**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Limits of purely computational analogies for lived human development; Empirical evidence, operationalization, and real-world application of Limits of purely computational analogies for lived human development
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Limits of purely computational analogies for lived human development* (verified via 10-item post-reading MCQ).
+
+### Unit 28: Cross-Cultural and Global Developmental Science
+- **Stage & Progression:** Stage 6 (Identity, Computational Models, Global Science, and Policy — Expert development / Independent Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Cross-Cultural and Global Developmental Science* within Developmental Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 27 and mastery of earlier Stage 5–6 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Cross-Cultural and Global Developmental Science* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world developmental psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 27 (where applicable). Feeds directly into Unit 29.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: WEIRD sampling bias (90%+ from <12% of world population — Nielsen et al.)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of WEIRD sampling bias (90%+ from <12% of world population — Nielsen et al.); Empirical evidence, operationalization, and real-world application of WEIRD sampling bias (90%+ from <12% of world population — Nielsen et al.)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *WEIRD sampling bias (90%+ from <12% of world population — Nielsen et al.)* (verified via 10-item post-reading MCQ).
+  - **Part 02: Hrdy's cooperative breeding and alloparenting in human evolution**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Hrdy's cooperative breeding and alloparenting in human evolution; Empirical evidence, operationalization, and real-world application of Hrdy's cooperative breeding and alloparenting in human evolution
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Hrdy's cooperative breeding and alloparenting in human evolution* (verified via 10-item post-reading MCQ).
+  - **Part 03: Cross-cultural variations in infant sleep, co-sleeping, carrying, motor onset**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cross-cultural variations in infant sleep, co-sleeping, carrying, motor onset; Empirical evidence, operationalization, and real-world application of Cross-cultural variations in infant sleep, co-sleeping, carrying, motor onset
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cross-cultural variations in infant sleep, co-sleeping, carrying, motor onset* (verified via 10-item post-reading MCQ).
+  - **Part 04: Lancy's anthropology of childhood: chore curriculum vs. WEIRD play-focused**
+    - *Topics:* Lancy's anthropology of childhood; Applied & methodological implications of lancy's anthropology of childhood
+    - *Subtopics:* chore curriculum; . WEIRD play-focused
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Lancy's anthropology of childhood: chore curriculum vs. WEIRD play-focused* (verified via 10-item post-reading MCQ).
+  - **Part 05: Cultural socialization of shyness, obedience, and emotion (Chen)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cultural socialization of shyness, obedience, and emotion (Chen); Empirical evidence, operationalization, and real-world application of Cultural socialization of shyness, obedience, and emotion (Chen)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cultural socialization of shyness, obedience, and emotion (Chen)* (verified via 10-item post-reading MCQ).
+  - **Part 06: Ethnotheories of academic achievement, effort vs. ability (Stevenson & Stigler)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ethnotheories of academic achievement, effort vs. ability (Stevenson & Stigler); Empirical evidence, operationalization, and real-world application of Ethnotheories of academic achievement, effort vs. ability (Stevenson & Stigler)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ethnotheories of academic achievement, effort vs. ability (Stevenson & Stigler)* (verified via 10-item post-reading MCQ).
+  - **Part 07: Global adversity: stunting, micronutrient deficiencies, infectious burden**
+    - *Topics:* Global adversity; Applied & methodological implications of global adversity
+    - *Subtopics:* stunting; micronutrient deficiencies; infectious burden
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Global adversity: stunting, micronutrient deficiencies, infectious burden* (verified via 10-item post-reading MCQ).
+  - **Part 08: Early childhood development (ECD) interventions in LMICs (Lancet series)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Early childhood development (ECD) interventions in LMICs (Lancet series); Empirical evidence, operationalization, and real-world application of Early childhood development (ECD) interventions in LMICs (Lancet series)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Early childhood development (ECD) interventions in LMICs (Lancet series)* (verified via 10-item post-reading MCQ).
+  - **Part 09: Cash transfers, nutrition + psychosocial stimulation synergy (Jamaica Study)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cash transfers, nutrition + psychosocial stimulation synergy (Jamaica Study); Empirical evidence, operationalization, and real-world application of Cash transfers, nutrition + psychosocial stimulation synergy (Jamaica Study)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cash transfers, nutrition + psychosocial stimulation synergy (Jamaica Study)* (verified via 10-item post-reading MCQ).
+  - **Part 10: War, armed conflict, and refugee children's mental health**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of War, armed conflict, and refugee children's mental health; Empirical evidence, operationalization, and real-world application of War, armed conflict, and refugee children's mental health
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *War, armed conflict, and refugee children's mental health* (verified via 10-item post-reading MCQ).
+  - **Part 11: Child labor, early marriage, and educational barriers globally**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Child labor, early marriage, and educational barriers globally; Empirical evidence, operationalization, and real-world application of Child labor, early marriage, and educational barriers globally
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Child labor, early marriage, and educational barriers globally* (verified via 10-item post-reading MCQ).
+  - **Part 12: Cross-cultural adaptation vs. local construction of developmental tests**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cross-cultural adaptation vs. local construction of developmental tests; Empirical evidence, operationalization, and real-world application of Cross-cultural adaptation vs. local construction of developmental tests
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cross-cultural adaptation vs. local construction of developmental tests* (verified via 10-item post-reading MCQ).
+  - **Part 13: Measurement invariance in cross-national parenting/youth surveys**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Measurement invariance in cross-national parenting/youth surveys; Empirical evidence, operationalization, and real-world application of Measurement invariance in cross-national parenting/youth surveys
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Measurement invariance in cross-national parenting/youth surveys* (verified via 10-item post-reading MCQ).
+  - **Part 14: Climate change impacts on child nutrition, displacement, and eco-anxiety**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Climate change impacts on child nutrition, displacement, and eco-anxiety; Empirical evidence, operationalization, and real-world application of Climate change impacts on child nutrition, displacement, and eco-anxiety
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Climate change impacts on child nutrition, displacement, and eco-anxiety* (verified via 10-item post-reading MCQ).
+  - **Part 15: Digital globalization and youth cultural hybridization**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Digital globalization and youth cultural hybridization; Empirical evidence, operationalization, and real-world application of Digital globalization and youth cultural hybridization
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Digital globalization and youth cultural hybridization* (verified via 10-item post-reading MCQ).
+  - **Part 16: Ethical North-South collaborative developmental research**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ethical North-South collaborative developmental research; Empirical evidence, operationalization, and real-world application of Ethical North-South collaborative developmental research
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ethical North-South collaborative developmental research* (verified via 10-item post-reading MCQ).
+  - **Part 17: Building a truly global human developmental science**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Building a truly global human developmental science; Empirical evidence, operationalization, and real-world application of Building a truly global human developmental science
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Building a truly global human developmental science* (verified via 10-item post-reading MCQ).
+
+### Unit 29: Adolescent Psychopathology and Prevention Science
+- **Stage & Progression:** Stage 6 (Identity, Computational Models, Global Science, and Policy — Expert development / Independent Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Adolescent Psychopathology and Prevention Science* within Developmental Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 28 and mastery of earlier Stage 5–6 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Adolescent Psychopathology and Prevention Science* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world developmental psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 28 (where applicable). Feeds directly into Unit 30.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Developmental timing of disorder onset (half of lifetime cases by age 14)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Developmental timing of disorder onset (half of lifetime cases by age 14); Empirical evidence, operationalization, and real-world application of Developmental timing of disorder onset (half of lifetime cases by age 14)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Developmental timing of disorder onset (half of lifetime cases by age 14)* (verified via 10-item post-reading MCQ).
+  - **Part 02: Pubertal hormones, stress sensitivity, and female depression surge**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Pubertal hormones, stress sensitivity, and female depression surge; Empirical evidence, operationalization, and real-world application of Pubertal hormones, stress sensitivity, and female depression surge
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Pubertal hormones, stress sensitivity, and female depression surge* (verified via 10-item post-reading MCQ).
+  - **Part 03: Developmental pathways to borderline personality features in adolescence**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Developmental pathways to borderline personality features in adolescence; Empirical evidence, operationalization, and real-world application of Developmental pathways to borderline personality features in adolescence
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Developmental pathways to borderline personality features in adolescence* (verified via 10-item post-reading MCQ).
+  - **Part 04: Eating disorders in adolescence: Family-Based Treatment (FBT) and prevention**
+    - *Topics:* Eating disorders in adolescence; Applied & methodological implications of eating disorders in adolescence
+    - *Subtopics:* Family-Based Treatment (FBT); prevention
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Eating disorders in adolescence: Family-Based Treatment (FBT) and prevention* (verified via 10-item post-reading MCQ).
+  - **Part 05: Substance use trajectories: gateway vs. common liability models**
+    - *Topics:* Substance use trajectories; Applied & methodological implications of substance use trajectories
+    - *Subtopics:* gateway; . common liability models
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Substance use trajectories: gateway vs. common liability models* (verified via 10-item post-reading MCQ).
+  - **Part 06: Vaping, cannabis potency, and adolescent neurocognitive risks**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Vaping, cannabis potency, and adolescent neurocognitive risks; Empirical evidence, operationalization, and real-world application of Vaping, cannabis potency, and adolescent neurocognitive risks
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Vaping, cannabis potency, and adolescent neurocognitive risks* (verified via 10-item post-reading MCQ).
+  - **Part 07: Non-suicidal self-injury (NSSI) and suicide clusters / contagion**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Non-suicidal self-injury (NSSI) and suicide clusters / contagion; Empirical evidence, operationalization, and real-world application of Non-suicidal self-injury (NSSI) and suicide clusters / contagion
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Non-suicidal self-injury (NSSI) and suicide clusters / contagion* (verified via 10-item post-reading MCQ).
+  - **Part 08: School-based universal vs. targeted prevention: MYRIAD mindfulness lessons**
+    - *Topics:* School-based universal vs. targeted prevention; Applied & methodological implications of school-based universal vs. targeted prevention
+    - *Subtopics:* MYRIAD mindfulness lessons; Empirical evidence and boundary conditions of school-based universal vs. targeted prevention
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *School-based universal vs. targeted prevention: MYRIAD mindfulness lessons* (verified via 10-item post-reading MCQ).
+  - **Part 09: Single-Session Interventions (SSIs — Schleider) for scalable youth care**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Single-Session Interventions (SSIs — Schleider) for scalable youth care; Empirical evidence, operationalization, and real-world application of Single-Session Interventions (SSIs — Schleider) for scalable youth care
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Single-Session Interventions (SSIs — Schleider) for scalable youth care* (verified via 10-item post-reading MCQ).
+  - **Part 10: Digital stepped-care and social media risk/benefit moderation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Digital stepped-care and social media risk/benefit moderation; Empirical evidence, operationalization, and real-world application of Digital stepped-care and social media risk/benefit moderation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Digital stepped-care and social media risk/benefit moderation* (verified via 10-item post-reading MCQ).
+  - **Part 11: Adolescent brain science in US Supreme Court rulings (Roper, Graham, Miller)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Adolescent brain science in US Supreme Court rulings (Roper, Graham, Miller); Empirical evidence, operationalization, and real-world application of Adolescent brain science in US Supreme Court rulings (Roper, Graham, Miller)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Adolescent brain science in US Supreme Court rulings (Roper, Graham, Miller)* (verified via 10-item post-reading MCQ).
+  - **Part 12: Juvenile interrogation vulnerability and false confessions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Juvenile interrogation vulnerability and false confessions; Empirical evidence, operationalization, and real-world application of Juvenile interrogation vulnerability and false confessions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Juvenile interrogation vulnerability and false confessions* (verified via 10-item post-reading MCQ).
+  - **Part 13: Competency to stand trial in developmental perspective**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Competency to stand trial in developmental perspective; Empirical evidence, operationalization, and real-world application of Competency to stand trial in developmental perspective
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Competency to stand trial in developmental perspective* (verified via 10-item post-reading MCQ).
+  - **Part 14: Positive Youth Development (5 Cs) and civic engagement**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Positive Youth Development (5 Cs) and civic engagement; Empirical evidence, operationalization, and real-world application of Positive Youth Development (5 Cs) and civic engagement
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Positive Youth Development (5 Cs) and civic engagement* (verified via 10-item post-reading MCQ).
+  - **Part 15: Implementation science in community youth clinics and schools**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Implementation science in community youth clinics and schools; Empirical evidence, operationalization, and real-world application of Implementation science in community youth clinics and schools
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Implementation science in community youth clinics and schools* (verified via 10-item post-reading MCQ).
+  - **Part 16: Peer-led prevention and youth participatory action research (YPAR)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Peer-led prevention and youth participatory action research (YPAR); Empirical evidence, operationalization, and real-world application of Peer-led prevention and youth participatory action research (YPAR)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Peer-led prevention and youth participatory action research (YPAR)* (verified via 10-item post-reading MCQ).
+  - **Part 17: Integrating biological, social, and structural youth prevention**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Integrating biological, social, and structural youth prevention; Empirical evidence, operationalization, and real-world application of Integrating biological, social, and structural youth prevention
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Integrating biological, social, and structural youth prevention* (verified via 10-item post-reading MCQ).
+
+### Unit 30: Policy, Advocacy, and Translational Developmental Science
+- **Stage & Progression:** Stage 6 (Identity, Computational Models, Global Science, and Policy — Expert development / Independent Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Policy, Advocacy, and Translational Developmental Science* within Developmental Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 29 and mastery of earlier Stage 5–6 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Policy, Advocacy, and Translational Developmental Science* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world developmental psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 29 (where applicable). Culminates in the Stage 6 Final Competency Profile and independent capstone.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Economics of early childhood investment (Heckman curve ROI)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Economics of early childhood investment (Heckman curve ROI); Empirical evidence, operationalization, and real-world application of Economics of early childhood investment (Heckman curve ROI)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Economics of early childhood investment (Heckman curve ROI)* (verified via 10-item post-reading MCQ).
+  - **Part 02: Fade-out vs. persistence debate in preschool programs (sleeper effects)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Fade-out vs. persistence debate in preschool programs (sleeper effects); Empirical evidence, operationalization, and real-world application of Fade-out vs. persistence debate in preschool programs (sleeper effects)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Fade-out vs. persistence debate in preschool programs (sleeper effects)* (verified via 10-item post-reading MCQ).
+  - **Part 03: Paid family leave, child tax credits, and poverty reduction trials (Baby's First Years)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Paid family leave, child tax credits, and poverty reduction trials (Baby's First Years); Empirical evidence, operationalization, and real-world application of Paid family leave, child tax credits, and poverty reduction trials (Baby's First Years)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Paid family leave, child tax credits, and poverty reduction trials (Baby's First Years)* (verified via 10-item post-reading MCQ).
+  - **Part 04: Minimum age of criminal responsibility and juvenile diversion policy**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Minimum age of criminal responsibility and juvenile diversion policy; Empirical evidence, operationalization, and real-world application of Minimum age of criminal responsibility and juvenile diversion policy
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Minimum age of criminal responsibility and juvenile diversion policy* (verified via 10-item post-reading MCQ).
+  - **Part 05: Child welfare reform: family preservation vs. foster care**
+    - *Topics:* Child welfare reform; Applied & methodological implications of child welfare reform
+    - *Subtopics:* family preservation; . foster care
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Child welfare reform: family preservation vs. foster care* (verified via 10-item post-reading MCQ).
+  - **Part 06: Child custody evaluations and best-interest developmental standards**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Child custody evaluations and best-interest developmental standards; Empirical evidence, operationalization, and real-world application of Child custody evaluations and best-interest developmental standards
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Child custody evaluations and best-interest developmental standards* (verified via 10-item post-reading MCQ).
+  - **Part 07: Education policy: grade retention, tracking, school start times**
+    - *Topics:* Education policy; Applied & methodological implications of education policy
+    - *Subtopics:* grade retention; tracking; school start times
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Education policy: grade retention, tracking, school start times* (verified via 10-item post-reading MCQ).
+  - **Part 08: Youth social media and smartphone regulation debates**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Youth social media and smartphone regulation debates; Empirical evidence, operationalization, and real-world application of Youth social media and smartphone regulation debates
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Youth social media and smartphone regulation debates* (verified via 10-item post-reading MCQ).
+  - **Part 09: Lead abatement, clean air, and neurodevelopmental environmental policy**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Lead abatement, clean air, and neurodevelopmental environmental policy; Empirical evidence, operationalization, and real-world application of Lead abatement, clean air, and neurodevelopmental environmental policy
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Lead abatement, clean air, and neurodevelopmental environmental policy* (verified via 10-item post-reading MCQ).
+  - **Part 10: Translating developmental science to courts and legislatures without hype**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Translating developmental science to courts and legislatures without hype; Empirical evidence, operationalization, and real-world application of Translating developmental science to courts and legislatures without hype
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Translating developmental science to courts and legislatures without hype* (verified via 10-item post-reading MCQ).
+  - **Part 11: Long-term longitudinal cohort governance (ABCD, Dunedin, ALSPAC)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Long-term longitudinal cohort governance (ABCD, Dunedin, ALSPAC); Empirical evidence, operationalization, and real-world application of Long-term longitudinal cohort governance (ABCD, Dunedin, ALSPAC)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Long-term longitudinal cohort governance (ABCD, Dunedin, ALSPAC)* (verified via 10-item post-reading MCQ).
+  - **Part 12: Community-based participatory research (CBPR) with youth and families**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Community-based participatory research (CBPR) with youth and families; Empirical evidence, operationalization, and real-world application of Community-based participatory research (CBPR) with youth and families
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Community-based participatory research (CBPR) with youth and families* (verified via 10-item post-reading MCQ).
+  - **Part 13: Geropsychology policy: dementia care, long-term care reform, caregiving leave**
+    - *Topics:* Geropsychology policy; Applied & methodological implications of geropsychology policy
+    - *Subtopics:* dementia care; long-term care reform; caregiving leave
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Geropsychology policy: dementia care, long-term care reform, caregiving leave* (verified via 10-item post-reading MCQ).
+  - **Part 14: Combating ageism (Levy's stereotype embodiment theory) in policy**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Combating ageism (Levy's stereotype embodiment theory) in policy; Empirical evidence, operationalization, and real-world application of Combating ageism (Levy's stereotype embodiment theory) in policy
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Combating ageism (Levy's stereotype embodiment theory) in policy* (verified via 10-item post-reading MCQ).
+  - **Part 15: Preparing societies for demographic aging and shrinking youth cohorts**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Preparing societies for demographic aging and shrinking youth cohorts; Empirical evidence, operationalization, and real-world application of Preparing societies for demographic aging and shrinking youth cohorts
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Preparing societies for demographic aging and shrinking youth cohorts* (verified via 10-item post-reading MCQ).
+  - **Part 16: Training translational developmental scientists**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Training translational developmental scientists; Empirical evidence, operationalization, and real-world application of Training translational developmental scientists
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Training translational developmental scientists* (verified via 10-item post-reading MCQ).
+  - **Part 17: Capstone synthesis: lifespan science in service of human flourishing**
+    - *Topics:* Capstone synthesis; Applied & methodological implications of capstone synthesis
+    - *Subtopics:* lifespan science in service of human flourishing; Empirical evidence and boundary conditions of capstone synthesis
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Capstone synthesis: lifespan science in service of human flourishing* (verified via 10-item post-reading MCQ).
+
+## D. Progression Map
+1. **Stage 1 (Beginner — Foundations):** Establishes core definitions, historical evolution, scope, and foundational principles.
+2. **Stage 2 (Beginner to Intermediate — Conceptual Understanding):** Develops fluency in core theories, classifications, and explanatory models.
+3. **Stage 3 (Intermediate — Technical Competence):** Builds procedural mastery in assessment, experimental/analytical methods, and applied tools.
+4. **Stage 4 (Intermediate to Advanced — Advanced Knowledge):** Introduces specialized frameworks, complex interactions, and contemporary developments.
+5. **Stage 5 (Advanced — Critical Understanding):** Trains learners to interrogate assumptions, replication debates, ethical tensions, and competing paradigms.
+6. **Stage 6 (Expert Development — Independent Competence):** Integrates all prior stages into original research design, complex case/system architecture, and scholarly leadership.
+
+## E. Assessment Framework
+- **Per-Part Micro-Assessment:** Every part concludes with a 10-question diagnostic MCQ (recall, conceptual differentiation, scenario application, and critical thinking) with immediate feedback and spaced-revision flagging.
+- **Unit-Level Formative Checks:** Short-answer syntheses, methodological error-spotting drills, and applied case formulations.
+- **Stage-Level Summative Evaluations:** Cumulative mixed-format exams (MCQs + structured essays + data/case critique) gating progression across Beginner, Intermediate, and Advanced tiers.
+- **Capstone Independent Project (Stage 6):** Original research proposal, psychometric/statistical pipeline, or applied intervention blueprint defended against peer/expert critique.
+
+## F. Final Competency Profile
+Upon completing all 6 stages (30 units, 510 parts) of **Developmental Psychology**, the learner can:
+- Articulate the historical, philosophical, and empirical foundations of Developmental Psychology using precise academic terminology.
+- Compare and synthesize competing theoretical models without conflating levels of analysis.
+- Select, execute, and interpret appropriate research, quantitative, or applied methods while controlling bias and confounds.
+- Critically audit published literature for methodological rigor, generalizability, cultural fairness, and ethical compliance.
+- Design and defend independent scholarly, clinical, or applied projects from problem formulation through dissemination.
+
+## G. Quality Audit
+- **Foundational & Advanced Coverage:** Verified across 6 progressive stages (30 units, 510 distinct parts) with explicit Stage 1→6 scaffolding.
+- **Duplication & Sequencing Check:** All unit and part titles within the category are distinct and sequenced from foundational definitions to expert capstone synthesis.
+- **Theory-Practice Balance:** Stages 1–2 anchor theory/concepts; Stages 3–4 anchor methods/applications; Stages 5–6 anchor critique/independent execution.
+- **Limitations & Specialist Prerequisites:** Stage 5–6 quantitative, neurobiological, or clinical units assume mastery of Stage 3–4 methods and may benefit from parallel practice in Research Methodology and Psychological Statistics.

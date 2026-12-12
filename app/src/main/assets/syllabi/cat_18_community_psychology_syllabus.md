@@ -1,0 +1,2548 @@
+# Community Psychology — Master Academic Syllabus
+
+## A. Curriculum Overview
+- **Subject Name:** Community Psychology
+- **Academic Scope:** Ecological frameworks, sense of community, prevention science, empowerment, CBPR, systems modeling, and policy/liberation action.
+- **Intended Learner Level:** Undergraduate to Community Action Researcher (progressive 6-stage mastery)
+- **Overall Purpose:** Build progressive mastery in Community Psychology from foundational definitions and historical roots through theoretical frameworks, technical/methodological competence, advanced specialization, critical evaluation, and independent research or professional application.
+- **Prerequisites:** Stage 1 requires no prior specialist background beyond general academic literacy; Stages 2–6 sequentially require mastery of preceding stages.
+- **Learning Philosophy:** Spiral, mastery-oriented progression pairing conceptual depth, technical operationalization, critical debate analysis, and 10-question active-recall verification after every part.
+- **Total Stages and Units:** 6 Stages | 30 Units | 510 Parts
+
+## B. Curriculum Roadmap
+### Stage 1: Foundations, Ecological Frameworks, and Sense of Community (Beginner | Foundations)
+*Definitions, historical evolution, core terminology, scope, and foundational principles.*
+- **Unit 1:** Origins, Values, and Paradigm Shift of Community Psychology (17 parts)
+- **Unit 2:** Ecological Models and Environmental Contexts (17 parts)
+- **Unit 3:** Sense of Community, Social Capital, and Belonging (17 parts)
+- **Unit 4:** Stress, Coping, and Support in Community Contexts (17 parts)
+- **Unit 5:** Human Diversity, Culture, and Power in Communities (17 parts)
+
+### Stage 2: Prevention Science, Empowerment, and Participatory Research (Beginner to intermediate | Conceptual Understanding)
+*Core theories, classifications, mechanisms, and foundational analytical frameworks.*
+- **Unit 6:** Prevention Science and Health Promotion (17 parts)
+- **Unit 7:** Empowerment Theory and Citizen Participation (17 parts)
+- **Unit 8:** Community-Based Participatory Research (CBPR) and Action Research (17 parts)
+- **Unit 9:** Program Evaluation and Implementation in Community Settings (17 parts)
+- **Unit 10:** Community Organizing, Coalitions, and Social Change (17 parts)
+
+### Stage 3: Applied Community Domains: Housing, Schools, Justice, and Global Work (Intermediate | Technical Competence)
+*Research/clinical/applied methods, measurement tools, procedures, and structured applications.*
+- **Unit 11:** Homelessness, Housing Justice, and Urban/Rural Systems (17 parts)
+- **Unit 12:** Schools, Youth Development, and Higher Education Settings (17 parts)
+- **Unit 13:** Criminal Legal Reform, Violence Prevention, and Restorative Justice (17 parts)
+- **Unit 14:** Liberation Psychology, Decoloniality, and Global Community Action (17 parts)
+- **Unit 15:** Public Policy Advocacy, Dissemination, and Systems Change (17 parts)
+
+### Stage 4: Advanced Methods: Systems Modeling, Social Networks, and Mixed Methods (Intermediate to advanced | Advanced Knowledge)
+*Specialized models, complex interactions, contemporary empirical developments, and advanced methods.*
+- **Unit 16:** Social Network Analysis (SNA) in Community Settings (17 parts)
+- **Unit 17:** Spatial Epidemiology, GIS, and Community Mapping (17 parts)
+- **Unit 18:** Systems Science: Agent-Based Modeling and System Dynamics (17 parts)
+- **Unit 19:** Advanced Qualitative and Participatory Analysis (17 parts)
+- **Unit 20:** Multilevel and Quasi-Experimental Community Evaluation (17 parts)
+
+### Stage 5: Critical Theory, Ethics of Partnership, and Institutional Leadership (Advanced | Critical Understanding)
+*Theoretical debates, methodological limitations, replication/validity controversies, and competing paradigms.*
+- **Unit 21:** Critical Community Psychology and Epistemic Justice (17 parts)
+- **Unit 22:** Ethical Dilemmas in Community Research and Practice (17 parts)
+- **Unit 23:** Organizational Capacity Building and Nonprofit Consulting (17 parts)
+- **Unit 24:** Translational Prevention and Large-Scale Systems Reform (17 parts)
+- **Unit 25:** Teaching, Mentoring, and Fieldwork Pedagogy (17 parts)
+
+### Stage 6: Mastery Synthesis, Systems Architecture, and Participatory Leadership (Expert development | Independent Competence)
+*Original research design, professional/clinical execution, synthesis, and capstone problem-solving.*
+- **Unit 26:** Architecting Multi-Level Community Transformation Initiatives (17 parts)
+- **Unit 27:** Mastery in Participatory Evaluation and Systems Research (17 parts)
+- **Unit 28:** Executive Policy, Philanthropy, and Public Sector Leadership (17 parts)
+- **Unit 29:** Global Solidarity, Humanitarian Systems, and Future Frontiers (17 parts)
+- **Unit 30:** Personal Praxis, Integrity, and Lifelong Community Stewardship (17 parts)
+
+## C. Detailed Syllabus
+### Unit 1: Origins, Values, and Paradigm Shift of Community Psychology
+- **Stage & Progression:** Stage 1 (Foundations, Ecological Frameworks, and Sense of Community — Beginner / Foundations)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Origins, Values, and Paradigm Shift of Community Psychology* within Community Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** None (entry-level foundational unit).
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Origins, Values, and Paradigm Shift of Community Psychology* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world community psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 1 (where applicable). Feeds directly into Unit 2.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Swampscott Conference (1965) and the birth of US Community Psychology**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Swampscott Conference (1965) and the birth of US Community Psychology; Empirical evidence, operationalization, and real-world application of Swampscott Conference (1965) and the birth of US Community Psychology
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Swampscott Conference (1965) and the birth of US Community Psychology* (verified via 10-item post-reading MCQ).
+  - **Part 02: Critiques of individual-deficit medical models and clinical bottlenecks**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Critiques of individual-deficit medical models and clinical bottlenecks; Empirical evidence, operationalization, and real-world application of Critiques of individual-deficit medical models and clinical bottlenecks
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Critiques of individual-deficit medical models and clinical bottlenecks* (verified via 10-item post-reading MCQ).
+  - **Part 03: Global roots: Latin American liberation psychology and European critical psych**
+    - *Topics:* Global roots; Applied & methodological implications of global roots
+    - *Subtopics:* Latin American liberation psychology; European critical psych
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Global roots: Latin American liberation psychology and European critical psych* (verified via 10-item post-reading MCQ).
+  - **Part 04: Seven core values of community psychology (ecological, diversity, empowerment)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Seven core values of community psychology (ecological, diversity, empowerment); Empirical evidence, operationalization, and real-world application of Seven core values of community psychology (ecological, diversity, empowerment)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Seven core values of community psychology (ecological, diversity, empowerment)* (verified via 10-item post-reading MCQ).
+  - **Part 05: Distinguishing community psychology from clinical, social, and public health**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Distinguishing community psychology from clinical, social, and public health; Empirical evidence, operationalization, and real-world application of Distinguishing community psychology from clinical, social, and public health
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Distinguishing community psychology from clinical, social, and public health* (verified via 10-item post-reading MCQ).
+  - **Part 06: Person-environment fit vs blaming the victim (William Ryan)**
+    - *Topics:* Conceptual definition and assumptions of Person-environment fit; Conceptual definition and assumptions of blaming the victim (William Ryan); Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Person-environment fit; Core mechanisms of blaming the victim (William Ryan); Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Person-environment fit vs blaming the victim (William Ryan)* (verified via 10-item post-reading MCQ).
+  - **Part 07: First-order change (ameliorative) vs second-order change (transformative, Watzlawick)**
+    - *Topics:* Conceptual definition and assumptions of First-order change (ameliorative); Conceptual definition and assumptions of second-order change (transformative, Watzlawick); Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of First-order change (ameliorative); Core mechanisms of second-order change (transformative, Watzlawick); Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *First-order change (ameliorative) vs second-order change (transformative, Watzlawick)* (verified via 10-item post-reading MCQ).
+  - **Part 08: Prevention over treatment: Albee's incidence equation**
+    - *Topics:* Prevention over treatment; Applied & methodological implications of prevention over treatment
+    - *Subtopics:* Albee's incidence equation; Empirical evidence and boundary conditions of prevention over treatment
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Prevention over treatment: Albee's incidence equation* (verified via 10-item post-reading MCQ).
+  - **Part 09: Role of the community psychologist as participant-conceptualizer**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Role of the community psychologist as participant-conceptualizer; Empirical evidence, operationalization, and real-world application of Role of the community psychologist as participant-conceptualizer
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Role of the community psychologist as participant-conceptualizer* (verified via 10-item post-reading MCQ).
+  - **Part 10: Social justice, solidarity, and human rights as scientific commitments**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Social justice, solidarity, and human rights as scientific commitments; Empirical evidence, operationalization, and real-world application of Social justice, solidarity, and human rights as scientific commitments
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Social justice, solidarity, and human rights as scientific commitments* (verified via 10-item post-reading MCQ).
+  - **Part 11: Strengths-based and resource-focused community framing**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Strengths-based and resource-focused community framing; Empirical evidence, operationalization, and real-world application of Strengths-based and resource-focused community framing
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Strengths-based and resource-focused community framing* (verified via 10-item post-reading MCQ).
+  - **Part 12: Empirical grounding and action-research legacy (Kurt Lewin)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Empirical grounding and action-research legacy (Kurt Lewin); Empirical evidence, operationalization, and real-world application of Empirical grounding and action-research legacy (Kurt Lewin)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Empirical grounding and action-research legacy (Kurt Lewin)* (verified via 10-item post-reading MCQ).
+  - **Part 13: Global community psychology networks and regional journals**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Global community psychology networks and regional journals; Empirical evidence, operationalization, and real-world application of Global community psychology networks and regional journals
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Global community psychology networks and regional journals* (verified via 10-item post-reading MCQ).
+  - **Part 14: Ethical tensions between neutrality and advocacy**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ethical tensions between neutrality and advocacy; Empirical evidence, operationalization, and real-world application of Ethical tensions between neutrality and advocacy
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ethical tensions between neutrality and advocacy* (verified via 10-item post-reading MCQ).
+  - **Part 15: Navigating institutional resistance when proposing systemic change**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Navigating institutional resistance when proposing systemic change; Empirical evidence, operationalization, and real-world application of Navigating institutional resistance when proposing systemic change
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Navigating institutional resistance when proposing systemic change* (verified via 10-item post-reading MCQ).
+  - **Part 16: Case study: deinstitutionalization and community mental health centers**
+    - *Topics:* Case study; Applied & methodological implications of case study
+    - *Subtopics:* deinstitutionalization; community mental health centers
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Case study: deinstitutionalization and community mental health centers* (verified via 10-item post-reading MCQ).
+  - **Part 17: Core competencies of community psychology practice**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Core competencies of community psychology practice; Empirical evidence, operationalization, and real-world application of Core competencies of community psychology practice
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Core competencies of community psychology practice* (verified via 10-item post-reading MCQ).
+
+### Unit 2: Ecological Models and Environmental Contexts
+- **Stage & Progression:** Stage 1 (Foundations, Ecological Frameworks, and Sense of Community — Beginner / Foundations)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Ecological Models and Environmental Contexts* within Community Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 1 and mastery of earlier Stage 1–1 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Ecological Models and Environmental Contexts* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world community psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 1 (where applicable). Feeds directly into Unit 3.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Urie Bronfenbrenner's Bioecological Systems: micro, meso, exo, macro, chrono**
+    - *Topics:* Urie Bronfenbrenner's Bioecological Systems; Applied & methodological implications of urie bronfenbrenner's bioecological systems
+    - *Subtopics:* micro; meso; exo; macro; chrono
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Urie Bronfenbrenner's Bioecological Systems: micro, meso, exo, macro, chrono* (verified via 10-item post-reading MCQ).
+  - **Part 02: James Kelly's Four Ecological Principles: interdependence, cycling of resources, adaptation, succession**
+    - *Topics:* James Kelly's Four Ecological Principles; Applied & methodological implications of james kelly's four ecological principles
+    - *Subtopics:* interdependence; cycling of resources; adaptation; succession
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *James Kelly's Four Ecological Principles: interdependence, cycling of resources, adaptation, succession* (verified via 10-item post-reading MCQ).
+  - **Part 03: Roger Barker's behavior settings theory (synomorphy, staffing theory)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Roger Barker's behavior settings theory (synomorphy, staffing theory); Empirical evidence, operationalization, and real-world application of Roger Barker's behavior settings theory (synomorphy, staffing theory)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Roger Barker's behavior settings theory (synomorphy, staffing theory)* (verified via 10-item post-reading MCQ).
+  - **Part 04: Understaffed vs optimally staffed settings and member participation**
+    - *Topics:* Conceptual definition and assumptions of Understaffed; Conceptual definition and assumptions of optimally staffed settings and member participation; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Understaffed; Core mechanisms of optimally staffed settings and member participation; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Understaffed vs optimally staffed settings and member participation* (verified via 10-item post-reading MCQ).
+  - **Part 05: Moos's Social Climate Scales (relationship, personal growth, system maintenance)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Moos's Social Climate Scales (relationship, personal growth, system maintenance); Empirical evidence, operationalization, and real-world application of Moos's Social Climate Scales (relationship, personal growth, system maintenance)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Moos's Social Climate Scales (relationship, personal growth, system maintenance)* (verified via 10-item post-reading MCQ).
+  - **Part 06: Neighborhood effects: collective efficacy, disorder, and structural disinvestment**
+    - *Topics:* Neighborhood effects; Applied & methodological implications of neighborhood effects
+    - *Subtopics:* collective efficacy; disorder; structural disinvestment
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Neighborhood effects: collective efficacy, disorder, and structural disinvestment* (verified via 10-item post-reading MCQ).
+  - **Part 07: Built environment: green spaces, transit, housing quality, crowding**
+    - *Topics:* Built environment; Applied & methodological implications of built environment
+    - *Subtopics:* green spaces; transit; housing quality; crowding
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Built environment: green spaces, transit, housing quality, crowding* (verified via 10-item post-reading MCQ).
+  - **Part 08: Digital communities and online third places as modern ecological settings**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Digital communities and online third places as modern ecological settings; Empirical evidence, operationalization, and real-world application of Digital communities and online third places as modern ecological settings
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Digital communities and online third places as modern ecological settings* (verified via 10-item post-reading MCQ).
+  - **Part 09: Cross-level interactions: how macro policy shapes family microsystems**
+    - *Topics:* Cross-level interactions; Applied & methodological implications of cross-level interactions
+    - *Subtopics:* how macro policy shapes family microsystems; Empirical evidence and boundary conditions of cross-level interactions
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cross-level interactions: how macro policy shapes family microsystems* (verified via 10-item post-reading MCQ).
+  - **Part 10: Ecological assessment tools: community mapping, asset inventories, GIS**
+    - *Topics:* Ecological assessment tools; Applied & methodological implications of ecological assessment tools
+    - *Subtopics:* community mapping; asset inventories; GIS
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ecological assessment tools: community mapping, asset inventories, GIS* (verified via 10-item post-reading MCQ).
+  - **Part 11: Distinguishing individual coping from setting-level capacity**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Distinguishing individual coping from setting-level capacity; Empirical evidence, operationalization, and real-world application of Distinguishing individual coping from setting-level capacity
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Distinguishing individual coping from setting-level capacity* (verified via 10-item post-reading MCQ).
+  - **Part 12: Designing 'empowering settings' (Maton) vs merely 'empowered individuals'**
+    - *Topics:* Conceptual definition and assumptions of Designing 'empowering settings' (Maton); Conceptual definition and assumptions of merely 'empowered individuals'; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Designing 'empowering settings' (Maton); Core mechanisms of merely 'empowered individuals'; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Designing 'empowering settings' (Maton) vs merely 'empowered individuals'* (verified via 10-item post-reading MCQ).
+  - **Part 13: Environmental justice: toxic siting, climate vulnerability, and mental health**
+    - *Topics:* Environmental justice; Applied & methodological implications of environmental justice
+    - *Subtopics:* toxic siting; climate vulnerability; mental health
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Environmental justice: toxic siting, climate vulnerability, and mental health* (verified via 10-item post-reading MCQ).
+  - **Part 14: Transitioning from person-focused to setting-focused interventions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Transitioning from person-focused to setting-focused interventions; Empirical evidence, operationalization, and real-world application of Transitioning from person-focused to setting-focused interventions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Transitioning from person-focused to setting-focused interventions* (verified via 10-item post-reading MCQ).
+  - **Part 15: Evaluating unintended ecological ripples of well-meaning programs**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Evaluating unintended ecological ripples of well-meaning programs; Empirical evidence, operationalization, and real-world application of Evaluating unintended ecological ripples of well-meaning programs
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evaluating unintended ecological ripples of well-meaning programs* (verified via 10-item post-reading MCQ).
+  - **Part 16: Applying Kelly's four principles to a school or neighborhood**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Applying Kelly's four principles to a school or neighborhood; Empirical evidence, operationalization, and real-world application of Applying Kelly's four principles to a school or neighborhood
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Applying Kelly's four principles to a school or neighborhood* (verified via 10-item post-reading MCQ).
+  - **Part 17: Integrating ecological theory into community needs assessments**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Integrating ecological theory into community needs assessments; Empirical evidence, operationalization, and real-world application of Integrating ecological theory into community needs assessments
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Integrating ecological theory into community needs assessments* (verified via 10-item post-reading MCQ).
+
+### Unit 3: Sense of Community, Social Capital, and Belonging
+- **Stage & Progression:** Stage 1 (Foundations, Ecological Frameworks, and Sense of Community — Beginner / Foundations)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Sense of Community, Social Capital, and Belonging* within Community Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 2 and mastery of earlier Stage 1–1 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Sense of Community, Social Capital, and Belonging* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world community psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 2 (where applicable). Feeds directly into Unit 4.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Sarason's Psychological Sense of Community (PSOC) foundational concept**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Sarason's Psychological Sense of Community (PSOC) foundational concept; Empirical evidence, operationalization, and real-world application of Sarason's Psychological Sense of Community (PSOC) foundational concept
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sarason's Psychological Sense of Community (PSOC) foundational concept* (verified via 10-item post-reading MCQ).
+  - **Part 02: McMillan and Chavis's four dimensions: membership, influence, integration/needs, shared emotional connection**
+    - *Topics:* McMillan and Chavis's four dimensions; Applied & methodological implications of mcmillan and chavis's four dimensions
+    - *Subtopics:* membership; influence; integration/needs; shared emotional connection
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *McMillan and Chavis's four dimensions: membership, influence, integration/needs, shared emotional connection* (verified via 10-item post-reading MCQ).
+  - **Part 03: Measuring PSOC (Sense of Community Index-2) and multi-level aggregation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Measuring PSOC (Sense of Community Index-2) and multi-level aggregation; Empirical evidence, operationalization, and real-world application of Measuring PSOC (Sense of Community Index-2) and multi-level aggregation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Measuring PSOC (Sense of Community Index-2) and multi-level aggregation* (verified via 10-item post-reading MCQ).
+  - **Part 04: Negative sense of community and exclusionary boundaries ('NIMBYism')**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Negative sense of community and exclusionary boundaries ('NIMBYism'); Empirical evidence, operationalization, and real-world application of Negative sense of community and exclusionary boundaries ('NIMBYism')
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Negative sense of community and exclusionary boundaries ('NIMBYism')* (verified via 10-item post-reading MCQ).
+  - **Part 05: Putnam's Social Capital: bonding, bridging, and linking capital**
+    - *Topics:* Putnam's Social Capital; Applied & methodological implications of putnam's social capital
+    - *Subtopics:* bonding; bridging; linking capital
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Putnam's Social Capital: bonding, bridging, and linking capital* (verified via 10-item post-reading MCQ).
+  - **Part 06: Bourdieu's social capital: power, networks, and class reproduction**
+    - *Topics:* Bourdieu's social capital; Applied & methodological implications of bourdieu's social capital
+    - *Subtopics:* power; networks; class reproduction
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Bourdieu's social capital: power, networks, and class reproduction* (verified via 10-item post-reading MCQ).
+  - **Part 07: Collective efficacy (Sampson): social cohesion + willingness to intervene**
+    - *Topics:* Collective efficacy (Sampson); Applied & methodological implications of collective efficacy (sampson)
+    - *Subtopics:* social cohesion + willingness to intervene; Empirical evidence and boundary conditions of collective efficacy (sampson)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Collective efficacy (Sampson): social cohesion + willingness to intervene* (verified via 10-item post-reading MCQ).
+  - **Part 08: Social isolation, loneliness epidemics, and community-level solutions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Social isolation, loneliness epidemics, and community-level solutions; Empirical evidence, operationalization, and real-world application of Social isolation, loneliness epidemics, and community-level solutions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Social isolation, loneliness epidemics, and community-level solutions* (verified via 10-item post-reading MCQ).
+  - **Part 09: Third places (Oldenburg): cafes, libraries, parks, mutual aid hubs**
+    - *Topics:* Third places (Oldenburg); Applied & methodological implications of third places (oldenburg)
+    - *Subtopics:* cafes; libraries; parks; mutual aid hubs
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Third places (Oldenburg): cafes, libraries, parks, mutual aid hubs* (verified via 10-item post-reading MCQ).
+  - **Part 10: Sense of community in virtual spaces, fandoms, and diasporas**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Sense of community in virtual spaces, fandoms, and diasporas; Empirical evidence, operationalization, and real-world application of Sense of community in virtual spaces, fandoms, and diasporas
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sense of community in virtual spaces, fandoms, and diasporas* (verified via 10-item post-reading MCQ).
+  - **Part 11: Gentrification, displacement, and loss of rooted community**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Gentrification, displacement, and loss of rooted community; Empirical evidence, operationalization, and real-world application of Gentrification, displacement, and loss of rooted community
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Gentrification, displacement, and loss of rooted community* (verified via 10-item post-reading MCQ).
+  - **Part 12: Multiple psychological senses of community across overlapping identities**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Multiple psychological senses of community across overlapping identities; Empirical evidence, operationalization, and real-world application of Multiple psychological senses of community across overlapping identities
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Multiple psychological senses of community across overlapping identities* (verified via 10-item post-reading MCQ).
+  - **Part 13: Civic participation, volunteering, and neighborhood associations**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Civic participation, volunteering, and neighborhood associations; Empirical evidence, operationalization, and real-world application of Civic participation, volunteering, and neighborhood associations
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Civic participation, volunteering, and neighborhood associations* (verified via 10-item post-reading MCQ).
+  - **Part 14: Building bridging capital across polarized racial or political divides**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Building bridging capital across polarized racial or political divides; Empirical evidence, operationalization, and real-world application of Building bridging capital across polarized racial or political divides
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Building bridging capital across polarized racial or political divides* (verified via 10-item post-reading MCQ).
+  - **Part 15: Restorative justice circles and community accountability**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Restorative justice circles and community accountability; Empirical evidence, operationalization, and real-world application of Restorative justice circles and community accountability
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Restorative justice circles and community accountability* (verified via 10-item post-reading MCQ).
+  - **Part 16: Evaluating community belonging interventions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Evaluating community belonging interventions; Empirical evidence, operationalization, and real-world application of Evaluating community belonging interventions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evaluating community belonging interventions* (verified via 10-item post-reading MCQ).
+  - **Part 17: Case analysis of a thriving mutual-aid or neighborhood hub**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Case analysis of a thriving mutual-aid or neighborhood hub; Empirical evidence, operationalization, and real-world application of Case analysis of a thriving mutual-aid or neighborhood hub
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Case analysis of a thriving mutual-aid or neighborhood hub* (verified via 10-item post-reading MCQ).
+
+### Unit 4: Stress, Coping, and Support in Community Contexts
+- **Stage & Progression:** Stage 1 (Foundations, Ecological Frameworks, and Sense of Community — Beginner / Foundations)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Stress, Coping, and Support in Community Contexts* within Community Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 3 and mastery of earlier Stage 1–1 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Stress, Coping, and Support in Community Contexts* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world community psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 3 (where applicable). Feeds directly into Unit 5.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Dohrenwend's ecological model of psychosocial stress and mediators**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Dohrenwend's ecological model of psychosocial stress and mediators; Empirical evidence, operationalization, and real-world application of Dohrenwend's ecological model of psychosocial stress and mediators
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Dohrenwend's ecological model of psychosocial stress and mediators* (verified via 10-item post-reading MCQ).
+  - **Part 02: Chronic community stressors: poverty, violence, housing instability, discrimination**
+    - *Topics:* Chronic community stressors; Applied & methodological implications of chronic community stressors
+    - *Subtopics:* poverty; violence; housing instability; discrimination
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Chronic community stressors: poverty, violence, housing instability, discrimination* (verified via 10-item post-reading MCQ).
+  - **Part 03: Disaster psychology: acute impact, heroic/honeymoon, disillusionment, reconstruction**
+    - *Topics:* Disaster psychology; Applied & methodological implications of disaster psychology
+    - *Subtopics:* acute impact; heroic/honeymoon; disillusionment; reconstruction
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Disaster psychology: acute impact, heroic/honeymoon, disillusionment, reconstruction* (verified via 10-item post-reading MCQ).
+  - **Part 04: Natural helpers, paraprofessionals, and lay community health workers**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Natural helpers, paraprofessionals, and lay community health workers; Empirical evidence, operationalization, and real-world application of Natural helpers, paraprofessionals, and lay community health workers
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Natural helpers, paraprofessionals, and lay community health workers* (verified via 10-item post-reading MCQ).
+  - **Part 05: Self-help and mutual-help organizations (e.g., AA, NAMI, peer recovery)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Self-help and mutual-help organizations (e.g., AA, NAMI, peer recovery); Empirical evidence, operationalization, and real-world application of Self-help and mutual-help organizations (e.g., AA, NAMI, peer recovery)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Self-help and mutual-help organizations (e.g., AA, NAMI, peer recovery)* (verified via 10-item post-reading MCQ).
+  - **Part 06: Helper-therapy principle (Riessman): helping others heals the helper**
+    - *Topics:* Helper-therapy principle (Riessman); Applied & methodological implications of helper-therapy principle (riessman)
+    - *Subtopics:* helping others heals the helper; Empirical evidence and boundary conditions of helper-therapy principle (riessman)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Helper-therapy principle (Riessman): helping others heals the helper* (verified via 10-item post-reading MCQ).
+  - **Part 07: Social support networks vs formal professional services**
+    - *Topics:* Conceptual definition and assumptions of Social support networks; Conceptual definition and assumptions of formal professional services; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Social support networks; Core mechanisms of formal professional services; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Social support networks vs formal professional services* (verified via 10-item post-reading MCQ).
+  - **Part 08: Cultural coping resources: extended kinship, faith communities, elders**
+    - *Topics:* Cultural coping resources; Applied & methodological implications of cultural coping resources
+    - *Subtopics:* extended kinship; faith communities; elders
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cultural coping resources: extended kinship, faith communities, elders* (verified via 10-item post-reading MCQ).
+  - **Part 09: Community resilience: adaptive capacities beyond individual grit**
+    - *Topics:* Community resilience; Applied & methodological implications of community resilience
+    - *Subtopics:* adaptive capacities beyond individual grit; Empirical evidence and boundary conditions of community resilience
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Community resilience: adaptive capacities beyond individual grit* (verified via 10-item post-reading MCQ).
+  - **Part 10: Collective trauma and historical/intergenerational trauma healing**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Collective trauma and historical/intergenerational trauma healing; Empirical evidence, operationalization, and real-world application of Collective trauma and historical/intergenerational trauma healing
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Collective trauma and historical/intergenerational trauma healing* (verified via 10-item post-reading MCQ).
+  - **Part 11: Addressing mental health stigma through community contact campaigns**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Addressing mental health stigma through community contact campaigns; Empirical evidence, operationalization, and real-world application of Addressing mental health stigma through community contact campaigns
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Addressing mental health stigma through community contact campaigns* (verified via 10-item post-reading MCQ).
+  - **Part 12: Psychological First Aid (PFA) and community-led disaster recovery**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Psychological First Aid (PFA) and community-led disaster recovery; Empirical evidence, operationalization, and real-world application of Psychological First Aid (PFA) and community-led disaster recovery
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Psychological First Aid (PFA) and community-led disaster recovery* (verified via 10-item post-reading MCQ).
+  - **Part 13: Housing First model vs staircase abstinence-contingent housing**
+    - *Topics:* Conceptual definition and assumptions of Housing First model; Conceptual definition and assumptions of staircase abstinence-contingent housing; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Housing First model; Core mechanisms of staircase abstinence-contingent housing; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Housing First model vs staircase abstinence-contingent housing* (verified via 10-item post-reading MCQ).
+  - **Part 14: School-community partnerships for trauma-sensitive classrooms**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of School-community partnerships for trauma-sensitive classrooms; Empirical evidence, operationalization, and real-world application of School-community partnerships for trauma-sensitive classrooms
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *School-community partnerships for trauma-sensitive classrooms* (verified via 10-item post-reading MCQ).
+  - **Part 15: Preventing burnout among grassroots activists and community organizers**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Preventing burnout among grassroots activists and community organizers; Empirical evidence, operationalization, and real-world application of Preventing burnout among grassroots activists and community organizers
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Preventing burnout among grassroots activists and community organizers* (verified via 10-item post-reading MCQ).
+  - **Part 16: Mapping formal and informal support ecosystems in a local area**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Mapping formal and informal support ecosystems in a local area; Empirical evidence, operationalization, and real-world application of Mapping formal and informal support ecosystems in a local area
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mapping formal and informal support ecosystems in a local area* (verified via 10-item post-reading MCQ).
+  - **Part 17: Evaluating mutual-aid group effectiveness**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Evaluating mutual-aid group effectiveness; Empirical evidence, operationalization, and real-world application of Evaluating mutual-aid group effectiveness
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evaluating mutual-aid group effectiveness* (verified via 10-item post-reading MCQ).
+
+### Unit 5: Human Diversity, Culture, and Power in Communities
+- **Stage & Progression:** Stage 1 (Foundations, Ecological Frameworks, and Sense of Community — Beginner / Foundations)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Human Diversity, Culture, and Power in Communities* within Community Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 4 and mastery of earlier Stage 1–1 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Human Diversity, Culture, and Power in Communities* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world community psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 4 (where applicable). Feeds directly into Unit 6.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Moving from 'tolerance' to structural equity and cultural humility**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Moving from 'tolerance' to structural equity and cultural humility; Empirical evidence, operationalization, and real-world application of Moving from 'tolerance' to structural equity and cultural humility
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Moving from 'tolerance' to structural equity and cultural humility* (verified via 10-item post-reading MCQ).
+  - **Part 02: Intersectionality (Crenshaw) in community access and vulnerability**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Intersectionality (Crenshaw) in community access and vulnerability; Empirical evidence, operationalization, and real-world application of Intersectionality (Crenshaw) in community access and vulnerability
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Intersectionality (Crenshaw) in community access and vulnerability* (verified via 10-item post-reading MCQ).
+  - **Part 03: Power dynamics: visible, hidden, and invisible power (Lukes / Gaventa)**
+    - *Topics:* Power dynamics; Applied & methodological implications of power dynamics
+    - *Subtopics:* visible; hidden; invisible power (Lukes / Gaventa)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Power dynamics: visible, hidden, and invisible power (Lukes / Gaventa)* (verified via 10-item post-reading MCQ).
+  - **Part 04: Privilege, oppression, and internalized oppression in community settings**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Privilege, oppression, and internalized oppression in community settings; Empirical evidence, operationalization, and real-world application of Privilege, oppression, and internalized oppression in community settings
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Privilege, oppression, and internalized oppression in community settings* (verified via 10-item post-reading MCQ).
+  - **Part 05: Racialized spatial segregation, redlining, and health disparities**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Racialized spatial segregation, redlining, and health disparities; Empirical evidence, operationalization, and real-world application of Racialized spatial segregation, redlining, and health disparities
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Racialized spatial segregation, redlining, and health disparities* (verified via 10-item post-reading MCQ).
+  - **Part 06: Immigration, acculturation contexts, and sanctuary community networks**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Immigration, acculturation contexts, and sanctuary community networks; Empirical evidence, operationalization, and real-world application of Immigration, acculturation contexts, and sanctuary community networks
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Immigration, acculturation contexts, and sanctuary community networks* (verified via 10-item post-reading MCQ).
+  - **Part 07: Disability justice and universal design in civic participation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Disability justice and universal design in civic participation; Empirical evidence, operationalization, and real-world application of Disability justice and universal design in civic participation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Disability justice and universal design in civic participation* (verified via 10-item post-reading MCQ).
+  - **Part 08: LGBTQ+ community spaces, chosen family, and policy advocacy**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of LGBTQ+ community spaces, chosen family, and policy advocacy; Empirical evidence, operationalization, and real-world application of LGBTQ+ community spaces, chosen family, and policy advocacy
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *LGBTQ+ community spaces, chosen family, and policy advocacy* (verified via 10-item post-reading MCQ).
+  - **Part 09: Rural vs urban community psychology challenges and strengths**
+    - *Topics:* Conceptual definition and assumptions of Rural; Conceptual definition and assumptions of urban community psychology challenges and strengths; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Rural; Core mechanisms of urban community psychology challenges and strengths; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Rural vs urban community psychology challenges and strengths* (verified via 10-item post-reading MCQ).
+  - **Part 10: Indigenous sovereignty, land-based healing, and community self-determination**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Indigenous sovereignty, land-based healing, and community self-determination; Empirical evidence, operationalization, and real-world application of Indigenous sovereignty, land-based healing, and community self-determination
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Indigenous sovereignty, land-based healing, and community self-determination* (verified via 10-item post-reading MCQ).
+  - **Part 11: Language justice and multilingual participatory spaces**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Language justice and multilingual participatory spaces; Empirical evidence, operationalization, and real-world application of Language justice and multilingual participatory spaces
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Language justice and multilingual participatory spaces* (verified via 10-item post-reading MCQ).
+  - **Part 12: Age-friendly communities countering youth marginalization and elder isolation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Age-friendly communities countering youth marginalization and elder isolation; Empirical evidence, operationalization, and real-world application of Age-friendly communities countering youth marginalization and elder isolation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Age-friendly communities countering youth marginalization and elder isolation* (verified via 10-item post-reading MCQ).
+  - **Part 13: Addressing horizontal conflict within oppressed communities**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Addressing horizontal conflict within oppressed communities; Empirical evidence, operationalization, and real-world application of Addressing horizontal conflict within oppressed communities
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Addressing horizontal conflict within oppressed communities* (verified via 10-item post-reading MCQ).
+  - **Part 14: Allyship, co-conspiratorship, and accountable partnership norms**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Allyship, co-conspiratorship, and accountable partnership norms; Empirical evidence, operationalization, and real-world application of Allyship, co-conspiratorship, and accountable partnership norms
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Allyship, co-conspiratorship, and accountable partnership norms* (verified via 10-item post-reading MCQ).
+  - **Part 15: Critiquing 'colorblind' universal community programs**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Critiquing 'colorblind' universal community programs; Empirical evidence, operationalization, and real-world application of Critiquing 'colorblind' universal community programs
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Critiquing 'colorblind' universal community programs* (verified via 10-item post-reading MCQ).
+  - **Part 16: Conducting a community power and equity audit**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Conducting a community power and equity audit; Empirical evidence, operationalization, and real-world application of Conducting a community power and equity audit
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Conducting a community power and equity audit* (verified via 10-item post-reading MCQ).
+  - **Part 17: Centering lived experience as authoritative expertise**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Centering lived experience as authoritative expertise; Empirical evidence, operationalization, and real-world application of Centering lived experience as authoritative expertise
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Centering lived experience as authoritative expertise* (verified via 10-item post-reading MCQ).
+
+### Unit 6: Prevention Science and Health Promotion
+- **Stage & Progression:** Stage 2 (Prevention Science, Empowerment, and Participatory Research — Beginner to intermediate / Conceptual Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Prevention Science and Health Promotion* within Community Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 5 and mastery of earlier Stage 1–2 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Prevention Science and Health Promotion* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world community psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 5 (where applicable). Feeds directly into Unit 7.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Caplan's primary, secondary, and tertiary prevention distinctions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Caplan's primary, secondary, and tertiary prevention distinctions; Empirical evidence, operationalization, and real-world application of Caplan's primary, secondary, and tertiary prevention distinctions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Caplan's primary, secondary, and tertiary prevention distinctions* (verified via 10-item post-reading MCQ).
+  - **Part 02: Gordon/IOM taxonomy: universal, selective, indicated preventive interventions**
+    - *Topics:* Gordon/IOM taxonomy; Applied & methodological implications of gordon/iom taxonomy
+    - *Subtopics:* universal; selective; indicated preventive interventions
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Gordon/IOM taxonomy: universal, selective, indicated preventive interventions* (verified via 10-item post-reading MCQ).
+  - **Part 03: Risk factors, protective factors, and developmental cascades**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Risk factors, protective factors, and developmental cascades; Empirical evidence, operationalization, and real-world application of Risk factors, protective factors, and developmental cascades
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Risk factors, protective factors, and developmental cascades* (verified via 10-item post-reading MCQ).
+  - **Part 04: Albee's incidence formula: (Organic + Stress + Exploitation) / (Coping + Self-esteem + Support)**
+    - *Topics:* Albee's incidence formula; Applied & methodological implications of albee's incidence formula
+    - *Subtopics:* (Organic + Stress + Exploitation) / (Coping + Self-esteem + Support); Empirical evidence and boundary conditions of albee's incidence formula
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Albee's incidence formula: (Organic + Stress + Exploitation) / (Coping + Self-esteem + Support)* (verified via 10-item post-reading MCQ).
+  - **Part 05: Upstream structural prevention vs downstream clinical crisis care**
+    - *Topics:* Conceptual definition and assumptions of Upstream structural prevention; Conceptual definition and assumptions of downstream clinical crisis care; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Upstream structural prevention; Core mechanisms of downstream clinical crisis care; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Upstream structural prevention vs downstream clinical crisis care* (verified via 10-item post-reading MCQ).
+  - **Part 06: Early childhood prevention: Nurse-Family Partnership, Perry Preschool, Head Start**
+    - *Topics:* Early childhood prevention; Applied & methodological implications of early childhood prevention
+    - *Subtopics:* Nurse-Family Partnership; Perry Preschool; Head Start
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Early childhood prevention: Nurse-Family Partnership, Perry Preschool, Head Start* (verified via 10-item post-reading MCQ).
+  - **Part 07: School-based prevention: LifeSkills Training, Good Behavior Game, SEL**
+    - *Topics:* School-based prevention; Applied & methodological implications of school-based prevention
+    - *Subtopics:* LifeSkills Training; Good Behavior Game; SEL
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *School-based prevention: LifeSkills Training, Good Behavior Game, SEL* (verified via 10-item post-reading MCQ).
+  - **Part 08: Preventing youth violence, substance use, and adolescent depression**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Preventing youth violence, substance use, and adolescent depression; Empirical evidence, operationalization, and real-world application of Preventing youth violence, substance use, and adolescent depression
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Preventing youth violence, substance use, and adolescent depression* (verified via 10-item post-reading MCQ).
+  - **Part 09: Suicide prevention at community level: lethal means safety, crisis lines, gatekeepers**
+    - *Topics:* Suicide prevention at community level; Applied & methodological implications of suicide prevention at community level
+    - *Subtopics:* lethal means safety; crisis lines; gatekeepers
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Suicide prevention at community level: lethal means safety, crisis lines, gatekeepers* (verified via 10-item post-reading MCQ).
+  - **Part 10: Iatrogenic risks in prevention (e.g., deviancy training in high-risk peer groups)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Iatrogenic risks in prevention (e.g., deviancy training in high-risk peer groups); Empirical evidence, operationalization, and real-world application of Iatrogenic risks in prevention (e.g., deviancy training in high-risk peer groups)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Iatrogenic risks in prevention (e.g., deviancy training in high-risk peer groups)* (verified via 10-item post-reading MCQ).
+  - **Part 11: Scared Straight and DARE: why intuitive programs failed empirically**
+    - *Topics:* Scared Straight and DARE; Applied & methodological implications of scared straight and dare
+    - *Subtopics:* why intuitive programs failed empirically; Empirical evidence and boundary conditions of scared straight and dare
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Scared Straight and DARE: why intuitive programs failed empirically* (verified via 10-item post-reading MCQ).
+  - **Part 12: Cost-benefit and return-on-investment (ROI) of prevention (Heckman curve)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cost-benefit and return-on-investment (ROI) of prevention (Heckman curve); Empirical evidence, operationalization, and real-world application of Cost-benefit and return-on-investment (ROI) of prevention (Heckman curve)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cost-benefit and return-on-investment (ROI) of prevention (Heckman curve)* (verified via 10-item post-reading MCQ).
+  - **Part 13: Fidelity vs cultural/local adaptation in scaling prevention programs**
+    - *Topics:* Conceptual definition and assumptions of Fidelity; Conceptual definition and assumptions of cultural/local adaptation in scaling prevention programs; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Fidelity; Core mechanisms of cultural/local adaptation in scaling prevention programs; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Fidelity vs cultural/local adaptation in scaling prevention programs* (verified via 10-item post-reading MCQ).
+  - **Part 14: Systems-level prevention: living wage, paid leave, eviction prevention**
+    - *Topics:* Systems-level prevention; Applied & methodological implications of systems-level prevention
+    - *Subtopics:* living wage; paid leave; eviction prevention
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Systems-level prevention: living wage, paid leave, eviction prevention* (verified via 10-item post-reading MCQ).
+  - **Part 15: Evaluating prevention trials with cluster-randomized designs**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Evaluating prevention trials with cluster-randomized designs; Empirical evidence, operationalization, and real-world application of Evaluating prevention trials with cluster-randomized designs
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evaluating prevention trials with cluster-randomized designs* (verified via 10-item post-reading MCQ).
+  - **Part 16: Sustaining prevention programs after grant funding ends**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Sustaining prevention programs after grant funding ends; Empirical evidence, operationalization, and real-world application of Sustaining prevention programs after grant funding ends
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sustaining prevention programs after grant funding ends* (verified via 10-item post-reading MCQ).
+  - **Part 17: Designing a multi-level community prevention matrix**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Designing a multi-level community prevention matrix; Empirical evidence, operationalization, and real-world application of Designing a multi-level community prevention matrix
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Designing a multi-level community prevention matrix* (verified via 10-item post-reading MCQ).
+
+### Unit 7: Empowerment Theory and Citizen Participation
+- **Stage & Progression:** Stage 2 (Prevention Science, Empowerment, and Participatory Research — Beginner to intermediate / Conceptual Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Empowerment Theory and Citizen Participation* within Community Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 6 and mastery of earlier Stage 1–2 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Empowerment Theory and Citizen Participation* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world community psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 6 (where applicable). Feeds directly into Unit 8.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Julian Rappaport's empowerment framework: process and outcome**
+    - *Topics:* Julian Rappaport's empowerment framework; Applied & methodological implications of julian rappaport's empowerment framework
+    - *Subtopics:* process; outcome
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Julian Rappaport's empowerment framework: process and outcome* (verified via 10-item post-reading MCQ).
+  - **Part 02: Zimmerman's nomological network: intrapersonal, interactional, behavioral empowerment**
+    - *Topics:* Zimmerman's nomological network; Applied & methodological implications of zimmerman's nomological network
+    - *Subtopics:* intrapersonal; interactional; behavioral empowerment
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Zimmerman's nomological network: intrapersonal, interactional, behavioral empowerment* (verified via 10-item post-reading MCQ).
+  - **Part 03: Levels of empowerment: individual, organizational, and community**
+    - *Topics:* Levels of empowerment; Applied & methodological implications of levels of empowerment
+    - *Subtopics:* individual; organizational; community
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Levels of empowerment: individual, organizational, and community* (verified via 10-item post-reading MCQ).
+  - **Part 04: Distinguishing genuine empowerment from mere self-efficacy or tokenism**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Distinguishing genuine empowerment from mere self-efficacy or tokenism; Empirical evidence, operationalization, and real-world application of Distinguishing genuine empowerment from mere self-efficacy or tokenism
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Distinguishing genuine empowerment from mere self-efficacy or tokenism* (verified via 10-item post-reading MCQ).
+  - **Part 05: Arnstein's Ladder of Citizen Participation (manipulation to citizen control)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Arnstein's Ladder of Citizen Participation (manipulation to citizen control); Empirical evidence, operationalization, and real-world application of Arnstein's Ladder of Citizen Participation (manipulation to citizen control)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Arnstein's Ladder of Citizen Participation (manipulation to citizen control)* (verified via 10-item post-reading MCQ).
+  - **Part 06: Participatory budgeting and deliberative community assemblies**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Participatory budgeting and deliberative community assemblies; Empirical evidence, operationalization, and real-world application of Participatory budgeting and deliberative community assemblies
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Participatory budgeting and deliberative community assemblies* (verified via 10-item post-reading MCQ).
+  - **Part 07: Psychopolitical validity (Prilleltensky): epistemic vs transformational**
+    - *Topics:* Psychopolitical validity (Prilleltensky); Applied & methodological implications of psychopolitical validity (prilleltensky)
+    - *Subtopics:* epistemic; transformational
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Psychopolitical validity (Prilleltensky): epistemic vs transformational* (verified via 10-item post-reading MCQ).
+  - **Part 08: Empowering community settings: shared leadership, belief system, opportunity roles**
+    - *Topics:* Empowering community settings; Applied & methodological implications of empowering community settings
+    - *Subtopics:* shared leadership; belief system; opportunity roles
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Empowering community settings: shared leadership, belief system, opportunity roles* (verified via 10-item post-reading MCQ).
+  - **Part 09: Youth-adult partnerships and Youth Participatory Action Research (YPAR)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Youth-adult partnerships and Youth Participatory Action Research (YPAR); Empirical evidence, operationalization, and real-world application of Youth-adult partnerships and Youth Participatory Action Research (YPAR)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Youth-adult partnerships and Youth Participatory Action Research (YPAR)* (verified via 10-item post-reading MCQ).
+  - **Part 10: Peer-led mental health recovery and consumer-operated services**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Peer-led mental health recovery and consumer-operated services; Empirical evidence, operationalization, and real-world application of Peer-led mental health recovery and consumer-operated services
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Peer-led mental health recovery and consumer-operated services* (verified via 10-item post-reading MCQ).
+  - **Part 11: Avoiding co-optation when institutions adopt 'empowerment' rhetoric**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Avoiding co-optation when institutions adopt 'empowerment' rhetoric; Empirical evidence, operationalization, and real-world application of Avoiding co-optation when institutions adopt 'empowerment' rhetoric
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Avoiding co-optation when institutions adopt 'empowerment' rhetoric* (verified via 10-item post-reading MCQ).
+  - **Part 12: Capacity building: leadership pipelines, grant skills, governance**
+    - *Topics:* Capacity building; Applied & methodological implications of capacity building
+    - *Subtopics:* leadership pipelines; grant skills; governance
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Capacity building: leadership pipelines, grant skills, governance* (verified via 10-item post-reading MCQ).
+  - **Part 13: Collective action frames and mobilizing community participation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Collective action frames and mobilizing community participation; Empirical evidence, operationalization, and real-world application of Collective action frames and mobilizing community participation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Collective action frames and mobilizing community participation* (verified via 10-item post-reading MCQ).
+  - **Part 14: Addressing participation fatigue in over-researched neighborhoods**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Addressing participation fatigue in over-researched neighborhoods; Empirical evidence, operationalization, and real-world application of Addressing participation fatigue in over-researched neighborhoods
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Addressing participation fatigue in over-researched neighborhoods* (verified via 10-item post-reading MCQ).
+  - **Part 15: Measuring psychological and structural empowerment**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Measuring psychological and structural empowerment; Empirical evidence, operationalization, and real-world application of Measuring psychological and structural empowerment
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Measuring psychological and structural empowerment* (verified via 10-item post-reading MCQ).
+  - **Part 16: Case study: tenant unions and participatory housing governance**
+    - *Topics:* Case study; Applied & methodological implications of case study
+    - *Subtopics:* tenant unions; participatory housing governance
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Case study: tenant unions and participatory housing governance* (verified via 10-item post-reading MCQ).
+  - **Part 17: Designing an authentic citizen-participation structure**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Designing an authentic citizen-participation structure; Empirical evidence, operationalization, and real-world application of Designing an authentic citizen-participation structure
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Designing an authentic citizen-participation structure* (verified via 10-item post-reading MCQ).
+
+### Unit 8: Community-Based Participatory Research (CBPR) and Action Research
+- **Stage & Progression:** Stage 2 (Prevention Science, Empowerment, and Participatory Research — Beginner to intermediate / Conceptual Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Community-Based Participatory Research (CBPR) and Action Research* within Community Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 7 and mastery of earlier Stage 1–2 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Community-Based Participatory Research (CBPR) and Action Research* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world community psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 7 (where applicable). Feeds directly into Unit 9.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Kurt Lewin's action research spiral: plan, act, observe, reflect**
+    - *Topics:* Kurt Lewin's action research spiral; Applied & methodological implications of kurt lewin's action research spiral
+    - *Subtopics:* plan; act; observe; reflect
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Kurt Lewin's action research spiral: plan, act, observe, reflect* (verified via 10-item post-reading MCQ).
+  - **Part 02: Israel et al.'s nine principles of CBPR**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Israel et al.'s nine principles of CBPR; Empirical evidence, operationalization, and real-world application of Israel et al.'s nine principles of CBPR
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Israel et al.'s nine principles of CBPR* (verified via 10-item post-reading MCQ).
+  - **Part 03: Shifting from 'research ON' to 'research WITH' communities**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Shifting from 'research ON' to 'research WITH' communities; Empirical evidence, operationalization, and real-world application of Shifting from 'research ON' to 'research WITH' communities
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Shifting from 'research ON' to 'research WITH' communities* (verified via 10-item post-reading MCQ).
+  - **Part 04: Equitable partnerships: co-governance, shared budgets, co-authorship**
+    - *Topics:* Equitable partnerships; Applied & methodological implications of equitable partnerships
+    - *Subtopics:* co-governance; shared budgets; co-authorship
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Equitable partnerships: co-governance, shared budgets, co-authorship* (verified via 10-item post-reading MCQ).
+  - **Part 05: Building trust and repairing historical university-community harm**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Building trust and repairing historical university-community harm; Empirical evidence, operationalization, and real-world application of Building trust and repairing historical university-community harm
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Building trust and repairing historical university-community harm* (verified via 10-item post-reading MCQ).
+  - **Part 06: Participatory needs and asset assessment (Asset-Based Community Development, ABCD)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Participatory needs and asset assessment (Asset-Based Community Development, ABCD); Empirical evidence, operationalization, and real-world application of Participatory needs and asset assessment (Asset-Based Community Development, ABCD)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Participatory needs and asset assessment (Asset-Based Community Development, ABCD)* (verified via 10-item post-reading MCQ).
+  - **Part 07: Photovoice (Wang & Burris): visual storytelling for policy advocacy**
+    - *Topics:* Photovoice (Wang & Burris); Applied & methodological implications of photovoice (wang & burris)
+    - *Subtopics:* visual storytelling for policy advocacy; Empirical evidence and boundary conditions of photovoice (wang & burris)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Photovoice (Wang & Burris): visual storytelling for policy advocacy* (verified via 10-item post-reading MCQ).
+  - **Part 08: Digital storytelling, community theater, and participatory mapping**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Digital storytelling, community theater, and participatory mapping; Empirical evidence, operationalization, and real-world application of Digital storytelling, community theater, and participatory mapping
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Digital storytelling, community theater, and participatory mapping* (verified via 10-item post-reading MCQ).
+  - **Part 09: Mixed-methods designs in community research (concurrent, sequential)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Mixed-methods designs in community research (concurrent, sequential); Empirical evidence, operationalization, and real-world application of Mixed-methods designs in community research (concurrent, sequential)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mixed-methods designs in community research (concurrent, sequential)* (verified via 10-item post-reading MCQ).
+  - **Part 10: Qualitative methods: focus groups, key informant interviews, ethnography**
+    - *Topics:* Qualitative methods; Applied & methodological implications of qualitative methods
+    - *Subtopics:* focus groups; key informant interviews; ethnography
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Qualitative methods: focus groups, key informant interviews, ethnography* (verified via 10-item post-reading MCQ).
+  - **Part 11: Quantitative community surveys, social network analysis, and archival GIS**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Quantitative community surveys, social network analysis, and archival GIS; Empirical evidence, operationalization, and real-world application of Quantitative community surveys, social network analysis, and archival GIS
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Quantitative community surveys, social network analysis, and archival GIS* (verified via 10-item post-reading MCQ).
+  - **Part 12: Data sovereignty, OCAP principles (Ownership, Control, Access, Possession)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Data sovereignty, OCAP principles (Ownership, Control, Access, Possession); Empirical evidence, operationalization, and real-world application of Data sovereignty, OCAP principles (Ownership, Control, Access, Possession)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Data sovereignty, OCAP principles (Ownership, Control, Access, Possession)* (verified via 10-item post-reading MCQ).
+  - **Part 13: IRB challenges in participatory and emergent community research**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of IRB challenges in participatory and emergent community research; Empirical evidence, operationalization, and real-world application of IRB challenges in participatory and emergent community research
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *IRB challenges in participatory and emergent community research* (verified via 10-item post-reading MCQ).
+  - **Part 14: Disseminating findings back to communities before academic journals**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Disseminating findings back to communities before academic journals; Empirical evidence, operationalization, and real-world application of Disseminating findings back to communities before academic journals
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Disseminating findings back to communities before academic journals* (verified via 10-item post-reading MCQ).
+  - **Part 15: Evaluating partnership synergy and power sharing**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Evaluating partnership synergy and power sharing; Empirical evidence, operationalization, and real-world application of Evaluating partnership synergy and power sharing
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evaluating partnership synergy and power sharing* (verified via 10-item post-reading MCQ).
+  - **Part 16: Navigating conflicts over negative or sensitive community findings**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Navigating conflicts over negative or sensitive community findings; Empirical evidence, operationalization, and real-world application of Navigating conflicts over negative or sensitive community findings
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Navigating conflicts over negative or sensitive community findings* (verified via 10-item post-reading MCQ).
+  - **Part 17: Drafting a CBPR Memorandum of Understanding (MOU)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Drafting a CBPR Memorandum of Understanding (MOU); Empirical evidence, operationalization, and real-world application of Drafting a CBPR Memorandum of Understanding (MOU)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Drafting a CBPR Memorandum of Understanding (MOU)* (verified via 10-item post-reading MCQ).
+
+### Unit 9: Program Evaluation and Implementation in Community Settings
+- **Stage & Progression:** Stage 2 (Prevention Science, Empowerment, and Participatory Research — Beginner to intermediate / Conceptual Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Program Evaluation and Implementation in Community Settings* within Community Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 8 and mastery of earlier Stage 1–2 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Program Evaluation and Implementation in Community Settings* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world community psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 8 (where applicable). Feeds directly into Unit 10.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Distinguishing basic research from formative and summative program evaluation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Distinguishing basic research from formative and summative program evaluation; Empirical evidence, operationalization, and real-world application of Distinguishing basic research from formative and summative program evaluation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Distinguishing basic research from formative and summative program evaluation* (verified via 10-item post-reading MCQ).
+  - **Part 02: Theory of Change (ToC) and Logic Models (inputs, activities, outputs, outcomes)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Theory of Change (ToC) and Logic Models (inputs, activities, outputs, outcomes); Empirical evidence, operationalization, and real-world application of Theory of Change (ToC) and Logic Models (inputs, activities, outputs, outcomes)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Theory of Change (ToC) and Logic Models (inputs, activities, outputs, outcomes)* (verified via 10-item post-reading MCQ).
+  - **Part 03: Evaluability assessment and stakeholder engagement**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Evaluability assessment and stakeholder engagement; Empirical evidence, operationalization, and real-world application of Evaluability assessment and stakeholder engagement
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evaluability assessment and stakeholder engagement* (verified via 10-item post-reading MCQ).
+  - **Part 04: Process evaluation: reach, dosage, fidelity, participant satisfaction**
+    - *Topics:* Process evaluation; Applied & methodological implications of process evaluation
+    - *Subtopics:* reach; dosage; fidelity; participant satisfaction
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Process evaluation: reach, dosage, fidelity, participant satisfaction* (verified via 10-item post-reading MCQ).
+  - **Part 05: Outcome and impact evaluation without always having RCT randomization**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Outcome and impact evaluation without always having RCT randomization; Empirical evidence, operationalization, and real-world application of Outcome and impact evaluation without always having RCT randomization
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Outcome and impact evaluation without always having RCT randomization* (verified via 10-item post-reading MCQ).
+  - **Part 06: Quasi-experimental designs: non-equivalent control, regression discontinuity, ITS**
+    - *Topics:* Quasi-experimental designs; Applied & methodological implications of quasi-experimental designs
+    - *Subtopics:* non-equivalent control; regression discontinuity; ITS
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Quasi-experimental designs: non-equivalent control, regression discontinuity, ITS* (verified via 10-item post-reading MCQ).
+  - **Part 07: Utilization-Focused Evaluation (Patton): designing for real decision-makers**
+    - *Topics:* Utilization-Focused Evaluation (Patton); Applied & methodological implications of utilization-focused evaluation (patton)
+    - *Subtopics:* designing for real decision-makers; Empirical evidence and boundary conditions of utilization-focused evaluation (patton)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Utilization-Focused Evaluation (Patton): designing for real decision-makers* (verified via 10-item post-reading MCQ).
+  - **Part 08: Empowerment Evaluation (Fetterman) and Culturally Responsive Evaluation (CRE)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Empowerment Evaluation (Fetterman) and Culturally Responsive Evaluation (CRE); Empirical evidence, operationalization, and real-world application of Empowerment Evaluation (Fetterman) and Culturally Responsive Evaluation (CRE)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Empowerment Evaluation (Fetterman) and Culturally Responsive Evaluation (CRE)* (verified via 10-item post-reading MCQ).
+  - **Part 09: Interactive Systems Framework (ISF) for dissemination and implementation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Interactive Systems Framework (ISF) for dissemination and implementation; Empirical evidence, operationalization, and real-world application of Interactive Systems Framework (ISF) for dissemination and implementation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Interactive Systems Framework (ISF) for dissemination and implementation* (verified via 10-item post-reading MCQ).
+  - **Part 10: Getting To Outcomes (GTO) 10-step accountability model**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Getting To Outcomes (GTO) 10-step accountability model; Empirical evidence, operationalization, and real-world application of Getting To Outcomes (GTO) 10-step accountability model
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Getting To Outcomes (GTO) 10-step accountability model* (verified via 10-item post-reading MCQ).
+  - **Part 11: Evaluating coalitions, networks, and multi-agency collaboratives**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Evaluating coalitions, networks, and multi-agency collaboratives; Empirical evidence, operationalization, and real-world application of Evaluating coalitions, networks, and multi-agency collaboratives
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evaluating coalitions, networks, and multi-agency collaboratives* (verified via 10-item post-reading MCQ).
+  - **Part 12: Cost-effectiveness and social return on investment (SROI)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cost-effectiveness and social return on investment (SROI); Empirical evidence, operationalization, and real-world application of Cost-effectiveness and social return on investment (SROI)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cost-effectiveness and social return on investment (SROI)* (verified via 10-item post-reading MCQ).
+  - **Part 13: Handling messy real-world data, attrition, and shifting program goals**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Handling messy real-world data, attrition, and shifting program goals; Empirical evidence, operationalization, and real-world application of Handling messy real-world data, attrition, and shifting program goals
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Handling messy real-world data, attrition, and shifting program goals* (verified via 10-item post-reading MCQ).
+  - **Part 14: Communicating evaluation findings via data walks and visual briefs**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Communicating evaluation findings via data walks and visual briefs; Empirical evidence, operationalization, and real-world application of Communicating evaluation findings via data walks and visual briefs
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Communicating evaluation findings via data walks and visual briefs* (verified via 10-item post-reading MCQ).
+  - **Part 15: Ethical tensions: evaluator independence vs funding pressure**
+    - *Topics:* Ethical tensions; Applied & methodological implications of ethical tensions
+    - *Subtopics:* evaluator independence; funding pressure
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ethical tensions: evaluator independence vs funding pressure* (verified via 10-item post-reading MCQ).
+  - **Part 16: Building internal evaluation capacity within nonprofits**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Building internal evaluation capacity within nonprofits; Empirical evidence, operationalization, and real-world application of Building internal evaluation capacity within nonprofits
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Building internal evaluation capacity within nonprofits* (verified via 10-item post-reading MCQ).
+  - **Part 17: Designing a complete Logic Model and evaluation matrix**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Designing a complete Logic Model and evaluation matrix; Empirical evidence, operationalization, and real-world application of Designing a complete Logic Model and evaluation matrix
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Designing a complete Logic Model and evaluation matrix* (verified via 10-item post-reading MCQ).
+
+### Unit 10: Community Organizing, Coalitions, and Social Change
+- **Stage & Progression:** Stage 2 (Prevention Science, Empowerment, and Participatory Research — Beginner to intermediate / Conceptual Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Community Organizing, Coalitions, and Social Change* within Community Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 9 and mastery of earlier Stage 1–2 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Community Organizing, Coalitions, and Social Change* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world community psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 9 (where applicable). Feeds directly into Unit 11.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Saul Alinsky's conflict organizing vs consensus community building**
+    - *Topics:* Conceptual definition and assumptions of Saul Alinsky's conflict organizing; Conceptual definition and assumptions of consensus community building; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Saul Alinsky's conflict organizing; Core mechanisms of consensus community building; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Saul Alinsky's conflict organizing vs consensus community building* (verified via 10-item post-reading MCQ).
+  - **Part 02: Relational organizing, base-building, and house meetings**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Relational organizing, base-building, and house meetings; Empirical evidence, operationalization, and real-world application of Relational organizing, base-building, and house meetings
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Relational organizing, base-building, and house meetings* (verified via 10-item post-reading MCQ).
+  - **Part 03: Community coalitions (Butterfoss & Kegler): formation, maintenance, institutionalization**
+    - *Topics:* Community coalitions (Butterfoss & Kegler); Applied & methodological implications of community coalitions (butterfoss & kegler)
+    - *Subtopics:* formation; maintenance; institutionalization
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Community coalitions (Butterfoss & Kegler): formation, maintenance, institutionalization* (verified via 10-item post-reading MCQ).
+  - **Part 04: Collective Impact framework: common agenda, shared measurement, backbone org**
+    - *Topics:* Collective Impact framework; Applied & methodological implications of collective impact framework
+    - *Subtopics:* common agenda; shared measurement; backbone org
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Collective Impact framework: common agenda, shared measurement, backbone org* (verified via 10-item post-reading MCQ).
+  - **Part 05: Critiques of Collective Impact: top-down philanthropy vs grassroots power**
+    - *Topics:* Critiques of Collective Impact; Applied & methodological implications of critiques of collective impact
+    - *Subtopics:* top-down philanthropy; grassroots power
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Critiques of Collective Impact: top-down philanthropy vs grassroots power* (verified via 10-item post-reading MCQ).
+  - **Part 06: Social movement psychology: collective identity, moral outrage, efficacy**
+    - *Topics:* Social movement psychology; Applied & methodological implications of social movement psychology
+    - *Subtopics:* collective identity; moral outrage; efficacy
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Social movement psychology: collective identity, moral outrage, efficacy* (verified via 10-item post-reading MCQ).
+  - **Part 07: Nonviolent direct action, strikes, boycotts, and digital mobilization**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Nonviolent direct action, strikes, boycotts, and digital mobilization; Empirical evidence, operationalization, and real-world application of Nonviolent direct action, strikes, boycotts, and digital mobilization
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Nonviolent direct action, strikes, boycotts, and digital mobilization* (verified via 10-item post-reading MCQ).
+  - **Part 08: Coalition conflict, burnout, and sustaining momentum over years**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Coalition conflict, burnout, and sustaining momentum over years; Empirical evidence, operationalization, and real-world application of Coalition conflict, burnout, and sustaining momentum over years
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Coalition conflict, burnout, and sustaining momentum over years* (verified via 10-item post-reading MCQ).
+  - **Part 09: Cross-sector partnerships (schools, faith, labor, clinics, municipal gov)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cross-sector partnerships (schools, faith, labor, clinics, municipal gov); Empirical evidence, operationalization, and real-world application of Cross-sector partnerships (schools, faith, labor, clinics, municipal gov)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cross-sector partnerships (schools, faith, labor, clinics, municipal gov)* (verified via 10-item post-reading MCQ).
+  - **Part 10: Media advocacy: framing structural causes vs individual blame**
+    - *Topics:* Media advocacy; Applied & methodological implications of media advocacy
+    - *Subtopics:* framing structural causes; individual blame
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Media advocacy: framing structural causes vs individual blame* (verified via 10-item post-reading MCQ).
+  - **Part 11: Policy advocacy: testifying, lobbying rules, coalition policy briefs**
+    - *Topics:* Policy advocacy; Applied & methodological implications of policy advocacy
+    - *Subtopics:* testifying; lobbying rules; coalition policy briefs
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Policy advocacy: testifying, lobbying rules, coalition policy briefs* (verified via 10-item post-reading MCQ).
+  - **Part 12: Evaluating coalition effectiveness and policy wins**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Evaluating coalition effectiveness and policy wins; Empirical evidence, operationalization, and real-world application of Evaluating coalition effectiveness and policy wins
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evaluating coalition effectiveness and policy wins* (verified via 10-item post-reading MCQ).
+  - **Part 13: Navigating state repression, surveillance, and legal risks in activism**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Navigating state repression, surveillance, and legal risks in activism; Empirical evidence, operationalization, and real-world application of Navigating state repression, surveillance, and legal risks in activism
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Navigating state repression, surveillance, and legal risks in activism* (verified via 10-item post-reading MCQ).
+  - **Part 14: Prefigurative politics: modeling the desired community in the present**
+    - *Topics:* Prefigurative politics; Applied & methodological implications of prefigurative politics
+    - *Subtopics:* modeling the desired community in the present; Empirical evidence and boundary conditions of prefigurative politics
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Prefigurative politics: modeling the desired community in the present* (verified via 10-item post-reading MCQ).
+  - **Part 15: Intergenerational organizing and leadership succession**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Intergenerational organizing and leadership succession; Empirical evidence, operationalization, and real-world application of Intergenerational organizing and leadership succession
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Intergenerational organizing and leadership succession* (verified via 10-item post-reading MCQ).
+  - **Part 16: Case study: successful grassroots campaign for local mental health funding**
+    - *Topics:* Case study; Applied & methodological implications of case study
+    - *Subtopics:* successful grassroots campaign for local mental health funding; Empirical evidence and boundary conditions of case study
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Case study: successful grassroots campaign for local mental health funding* (verified via 10-item post-reading MCQ).
+  - **Part 17: Mapping stakeholder power and allies for a community campaign**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Mapping stakeholder power and allies for a community campaign; Empirical evidence, operationalization, and real-world application of Mapping stakeholder power and allies for a community campaign
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mapping stakeholder power and allies for a community campaign* (verified via 10-item post-reading MCQ).
+
+### Unit 11: Homelessness, Housing Justice, and Urban/Rural Systems
+- **Stage & Progression:** Stage 3 (Applied Community Domains: Housing, Schools, Justice, and Global Work — Intermediate / Technical Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Homelessness, Housing Justice, and Urban/Rural Systems* within Community Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 10 and mastery of earlier Stage 2–3 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Homelessness, Housing Justice, and Urban/Rural Systems* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world community psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 10 (where applicable). Feeds directly into Unit 12.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Structural vs individual causes of homelessness (housing supply, wages, health)**
+    - *Topics:* Conceptual definition and assumptions of Structural; Conceptual definition and assumptions of individual causes of homelessness (housing supply, wages, health); Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Structural; Core mechanisms of individual causes of homelessness (housing supply, wages, health); Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Structural vs individual causes of homelessness (housing supply, wages, health)* (verified via 10-item post-reading MCQ).
+  - **Part 02: Pathways into homelessness: eviction, domestic violence, foster care exit, medical debt**
+    - *Topics:* Pathways into homelessness; Applied & methodological implications of pathways into homelessness
+    - *Subtopics:* eviction; domestic violence; foster care exit; medical debt
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Pathways into homelessness: eviction, domestic violence, foster care exit, medical debt* (verified via 10-item post-reading MCQ).
+  - **Part 03: Continuum of Care vs Housing First (Tsemberis) empirical outcomes**
+    - *Topics:* Conceptual definition and assumptions of Continuum of Care; Conceptual definition and assumptions of Housing First (Tsemberis) empirical outcomes; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Continuum of Care; Core mechanisms of Housing First (Tsemberis) empirical outcomes; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Continuum of Care vs Housing First (Tsemberis) empirical outcomes* (verified via 10-item post-reading MCQ).
+  - **Part 04: Permanent Supportive Housing (PSH) and Assertive Community Treatment (ACT)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Permanent Supportive Housing (PSH) and Assertive Community Treatment (ACT); Empirical evidence, operationalization, and real-world application of Permanent Supportive Housing (PSH) and Assertive Community Treatment (ACT)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Permanent Supportive Housing (PSH) and Assertive Community Treatment (ACT)* (verified via 10-item post-reading MCQ).
+  - **Part 05: Rapid Re-Housing and eviction prevention legal/financial interventions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Rapid Re-Housing and eviction prevention legal/financial interventions; Empirical evidence, operationalization, and real-world application of Rapid Re-Housing and eviction prevention legal/financial interventions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Rapid Re-Housing and eviction prevention legal/financial interventions* (verified via 10-item post-reading MCQ).
+  - **Part 06: Harm reduction in supportive housing vs sobriety mandates**
+    - *Topics:* Conceptual definition and assumptions of Harm reduction in supportive housing; Conceptual definition and assumptions of sobriety mandates; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Harm reduction in supportive housing; Core mechanisms of sobriety mandates; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Harm reduction in supportive housing vs sobriety mandates* (verified via 10-item post-reading MCQ).
+  - **Part 07: Criminalization of homelessness and trauma of encampment sweeps**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Criminalization of homelessness and trauma of encampment sweeps; Empirical evidence, operationalization, and real-world application of Criminalization of homelessness and trauma of encampment sweeps
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Criminalization of homelessness and trauma of encampment sweeps* (verified via 10-item post-reading MCQ).
+  - **Part 08: Rural homelessness: hidden couch-surfing, lack of transit and shelters**
+    - *Topics:* Rural homelessness; Applied & methodological implications of rural homelessness
+    - *Subtopics:* hidden couch-surfing; lack of transit; shelters
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Rural homelessness: hidden couch-surfing, lack of transit and shelters* (verified via 10-item post-reading MCQ).
+  - **Part 09: Youth homelessness and LGBTQ+ disproportionate vulnerability**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Youth homelessness and LGBTQ+ disproportionate vulnerability; Empirical evidence, operationalization, and real-world application of Youth homelessness and LGBTQ+ disproportionate vulnerability
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Youth homelessness and LGBTQ+ disproportionate vulnerability* (verified via 10-item post-reading MCQ).
+  - **Part 10: Measuring homelessness: Point-in-Time (PIT) counts and limitations**
+    - *Topics:* Measuring homelessness; Applied & methodological implications of measuring homelessness
+    - *Subtopics:* Point-in-Time (PIT) counts; limitations
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Measuring homelessness: Point-in-Time (PIT) counts and limitations* (verified via 10-item post-reading MCQ).
+  - **Part 11: Community-led land trusts and cooperative housing models**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Community-led land trusts and cooperative housing models; Empirical evidence, operationalization, and real-world application of Community-led land trusts and cooperative housing models
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Community-led land trusts and cooperative housing models* (verified via 10-item post-reading MCQ).
+  - **Part 12: Addressing NIMBY opposition to supportive housing with evidence**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Addressing NIMBY opposition to supportive housing with evidence; Empirical evidence, operationalization, and real-world application of Addressing NIMBY opposition to supportive housing with evidence
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Addressing NIMBY opposition to supportive housing with evidence* (verified via 10-item post-reading MCQ).
+  - **Part 13: Integrating peer navigators in shelter and street outreach**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Integrating peer navigators in shelter and street outreach; Empirical evidence, operationalization, and real-world application of Integrating peer navigators in shelter and street outreach
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Integrating peer navigators in shelter and street outreach* (verified via 10-item post-reading MCQ).
+  - **Part 14: Evaluating cost-offsets (ER, jail, shelter) of Housing First**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Evaluating cost-offsets (ER, jail, shelter) of Housing First; Empirical evidence, operationalization, and real-world application of Evaluating cost-offsets (ER, jail, shelter) of Housing First
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evaluating cost-offsets (ER, jail, shelter) of Housing First* (verified via 10-item post-reading MCQ).
+  - **Part 15: Mental health recovery within stable housing**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Mental health recovery within stable housing; Empirical evidence, operationalization, and real-world application of Mental health recovery within stable housing
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mental health recovery within stable housing* (verified via 10-item post-reading MCQ).
+  - **Part 16: Coalition advocacy for tenant protections and affordable zoning**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Coalition advocacy for tenant protections and affordable zoning; Empirical evidence, operationalization, and real-world application of Coalition advocacy for tenant protections and affordable zoning
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Coalition advocacy for tenant protections and affordable zoning* (verified via 10-item post-reading MCQ).
+  - **Part 17: Designing a trauma-informed community housing support plan**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Designing a trauma-informed community housing support plan; Empirical evidence, operationalization, and real-world application of Designing a trauma-informed community housing support plan
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Designing a trauma-informed community housing support plan* (verified via 10-item post-reading MCQ).
+
+### Unit 12: Schools, Youth Development, and Higher Education Settings
+- **Stage & Progression:** Stage 3 (Applied Community Domains: Housing, Schools, Justice, and Global Work — Intermediate / Technical Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Schools, Youth Development, and Higher Education Settings* within Community Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 11 and mastery of earlier Stage 2–3 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Schools, Youth Development, and Higher Education Settings* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world community psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 11 (where applicable). Feeds directly into Unit 13.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Transforming schools as primary community settings (Sarason)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Transforming schools as primary community settings (Sarason); Empirical evidence, operationalization, and real-world application of Transforming schools as primary community settings (Sarason)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Transforming schools as primary community settings (Sarason)* (verified via 10-item post-reading MCQ).
+  - **Part 02: Positive Youth Development (PYD): Lerner's 5 Cs (competence, confidence, connection, character, caring)**
+    - *Topics:* Positive Youth Development (PYD); Applied & methodological implications of positive youth development (pyd)
+    - *Subtopics:* Lerner's 5 Cs (competence; confidence; connection; character; caring)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Positive Youth Development (PYD): Lerner's 5 Cs (competence, confidence, connection, character, caring)* (verified via 10-item post-reading MCQ).
+  - **Part 03: After-school programs, mentoring (Big Brothers Big Sisters), and community schools**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of After-school programs, mentoring (Big Brothers Big Sisters), and community schools; Empirical evidence, operationalization, and real-world application of After-school programs, mentoring (Big Brothers Big Sisters), and community schools
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *After-school programs, mentoring (Big Brothers Big Sisters), and community schools* (verified via 10-item post-reading MCQ).
+  - **Part 04: Full-service community schools integrating health, food, and family hubs**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Full-service community schools integrating health, food, and family hubs; Empirical evidence, operationalization, and real-world application of Full-service community schools integrating health, food, and family hubs
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Full-service community schools integrating health, food, and family hubs* (verified via 10-item post-reading MCQ).
+  - **Part 05: Restorative justice in schools vs exclusionary zero-tolerance discipline**
+    - *Topics:* Conceptual definition and assumptions of Restorative justice in schools; Conceptual definition and assumptions of exclusionary zero-tolerance discipline; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Restorative justice in schools; Core mechanisms of exclusionary zero-tolerance discipline; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Restorative justice in schools vs exclusionary zero-tolerance discipline* (verified via 10-item post-reading MCQ).
+  - **Part 06: Dismantling the school-to-prison pipeline and racialized suspensions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Dismantling the school-to-prison pipeline and racialized suspensions; Empirical evidence, operationalization, and real-world application of Dismantling the school-to-prison pipeline and racialized suspensions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Dismantling the school-to-prison pipeline and racialized suspensions* (verified via 10-item post-reading MCQ).
+  - **Part 07: Youth Participatory Action Research (YPAR) in classrooms and neighborhoods**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Youth Participatory Action Research (YPAR) in classrooms and neighborhoods; Empirical evidence, operationalization, and real-world application of Youth Participatory Action Research (YPAR) in classrooms and neighborhoods
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Youth Participatory Action Research (YPAR) in classrooms and neighborhoods* (verified via 10-item post-reading MCQ).
+  - **Part 08: Supporting immigrant, unhoused, and foster youth in schools**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Supporting immigrant, unhoused, and foster youth in schools; Empirical evidence, operationalization, and real-world application of Supporting immigrant, unhoused, and foster youth in schools
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Supporting immigrant, unhoused, and foster youth in schools* (verified via 10-item post-reading MCQ).
+  - **Part 09: LGBTQ+ school climate: GSAs, inclusive curricula, bullying reduction**
+    - *Topics:* LGBTQ+ school climate; Applied & methodological implications of lgbtq+ school climate
+    - *Subtopics:* GSAs; inclusive curricula; bullying reduction
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *LGBTQ+ school climate: GSAs, inclusive curricula, bullying reduction* (verified via 10-item post-reading MCQ).
+  - **Part 10: Teacher stress, retention, and organizational climate interventions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Teacher stress, retention, and organizational climate interventions; Empirical evidence, operationalization, and real-world application of Teacher stress, retention, and organizational climate interventions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Teacher stress, retention, and organizational climate interventions* (verified via 10-item post-reading MCQ).
+  - **Part 11: Parent engagement: shifting from compliance to co-leadership**
+    - *Topics:* Parent engagement; Applied & methodological implications of parent engagement
+    - *Subtopics:* shifting from compliance to co-leadership; Empirical evidence and boundary conditions of parent engagement
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Parent engagement: shifting from compliance to co-leadership* (verified via 10-item post-reading MCQ).
+  - **Part 12: Transitioning marginalized youth to higher education and vocational paths**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Transitioning marginalized youth to higher education and vocational paths; Empirical evidence, operationalization, and real-world application of Transitioning marginalized youth to higher education and vocational paths
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Transitioning marginalized youth to higher education and vocational paths* (verified via 10-item post-reading MCQ).
+  - **Part 13: Campus-community partnerships and service-learning ethics (avoiding 'voluntourism')**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Campus-community partnerships and service-learning ethics (avoiding 'voluntourism'); Empirical evidence, operationalization, and real-world application of Campus-community partnerships and service-learning ethics (avoiding 'voluntourism')
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Campus-community partnerships and service-learning ethics (avoiding 'voluntourism')* (verified via 10-item post-reading MCQ).
+  - **Part 14: Addressing digital polarization and cyberbullying at school-community level**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Addressing digital polarization and cyberbullying at school-community level; Empirical evidence, operationalization, and real-world application of Addressing digital polarization and cyberbullying at school-community level
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Addressing digital polarization and cyberbullying at school-community level* (verified via 10-item post-reading MCQ).
+  - **Part 15: Evaluating school climate and multi-tiered behavioral systems**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Evaluating school climate and multi-tiered behavioral systems; Empirical evidence, operationalization, and real-world application of Evaluating school climate and multi-tiered behavioral systems
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evaluating school climate and multi-tiered behavioral systems* (verified via 10-item post-reading MCQ).
+  - **Part 16: Sustaining youth voice in school board governance**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Sustaining youth voice in school board governance; Empirical evidence, operationalization, and real-world application of Sustaining youth voice in school board governance
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sustaining youth voice in school board governance* (verified via 10-item post-reading MCQ).
+  - **Part 17: Designing a community-school restorative initiative**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Designing a community-school restorative initiative; Empirical evidence, operationalization, and real-world application of Designing a community-school restorative initiative
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Designing a community-school restorative initiative* (verified via 10-item post-reading MCQ).
+
+### Unit 13: Criminal Legal Reform, Violence Prevention, and Restorative Justice
+- **Stage & Progression:** Stage 3 (Applied Community Domains: Housing, Schools, Justice, and Global Work — Intermediate / Technical Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Criminal Legal Reform, Violence Prevention, and Restorative Justice* within Community Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 12 and mastery of earlier Stage 2–3 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Criminal Legal Reform, Violence Prevention, and Restorative Justice* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world community psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 12 (where applicable). Feeds directly into Unit 14.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Mass incarceration as a public health and community crisis**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Mass incarceration as a public health and community crisis; Empirical evidence, operationalization, and real-world application of Mass incarceration as a public health and community crisis
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mass incarceration as a public health and community crisis* (verified via 10-item post-reading MCQ).
+  - **Part 02: Collateral consequences of incarceration on families and neighborhoods**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Collateral consequences of incarceration on families and neighborhoods; Empirical evidence, operationalization, and real-world application of Collateral consequences of incarceration on families and neighborhoods
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Collateral consequences of incarceration on families and neighborhoods* (verified via 10-item post-reading MCQ).
+  - **Part 03: Intercepting mental illness: Crisis Intervention Teams (CIT) and non-police response**
+    - *Topics:* Intercepting mental illness; Applied & methodological implications of intercepting mental illness
+    - *Subtopics:* Crisis Intervention Teams (CIT); non-police response
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Intercepting mental illness: Crisis Intervention Teams (CIT) and non-police response* (verified via 10-item post-reading MCQ).
+  - **Part 04: Problem-solving courts (mental health, drug courts) benefits and coercion critiques**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Problem-solving courts (mental health, drug courts) benefits and coercion critiques; Empirical evidence, operationalization, and real-world application of Problem-solving courts (mental health, drug courts) benefits and coercion critiques
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Problem-solving courts (mental health, drug courts) benefits and coercion critiques* (verified via 10-item post-reading MCQ).
+  - **Part 05: Diversion programs and community-based alternatives to youth detention**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Diversion programs and community-based alternatives to youth detention; Empirical evidence, operationalization, and real-world application of Diversion programs and community-based alternatives to youth detention
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Diversion programs and community-based alternatives to youth detention* (verified via 10-item post-reading MCQ).
+  - **Part 06: Community violence intervention (CVI): Cure Violence / credible messengers**
+    - *Topics:* Community violence intervention (CVI); Applied & methodological implications of community violence intervention (cvi)
+    - *Subtopics:* Cure Violence / credible messengers; Empirical evidence and boundary conditions of community violence intervention (cvi)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Community violence intervention (CVI): Cure Violence / credible messengers* (verified via 10-item post-reading MCQ).
+  - **Part 07: Hospital-based violence intervention programs (HVIPs)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Hospital-based violence intervention programs (HVIPs); Empirical evidence, operationalization, and real-world application of Hospital-based violence intervention programs (HVIPs)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Hospital-based violence intervention programs (HVIPs)* (verified via 10-item post-reading MCQ).
+  - **Part 08: Reentry support: housing, employment, healthcare, family reunification**
+    - *Topics:* Reentry support; Applied & methodological implications of reentry support
+    - *Subtopics:* housing; employment; healthcare; family reunification
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Reentry support: housing, employment, healthcare, family reunification* (verified via 10-item post-reading MCQ).
+  - **Part 09: Restorative justice vs retributive justice: victim-offender dialogue, circles**
+    - *Topics:* Restorative justice vs retributive justice; Applied & methodological implications of restorative justice vs retributive justice
+    - *Subtopics:* victim-offender dialogue; circles
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Restorative justice vs retributive justice: victim-offender dialogue, circles* (verified via 10-item post-reading MCQ).
+  - **Part 10: Transformative justice: community accountability without state carceral reliance**
+    - *Topics:* Transformative justice; Applied & methodological implications of transformative justice
+    - *Subtopics:* community accountability without state carceral reliance; Empirical evidence and boundary conditions of transformative justice
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Transformative justice: community accountability without state carceral reliance* (verified via 10-item post-reading MCQ).
+  - **Part 11: Intimate partner violence: coordinated community responses and batterer programs**
+    - *Topics:* Intimate partner violence; Applied & methodological implications of intimate partner violence
+    - *Subtopics:* coordinated community responses; batterer programs
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Intimate partner violence: coordinated community responses and batterer programs* (verified via 10-item post-reading MCQ).
+  - **Part 12: Gun violence prevention through ecological and policy interventions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Gun violence prevention through ecological and policy interventions; Empirical evidence, operationalization, and real-world application of Gun violence prevention through ecological and policy interventions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Gun violence prevention through ecological and policy interventions* (verified via 10-item post-reading MCQ).
+  - **Part 13: Trauma-informed policing and procedural justice critiques**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Trauma-informed policing and procedural justice critiques; Empirical evidence, operationalization, and real-world application of Trauma-informed policing and procedural justice critiques
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Trauma-informed policing and procedural justice critiques* (verified via 10-item post-reading MCQ).
+  - **Part 14: Reducing racial disparities across arrest, bail, and sentencing**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Reducing racial disparities across arrest, bail, and sentencing; Empirical evidence, operationalization, and real-world application of Reducing racial disparities across arrest, bail, and sentencing
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Reducing racial disparities across arrest, bail, and sentencing* (verified via 10-item post-reading MCQ).
+  - **Part 15: Participatory research with currently and formerly incarcerated people**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Participatory research with currently and formerly incarcerated people; Empirical evidence, operationalization, and real-world application of Participatory research with currently and formerly incarcerated people
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Participatory research with currently and formerly incarcerated people* (verified via 10-item post-reading MCQ).
+  - **Part 16: Evaluating recidivism vs holistic community safety and thriving**
+    - *Topics:* Conceptual definition and assumptions of Evaluating recidivism; Conceptual definition and assumptions of holistic community safety and thriving; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Evaluating recidivism; Core mechanisms of holistic community safety and thriving; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evaluating recidivism vs holistic community safety and thriving* (verified via 10-item post-reading MCQ).
+  - **Part 17: Designing a community-led violence interruption & reentry ecosystem**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Designing a community-led violence interruption & reentry ecosystem; Empirical evidence, operationalization, and real-world application of Designing a community-led violence interruption & reentry ecosystem
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Designing a community-led violence interruption & reentry ecosystem* (verified via 10-item post-reading MCQ).
+
+### Unit 14: Liberation Psychology, Decoloniality, and Global Community Action
+- **Stage & Progression:** Stage 3 (Applied Community Domains: Housing, Schools, Justice, and Global Work — Intermediate / Technical Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Liberation Psychology, Decoloniality, and Global Community Action* within Community Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 13 and mastery of earlier Stage 2–3 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Liberation Psychology, Decoloniality, and Global Community Action* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world community psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 13 (where applicable). Feeds directly into Unit 15.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Ignacio Martin-Baro's Liberation Psychology: realismo critico and de-ideologizing**
+    - *Topics:* Ignacio Martin-Baro's Liberation Psychology; Applied & methodological implications of ignacio martin-baro's liberation psychology
+    - *Subtopics:* realismo critico; de-ideologizing
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ignacio Martin-Baro's Liberation Psychology: realismo critico and de-ideologizing* (verified via 10-item post-reading MCQ).
+  - **Part 02: Paulo Freire's Pedagogy of the Oppressed: banking education vs conscientization**
+    - *Topics:* Paulo Freire's Pedagogy of the Oppressed; Applied & methodological implications of paulo freire's pedagogy of the oppressed
+    - *Subtopics:* banking education; conscientization
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Paulo Freire's Pedagogy of the Oppressed: banking education vs conscientization* (verified via 10-item post-reading MCQ).
+  - **Part 03: Fanon, Biko, and psychological effects of colonization and racism**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Fanon, Biko, and psychological effects of colonization and racism; Empirical evidence, operationalization, and real-world application of Fanon, Biko, and psychological effects of colonization and racism
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Fanon, Biko, and psychological effects of colonization and racism* (verified via 10-item post-reading MCQ).
+  - **Part 04: Decolonial community psychology: centering Global South epistemologies**
+    - *Topics:* Decolonial community psychology; Applied & methodological implications of decolonial community psychology
+    - *Subtopics:* centering Global South epistemologies; Empirical evidence and boundary conditions of decolonial community psychology
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Decolonial community psychology: centering Global South epistemologies* (verified via 10-item post-reading MCQ).
+  - **Part 05: Collective memory, truth commissions, and healing post-conflict societies**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Collective memory, truth commissions, and healing post-conflict societies; Empirical evidence, operationalization, and real-world application of Collective memory, truth commissions, and healing post-conflict societies
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Collective memory, truth commissions, and healing post-conflict societies* (verified via 10-item post-reading MCQ).
+  - **Part 06: Community psychology in India, South Africa, Latin America, and Oceania**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Community psychology in India, South Africa, Latin America, and Oceania; Empirical evidence, operationalization, and real-world application of Community psychology in India, South Africa, Latin America, and Oceania
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Community psychology in India, South Africa, Latin America, and Oceania* (verified via 10-item post-reading MCQ).
+  - **Part 07: Addressing caste, communalism, gender violence, and agrarian distress**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Addressing caste, communalism, gender violence, and agrarian distress; Empirical evidence, operationalization, and real-world application of Addressing caste, communalism, gender violence, and agrarian distress
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Addressing caste, communalism, gender violence, and agrarian distress* (verified via 10-item post-reading MCQ).
+  - **Part 08: Refugee, asylum-seeker, and internally displaced community resilience**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Refugee, asylum-seeker, and internally displaced community resilience; Empirical evidence, operationalization, and real-world application of Refugee, asylum-seeker, and internally displaced community resilience
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Refugee, asylum-seeker, and internally displaced community resilience* (verified via 10-item post-reading MCQ).
+  - **Part 09: Humanitarian MHPSS (Mental Health and Psychosocial Support) IASC pyramid**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Humanitarian MHPSS (Mental Health and Psychosocial Support) IASC pyramid; Empirical evidence, operationalization, and real-world application of Humanitarian MHPSS (Mental Health and Psychosocial Support) IASC pyramid
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Humanitarian MHPSS (Mental Health and Psychosocial Support) IASC pyramid* (verified via 10-item post-reading MCQ).
+  - **Part 10: Critiques of exporting Western PTSD trauma checklists to war/disaster zones**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Critiques of exporting Western PTSD trauma checklists to war/disaster zones; Empirical evidence, operationalization, and real-world application of Critiques of exporting Western PTSD trauma checklists to war/disaster zones
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Critiques of exporting Western PTSD trauma checklists to war/disaster zones* (verified via 10-item post-reading MCQ).
+  - **Part 11: Solidarity economies, cooperatives, and women's self-help groups (SHGs)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Solidarity economies, cooperatives, and women's self-help groups (SHGs); Empirical evidence, operationalization, and real-world application of Solidarity economies, cooperatives, and women's self-help groups (SHGs)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Solidarity economies, cooperatives, and women's self-help groups (SHGs)* (verified via 10-item post-reading MCQ).
+  - **Part 12: Microfinance critiques vs collective empowerment models**
+    - *Topics:* Conceptual definition and assumptions of Microfinance critiques; Conceptual definition and assumptions of collective empowerment models; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Microfinance critiques; Core mechanisms of collective empowerment models; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Microfinance critiques vs collective empowerment models* (verified via 10-item post-reading MCQ).
+  - **Part 13: Climate migration, eco-grief, and Indigenous land defense movements**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Climate migration, eco-grief, and Indigenous land defense movements; Empirical evidence, operationalization, and real-world application of Climate migration, eco-grief, and Indigenous land defense movements
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Climate migration, eco-grief, and Indigenous land defense movements* (verified via 10-item post-reading MCQ).
+  - **Part 14: Transnational solidarity networks without saviorism**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Transnational solidarity networks without saviorism; Empirical evidence, operationalization, and real-world application of Transnational solidarity networks without saviorism
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Transnational solidarity networks without saviorism* (verified via 10-item post-reading MCQ).
+  - **Part 15: Epistemic justice: valuing oral, artistic, and lived knowledge**
+    - *Topics:* Epistemic justice; Applied & methodological implications of epistemic justice
+    - *Subtopics:* valuing oral; artistic; lived knowledge
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Epistemic justice: valuing oral, artistic, and lived knowledge* (verified via 10-item post-reading MCQ).
+  - **Part 16: Evaluating global community-led MHPSS initiatives**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Evaluating global community-led MHPSS initiatives; Empirical evidence, operationalization, and real-world application of Evaluating global community-led MHPSS initiatives
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evaluating global community-led MHPSS initiatives* (verified via 10-item post-reading MCQ).
+  - **Part 17: Reflective critique of power in North-South academic collaborations**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Reflective critique of power in North-South academic collaborations; Empirical evidence, operationalization, and real-world application of Reflective critique of power in North-South academic collaborations
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Reflective critique of power in North-South academic collaborations* (verified via 10-item post-reading MCQ).
+
+### Unit 15: Public Policy Advocacy, Dissemination, and Systems Change
+- **Stage & Progression:** Stage 3 (Applied Community Domains: Housing, Schools, Justice, and Global Work — Intermediate / Technical Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Public Policy Advocacy, Dissemination, and Systems Change* within Community Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 14 and mastery of earlier Stage 2–3 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Public Policy Advocacy, Dissemination, and Systems Change* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world community psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 14 (where applicable). Feeds directly into Unit 16.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Systems thinking: feedback loops, leverage points (Donella Meadows), emergence**
+    - *Topics:* Systems thinking; Applied & methodological implications of systems thinking
+    - *Subtopics:* feedback loops; leverage points (Donella Meadows); emergence
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Systems thinking: feedback loops, leverage points (Donella Meadows), emergence* (verified via 10-item post-reading MCQ).
+  - **Part 02: Policy cycle: agenda setting, formulation, adoption, implementation, evaluation**
+    - *Topics:* Policy cycle; Applied & methodological implications of policy cycle
+    - *Subtopics:* agenda setting; formulation; adoption; implementation; evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Policy cycle: agenda setting, formulation, adoption, implementation, evaluation* (verified via 10-item post-reading MCQ).
+  - **Part 03: Kingdon's Multiple Streams Framework (problem, policy, politics)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Kingdon's Multiple Streams Framework (problem, policy, politics); Empirical evidence, operationalization, and real-world application of Kingdon's Multiple Streams Framework (problem, policy, politics)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Kingdon's Multiple Streams Framework (problem, policy, politics)* (verified via 10-item post-reading MCQ).
+  - **Part 04: Translating community psychology data into compelling policy briefs**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Translating community psychology data into compelling policy briefs; Empirical evidence, operationalization, and real-world application of Translating community psychology data into compelling policy briefs
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Translating community psychology data into compelling policy briefs* (verified via 10-item post-reading MCQ).
+  - **Part 05: Writing op-eds, legislative testimony, and executive summaries**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Writing op-eds, legislative testimony, and executive summaries; Empirical evidence, operationalization, and real-world application of Writing op-eds, legislative testimony, and executive summaries
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Writing op-eds, legislative testimony, and executive summaries* (verified via 10-item post-reading MCQ).
+  - **Part 06: Lobbying vs education: legal boundaries for nonprofits and academics**
+    - *Topics:* Lobbying vs education; Applied & methodological implications of lobbying vs education
+    - *Subtopics:* legal boundaries for nonprofits; academics
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Lobbying vs education: legal boundaries for nonprofits and academics* (verified via 10-item post-reading MCQ).
+  - **Part 07: Partnering with municipal, state, and national agencies**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Partnering with municipal, state, and national agencies; Empirical evidence, operationalization, and real-world application of Partnering with municipal, state, and national agencies
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Partnering with municipal, state, and national agencies* (verified via 10-item post-reading MCQ).
+  - **Part 08: Institutionalizing community-based participatory governance in law**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Institutionalizing community-based participatory governance in law; Empirical evidence, operationalization, and real-world application of Institutionalizing community-based participatory governance in law
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Institutionalizing community-based participatory governance in law* (verified via 10-item post-reading MCQ).
+  - **Part 09: Evaluating policy impacts using natural experiments and administrative data**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Evaluating policy impacts using natural experiments and administrative data; Empirical evidence, operationalization, and real-world application of Evaluating policy impacts using natural experiments and administrative data
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evaluating policy impacts using natural experiments and administrative data* (verified via 10-item post-reading MCQ).
+  - **Part 10: Addressing unintended policy consequences and equity disparities**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Addressing unintended policy consequences and equity disparities; Empirical evidence, operationalization, and real-world application of Addressing unintended policy consequences and equity disparities
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Addressing unintended policy consequences and equity disparities* (verified via 10-item post-reading MCQ).
+  - **Part 11: Scaling up grassroots innovations without losing community soul**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Scaling up grassroots innovations without losing community soul; Empirical evidence, operationalization, and real-world application of Scaling up grassroots innovations without losing community soul
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Scaling up grassroots innovations without losing community soul* (verified via 10-item post-reading MCQ).
+  - **Part 12: Funding ecosystems: philanthropy, government grants, social impact bonds**
+    - *Topics:* Funding ecosystems; Applied & methodological implications of funding ecosystems
+    - *Subtopics:* philanthropy; government grants; social impact bonds
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Funding ecosystems: philanthropy, government grants, social impact bonds* (verified via 10-item post-reading MCQ).
+  - **Part 13: Navigating political polarization around public health and equity policies**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Navigating political polarization around public health and equity policies; Empirical evidence, operationalization, and real-world application of Navigating political polarization around public health and equity policies
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Navigating political polarization around public health and equity policies* (verified via 10-item post-reading MCQ).
+  - **Part 14: Building enduring advocacy coalitions across election cycles**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Building enduring advocacy coalitions across election cycles; Empirical evidence, operationalization, and real-world application of Building enduring advocacy coalitions across election cycles
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Building enduring advocacy coalitions across election cycles* (verified via 10-item post-reading MCQ).
+  - **Part 15: Training community members in legislative advocacy and media skills**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Training community members in legislative advocacy and media skills; Empirical evidence, operationalization, and real-world application of Training community members in legislative advocacy and media skills
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Training community members in legislative advocacy and media skills* (verified via 10-item post-reading MCQ).
+  - **Part 16: Ethical dilemmas of working 'inside the system' vs outside pressure**
+    - *Topics:* Conceptual definition and assumptions of Ethical dilemmas of working 'inside the system'; Conceptual definition and assumptions of outside pressure; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Ethical dilemmas of working 'inside the system'; Core mechanisms of outside pressure; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ethical dilemmas of working 'inside the system' vs outside pressure* (verified via 10-item post-reading MCQ).
+  - **Part 17: Drafting a 2-page policy brief grounded in community research**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Drafting a 2-page policy brief grounded in community research; Empirical evidence, operationalization, and real-world application of Drafting a 2-page policy brief grounded in community research
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Drafting a 2-page policy brief grounded in community research* (verified via 10-item post-reading MCQ).
+
+### Unit 16: Social Network Analysis (SNA) in Community Settings
+- **Stage & Progression:** Stage 4 (Advanced Methods: Systems Modeling, Social Networks, and Mixed Methods — Intermediate to advanced / Advanced Knowledge)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Social Network Analysis (SNA) in Community Settings* within Community Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 15 and mastery of earlier Stage 3–4 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Social Network Analysis (SNA) in Community Settings* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world community psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 15 (where applicable). Feeds directly into Unit 17.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Relational data vs attribute data in community research**
+    - *Topics:* Conceptual definition and assumptions of Relational data; Conceptual definition and assumptions of attribute data in community research; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Relational data; Core mechanisms of attribute data in community research; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Relational data vs attribute data in community research* (verified via 10-item post-reading MCQ).
+  - **Part 02: Egocentric networks vs whole (sociocentric) community networks**
+    - *Topics:* Conceptual definition and assumptions of Egocentric networks; Conceptual definition and assumptions of whole (sociocentric) community networks; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Egocentric networks; Core mechanisms of whole (sociocentric) community networks; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Egocentric networks vs whole (sociocentric) community networks* (verified via 10-item post-reading MCQ).
+  - **Part 03: Network metrics: degree, betweenness, closeness, eigenvector centrality**
+    - *Topics:* Network metrics; Applied & methodological implications of network metrics
+    - *Subtopics:* degree; betweenness; closeness; eigenvector centrality
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Network metrics: degree, betweenness, closeness, eigenvector centrality* (verified via 10-item post-reading MCQ).
+  - **Part 04: Density, centralization, reciprocity, and transitivity (clustering)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Density, centralization, reciprocity, and transitivity (clustering); Empirical evidence, operationalization, and real-world application of Density, centralization, reciprocity, and transitivity (clustering)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Density, centralization, reciprocity, and transitivity (clustering)* (verified via 10-item post-reading MCQ).
+  - **Part 05: Structural holes (Burt) and weak ties (Granovetter) in resource flow**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Structural holes (Burt) and weak ties (Granovetter) in resource flow; Empirical evidence, operationalization, and real-world application of Structural holes (Burt) and weak ties (Granovetter) in resource flow
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Structural holes (Burt) and weak ties (Granovetter) in resource flow* (verified via 10-item post-reading MCQ).
+  - **Part 06: Identifying key opinion leaders and natural helpers via SNA**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Identifying key opinion leaders and natural helpers via SNA; Empirical evidence, operationalization, and real-world application of Identifying key opinion leaders and natural helpers via SNA
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Identifying key opinion leaders and natural helpers via SNA* (verified via 10-item post-reading MCQ).
+  - **Part 07: Inter-organizational networks: mapping service referrals and collaboration**
+    - *Topics:* Inter-organizational networks; Applied & methodological implications of inter-organizational networks
+    - *Subtopics:* mapping service referrals; collaboration
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Inter-organizational networks: mapping service referrals and collaboration* (verified via 10-item post-reading MCQ).
+  - **Part 08: Coalition network evolution over time (SIENA / ERGM intuition)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Coalition network evolution over time (SIENA / ERGM intuition); Empirical evidence, operationalization, and real-world application of Coalition network evolution over time (SIENA / ERGM intuition)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Coalition network evolution over time (SIENA / ERGM intuition)* (verified via 10-item post-reading MCQ).
+  - **Part 09: Visualizing community networks clearly without 'hairball' clutter**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Visualizing community networks clearly without 'hairball' clutter; Empirical evidence, operationalization, and real-world application of Visualizing community networks clearly without 'hairball' clutter
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Visualizing community networks clearly without 'hairball' clutter* (verified via 10-item post-reading MCQ).
+  - **Part 10: Using SNA to design network interventions (Valente)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Using SNA to design network interventions (Valente); Empirical evidence, operationalization, and real-world application of Using SNA to design network interventions (Valente)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Using SNA to design network interventions (Valente)* (verified via 10-item post-reading MCQ).
+  - **Part 11: Ethical privacy and consent challenges when mapping non-respondents**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ethical privacy and consent challenges when mapping non-respondents; Empirical evidence, operationalization, and real-world application of Ethical privacy and consent challenges when mapping non-respondents
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ethical privacy and consent challenges when mapping non-respondents* (verified via 10-item post-reading MCQ).
+  - **Part 12: Combining qualitative interviews with egocentric network mapping**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Combining qualitative interviews with egocentric network mapping; Empirical evidence, operationalization, and real-world application of Combining qualitative interviews with egocentric network mapping
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Combining qualitative interviews with egocentric network mapping* (verified via 10-item post-reading MCQ).
+  - **Part 13: Evaluating whether a community intervention increased bridging ties**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Evaluating whether a community intervention increased bridging ties; Empirical evidence, operationalization, and real-world application of Evaluating whether a community intervention increased bridging ties
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evaluating whether a community intervention increased bridging ties* (verified via 10-item post-reading MCQ).
+  - **Part 14: Online social networks and community mobilization dynamics**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Online social networks and community mobilization dynamics; Empirical evidence, operationalization, and real-world application of Online social networks and community mobilization dynamics
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Online social networks and community mobilization dynamics* (verified via 10-item post-reading MCQ).
+  - **Part 15: Detecting isolated subpopulations disconnected from civic resources**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Detecting isolated subpopulations disconnected from civic resources; Empirical evidence, operationalization, and real-world application of Detecting isolated subpopulations disconnected from civic resources
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Detecting isolated subpopulations disconnected from civic resources* (verified via 10-item post-reading MCQ).
+  - **Part 16: Software tools for SNA (R igraph/statnet, Gephi, UCINET)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Software tools for SNA (R igraph/statnet, Gephi, UCINET); Empirical evidence, operationalization, and real-world application of Software tools for SNA (R igraph/statnet, Gephi, UCINET)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Software tools for SNA (R igraph/statnet, Gephi, UCINET)* (verified via 10-item post-reading MCQ).
+  - **Part 17: Case study: mapping a local youth-service referral network**
+    - *Topics:* Case study; Applied & methodological implications of case study
+    - *Subtopics:* mapping a local youth-service referral network; Empirical evidence and boundary conditions of case study
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Case study: mapping a local youth-service referral network* (verified via 10-item post-reading MCQ).
+
+### Unit 17: Spatial Epidemiology, GIS, and Community Mapping
+- **Stage & Progression:** Stage 4 (Advanced Methods: Systems Modeling, Social Networks, and Mixed Methods — Intermediate to advanced / Advanced Knowledge)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Spatial Epidemiology, GIS, and Community Mapping* within Community Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 16 and mastery of earlier Stage 3–4 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Spatial Epidemiology, GIS, and Community Mapping* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world community psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 16 (where applicable). Feeds directly into Unit 18.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Geographic Information Systems (GIS) fundamentals in community psychology**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Geographic Information Systems (GIS) fundamentals in community psychology; Empirical evidence, operationalization, and real-world application of Geographic Information Systems (GIS) fundamentals in community psychology
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Geographic Information Systems (GIS) fundamentals in community psychology* (verified via 10-item post-reading MCQ).
+  - **Part 02: Geocoding community assets, clinics, food deserts, and risk exposures**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Geocoding community assets, clinics, food deserts, and risk exposures; Empirical evidence, operationalization, and real-world application of Geocoding community assets, clinics, food deserts, and risk exposures
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Geocoding community assets, clinics, food deserts, and risk exposures* (verified via 10-item post-reading MCQ).
+  - **Part 03: Overlaying census demographics, redlining maps, and health outcomes**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Overlaying census demographics, redlining maps, and health outcomes; Empirical evidence, operationalization, and real-world application of Overlaying census demographics, redlining maps, and health outcomes
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Overlaying census demographics, redlining maps, and health outcomes* (verified via 10-item post-reading MCQ).
+  - **Part 04: Spatial autocorrelation (Moran's I) and hotspot analysis**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Spatial autocorrelation (Moran's I) and hotspot analysis; Empirical evidence, operationalization, and real-world application of Spatial autocorrelation (Moran's I) and hotspot analysis
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Spatial autocorrelation (Moran's I) and hotspot analysis* (verified via 10-item post-reading MCQ).
+  - **Part 05: Modifiable Areal Unit Problem (MAUP) and ecological fallacy warnings**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Modifiable Areal Unit Problem (MAUP) and ecological fallacy warnings; Empirical evidence, operationalization, and real-world application of Modifiable Areal Unit Problem (MAUP) and ecological fallacy warnings
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Modifiable Areal Unit Problem (MAUP) and ecological fallacy warnings* (verified via 10-item post-reading MCQ).
+  - **Part 06: Participatory GIS (PGIS): residents mapping safety, belonging, and hazards**
+    - *Topics:* Participatory GIS (PGIS); Applied & methodological implications of participatory gis (pgis)
+    - *Subtopics:* residents mapping safety; belonging; hazards
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Participatory GIS (PGIS): residents mapping safety, belonging, and hazards* (verified via 10-item post-reading MCQ).
+  - **Part 07: Transit accessibility and 'service deserts' for mental health care**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Transit accessibility and 'service deserts' for mental health care; Empirical evidence, operationalization, and real-world application of Transit accessibility and 'service deserts' for mental health care
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Transit accessibility and 'service deserts' for mental health care* (verified via 10-item post-reading MCQ).
+  - **Part 08: Environmental racism mapping: air quality, heat islands, toxic sites**
+    - *Topics:* Environmental racism mapping; Applied & methodological implications of environmental racism mapping
+    - *Subtopics:* air quality; heat islands; toxic sites
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Environmental racism mapping: air quality, heat islands, toxic sites* (verified via 10-item post-reading MCQ).
+  - **Part 09: Alcohol/tobacco outlet density and neighborhood violence links**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Alcohol/tobacco outlet density and neighborhood violence links; Empirical evidence, operationalization, and real-world application of Alcohol/tobacco outlet density and neighborhood violence links
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Alcohol/tobacco outlet density and neighborhood violence links* (verified via 10-item post-reading MCQ).
+  - **Part 10: Dynamic mobility data vs static residential census tracts**
+    - *Topics:* Conceptual definition and assumptions of Dynamic mobility data; Conceptual definition and assumptions of static residential census tracts; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Dynamic mobility data; Core mechanisms of static residential census tracts; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Dynamic mobility data vs static residential census tracts* (verified via 10-item post-reading MCQ).
+  - **Part 11: Open-source GIS tools (QGIS, R sf/tidycensus) for nonprofits**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Open-source GIS tools (QGIS, R sf/tidycensus) for nonprofits; Empirical evidence, operationalization, and real-world application of Open-source GIS tools (QGIS, R sf/tidycensus) for nonprofits
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Open-source GIS tools (QGIS, R sf/tidycensus) for nonprofits* (verified via 10-item post-reading MCQ).
+  - **Part 12: Protecting location privacy and avoiding stigmatizing neighborhood maps**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Protecting location privacy and avoiding stigmatizing neighborhood maps; Empirical evidence, operationalization, and real-world application of Protecting location privacy and avoiding stigmatizing neighborhood maps
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Protecting location privacy and avoiding stigmatizing neighborhood maps* (verified via 10-item post-reading MCQ).
+  - **Part 13: Using spatial maps as persuasive visual evidence in city council hearings**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Using spatial maps as persuasive visual evidence in city council hearings; Empirical evidence, operationalization, and real-world application of Using spatial maps as persuasive visual evidence in city council hearings
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Using spatial maps as persuasive visual evidence in city council hearings* (verified via 10-item post-reading MCQ).
+  - **Part 14: Integrating spatial predictors into multilevel community models**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Integrating spatial predictors into multilevel community models; Empirical evidence, operationalization, and real-world application of Integrating spatial predictors into multilevel community models
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Integrating spatial predictors into multilevel community models* (verified via 10-item post-reading MCQ).
+  - **Part 15: Tracking neighborhood change (gentrification, displacement) over decades**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Tracking neighborhood change (gentrification, displacement) over decades; Empirical evidence, operationalization, and real-world application of Tracking neighborhood change (gentrification, displacement) over decades
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Tracking neighborhood change (gentrification, displacement) over decades* (verified via 10-item post-reading MCQ).
+  - **Part 16: Evaluating place-based community initiatives (e.g., Promise Neighborhoods)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Evaluating place-based community initiatives (e.g., Promise Neighborhoods); Empirical evidence, operationalization, and real-world application of Evaluating place-based community initiatives (e.g., Promise Neighborhoods)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evaluating place-based community initiatives (e.g., Promise Neighborhoods)* (verified via 10-item post-reading MCQ).
+  - **Part 17: Designing a participatory asset-and-barrier mapping workshop**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Designing a participatory asset-and-barrier mapping workshop; Empirical evidence, operationalization, and real-world application of Designing a participatory asset-and-barrier mapping workshop
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Designing a participatory asset-and-barrier mapping workshop* (verified via 10-item post-reading MCQ).
+
+### Unit 18: Systems Science: Agent-Based Modeling and System Dynamics
+- **Stage & Progression:** Stage 4 (Advanced Methods: Systems Modeling, Social Networks, and Mixed Methods — Intermediate to advanced / Advanced Knowledge)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Systems Science: Agent-Based Modeling and System Dynamics* within Community Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 17 and mastery of earlier Stage 3–4 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Systems Science: Agent-Based Modeling and System Dynamics* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world community psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 17 (where applicable). Feeds directly into Unit 19.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Why linear regression misses feedback loops, delays, and tipping points**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Why linear regression misses feedback loops, delays, and tipping points; Empirical evidence, operationalization, and real-world application of Why linear regression misses feedback loops, delays, and tipping points
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Why linear regression misses feedback loops, delays, and tipping points* (verified via 10-item post-reading MCQ).
+  - **Part 02: Causal Loop Diagrams (CLDs): reinforcing and balancing loops**
+    - *Topics:* Causal Loop Diagrams (CLDs); Applied & methodological implications of causal loop diagrams (clds)
+    - *Subtopics:* reinforcing; balancing loops
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Causal Loop Diagrams (CLDs): reinforcing and balancing loops* (verified via 10-item post-reading MCQ).
+  - **Part 03: Stock-and-flow diagrams in System Dynamics (SD)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Stock-and-flow diagrams in System Dynamics (SD); Empirical evidence, operationalization, and real-world application of Stock-and-flow diagrams in System Dynamics (SD)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Stock-and-flow diagrams in System Dynamics (SD)* (verified via 10-item post-reading MCQ).
+  - **Part 04: Group Model Building (GMB) with community members to co-create CLDs**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Group Model Building (GMB) with community members to co-create CLDs; Empirical evidence, operationalization, and real-world application of Group Model Building (GMB) with community members to co-create CLDs
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Group Model Building (GMB) with community members to co-create CLDs* (verified via 10-item post-reading MCQ).
+  - **Part 05: Identifying high-leverage structural interventions vs symptom fixes**
+    - *Topics:* Conceptual definition and assumptions of Identifying high-leverage structural interventions; Conceptual definition and assumptions of symptom fixes; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Identifying high-leverage structural interventions; Core mechanisms of symptom fixes; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Identifying high-leverage structural interventions vs symptom fixes* (verified via 10-item post-reading MCQ).
+  - **Part 06: Agent-Based Modeling (ABM): heterogeneous agents, rules, emergence**
+    - *Topics:* Agent-Based Modeling (ABM); Applied & methodological implications of agent-based modeling (abm)
+    - *Subtopics:* heterogeneous agents; rules; emergence
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Agent-Based Modeling (ABM): heterogeneous agents, rules, emergence* (verified via 10-item post-reading MCQ).
+  - **Part 07: Schelling's segregation model and emergent neighborhood polarization**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Schelling's segregation model and emergent neighborhood polarization; Empirical evidence, operationalization, and real-world application of Schelling's segregation model and emergent neighborhood polarization
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Schelling's segregation model and emergent neighborhood polarization* (verified via 10-item post-reading MCQ).
+  - **Part 08: Modeling disease spread, stigma, or service bottlenecks with ABM**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Modeling disease spread, stigma, or service bottlenecks with ABM; Empirical evidence, operationalization, and real-world application of Modeling disease spread, stigma, or service bottlenecks with ABM
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Modeling disease spread, stigma, or service bottlenecks with ABM* (verified via 10-item post-reading MCQ).
+  - **Part 09: Calibrating and validating simulation models with empirical community data**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Calibrating and validating simulation models with empirical community data; Empirical evidence, operationalization, and real-world application of Calibrating and validating simulation models with empirical community data
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Calibrating and validating simulation models with empirical community data* (verified via 10-item post-reading MCQ).
+  - **Part 10: Sensitivity analysis and scenario testing ('what-if' policy labs)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Sensitivity analysis and scenario testing ('what-if' policy labs); Empirical evidence, operationalization, and real-world application of Sensitivity analysis and scenario testing ('what-if' policy labs)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sensitivity analysis and scenario testing ('what-if' policy labs)* (verified via 10-item post-reading MCQ).
+  - **Part 11: Fuzzy Cognitive Mapping (FCM) for participatory systems modeling**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Fuzzy Cognitive Mapping (FCM) for participatory systems modeling; Empirical evidence, operationalization, and real-world application of Fuzzy Cognitive Mapping (FCM) for participatory systems modeling
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Fuzzy Cognitive Mapping (FCM) for participatory systems modeling* (verified via 10-item post-reading MCQ).
+  - **Part 12: Soft Systems Methodology (Checkland) for messy multi-stakeholder problems**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Soft Systems Methodology (Checkland) for messy multi-stakeholder problems; Empirical evidence, operationalization, and real-world application of Soft Systems Methodology (Checkland) for messy multi-stakeholder problems
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Soft Systems Methodology (Checkland) for messy multi-stakeholder problems* (verified via 10-item post-reading MCQ).
+  - **Part 13: Limitations and communication challenges of computational models**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Limitations and communication challenges of computational models; Empirical evidence, operationalization, and real-world application of Limitations and communication challenges of computational models
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Limitations and communication challenges of computational models* (verified via 10-item post-reading MCQ).
+  - **Part 14: Combining systems modeling with qualitative ethnography**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Combining systems modeling with qualitative ethnography; Empirical evidence, operationalization, and real-world application of Combining systems modeling with qualitative ethnography
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Combining systems modeling with qualitative ethnography* (verified via 10-item post-reading MCQ).
+  - **Part 15: Preventing 'black-box' technocracy in community decision making**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Preventing 'black-box' technocracy in community decision making; Empirical evidence, operationalization, and real-world application of Preventing 'black-box' technocracy in community decision making
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Preventing 'black-box' technocracy in community decision making* (verified via 10-item post-reading MCQ).
+  - **Part 16: Software overview: Vensim, Stella, NetLogo, R/Python ABM**
+    - *Topics:* Software overview; Applied & methodological implications of software overview
+    - *Subtopics:* Vensim; Stella; NetLogo; R/Python ABM
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Software overview: Vensim, Stella, NetLogo, R/Python ABM* (verified via 10-item post-reading MCQ).
+  - **Part 17: Building a Causal Loop Diagram for local housing or youth mental health**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Building a Causal Loop Diagram for local housing or youth mental health; Empirical evidence, operationalization, and real-world application of Building a Causal Loop Diagram for local housing or youth mental health
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Building a Causal Loop Diagram for local housing or youth mental health* (verified via 10-item post-reading MCQ).
+
+### Unit 19: Advanced Qualitative and Participatory Analysis
+- **Stage & Progression:** Stage 4 (Advanced Methods: Systems Modeling, Social Networks, and Mixed Methods — Intermediate to advanced / Advanced Knowledge)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Advanced Qualitative and Participatory Analysis* within Community Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 18 and mastery of earlier Stage 3–4 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Advanced Qualitative and Participatory Analysis* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world community psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 18 (where applicable). Feeds directly into Unit 20.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Grounded Theory, Interpretative Phenomenological Analysis (IPA), Thematic Analysis**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Grounded Theory, Interpretative Phenomenological Analysis (IPA), Thematic Analysis; Empirical evidence, operationalization, and real-world application of Grounded Theory, Interpretative Phenomenological Analysis (IPA), Thematic Analysis
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Grounded Theory, Interpretative Phenomenological Analysis (IPA), Thematic Analysis* (verified via 10-item post-reading MCQ).
+  - **Part 02: Critical Discourse Analysis (CDA) for exposing power in policy texts**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Critical Discourse Analysis (CDA) for exposing power in policy texts; Empirical evidence, operationalization, and real-world application of Critical Discourse Analysis (CDA) for exposing power in policy texts
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Critical Discourse Analysis (CDA) for exposing power in policy texts* (verified via 10-item post-reading MCQ).
+  - **Part 03: Institutional Ethnography (Dorothy Smith) tracing ruling relations**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Institutional Ethnography (Dorothy Smith) tracing ruling relations; Empirical evidence, operationalization, and real-world application of Institutional Ethnography (Dorothy Smith) tracing ruling relations
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Institutional Ethnography (Dorothy Smith) tracing ruling relations* (verified via 10-item post-reading MCQ).
+  - **Part 04: Participatory qualitative coding: training community co-researchers**
+    - *Topics:* Participatory qualitative coding; Applied & methodological implications of participatory qualitative coding
+    - *Subtopics:* training community co-researchers; Empirical evidence and boundary conditions of participatory qualitative coding
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Participatory qualitative coding: training community co-researchers* (verified via 10-item post-reading MCQ).
+  - **Part 05: Member checking vs member reflections and epistemic authority**
+    - *Topics:* Conceptual definition and assumptions of Member checking; Conceptual definition and assumptions of member reflections and epistemic authority; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Member checking; Core mechanisms of member reflections and epistemic authority; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Member checking vs member reflections and epistemic authority* (verified via 10-item post-reading MCQ).
+  - **Part 06: Triangulation, crystallization, and trustworthiness criteria (Lincoln & Guba)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Triangulation, crystallization, and trustworthiness criteria (Lincoln & Guba); Empirical evidence, operationalization, and real-world application of Triangulation, crystallization, and trustworthiness criteria (Lincoln & Guba)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Triangulation, crystallization, and trustworthiness criteria (Lincoln & Guba)* (verified via 10-item post-reading MCQ).
+  - **Part 07: Analyzing visual, artistic, and Photovoice data systematically**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Analyzing visual, artistic, and Photovoice data systematically; Empirical evidence, operationalization, and real-world application of Analyzing visual, artistic, and Photovoice data systematically
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Analyzing visual, artistic, and Photovoice data systematically* (verified via 10-item post-reading MCQ).
+  - **Part 08: Rapid Qualitative Analysis (RQA) for time-sensitive policy and crisis work**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Rapid Qualitative Analysis (RQA) for time-sensitive policy and crisis work; Empirical evidence, operationalization, and real-world application of Rapid Qualitative Analysis (RQA) for time-sensitive policy and crisis work
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Rapid Qualitative Analysis (RQA) for time-sensitive policy and crisis work* (verified via 10-item post-reading MCQ).
+  - **Part 09: Ethnographic observation of behavior settings and public spaces**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ethnographic observation of behavior settings and public spaces; Empirical evidence, operationalization, and real-world application of Ethnographic observation of behavior settings and public spaces
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ethnographic observation of behavior settings and public spaces* (verified via 10-item post-reading MCQ).
+  - **Part 10: Positionality statements and continuous reflexivity journals**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Positionality statements and continuous reflexivity journals; Empirical evidence, operationalization, and real-world application of Positionality statements and continuous reflexivity journals
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Positionality statements and continuous reflexivity journals* (verified via 10-item post-reading MCQ).
+  - **Part 11: Software-assisted qualitative analysis (NVivo, Dedoose, RQDA) in teams**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Software-assisted qualitative analysis (NVivo, Dedoose, RQDA) in teams; Empirical evidence, operationalization, and real-world application of Software-assisted qualitative analysis (NVivo, Dedoose, RQDA) in teams
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Software-assisted qualitative analysis (NVivo, Dedoose, RQDA) in teams* (verified via 10-item post-reading MCQ).
+  - **Part 12: Maintaining confidentiality in small, recognizable communities**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Maintaining confidentiality in small, recognizable communities; Empirical evidence, operationalization, and real-world application of Maintaining confidentiality in small, recognizable communities
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Maintaining confidentiality in small, recognizable communities* (verified via 10-item post-reading MCQ).
+  - **Part 13: Transforming qualitative themes into survey items or policy narratives**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Transforming qualitative themes into survey items or policy narratives; Empirical evidence, operationalization, and real-world application of Transforming qualitative themes into survey items or policy narratives
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Transforming qualitative themes into survey items or policy narratives* (verified via 10-item post-reading MCQ).
+  - **Part 14: Handling conflicting interpretations between academics and residents**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Handling conflicting interpretations between academics and residents; Empirical evidence, operationalization, and real-world application of Handling conflicting interpretations between academics and residents
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Handling conflicting interpretations between academics and residents* (verified via 10-item post-reading MCQ).
+  - **Part 15: Synthesizing qualitative studies via meta-ethnography**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Synthesizing qualitative studies via meta-ethnography; Empirical evidence, operationalization, and real-world application of Synthesizing qualitative studies via meta-ethnography
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Synthesizing qualitative studies via meta-ethnography* (verified via 10-item post-reading MCQ).
+  - **Part 16: Writing vivid, respectful, non-exploitative qualitative reports**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Writing vivid, respectful, non-exploitative qualitative reports; Empirical evidence, operationalization, and real-world application of Writing vivid, respectful, non-exploitative qualitative reports
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Writing vivid, respectful, non-exploitative qualitative reports* (verified via 10-item post-reading MCQ).
+  - **Part 17: Designing a participatory thematic analysis workflow**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Designing a participatory thematic analysis workflow; Empirical evidence, operationalization, and real-world application of Designing a participatory thematic analysis workflow
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Designing a participatory thematic analysis workflow* (verified via 10-item post-reading MCQ).
+
+### Unit 20: Multilevel and Quasi-Experimental Community Evaluation
+- **Stage & Progression:** Stage 4 (Advanced Methods: Systems Modeling, Social Networks, and Mixed Methods — Intermediate to advanced / Advanced Knowledge)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Multilevel and Quasi-Experimental Community Evaluation* within Community Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 19 and mastery of earlier Stage 3–4 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Multilevel and Quasi-Experimental Community Evaluation* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world community psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 19 (where applicable). Feeds directly into Unit 21.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Nested community data: individuals in neighborhoods, schools, coalitions**
+    - *Topics:* Nested community data; Applied & methodological implications of nested community data
+    - *Subtopics:* individuals in neighborhoods; schools; coalitions
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Nested community data: individuals in neighborhoods, schools, coalitions* (verified via 10-item post-reading MCQ).
+  - **Part 02: Intraclass Correlation Coefficient (ICC) for neighborhood/school clustering**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Intraclass Correlation Coefficient (ICC) for neighborhood/school clustering; Empirical evidence, operationalization, and real-world application of Intraclass Correlation Coefficient (ICC) for neighborhood/school clustering
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Intraclass Correlation Coefficient (ICC) for neighborhood/school clustering* (verified via 10-item post-reading MCQ).
+  - **Part 03: Cluster-Randomized Trials (CRTs): design effect and sample size**
+    - *Topics:* Cluster-Randomized Trials (CRTs); Applied & methodological implications of cluster-randomized trials (crts)
+    - *Subtopics:* design effect; sample size
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cluster-Randomized Trials (CRTs): design effect and sample size* (verified via 10-item post-reading MCQ).
+  - **Part 04: Stepped-wedge cluster designs when withholding intervention is unethical**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Stepped-wedge cluster designs when withholding intervention is unethical; Empirical evidence, operationalization, and real-world application of Stepped-wedge cluster designs when withholding intervention is unethical
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Stepped-wedge cluster designs when withholding intervention is unethical* (verified via 10-item post-reading MCQ).
+  - **Part 05: Interrupted Time-Series (ITS) with and without comparison communities**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Interrupted Time-Series (ITS) with and without comparison communities; Empirical evidence, operationalization, and real-world application of Interrupted Time-Series (ITS) with and without comparison communities
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Interrupted Time-Series (ITS) with and without comparison communities* (verified via 10-item post-reading MCQ).
+  - **Part 06: Difference-in-Differences (DiD) for municipal/state policy evaluations**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Difference-in-Differences (DiD) for municipal/state policy evaluations; Empirical evidence, operationalization, and real-world application of Difference-in-Differences (DiD) for municipal/state policy evaluations
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Difference-in-Differences (DiD) for municipal/state policy evaluations* (verified via 10-item post-reading MCQ).
+  - **Part 07: Propensity score weighting for non-randomized community program participants**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Propensity score weighting for non-randomized community program participants; Empirical evidence, operationalization, and real-world application of Propensity score weighting for non-randomized community program participants
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Propensity score weighting for non-randomized community program participants* (verified via 10-item post-reading MCQ).
+  - **Part 08: Synthetic control methods for single-city or single-state policy shifts**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Synthetic control methods for single-city or single-state policy shifts; Empirical evidence, operationalization, and real-world application of Synthetic control methods for single-city or single-state policy shifts
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Synthetic control methods for single-city or single-state policy shifts* (verified via 10-item post-reading MCQ).
+  - **Part 09: Handling community mobility, attrition, and changing denominators**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Handling community mobility, attrition, and changing denominators; Empirical evidence, operationalization, and real-world application of Handling community mobility, attrition, and changing denominators
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Handling community mobility, attrition, and changing denominators* (verified via 10-item post-reading MCQ).
+  - **Part 10: Measuring setting-level outcomes directly (not just aggregated self-reports)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Measuring setting-level outcomes directly (not just aggregated self-reports); Empirical evidence, operationalization, and real-world application of Measuring setting-level outcomes directly (not just aggregated self-reports)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Measuring setting-level outcomes directly (not just aggregated self-reports)* (verified via 10-item post-reading MCQ).
+  - **Part 11: Mixed-methods integration matrices (joint displays) for stakeholders**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Mixed-methods integration matrices (joint displays) for stakeholders; Empirical evidence, operationalization, and real-world application of Mixed-methods integration matrices (joint displays) for stakeholders
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mixed-methods integration matrices (joint displays) for stakeholders* (verified via 10-item post-reading MCQ).
+  - **Part 12: Evaluating complex adaptive interventions (MRC guidance)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Evaluating complex adaptive interventions (MRC guidance); Empirical evidence, operationalization, and real-world application of Evaluating complex adaptive interventions (MRC guidance)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evaluating complex adaptive interventions (MRC guidance)* (verified via 10-item post-reading MCQ).
+  - **Part 13: Meta-analysis of community-level and prevention trials**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Meta-analysis of community-level and prevention trials; Empirical evidence, operationalization, and real-world application of Meta-analysis of community-level and prevention trials
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Meta-analysis of community-level and prevention trials* (verified via 10-item post-reading MCQ).
+  - **Part 14: Transparency and pre-registration in community evaluation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Transparency and pre-registration in community evaluation; Empirical evidence, operationalization, and real-world application of Transparency and pre-registration in community evaluation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Transparency and pre-registration in community evaluation* (verified via 10-item post-reading MCQ).
+  - **Part 15: Avoiding spin when community trials yield null or mixed results**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Avoiding spin when community trials yield null or mixed results; Empirical evidence, operationalization, and real-world application of Avoiding spin when community trials yield null or mixed results
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Avoiding spin when community trials yield null or mixed results* (verified via 10-item post-reading MCQ).
+  - **Part 16: Building shared data dashboards across municipal agencies**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Building shared data dashboards across municipal agencies; Empirical evidence, operationalization, and real-world application of Building shared data dashboards across municipal agencies
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Building shared data dashboards across municipal agencies* (verified via 10-item post-reading MCQ).
+  - **Part 17: Drafting a quasi-experimental evaluation plan for a city initiative**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Drafting a quasi-experimental evaluation plan for a city initiative; Empirical evidence, operationalization, and real-world application of Drafting a quasi-experimental evaluation plan for a city initiative
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Drafting a quasi-experimental evaluation plan for a city initiative* (verified via 10-item post-reading MCQ).
+
+### Unit 21: Critical Community Psychology and Epistemic Justice
+- **Stage & Progression:** Stage 5 (Critical Theory, Ethics of Partnership, and Institutional Leadership — Advanced / Critical Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Critical Community Psychology and Epistemic Justice* within Community Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 20 and mastery of earlier Stage 4–5 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Critical Community Psychology and Epistemic Justice* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world community psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 20 (where applicable). Feeds directly into Unit 22.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Epistemic injustice (Miranda Fricker): testimonial and hermeneutical injustice**
+    - *Topics:* Epistemic injustice (Miranda Fricker); Applied & methodological implications of epistemic injustice (miranda fricker)
+    - *Subtopics:* testimonial; hermeneutical injustice
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Epistemic injustice (Miranda Fricker): testimonial and hermeneutical injustice* (verified via 10-item post-reading MCQ).
+  - **Part 02: Critiquing mainstream psychology's complicity in inequality**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Critiquing mainstream psychology's complicity in inequality; Empirical evidence, operationalization, and real-world application of Critiquing mainstream psychology's complicity in inequality
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Critiquing mainstream psychology's complicity in inequality* (verified via 10-item post-reading MCQ).
+  - **Part 03: Neoliberalism, individualism, and the privatization of social problems**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Neoliberalism, individualism, and the privatization of social problems; Empirical evidence, operationalization, and real-world application of Neoliberalism, individualism, and the privatization of social problems
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Neoliberalism, individualism, and the privatization of social problems* (verified via 10-item post-reading MCQ).
+  - **Part 04: Intersection of feminist, queer, disability, and decolonial theories**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Intersection of feminist, queer, disability, and decolonial theories; Empirical evidence, operationalization, and real-world application of Intersection of feminist, queer, disability, and decolonial theories
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Intersection of feminist, queer, disability, and decolonial theories* (verified via 10-item post-reading MCQ).
+  - **Part 05: Abolitionist perspectives on carceral mental health and policing**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Abolitionist perspectives on carceral mental health and policing; Empirical evidence, operationalization, and real-world application of Abolitionist perspectives on carceral mental health and policing
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Abolitionist perspectives on carceral mental health and policing* (verified via 10-item post-reading MCQ).
+  - **Part 06: Mutual aid vs charity models of community support**
+    - *Topics:* Conceptual definition and assumptions of Mutual aid; Conceptual definition and assumptions of charity models of community support; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Mutual aid; Core mechanisms of charity models of community support; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mutual aid vs charity models of community support* (verified via 10-item post-reading MCQ).
+  - **Part 07: Navigating the 'Nonprofit Industrial Complex' (INCITE!) tensions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Navigating the 'Nonprofit Industrial Complex' (INCITE!) tensions; Empirical evidence, operationalization, and real-world application of Navigating the 'Nonprofit Industrial Complex' (INCITE!) tensions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Navigating the 'Nonprofit Industrial Complex' (INCITE!) tensions* (verified via 10-item post-reading MCQ).
+  - **Part 08: Funder-driven mission drift vs community-driven accountability**
+    - *Topics:* Conceptual definition and assumptions of Funder-driven mission drift; Conceptual definition and assumptions of community-driven accountability; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Funder-driven mission drift; Core mechanisms of community-driven accountability; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Funder-driven mission drift vs community-driven accountability* (verified via 10-item post-reading MCQ).
+  - **Part 09: Academic reward systems (publish-or-perish) clashing with slow CBPR**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Academic reward systems (publish-or-perish) clashing with slow CBPR; Empirical evidence, operationalization, and real-world application of Academic reward systems (publish-or-perish) clashing with slow CBPR
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Academic reward systems (publish-or-perish) clashing with slow CBPR* (verified via 10-item post-reading MCQ).
+  - **Part 10: Co-opting radical concepts (empowerment, resilience, trauma-informed)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Co-opting radical concepts (empowerment, resilience, trauma-informed); Empirical evidence, operationalization, and real-world application of Co-opting radical concepts (empowerment, resilience, trauma-informed)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Co-opting radical concepts (empowerment, resilience, trauma-informed)* (verified via 10-item post-reading MCQ).
+  - **Part 11: Practicing solidarity without speaking over marginalized leaders**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Practicing solidarity without speaking over marginalized leaders; Empirical evidence, operationalization, and real-world application of Practicing solidarity without speaking over marginalized leaders
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Practicing solidarity without speaking over marginalized leaders* (verified via 10-item post-reading MCQ).
+  - **Part 12: Conflict transformation within progressive coalitions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Conflict transformation within progressive coalitions; Empirical evidence, operationalization, and real-world application of Conflict transformation within progressive coalitions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Conflict transformation within progressive coalitions* (verified via 10-item post-reading MCQ).
+  - **Part 13: Evaluating theoretical rigor in critical scholarship**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Evaluating theoretical rigor in critical scholarship; Empirical evidence, operationalization, and real-world application of Evaluating theoretical rigor in critical scholarship
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evaluating theoretical rigor in critical scholarship* (verified via 10-item post-reading MCQ).
+  - **Part 14: Writing critical community psychology for both scholarly and activist audiences**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Writing critical community psychology for both scholarly and activist audiences; Empirical evidence, operationalization, and real-world application of Writing critical community psychology for both scholarly and activist audiences
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Writing critical community psychology for both scholarly and activist audiences* (verified via 10-item post-reading MCQ).
+  - **Part 15: Pedagogy for Liberation: teaching community psychology experientially**
+    - *Topics:* Pedagogy for Liberation; Applied & methodological implications of pedagogy for liberation
+    - *Subtopics:* teaching community psychology experientially; Empirical evidence and boundary conditions of pedagogy for liberation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Pedagogy for Liberation: teaching community psychology experientially* (verified via 10-item post-reading MCQ).
+  - **Part 16: Sustaining hope and critical realism against cynicism**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Sustaining hope and critical realism against cynicism; Empirical evidence, operationalization, and real-world application of Sustaining hope and critical realism against cynicism
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sustaining hope and critical realism against cynicism* (verified via 10-item post-reading MCQ).
+  - **Part 17: Critical essay on epistemic justice in mental health systems**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Critical essay on epistemic justice in mental health systems; Empirical evidence, operationalization, and real-world application of Critical essay on epistemic justice in mental health systems
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Critical essay on epistemic justice in mental health systems* (verified via 10-item post-reading MCQ).
+
+### Unit 22: Ethical Dilemmas in Community Research and Practice
+- **Stage & Progression:** Stage 5 (Critical Theory, Ethics of Partnership, and Institutional Leadership — Advanced / Critical Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Ethical Dilemmas in Community Research and Practice* within Community Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 21 and mastery of earlier Stage 4–5 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Ethical Dilemmas in Community Research and Practice* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world community psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 21 (where applicable). Feeds directly into Unit 23.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Belmont Report limits when risks and benefits accrue to communities, not just individuals**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Belmont Report limits when risks and benefits accrue to communities, not just individuals; Empirical evidence, operationalization, and real-world application of Belmont Report limits when risks and benefits accrue to communities, not just individuals
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Belmont Report limits when risks and benefits accrue to communities, not just individuals* (verified via 10-item post-reading MCQ).
+  - **Part 02: Community-level consent and Tribal/Indigenous IRB governance**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Community-level consent and Tribal/Indigenous IRB governance; Empirical evidence, operationalization, and real-world application of Community-level consent and Tribal/Indigenous IRB governance
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Community-level consent and Tribal/Indigenous IRB governance* (verified via 10-item post-reading MCQ).
+  - **Part 03: Confidentiality and anonymity when communities want public credit**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Confidentiality and anonymity when communities want public credit; Empirical evidence, operationalization, and real-world application of Confidentiality and anonymity when communities want public credit
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Confidentiality and anonymity when communities want public credit* (verified via 10-item post-reading MCQ).
+  - **Part 04: Compensating community co-researchers fairly without welfare-benefit cliffs**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Compensating community co-researchers fairly without welfare-benefit cliffs; Empirical evidence, operationalization, and real-world application of Compensating community co-researchers fairly without welfare-benefit cliffs
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Compensating community co-researchers fairly without welfare-benefit cliffs* (verified via 10-item post-reading MCQ).
+  - **Part 05: Navigating dual and multiple roles as neighbor, advocate, and researcher**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Navigating dual and multiple roles as neighbor, advocate, and researcher; Empirical evidence, operationalization, and real-world application of Navigating dual and multiple roles as neighbor, advocate, and researcher
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Navigating dual and multiple roles as neighbor, advocate, and researcher* (verified via 10-item post-reading MCQ).
+  - **Part 06: Managing illegal or stigmatized disclosures (undocumented status, substance use)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Managing illegal or stigmatized disclosures (undocumented status, substance use); Empirical evidence, operationalization, and real-world application of Managing illegal or stigmatized disclosures (undocumented status, substance use)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Managing illegal or stigmatized disclosures (undocumented status, substance use)* (verified via 10-item post-reading MCQ).
+  - **Part 07: Ethical exit strategies when grant funding expires ('abandonment' risk)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ethical exit strategies when grant funding expires ('abandonment' risk); Empirical evidence, operationalization, and real-world application of Ethical exit strategies when grant funding expires ('abandonment' risk)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ethical exit strategies when grant funding expires ('abandonment' risk)* (verified via 10-item post-reading MCQ).
+  - **Part 08: Handling discoveries of organizational corruption or harm in partner agencies**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Handling discoveries of organizational corruption or harm in partner agencies; Empirical evidence, operationalization, and real-world application of Handling discoveries of organizational corruption or harm in partner agencies
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Handling discoveries of organizational corruption or harm in partner agencies* (verified via 10-item post-reading MCQ).
+  - **Part 09: Informed consent in public spaces, protests, and digital communities**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Informed consent in public spaces, protests, and digital communities; Empirical evidence, operationalization, and real-world application of Informed consent in public spaces, protests, and digital communities
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Informed consent in public spaces, protests, and digital communities* (verified via 10-item post-reading MCQ).
+  - **Part 10: Data ownership, intellectual property, and preventing extractive publishing**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Data ownership, intellectual property, and preventing extractive publishing; Empirical evidence, operationalization, and real-world application of Data ownership, intellectual property, and preventing extractive publishing
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Data ownership, intellectual property, and preventing extractive publishing* (verified via 10-item post-reading MCQ).
+  - **Part 11: Whistleblowing vs maintaining coalition access**
+    - *Topics:* Conceptual definition and assumptions of Whistleblowing; Conceptual definition and assumptions of maintaining coalition access; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Whistleblowing; Core mechanisms of maintaining coalition access; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Whistleblowing vs maintaining coalition access* (verified via 10-item post-reading MCQ).
+  - **Part 12: Safety protocols for researchers and residents in high-violence or repressive zones**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Safety protocols for researchers and residents in high-violence or repressive zones; Empirical evidence, operationalization, and real-world application of Safety protocols for researchers and residents in high-violence or repressive zones
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Safety protocols for researchers and residents in high-violence or repressive zones* (verified via 10-item post-reading MCQ).
+  - **Part 13: Addressing vicarious trauma and activist burnout ethically**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Addressing vicarious trauma and activist burnout ethically; Empirical evidence, operationalization, and real-world application of Addressing vicarious trauma and activist burnout ethically
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Addressing vicarious trauma and activist burnout ethically* (verified via 10-item post-reading MCQ).
+  - **Part 14: APA and SCRA ethical guidelines in community contexts**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of APA and SCRA ethical guidelines in community contexts; Empirical evidence, operationalization, and real-world application of APA and SCRA ethical guidelines in community contexts
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *APA and SCRA ethical guidelines in community contexts* (verified via 10-item post-reading MCQ).
+  - **Part 15: Case deliberation using multi-stakeholder ethical matrices**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Case deliberation using multi-stakeholder ethical matrices; Empirical evidence, operationalization, and real-world application of Case deliberation using multi-stakeholder ethical matrices
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Case deliberation using multi-stakeholder ethical matrices* (verified via 10-item post-reading MCQ).
+  - **Part 16: Establishing Community Ethics Review Boards (CERBs)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Establishing Community Ethics Review Boards (CERBs); Empirical evidence, operationalization, and real-world application of Establishing Community Ethics Review Boards (CERBs)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Establishing Community Ethics Review Boards (CERBs)* (verified via 10-item post-reading MCQ).
+  - **Part 17: Drafting an ethical exit and sustainability charter**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Drafting an ethical exit and sustainability charter; Empirical evidence, operationalization, and real-world application of Drafting an ethical exit and sustainability charter
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Drafting an ethical exit and sustainability charter* (verified via 10-item post-reading MCQ).
+
+### Unit 23: Organizational Capacity Building and Nonprofit Consulting
+- **Stage & Progression:** Stage 5 (Critical Theory, Ethics of Partnership, and Institutional Leadership — Advanced / Critical Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Organizational Capacity Building and Nonprofit Consulting* within Community Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 22 and mastery of earlier Stage 4–5 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Organizational Capacity Building and Nonprofit Consulting* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world community psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 22 (where applicable). Feeds directly into Unit 24.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Diagnosing grassroots and nonprofit organizational health**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Diagnosing grassroots and nonprofit organizational health; Empirical evidence, operationalization, and real-world application of Diagnosing grassroots and nonprofit organizational health
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Diagnosing grassroots and nonprofit organizational health* (verified via 10-item post-reading MCQ).
+  - **Part 02: Strategic planning that centers community voice, not just board donors**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Strategic planning that centers community voice, not just board donors; Empirical evidence, operationalization, and real-world application of Strategic planning that centers community voice, not just board donors
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Strategic planning that centers community voice, not just board donors* (verified via 10-item post-reading MCQ).
+  - **Part 03: Board governance, bylaws, and transitioning from founder-led orgs**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Board governance, bylaws, and transitioning from founder-led orgs; Empirical evidence, operationalization, and real-world application of Board governance, bylaws, and transitioning from founder-led orgs
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Board governance, bylaws, and transitioning from founder-led orgs* (verified via 10-item post-reading MCQ).
+  - **Part 04: Financial sustainability: diversifying grants, contracts, earned revenue**
+    - *Topics:* Financial sustainability; Applied & methodological implications of financial sustainability
+    - *Subtopics:* diversifying grants; contracts; earned revenue
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Financial sustainability: diversifying grants, contracts, earned revenue* (verified via 10-item post-reading MCQ).
+  - **Part 05: Staff supervision, living wages, and anti-burnout culture in nonprofits**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Staff supervision, living wages, and anti-burnout culture in nonprofits; Empirical evidence, operationalization, and real-world application of Staff supervision, living wages, and anti-burnout culture in nonprofits
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Staff supervision, living wages, and anti-burnout culture in nonprofits* (verified via 10-item post-reading MCQ).
+  - **Part 06: Building trauma-informed, equitable HR policies inside advocacy orgs**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Building trauma-informed, equitable HR policies inside advocacy orgs; Empirical evidence, operationalization, and real-world application of Building trauma-informed, equitable HR policies inside advocacy orgs
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Building trauma-informed, equitable HR policies inside advocacy orgs* (verified via 10-item post-reading MCQ).
+  - **Part 07: Managing inter-agency competition for scarce municipal/philanthropic funds**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Managing inter-agency competition for scarce municipal/philanthropic funds; Empirical evidence, operationalization, and real-world application of Managing inter-agency competition for scarce municipal/philanthropic funds
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Managing inter-agency competition for scarce municipal/philanthropic funds* (verified via 10-item post-reading MCQ).
+  - **Part 08: Facilitating multi-stakeholder retreats and strategic alignment**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Facilitating multi-stakeholder retreats and strategic alignment; Empirical evidence, operationalization, and real-world application of Facilitating multi-stakeholder retreats and strategic alignment
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Facilitating multi-stakeholder retreats and strategic alignment* (verified via 10-item post-reading MCQ).
+  - **Part 09: Integrating data systems without drowning frontline staff in paperwork**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Integrating data systems without drowning frontline staff in paperwork; Empirical evidence, operationalization, and real-world application of Integrating data systems without drowning frontline staff in paperwork
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Integrating data systems without drowning frontline staff in paperwork* (verified via 10-item post-reading MCQ).
+  - **Part 10: Crisis management for nonprofits (scandals, funding cuts, leadership exits)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Crisis management for nonprofits (scandals, funding cuts, leadership exits); Empirical evidence, operationalization, and real-world application of Crisis management for nonprofits (scandals, funding cuts, leadership exits)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Crisis management for nonprofits (scandals, funding cuts, leadership exits)* (verified via 10-item post-reading MCQ).
+  - **Part 11: Evaluating organizational learning and adaptability**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Evaluating organizational learning and adaptability; Empirical evidence, operationalization, and real-world application of Evaluating organizational learning and adaptability
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evaluating organizational learning and adaptability* (verified via 10-item post-reading MCQ).
+  - **Part 12: Succession planning and mentoring emerging community leaders**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Succession planning and mentoring emerging community leaders; Empirical evidence, operationalization, and real-world application of Succession planning and mentoring emerging community leaders
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Succession planning and mentoring emerging community leaders* (verified via 10-item post-reading MCQ).
+  - **Part 13: Legal compliance, 501(c)(3)/NGO regulations, and lobbying limits**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Legal compliance, 501(c)(3)/NGO regulations, and lobbying limits; Empirical evidence, operationalization, and real-world application of Legal compliance, 501(c)(3)/NGO regulations, and lobbying limits
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Legal compliance, 501(c)(3)/NGO regulations, and lobbying limits* (verified via 10-item post-reading MCQ).
+  - **Part 14: Building shared administrative backbones for small grassroots groups**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Building shared administrative backbones for small grassroots groups; Empirical evidence, operationalization, and real-world application of Building shared administrative backbones for small grassroots groups
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Building shared administrative backbones for small grassroots groups* (verified via 10-item post-reading MCQ).
+  - **Part 15: Consultative humility: supporting without taking over**
+    - *Topics:* Consultative humility; Applied & methodological implications of consultative humility
+    - *Subtopics:* supporting without taking over; Empirical evidence and boundary conditions of consultative humility
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Consultative humility: supporting without taking over* (verified via 10-item post-reading MCQ).
+  - **Part 16: Measuring organizational empowerment outcomes**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Measuring organizational empowerment outcomes; Empirical evidence, operationalization, and real-world application of Measuring organizational empowerment outcomes
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Measuring organizational empowerment outcomes* (verified via 10-item post-reading MCQ).
+  - **Part 17: Conducting a pro-bono organizational capacity audit**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Conducting a pro-bono organizational capacity audit; Empirical evidence, operationalization, and real-world application of Conducting a pro-bono organizational capacity audit
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Conducting a pro-bono organizational capacity audit* (verified via 10-item post-reading MCQ).
+
+### Unit 24: Translational Prevention and Large-Scale Systems Reform
+- **Stage & Progression:** Stage 5 (Critical Theory, Ethics of Partnership, and Institutional Leadership — Advanced / Critical Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Translational Prevention and Large-Scale Systems Reform* within Community Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 23 and mastery of earlier Stage 4–5 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Translational Prevention and Large-Scale Systems Reform* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world community psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 23 (where applicable). Feeds directly into Unit 25.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Taking evidence-based community models (e.g., Communities That Care) to scale**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Taking evidence-based community models (e.g., Communities That Care) to scale; Empirical evidence, operationalization, and real-world application of Taking evidence-based community models (e.g., Communities That Care) to scale
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Taking evidence-based community models (e.g., Communities That Care) to scale* (verified via 10-item post-reading MCQ).
+  - **Part 02: Balancing fidelity to core mechanisms with local cultural ownership**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Balancing fidelity to core mechanisms with local cultural ownership; Empirical evidence, operationalization, and real-world application of Balancing fidelity to core mechanisms with local cultural ownership
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Balancing fidelity to core mechanisms with local cultural ownership* (verified via 10-item post-reading MCQ).
+  - **Part 03: Integrating mental health, housing, education, and labor policies**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Integrating mental health, housing, education, and labor policies; Empirical evidence, operationalization, and real-world application of Integrating mental health, housing, education, and labor policies
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Integrating mental health, housing, education, and labor policies* (verified via 10-item post-reading MCQ).
+  - **Part 04: Designing municipal 'Mental Health in All Policies' frameworks**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Designing municipal 'Mental Health in All Policies' frameworks; Empirical evidence, operationalization, and real-world application of Designing municipal 'Mental Health in All Policies' frameworks
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Designing municipal 'Mental Health in All Policies' frameworks* (verified via 10-item post-reading MCQ).
+  - **Part 05: Financing upstream prevention via braided funding and Medicaid waivers**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Financing upstream prevention via braided funding and Medicaid waivers; Empirical evidence, operationalization, and real-world application of Financing upstream prevention via braided funding and Medicaid waivers
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Financing upstream prevention via braided funding and Medicaid waivers* (verified via 10-item post-reading MCQ).
+  - **Part 06: Building non-police crisis response systems (CAHOOTS, STAR models)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Building non-police crisis response systems (CAHOOTS, STAR models); Empirical evidence, operationalization, and real-world application of Building non-police crisis response systems (CAHOOTS, STAR models)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Building non-police crisis response systems (CAHOOTS, STAR models)* (verified via 10-item post-reading MCQ).
+  - **Part 07: Reforming child welfare from punitive surveillance to family support**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Reforming child welfare from punitive surveillance to family support; Empirical evidence, operationalization, and real-world application of Reforming child welfare from punitive surveillance to family support
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Reforming child welfare from punitive surveillance to family support* (verified via 10-item post-reading MCQ).
+  - **Part 08: Climate adaptation planning centering vulnerable communities' mental health**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Climate adaptation planning centering vulnerable communities' mental health; Empirical evidence, operationalization, and real-world application of Climate adaptation planning centering vulnerable communities' mental health
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Climate adaptation planning centering vulnerable communities' mental health* (verified via 10-item post-reading MCQ).
+  - **Part 09: Digital equity and community-owned broadband/tech infrastructure**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Digital equity and community-owned broadband/tech infrastructure; Empirical evidence, operationalization, and real-world application of Digital equity and community-owned broadband/tech infrastructure
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Digital equity and community-owned broadband/tech infrastructure* (verified via 10-item post-reading MCQ).
+  - **Part 10: Partnering with labor unions and worker centers on occupational justice**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Partnering with labor unions and worker centers on occupational justice; Empirical evidence, operationalization, and real-world application of Partnering with labor unions and worker centers on occupational justice
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Partnering with labor unions and worker centers on occupational justice* (verified via 10-item post-reading MCQ).
+  - **Part 11: Evaluating long-term generational impacts of structural reforms**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Evaluating long-term generational impacts of structural reforms; Empirical evidence, operationalization, and real-world application of Evaluating long-term generational impacts of structural reforms
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evaluating long-term generational impacts of structural reforms* (verified via 10-item post-reading MCQ).
+  - **Part 12: Managing political backlash and media framing during systems change**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Managing political backlash and media framing during systems change; Empirical evidence, operationalization, and real-world application of Managing political backlash and media framing during systems change
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Managing political backlash and media framing during systems change* (verified via 10-item post-reading MCQ).
+  - **Part 13: Documenting implementation failures honestly to accelerate learning**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Documenting implementation failures honestly to accelerate learning; Empirical evidence, operationalization, and real-world application of Documenting implementation failures honestly to accelerate learning
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Documenting implementation failures honestly to accelerate learning* (verified via 10-item post-reading MCQ).
+  - **Part 14: Cross-city learning collaboratives for rapid policy diffusion**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cross-city learning collaboratives for rapid policy diffusion; Empirical evidence, operationalization, and real-world application of Cross-city learning collaboratives for rapid policy diffusion
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cross-city learning collaboratives for rapid policy diffusion* (verified via 10-item post-reading MCQ).
+  - **Part 15: Engaging economists and urban planners in joint prevention teams**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Engaging economists and urban planners in joint prevention teams; Empirical evidence, operationalization, and real-world application of Engaging economists and urban planners in joint prevention teams
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Engaging economists and urban planners in joint prevention teams* (verified via 10-item post-reading MCQ).
+  - **Part 16: Writing multi-year systems transformation roadmaps**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Writing multi-year systems transformation roadmaps; Empirical evidence, operationalization, and real-world application of Writing multi-year systems transformation roadmaps
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Writing multi-year systems transformation roadmaps* (verified via 10-item post-reading MCQ).
+  - **Part 17: Case study: scaling a county-wide youth prevention coalition**
+    - *Topics:* Case study; Applied & methodological implications of case study
+    - *Subtopics:* scaling a county-wide youth prevention coalition; Empirical evidence and boundary conditions of case study
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Case study: scaling a county-wide youth prevention coalition* (verified via 10-item post-reading MCQ).
+
+### Unit 25: Teaching, Mentoring, and Fieldwork Pedagogy
+- **Stage & Progression:** Stage 5 (Critical Theory, Ethics of Partnership, and Institutional Leadership — Advanced / Critical Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Teaching, Mentoring, and Fieldwork Pedagogy* within Community Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 24 and mastery of earlier Stage 4–5 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Teaching, Mentoring, and Fieldwork Pedagogy* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world community psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 24 (where applicable). Feeds directly into Unit 26.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Designing undergraduate and graduate community psychology curricula**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Designing undergraduate and graduate community psychology curricula; Empirical evidence, operationalization, and real-world application of Designing undergraduate and graduate community psychology curricula
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Designing undergraduate and graduate community psychology curricula* (verified via 10-item post-reading MCQ).
+  - **Part 02: Structuring ethical, reciprocal community practicum placements**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Structuring ethical, reciprocal community practicum placements; Empirical evidence, operationalization, and real-world application of Structuring ethical, reciprocal community practicum placements
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Structuring ethical, reciprocal community practicum placements* (verified via 10-item post-reading MCQ).
+  - **Part 03: Preventing 'charity mindset' and saviorism in student fieldwork**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Preventing 'charity mindset' and saviorism in student fieldwork; Empirical evidence, operationalization, and real-world application of Preventing 'charity mindset' and saviorism in student fieldwork
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Preventing 'charity mindset' and saviorism in student fieldwork* (verified via 10-item post-reading MCQ).
+  - **Part 04: Reflective journaling and critical consciousness development in trainees**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Reflective journaling and critical consciousness development in trainees; Empirical evidence, operationalization, and real-world application of Reflective journaling and critical consciousness development in trainees
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Reflective journaling and critical consciousness development in trainees* (verified via 10-item post-reading MCQ).
+  - **Part 05: Supervising participatory theses and community-engaged dissertations**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Supervising participatory theses and community-engaged dissertations; Empirical evidence, operationalization, and real-world application of Supervising participatory theses and community-engaged dissertations
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Supervising participatory theses and community-engaged dissertations* (verified via 10-item post-reading MCQ).
+  - **Part 06: Preparing students for non-academic careers (gov, philanthropy, NGOs, UX)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Preparing students for non-academic careers (gov, philanthropy, NGOs, UX); Empirical evidence, operationalization, and real-world application of Preparing students for non-academic careers (gov, philanthropy, NGOs, UX)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Preparing students for non-academic careers (gov, philanthropy, NGOs, UX)* (verified via 10-item post-reading MCQ).
+  - **Part 07: Teaching quantitative, qualitative, and systems methods equitably**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Teaching quantitative, qualitative, and systems methods equitably; Empirical evidence, operationalization, and real-world application of Teaching quantitative, qualitative, and systems methods equitably
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Teaching quantitative, qualitative, and systems methods equitably* (verified via 10-item post-reading MCQ).
+  - **Part 08: Advocating for community-engaged scholarship in tenure/promotion**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Advocating for community-engaged scholarship in tenure/promotion; Empirical evidence, operationalization, and real-world application of Advocating for community-engaged scholarship in tenure/promotion
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Advocating for community-engaged scholarship in tenure/promotion* (verified via 10-item post-reading MCQ).
+  - **Part 09: Building inclusive doctoral pipelines for first-gen and marginalized scholars**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Building inclusive doctoral pipelines for first-gen and marginalized scholars; Empirical evidence, operationalization, and real-world application of Building inclusive doctoral pipelines for first-gen and marginalized scholars
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Building inclusive doctoral pipelines for first-gen and marginalized scholars* (verified via 10-item post-reading MCQ).
+  - **Part 10: Facilitating courageous classroom dialogues on power and justice**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Facilitating courageous classroom dialogues on power and justice; Empirical evidence, operationalization, and real-world application of Facilitating courageous classroom dialogues on power and justice
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Facilitating courageous classroom dialogues on power and justice* (verified via 10-item post-reading MCQ).
+  - **Part 11: Assessing student community competencies beyond exams**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Assessing student community competencies beyond exams; Empirical evidence, operationalization, and real-world application of Assessing student community competencies beyond exams
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Assessing student community competencies beyond exams* (verified via 10-item post-reading MCQ).
+  - **Part 12: Collaborating with community partners as co-instructors**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Collaborating with community partners as co-instructors; Empirical evidence, operationalization, and real-world application of Collaborating with community partners as co-instructors
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Collaborating with community partners as co-instructors* (verified via 10-item post-reading MCQ).
+  - **Part 13: Managing trainee safety and boundary challenges in field sites**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Managing trainee safety and boundary challenges in field sites; Empirical evidence, operationalization, and real-world application of Managing trainee safety and boundary challenges in field sites
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Managing trainee safety and boundary challenges in field sites* (verified via 10-item post-reading MCQ).
+  - **Part 14: Open educational resources (OER) for global community psychology**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Open educational resources (OER) for global community psychology; Empirical evidence, operationalization, and real-world application of Open educational resources (OER) for global community psychology
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Open educational resources (OER) for global community psychology* (verified via 10-item post-reading MCQ).
+  - **Part 15: Creating peer-mentoring networks across institutions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Creating peer-mentoring networks across institutions; Empirical evidence, operationalization, and real-world application of Creating peer-mentoring networks across institutions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Creating peer-mentoring networks across institutions* (verified via 10-item post-reading MCQ).
+  - **Part 16: Evaluating long-term community impact of university partnerships**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Evaluating long-term community impact of university partnerships; Empirical evidence, operationalization, and real-world application of Evaluating long-term community impact of university partnerships
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evaluating long-term community impact of university partnerships* (verified via 10-item post-reading MCQ).
+  - **Part 17: Designing a graduate practicum syllabus and partner agreement**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Designing a graduate practicum syllabus and partner agreement; Empirical evidence, operationalization, and real-world application of Designing a graduate practicum syllabus and partner agreement
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Designing a graduate practicum syllabus and partner agreement* (verified via 10-item post-reading MCQ).
+
+### Unit 26: Architecting Multi-Level Community Transformation Initiatives
+- **Stage & Progression:** Stage 6 (Mastery Synthesis, Systems Architecture, and Participatory Leadership — Expert development / Independent Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Architecting Multi-Level Community Transformation Initiatives* within Community Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 25 and mastery of earlier Stage 5–6 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Architecting Multi-Level Community Transformation Initiatives* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world community psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 25 (where applicable). Feeds directly into Unit 27.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Integrating ecological assessment, CBPR, systems modeling, and policy**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Integrating ecological assessment, CBPR, systems modeling, and policy; Empirical evidence, operationalization, and real-world application of Integrating ecological assessment, CBPR, systems modeling, and policy
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Integrating ecological assessment, CBPR, systems modeling, and policy* (verified via 10-item post-reading MCQ).
+  - **Part 02: Leading multi-year participatory needs, asset, and power diagnostics**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Leading multi-year participatory needs, asset, and power diagnostics; Empirical evidence, operationalization, and real-world application of Leading multi-year participatory needs, asset, and power diagnostics
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Leading multi-year participatory needs, asset, and power diagnostics* (verified via 10-item post-reading MCQ).
+  - **Part 03: Co-designing multi-level interventions (individual, setting, macro policy)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Co-designing multi-level interventions (individual, setting, macro policy); Empirical evidence, operationalization, and real-world application of Co-designing multi-level interventions (individual, setting, macro policy)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Co-designing multi-level interventions (individual, setting, macro policy)* (verified via 10-item post-reading MCQ).
+  - **Part 04: Aligning grassroots organizing with institutional and legislative strategy**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Aligning grassroots organizing with institutional and legislative strategy; Empirical evidence, operationalization, and real-world application of Aligning grassroots organizing with institutional and legislative strategy
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Aligning grassroots organizing with institutional and legislative strategy* (verified via 10-item post-reading MCQ).
+  - **Part 05: Securing braided multi-source funding (federal, philanthropic, municipal)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Securing braided multi-source funding (federal, philanthropic, municipal); Empirical evidence, operationalization, and real-world application of Securing braided multi-source funding (federal, philanthropic, municipal)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Securing braided multi-source funding (federal, philanthropic, municipal)* (verified via 10-item post-reading MCQ).
+  - **Part 06: Establishing equitable governance charters and Community Advisory Boards**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Establishing equitable governance charters and Community Advisory Boards; Empirical evidence, operationalization, and real-world application of Establishing equitable governance charters and Community Advisory Boards
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Establishing equitable governance charters and Community Advisory Boards* (verified via 10-item post-reading MCQ).
+  - **Part 07: Embedding data sovereignty and open community dashboards**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Embedding data sovereignty and open community dashboards; Empirical evidence, operationalization, and real-world application of Embedding data sovereignty and open community dashboards
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Embedding data sovereignty and open community dashboards* (verified via 10-item post-reading MCQ).
+  - **Part 08: Combining quasi-experimental, SNA, GIS, and qualitative evaluation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Combining quasi-experimental, SNA, GIS, and qualitative evaluation; Empirical evidence, operationalization, and real-world application of Combining quasi-experimental, SNA, GIS, and qualitative evaluation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Combining quasi-experimental, SNA, GIS, and qualitative evaluation* (verified via 10-item post-reading MCQ).
+  - **Part 09: Planning sustainability and community ownership from Day 1**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Planning sustainability and community ownership from Day 1; Empirical evidence, operationalization, and real-world application of Planning sustainability and community ownership from Day 1
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Planning sustainability and community ownership from Day 1* (verified via 10-item post-reading MCQ).
+  - **Part 10: Navigating political turnover, media scrutiny, and coalition conflict**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Navigating political turnover, media scrutiny, and coalition conflict; Empirical evidence, operationalization, and real-world application of Navigating political turnover, media scrutiny, and coalition conflict
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Navigating political turnover, media scrutiny, and coalition conflict* (verified via 10-item post-reading MCQ).
+  - **Part 11: Centering racial, gender, disability, and economic justice throughout**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Centering racial, gender, disability, and economic justice throughout; Empirical evidence, operationalization, and real-world application of Centering racial, gender, disability, and economic justice throughout
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Centering racial, gender, disability, and economic justice throughout* (verified via 10-item post-reading MCQ).
+  - **Part 12: Troubleshooting implementation drift and partnership fatigue**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Troubleshooting implementation drift and partnership fatigue; Empirical evidence, operationalization, and real-world application of Troubleshooting implementation drift and partnership fatigue
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Troubleshooting implementation drift and partnership fatigue* (verified via 10-item post-reading MCQ).
+  - **Part 13: Producing dual outputs: peer-reviewed papers and actionable local tools**
+    - *Topics:* Producing dual outputs; Applied & methodological implications of producing dual outputs
+    - *Subtopics:* peer-reviewed papers; actionable local tools
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Producing dual outputs: peer-reviewed papers and actionable local tools* (verified via 10-item post-reading MCQ).
+  - **Part 14: Training local leaders to sustain and adapt the initiative post-grant**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Training local leaders to sustain and adapt the initiative post-grant; Empirical evidence, operationalization, and real-world application of Training local leaders to sustain and adapt the initiative post-grant
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Training local leaders to sustain and adapt the initiative post-grant* (verified via 10-item post-reading MCQ).
+  - **Part 15: Auditing second-order systemic change vs superficial amelioration**
+    - *Topics:* Conceptual definition and assumptions of Auditing second-order systemic change; Conceptual definition and assumptions of superficial amelioration; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Auditing second-order systemic change; Core mechanisms of superficial amelioration; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Auditing second-order systemic change vs superficial amelioration* (verified via 10-item post-reading MCQ).
+  - **Part 16: Presenting transformation blueprints to funders and city leaders**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Presenting transformation blueprints to funders and city leaders; Empirical evidence, operationalization, and real-world application of Presenting transformation blueprints to funders and city leaders
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Presenting transformation blueprints to funders and city leaders* (verified via 10-item post-reading MCQ).
+  - **Part 17: Capstone multi-level community initiative architecture**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Capstone multi-level community initiative architecture; Empirical evidence, operationalization, and real-world application of Capstone multi-level community initiative architecture
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Capstone multi-level community initiative architecture* (verified via 10-item post-reading MCQ).
+
+### Unit 27: Mastery in Participatory Evaluation and Systems Research
+- **Stage & Progression:** Stage 6 (Mastery Synthesis, Systems Architecture, and Participatory Leadership — Expert development / Independent Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Mastery in Participatory Evaluation and Systems Research* within Community Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 26 and mastery of earlier Stage 5–6 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Mastery in Participatory Evaluation and Systems Research* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world community psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 26 (where applicable). Feeds directly into Unit 28.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Leading complex multi-site CBPR and cluster-randomized evaluations**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Leading complex multi-site CBPR and cluster-randomized evaluations; Empirical evidence, operationalization, and real-world application of Leading complex multi-site CBPR and cluster-randomized evaluations
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Leading complex multi-site CBPR and cluster-randomized evaluations* (verified via 10-item post-reading MCQ).
+  - **Part 02: Integrating Group Model Building, ABM/SD, and multilevel modeling**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Integrating Group Model Building, ABM/SD, and multilevel modeling; Empirical evidence, operationalization, and real-world application of Integrating Group Model Building, ABM/SD, and multilevel modeling
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Integrating Group Model Building, ABM/SD, and multilevel modeling* (verified via 10-item post-reading MCQ).
+  - **Part 03: Designing Culturally Responsive Evaluations for diverse populations**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Designing Culturally Responsive Evaluations for diverse populations; Empirical evidence, operationalization, and real-world application of Designing Culturally Responsive Evaluations for diverse populations
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Designing Culturally Responsive Evaluations for diverse populations* (verified via 10-item post-reading MCQ).
+  - **Part 04: Conducting Social Return on Investment (SROI) and equity impact audits**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Conducting Social Return on Investment (SROI) and equity impact audits; Empirical evidence, operationalization, and real-world application of Conducting Social Return on Investment (SROI) and equity impact audits
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Conducting Social Return on Investment (SROI) and equity impact audits* (verified via 10-item post-reading MCQ).
+  - **Part 05: Pre-registering participatory and mixed-methods evaluation plans**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Pre-registering participatory and mixed-methods evaluation plans; Empirical evidence, operationalization, and real-world application of Pre-registering participatory and mixed-methods evaluation plans
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Pre-registering participatory and mixed-methods evaluation plans* (verified via 10-item post-reading MCQ).
+  - **Part 06: Resolving methodological disputes between positivists and critical scholars**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Resolving methodological disputes between positivists and critical scholars; Empirical evidence, operationalization, and real-world application of Resolving methodological disputes between positivists and critical scholars
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Resolving methodological disputes between positivists and critical scholars* (verified via 10-item post-reading MCQ).
+  - **Part 07: Publishing transformative research in AJCP, JCP, and Global Journal of Community Psych**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Publishing transformative research in AJCP, JCP, and Global Journal of Community Psych; Empirical evidence, operationalization, and real-world application of Publishing transformative research in AJCP, JCP, and Global Journal of Community Psych
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Publishing transformative research in AJCP, JCP, and Global Journal of Community Psych* (verified via 10-item post-reading MCQ).
+  - **Part 08: Serving as an expert evaluator for major foundations and government agencies**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Serving as an expert evaluator for major foundations and government agencies; Empirical evidence, operationalization, and real-world application of Serving as an expert evaluator for major foundations and government agencies
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Serving as an expert evaluator for major foundations and government agencies* (verified via 10-item post-reading MCQ).
+  - **Part 09: Mentoring community co-researchers into paid leadership and co-authorship**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Mentoring community co-researchers into paid leadership and co-authorship; Empirical evidence, operationalization, and real-world application of Mentoring community co-researchers into paid leadership and co-authorship
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mentoring community co-researchers into paid leadership and co-authorship* (verified via 10-item post-reading MCQ).
+  - **Part 10: Developing novel setting-level and empowerment measurement tools**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Developing novel setting-level and empowerment measurement tools; Empirical evidence, operationalization, and real-world application of Developing novel setting-level and empowerment measurement tools
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Developing novel setting-level and empowerment measurement tools* (verified via 10-item post-reading MCQ).
+  - **Part 11: Translating complex systems findings into intuitive data walks**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Translating complex systems findings into intuitive data walks; Empirical evidence, operationalization, and real-world application of Translating complex systems findings into intuitive data walks
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Translating complex systems findings into intuitive data walks* (verified via 10-item post-reading MCQ).
+  - **Part 12: Guarding against evaluation misuse to defund vulnerable programs**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Guarding against evaluation misuse to defund vulnerable programs; Empirical evidence, operationalization, and real-world application of Guarding against evaluation misuse to defund vulnerable programs
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Guarding against evaluation misuse to defund vulnerable programs* (verified via 10-item post-reading MCQ).
+  - **Part 13: Conducting meta-analyses of structural and community interventions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Conducting meta-analyses of structural and community interventions; Empirical evidence, operationalization, and real-world application of Conducting meta-analyses of structural and community interventions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Conducting meta-analyses of structural and community interventions* (verified via 10-item post-reading MCQ).
+  - **Part 14: Establishing ethical data-sharing agreements across city departments**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Establishing ethical data-sharing agreements across city departments; Empirical evidence, operationalization, and real-world application of Establishing ethical data-sharing agreements across city departments
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Establishing ethical data-sharing agreements across city departments* (verified via 10-item post-reading MCQ).
+  - **Part 15: Reviewing manuscripts and grants with rigor and decolonial awareness**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Reviewing manuscripts and grants with rigor and decolonial awareness; Empirical evidence, operationalization, and real-world application of Reviewing manuscripts and grants with rigor and decolonial awareness
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Reviewing manuscripts and grants with rigor and decolonial awareness* (verified via 10-item post-reading MCQ).
+  - **Part 16: Building open-access toolkits for grassroots evaluators**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Building open-access toolkits for grassroots evaluators; Empirical evidence, operationalization, and real-world application of Building open-access toolkits for grassroots evaluators
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Building open-access toolkits for grassroots evaluators* (verified via 10-item post-reading MCQ).
+  - **Part 17: Capstone participatory evaluation design defense**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Capstone participatory evaluation design defense; Empirical evidence, operationalization, and real-world application of Capstone participatory evaluation design defense
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Capstone participatory evaluation design defense* (verified via 10-item post-reading MCQ).
+
+### Unit 28: Executive Policy, Philanthropy, and Public Sector Leadership
+- **Stage & Progression:** Stage 6 (Mastery Synthesis, Systems Architecture, and Participatory Leadership — Expert development / Independent Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Executive Policy, Philanthropy, and Public Sector Leadership* within Community Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 27 and mastery of earlier Stage 5–6 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Executive Policy, Philanthropy, and Public Sector Leadership* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world community psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 27 (where applicable). Feeds directly into Unit 29.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Advising mayors, governors, ministries, and multilateral agencies**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Advising mayors, governors, ministries, and multilateral agencies; Empirical evidence, operationalization, and real-world application of Advising mayors, governors, ministries, and multilateral agencies
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Advising mayors, governors, ministries, and multilateral agencies* (verified via 10-item post-reading MCQ).
+  - **Part 02: Redesigning philanthropic grantmaking for trust-based, multi-year equity**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Redesigning philanthropic grantmaking for trust-based, multi-year equity; Empirical evidence, operationalization, and real-world application of Redesigning philanthropic grantmaking for trust-based, multi-year equity
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Redesigning philanthropic grantmaking for trust-based, multi-year equity* (verified via 10-item post-reading MCQ).
+  - **Part 03: Drafting legislation and regulatory frameworks for upstream prevention**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Drafting legislation and regulatory frameworks for upstream prevention; Empirical evidence, operationalization, and real-world application of Drafting legislation and regulatory frameworks for upstream prevention
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Drafting legislation and regulatory frameworks for upstream prevention* (verified via 10-item post-reading MCQ).
+  - **Part 04: Leading municipal offices of mental health equity or violence prevention**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Leading municipal offices of mental health equity or violence prevention; Empirical evidence, operationalization, and real-world application of Leading municipal offices of mental health equity or violence prevention
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Leading municipal offices of mental health equity or violence prevention* (verified via 10-item post-reading MCQ).
+  - **Part 05: Redirecting carceral budgets toward housing, schools, and peer crisis care**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Redirecting carceral budgets toward housing, schools, and peer crisis care; Empirical evidence, operationalization, and real-world application of Redirecting carceral budgets toward housing, schools, and peer crisis care
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Redirecting carceral budgets toward housing, schools, and peer crisis care* (verified via 10-item post-reading MCQ).
+  - **Part 06: Designing national disaster and climate-resilience psychosocial plans**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Designing national disaster and climate-resilience psychosocial plans; Empirical evidence, operationalization, and real-world application of Designing national disaster and climate-resilience psychosocial plans
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Designing national disaster and climate-resilience psychosocial plans* (verified via 10-item post-reading MCQ).
+  - **Part 07: Navigating partisan polarization to pass pragmatic community supports**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Navigating partisan polarization to pass pragmatic community supports; Empirical evidence, operationalization, and real-world application of Navigating partisan polarization to pass pragmatic community supports
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Navigating partisan polarization to pass pragmatic community supports* (verified via 10-item post-reading MCQ).
+  - **Part 08: Building bipartisan/cross-sector coalitions around shared human needs**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Building bipartisan/cross-sector coalitions around shared human needs; Empirical evidence, operationalization, and real-world application of Building bipartisan/cross-sector coalitions around shared human needs
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Building bipartisan/cross-sector coalitions around shared human needs* (verified via 10-item post-reading MCQ).
+  - **Part 09: Testifying persuasively with combined statistical and narrative evidence**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Testifying persuasively with combined statistical and narrative evidence; Empirical evidence, operationalization, and real-world application of Testifying persuasively with combined statistical and narrative evidence
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Testifying persuasively with combined statistical and narrative evidence* (verified via 10-item post-reading MCQ).
+  - **Part 10: Auditing public budgets for equity and distributional impact**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Auditing public budgets for equity and distributional impact; Empirical evidence, operationalization, and real-world application of Auditing public budgets for equity and distributional impact
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Auditing public budgets for equity and distributional impact* (verified via 10-item post-reading MCQ).
+  - **Part 11: Protecting community autonomy against bureaucratic capture**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Protecting community autonomy against bureaucratic capture; Empirical evidence, operationalization, and real-world application of Protecting community autonomy against bureaucratic capture
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Protecting community autonomy against bureaucratic capture* (verified via 10-item post-reading MCQ).
+  - **Part 12: Establishing participatory budgeting and citizen assemblies at scale**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Establishing participatory budgeting and citizen assemblies at scale; Empirical evidence, operationalization, and real-world application of Establishing participatory budgeting and citizen assemblies at scale
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Establishing participatory budgeting and citizen assemblies at scale* (verified via 10-item post-reading MCQ).
+  - **Part 13: Leading rapid-response policy research during social/health crises**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Leading rapid-response policy research during social/health crises; Empirical evidence, operationalization, and real-world application of Leading rapid-response policy research during social/health crises
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Leading rapid-response policy research during social/health crises* (verified via 10-item post-reading MCQ).
+  - **Part 14: Training civil servants in ecological and trauma-informed thinking**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Training civil servants in ecological and trauma-informed thinking; Empirical evidence, operationalization, and real-world application of Training civil servants in ecological and trauma-informed thinking
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Training civil servants in ecological and trauma-informed thinking* (verified via 10-item post-reading MCQ).
+  - **Part 15: Evaluating long-term population shifts in belonging and well-being**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Evaluating long-term population shifts in belonging and well-being; Empirical evidence, operationalization, and real-world application of Evaluating long-term population shifts in belonging and well-being
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evaluating long-term population shifts in belonging and well-being* (verified via 10-item post-reading MCQ).
+  - **Part 16: Charting ethical red lines when serving in political administrations**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Charting ethical red lines when serving in political administrations; Empirical evidence, operationalization, and real-world application of Charting ethical red lines when serving in political administrations
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Charting ethical red lines when serving in political administrations* (verified via 10-item post-reading MCQ).
+  - **Part 17: Capstone public-policy systems reform portfolio**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Capstone public-policy systems reform portfolio; Empirical evidence, operationalization, and real-world application of Capstone public-policy systems reform portfolio
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Capstone public-policy systems reform portfolio* (verified via 10-item post-reading MCQ).
+
+### Unit 29: Global Solidarity, Humanitarian Systems, and Future Frontiers
+- **Stage & Progression:** Stage 6 (Mastery Synthesis, Systems Architecture, and Participatory Leadership — Expert development / Independent Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Global Solidarity, Humanitarian Systems, and Future Frontiers* within Community Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 28 and mastery of earlier Stage 5–6 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Global Solidarity, Humanitarian Systems, and Future Frontiers* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world community psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 28 (where applicable). Feeds directly into Unit 30.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Co-leading transnational decolonial community psychology networks**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Co-leading transnational decolonial community psychology networks; Empirical evidence, operationalization, and real-world application of Co-leading transnational decolonial community psychology networks
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Co-leading transnational decolonial community psychology networks* (verified via 10-item post-reading MCQ).
+  - **Part 02: Reforming international humanitarian MHPSS toward local leadership**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Reforming international humanitarian MHPSS toward local leadership; Empirical evidence, operationalization, and real-world application of Reforming international humanitarian MHPSS toward local leadership
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Reforming international humanitarian MHPSS toward local leadership* (verified via 10-item post-reading MCQ).
+  - **Part 03: Supporting climate-displaced communities with dignity and agency**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Supporting climate-displaced communities with dignity and agency; Empirical evidence, operationalization, and real-world application of Supporting climate-displaced communities with dignity and agency
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Supporting climate-displaced communities with dignity and agency* (verified via 10-item post-reading MCQ).
+  - **Part 04: Addressing algorithmic redlining, surveillance, and digital exclusion**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Addressing algorithmic redlining, surveillance, and digital exclusion; Empirical evidence, operationalization, and real-world application of Addressing algorithmic redlining, surveillance, and digital exclusion
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Addressing algorithmic redlining, surveillance, and digital exclusion* (verified via 10-item post-reading MCQ).
+  - **Part 05: Designing community-governed AI and civic tech infrastructures**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Designing community-governed AI and civic tech infrastructures; Empirical evidence, operationalization, and real-world application of Designing community-governed AI and civic tech infrastructures
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Designing community-governed AI and civic tech infrastructures* (verified via 10-item post-reading MCQ).
+  - **Part 06: Building transnational mutual-aid and worker-solidarity ecosystems**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Building transnational mutual-aid and worker-solidarity ecosystems; Empirical evidence, operationalization, and real-world application of Building transnational mutual-aid and worker-solidarity ecosystems
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Building transnational mutual-aid and worker-solidarity ecosystems* (verified via 10-item post-reading MCQ).
+  - **Part 07: Integrating Indigenous ecological wisdom with modern systems science**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Integrating Indigenous ecological wisdom with modern systems science; Empirical evidence, operationalization, and real-world application of Integrating Indigenous ecological wisdom with modern systems science
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Integrating Indigenous ecological wisdom with modern systems science* (verified via 10-item post-reading MCQ).
+  - **Part 08: Addressing global youth mental health crises structurally, not just via apps**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Addressing global youth mental health crises structurally, not just via apps; Empirical evidence, operationalization, and real-world application of Addressing global youth mental health crises structurally, not just via apps
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Addressing global youth mental health crises structurally, not just via apps* (verified via 10-item post-reading MCQ).
+  - **Part 09: Countering authoritarianism and fostering democratic civic resilience**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Countering authoritarianism and fostering democratic civic resilience; Empirical evidence, operationalization, and real-world application of Countering authoritarianism and fostering democratic civic resilience
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Countering authoritarianism and fostering democratic civic resilience* (verified via 10-item post-reading MCQ).
+  - **Part 10: Collaborating with urbanists, ecologists, artists, and legal scholars**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Collaborating with urbanists, ecologists, artists, and legal scholars; Empirical evidence, operationalization, and real-world application of Collaborating with urbanists, ecologists, artists, and legal scholars
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Collaborating with urbanists, ecologists, artists, and legal scholars* (verified via 10-item post-reading MCQ).
+  - **Part 11: Developing multilingual, open-access global community curricula**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Developing multilingual, open-access global community curricula; Empirical evidence, operationalization, and real-world application of Developing multilingual, open-access global community curricula
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Developing multilingual, open-access global community curricula* (verified via 10-item post-reading MCQ).
+  - **Part 12: Ensuring equitable resource flows from Global North to South partners**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ensuring equitable resource flows from Global North to South partners; Empirical evidence, operationalization, and real-world application of Ensuring equitable resource flows from Global North to South partners
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ensuring equitable resource flows from Global North to South partners* (verified via 10-item post-reading MCQ).
+  - **Part 13: Reflecting critically on Western academic privilege in global work**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Reflecting critically on Western academic privilege in global work; Empirical evidence, operationalization, and real-world application of Reflecting critically on Western academic privilege in global work
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Reflecting critically on Western academic privilege in global work* (verified via 10-item post-reading MCQ).
+  - **Part 14: Documenting community-led survival and thriving models worldwide**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Documenting community-led survival and thriving models worldwide; Empirical evidence, operationalization, and real-world application of Documenting community-led survival and thriving models worldwide
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Documenting community-led survival and thriving models worldwide* (verified via 10-item post-reading MCQ).
+  - **Part 15: Forecasting emerging community challenges over the next two decades**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Forecasting emerging community challenges over the next two decades; Empirical evidence, operationalization, and real-world application of Forecasting emerging community challenges over the next two decades
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Forecasting emerging community challenges over the next two decades* (verified via 10-item post-reading MCQ).
+  - **Part 16: Preparing a keynote address on transformative community science**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Preparing a keynote address on transformative community science; Empirical evidence, operationalization, and real-world application of Preparing a keynote address on transformative community science
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Preparing a keynote address on transformative community science* (verified via 10-item post-reading MCQ).
+  - **Part 17: Capstone global solidarity & systems synthesis**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Capstone global solidarity & systems synthesis; Empirical evidence, operationalization, and real-world application of Capstone global solidarity & systems synthesis
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Capstone global solidarity & systems synthesis* (verified via 10-item post-reading MCQ).
+
+### Unit 30: Personal Praxis, Integrity, and Lifelong Community Stewardship
+- **Stage & Progression:** Stage 6 (Mastery Synthesis, Systems Architecture, and Participatory Leadership — Expert development / Independent Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Personal Praxis, Integrity, and Lifelong Community Stewardship* within Community Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 29 and mastery of earlier Stage 5–6 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Personal Praxis, Integrity, and Lifelong Community Stewardship* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world community psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 29 (where applicable). Culminates in the Stage 6 Final Competency Profile and independent capstone.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Integrating scholar, practitioner, organizer, and citizen identities**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Integrating scholar, practitioner, organizer, and citizen identities; Empirical evidence, operationalization, and real-world application of Integrating scholar, practitioner, organizer, and citizen identities
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Integrating scholar, practitioner, organizer, and citizen identities* (verified via 10-item post-reading MCQ).
+  - **Part 02: Practicing accountability to communities outside academic walls**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Practicing accountability to communities outside academic walls; Empirical evidence, operationalization, and real-world application of Practicing accountability to communities outside academic walls
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Practicing accountability to communities outside academic walls* (verified via 10-item post-reading MCQ).
+  - **Part 03: Sustaining joy, rest, and collective care in long-haul justice work**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Sustaining joy, rest, and collective care in long-haul justice work; Empirical evidence, operationalization, and real-world application of Sustaining joy, rest, and collective care in long-haul justice work
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sustaining joy, rest, and collective care in long-haul justice work* (verified via 10-item post-reading MCQ).
+  - **Part 04: Cultivating deep humility: listening, unlearning, and sharing power**
+    - *Topics:* Cultivating deep humility; Applied & methodological implications of cultivating deep humility
+    - *Subtopics:* listening; unlearning; sharing power
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cultivating deep humility: listening, unlearning, and sharing power* (verified via 10-item post-reading MCQ).
+  - **Part 05: Navigating career transitions between academia, NGOs, and government**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Navigating career transitions between academia, NGOs, and government; Empirical evidence, operationalization, and real-world application of Navigating career transitions between academia, NGOs, and government
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Navigating career transitions between academia, NGOs, and government* (verified via 10-item post-reading MCQ).
+  - **Part 06: Mentoring emerging community psychologists from marginalized backgrounds**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Mentoring emerging community psychologists from marginalized backgrounds; Empirical evidence, operationalization, and real-world application of Mentoring emerging community psychologists from marginalized backgrounds
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mentoring emerging community psychologists from marginalized backgrounds* (verified via 10-item post-reading MCQ).
+  - **Part 07: Auditing personal alignment between stated values and daily choices**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Auditing personal alignment between stated values and daily choices; Empirical evidence, operationalization, and real-world application of Auditing personal alignment between stated values and daily choices
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Auditing personal alignment between stated values and daily choices* (verified via 10-item post-reading MCQ).
+  - **Part 08: Learning from movement elders and community historians**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Learning from movement elders and community historians; Empirical evidence, operationalization, and real-world application of Learning from movement elders and community historians
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Learning from movement elders and community historians* (verified via 10-item post-reading MCQ).
+  - **Part 09: Handling public criticism, failure, and conflict with grace and rigor**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Handling public criticism, failure, and conflict with grace and rigor; Empirical evidence, operationalization, and real-world application of Handling public criticism, failure, and conflict with grace and rigor
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Handling public criticism, failure, and conflict with grace and rigor* (verified via 10-item post-reading MCQ).
+  - **Part 10: Rejecting performative allyship in favor of sustained material solidarity**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Rejecting performative allyship in favor of sustained material solidarity; Empirical evidence, operationalization, and real-world application of Rejecting performative allyship in favor of sustained material solidarity
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Rejecting performative allyship in favor of sustained material solidarity* (verified via 10-item post-reading MCQ).
+  - **Part 11: Building enduring local roots in one's own neighborhood**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Building enduring local roots in one's own neighborhood; Empirical evidence, operationalization, and real-world application of Building enduring local roots in one's own neighborhood
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Building enduring local roots in one's own neighborhood* (verified via 10-item post-reading MCQ).
+  - **Part 12: Synthesizing decades of ecological, liberation, and prevention wisdom**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Synthesizing decades of ecological, liberation, and prevention wisdom; Empirical evidence, operationalization, and real-world application of Synthesizing decades of ecological, liberation, and prevention wisdom
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Synthesizing decades of ecological, liberation, and prevention wisdom* (verified via 10-item post-reading MCQ).
+  - **Part 13: Creating a living legacy of empowered settings and leaders**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Creating a living legacy of empowered settings and leaders; Empirical evidence, operationalization, and real-world application of Creating a living legacy of empowered settings and leaders
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Creating a living legacy of empowered settings and leaders* (verified via 10-item post-reading MCQ).
+  - **Part 14: Reviewing and refining personal participatory toolkits**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Reviewing and refining personal participatory toolkits; Empirical evidence, operationalization, and real-world application of Reviewing and refining personal participatory toolkits
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Reviewing and refining personal participatory toolkits* (verified via 10-item post-reading MCQ).
+  - **Part 15: Articulating a clear, grounded professional manifesto**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Articulating a clear, grounded professional manifesto; Empirical evidence, operationalization, and real-world application of Articulating a clear, grounded professional manifesto
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Articulating a clear, grounded professional manifesto* (verified via 10-item post-reading MCQ).
+  - **Part 16: Peer-reviewed capstone portfolio presentation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Peer-reviewed capstone portfolio presentation; Empirical evidence, operationalization, and real-world application of Peer-reviewed capstone portfolio presentation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Peer-reviewed capstone portfolio presentation* (verified via 10-item post-reading MCQ).
+  - **Part 17: Final comprehensive Community Psychology mastery defense**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Final comprehensive Community Psychology mastery defense; Empirical evidence, operationalization, and real-world application of Final comprehensive Community Psychology mastery defense
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Final comprehensive Community Psychology mastery defense* (verified via 10-item post-reading MCQ).
+
+## D. Progression Map
+1. **Stage 1 (Beginner — Foundations):** Establishes core definitions, historical evolution, scope, and foundational principles.
+2. **Stage 2 (Beginner to Intermediate — Conceptual Understanding):** Develops fluency in core theories, classifications, and explanatory models.
+3. **Stage 3 (Intermediate — Technical Competence):** Builds procedural mastery in assessment, experimental/analytical methods, and applied tools.
+4. **Stage 4 (Intermediate to Advanced — Advanced Knowledge):** Introduces specialized frameworks, complex interactions, and contemporary developments.
+5. **Stage 5 (Advanced — Critical Understanding):** Trains learners to interrogate assumptions, replication debates, ethical tensions, and competing paradigms.
+6. **Stage 6 (Expert Development — Independent Competence):** Integrates all prior stages into original research design, complex case/system architecture, and scholarly leadership.
+
+## E. Assessment Framework
+- **Per-Part Micro-Assessment:** Every part concludes with a 10-question diagnostic MCQ (recall, conceptual differentiation, scenario application, and critical thinking) with immediate feedback and spaced-revision flagging.
+- **Unit-Level Formative Checks:** Short-answer syntheses, methodological error-spotting drills, and applied case formulations.
+- **Stage-Level Summative Evaluations:** Cumulative mixed-format exams (MCQs + structured essays + data/case critique) gating progression across Beginner, Intermediate, and Advanced tiers.
+- **Capstone Independent Project (Stage 6):** Original research proposal, psychometric/statistical pipeline, or applied intervention blueprint defended against peer/expert critique.
+
+## F. Final Competency Profile
+Upon completing all 6 stages (30 units, 510 parts) of **Community Psychology**, the learner can:
+- Articulate the historical, philosophical, and empirical foundations of Community Psychology using precise academic terminology.
+- Compare and synthesize competing theoretical models without conflating levels of analysis.
+- Select, execute, and interpret appropriate research, quantitative, or applied methods while controlling bias and confounds.
+- Critically audit published literature for methodological rigor, generalizability, cultural fairness, and ethical compliance.
+- Design and defend independent scholarly, clinical, or applied projects from problem formulation through dissemination.
+
+## G. Quality Audit
+- **Foundational & Advanced Coverage:** Verified across 6 progressive stages (30 units, 510 distinct parts) with explicit Stage 1→6 scaffolding.
+- **Duplication & Sequencing Check:** All unit and part titles within the category are distinct and sequenced from foundational definitions to expert capstone synthesis.
+- **Theory-Practice Balance:** Stages 1–2 anchor theory/concepts; Stages 3–4 anchor methods/applications; Stages 5–6 anchor critique/independent execution.
+- **Limitations & Specialist Prerequisites:** Stage 5–6 quantitative, neurobiological, or clinical units assume mastery of Stage 3–4 methods and may benefit from parallel practice in Research Methodology and Psychological Statistics.

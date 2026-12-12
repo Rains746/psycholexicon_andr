@@ -1,0 +1,2548 @@
+# Abnormal Psychology — Master Academic Syllabus
+
+## A. Curriculum Overview
+- **Subject Name:** Abnormal Psychology
+- **Academic Scope:** Etiology, phenomenology, classification (DSM-5-TR/ICD-11/HiTOP/RDoC), and biopsychosocial mechanisms of psychopathology.
+- **Intended Learner Level:** Undergraduate to Clinical Graduate (progressive 6-stage mastery)
+- **Overall Purpose:** Build progressive mastery in Abnormal Psychology from foundational definitions and historical roots through theoretical frameworks, technical/methodological competence, advanced specialization, critical evaluation, and independent research or professional application.
+- **Prerequisites:** Stage 1 requires no prior specialist background beyond general academic literacy; Stages 2–6 sequentially require mastery of preceding stages.
+- **Learning Philosophy:** Spiral, mastery-oriented progression pairing conceptual depth, technical operationalization, critical debate analysis, and 10-question active-recall verification after every part.
+- **Total Stages and Units:** 6 Stages | 30 Units | 510 Parts
+
+## B. Curriculum Roadmap
+### Stage 1: Foundations, Classification, and Internalizing Disorders (Beginner | Foundations)
+*Definitions, historical evolution, core terminology, scope, and foundational principles.*
+- **Unit 1:** Defining Abnormality and Historical Perspectives (17 parts)
+- **Unit 2:** Classification, Diagnosis, and Assessment (17 parts)
+- **Unit 3:** Anxiety Disorders (17 parts)
+- **Unit 4:** Obsessive-Compulsive and Related Disorders (17 parts)
+- **Unit 5:** Trauma- and Stressor-Related Disorders (17 parts)
+
+### Stage 2: Mood, Somatic, Eating, and Substance Disorders (Beginner to intermediate | Conceptual Understanding)
+*Core theories, classifications, mechanisms, and foundational analytical frameworks.*
+- **Unit 6:** Depressive Disorders (17 parts)
+- **Unit 7:** Bipolar and Related Disorders (17 parts)
+- **Unit 8:** Somatic Symptom, Dissociative, and Factitious Disorders (17 parts)
+- **Unit 9:** Feeding and Eating Disorders (17 parts)
+- **Unit 10:** Substance-Related and Addictive Disorders (17 parts)
+
+### Stage 3: Psychosis, Personality, Neurodevelopmental, and Conduct Spectra (Intermediate | Technical Competence)
+*Research/clinical/applied methods, measurement tools, procedures, and structured applications.*
+- **Unit 11:** Schizophrenia Spectrum and Other Psychotic Disorders (17 parts)
+- **Unit 12:** Personality Disorders: Clusters A, B, and C (17 parts)
+- **Unit 13:** Neurodevelopmental Disorders in Clinical Context (17 parts)
+- **Unit 14:** Disruptive, Impulse-Control, and Conduct Disorders (17 parts)
+- **Unit 15:** Neurocognitive Disorders and Delirium (17 parts)
+
+### Stage 4: Sleep, Sexuality, Suicide, Transdiagnostic, and Forensic Issues (Intermediate to advanced | Advanced Knowledge)
+*Specialized models, complex interactions, contemporary empirical developments, and advanced methods.*
+- **Unit 16:** Sleep-Wake Disorders and Psychopathology (17 parts)
+- **Unit 17:** Sexual Dysfunctions, Paraphilic Disorders, and Gender Dysphoria (17 parts)
+- **Unit 18:** Suicide, Self-Injury, and Crisis Psychopathology (17 parts)
+- **Unit 19:** Transdiagnostic Mechanisms in Psychopathology (17 parts)
+- **Unit 20:** Mental Health Law, Forensics, and Ethics (17 parts)
+
+### Stage 5: Dimensional Nosology, Genetics, Biomarkers, Trials, and Process (Advanced | Critical Understanding)
+*Theoretical debates, methodological limitations, replication/validity controversies, and competing paradigms.*
+- **Unit 21:** HiTOP, RDoC, and Computational Psychiatry (17 parts)
+- **Unit 22:** Psychiatric Genetics and Gene-Environment Interplay (17 parts)
+- **Unit 23:** Neuroimaging and Biomarkers in Psychopathology (17 parts)
+- **Unit 24:** Psychopharmacology Mechanisms and Clinical Trials (17 parts)
+- **Unit 25:** Treatment Mechanisms and Psychotherapy Process Research (17 parts)
+
+### Stage 6: Complex Diagnosis, Global Mental Health, Prevention, and Controversies (Expert development | Independent Competence)
+*Original research design, professional/clinical execution, synthesis, and capstone problem-solving.*
+- **Unit 26:** Advanced Differential Diagnosis and Complex Comorbidity (17 parts)
+- **Unit 27:** Global Mental Health and Cultural Psychopathology (17 parts)
+- **Unit 28:** Prevention, Early Intervention, and Public Health (17 parts)
+- **Unit 29:** Special Populations: Perinatal, Pediatric, and Geriatric (17 parts)
+- **Unit 30:** Contemporary Controversies in Abnormal Psychology (17 parts)
+
+## C. Detailed Syllabus
+### Unit 1: Defining Abnormality and Historical Perspectives
+- **Stage & Progression:** Stage 1 (Foundations, Classification, and Internalizing Disorders — Beginner / Foundations)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Defining Abnormality and Historical Perspectives* within Abnormal Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** None (entry-level foundational unit).
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Defining Abnormality and Historical Perspectives* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world abnormal psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 1 (where applicable). Feeds directly into Unit 2.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Defining psychopathology: deviance, distress, dysfunction, danger (4 Ds)**
+    - *Topics:* Defining psychopathology; Applied & methodological implications of defining psychopathology
+    - *Subtopics:* deviance; distress; dysfunction; danger (4 Ds)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Defining psychopathology: deviance, distress, dysfunction, danger (4 Ds)* (verified via 10-item post-reading MCQ).
+  - **Part 02: Statistical rarity vs. social-norm violation vs. subjective suffering**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Statistical rarity vs. social-norm violation vs. subjective suffering; Empirical evidence, operationalization, and real-world application of Statistical rarity vs. social-norm violation vs. subjective suffering
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Statistical rarity vs. social-norm violation vs. subjective suffering* (verified via 10-item post-reading MCQ).
+  - **Part 03: Wakefield's Harmful Dysfunction analysis (evolutionary + social value)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Wakefield's Harmful Dysfunction analysis (evolutionary + social value); Empirical evidence, operationalization, and real-world application of Wakefield's Harmful Dysfunction analysis (evolutionary + social value)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Wakefield's Harmful Dysfunction analysis (evolutionary + social value)* (verified via 10-item post-reading MCQ).
+  - **Part 04: Supernatural explanations: trephination, exorcism, witchcraft trials**
+    - *Topics:* Supernatural explanations; Applied & methodological implications of supernatural explanations
+    - *Subtopics:* trephination; exorcism; witchcraft trials
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Supernatural explanations: trephination, exorcism, witchcraft trials* (verified via 10-item post-reading MCQ).
+  - **Part 05: Somatogenic tradition: Hippocrates's humors, Galen, general paresis discovery**
+    - *Topics:* Somatogenic tradition; Applied & methodological implications of somatogenic tradition
+    - *Subtopics:* Hippocrates's humors; Galen; general paresis discovery
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Somatogenic tradition: Hippocrates's humors, Galen, general paresis discovery* (verified via 10-item post-reading MCQ).
+  - **Part 06: Asylums, Bedlam, and Pinel/Tuke/Dix moral treatment movement**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Asylums, Bedlam, and Pinel/Tuke/Dix moral treatment movement; Empirical evidence, operationalization, and real-world application of Asylums, Bedlam, and Pinel/Tuke/Dix moral treatment movement
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Asylums, Bedlam, and Pinel/Tuke/Dix moral treatment movement* (verified via 10-item post-reading MCQ).
+  - **Part 07: Rise of state hospitals and 20th-century deinstitutionalization**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Rise of state hospitals and 20th-century deinstitutionalization; Empirical evidence, operationalization, and real-world application of Rise of state hospitals and 20th-century deinstitutionalization
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Rise of state hospitals and 20th-century deinstitutionalization* (verified via 10-item post-reading MCQ).
+  - **Part 08: Kraepelin's diagnostic nosology (dementia praecox vs. manic-depressive)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Kraepelin's diagnostic nosology (dementia praecox vs. manic-depressive); Empirical evidence, operationalization, and real-world application of Kraepelin's diagnostic nosology (dementia praecox vs. manic-depressive)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Kraepelin's diagnostic nosology (dementia praecox vs. manic-depressive)* (verified via 10-item post-reading MCQ).
+  - **Part 09: Psychoanalytic, behavioral, cognitive, humanistic, and biological models**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Psychoanalytic, behavioral, cognitive, humanistic, and biological models; Empirical evidence, operationalization, and real-world application of Psychoanalytic, behavioral, cognitive, humanistic, and biological models
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Psychoanalytic, behavioral, cognitive, humanistic, and biological models* (verified via 10-item post-reading MCQ).
+  - **Part 10: Engel's Biopsychosocial Model**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Engel's Biopsychosocial Model; Empirical evidence, operationalization, and real-world application of Engel's Biopsychosocial Model
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Engel's Biopsychosocial Model* (verified via 10-item post-reading MCQ).
+  - **Part 11: Diathesis-stress and gene-environment vulnerability frameworks**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Diathesis-stress and gene-environment vulnerability frameworks; Empirical evidence, operationalization, and real-world application of Diathesis-stress and gene-environment vulnerability frameworks
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Diathesis-stress and gene-environment vulnerability frameworks* (verified via 10-item post-reading MCQ).
+  - **Part 12: Stigma: public stigma, self-stigma, structural stigma**
+    - *Topics:* Stigma; Applied & methodological implications of stigma
+    - *Subtopics:* public stigma; self-stigma; structural stigma
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Stigma: public stigma, self-stigma, structural stigma* (verified via 10-item post-reading MCQ).
+  - **Part 13: Labeling theory and Rosenhan's 'On Being Sane in Insane Places' (+ Cahalan archival critique)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Labeling theory and Rosenhan's 'On Being Sane in Insane Places' (+ Cahalan archival critique); Empirical evidence, operationalization, and real-world application of Labeling theory and Rosenhan's 'On Being Sane in Insane Places' (+ Cahalan archival critique)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Labeling theory and Rosenhan's 'On Being Sane in Insane Places' (+ Cahalan archival critique)* (verified via 10-item post-reading MCQ).
+  - **Part 14: Cultural relativism vs. universalism in defining disorder**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cultural relativism vs. universalism in defining disorder; Empirical evidence, operationalization, and real-world application of Cultural relativism vs. universalism in defining disorder
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cultural relativism vs. universalism in defining disorder* (verified via 10-item post-reading MCQ).
+  - **Part 15: Epidemiology basics: point/lifetime prevalence, incidence, comorbidity**
+    - *Topics:* Epidemiology basics; Applied & methodological implications of epidemiology basics
+    - *Subtopics:* point/lifetime prevalence; incidence; comorbidity
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Epidemiology basics: point/lifetime prevalence, incidence, comorbidity* (verified via 10-item post-reading MCQ).
+  - **Part 16: Treatment gap and barriers to mental healthcare**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Treatment gap and barriers to mental healthcare; Empirical evidence, operationalization, and real-world application of Treatment gap and barriers to mental healthcare
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Treatment gap and barriers to mental healthcare* (verified via 10-item post-reading MCQ).
+  - **Part 17: Recovery model and lived-experience advocacy**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Recovery model and lived-experience advocacy; Empirical evidence, operationalization, and real-world application of Recovery model and lived-experience advocacy
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Recovery model and lived-experience advocacy* (verified via 10-item post-reading MCQ).
+
+### Unit 2: Classification, Diagnosis, and Assessment
+- **Stage & Progression:** Stage 1 (Foundations, Classification, and Internalizing Disorders — Beginner / Foundations)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Classification, Diagnosis, and Assessment* within Abnormal Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 1 and mastery of earlier Stage 1–1 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Classification, Diagnosis, and Assessment* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world abnormal psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 1 (where applicable). Feeds directly into Unit 3.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Purposes of diagnosis: communication, treatment planning, research, billing**
+    - *Topics:* Purposes of diagnosis; Applied & methodological implications of purposes of diagnosis
+    - *Subtopics:* communication; treatment planning; research; billing
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Purposes of diagnosis: communication, treatment planning, research, billing* (verified via 10-item post-reading MCQ).
+  - **Part 02: Categorical vs. dimensional vs. prototypical classification systems**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Categorical vs. dimensional vs. prototypical classification systems; Empirical evidence, operationalization, and real-world application of Categorical vs. dimensional vs. prototypical classification systems
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Categorical vs. dimensional vs. prototypical classification systems* (verified via 10-item post-reading MCQ).
+  - **Part 03: Evolution from DSM-I/II to DSM-III neo-Kraepelinian criteria**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Evolution from DSM-I/II to DSM-III neo-Kraepelinian criteria; Empirical evidence, operationalization, and real-world application of Evolution from DSM-I/II to DSM-III neo-Kraepelinian criteria
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evolution from DSM-I/II to DSM-III neo-Kraepelinian criteria* (verified via 10-item post-reading MCQ).
+  - **Part 04: DSM-5 and DSM-5-TR updates (prolonged grief, cultural refinements)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of DSM-5 and DSM-5-TR updates (prolonged grief, cultural refinements); Empirical evidence, operationalization, and real-world application of DSM-5 and DSM-5-TR updates (prolonged grief, cultural refinements)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *DSM-5 and DSM-5-TR updates (prolonged grief, cultural refinements)* (verified via 10-item post-reading MCQ).
+  - **Part 05: ICD-11 mental, behavioural and neurodevelopmental disorders harmonization**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of ICD-11 mental, behavioural and neurodevelopmental disorders harmonization; Empirical evidence, operationalization, and real-world application of ICD-11 mental, behavioural and neurodevelopmental disorders harmonization
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *ICD-11 mental, behavioural and neurodevelopmental disorders harmonization* (verified via 10-item post-reading MCQ).
+  - **Part 06: Reliability (inter-rater Cohen's kappa) vs. validity (construct, predictive)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Reliability (inter-rater Cohen's kappa) vs. validity (construct, predictive); Empirical evidence, operationalization, and real-world application of Reliability (inter-rater Cohen's kappa) vs. validity (construct, predictive)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Reliability (inter-rater Cohen's kappa) vs. validity (construct, predictive)* (verified via 10-item post-reading MCQ).
+  - **Part 07: DSM-5 field trial reliability results (high for PTSD/ASD, lower for MDD/GAD)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of DSM-5 field trial reliability results (high for PTSD/ASD, lower for MDD/GAD); Empirical evidence, operationalization, and real-world application of DSM-5 field trial reliability results (high for PTSD/ASD, lower for MDD/GAD)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *DSM-5 field trial reliability results (high for PTSD/ASD, lower for MDD/GAD)* (verified via 10-item post-reading MCQ).
+  - **Part 08: Structured interviews (SCID-5, MINI) vs. unstructured clinical interviews**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Structured interviews (SCID-5, MINI) vs. unstructured clinical interviews; Empirical evidence, operationalization, and real-world application of Structured interviews (SCID-5, MINI) vs. unstructured clinical interviews
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Structured interviews (SCID-5, MINI) vs. unstructured clinical interviews* (verified via 10-item post-reading MCQ).
+  - **Part 09: Mental Status Examination (MSE) domains**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Mental Status Examination (MSE) domains; Empirical evidence, operationalization, and real-world application of Mental Status Examination (MSE) domains
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mental Status Examination (MSE) domains* (verified via 10-item post-reading MCQ).
+  - **Part 10: Self-report symptom inventories: BDI-II, PHQ-9, GAD-7, PCL-5**
+    - *Topics:* Self-report symptom inventories; Applied & methodological implications of self-report symptom inventories
+    - *Subtopics:* BDI-II; PHQ-9; GAD-7; PCL-5
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Self-report symptom inventories: BDI-II, PHQ-9, GAD-7, PCL-5* (verified via 10-item post-reading MCQ).
+  - **Part 11: Omnibus personality inventories: MMPI-3, PAI**
+    - *Topics:* Omnibus personality inventories; Applied & methodological implications of omnibus personality inventories
+    - *Subtopics:* MMPI-3; PAI
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Omnibus personality inventories: MMPI-3, PAI* (verified via 10-item post-reading MCQ).
+  - **Part 12: Behavioral assessment: ABC functional analysis and EMA**
+    - *Topics:* Behavioral assessment; Applied & methodological implications of behavioral assessment
+    - *Subtopics:* ABC functional analysis; EMA
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Behavioral assessment: ABC functional analysis and EMA* (verified via 10-item post-reading MCQ).
+  - **Part 13: Neuropsychological and neuroimaging role (ruling out organic mimics)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Neuropsychological and neuroimaging role (ruling out organic mimics); Empirical evidence, operationalization, and real-world application of Neuropsychological and neuroimaging role (ruling out organic mimics)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Neuropsychological and neuroimaging role (ruling out organic mimics)* (verified via 10-item post-reading MCQ).
+  - **Part 14: Comorbidity crisis and excessive 'unspecified' diagnoses**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Comorbidity crisis and excessive 'unspecified' diagnoses; Empirical evidence, operationalization, and real-world application of Comorbidity crisis and excessive 'unspecified' diagnoses
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Comorbidity crisis and excessive 'unspecified' diagnoses* (verified via 10-item post-reading MCQ).
+  - **Part 15: Cultural Formulation Interview (CFI) and cultural idioms of distress**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cultural Formulation Interview (CFI) and cultural idioms of distress; Empirical evidence, operationalization, and real-world application of Cultural Formulation Interview (CFI) and cultural idioms of distress
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cultural Formulation Interview (CFI) and cultural idioms of distress* (verified via 10-item post-reading MCQ).
+  - **Part 16: Overview of RDoC (Research Domain Criteria) and HiTOP**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Overview of RDoC (Research Domain Criteria) and HiTOP; Empirical evidence, operationalization, and real-world application of Overview of RDoC (Research Domain Criteria) and HiTOP
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Overview of RDoC (Research Domain Criteria) and HiTOP* (verified via 10-item post-reading MCQ).
+  - **Part 17: Ethical risks of diagnostic labeling and medicalization**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ethical risks of diagnostic labeling and medicalization; Empirical evidence, operationalization, and real-world application of Ethical risks of diagnostic labeling and medicalization
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ethical risks of diagnostic labeling and medicalization* (verified via 10-item post-reading MCQ).
+
+### Unit 3: Anxiety Disorders
+- **Stage & Progression:** Stage 1 (Foundations, Classification, and Internalizing Disorders — Beginner / Foundations)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Anxiety Disorders* within Abnormal Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 2 and mastery of earlier Stage 1–1 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Anxiety Disorders* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world abnormal psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 2 (where applicable). Feeds directly into Unit 4.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Adaptive fear (present threat) vs. maladaptive anxiety (future anticipation)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Adaptive fear (present threat) vs. maladaptive anxiety (future anticipation); Empirical evidence, operationalization, and real-world application of Adaptive fear (present threat) vs. maladaptive anxiety (future anticipation)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Adaptive fear (present threat) vs. maladaptive anxiety (future anticipation)* (verified via 10-item post-reading MCQ).
+  - **Part 02: Specific phobias: subtypes, prepared learning (Seligman), Mowrer's two-factor theory**
+    - *Topics:* Specific phobias; Applied & methodological implications of specific phobias
+    - *Subtopics:* subtypes; prepared learning (Seligman); Mowrer's two-factor theory
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Specific phobias: subtypes, prepared learning (Seligman), Mowrer's two-factor theory* (verified via 10-item post-reading MCQ).
+  - **Part 03: Non-associative fear acquisition (vicarious, informational)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Non-associative fear acquisition (vicarious, informational); Empirical evidence, operationalization, and real-world application of Non-associative fear acquisition (vicarious, informational)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Non-associative fear acquisition (vicarious, informational)* (verified via 10-item post-reading MCQ).
+  - **Part 04: Social Anxiety Disorder: fear of negative evaluation, Clark & Wells cognitive model**
+    - *Topics:* Social Anxiety Disorder; Applied & methodological implications of social anxiety disorder
+    - *Subtopics:* fear of negative evaluation; Clark & Wells cognitive model
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Social Anxiety Disorder: fear of negative evaluation, Clark & Wells cognitive model* (verified via 10-item post-reading MCQ).
+  - **Part 05: Safety behaviors, post-event processing, and self-focused attention in SAD**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Safety behaviors, post-event processing, and self-focused attention in SAD; Empirical evidence, operationalization, and real-world application of Safety behaviors, post-event processing, and self-focused attention in SAD
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Safety behaviors, post-event processing, and self-focused attention in SAD* (verified via 10-item post-reading MCQ).
+  - **Part 06: Panic Disorder: unexpected panic attacks, interoceptive conditioning**
+    - *Topics:* Panic Disorder; Applied & methodological implications of panic disorder
+    - *Subtopics:* unexpected panic attacks; interoceptive conditioning
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Panic Disorder: unexpected panic attacks, interoceptive conditioning* (verified via 10-item post-reading MCQ).
+  - **Part 07: Clark's catastrophic misinterpretation of bodily sensations**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Clark's catastrophic misinterpretation of bodily sensations; Empirical evidence, operationalization, and real-world application of Clark's catastrophic misinterpretation of bodily sensations
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Clark's catastrophic misinterpretation of bodily sensations* (verified via 10-item post-reading MCQ).
+  - **Part 08: Agoraphobia: fear of inescapable situations and avoidance generalization**
+    - *Topics:* Agoraphobia; Applied & methodological implications of agoraphobia
+    - *Subtopics:* fear of inescapable situations; avoidance generalization
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Agoraphobia: fear of inescapable situations and avoidance generalization* (verified via 10-item post-reading MCQ).
+  - **Part 09: Generalized Anxiety Disorder (GAD): uncontrollable worry, intolerance of uncertainty**
+    - *Topics:* Generalized Anxiety Disorder (GAD); Applied & methodological implications of generalized anxiety disorder (gad)
+    - *Subtopics:* uncontrollable worry; intolerance of uncertainty
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Generalized Anxiety Disorder (GAD): uncontrollable worry, intolerance of uncertainty* (verified via 10-item post-reading MCQ).
+  - **Part 10: Borkovec's cognitive avoidance theory of worry**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Borkovec's cognitive avoidance theory of worry; Empirical evidence, operationalization, and real-world application of Borkovec's cognitive avoidance theory of worry
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Borkovec's cognitive avoidance theory of worry* (verified via 10-item post-reading MCQ).
+  - **Part 11: Separation Anxiety Disorder and Selective Mutism across ages**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Separation Anxiety Disorder and Selective Mutism across ages; Empirical evidence, operationalization, and real-world application of Separation Anxiety Disorder and Selective Mutism across ages
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Separation Anxiety Disorder and Selective Mutism across ages* (verified via 10-item post-reading MCQ).
+  - **Part 12: Neurobiology: amygdala, BNST, locus coeruleus, GABA, serotonin**
+    - *Topics:* Neurobiology; Applied & methodological implications of neurobiology
+    - *Subtopics:* amygdala; BNST; locus coeruleus; GABA; serotonin
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Neurobiology: amygdala, BNST, locus coeruleus, GABA, serotonin* (verified via 10-item post-reading MCQ).
+  - **Part 13: Heritability (~30–40%) and behavioral inhibition temperament**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Heritability (~30–40%) and behavioral inhibition temperament; Empirical evidence, operationalization, and real-world application of Heritability (~30–40%) and behavioral inhibition temperament
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Heritability (~30–40%) and behavioral inhibition temperament* (verified via 10-item post-reading MCQ).
+  - **Part 14: CBT and Exposure Therapy: inhibitory learning model (Craske)**
+    - *Topics:* CBT and Exposure Therapy; Applied & methodological implications of cbt and exposure therapy
+    - *Subtopics:* inhibitory learning model (Craske); Empirical evidence and boundary conditions of cbt and exposure therapy
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *CBT and Exposure Therapy: inhibitory learning model (Craske)* (verified via 10-item post-reading MCQ).
+  - **Part 15: Interoceptive exposure for panic and social mishap exposures for SAD**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Interoceptive exposure for panic and social mishap exposures for SAD; Empirical evidence, operationalization, and real-world application of Interoceptive exposure for panic and social mishap exposures for SAD
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Interoceptive exposure for panic and social mishap exposures for SAD* (verified via 10-item post-reading MCQ).
+  - **Part 16: Pharmacotherapy: SSRIs, SNRIs, buspirone, benzodiazepine dependence risks**
+    - *Topics:* Pharmacotherapy; Applied & methodological implications of pharmacotherapy
+    - *Subtopics:* SSRIs; SNRIs; buspirone; benzodiazepine dependence risks
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Pharmacotherapy: SSRIs, SNRIs, buspirone, benzodiazepine dependence risks* (verified via 10-item post-reading MCQ).
+  - **Part 17: D-cycloserine and virtual reality exposure adjuncts**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of D-cycloserine and virtual reality exposure adjuncts; Empirical evidence, operationalization, and real-world application of D-cycloserine and virtual reality exposure adjuncts
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *D-cycloserine and virtual reality exposure adjuncts* (verified via 10-item post-reading MCQ).
+
+### Unit 4: Obsessive-Compulsive and Related Disorders
+- **Stage & Progression:** Stage 1 (Foundations, Classification, and Internalizing Disorders — Beginner / Foundations)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Obsessive-Compulsive and Related Disorders* within Abnormal Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 3 and mastery of earlier Stage 1–1 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Obsessive-Compulsive and Related Disorders* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world abnormal psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 3 (where applicable). Feeds directly into Unit 5.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Obsessions (intrusive unwanted thoughts/images) vs. compulsions (neutralizing acts)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Obsessions (intrusive unwanted thoughts/images) vs. compulsions (neutralizing acts); Empirical evidence, operationalization, and real-world application of Obsessions (intrusive unwanted thoughts/images) vs. compulsions (neutralizing acts)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Obsessions (intrusive unwanted thoughts/images) vs. compulsions (neutralizing acts)* (verified via 10-item post-reading MCQ).
+  - **Part 02: Symptom dimensions: contamination, symmetry/ordering, forbidden thoughts, checking**
+    - *Topics:* Symptom dimensions; Applied & methodological implications of symptom dimensions
+    - *Subtopics:* contamination; symmetry/ordering; forbidden thoughts; checking
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Symptom dimensions: contamination, symmetry/ordering, forbidden thoughts, checking* (verified via 10-item post-reading MCQ).
+  - **Part 03: Cognitive appraisals: thought-action fusion, inflated responsibility, perfectionism**
+    - *Topics:* Cognitive appraisals; Applied & methodological implications of cognitive appraisals
+    - *Subtopics:* thought-action fusion; inflated responsibility; perfectionism
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cognitive appraisals: thought-action fusion, inflated responsibility, perfectionism* (verified via 10-item post-reading MCQ).
+  - **Part 04: Why thought suppression backfires (Wegner's white bear)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Why thought suppression backfires (Wegner's white bear); Empirical evidence, operationalization, and real-world application of Why thought suppression backfires (Wegner's white bear)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Why thought suppression backfires (Wegner's white bear)* (verified via 10-item post-reading MCQ).
+  - **Part 05: Cortico-striato-thalamo-cortical (CSTC) loop hyperactivity**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cortico-striato-thalamo-cortical (CSTC) loop hyperactivity; Empirical evidence, operationalization, and real-world application of Cortico-striato-thalamo-cortical (CSTC) loop hyperactivity
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cortico-striato-thalamo-cortical (CSTC) loop hyperactivity* (verified via 10-item post-reading MCQ).
+  - **Part 06: Body Dysmorphic Disorder (BDD): perceived flaws, mirror checking, muscle dysmorphia**
+    - *Topics:* Body Dysmorphic Disorder (BDD); Applied & methodological implications of body dysmorphic disorder (bdd)
+    - *Subtopics:* perceived flaws; mirror checking; muscle dysmorphia
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Body Dysmorphic Disorder (BDD): perceived flaws, mirror checking, muscle dysmorphia* (verified via 10-item post-reading MCQ).
+  - **Part 07: Why cosmetic surgery fails in BDD**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Why cosmetic surgery fails in BDD; Empirical evidence, operationalization, and real-world application of Why cosmetic surgery fails in BDD
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Why cosmetic surgery fails in BDD* (verified via 10-item post-reading MCQ).
+  - **Part 08: Hoarding Disorder: difficulty discarding, clutter, emotional attachment, indecisiveness**
+    - *Topics:* Hoarding Disorder; Applied & methodological implications of hoarding disorder
+    - *Subtopics:* difficulty discarding; clutter; emotional attachment; indecisiveness
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Hoarding Disorder: difficulty discarding, clutter, emotional attachment, indecisiveness* (verified via 10-item post-reading MCQ).
+  - **Part 09: Animal hoarding and public health/eviction complexities**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Animal hoarding and public health/eviction complexities; Empirical evidence, operationalization, and real-world application of Animal hoarding and public health/eviction complexities
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Animal hoarding and public health/eviction complexities* (verified via 10-item post-reading MCQ).
+  - **Part 10: Trichotillomania (hair-pulling) and Excoriation (skin-picking) disorders**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Trichotillomania (hair-pulling) and Excoriation (skin-picking) disorders; Empirical evidence, operationalization, and real-world application of Trichotillomania (hair-pulling) and Excoriation (skin-picking) disorders
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Trichotillomania (hair-pulling) and Excoriation (skin-picking) disorders* (verified via 10-item post-reading MCQ).
+  - **Part 11: Olfactory reference syndrome and insight specifiers (good, poor, absent/delusional)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Olfactory reference syndrome and insight specifiers (good, poor, absent/delusional); Empirical evidence, operationalization, and real-world application of Olfactory reference syndrome and insight specifiers (good, poor, absent/delusional)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Olfactory reference syndrome and insight specifiers (good, poor, absent/delusional)* (verified via 10-item post-reading MCQ).
+  - **Part 12: PANDAS / PANS post-streptococcal autoimmune hypotheses**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of PANDAS / PANS post-streptococcal autoimmune hypotheses; Empirical evidence, operationalization, and real-world application of PANDAS / PANS post-streptococcal autoimmune hypotheses
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *PANDAS / PANS post-streptococcal autoimmune hypotheses* (verified via 10-item post-reading MCQ).
+  - **Part 13: Differential diagnosis: OCD vs. OCPD vs. GAD vs. psychosis**
+    - *Topics:* Differential diagnosis; Applied & methodological implications of differential diagnosis
+    - *Subtopics:* OCD; . OCPD; . GAD; . psychosis
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Differential diagnosis: OCD vs. OCPD vs. GAD vs. psychosis* (verified via 10-item post-reading MCQ).
+  - **Part 14: Exposure and Response Prevention (ERP) mechanisms and efficacy**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Exposure and Response Prevention (ERP) mechanisms and efficacy; Empirical evidence, operationalization, and real-world application of Exposure and Response Prevention (ERP) mechanisms and efficacy
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Exposure and Response Prevention (ERP) mechanisms and efficacy* (verified via 10-item post-reading MCQ).
+  - **Part 15: Habit Reversal Training (HRT) / ComB for BFRBs**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Habit Reversal Training (HRT) / ComB for BFRBs; Empirical evidence, operationalization, and real-world application of Habit Reversal Training (HRT) / ComB for BFRBs
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Habit Reversal Training (HRT) / ComB for BFRBs* (verified via 10-item post-reading MCQ).
+  - **Part 16: Pharmacotherapy: high-dose SSRIs, clomipramine, augmentation**
+    - *Topics:* Pharmacotherapy; Applied & methodological implications of pharmacotherapy
+    - *Subtopics:* high-dose SSRIs; clomipramine; augmentation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Pharmacotherapy: high-dose SSRIs, clomipramine, augmentation* (verified via 10-item post-reading MCQ).
+  - **Part 17: Deep brain stimulation (DBS) and capsulotomy for treatment-refractory OCD**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Deep brain stimulation (DBS) and capsulotomy for treatment-refractory OCD; Empirical evidence, operationalization, and real-world application of Deep brain stimulation (DBS) and capsulotomy for treatment-refractory OCD
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Deep brain stimulation (DBS) and capsulotomy for treatment-refractory OCD* (verified via 10-item post-reading MCQ).
+
+### Unit 5: Trauma- and Stressor-Related Disorders
+- **Stage & Progression:** Stage 1 (Foundations, Classification, and Internalizing Disorders — Beginner / Foundations)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Trauma- and Stressor-Related Disorders* within Abnormal Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 4 and mastery of earlier Stage 1–1 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Trauma- and Stressor-Related Disorders* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world abnormal psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 4 (where applicable). Feeds directly into Unit 6.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Evolution from 'shell shock' to DSM-5-TR Trauma- and Stressor-Related Disorders**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Evolution from 'shell shock' to DSM-5-TR Trauma- and Stressor-Related Disorders; Empirical evidence, operationalization, and real-world application of Evolution from 'shell shock' to DSM-5-TR Trauma- and Stressor-Related Disorders
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evolution from 'shell shock' to DSM-5-TR Trauma- and Stressor-Related Disorders* (verified via 10-item post-reading MCQ).
+  - **Part 02: Criterion A trauma definition and conceptual boundary debates**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Criterion A trauma definition and conceptual boundary debates; Empirical evidence, operationalization, and real-world application of Criterion A trauma definition and conceptual boundary debates
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Criterion A trauma definition and conceptual boundary debates* (verified via 10-item post-reading MCQ).
+  - **Part 03: Acute Stress Disorder (3 days–1 month) vs. PTSD (>1 month)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Acute Stress Disorder (3 days–1 month) vs. PTSD (>1 month); Empirical evidence, operationalization, and real-world application of Acute Stress Disorder (3 days–1 month) vs. PTSD (>1 month)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Acute Stress Disorder (3 days–1 month) vs. PTSD (>1 month)* (verified via 10-item post-reading MCQ).
+  - **Part 04: Four PTSD clusters: intrusion, avoidance, negative alterations in cognition/mood, arousal/reactivity**
+    - *Topics:* Four PTSD clusters; Applied & methodological implications of four ptsd clusters
+    - *Subtopics:* intrusion; avoidance; negative alterations in cognition/mood; arousal/reactivity
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Four PTSD clusters: intrusion, avoidance, negative alterations in cognition/mood, arousal/reactivity* (verified via 10-item post-reading MCQ).
+  - **Part 05: Dissociative subtype of PTSD (depersonalization/derealization)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Dissociative subtype of PTSD (depersonalization/derealization); Empirical evidence, operationalization, and real-world application of Dissociative subtype of PTSD (depersonalization/derealization)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Dissociative subtype of PTSD (depersonalization/derealization)* (verified via 10-item post-reading MCQ).
+  - **Part 06: Pre-trauma, peri-trauma (dissociation), and post-trauma (social support) predictors**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Pre-trauma, peri-trauma (dissociation), and post-trauma (social support) predictors; Empirical evidence, operationalization, and real-world application of Pre-trauma, peri-trauma (dissociation), and post-trauma (social support) predictors
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Pre-trauma, peri-trauma (dissociation), and post-trauma (social support) predictors* (verified via 10-item post-reading MCQ).
+  - **Part 07: Neurobiology: hyperactive amygdala, hypoactive vmPFC, reduced hippocampal volume**
+    - *Topics:* Neurobiology; Applied & methodological implications of neurobiology
+    - *Subtopics:* hyperactive amygdala; hypoactive vmPFC; reduced hippocampal volume
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Neurobiology: hyperactive amygdala, hypoactive vmPFC, reduced hippocampal volume* (verified via 10-item post-reading MCQ).
+  - **Part 08: HPA-axis hypersuppression and low basal cortisol in PTSD**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of HPA-axis hypersuppression and low basal cortisol in PTSD; Empirical evidence, operationalization, and real-world application of HPA-axis hypersuppression and low basal cortisol in PTSD
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *HPA-axis hypersuppression and low basal cortisol in PTSD* (verified via 10-item post-reading MCQ).
+  - **Part 09: Cognitive and dual-representation models (Ehlers & Clark, Brewin)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cognitive and dual-representation models (Ehlers & Clark, Brewin); Empirical evidence, operationalization, and real-world application of Cognitive and dual-representation models (Ehlers & Clark, Brewin)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cognitive and dual-representation models (Ehlers & Clark, Brewin)* (verified via 10-item post-reading MCQ).
+  - **Part 10: Prolonged Exposure (PE): imaginal recounting and in vivo hierarchy**
+    - *Topics:* Prolonged Exposure (PE); Applied & methodological implications of prolonged exposure (pe)
+    - *Subtopics:* imaginal recounting; in vivo hierarchy
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Prolonged Exposure (PE): imaginal recounting and in vivo hierarchy* (verified via 10-item post-reading MCQ).
+  - **Part 11: Cognitive Processing Therapy (CPT): stuck points (safety, trust, power, esteem, intimacy)**
+    - *Topics:* Cognitive Processing Therapy (CPT); Applied & methodological implications of cognitive processing therapy (cpt)
+    - *Subtopics:* stuck points (safety; trust; power; esteem; intimacy)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cognitive Processing Therapy (CPT): stuck points (safety, trust, power, esteem, intimacy)* (verified via 10-item post-reading MCQ).
+  - **Part 12: EMDR: 8-phase protocol and dismantling studies on bilateral eye movements**
+    - *Topics:* EMDR; Applied & methodological implications of emdr
+    - *Subtopics:* 8-phase protocol; dismantling studies on bilateral eye movements
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *EMDR: 8-phase protocol and dismantling studies on bilateral eye movements* (verified via 10-item post-reading MCQ).
+  - **Part 13: Adjustment Disorders: stressor-linked distress without meeting full criteria**
+    - *Topics:* Adjustment Disorders; Applied & methodological implications of adjustment disorders
+    - *Subtopics:* stressor-linked distress without meeting full criteria; Empirical evidence and boundary conditions of adjustment disorders
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Adjustment Disorders: stressor-linked distress without meeting full criteria* (verified via 10-item post-reading MCQ).
+  - **Part 14: Prolonged Grief Disorder (DSM-5-TR / ICD-11): >12 months yearning and disruption**
+    - *Topics:* Prolonged Grief Disorder (DSM-5-TR / ICD-11); Applied & methodological implications of prolonged grief disorder (dsm-5-tr / icd-11)
+    - *Subtopics:* >12 months yearning; disruption
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Prolonged Grief Disorder (DSM-5-TR / ICD-11): >12 months yearning and disruption* (verified via 10-item post-reading MCQ).
+  - **Part 15: Complex PTSD (ICD-11): affect dysregulation, negative self-concept, relational disturbance**
+    - *Topics:* Complex PTSD (ICD-11); Applied & methodological implications of complex ptsd (icd-11)
+    - *Subtopics:* affect dysregulation; negative self-concept; relational disturbance
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Complex PTSD (ICD-11): affect dysregulation, negative self-concept, relational disturbance* (verified via 10-item post-reading MCQ).
+  - **Part 16: Reactive Attachment Disorder and Disinhibited Social Engagement in children**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Reactive Attachment Disorder and Disinhibited Social Engagement in children; Empirical evidence, operationalization, and real-world application of Reactive Attachment Disorder and Disinhibited Social Engagement in children
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Reactive Attachment Disorder and Disinhibited Social Engagement in children* (verified via 10-item post-reading MCQ).
+  - **Part 17: Critical incident stress debriefing (CISD) iatrogenic risks vs. Psychological First Aid**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Critical incident stress debriefing (CISD) iatrogenic risks vs. Psychological First Aid; Empirical evidence, operationalization, and real-world application of Critical incident stress debriefing (CISD) iatrogenic risks vs. Psychological First Aid
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Critical incident stress debriefing (CISD) iatrogenic risks vs. Psychological First Aid* (verified via 10-item post-reading MCQ).
+
+### Unit 6: Depressive Disorders
+- **Stage & Progression:** Stage 2 (Mood, Somatic, Eating, and Substance Disorders — Beginner to intermediate / Conceptual Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Depressive Disorders* within Abnormal Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 5 and mastery of earlier Stage 1–2 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Depressive Disorders* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world abnormal psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 5 (where applicable). Feeds directly into Unit 7.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Major Depressive Disorder (MDD): 5+ symptoms for 2+ weeks, core depressed mood/anhedonia**
+    - *Topics:* Major Depressive Disorder (MDD); Applied & methodological implications of major depressive disorder (mdd)
+    - *Subtopics:* 5+ symptoms for 2+ weeks; core depressed mood/anhedonia
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Major Depressive Disorder (MDD): 5+ symptoms for 2+ weeks, core depressed mood/anhedonia* (verified via 10-item post-reading MCQ).
+  - **Part 02: Specifiers: melancholic, atypical, anxious distress, peripartum, seasonal, psychotic**
+    - *Topics:* Specifiers; Applied & methodological implications of specifiers
+    - *Subtopics:* melancholic; atypical; anxious distress; peripartum; seasonal; psychotic
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Specifiers: melancholic, atypical, anxious distress, peripartum, seasonal, psychotic* (verified via 10-item post-reading MCQ).
+  - **Part 03: Persistent Depressive Disorder (dysthymia): 2+ years chronic course**
+    - *Topics:* Persistent Depressive Disorder (dysthymia); Applied & methodological implications of persistent depressive disorder (dysthymia)
+    - *Subtopics:* 2+ years chronic course; Empirical evidence and boundary conditions of persistent depressive disorder (dysthymia)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Persistent Depressive Disorder (dysthymia): 2+ years chronic course* (verified via 10-item post-reading MCQ).
+  - **Part 04: Premenstrual Dysphoric Disorder (PMDD) and hormonal sensitivity**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Premenstrual Dysphoric Disorder (PMDD) and hormonal sensitivity; Empirical evidence, operationalization, and real-world application of Premenstrual Dysphoric Disorder (PMDD) and hormonal sensitivity
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Premenstrual Dysphoric Disorder (PMDD) and hormonal sensitivity* (verified via 10-item post-reading MCQ).
+  - **Part 05: Disruptive Mood Dysregulation Disorder (DMDD) addressing pediatric bipolar overdiagnosis**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Disruptive Mood Dysregulation Disorder (DMDD) addressing pediatric bipolar overdiagnosis; Empirical evidence, operationalization, and real-world application of Disruptive Mood Dysregulation Disorder (DMDD) addressing pediatric bipolar overdiagnosis
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Disruptive Mood Dysregulation Disorder (DMDD) addressing pediatric bipolar overdiagnosis* (verified via 10-item post-reading MCQ).
+  - **Part 06: Epidemiology: 2:1 female-to-male ratio, early onset, recurrence rates**
+    - *Topics:* Epidemiology; Applied & methodological implications of epidemiology
+    - *Subtopics:* 2:1 female-to-male ratio; early onset; recurrence rates
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Epidemiology: 2:1 female-to-male ratio, early onset, recurrence rates* (verified via 10-item post-reading MCQ).
+  - **Part 07: Beck's Cognitive Triad, negative schemas, and cognitive distortions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Beck's Cognitive Triad, negative schemas, and cognitive distortions; Empirical evidence, operationalization, and real-world application of Beck's Cognitive Triad, negative schemas, and cognitive distortions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Beck's Cognitive Triad, negative schemas, and cognitive distortions* (verified via 10-item post-reading MCQ).
+  - **Part 08: Abramson's hopelessness theory and Seligman's learned helplessness**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Abramson's hopelessness theory and Seligman's learned helplessness; Empirical evidence, operationalization, and real-world application of Abramson's hopelessness theory and Seligman's learned helplessness
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Abramson's hopelessness theory and Seligman's learned helplessness* (verified via 10-item post-reading MCQ).
+  - **Part 09: Rumination (Nolen-Hoeksema) amplifying and prolonging depressive episodes**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Rumination (Nolen-Hoeksema) amplifying and prolonging depressive episodes; Empirical evidence, operationalization, and real-world application of Rumination (Nolen-Hoeksema) amplifying and prolonging depressive episodes
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Rumination (Nolen-Hoeksema) amplifying and prolonging depressive episodes* (verified via 10-item post-reading MCQ).
+  - **Part 10: Behavioral activation model (Lewinsohn, Martell): loss of positive reinforcement**
+    - *Topics:* Behavioral activation model (Lewinsohn, Martell); Applied & methodological implications of behavioral activation model (lewinsohn, martell)
+    - *Subtopics:* loss of positive reinforcement; Empirical evidence and boundary conditions of behavioral activation model (lewinsohn, martell)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Behavioral activation model (Lewinsohn, Martell): loss of positive reinforcement* (verified via 10-item post-reading MCQ).
+  - **Part 11: Interpersonal and psychodynamic models (grief, role disputes, attachment)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Interpersonal and psychodynamic models (grief, role disputes, attachment); Empirical evidence, operationalization, and real-world application of Interpersonal and psychodynamic models (grief, role disputes, attachment)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Interpersonal and psychodynamic models (grief, role disputes, attachment)* (verified via 10-item post-reading MCQ).
+  - **Part 12: Biological models: genetics (~37%), monoamines, HPA axis, inflammation, BDNF**
+    - *Topics:* Biological models; Applied & methodological implications of biological models
+    - *Subtopics:* genetics (~37%); monoamines; HPA axis; inflammation; BDNF
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Biological models: genetics (~37%), monoamines, HPA axis, inflammation, BDNF* (verified via 10-item post-reading MCQ).
+  - **Part 13: Sleep architecture in depression: shortened REM latency, reduced SWS**
+    - *Topics:* Sleep architecture in depression; Applied & methodological implications of sleep architecture in depression
+    - *Subtopics:* shortened REM latency; reduced SWS
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sleep architecture in depression: shortened REM latency, reduced SWS* (verified via 10-item post-reading MCQ).
+  - **Part 14: Evidence-based psychotherapies: CBT, Behavioral Activation, IPT, MBCT**
+    - *Topics:* Evidence-based psychotherapies; Applied & methodological implications of evidence-based psychotherapies
+    - *Subtopics:* CBT; Behavioral Activation; IPT; MBCT
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evidence-based psychotherapies: CBT, Behavioral Activation, IPT, MBCT* (verified via 10-item post-reading MCQ).
+  - **Part 15: Pharmacotherapy: SSRIs, SNRIs, bupropion, mirtazapine, TCAs, MAOIs**
+    - *Topics:* Pharmacotherapy; Applied & methodological implications of pharmacotherapy
+    - *Subtopics:* SSRIs; SNRIs; bupropion; mirtazapine; TCAs; MAOIs
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Pharmacotherapy: SSRIs, SNRIs, bupropion, mirtazapine, TCAs, MAOIs* (verified via 10-item post-reading MCQ).
+  - **Part 16: Interventional treatments: ECT, rTMS, esketamine/ketamine**
+    - *Topics:* Interventional treatments; Applied & methodological implications of interventional treatments
+    - *Subtopics:* ECT; rTMS; esketamine/ketamine
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Interventional treatments: ECT, rTMS, esketamine/ketamine* (verified via 10-item post-reading MCQ).
+  - **Part 17: Relapse prevention and long-term maintenance**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Relapse prevention and long-term maintenance; Empirical evidence, operationalization, and real-world application of Relapse prevention and long-term maintenance
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Relapse prevention and long-term maintenance* (verified via 10-item post-reading MCQ).
+
+### Unit 7: Bipolar and Related Disorders
+- **Stage & Progression:** Stage 2 (Mood, Somatic, Eating, and Substance Disorders — Beginner to intermediate / Conceptual Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Bipolar and Related Disorders* within Abnormal Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 6 and mastery of earlier Stage 1–2 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Bipolar and Related Disorders* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world abnormal psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 6 (where applicable). Feeds directly into Unit 8.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Manic episode: elevated/irritable mood + increased energy for >=7 days (or hospitalization)**
+    - *Topics:* Manic episode; Applied & methodological implications of manic episode
+    - *Subtopics:* elevated/irritable mood + increased energy for >=7 days (or hospitalization); Empirical evidence and boundary conditions of manic episode
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Manic episode: elevated/irritable mood + increased energy for >=7 days (or hospitalization)* (verified via 10-item post-reading MCQ).
+  - **Part 02: Hypomanic episode: >=4 days without marked impairment or psychosis**
+    - *Topics:* Hypomanic episode; Applied & methodological implications of hypomanic episode
+    - *Subtopics:* >=4 days without marked impairment or psychosis; Empirical evidence and boundary conditions of hypomanic episode
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Hypomanic episode: >=4 days without marked impairment or psychosis* (verified via 10-item post-reading MCQ).
+  - **Part 03: Bipolar I Disorder (mania) vs. Bipolar II Disorder (hypomania + MDE)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Bipolar I Disorder (mania) vs. Bipolar II Disorder (hypomania + MDE); Empirical evidence, operationalization, and real-world application of Bipolar I Disorder (mania) vs. Bipolar II Disorder (hypomania + MDE)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Bipolar I Disorder (mania) vs. Bipolar II Disorder (hypomania + MDE)* (verified via 10-item post-reading MCQ).
+  - **Part 04: Cyclothymic Disorder: 2+ years chronic subthreshold fluctuations**
+    - *Topics:* Cyclothymic Disorder; Applied & methodological implications of cyclothymic disorder
+    - *Subtopics:* 2+ years chronic subthreshold fluctuations; Empirical evidence and boundary conditions of cyclothymic disorder
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cyclothymic Disorder: 2+ years chronic subthreshold fluctuations* (verified via 10-item post-reading MCQ).
+  - **Part 05: Specifiers: mixed features, rapid cycling (>=4 episodes/year), seasonal**
+    - *Topics:* Specifiers; Applied & methodological implications of specifiers
+    - *Subtopics:* mixed features; rapid cycling (>=4 episodes/year); seasonal
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Specifiers: mixed features, rapid cycling (>=4 episodes/year), seasonal* (verified via 10-item post-reading MCQ).
+  - **Part 06: Diagnostic delay and frequent misdiagnosis as unipolar depression**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Diagnostic delay and frequent misdiagnosis as unipolar depression; Empirical evidence, operationalization, and real-world application of Diagnostic delay and frequent misdiagnosis as unipolar depression
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Diagnostic delay and frequent misdiagnosis as unipolar depression* (verified via 10-item post-reading MCQ).
+  - **Part 07: High genetic heritability (~70–85%) and polygenic overlap with schizophrenia**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of High genetic heritability (~70–85%) and polygenic overlap with schizophrenia; Empirical evidence, operationalization, and real-world application of High genetic heritability (~70–85%) and polygenic overlap with schizophrenia
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *High genetic heritability (~70–85%) and polygenic overlap with schizophrenia* (verified via 10-item post-reading MCQ).
+  - **Part 08: Neurobiology: frontolimbic dysregulation, GSK-3β, circadian clock genes**
+    - *Topics:* Neurobiology; Applied & methodological implications of neurobiology
+    - *Subtopics:* frontolimbic dysregulation; GSK-3β; circadian clock genes
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Neurobiology: frontolimbic dysregulation, GSK-3β, circadian clock genes* (verified via 10-item post-reading MCQ).
+  - **Part 09: Behavioral Activation System (BAS) hypersensitivity and goal-striving triggers**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Behavioral Activation System (BAS) hypersensitivity and goal-striving triggers; Empirical evidence, operationalization, and real-world application of Behavioral Activation System (BAS) hypersensitivity and goal-striving triggers
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Behavioral Activation System (BAS) hypersensitivity and goal-striving triggers* (verified via 10-item post-reading MCQ).
+  - **Part 10: Social zeitgeber theory: sleep loss and circadian disruption triggering mania**
+    - *Topics:* Social zeitgeber theory; Applied & methodological implications of social zeitgeber theory
+    - *Subtopics:* sleep loss; circadian disruption triggering mania
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Social zeitgeber theory: sleep loss and circadian disruption triggering mania* (verified via 10-item post-reading MCQ).
+  - **Part 11: Lithium: mechanism, narrow therapeutic index, thyroid/renal monitoring, anti-suicide effect**
+    - *Topics:* Lithium; Applied & methodological implications of lithium
+    - *Subtopics:* mechanism; narrow therapeutic index; thyroid/renal monitoring; anti-suicide effect
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Lithium: mechanism, narrow therapeutic index, thyroid/renal monitoring, anti-suicide effect* (verified via 10-item post-reading MCQ).
+  - **Part 12: Anticonvulsant mood stabilizers: valproate (teratogenicity), lamotrigine (depressive phase), carbamazepine**
+    - *Topics:* Anticonvulsant mood stabilizers; Applied & methodological implications of anticonvulsant mood stabilizers
+    - *Subtopics:* valproate (teratogenicity); lamotrigine (depressive phase); carbamazepine
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Anticonvulsant mood stabilizers: valproate (teratogenicity), lamotrigine (depressive phase), carbamazepine* (verified via 10-item post-reading MCQ).
+  - **Part 13: Atypical antipsychotics for acute mania and bipolar depression**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Atypical antipsychotics for acute mania and bipolar depression; Empirical evidence, operationalization, and real-world application of Atypical antipsychotics for acute mania and bipolar depression
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Atypical antipsychotics for acute mania and bipolar depression* (verified via 10-item post-reading MCQ).
+  - **Part 14: Antidepressant-induced manic switch and cycle acceleration risks**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Antidepressant-induced manic switch and cycle acceleration risks; Empirical evidence, operationalization, and real-world application of Antidepressant-induced manic switch and cycle acceleration risks
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Antidepressant-induced manic switch and cycle acceleration risks* (verified via 10-item post-reading MCQ).
+  - **Part 15: Interpersonal and Social Rhythm Therapy (IPSRT — Frank)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Interpersonal and Social Rhythm Therapy (IPSRT — Frank); Empirical evidence, operationalization, and real-world application of Interpersonal and Social Rhythm Therapy (IPSRT — Frank)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Interpersonal and Social Rhythm Therapy (IPSRT — Frank)* (verified via 10-item post-reading MCQ).
+  - **Part 16: Family-Focused Therapy (Miklowitz) and CBT for medication adherence**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Family-Focused Therapy (Miklowitz) and CBT for medication adherence; Empirical evidence, operationalization, and real-world application of Family-Focused Therapy (Miklowitz) and CBT for medication adherence
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Family-Focused Therapy (Miklowitz) and CBT for medication adherence* (verified via 10-item post-reading MCQ).
+  - **Part 17: Distinguishing bipolar from BPD, ADHD, and substance-induced mania**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Distinguishing bipolar from BPD, ADHD, and substance-induced mania; Empirical evidence, operationalization, and real-world application of Distinguishing bipolar from BPD, ADHD, and substance-induced mania
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Distinguishing bipolar from BPD, ADHD, and substance-induced mania* (verified via 10-item post-reading MCQ).
+
+### Unit 8: Somatic Symptom, Dissociative, and Factitious Disorders
+- **Stage & Progression:** Stage 2 (Mood, Somatic, Eating, and Substance Disorders — Beginner to intermediate / Conceptual Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Somatic Symptom, Dissociative, and Factitious Disorders* within Abnormal Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 7 and mastery of earlier Stage 1–2 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Somatic Symptom, Dissociative, and Factitious Disorders* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world abnormal psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 7 (where applicable). Feeds directly into Unit 9.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Somatic Symptom Disorder: distressing somatic symptoms + excessive thoughts/behaviors**
+    - *Topics:* Somatic Symptom Disorder; Applied & methodological implications of somatic symptom disorder
+    - *Subtopics:* distressing somatic symptoms + excessive thoughts/behaviors; Empirical evidence and boundary conditions of somatic symptom disorder
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Somatic Symptom Disorder: distressing somatic symptoms + excessive thoughts/behaviors* (verified via 10-item post-reading MCQ).
+  - **Part 02: Illness Anxiety Disorder (formerly hypochondriasis): high health anxiety, minimal symptoms**
+    - *Topics:* Illness Anxiety Disorder (formerly hypochondriasis); Applied & methodological implications of illness anxiety disorder (formerly hypochondriasis)
+    - *Subtopics:* high health anxiety; minimal symptoms
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Illness Anxiety Disorder (formerly hypochondriasis): high health anxiety, minimal symptoms* (verified via 10-item post-reading MCQ).
+  - **Part 03: Functional Neurological Symptom Disorder (Conversion): motor/sensory incompatibility**
+    - *Topics:* Functional Neurological Symptom Disorder (Conversion); Applied & methodological implications of functional neurological symptom disorder (conversion)
+    - *Subtopics:* motor/sensory incompatibility; Empirical evidence and boundary conditions of functional neurological symptom disorder (conversion)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Functional Neurological Symptom Disorder (Conversion): motor/sensory incompatibility* (verified via 10-item post-reading MCQ).
+  - **Part 04: Positive rule-in neurological signs (Hoover's sign, entrainment in tremor)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Positive rule-in neurological signs (Hoover's sign, entrainment in tremor); Empirical evidence, operationalization, and real-world application of Positive rule-in neurological signs (Hoover's sign, entrainment in tremor)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Positive rule-in neurological signs (Hoover's sign, entrainment in tremor)* (verified via 10-item post-reading MCQ).
+  - **Part 05: Cognitive-behavioral mechanisms: somatosensory amplification and reassurance seeking**
+    - *Topics:* Cognitive-behavioral mechanisms; Applied & methodological implications of cognitive-behavioral mechanisms
+    - *Subtopics:* somatosensory amplification; reassurance seeking
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cognitive-behavioral mechanisms: somatosensory amplification and reassurance seeking* (verified via 10-item post-reading MCQ).
+  - **Part 06: Predictive processing / Bayesian prior accounts of functional symptoms**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Predictive processing / Bayesian prior accounts of functional symptoms; Empirical evidence, operationalization, and real-world application of Predictive processing / Bayesian prior accounts of functional symptoms
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Predictive processing / Bayesian prior accounts of functional symptoms* (verified via 10-item post-reading MCQ).
+  - **Part 07: Factitious Disorder imposed on self vs. imposed on another (medical child abuse)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Factitious Disorder imposed on self vs. imposed on another (medical child abuse); Empirical evidence, operationalization, and real-world application of Factitious Disorder imposed on self vs. imposed on another (medical child abuse)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Factitious Disorder imposed on self vs. imposed on another (medical child abuse)* (verified via 10-item post-reading MCQ).
+  - **Part 08: Distinguishing Factitious Disorder (sick role) from Malingering (external incentive)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Distinguishing Factitious Disorder (sick role) from Malingering (external incentive); Empirical evidence, operationalization, and real-world application of Distinguishing Factitious Disorder (sick role) from Malingering (external incentive)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Distinguishing Factitious Disorder (sick role) from Malingering (external incentive)* (verified via 10-item post-reading MCQ).
+  - **Part 09: Dissociation continuum: normal absorption vs. pathological compartmentalization**
+    - *Topics:* Dissociation continuum; Applied & methodological implications of dissociation continuum
+    - *Subtopics:* normal absorption; . pathological compartmentalization
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Dissociation continuum: normal absorption vs. pathological compartmentalization* (verified via 10-item post-reading MCQ).
+  - **Part 10: Dissociative Amnesia and Dissociative Fugue**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Dissociative Amnesia and Dissociative Fugue; Empirical evidence, operationalization, and real-world application of Dissociative Amnesia and Dissociative Fugue
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Dissociative Amnesia and Dissociative Fugue* (verified via 10-item post-reading MCQ).
+  - **Part 11: Depersonalization / Derealization Disorder: intact reality testing, emotional numbing**
+    - *Topics:* Depersonalization / Derealization Disorder; Applied & methodological implications of depersonalization / derealization disorder
+    - *Subtopics:* intact reality testing; emotional numbing
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Depersonalization / Derealization Disorder: intact reality testing, emotional numbing* (verified via 10-item post-reading MCQ).
+  - **Part 12: Dissociative Identity Disorder (DID): disruption of identity and memory gaps**
+    - *Topics:* Dissociative Identity Disorder (DID); Applied & methodological implications of dissociative identity disorder (did)
+    - *Subtopics:* disruption of identity; memory gaps
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Dissociative Identity Disorder (DID): disruption of identity and memory gaps* (verified via 10-item post-reading MCQ).
+  - **Part 13: Posttraumatic model vs. Sociocognitive/fantasy-proneness model of DID**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Posttraumatic model vs. Sociocognitive/fantasy-proneness model of DID; Empirical evidence, operationalization, and real-world application of Posttraumatic model vs. Sociocognitive/fantasy-proneness model of DID
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Posttraumatic model vs. Sociocognitive/fantasy-proneness model of DID* (verified via 10-item post-reading MCQ).
+  - **Part 14: Iatrogenic suggestion and recovered-memory therapy controversies**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Iatrogenic suggestion and recovered-memory therapy controversies; Empirical evidence, operationalization, and real-world application of Iatrogenic suggestion and recovered-memory therapy controversies
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Iatrogenic suggestion and recovered-memory therapy controversies* (verified via 10-item post-reading MCQ).
+  - **Part 15: Cultural possession syndromes vs. DID**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cultural possession syndromes vs. DID; Empirical evidence, operationalization, and real-world application of Cultural possession syndromes vs. DID
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cultural possession syndromes vs. DID* (verified via 10-item post-reading MCQ).
+  - **Part 16: Multidisciplinary care for somatic/conversion disorders (PT + CBT)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Multidisciplinary care for somatic/conversion disorders (PT + CBT); Empirical evidence, operationalization, and real-world application of Multidisciplinary care for somatic/conversion disorders (PT + CBT)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Multidisciplinary care for somatic/conversion disorders (PT + CBT)* (verified via 10-item post-reading MCQ).
+  - **Part 17: Trauma-informed phased treatment for dissociative disorders**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Trauma-informed phased treatment for dissociative disorders; Empirical evidence, operationalization, and real-world application of Trauma-informed phased treatment for dissociative disorders
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Trauma-informed phased treatment for dissociative disorders* (verified via 10-item post-reading MCQ).
+
+### Unit 9: Feeding and Eating Disorders
+- **Stage & Progression:** Stage 2 (Mood, Somatic, Eating, and Substance Disorders — Beginner to intermediate / Conceptual Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Feeding and Eating Disorders* within Abnormal Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 8 and mastery of earlier Stage 1–2 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Feeding and Eating Disorders* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world abnormal psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 8 (where applicable). Feeds directly into Unit 10.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Anorexia Nervosa: energy restriction, intense fear of weight gain, body image distortion**
+    - *Topics:* Anorexia Nervosa; Applied & methodological implications of anorexia nervosa
+    - *Subtopics:* energy restriction; intense fear of weight gain; body image distortion
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Anorexia Nervosa: energy restriction, intense fear of weight gain, body image distortion* (verified via 10-item post-reading MCQ).
+  - **Part 02: Restricting vs. binge-eating/purging subtypes and highest psychiatric mortality rate**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Restricting vs. binge-eating/purging subtypes and highest psychiatric mortality rate; Empirical evidence, operationalization, and real-world application of Restricting vs. binge-eating/purging subtypes and highest psychiatric mortality rate
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Restricting vs. binge-eating/purging subtypes and highest psychiatric mortality rate* (verified via 10-item post-reading MCQ).
+  - **Part 03: Medical complications of anorexia: bradycardia, osteoporosis, lanugo, electrolyte imbalance**
+    - *Topics:* Medical complications of anorexia; Applied & methodological implications of medical complications of anorexia
+    - *Subtopics:* bradycardia; osteoporosis; lanugo; electrolyte imbalance
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Medical complications of anorexia: bradycardia, osteoporosis, lanugo, electrolyte imbalance* (verified via 10-item post-reading MCQ).
+  - **Part 04: Bulimia Nervosa: recurrent binge eating + compensatory behaviors (vomiting, laxatives, fasting)**
+    - *Topics:* Bulimia Nervosa; Applied & methodological implications of bulimia nervosa
+    - *Subtopics:* recurrent binge eating + compensatory behaviors (vomiting; laxatives; fasting)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Bulimia Nervosa: recurrent binge eating + compensatory behaviors (vomiting, laxatives, fasting)* (verified via 10-item post-reading MCQ).
+  - **Part 05: Medical complications of bulimia: Russell's sign, dental erosion, hypokalemia**
+    - *Topics:* Medical complications of bulimia; Applied & methodological implications of medical complications of bulimia
+    - *Subtopics:* Russell's sign; dental erosion; hypokalemia
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Medical complications of bulimia: Russell's sign, dental erosion, hypokalemia* (verified via 10-item post-reading MCQ).
+  - **Part 06: Binge-Eating Disorder (BED): binges without regular compensation, distress**
+    - *Topics:* Binge-Eating Disorder (BED); Applied & methodological implications of binge-eating disorder (bed)
+    - *Subtopics:* binges without regular compensation; distress
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Binge-Eating Disorder (BED): binges without regular compensation, distress* (verified via 10-item post-reading MCQ).
+  - **Part 07: Avoidant/Restrictive Food Intake Disorder (ARFID): sensory, fear of choking, low appetite**
+    - *Topics:* Avoidant/Restrictive Food Intake Disorder (ARFID); Applied & methodological implications of avoidant/restrictive food intake disorder (arfid)
+    - *Subtopics:* sensory; fear of choking; low appetite
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Avoidant/Restrictive Food Intake Disorder (ARFID): sensory, fear of choking, low appetite* (verified via 10-item post-reading MCQ).
+  - **Part 08: Pica and Rumination Disorder**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Pica and Rumination Disorder; Empirical evidence, operationalization, and real-world application of Pica and Rumination Disorder
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Pica and Rumination Disorder* (verified via 10-item post-reading MCQ).
+  - **Part 09: Sociocultural factors: thin-ideal internalization, social media, athletic pressures**
+    - *Topics:* Sociocultural factors; Applied & methodological implications of sociocultural factors
+    - *Subtopics:* thin-ideal internalization; social media; athletic pressures
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sociocultural factors: thin-ideal internalization, social media, athletic pressures* (verified via 10-item post-reading MCQ).
+  - **Part 10: Genetic heritability (~50–60%) and metabolic-psychiatric GWAS links in anorexia**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Genetic heritability (~50–60%) and metabolic-psychiatric GWAS links in anorexia; Empirical evidence, operationalization, and real-world application of Genetic heritability (~50–60%) and metabolic-psychiatric GWAS links in anorexia
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Genetic heritability (~50–60%) and metabolic-psychiatric GWAS links in anorexia* (verified via 10-item post-reading MCQ).
+  - **Part 11: Cognitive rigidity, set-shifting deficits, perfectionism, altered insula/striatal reward**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cognitive rigidity, set-shifting deficits, perfectionism, altered insula/striatal reward; Empirical evidence, operationalization, and real-world application of Cognitive rigidity, set-shifting deficits, perfectionism, altered insula/striatal reward
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cognitive rigidity, set-shifting deficits, perfectionism, altered insula/striatal reward* (verified via 10-item post-reading MCQ).
+  - **Part 12: Fairburn's Transdiagnostic Cognitive-Behavioral Model (CBT-E)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Fairburn's Transdiagnostic Cognitive-Behavioral Model (CBT-E); Empirical evidence, operationalization, and real-world application of Fairburn's Transdiagnostic Cognitive-Behavioral Model (CBT-E)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Fairburn's Transdiagnostic Cognitive-Behavioral Model (CBT-E)* (verified via 10-item post-reading MCQ).
+  - **Part 13: Family-Based Treatment (FBT / Maudsley) as gold standard for adolescent anorexia**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Family-Based Treatment (FBT / Maudsley) as gold standard for adolescent anorexia; Empirical evidence, operationalization, and real-world application of Family-Based Treatment (FBT / Maudsley) as gold standard for adolescent anorexia
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Family-Based Treatment (FBT / Maudsley) as gold standard for adolescent anorexia* (verified via 10-item post-reading MCQ).
+  - **Part 14: Interpersonal Psychotherapy (IPT) and lisdexamfetamine for BED**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Interpersonal Psychotherapy (IPT) and lisdexamfetamine for BED; Empirical evidence, operationalization, and real-world application of Interpersonal Psychotherapy (IPT) and lisdexamfetamine for BED
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Interpersonal Psychotherapy (IPT) and lisdexamfetamine for BED* (verified via 10-item post-reading MCQ).
+  - **Part 15: Refeeding syndrome pathophysiology and inpatient medical stabilization**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Refeeding syndrome pathophysiology and inpatient medical stabilization; Empirical evidence, operationalization, and real-world application of Refeeding syndrome pathophysiology and inpatient medical stabilization
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Refeeding syndrome pathophysiology and inpatient medical stabilization* (verified via 10-item post-reading MCQ).
+  - **Part 16: Weight stigma in healthcare delaying BED/atypical anorexia diagnosis**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Weight stigma in healthcare delaying BED/atypical anorexia diagnosis; Empirical evidence, operationalization, and real-world application of Weight stigma in healthcare delaying BED/atypical anorexia diagnosis
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Weight stigma in healthcare delaying BED/atypical anorexia diagnosis* (verified via 10-item post-reading MCQ).
+  - **Part 17: Prevention: Body Project cognitive-dissonance dissonance programs**
+    - *Topics:* Prevention; Applied & methodological implications of prevention
+    - *Subtopics:* Body Project cognitive-dissonance dissonance programs; Empirical evidence and boundary conditions of prevention
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Prevention: Body Project cognitive-dissonance dissonance programs* (verified via 10-item post-reading MCQ).
+
+### Unit 10: Substance-Related and Addictive Disorders
+- **Stage & Progression:** Stage 2 (Mood, Somatic, Eating, and Substance Disorders — Beginner to intermediate / Conceptual Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Substance-Related and Addictive Disorders* within Abnormal Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 9 and mastery of earlier Stage 1–2 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Substance-Related and Addictive Disorders* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world abnormal psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 9 (where applicable). Feeds directly into Unit 11.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: DSM-5-TR unified Substance Use Disorder (11 criteria: impaired control, social, risky, tolerance/withdrawal)**
+    - *Topics:* DSM-5-TR unified Substance Use Disorder (11 criteria; Applied & methodological implications of dsm-5-tr unified substance use disorder (11 criteria
+    - *Subtopics:* impaired control; social; risky; tolerance/withdrawal)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *DSM-5-TR unified Substance Use Disorder (11 criteria: impaired control, social, risky, tolerance/withdrawal)* (verified via 10-item post-reading MCQ).
+  - **Part 02: Severity specifiers: mild (2–3), moderate (4–5), severe (6+)**
+    - *Topics:* Severity specifiers; Applied & methodological implications of severity specifiers
+    - *Subtopics:* mild (2–3); moderate (4–5); severe (6+)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Severity specifiers: mild (2–3), moderate (4–5), severe (6+)* (verified via 10-item post-reading MCQ).
+  - **Part 03: Alcohol Use Disorder: GABA/NMDA adaptation, delirium tremens, Wernicke-Korsakoff**
+    - *Topics:* Alcohol Use Disorder; Applied & methodological implications of alcohol use disorder
+    - *Subtopics:* GABA/NMDA adaptation; delirium tremens; Wernicke-Korsakoff
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Alcohol Use Disorder: GABA/NMDA adaptation, delirium tremens, Wernicke-Korsakoff* (verified via 10-item post-reading MCQ).
+  - **Part 04: Stimulant Use Disorders: cocaine and methamphetamine neurotoxicity & psychosis**
+    - *Topics:* Stimulant Use Disorders; Applied & methodological implications of stimulant use disorders
+    - *Subtopics:* cocaine; methamphetamine neurotoxicity & psychosis
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Stimulant Use Disorders: cocaine and methamphetamine neurotoxicity & psychosis* (verified via 10-item post-reading MCQ).
+  - **Part 05: Opioid Use Disorder: mu-opioid tolerance, hyperalgesia, overdose, naloxone**
+    - *Topics:* Opioid Use Disorder; Applied & methodological implications of opioid use disorder
+    - *Subtopics:* mu-opioid tolerance; hyperalgesia; overdose; naloxone
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Opioid Use Disorder: mu-opioid tolerance, hyperalgesia, overdose, naloxone* (verified via 10-item post-reading MCQ).
+  - **Part 06: Cannabis Use Disorder: high-potency THC, amotivational/psychosis risk links**
+    - *Topics:* Cannabis Use Disorder; Applied & methodological implications of cannabis use disorder
+    - *Subtopics:* high-potency THC; amotivational/psychosis risk links
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cannabis Use Disorder: high-potency THC, amotivational/psychosis risk links* (verified via 10-item post-reading MCQ).
+  - **Part 07: Tobacco/Nicotine, Sedative-Hypnotic, Hallucinogen, and Inhalant disorders**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Tobacco/Nicotine, Sedative-Hypnotic, Hallucinogen, and Inhalant disorders; Empirical evidence, operationalization, and real-world application of Tobacco/Nicotine, Sedative-Hypnotic, Hallucinogen, and Inhalant disorders
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Tobacco/Nicotine, Sedative-Hypnotic, Hallucinogen, and Inhalant disorders* (verified via 10-item post-reading MCQ).
+  - **Part 08: Gambling Disorder as non-substance behavioral addiction; Internet Gaming Disorder**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Gambling Disorder as non-substance behavioral addiction; Internet Gaming Disorder; Empirical evidence, operationalization, and real-world application of Gambling Disorder as non-substance behavioral addiction; Internet Gaming Disorder
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Gambling Disorder as non-substance behavioral addiction; Internet Gaming Disorder* (verified via 10-item post-reading MCQ).
+  - **Part 09: Brain disease model (Volkow/Koob) vs. learning/choice/environmental models (Hart, Heyman)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Brain disease model (Volkow/Koob) vs. learning/choice/environmental models (Hart, Heyman); Empirical evidence, operationalization, and real-world application of Brain disease model (Volkow/Koob) vs. learning/choice/environmental models (Hart, Heyman)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Brain disease model (Volkow/Koob) vs. learning/choice/environmental models (Hart, Heyman)* (verified via 10-item post-reading MCQ).
+  - **Part 10: Allostasis, incentive sensitization (wanting vs. liking), and prefrontal hypofrontality**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Allostasis, incentive sensitization (wanting vs. liking), and prefrontal hypofrontality; Empirical evidence, operationalization, and real-world application of Allostasis, incentive sensitization (wanting vs. liking), and prefrontal hypofrontality
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Allostasis, incentive sensitization (wanting vs. liking), and prefrontal hypofrontality* (verified via 10-item post-reading MCQ).
+  - **Part 11: Motivational Interviewing (MI) and Stages of Change**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Motivational Interviewing (MI) and Stages of Change; Empirical evidence, operationalization, and real-world application of Motivational Interviewing (MI) and Stages of Change
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Motivational Interviewing (MI) and Stages of Change* (verified via 10-item post-reading MCQ).
+  - **Part 12: Contingency Management: voucher and prize-based reinforcement**
+    - *Topics:* Contingency Management; Applied & methodological implications of contingency management
+    - *Subtopics:* voucher; prize-based reinforcement
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Contingency Management: voucher and prize-based reinforcement* (verified via 10-item post-reading MCQ).
+  - **Part 13: CBT relapse prevention (Marlatt): high-risk triggers and abstinence violation effect**
+    - *Topics:* CBT relapse prevention (Marlatt); Applied & methodological implications of cbt relapse prevention (marlatt)
+    - *Subtopics:* high-risk triggers; abstinence violation effect
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *CBT relapse prevention (Marlatt): high-risk triggers and abstinence violation effect* (verified via 10-item post-reading MCQ).
+  - **Part 14: 12-Step Facilitation and mutual-aid groups (AA, SMART Recovery)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of 12-Step Facilitation and mutual-aid groups (AA, SMART Recovery); Empirical evidence, operationalization, and real-world application of 12-Step Facilitation and mutual-aid groups (AA, SMART Recovery)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *12-Step Facilitation and mutual-aid groups (AA, SMART Recovery)* (verified via 10-item post-reading MCQ).
+  - **Part 15: Medication-Assisted Treatment (MAT): methadone, buprenorphine, naltrexone, acamprosate, disulfiram**
+    - *Topics:* Medication-Assisted Treatment (MAT); Applied & methodological implications of medication-assisted treatment (mat)
+    - *Subtopics:* methadone; buprenorphine; naltrexone; acamprosate; disulfiram
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Medication-Assisted Treatment (MAT): methadone, buprenorphine, naltrexone, acamprosate, disulfiram* (verified via 10-item post-reading MCQ).
+  - **Part 16: Harm reduction: syringe services, naloxone distribution, fentanyl test strips**
+    - *Topics:* Harm reduction; Applied & methodological implications of harm reduction
+    - *Subtopics:* syringe services; naloxone distribution; fentanyl test strips
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Harm reduction: syringe services, naloxone distribution, fentanyl test strips* (verified via 10-item post-reading MCQ).
+  - **Part 17: Addressing structural stigma and criminalization barriers**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Addressing structural stigma and criminalization barriers; Empirical evidence, operationalization, and real-world application of Addressing structural stigma and criminalization barriers
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Addressing structural stigma and criminalization barriers* (verified via 10-item post-reading MCQ).
+
+### Unit 11: Schizophrenia Spectrum and Other Psychotic Disorders
+- **Stage & Progression:** Stage 3 (Psychosis, Personality, Neurodevelopmental, and Conduct Spectra — Intermediate / Technical Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Schizophrenia Spectrum and Other Psychotic Disorders* within Abnormal Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 10 and mastery of earlier Stage 2–3 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Schizophrenia Spectrum and Other Psychotic Disorders* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world abnormal psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 10 (where applicable). Feeds directly into Unit 12.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Positive symptoms: delusions (persecutory, grandiose, referential, control) and hallucinations**
+    - *Topics:* Positive symptoms; Applied & methodological implications of positive symptoms
+    - *Subtopics:* delusions (persecutory; grandiose; referential; control); hallucinations
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Positive symptoms: delusions (persecutory, grandiose, referential, control) and hallucinations* (verified via 10-item post-reading MCQ).
+  - **Part 02: Disorganized thinking/speech (derailment, tangentiality, word salad) and catatonia**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Disorganized thinking/speech (derailment, tangentiality, word salad) and catatonia; Empirical evidence, operationalization, and real-world application of Disorganized thinking/speech (derailment, tangentiality, word salad) and catatonia
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Disorganized thinking/speech (derailment, tangentiality, word salad) and catatonia* (verified via 10-item post-reading MCQ).
+  - **Part 03: Negative symptoms: avolition, alogia, anhedonia, flat affect, asociality**
+    - *Topics:* Negative symptoms; Applied & methodological implications of negative symptoms
+    - *Subtopics:* avolition; alogia; anhedonia; flat affect; asociality
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Negative symptoms: avolition, alogia, anhedonia, flat affect, asociality* (verified via 10-item post-reading MCQ).
+  - **Part 04: Cognitive deficits: processing speed, working memory, social cognition**
+    - *Topics:* Cognitive deficits; Applied & methodological implications of cognitive deficits
+    - *Subtopics:* processing speed; working memory; social cognition
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cognitive deficits: processing speed, working memory, social cognition* (verified via 10-item post-reading MCQ).
+  - **Part 05: Schizophrenia (>=6 months) vs. Schizophreniform (1–6 mo) vs. Brief Psychotic (<1 mo)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Schizophrenia (>=6 months) vs. Schizophreniform (1–6 mo) vs. Brief Psychotic (<1 mo); Empirical evidence, operationalization, and real-world application of Schizophrenia (>=6 months) vs. Schizophreniform (1–6 mo) vs. Brief Psychotic (<1 mo)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Schizophrenia (>=6 months) vs. Schizophreniform (1–6 mo) vs. Brief Psychotic (<1 mo)* (verified via 10-item post-reading MCQ).
+  - **Part 06: Schizoaffective Disorder: psychosis >=2 weeks without mood symptoms**
+    - *Topics:* Schizoaffective Disorder; Applied & methodological implications of schizoaffective disorder
+    - *Subtopics:* psychosis >=2 weeks without mood symptoms; Empirical evidence and boundary conditions of schizoaffective disorder
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Schizoaffective Disorder: psychosis >=2 weeks without mood symptoms* (verified via 10-item post-reading MCQ).
+  - **Part 07: Delusional Disorder and Attenuated Psychosis Syndrome (clinical high-risk)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Delusional Disorder and Attenuated Psychosis Syndrome (clinical high-risk); Empirical evidence, operationalization, and real-world application of Delusional Disorder and Attenuated Psychosis Syndrome (clinical high-risk)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Delusional Disorder and Attenuated Psychosis Syndrome (clinical high-risk)* (verified via 10-item post-reading MCQ).
+  - **Part 08: Genetics (~80% heritability, polygenic + CNVs) and paternal age**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Genetics (~80% heritability, polygenic + CNVs) and paternal age; Empirical evidence, operationalization, and real-world application of Genetics (~80% heritability, polygenic + CNVs) and paternal age
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Genetics (~80% heritability, polygenic + CNVs) and paternal age* (verified via 10-item post-reading MCQ).
+  - **Part 09: Environmental risks: obstetric hypoxia, winter birth, urbanicity, migration, cannabis**
+    - *Topics:* Environmental risks; Applied & methodological implications of environmental risks
+    - *Subtopics:* obstetric hypoxia; winter birth; urbanicity; migration; cannabis
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Environmental risks: obstetric hypoxia, winter birth, urbanicity, migration, cannabis* (verified via 10-item post-reading MCQ).
+  - **Part 10: Dopamine, glutamate/NMDA, and GABA parvalbumin circuit models**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Dopamine, glutamate/NMDA, and GABA parvalbumin circuit models; Empirical evidence, operationalization, and real-world application of Dopamine, glutamate/NMDA, and GABA parvalbumin circuit models
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Dopamine, glutamate/NMDA, and GABA parvalbumin circuit models* (verified via 10-item post-reading MCQ).
+  - **Part 11: Expressed Emotion (EE: criticism, hostility, overinvolvement) and relapse**
+    - *Topics:* Expressed Emotion (EE; Applied & methodological implications of expressed emotion (ee
+    - *Subtopics:* criticism; hostility; overinvolvement); relapse
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Expressed Emotion (EE: criticism, hostility, overinvolvement) and relapse* (verified via 10-item post-reading MCQ).
+  - **Part 12: Coordinated Specialty Care (CSC / NAVIGATE) for first-episode psychosis**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Coordinated Specialty Care (CSC / NAVIGATE) for first-episode psychosis; Empirical evidence, operationalization, and real-world application of Coordinated Specialty Care (CSC / NAVIGATE) for first-episode psychosis
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Coordinated Specialty Care (CSC / NAVIGATE) for first-episode psychosis* (verified via 10-item post-reading MCQ).
+  - **Part 13: CBT for psychosis (CBTp), Cognitive Remediation, and Social Skills Training**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of CBT for psychosis (CBTp), Cognitive Remediation, and Social Skills Training; Empirical evidence, operationalization, and real-world application of CBT for psychosis (CBTp), Cognitive Remediation, and Social Skills Training
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *CBT for psychosis (CBTp), Cognitive Remediation, and Social Skills Training* (verified via 10-item post-reading MCQ).
+  - **Part 14: First-generation vs. second-generation antipsychotics and clozapine**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of First-generation vs. second-generation antipsychotics and clozapine; Empirical evidence, operationalization, and real-world application of First-generation vs. second-generation antipsychotics and clozapine
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *First-generation vs. second-generation antipsychotics and clozapine* (verified via 10-item post-reading MCQ).
+  - **Part 15: Movement side effects: acute dystonia, akathisia, tardive dyskinesia**
+    - *Topics:* Movement side effects; Applied & methodological implications of movement side effects
+    - *Subtopics:* acute dystonia; akathisia; tardive dyskinesia
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Movement side effects: acute dystonia, akathisia, tardive dyskinesia* (verified via 10-item post-reading MCQ).
+  - **Part 16: Metabolic syndrome and mortality gap in schizophrenia**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Metabolic syndrome and mortality gap in schizophrenia; Empirical evidence, operationalization, and real-world application of Metabolic syndrome and mortality gap in schizophrenia
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Metabolic syndrome and mortality gap in schizophrenia* (verified via 10-item post-reading MCQ).
+  - **Part 17: Recovery rates (long-term outcome heterogeneity) and peer support**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Recovery rates (long-term outcome heterogeneity) and peer support; Empirical evidence, operationalization, and real-world application of Recovery rates (long-term outcome heterogeneity) and peer support
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Recovery rates (long-term outcome heterogeneity) and peer support* (verified via 10-item post-reading MCQ).
+
+### Unit 12: Personality Disorders: Clusters A, B, and C
+- **Stage & Progression:** Stage 3 (Psychosis, Personality, Neurodevelopmental, and Conduct Spectra — Intermediate / Technical Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Personality Disorders: Clusters A, B, and C* within Abnormal Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 11 and mastery of earlier Stage 2–3 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Personality Disorders: Clusters A, B, and C* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world abnormal psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 11 (where applicable). Feeds directly into Unit 13.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: General PD criteria: enduring, inflexible, pervasive, adolescent/early adult onset**
+    - *Topics:* General PD criteria; Applied & methodological implications of general pd criteria
+    - *Subtopics:* enduring; inflexible; pervasive; adolescent/early adult onset
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *General PD criteria: enduring, inflexible, pervasive, adolescent/early adult onset* (verified via 10-item post-reading MCQ).
+  - **Part 02: Cluster A: Paranoid (pervasive distrust), Schizoid (detachment), Schizotypal (eccentricity, ideas of reference)**
+    - *Topics:* Cluster A; Applied & methodological implications of cluster a
+    - *Subtopics:* Paranoid (pervasive distrust); Schizoid (detachment); Schizotypal (eccentricity; ideas of reference)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cluster A: Paranoid (pervasive distrust), Schizoid (detachment), Schizotypal (eccentricity, ideas of reference)* (verified via 10-item post-reading MCQ).
+  - **Part 03: Schizophrenia-spectrum genetic and neurocognitive links in Cluster A**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Schizophrenia-spectrum genetic and neurocognitive links in Cluster A; Empirical evidence, operationalization, and real-world application of Schizophrenia-spectrum genetic and neurocognitive links in Cluster A
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Schizophrenia-spectrum genetic and neurocognitive links in Cluster A* (verified via 10-item post-reading MCQ).
+  - **Part 04: Cluster B: Antisocial PD (conduct disorder <15 + adult disregard) vs. Hare Psychopathy**
+    - *Topics:* Cluster B; Applied & methodological implications of cluster b
+    - *Subtopics:* Antisocial PD (conduct disorder <15 + adult disregard); . Hare Psychopathy
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cluster B: Antisocial PD (conduct disorder <15 + adult disregard) vs. Hare Psychopathy* (verified via 10-item post-reading MCQ).
+  - **Part 05: Borderline PD: abandonment fears, unstable relationships, identity, impulsivity, self-harm, emptiness**
+    - *Topics:* Borderline PD; Applied & methodological implications of borderline pd
+    - *Subtopics:* abandonment fears; unstable relationships; identity; impulsivity; self-harm; emptiness
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Borderline PD: abandonment fears, unstable relationships, identity, impulsivity, self-harm, emptiness* (verified via 10-item post-reading MCQ).
+  - **Part 06: Histrionic PD: attention-seeking, theatricality, impressionistic speech**
+    - *Topics:* Histrionic PD; Applied & methodological implications of histrionic pd
+    - *Subtopics:* attention-seeking; theatricality; impressionistic speech
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Histrionic PD: attention-seeking, theatricality, impressionistic speech* (verified via 10-item post-reading MCQ).
+  - **Part 07: Narcissistic PD: grandiosity, entitlement, lack of empathy, fragile vulnerability**
+    - *Topics:* Narcissistic PD; Applied & methodological implications of narcissistic pd
+    - *Subtopics:* grandiosity; entitlement; lack of empathy; fragile vulnerability
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Narcissistic PD: grandiosity, entitlement, lack of empathy, fragile vulnerability* (verified via 10-item post-reading MCQ).
+  - **Part 08: Cluster C: Avoidant PD (hypersensitivity to rejection) vs. Social Anxiety Disorder**
+    - *Topics:* Cluster C; Applied & methodological implications of cluster c
+    - *Subtopics:* Avoidant PD (hypersensitivity to rejection); . Social Anxiety Disorder
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cluster C: Avoidant PD (hypersensitivity to rejection) vs. Social Anxiety Disorder* (verified via 10-item post-reading MCQ).
+  - **Part 09: Dependent PD: submissive clinging and fear of separation**
+    - *Topics:* Dependent PD; Applied & methodological implications of dependent pd
+    - *Subtopics:* submissive clinging; fear of separation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Dependent PD: submissive clinging and fear of separation* (verified via 10-item post-reading MCQ).
+  - **Part 10: Obsessive-Compulsive PD (OCPD): rigidity, perfectionism, control (vs. ego-dystonic OCD)**
+    - *Topics:* Obsessive-Compulsive PD (OCPD); Applied & methodological implications of obsessive-compulsive pd (ocpd)
+    - *Subtopics:* rigidity; perfectionism; control (; . ego-dystonic OCD)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Obsessive-Compulsive PD (OCPD): rigidity, perfectionism, control (vs. ego-dystonic OCD)* (verified via 10-item post-reading MCQ).
+  - **Part 11: DSM-5 Alternative Model (AMPD) & ICD-11 dimensional shift**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of DSM-5 Alternative Model (AMPD) & ICD-11 dimensional shift; Empirical evidence, operationalization, and real-world application of DSM-5 Alternative Model (AMPD) & ICD-11 dimensional shift
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *DSM-5 Alternative Model (AMPD) & ICD-11 dimensional shift* (verified via 10-item post-reading MCQ).
+  - **Part 12: Linehan's biosocial model and Dialectical Behavior Therapy (DBT) for BPD**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Linehan's biosocial model and Dialectical Behavior Therapy (DBT) for BPD; Empirical evidence, operationalization, and real-world application of Linehan's biosocial model and Dialectical Behavior Therapy (DBT) for BPD
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Linehan's biosocial model and Dialectical Behavior Therapy (DBT) for BPD* (verified via 10-item post-reading MCQ).
+  - **Part 13: Mentalization-Based Treatment (MBT) and Transference-Focused Psychotherapy (TFP)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Mentalization-Based Treatment (MBT) and Transference-Focused Psychotherapy (TFP); Empirical evidence, operationalization, and real-world application of Mentalization-Based Treatment (MBT) and Transference-Focused Psychotherapy (TFP)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mentalization-Based Treatment (MBT) and Transference-Focused Psychotherapy (TFP)* (verified via 10-item post-reading MCQ).
+  - **Part 14: Schema Therapy for Cluster B and Cluster C disorders**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Schema Therapy for Cluster B and Cluster C disorders; Empirical evidence, operationalization, and real-world application of Schema Therapy for Cluster B and Cluster C disorders
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Schema Therapy for Cluster B and Cluster C disorders* (verified via 10-item post-reading MCQ).
+  - **Part 15: Pharmacotherapy limits (symptom-targeted, avoiding polypharmacy)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Pharmacotherapy limits (symptom-targeted, avoiding polypharmacy); Empirical evidence, operationalization, and real-world application of Pharmacotherapy limits (symptom-targeted, avoiding polypharmacy)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Pharmacotherapy limits (symptom-targeted, avoiding polypharmacy)* (verified via 10-item post-reading MCQ).
+  - **Part 16: Gender and racial diagnostic biases in BPD and ASPD**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Gender and racial diagnostic biases in BPD and ASPD; Empirical evidence, operationalization, and real-world application of Gender and racial diagnostic biases in BPD and ASPD
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Gender and racial diagnostic biases in BPD and ASPD* (verified via 10-item post-reading MCQ).
+  - **Part 17: Longitudinal remission rates challenging therapeutic nihilism**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Longitudinal remission rates challenging therapeutic nihilism; Empirical evidence, operationalization, and real-world application of Longitudinal remission rates challenging therapeutic nihilism
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Longitudinal remission rates challenging therapeutic nihilism* (verified via 10-item post-reading MCQ).
+
+### Unit 13: Neurodevelopmental Disorders in Clinical Context
+- **Stage & Progression:** Stage 3 (Psychosis, Personality, Neurodevelopmental, and Conduct Spectra — Intermediate / Technical Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Neurodevelopmental Disorders in Clinical Context* within Abnormal Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 12 and mastery of earlier Stage 2–3 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Neurodevelopmental Disorders in Clinical Context* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world abnormal psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 12 (where applicable). Feeds directly into Unit 14.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Autism Spectrum Disorder (ASD): social-communication deficits + RRBs**
+    - *Topics:* Autism Spectrum Disorder (ASD); Applied & methodological implications of autism spectrum disorder (asd)
+    - *Subtopics:* social-communication deficits + RRBs; Empirical evidence and boundary conditions of autism spectrum disorder (asd)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Autism Spectrum Disorder (ASD): social-communication deficits + RRBs* (verified via 10-item post-reading MCQ).
+  - **Part 02: Level 1–3 support specifiers and female/camouflaging underdiagnosis**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Level 1–3 support specifiers and female/camouflaging underdiagnosis; Empirical evidence, operationalization, and real-world application of Level 1–3 support specifiers and female/camouflaging underdiagnosis
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Level 1–3 support specifiers and female/camouflaging underdiagnosis* (verified via 10-item post-reading MCQ).
+  - **Part 03: Cognitive theories of ASD and neurodiversity paradigm**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cognitive theories of ASD and neurodiversity paradigm; Empirical evidence, operationalization, and real-world application of Cognitive theories of ASD and neurodiversity paradigm
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cognitive theories of ASD and neurodiversity paradigm* (verified via 10-item post-reading MCQ).
+  - **Part 04: Early behavioral interventions (ESDM, JASPER, AAC) vs. compliance-based ABA critiques**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Early behavioral interventions (ESDM, JASPER, AAC) vs. compliance-based ABA critiques; Empirical evidence, operationalization, and real-world application of Early behavioral interventions (ESDM, JASPER, AAC) vs. compliance-based ABA critiques
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Early behavioral interventions (ESDM, JASPER, AAC) vs. compliance-based ABA critiques* (verified via 10-item post-reading MCQ).
+  - **Part 05: ADHD: inattentive, hyperactive-impulsive, combined presentations**
+    - *Topics:* ADHD; Applied & methodological implications of adhd
+    - *Subtopics:* inattentive; hyperactive-impulsive; combined presentations
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *ADHD: inattentive, hyperactive-impulsive, combined presentations* (verified via 10-item post-reading MCQ).
+  - **Part 06: Adult ADHD: executive disorganization, emotional impulsivity, late diagnosis**
+    - *Topics:* Adult ADHD; Applied & methodological implications of adult adhd
+    - *Subtopics:* executive disorganization; emotional impulsivity; late diagnosis
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Adult ADHD: executive disorganization, emotional impulsivity, late diagnosis* (verified via 10-item post-reading MCQ).
+  - **Part 07: Cognitive/neural models: frontostriatal delay aversion and DMN intrusion**
+    - *Topics:* Cognitive/neural models; Applied & methodological implications of cognitive/neural models
+    - *Subtopics:* frontostriatal delay aversion; DMN intrusion
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cognitive/neural models: frontostriatal delay aversion and DMN intrusion* (verified via 10-item post-reading MCQ).
+  - **Part 08: Differential diagnosis: ADHD vs. anxiety, trauma, sleep apnea, bipolar**
+    - *Topics:* Differential diagnosis; Applied & methodological implications of differential diagnosis
+    - *Subtopics:* ADHD; . anxiety; trauma; sleep apnea; bipolar
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Differential diagnosis: ADHD vs. anxiety, trauma, sleep apnea, bipolar* (verified via 10-item post-reading MCQ).
+  - **Part 09: Stimulant (methylphenidate, amphetamine) vs. non-stimulant (atomoxetine, guanfacine) treatments**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Stimulant (methylphenidate, amphetamine) vs. non-stimulant (atomoxetine, guanfacine) treatments; Empirical evidence, operationalization, and real-world application of Stimulant (methylphenidate, amphetamine) vs. non-stimulant (atomoxetine, guanfacine) treatments
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Stimulant (methylphenidate, amphetamine) vs. non-stimulant (atomoxetine, guanfacine) treatments* (verified via 10-item post-reading MCQ).
+  - **Part 10: Intellectual Disability: mild, moderate, severe, profound adaptive levels**
+    - *Topics:* Intellectual Disability; Applied & methodological implications of intellectual disability
+    - *Subtopics:* mild; moderate; severe; profound adaptive levels
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Intellectual Disability: mild, moderate, severe, profound adaptive levels* (verified via 10-item post-reading MCQ).
+  - **Part 11: Specific Learning Disorders: dyslexia, dyscalculia, dysgraphia**
+    - *Topics:* Specific Learning Disorders; Applied & methodological implications of specific learning disorders
+    - *Subtopics:* dyslexia; dyscalculia; dysgraphia
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Specific Learning Disorders: dyslexia, dyscalculia, dysgraphia* (verified via 10-item post-reading MCQ).
+  - **Part 12: Communication disorders: language, speech-sound, childhood-onset fluency (stuttering), social pragmatic**
+    - *Topics:* Communication disorders; Applied & methodological implications of communication disorders
+    - *Subtopics:* language; speech-sound; childhood-onset fluency (stuttering); social pragmatic
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Communication disorders: language, speech-sound, childhood-onset fluency (stuttering), social pragmatic* (verified via 10-item post-reading MCQ).
+  - **Part 13: Motor disorders: Developmental Coordination Disorder and Stereotypic Movement**
+    - *Topics:* Motor disorders; Applied & methodological implications of motor disorders
+    - *Subtopics:* Developmental Coordination Disorder; Stereotypic Movement
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Motor disorders: Developmental Coordination Disorder and Stereotypic Movement* (verified via 10-item post-reading MCQ).
+  - **Part 14: Tic disorders: Tourette's Disorder, persistent motor/vocal, provisional**
+    - *Topics:* Tic disorders; Applied & methodological implications of tic disorders
+    - *Subtopics:* Tourette's Disorder; persistent motor/vocal; provisional
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Tic disorders: Tourette's Disorder, persistent motor/vocal, provisional* (verified via 10-item post-reading MCQ).
+  - **Part 15: Comprehensive Behavioral Intervention for Tics (CBIT)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Comprehensive Behavioral Intervention for Tics (CBIT); Empirical evidence, operationalization, and real-world application of Comprehensive Behavioral Intervention for Tics (CBIT)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Comprehensive Behavioral Intervention for Tics (CBIT)* (verified via 10-item post-reading MCQ).
+  - **Part 16: High comorbidity across neurodevelopmental conditions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of High comorbidity across neurodevelopmental conditions; Empirical evidence, operationalization, and real-world application of High comorbidity across neurodevelopmental conditions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *High comorbidity across neurodevelopmental conditions* (verified via 10-item post-reading MCQ).
+  - **Part 17: Educational accommodations (IEP/504) and adult workplace/college supports**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Educational accommodations (IEP/504) and adult workplace/college supports; Empirical evidence, operationalization, and real-world application of Educational accommodations (IEP/504) and adult workplace/college supports
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Educational accommodations (IEP/504) and adult workplace/college supports* (verified via 10-item post-reading MCQ).
+
+### Unit 14: Disruptive, Impulse-Control, and Conduct Disorders
+- **Stage & Progression:** Stage 3 (Psychosis, Personality, Neurodevelopmental, and Conduct Spectra — Intermediate / Technical Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Disruptive, Impulse-Control, and Conduct Disorders* within Abnormal Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 13 and mastery of earlier Stage 2–3 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Disruptive, Impulse-Control, and Conduct Disorders* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world abnormal psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 13 (where applicable). Feeds directly into Unit 15.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Oppositional Defiant Disorder (ODD): angry/irritable, argumentative/defiant, vindictiveness**
+    - *Topics:* Oppositional Defiant Disorder (ODD); Applied & methodological implications of oppositional defiant disorder (odd)
+    - *Subtopics:* angry/irritable; argumentative/defiant; vindictiveness
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Oppositional Defiant Disorder (ODD): angry/irritable, argumentative/defiant, vindictiveness* (verified via 10-item post-reading MCQ).
+  - **Part 02: Conduct Disorder (CD): aggression, property destruction, deceitfulness/theft, serious rule violations**
+    - *Topics:* Conduct Disorder (CD); Applied & methodological implications of conduct disorder (cd)
+    - *Subtopics:* aggression; property destruction; deceitfulness/theft; serious rule violations
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Conduct Disorder (CD): aggression, property destruction, deceitfulness/theft, serious rule violations* (verified via 10-item post-reading MCQ).
+  - **Part 03: Childhood-onset (<10) vs. adolescent-onset CD trajectories (Moffitt)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Childhood-onset (<10) vs. adolescent-onset CD trajectories (Moffitt); Empirical evidence, operationalization, and real-world application of Childhood-onset (<10) vs. adolescent-onset CD trajectories (Moffitt)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Childhood-onset (<10) vs. adolescent-onset CD trajectories (Moffitt)* (verified via 10-item post-reading MCQ).
+  - **Part 04: Limited prosocial emotions (callous-unemotional) specifier**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Limited prosocial emotions (callous-unemotional) specifier; Empirical evidence, operationalization, and real-world application of Limited prosocial emotions (callous-unemotional) specifier
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Limited prosocial emotions (callous-unemotional) specifier* (verified via 10-item post-reading MCQ).
+  - **Part 05: Intermittent Explosive Disorder (IED): impulsive aggressive outbursts**
+    - *Topics:* Intermittent Explosive Disorder (IED); Applied & methodological implications of intermittent explosive disorder (ied)
+    - *Subtopics:* impulsive aggressive outbursts; Empirical evidence and boundary conditions of intermittent explosive disorder (ied)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Intermittent Explosive Disorder (IED): impulsive aggressive outbursts* (verified via 10-item post-reading MCQ).
+  - **Part 06: Pyromania and Kleptomania: tension-relief cycle and differential diagnosis**
+    - *Topics:* Pyromania and Kleptomania; Applied & methodological implications of pyromania and kleptomania
+    - *Subtopics:* tension-relief cycle; differential diagnosis
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Pyromania and Kleptomania: tension-relief cycle and differential diagnosis* (verified via 10-item post-reading MCQ).
+  - **Part 07: Patterson's coercive family cycle in early oppositional behavior**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Patterson's coercive family cycle in early oppositional behavior; Empirical evidence, operationalization, and real-world application of Patterson's coercive family cycle in early oppositional behavior
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Patterson's coercive family cycle in early oppositional behavior* (verified via 10-item post-reading MCQ).
+  - **Part 08: Hostile attribution bias (Dodge) in aggressive youth**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Hostile attribution bias (Dodge) in aggressive youth; Empirical evidence, operationalization, and real-world application of Hostile attribution bias (Dodge) in aggressive youth
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Hostile attribution bias (Dodge) in aggressive youth* (verified via 10-item post-reading MCQ).
+  - **Part 09: Neurobiology: reduced amygdala response to others' distress, low resting heart rate**
+    - *Topics:* Neurobiology; Applied & methodological implications of neurobiology
+    - *Subtopics:* reduced amygdala response to others' distress; low resting heart rate
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Neurobiology: reduced amygdala response to others' distress, low resting heart rate* (verified via 10-item post-reading MCQ).
+  - **Part 10: Parent Management Training (PMT) and Parent-Child Interaction Therapy (PCIT)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Parent Management Training (PMT) and Parent-Child Interaction Therapy (PCIT); Empirical evidence, operationalization, and real-world application of Parent Management Training (PMT) and Parent-Child Interaction Therapy (PCIT)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Parent Management Training (PMT) and Parent-Child Interaction Therapy (PCIT)* (verified via 10-item post-reading MCQ).
+  - **Part 11: Multisystemic Therapy (MST) and Functional Family Therapy (FFT)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Multisystemic Therapy (MST) and Functional Family Therapy (FFT); Empirical evidence, operationalization, and real-world application of Multisystemic Therapy (MST) and Functional Family Therapy (FFT)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Multisystemic Therapy (MST) and Functional Family Therapy (FFT)* (verified via 10-item post-reading MCQ).
+  - **Part 12: Why boot camps, 'Scared Straight', and deviant peer group therapy worsen outcomes**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Why boot camps, 'Scared Straight', and deviant peer group therapy worsen outcomes; Empirical evidence, operationalization, and real-world application of Why boot camps, 'Scared Straight', and deviant peer group therapy worsen outcomes
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Why boot camps, 'Scared Straight', and deviant peer group therapy worsen outcomes* (verified via 10-item post-reading MCQ).
+  - **Part 13: Differential diagnosis: ODD/CD vs. DMDD vs. ADHD vs. trauma**
+    - *Topics:* Differential diagnosis; Applied & methodological implications of differential diagnosis
+    - *Subtopics:* ODD/CD; . DMDD; . ADHD; . trauma
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Differential diagnosis: ODD/CD vs. DMDD vs. ADHD vs. trauma* (verified via 10-item post-reading MCQ).
+  - **Part 14: Progression to adult Antisocial Personality Disorder (~30–40% of severe CD)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Progression to adult Antisocial Personality Disorder (~30–40% of severe CD); Empirical evidence, operationalization, and real-world application of Progression to adult Antisocial Personality Disorder (~30–40% of severe CD)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Progression to adult Antisocial Personality Disorder (~30–40% of severe CD)* (verified via 10-item post-reading MCQ).
+  - **Part 15: School-wide Positive Behavioral Interventions (PBIS) and restorative justice**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of School-wide Positive Behavioral Interventions (PBIS) and restorative justice; Empirical evidence, operationalization, and real-world application of School-wide Positive Behavioral Interventions (PBIS) and restorative justice
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *School-wide Positive Behavioral Interventions (PBIS) and restorative justice* (verified via 10-item post-reading MCQ).
+  - **Part 16: Juvenile justice diversion and trauma-informed systems**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Juvenile justice diversion and trauma-informed systems; Empirical evidence, operationalization, and real-world application of Juvenile justice diversion and trauma-informed systems
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Juvenile justice diversion and trauma-informed systems* (verified via 10-item post-reading MCQ).
+  - **Part 17: Racial disparities in ODD/CD labeling vs. ADHD/trauma**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Racial disparities in ODD/CD labeling vs. ADHD/trauma; Empirical evidence, operationalization, and real-world application of Racial disparities in ODD/CD labeling vs. ADHD/trauma
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Racial disparities in ODD/CD labeling vs. ADHD/trauma* (verified via 10-item post-reading MCQ).
+
+### Unit 15: Neurocognitive Disorders and Delirium
+- **Stage & Progression:** Stage 3 (Psychosis, Personality, Neurodevelopmental, and Conduct Spectra — Intermediate / Technical Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Neurocognitive Disorders and Delirium* within Abnormal Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 14 and mastery of earlier Stage 2–3 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Neurocognitive Disorders and Delirium* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world abnormal psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 14 (where applicable). Feeds directly into Unit 16.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Delirium: acute onset, fluctuating attention/awareness, medical/substance causes**
+    - *Topics:* Delirium; Applied & methodological implications of delirium
+    - *Subtopics:* acute onset; fluctuating attention/awareness; medical/substance causes
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Delirium: acute onset, fluctuating attention/awareness, medical/substance causes* (verified via 10-item post-reading MCQ).
+  - **Part 02: Preventing and managing delirium in hospitalized older adults**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Preventing and managing delirium in hospitalized older adults; Empirical evidence, operationalization, and real-world application of Preventing and managing delirium in hospitalized older adults
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Preventing and managing delirium in hospitalized older adults* (verified via 10-item post-reading MCQ).
+  - **Part 03: Major vs. Mild Neurocognitive Disorder (MCI): functional independence boundary**
+    - *Topics:* Major vs. Mild Neurocognitive Disorder (MCI); Applied & methodological implications of major vs. mild neurocognitive disorder (mci)
+    - *Subtopics:* functional independence boundary; Empirical evidence and boundary conditions of major vs. mild neurocognitive disorder (mci)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Major vs. Mild Neurocognitive Disorder (MCI): functional independence boundary* (verified via 10-item post-reading MCQ).
+  - **Part 04: Alzheimer's disease: insidious episodic memory loss, amyloid/tau biomarkers**
+    - *Topics:* Alzheimer's disease; Applied & methodological implications of alzheimer's disease
+    - *Subtopics:* insidious episodic memory loss; amyloid/tau biomarkers
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Alzheimer's disease: insidious episodic memory loss, amyloid/tau biomarkers* (verified via 10-item post-reading MCQ).
+  - **Part 05: Vascular neurocognitive disorder: stepwise deterioration, executive slowing**
+    - *Topics:* Vascular neurocognitive disorder; Applied & methodological implications of vascular neurocognitive disorder
+    - *Subtopics:* stepwise deterioration; executive slowing
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Vascular neurocognitive disorder: stepwise deterioration, executive slowing* (verified via 10-item post-reading MCQ).
+  - **Part 06: Frontotemporal lobar degeneration: behavioral variant (disinhibition, apathy) vs. PPA**
+    - *Topics:* Frontotemporal lobar degeneration; Applied & methodological implications of frontotemporal lobar degeneration
+    - *Subtopics:* behavioral variant (disinhibition; apathy); . PPA
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Frontotemporal lobar degeneration: behavioral variant (disinhibition, apathy) vs. PPA* (verified via 10-item post-reading MCQ).
+  - **Part 07: Lewy Body disease: fluctuating cognition, vivid visual hallucinations, RBD, neuroleptic sensitivity**
+    - *Topics:* Lewy Body disease; Applied & methodological implications of lewy body disease
+    - *Subtopics:* fluctuating cognition; vivid visual hallucinations; RBD; neuroleptic sensitivity
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Lewy Body disease: fluctuating cognition, vivid visual hallucinations, RBD, neuroleptic sensitivity* (verified via 10-item post-reading MCQ).
+  - **Part 08: Parkinson's disease dementia and Huntington's disease chorea/executive decline**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Parkinson's disease dementia and Huntington's disease chorea/executive decline; Empirical evidence, operationalization, and real-world application of Parkinson's disease dementia and Huntington's disease chorea/executive decline
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Parkinson's disease dementia and Huntington's disease chorea/executive decline* (verified via 10-item post-reading MCQ).
+  - **Part 09: TBI-related neurocognitive disorder and Chronic Traumatic Encephalopathy (CTE)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of TBI-related neurocognitive disorder and Chronic Traumatic Encephalopathy (CTE); Empirical evidence, operationalization, and real-world application of TBI-related neurocognitive disorder and Chronic Traumatic Encephalopathy (CTE)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *TBI-related neurocognitive disorder and Chronic Traumatic Encephalopathy (CTE)* (verified via 10-item post-reading MCQ).
+  - **Part 10: HIV-associated, prion (CJD), and substance/medication-induced NCDs**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of HIV-associated, prion (CJD), and substance/medication-induced NCDs; Empirical evidence, operationalization, and real-world application of HIV-associated, prion (CJD), and substance/medication-induced NCDs
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *HIV-associated, prion (CJD), and substance/medication-induced NCDs* (verified via 10-item post-reading MCQ).
+  - **Part 11: Differential diagnosis: dementia vs. late-life depression ('pseudodementia')**
+    - *Topics:* Differential diagnosis; Applied & methodological implications of differential diagnosis
+    - *Subtopics:* dementia; . late-life depression ('pseudodementia')
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Differential diagnosis: dementia vs. late-life depression ('pseudodementia')* (verified via 10-item post-reading MCQ).
+  - **Part 12: Neuropsychological assessment batteries (MoCA, RBANS, comprehensive)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Neuropsychological assessment batteries (MoCA, RBANS, comprehensive); Empirical evidence, operationalization, and real-world application of Neuropsychological assessment batteries (MoCA, RBANS, comprehensive)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Neuropsychological assessment batteries (MoCA, RBANS, comprehensive)* (verified via 10-item post-reading MCQ).
+  - **Part 13: Cholinesterase inhibitors (donepezil, rivastigmine) and memantine**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cholinesterase inhibitors (donepezil, rivastigmine) and memantine; Empirical evidence, operationalization, and real-world application of Cholinesterase inhibitors (donepezil, rivastigmine) and memantine
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cholinesterase inhibitors (donepezil, rivastigmine) and memantine* (verified via 10-item post-reading MCQ).
+  - **Part 14: Anti-amyloid monoclonal antibodies (lecanemab, donanemab): modest slowing vs. ARIA risks**
+    - *Topics:* Anti-amyloid monoclonal antibodies (lecanemab, donanemab); Applied & methodological implications of anti-amyloid monoclonal antibodies (lecanemab, donanemab)
+    - *Subtopics:* modest slowing; . ARIA risks
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Anti-amyloid monoclonal antibodies (lecanemab, donanemab): modest slowing vs. ARIA risks* (verified via 10-item post-reading MCQ).
+  - **Part 15: Managing Behavioral and Psychological Symptoms of Dementia (BPSD) non-pharmacologically**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Managing Behavioral and Psychological Symptoms of Dementia (BPSD) non-pharmacologically; Empirical evidence, operationalization, and real-world application of Managing Behavioral and Psychological Symptoms of Dementia (BPSD) non-pharmacologically
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Managing Behavioral and Psychological Symptoms of Dementia (BPSD) non-pharmacologically* (verified via 10-item post-reading MCQ).
+  - **Part 16: Caregiver burden, respite, and safety planning (driving, finances)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Caregiver burden, respite, and safety planning (driving, finances); Empirical evidence, operationalization, and real-world application of Caregiver burden, respite, and safety planning (driving, finances)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Caregiver burden, respite, and safety planning (driving, finances)* (verified via 10-item post-reading MCQ).
+  - **Part 17: Ethical capacity and surrogate decision-making**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ethical capacity and surrogate decision-making; Empirical evidence, operationalization, and real-world application of Ethical capacity and surrogate decision-making
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ethical capacity and surrogate decision-making* (verified via 10-item post-reading MCQ).
+
+### Unit 16: Sleep-Wake Disorders and Psychopathology
+- **Stage & Progression:** Stage 4 (Sleep, Sexuality, Suicide, Transdiagnostic, and Forensic Issues — Intermediate to advanced / Advanced Knowledge)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Sleep-Wake Disorders and Psychopathology* within Abnormal Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 15 and mastery of earlier Stage 3–4 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Sleep-Wake Disorders and Psychopathology* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world abnormal psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 15 (where applicable). Feeds directly into Unit 17.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Insomnia Disorder: difficulty initiating/maintaining sleep >=3 nights/wk for >=3 months**
+    - *Topics:* Insomnia Disorder; Applied & methodological implications of insomnia disorder
+    - *Subtopics:* difficulty initiating/maintaining sleep >=3 nights/wk for >=3 months; Empirical evidence and boundary conditions of insomnia disorder
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Insomnia Disorder: difficulty initiating/maintaining sleep >=3 nights/wk for >=3 months* (verified via 10-item post-reading MCQ).
+  - **Part 02: Spielman's 3P model: predisposing, precipitating, perpetuating factors**
+    - *Topics:* Spielman's 3P model; Applied & methodological implications of spielman's 3p model
+    - *Subtopics:* predisposing; precipitating; perpetuating factors
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Spielman's 3P model: predisposing, precipitating, perpetuating factors* (verified via 10-item post-reading MCQ).
+  - **Part 03: Cognitive-Behavioral Therapy for Insomnia (CBT-I): sleep restriction, stimulus control, cognitive**
+    - *Topics:* Cognitive-Behavioral Therapy for Insomnia (CBT-I); Applied & methodological implications of cognitive-behavioral therapy for insomnia (cbt-i)
+    - *Subtopics:* sleep restriction; stimulus control; cognitive
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cognitive-Behavioral Therapy for Insomnia (CBT-I): sleep restriction, stimulus control, cognitive* (verified via 10-item post-reading MCQ).
+  - **Part 04: Why CBT-I outperforms hypnotics long-term**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Why CBT-I outperforms hypnotics long-term; Empirical evidence, operationalization, and real-world application of Why CBT-I outperforms hypnotics long-term
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Why CBT-I outperforms hypnotics long-term* (verified via 10-item post-reading MCQ).
+  - **Part 05: Hypersomnolence Disorder and Kleine-Levin syndrome**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Hypersomnolence Disorder and Kleine-Levin syndrome; Empirical evidence, operationalization, and real-world application of Hypersomnolence Disorder and Kleine-Levin syndrome
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Hypersomnolence Disorder and Kleine-Levin syndrome* (verified via 10-item post-reading MCQ).
+  - **Part 06: Narcolepsy Type 1 (orexin/hypocretin loss + cataplexy) vs. Type 2**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Narcolepsy Type 1 (orexin/hypocretin loss + cataplexy) vs. Type 2; Empirical evidence, operationalization, and real-world application of Narcolepsy Type 1 (orexin/hypocretin loss + cataplexy) vs. Type 2
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Narcolepsy Type 1 (orexin/hypocretin loss + cataplexy) vs. Type 2* (verified via 10-item post-reading MCQ).
+  - **Part 07: Obstructive Sleep Apnea (OSA) and Central Sleep Apnea neuropsychiatric mimics**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Obstructive Sleep Apnea (OSA) and Central Sleep Apnea neuropsychiatric mimics; Empirical evidence, operationalization, and real-world application of Obstructive Sleep Apnea (OSA) and Central Sleep Apnea neuropsychiatric mimics
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Obstructive Sleep Apnea (OSA) and Central Sleep Apnea neuropsychiatric mimics* (verified via 10-item post-reading MCQ).
+  - **Part 08: Circadian Rhythm Sleep-Wake Disorders: delayed, advanced, shift-work, non-24-hour**
+    - *Topics:* Circadian Rhythm Sleep-Wake Disorders; Applied & methodological implications of circadian rhythm sleep-wake disorders
+    - *Subtopics:* delayed; advanced; shift-work; non-24-hour
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Circadian Rhythm Sleep-Wake Disorders: delayed, advanced, shift-work, non-24-hour* (verified via 10-item post-reading MCQ).
+  - **Part 09: NREM arousal parasomnias: sleepwalking, sleep terrors, confusional arousals**
+    - *Topics:* NREM arousal parasomnias; Applied & methodological implications of nrem arousal parasomnias
+    - *Subtopics:* sleepwalking; sleep terrors; confusional arousals
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *NREM arousal parasomnias: sleepwalking, sleep terrors, confusional arousals* (verified via 10-item post-reading MCQ).
+  - **Part 10: Nightmare Disorder and Imagery Rehearsal Therapy (IRT)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Nightmare Disorder and Imagery Rehearsal Therapy (IRT); Empirical evidence, operationalization, and real-world application of Nightmare Disorder and Imagery Rehearsal Therapy (IRT)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Nightmare Disorder and Imagery Rehearsal Therapy (IRT)* (verified via 10-item post-reading MCQ).
+  - **Part 11: REM Sleep Behavior Disorder (RBD): loss of atonia and alpha-synuclein prodrome**
+    - *Topics:* REM Sleep Behavior Disorder (RBD); Applied & methodological implications of rem sleep behavior disorder (rbd)
+    - *Subtopics:* loss of atonia; alpha-synuclein prodrome
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *REM Sleep Behavior Disorder (RBD): loss of atonia and alpha-synuclein prodrome* (verified via 10-item post-reading MCQ).
+  - **Part 12: Restless Legs Syndrome (RLS) and iron/dopamine links**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Restless Legs Syndrome (RLS) and iron/dopamine links; Empirical evidence, operationalization, and real-world application of Restless Legs Syndrome (RLS) and iron/dopamine links
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Restless Legs Syndrome (RLS) and iron/dopamine links* (verified via 10-item post-reading MCQ).
+  - **Part 13: Bidirectional causality: sleep loss triggering mania, psychosis, depression, suicidality**
+    - *Topics:* Bidirectional causality; Applied & methodological implications of bidirectional causality
+    - *Subtopics:* sleep loss triggering mania; psychosis; depression; suicidality
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Bidirectional causality: sleep loss triggering mania, psychosis, depression, suicidality* (verified via 10-item post-reading MCQ).
+  - **Part 14: Sleep-disordered breathing misdiagnosed as ADHD in children**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Sleep-disordered breathing misdiagnosed as ADHD in children; Empirical evidence, operationalization, and real-world application of Sleep-disordered breathing misdiagnosed as ADHD in children
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sleep-disordered breathing misdiagnosed as ADHD in children* (verified via 10-item post-reading MCQ).
+  - **Part 15: Pharmacotherapy risks: benzodiazepines, Z-drugs (ambien parasomnias, falls)**
+    - *Topics:* Pharmacotherapy risks; Applied & methodological implications of pharmacotherapy risks
+    - *Subtopics:* benzodiazepines; Z-drugs (ambien parasomnias; falls)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Pharmacotherapy risks: benzodiazepines, Z-drugs (ambien parasomnias, falls)* (verified via 10-item post-reading MCQ).
+  - **Part 16: Bright light therapy and chronotherapy**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Bright light therapy and chronotherapy; Empirical evidence, operationalization, and real-world application of Bright light therapy and chronotherapy
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Bright light therapy and chronotherapy* (verified via 10-item post-reading MCQ).
+  - **Part 17: Sleep hygiene limits vs. targeted behavioral sleep medicine**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Sleep hygiene limits vs. targeted behavioral sleep medicine; Empirical evidence, operationalization, and real-world application of Sleep hygiene limits vs. targeted behavioral sleep medicine
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sleep hygiene limits vs. targeted behavioral sleep medicine* (verified via 10-item post-reading MCQ).
+
+### Unit 17: Sexual Dysfunctions, Paraphilic Disorders, and Gender Dysphoria
+- **Stage & Progression:** Stage 4 (Sleep, Sexuality, Suicide, Transdiagnostic, and Forensic Issues — Intermediate to advanced / Advanced Knowledge)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Sexual Dysfunctions, Paraphilic Disorders, and Gender Dysphoria* within Abnormal Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 16 and mastery of earlier Stage 3–4 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Sexual Dysfunctions, Paraphilic Disorders, and Gender Dysphoria* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world abnormal psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 16 (where applicable). Feeds directly into Unit 18.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Sexual response models: Masters & Johnson linear vs. Basson circular model**
+    - *Topics:* Sexual response models; Applied & methodological implications of sexual response models
+    - *Subtopics:* Masters & Johnson linear; . Basson circular model
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sexual response models: Masters & Johnson linear vs. Basson circular model* (verified via 10-item post-reading MCQ).
+  - **Part 02: Male Hypoactive Sexual Desire, Erectile Disorder, Premature/Delayed Ejaculation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Male Hypoactive Sexual Desire, Erectile Disorder, Premature/Delayed Ejaculation; Empirical evidence, operationalization, and real-world application of Male Hypoactive Sexual Desire, Erectile Disorder, Premature/Delayed Ejaculation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Male Hypoactive Sexual Desire, Erectile Disorder, Premature/Delayed Ejaculation* (verified via 10-item post-reading MCQ).
+  - **Part 03: Female Sexual Interest/Arousal Disorder, Female Orgasmic Disorder**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Female Sexual Interest/Arousal Disorder, Female Orgasmic Disorder; Empirical evidence, operationalization, and real-world application of Female Sexual Interest/Arousal Disorder, Female Orgasmic Disorder
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Female Sexual Interest/Arousal Disorder, Female Orgasmic Disorder* (verified via 10-item post-reading MCQ).
+  - **Part 04: Genito-Pelvic Pain/Penetration Disorder (vaginismus/dyspareunia)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Genito-Pelvic Pain/Penetration Disorder (vaginismus/dyspareunia); Empirical evidence, operationalization, and real-world application of Genito-Pelvic Pain/Penetration Disorder (vaginismus/dyspareunia)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Genito-Pelvic Pain/Penetration Disorder (vaginismus/dyspareunia)* (verified via 10-item post-reading MCQ).
+  - **Part 05: Biopsychosocial etiology: vascular, endocrine, SSRI side effects, performance anxiety**
+    - *Topics:* Biopsychosocial etiology; Applied & methodological implications of biopsychosocial etiology
+    - *Subtopics:* vascular; endocrine; SSRI side effects; performance anxiety
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Biopsychosocial etiology: vascular, endocrine, SSRI side effects, performance anxiety* (verified via 10-item post-reading MCQ).
+  - **Part 06: Sensate focus, pelvic floor therapy, and PDE5 inhibitors**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Sensate focus, pelvic floor therapy, and PDE5 inhibitors; Empirical evidence, operationalization, and real-world application of Sensate focus, pelvic floor therapy, and PDE5 inhibitors
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sensate focus, pelvic floor therapy, and PDE5 inhibitors* (verified via 10-item post-reading MCQ).
+  - **Part 07: Distinguishing Paraphilia (atypical arousal) from Paraphilic Disorder (distress or harm)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Distinguishing Paraphilia (atypical arousal) from Paraphilic Disorder (distress or harm); Empirical evidence, operationalization, and real-world application of Distinguishing Paraphilia (atypical arousal) from Paraphilic Disorder (distress or harm)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Distinguishing Paraphilia (atypical arousal) from Paraphilic Disorder (distress or harm)* (verified via 10-item post-reading MCQ).
+  - **Part 08: Voyeuristic, Exhibitionistic, Frotteuristic disorders**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Voyeuristic, Exhibitionistic, Frotteuristic disorders; Empirical evidence, operationalization, and real-world application of Voyeuristic, Exhibitionistic, Frotteuristic disorders
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Voyeuristic, Exhibitionistic, Frotteuristic disorders* (verified via 10-item post-reading MCQ).
+  - **Part 09: Sexual Masochism and Sexual Sadism disorders**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Sexual Masochism and Sexual Sadism disorders; Empirical evidence, operationalization, and real-world application of Sexual Masochism and Sexual Sadism disorders
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sexual Masochism and Sexual Sadism disorders* (verified via 10-item post-reading MCQ).
+  - **Part 10: Fetishistic and Transvestic disorders**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Fetishistic and Transvestic disorders; Empirical evidence, operationalization, and real-world application of Fetishistic and Transvestic disorders
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Fetishistic and Transvestic disorders* (verified via 10-item post-reading MCQ).
+  - **Part 11: Pedophilic Disorder: etiology, risk management, prevention (Dunkelfeld)**
+    - *Topics:* Pedophilic Disorder; Applied & methodological implications of pedophilic disorder
+    - *Subtopics:* etiology; risk management; prevention (Dunkelfeld)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Pedophilic Disorder: etiology, risk management, prevention (Dunkelfeld)* (verified via 10-item post-reading MCQ).
+  - **Part 12: Forensic assessment and recidivism risk tools (Static-99R)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Forensic assessment and recidivism risk tools (Static-99R); Empirical evidence, operationalization, and real-world application of Forensic assessment and recidivism risk tools (Static-99R)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Forensic assessment and recidivism risk tools (Static-99R)* (verified via 10-item post-reading MCQ).
+  - **Part 13: History of removing homosexuality (1973) and distinguishing gender diversity from pathology**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of History of removing homosexuality (1973) and distinguishing gender diversity from pathology; Empirical evidence, operationalization, and real-world application of History of removing homosexuality (1973) and distinguishing gender diversity from pathology
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *History of removing homosexuality (1973) and distinguishing gender diversity from pathology* (verified via 10-item post-reading MCQ).
+  - **Part 14: Gender Dysphoria: diagnostic criteria vs. affirmative care**
+    - *Topics:* Gender Dysphoria; Applied & methodological implications of gender dysphoria
+    - *Subtopics:* diagnostic criteria; . affirmative care
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Gender Dysphoria: diagnostic criteria vs. affirmative care* (verified via 10-item post-reading MCQ).
+  - **Part 15: Minority stress and mental health disparities in gender-diverse people**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Minority stress and mental health disparities in gender-diverse people; Empirical evidence, operationalization, and real-world application of Minority stress and mental health disparities in gender-diverse people
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Minority stress and mental health disparities in gender-diverse people* (verified via 10-item post-reading MCQ).
+  - **Part 16: Supporting families and individuals navigating gender-affirming care**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Supporting families and individuals navigating gender-affirming care; Empirical evidence, operationalization, and real-world application of Supporting families and individuals navigating gender-affirming care
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Supporting families and individuals navigating gender-affirming care* (verified via 10-item post-reading MCQ).
+  - **Part 17: Clinician competence and nonjudgmental sexual history taking**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Clinician competence and nonjudgmental sexual history taking; Empirical evidence, operationalization, and real-world application of Clinician competence and nonjudgmental sexual history taking
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Clinician competence and nonjudgmental sexual history taking* (verified via 10-item post-reading MCQ).
+
+### Unit 18: Suicide, Self-Injury, and Crisis Psychopathology
+- **Stage & Progression:** Stage 4 (Sleep, Sexuality, Suicide, Transdiagnostic, and Forensic Issues — Intermediate to advanced / Advanced Knowledge)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Suicide, Self-Injury, and Crisis Psychopathology* within Abnormal Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 17 and mastery of earlier Stage 3–4 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Suicide, Self-Injury, and Crisis Psychopathology* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world abnormal psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 17 (where applicable). Feeds directly into Unit 19.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Global epidemiology of suicide, sex paradox (attempts vs. deaths), age trends**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Global epidemiology of suicide, sex paradox (attempts vs. deaths), age trends; Empirical evidence, operationalization, and real-world application of Global epidemiology of suicide, sex paradox (attempts vs. deaths), age trends
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Global epidemiology of suicide, sex paradox (attempts vs. deaths), age trends* (verified via 10-item post-reading MCQ).
+  - **Part 02: Distinguishing suicidal ideation, preparatory acts, attempts, and NSSI**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Distinguishing suicidal ideation, preparatory acts, attempts, and NSSI; Empirical evidence, operationalization, and real-world application of Distinguishing suicidal ideation, preparatory acts, attempts, and NSSI
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Distinguishing suicidal ideation, preparatory acts, attempts, and NSSI* (verified via 10-item post-reading MCQ).
+  - **Part 03: Joiner's Interpersonal Theory: thwarted belongingness, perceived burdensomeness, acquired capability**
+    - *Topics:* Joiner's Interpersonal Theory; Applied & methodological implications of joiner's interpersonal theory
+    - *Subtopics:* thwarted belongingness; perceived burdensomeness; acquired capability
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Joiner's Interpersonal Theory: thwarted belongingness, perceived burdensomeness, acquired capability* (verified via 10-item post-reading MCQ).
+  - **Part 04: Klonsky's Three-Step Theory (3ST): pain + hopelessness -> connectedness -> capability**
+    - *Topics:* Klonsky's Three-Step Theory (3ST); Applied & methodological implications of klonsky's three-step theory (3st)
+    - *Subtopics:* pain + hopelessness -> connectedness -> capability; Empirical evidence and boundary conditions of klonsky's three-step theory (3st)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Klonsky's Three-Step Theory (3ST): pain + hopelessness -> connectedness -> capability* (verified via 10-item post-reading MCQ).
+  - **Part 05: O'Connor's Integrated Motivational-Volitional (IMV) model**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of O'Connor's Integrated Motivational-Volitional (IMV) model; Empirical evidence, operationalization, and real-world application of O'Connor's Integrated Motivational-Volitional (IMV) model
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *O'Connor's Integrated Motivational-Volitional (IMV) model* (verified via 10-item post-reading MCQ).
+  - **Part 06: Non-Suicidal Self-Injury (NSSI): intrapersonal affect regulation vs. interpersonal functions**
+    - *Topics:* Non-Suicidal Self-Injury (NSSI); Applied & methodological implications of non-suicidal self-injury (nssi)
+    - *Subtopics:* intrapersonal affect regulation; . interpersonal functions
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Non-Suicidal Self-Injury (NSSI): intrapersonal affect regulation vs. interpersonal functions* (verified via 10-item post-reading MCQ).
+  - **Part 07: NSSI as predictor of future suicide attempts**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of NSSI as predictor of future suicide attempts; Empirical evidence, operationalization, and real-world application of NSSI as predictor of future suicide attempts
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *NSSI as predictor of future suicide attempts* (verified via 10-item post-reading MCQ).
+  - **Part 08: Limitations of structured suicide risk checklists alone (low PPV)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Limitations of structured suicide risk checklists alone (low PPV); Empirical evidence, operationalization, and real-world application of Limitations of structured suicide risk checklists alone (low PPV)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Limitations of structured suicide risk checklists alone (low PPV)* (verified via 10-item post-reading MCQ).
+  - **Part 09: Collaborative Assessment and Management of Suicidality (CAMS — Jobes)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Collaborative Assessment and Management of Suicidality (CAMS — Jobes); Empirical evidence, operationalization, and real-world application of Collaborative Assessment and Management of Suicidality (CAMS — Jobes)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Collaborative Assessment and Management of Suicidality (CAMS — Jobes)* (verified via 10-item post-reading MCQ).
+  - **Part 10: Stanley-Brown Safety Planning Intervention vs. ineffective 'no-harm contracts'**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Stanley-Brown Safety Planning Intervention vs. ineffective 'no-harm contracts'; Empirical evidence, operationalization, and real-world application of Stanley-Brown Safety Planning Intervention vs. ineffective 'no-harm contracts'
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Stanley-Brown Safety Planning Intervention vs. ineffective 'no-harm contracts'* (verified via 10-item post-reading MCQ).
+  - **Part 11: Lethal means counseling and structural means restriction (firearms, barriers, packaging)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Lethal means counseling and structural means restriction (firearms, barriers, packaging); Empirical evidence, operationalization, and real-world application of Lethal means counseling and structural means restriction (firearms, barriers, packaging)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Lethal means counseling and structural means restriction (firearms, barriers, packaging)* (verified via 10-item post-reading MCQ).
+  - **Part 12: DBT and Brief CBT for suicide attempt reduction**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of DBT and Brief CBT for suicide attempt reduction; Empirical evidence, operationalization, and real-world application of DBT and Brief CBT for suicide attempt reduction
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *DBT and Brief CBT for suicide attempt reduction* (verified via 10-item post-reading MCQ).
+  - **Part 13: Pharmacological anti-suicidal evidence: lithium, clozapine, rapid ketamine**
+    - *Topics:* Pharmacological anti-suicidal evidence; Applied & methodological implications of pharmacological anti-suicidal evidence
+    - *Subtopics:* lithium; clozapine; rapid ketamine
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Pharmacological anti-suicidal evidence: lithium, clozapine, rapid ketamine* (verified via 10-item post-reading MCQ).
+  - **Part 14: Crisis lines (988), mobile crisis teams, and inpatient vs. outpatient safety**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Crisis lines (988), mobile crisis teams, and inpatient vs. outpatient safety; Empirical evidence, operationalization, and real-world application of Crisis lines (988), mobile crisis teams, and inpatient vs. outpatient safety
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Crisis lines (988), mobile crisis teams, and inpatient vs. outpatient safety* (verified via 10-item post-reading MCQ).
+  - **Part 15: Postvention for bereaved families and clinicians**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Postvention for bereaved families and clinicians; Empirical evidence, operationalization, and real-world application of Postvention for bereaved families and clinicians
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Postvention for bereaved families and clinicians* (verified via 10-item post-reading MCQ).
+  - **Part 16: Media reporting guidelines to prevent Werther contagion**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Media reporting guidelines to prevent Werther contagion; Empirical evidence, operationalization, and real-world application of Media reporting guidelines to prevent Werther contagion
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Media reporting guidelines to prevent Werther contagion* (verified via 10-item post-reading MCQ).
+  - **Part 17: Papageno effect: stories of hope and recovery**
+    - *Topics:* Papageno effect; Applied & methodological implications of papageno effect
+    - *Subtopics:* stories of hope; recovery
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Papageno effect: stories of hope and recovery* (verified via 10-item post-reading MCQ).
+
+### Unit 19: Transdiagnostic Mechanisms in Psychopathology
+- **Stage & Progression:** Stage 4 (Sleep, Sexuality, Suicide, Transdiagnostic, and Forensic Issues — Intermediate to advanced / Advanced Knowledge)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Transdiagnostic Mechanisms in Psychopathology* within Abnormal Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 18 and mastery of earlier Stage 3–4 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Transdiagnostic Mechanisms in Psychopathology* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world abnormal psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 18 (where applicable). Feeds directly into Unit 20.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Why comorbidity is the rule rather than the exception**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Why comorbidity is the rule rather than the exception; Empirical evidence, operationalization, and real-world application of Why comorbidity is the rule rather than the exception
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Why comorbidity is the rule rather than the exception* (verified via 10-item post-reading MCQ).
+  - **Part 02: Repetitive Negative Thinking: rumination and worry across MDD, GAD, OCD, PTSD**
+    - *Topics:* Repetitive Negative Thinking; Applied & methodological implications of repetitive negative thinking
+    - *Subtopics:* rumination; worry across MDD; GAD; OCD; PTSD
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Repetitive Negative Thinking: rumination and worry across MDD, GAD, OCD, PTSD* (verified via 10-item post-reading MCQ).
+  - **Part 03: Experiential avoidance and psychological inflexibility (Hayes)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Experiential avoidance and psychological inflexibility (Hayes); Empirical evidence, operationalization, and real-world application of Experiential avoidance and psychological inflexibility (Hayes)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Experiential avoidance and psychological inflexibility (Hayes)* (verified via 10-item post-reading MCQ).
+  - **Part 04: Emotion dysregulation (Gross/Gratz) across mood, anxiety, eating, BPD**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Emotion dysregulation (Gross/Gratz) across mood, anxiety, eating, BPD; Empirical evidence, operationalization, and real-world application of Emotion dysregulation (Gross/Gratz) across mood, anxiety, eating, BPD
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Emotion dysregulation (Gross/Gratz) across mood, anxiety, eating, BPD* (verified via 10-item post-reading MCQ).
+  - **Part 05: Attentional and interpretive threat biases**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Attentional and interpretive threat biases; Empirical evidence, operationalization, and real-world application of Attentional and interpretive threat biases
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Attentional and interpretive threat biases* (verified via 10-item post-reading MCQ).
+  - **Part 06: Intolerance of uncertainty across GAD, OCD, eating, autism**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Intolerance of uncertainty across GAD, OCD, eating, autism; Empirical evidence, operationalization, and real-world application of Intolerance of uncertainty across GAD, OCD, eating, autism
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Intolerance of uncertainty across GAD, OCD, eating, autism* (verified via 10-item post-reading MCQ).
+  - **Part 07: Clinical perfectionism (Shafran) as transdiagnostic maintainer**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Clinical perfectionism (Shafran) as transdiagnostic maintainer; Empirical evidence, operationalization, and real-world application of Clinical perfectionism (Shafran) as transdiagnostic maintainer
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Clinical perfectionism (Shafran) as transdiagnostic maintainer* (verified via 10-item post-reading MCQ).
+  - **Part 08: Reward processing: anhedonia (hypo) vs. mania/addiction (hyper)**
+    - *Topics:* Reward processing; Applied & methodological implications of reward processing
+    - *Subtopics:* anhedonia (hypo); . mania/addiction (hyper)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Reward processing: anhedonia (hypo) vs. mania/addiction (hyper)* (verified via 10-item post-reading MCQ).
+  - **Part 09: Interoceptive sensitivity and predictive coding errors**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Interoceptive sensitivity and predictive coding errors; Empirical evidence, operationalization, and real-world application of Interoceptive sensitivity and predictive coding errors
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Interoceptive sensitivity and predictive coding errors* (verified via 10-item post-reading MCQ).
+  - **Part 10: Sleep and circadian disruption as transdiagnostic amplifier**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Sleep and circadian disruption as transdiagnostic amplifier; Empirical evidence, operationalization, and real-world application of Sleep and circadian disruption as transdiagnostic amplifier
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sleep and circadian disruption as transdiagnostic amplifier* (verified via 10-item post-reading MCQ).
+  - **Part 11: Barlow's Unified Protocol (UP) for emotional disorders**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Barlow's Unified Protocol (UP) for emotional disorders; Empirical evidence, operationalization, and real-world application of Barlow's Unified Protocol (UP) for emotional disorders
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Barlow's Unified Protocol (UP) for emotional disorders* (verified via 10-item post-reading MCQ).
+  - **Part 12: Transdiagnostic CBT-E and Acceptance and Commitment Therapy (ACT)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Transdiagnostic CBT-E and Acceptance and Commitment Therapy (ACT); Empirical evidence, operationalization, and real-world application of Transdiagnostic CBT-E and Acceptance and Commitment Therapy (ACT)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Transdiagnostic CBT-E and Acceptance and Commitment Therapy (ACT)* (verified via 10-item post-reading MCQ).
+  - **Part 13: The p-factor (Caspi et al.): general psychopathology liability**
+    - *Topics:* The p-factor (Caspi et al.); Applied & methodological implications of the p-factor (caspi et al.)
+    - *Subtopics:* general psychopathology liability; Empirical evidence and boundary conditions of the p-factor (caspi et al.)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *The p-factor (Caspi et al.): general psychopathology liability* (verified via 10-item post-reading MCQ).
+  - **Part 14: Structural interpretations of p-factor: shared genetics, neuroticism, impairment**
+    - *Topics:* Structural interpretations of p-factor; Applied & methodological implications of structural interpretations of p-factor
+    - *Subtopics:* shared genetics; neuroticism; impairment
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Structural interpretations of p-factor: shared genetics, neuroticism, impairment* (verified via 10-item post-reading MCQ).
+  - **Part 15: Borsboom's Network Theory of Mental Disorders: symptom-symptom causal feedback**
+    - *Topics:* Borsboom's Network Theory of Mental Disorders; Applied & methodological implications of borsboom's network theory of mental disorders
+    - *Subtopics:* symptom-symptom causal feedback; Empirical evidence and boundary conditions of borsboom's network theory of mental disorders
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Borsboom's Network Theory of Mental Disorders: symptom-symptom causal feedback* (verified via 10-item post-reading MCQ).
+  - **Part 16: Hysteresis and critical slowing down in symptom networks**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Hysteresis and critical slowing down in symptom networks; Empirical evidence, operationalization, and real-world application of Hysteresis and critical slowing down in symptom networks
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Hysteresis and critical slowing down in symptom networks* (verified via 10-item post-reading MCQ).
+  - **Part 17: Process-based therapy targeting mechanisms rather than DSM labels**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Process-based therapy targeting mechanisms rather than DSM labels; Empirical evidence, operationalization, and real-world application of Process-based therapy targeting mechanisms rather than DSM labels
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Process-based therapy targeting mechanisms rather than DSM labels* (verified via 10-item post-reading MCQ).
+
+### Unit 20: Mental Health Law, Forensics, and Ethics
+- **Stage & Progression:** Stage 4 (Sleep, Sexuality, Suicide, Transdiagnostic, and Forensic Issues — Intermediate to advanced / Advanced Knowledge)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Mental Health Law, Forensics, and Ethics* within Abnormal Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 19 and mastery of earlier Stage 3–4 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Mental Health Law, Forensics, and Ethics* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world abnormal psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 19 (where applicable). Feeds directly into Unit 21.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Parens patriae vs. police power in civil commitment**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Parens patriae vs. police power in civil commitment; Empirical evidence, operationalization, and real-world application of Parens patriae vs. police power in civil commitment
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Parens patriae vs. police power in civil commitment* (verified via 10-item post-reading MCQ).
+  - **Part 02: Involuntary hospitalization criteria: imminent danger, grave disability**
+    - *Topics:* Involuntary hospitalization criteria; Applied & methodological implications of involuntary hospitalization criteria
+    - *Subtopics:* imminent danger; grave disability
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Involuntary hospitalization criteria: imminent danger, grave disability* (verified via 10-item post-reading MCQ).
+  - **Part 03: Least restrictive alternative and outpatient commitment (AOT)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Least restrictive alternative and outpatient commitment (AOT); Empirical evidence, operationalization, and real-world application of Least restrictive alternative and outpatient commitment (AOT)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Least restrictive alternative and outpatient commitment (AOT)* (verified via 10-item post-reading MCQ).
+  - **Part 04: Right to treatment (O'Connor v. Donaldson) and right to refuse medication**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Right to treatment (O'Connor v. Donaldson) and right to refuse medication; Empirical evidence, operationalization, and real-world application of Right to treatment (O'Connor v. Donaldson) and right to refuse medication
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Right to treatment (O'Connor v. Donaldson) and right to refuse medication* (verified via 10-item post-reading MCQ).
+  - **Part 05: Confidentiality, privilege, HIPAA, and exceptions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Confidentiality, privilege, HIPAA, and exceptions; Empirical evidence, operationalization, and real-world application of Confidentiality, privilege, HIPAA, and exceptions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Confidentiality, privilege, HIPAA, and exceptions* (verified via 10-item post-reading MCQ).
+  - **Part 06: Tarasoff v. Regents: duty to warn and protect third parties**
+    - *Topics:* Tarasoff v. Regents; Applied & methodological implications of tarasoff v. regents
+    - *Subtopics:* duty to warn; protect third parties
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Tarasoff v. Regents: duty to warn and protect third parties* (verified via 10-item post-reading MCQ).
+  - **Part 07: Competency to stand trial (Dusky standard): factual + rational understanding + assist counsel**
+    - *Topics:* Competency to stand trial (Dusky standard); Applied & methodological implications of competency to stand trial (dusky standard)
+    - *Subtopics:* factual + rational understanding + assist counsel; Empirical evidence and boundary conditions of competency to stand trial (dusky standard)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Competency to stand trial (Dusky standard): factual + rational understanding + assist counsel* (verified via 10-item post-reading MCQ).
+  - **Part 08: Restoration of competency and Jackson v. Indiana limits**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Restoration of competency and Jackson v. Indiana limits; Empirical evidence, operationalization, and real-world application of Restoration of competency and Jackson v. Indiana limits
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Restoration of competency and Jackson v. Indiana limits* (verified via 10-item post-reading MCQ).
+  - **Part 09: Insanity defense standards: M'Naghten, Irresistible Impulse, Durham, ALI/MPC, IDRA**
+    - *Topics:* Insanity defense standards; Applied & methodological implications of insanity defense standards
+    - *Subtopics:* M'Naghten; Irresistible Impulse; Durham; ALI/MPC; IDRA
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Insanity defense standards: M'Naghten, Irresistible Impulse, Durham, ALI/MPC, IDRA* (verified via 10-item post-reading MCQ).
+  - **Part 10: Guilty But Mentally Ill (GBMI) vs. Not Guilty by Reason of Insanity (NGRI)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Guilty But Mentally Ill (GBMI) vs. Not Guilty by Reason of Insanity (NGRI); Empirical evidence, operationalization, and real-world application of Guilty But Mentally Ill (GBMI) vs. Not Guilty by Reason of Insanity (NGRI)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Guilty But Mentally Ill (GBMI) vs. Not Guilty by Reason of Insanity (NGRI)* (verified via 10-item post-reading MCQ).
+  - **Part 11: Violence risk assessment: unstructured clinical vs. actuarial vs. SPJ (HCR-20)**
+    - *Topics:* Violence risk assessment; Applied & methodological implications of violence risk assessment
+    - *Subtopics:* unstructured clinical; . actuarial; . SPJ (HCR-20)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Violence risk assessment: unstructured clinical vs. actuarial vs. SPJ (HCR-20)* (verified via 10-item post-reading MCQ).
+  - **Part 12: Malingering detection: SIRS-2, TOMM, MMPI-3 F-scales**
+    - *Topics:* Malingering detection; Applied & methodological implications of malingering detection
+    - *Subtopics:* SIRS-2; TOMM; MMPI-3 F-scales
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Malingering detection: SIRS-2, TOMM, MMPI-3 F-scales* (verified via 10-item post-reading MCQ).
+  - **Part 13: Death penalty exclusions: Atkins (intellectual disability) and Ford/Panetti (competency)**
+    - *Topics:* Death penalty exclusions; Applied & methodological implications of death penalty exclusions
+    - *Subtopics:* Atkins (intellectual disability); Ford/Panetti (competency)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Death penalty exclusions: Atkins (intellectual disability) and Ford/Panetti (competency)* (verified via 10-item post-reading MCQ).
+  - **Part 14: ADA employment protections and Mental Health Parity laws**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of ADA employment protections and Mental Health Parity laws; Empirical evidence, operationalization, and real-world application of ADA employment protections and Mental Health Parity laws
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *ADA employment protections and Mental Health Parity laws* (verified via 10-item post-reading MCQ).
+  - **Part 15: Boundary distinctions between treating therapist and forensic evaluator**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Boundary distinctions between treating therapist and forensic evaluator; Empirical evidence, operationalization, and real-world application of Boundary distinctions between treating therapist and forensic evaluator
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Boundary distinctions between treating therapist and forensic evaluator* (verified via 10-item post-reading MCQ).
+  - **Part 16: Mandated reporting of child, elder, and vulnerable adult abuse**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Mandated reporting of child, elder, and vulnerable adult abuse; Empirical evidence, operationalization, and real-world application of Mandated reporting of child, elder, and vulnerable adult abuse
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mandated reporting of child, elder, and vulnerable adult abuse* (verified via 10-item post-reading MCQ).
+  - **Part 17: Preventing criminalization of mental illness via diversion courts**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Preventing criminalization of mental illness via diversion courts; Empirical evidence, operationalization, and real-world application of Preventing criminalization of mental illness via diversion courts
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Preventing criminalization of mental illness via diversion courts* (verified via 10-item post-reading MCQ).
+
+### Unit 21: HiTOP, RDoC, and Computational Psychiatry
+- **Stage & Progression:** Stage 5 (Dimensional Nosology, Genetics, Biomarkers, Trials, and Process — Advanced / Critical Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *HiTOP, RDoC, and Computational Psychiatry* within Abnormal Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 20 and mastery of earlier Stage 4–5 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *HiTOP, RDoC, and Computational Psychiatry* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world abnormal psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 20 (where applicable). Feeds directly into Unit 22.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Structural flaws of DSM: arbitrary cutoffs, within-category heterogeneity, NOS overuse**
+    - *Topics:* Structural flaws of DSM; Applied & methodological implications of structural flaws of dsm
+    - *Subtopics:* arbitrary cutoffs; within-category heterogeneity; NOS overuse
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Structural flaws of DSM: arbitrary cutoffs, within-category heterogeneity, NOS overuse* (verified via 10-item post-reading MCQ).
+  - **Part 02: HiTOP (Hierarchical Taxonomy of Psychopathology — Kotov et al.) architecture**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of HiTOP (Hierarchical Taxonomy of Psychopathology — Kotov et al.) architecture; Empirical evidence, operationalization, and real-world application of HiTOP (Hierarchical Taxonomy of Psychopathology — Kotov et al.) architecture
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *HiTOP (Hierarchical Taxonomy of Psychopathology — Kotov et al.) architecture* (verified via 10-item post-reading MCQ).
+  - **Part 03: HiTOP spectra: Internalizing, Thought Disorder, Disinhibited, Antagonistic, Detachment, Somatoform**
+    - *Topics:* HiTOP spectra; Applied & methodological implications of hitop spectra
+    - *Subtopics:* Internalizing; Thought Disorder; Disinhibited; Antagonistic; Detachment; Somatoform
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *HiTOP spectra: Internalizing, Thought Disorder, Disinhibited, Antagonistic, Detachment, Somatoform* (verified via 10-item post-reading MCQ).
+  - **Part 04: Integrating HiTOP into clinical assessment and treatment selection**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Integrating HiTOP into clinical assessment and treatment selection; Empirical evidence, operationalization, and real-world application of Integrating HiTOP into clinical assessment and treatment selection
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Integrating HiTOP into clinical assessment and treatment selection* (verified via 10-item post-reading MCQ).
+  - **Part 05: NIMH Research Domain Criteria (RDoC) matrix: domains x units of analysis**
+    - *Topics:* NIMH Research Domain Criteria (RDoC) matrix; Applied & methodological implications of nimh research domain criteria (rdoc) matrix
+    - *Subtopics:* domains x units of analysis; Empirical evidence and boundary conditions of nimh research domain criteria (rdoc) matrix
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *NIMH Research Domain Criteria (RDoC) matrix: domains x units of analysis* (verified via 10-item post-reading MCQ).
+  - **Part 06: RDoC domains: Negative Valence, Positive Valence, Cognitive, Social, Arousal, Sensorimotor**
+    - *Topics:* RDoC domains; Applied & methodological implications of rdoc domains
+    - *Subtopics:* Negative Valence; Positive Valence; Cognitive; Social; Arousal; Sensorimotor
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *RDoC domains: Negative Valence, Positive Valence, Cognitive, Social, Arousal, Sensorimotor* (verified via 10-item post-reading MCQ).
+  - **Part 07: Comparing HiTOP (quantitative phenotypic) vs. RDoC (neurobiological translational)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Comparing HiTOP (quantitative phenotypic) vs. RDoC (neurobiological translational); Empirical evidence, operationalization, and real-world application of Comparing HiTOP (quantitative phenotypic) vs. RDoC (neurobiological translational)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Comparing HiTOP (quantitative phenotypic) vs. RDoC (neurobiological translational)* (verified via 10-item post-reading MCQ).
+  - **Part 08: Computational psychiatry: theory-driven vs. data-driven approaches**
+    - *Topics:* Computational psychiatry; Applied & methodological implications of computational psychiatry
+    - *Subtopics:* theory-driven; . data-driven approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Computational psychiatry: theory-driven vs. data-driven approaches* (verified via 10-item post-reading MCQ).
+  - **Part 09: Bayesian aberrant precision models of delusions and hallucinations (Adams, Corlett)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Bayesian aberrant precision models of delusions and hallucinations (Adams, Corlett); Empirical evidence, operationalization, and real-world application of Bayesian aberrant precision models of delusions and hallucinations (Adams, Corlett)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Bayesian aberrant precision models of delusions and hallucinations (Adams, Corlett)* (verified via 10-item post-reading MCQ).
+  - **Part 10: Reinforcement learning models of anhedonia (reward sensitivity vs. learning rate)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Reinforcement learning models of anhedonia (reward sensitivity vs. learning rate); Empirical evidence, operationalization, and real-world application of Reinforcement learning models of anhedonia (reward sensitivity vs. learning rate)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Reinforcement learning models of anhedonia (reward sensitivity vs. learning rate)* (verified via 10-item post-reading MCQ).
+  - **Part 11: Explore-exploit and compulsivity models in OCD and addiction**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Explore-exploit and compulsivity models in OCD and addiction; Empirical evidence, operationalization, and real-world application of Explore-exploit and compulsivity models in OCD and addiction
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Explore-exploit and compulsivity models in OCD and addiction* (verified via 10-item post-reading MCQ).
+  - **Part 12: Drift-diffusion models of threat bias and impulsive responding**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Drift-diffusion models of threat bias and impulsive responding; Empirical evidence, operationalization, and real-world application of Drift-diffusion models of threat bias and impulsive responding
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Drift-diffusion models of threat bias and impulsive responding* (verified via 10-item post-reading MCQ).
+  - **Part 13: Active inference models of functional neurological symptoms**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Active inference models of functional neurological symptoms; Empirical evidence, operationalization, and real-world application of Active inference models of functional neurological symptoms
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Active inference models of functional neurological symptoms* (verified via 10-item post-reading MCQ).
+  - **Part 14: Personalized idiographic symptom networks from EMA time-series**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Personalized idiographic symptom networks from EMA time-series; Empirical evidence, operationalization, and real-world application of Personalized idiographic symptom networks from EMA time-series
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Personalized idiographic symptom networks from EMA time-series* (verified via 10-item post-reading MCQ).
+  - **Part 15: Limitations of computational psychiatry: parameter reliability & clinical translation**
+    - *Topics:* Limitations of computational psychiatry; Applied & methodological implications of limitations of computational psychiatry
+    - *Subtopics:* parameter reliability & clinical translation; Empirical evidence and boundary conditions of limitations of computational psychiatry
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Limitations of computational psychiatry: parameter reliability & clinical translation* (verified via 10-item post-reading MCQ).
+  - **Part 16: Bridging dimensional nosology with primary care and billing realities**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Bridging dimensional nosology with primary care and billing realities; Empirical evidence, operationalization, and real-world application of Bridging dimensional nosology with primary care and billing realities
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Bridging dimensional nosology with primary care and billing realities* (verified via 10-item post-reading MCQ).
+  - **Part 17: Future unified psychiatric taxonomy**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Future unified psychiatric taxonomy; Empirical evidence, operationalization, and real-world application of Future unified psychiatric taxonomy
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Future unified psychiatric taxonomy* (verified via 10-item post-reading MCQ).
+
+### Unit 22: Psychiatric Genetics and Gene-Environment Interplay
+- **Stage & Progression:** Stage 5 (Dimensional Nosology, Genetics, Biomarkers, Trials, and Process — Advanced / Critical Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Psychiatric Genetics and Gene-Environment Interplay* within Abnormal Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 21 and mastery of earlier Stage 4–5 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Psychiatric Genetics and Gene-Environment Interplay* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world abnormal psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 21 (where applicable). Feeds directly into Unit 23.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Cross-disorder GWAS (Psychiatric Genomics Consortium / Brainstorm)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cross-disorder GWAS (Psychiatric Genomics Consortium / Brainstorm); Empirical evidence, operationalization, and real-world application of Cross-disorder GWAS (Psychiatric Genomics Consortium / Brainstorm)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cross-disorder GWAS (Psychiatric Genomics Consortium / Brainstorm)* (verified via 10-item post-reading MCQ).
+  - **Part 02: High genetic correlations across MDD, GAD, BD, SCZ, ADHD**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of High genetic correlations across MDD, GAD, BD, SCZ, ADHD; Empirical evidence, operationalization, and real-world application of High genetic correlations across MDD, GAD, BD, SCZ, ADHD
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *High genetic correlations across MDD, GAD, BD, SCZ, ADHD* (verified via 10-item post-reading MCQ).
+  - **Part 03: Genomic Structural Equation Modeling (Genomic SEM) of psychiatric dimensions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Genomic Structural Equation Modeling (Genomic SEM) of psychiatric dimensions; Empirical evidence, operationalization, and real-world application of Genomic Structural Equation Modeling (Genomic SEM) of psychiatric dimensions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Genomic Structural Equation Modeling (Genomic SEM) of psychiatric dimensions* (verified via 10-item post-reading MCQ).
+  - **Part 04: Rare high-penetrance CNVs (22q11.2, 16p11.2, NRXN1) vs. common polygenic SNPs**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Rare high-penetrance CNVs (22q11.2, 16p11.2, NRXN1) vs. common polygenic SNPs; Empirical evidence, operationalization, and real-world application of Rare high-penetrance CNVs (22q11.2, 16p11.2, NRXN1) vs. common polygenic SNPs
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Rare high-penetrance CNVs (22q11.2, 16p11.2, NRXN1) vs. common polygenic SNPs* (verified via 10-item post-reading MCQ).
+  - **Part 05: Exome sequencing in autism and schizophrenia (SCHEMA, ASC)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Exome sequencing in autism and schizophrenia (SCHEMA, ASC); Empirical evidence, operationalization, and real-world application of Exome sequencing in autism and schizophrenia (SCHEMA, ASC)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Exome sequencing in autism and schizophrenia (SCHEMA, ASC)* (verified via 10-item post-reading MCQ).
+  - **Part 06: Polygenic Risk Scores (PRS): variance explained vs. clinical utility limits**
+    - *Topics:* Polygenic Risk Scores (PRS); Applied & methodological implications of polygenic risk scores (prs)
+    - *Subtopics:* variance explained; . clinical utility limits
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Polygenic Risk Scores (PRS): variance explained vs. clinical utility limits* (verified via 10-item post-reading MCQ).
+  - **Part 07: Ancestry bias in GWAS and Eurocentric PRS transferability gap**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ancestry bias in GWAS and Eurocentric PRS transferability gap; Empirical evidence, operationalization, and real-world application of Ancestry bias in GWAS and Eurocentric PRS transferability gap
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ancestry bias in GWAS and Eurocentric PRS transferability gap* (verified via 10-item post-reading MCQ).
+  - **Part 08: Gene-environment correlation (rGE) and genetic nurture confounding**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Gene-environment correlation (rGE) and genetic nurture confounding; Empirical evidence, operationalization, and real-world application of Gene-environment correlation (rGE) and genetic nurture confounding
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Gene-environment correlation (rGE) and genetic nurture confounding* (verified via 10-item post-reading MCQ).
+  - **Part 09: Gene-environment interaction (GxE): cannabis x genetic risk, trauma x PRS**
+    - *Topics:* Gene-environment interaction (GxE); Applied & methodological implications of gene-environment interaction (gxe)
+    - *Subtopics:* cannabis x genetic risk; trauma x PRS
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Gene-environment interaction (GxE): cannabis x genetic risk, trauma x PRS* (verified via 10-item post-reading MCQ).
+  - **Part 10: Epigenetics of trauma, PTSD, and early adversity**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Epigenetics of trauma, PTSD, and early adversity; Empirical evidence, operationalization, and real-world application of Epigenetics of trauma, PTSD, and early adversity
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Epigenetics of trauma, PTSD, and early adversity* (verified via 10-item post-reading MCQ).
+  - **Part 11: Pharmacogenomics (CYP2D6, CYP2C19, HLA-B*1502): evidence vs. commercial hype**
+    - *Topics:* Pharmacogenomics (CYP2D6, CYP2C19, HLA-B*1502); Applied & methodological implications of pharmacogenomics (cyp2d6, cyp2c19, hla-b*1502)
+    - *Subtopics:* evidence; . commercial hype
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Pharmacogenomics (CYP2D6, CYP2C19, HLA-B*1502): evidence vs. commercial hype* (verified via 10-item post-reading MCQ).
+  - **Part 12: Psychiatric genetic counseling empowering patients and reducing self-blame**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Psychiatric genetic counseling empowering patients and reducing self-blame; Empirical evidence, operationalization, and real-world application of Psychiatric genetic counseling empowering patients and reducing self-blame
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Psychiatric genetic counseling empowering patients and reducing self-blame* (verified via 10-item post-reading MCQ).
+  - **Part 13: Animal models of psychiatric endophenotypes: construct, face, predictive validity**
+    - *Topics:* Animal models of psychiatric endophenotypes; Applied & methodological implications of animal models of psychiatric endophenotypes
+    - *Subtopics:* construct; face; predictive validity
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Animal models of psychiatric endophenotypes: construct, face, predictive validity* (verified via 10-item post-reading MCQ).
+  - **Part 14: Induced pluripotent stem cells (iPSCs) and brain organoids in psychiatry**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Induced pluripotent stem cells (iPSCs) and brain organoids in psychiatry; Empirical evidence, operationalization, and real-world application of Induced pluripotent stem cells (iPSCs) and brain organoids in psychiatry
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Induced pluripotent stem cells (iPSCs) and brain organoids in psychiatry* (verified via 10-item post-reading MCQ).
+  - **Part 15: Ethical risks of polygenic embryo screening for psychiatric traits**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ethical risks of polygenic embryo screening for psychiatric traits; Empirical evidence, operationalization, and real-world application of Ethical risks of polygenic embryo screening for psychiatric traits
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ethical risks of polygenic embryo screening for psychiatric traits* (verified via 10-item post-reading MCQ).
+  - **Part 16: Combating genetic essentialism in public discourse**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Combating genetic essentialism in public discourse; Empirical evidence, operationalization, and real-world application of Combating genetic essentialism in public discourse
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Combating genetic essentialism in public discourse* (verified via 10-item post-reading MCQ).
+  - **Part 17: Integrating genomics with longitudinal environmental epidemiology**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Integrating genomics with longitudinal environmental epidemiology; Empirical evidence, operationalization, and real-world application of Integrating genomics with longitudinal environmental epidemiology
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Integrating genomics with longitudinal environmental epidemiology* (verified via 10-item post-reading MCQ).
+
+### Unit 23: Neuroimaging and Biomarkers in Psychopathology
+- **Stage & Progression:** Stage 5 (Dimensional Nosology, Genetics, Biomarkers, Trials, and Process — Advanced / Critical Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Neuroimaging and Biomarkers in Psychopathology* within Abnormal Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 22 and mastery of earlier Stage 4–5 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Neuroimaging and Biomarkers in Psychopathology* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world abnormal psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 22 (where applicable). Feeds directly into Unit 24.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: ENIGMA consortium mega-analyses across MDD, BD, SCZ, OCD, PTSD, ASD**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of ENIGMA consortium mega-analyses across MDD, BD, SCZ, OCD, PTSD, ASD; Empirical evidence, operationalization, and real-world application of ENIGMA consortium mega-analyses across MDD, BD, SCZ, OCD, PTSD, ASD
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *ENIGMA consortium mega-analyses across MDD, BD, SCZ, OCD, PTSD, ASD* (verified via 10-item post-reading MCQ).
+  - **Part 02: Small effect sizes (d ~ 0.1–0.3) and high overlap between patients and controls**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Small effect sizes (d ~ 0.1–0.3) and high overlap between patients and controls; Empirical evidence, operationalization, and real-world application of Small effect sizes (d ~ 0.1–0.3) and high overlap between patients and controls
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Small effect sizes (d ~ 0.1–0.3) and high overlap between patients and controls* (verified via 10-item post-reading MCQ).
+  - **Part 03: Why structural/functional MRI cannot diagnose individual psychiatric patients today**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Why structural/functional MRI cannot diagnose individual psychiatric patients today; Empirical evidence, operationalization, and real-world application of Why structural/functional MRI cannot diagnose individual psychiatric patients today
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Why structural/functional MRI cannot diagnose individual psychiatric patients today* (verified via 10-item post-reading MCQ).
+  - **Part 04: Triple Network Model (Menon): DMN, Salience Network (AI/dACC), CEN**
+    - *Topics:* Triple Network Model (Menon); Applied & methodological implications of triple network model (menon)
+    - *Subtopics:* DMN; Salience Network (AI/dACC); CEN
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Triple Network Model (Menon): DMN, Salience Network (AI/dACC), CEN* (verified via 10-item post-reading MCQ).
+  - **Part 05: Normative modeling (Marquand): individual deviations from lifespan brain charts**
+    - *Topics:* Normative modeling (Marquand); Applied & methodological implications of normative modeling (marquand)
+    - *Subtopics:* individual deviations from lifespan brain charts; Empirical evidence and boundary conditions of normative modeling (marquand)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Normative modeling (Marquand): individual deviations from lifespan brain charts* (verified via 10-item post-reading MCQ).
+  - **Part 06: Resting-state biotype clustering pitfalls (Drysdale replication issues)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Resting-state biotype clustering pitfalls (Drysdale replication issues); Empirical evidence, operationalization, and real-world application of Resting-state biotype clustering pitfalls (Drysdale replication issues)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Resting-state biotype clustering pitfalls (Drysdale replication issues)* (verified via 10-item post-reading MCQ).
+  - **Part 07: EEG/ERP markers: P300, MMN, ERN, frontal alpha asymmetry, LPP**
+    - *Topics:* EEG/ERP markers; Applied & methodological implications of eeg/erp markers
+    - *Subtopics:* P300; MMN; ERN; frontal alpha asymmetry; LPP
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *EEG/ERP markers: P300, MMN, ERN, frontal alpha asymmetry, LPP* (verified via 10-item post-reading MCQ).
+  - **Part 08: Inflammatory biomarkers (CRP, IL-6, TNF-α) stratifying antidepressant response**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Inflammatory biomarkers (CRP, IL-6, TNF-α) stratifying antidepressant response; Empirical evidence, operationalization, and real-world application of Inflammatory biomarkers (CRP, IL-6, TNF-α) stratifying antidepressant response
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Inflammatory biomarkers (CRP, IL-6, TNF-α) stratifying antidepressant response* (verified via 10-item post-reading MCQ).
+  - **Part 09: Metabolic and HPA-axis biomarkers**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Metabolic and HPA-axis biomarkers; Empirical evidence, operationalization, and real-world application of Metabolic and HPA-axis biomarkers
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Metabolic and HPA-axis biomarkers* (verified via 10-item post-reading MCQ).
+  - **Part 10: Machine learning diagnostic classification: leakage, small-N optimism, site effects**
+    - *Topics:* Machine learning diagnostic classification; Applied & methodological implications of machine learning diagnostic classification
+    - *Subtopics:* leakage; small-N optimism; site effects
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Machine learning diagnostic classification: leakage, small-N optimism, site effects* (verified via 10-item post-reading MCQ).
+  - **Part 11: Multi-site harmonization (ComBat) and out-of-sample external validation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Multi-site harmonization (ComBat) and out-of-sample external validation; Empirical evidence, operationalization, and real-world application of Multi-site harmonization (ComBat) and out-of-sample external validation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Multi-site harmonization (ComBat) and out-of-sample external validation* (verified via 10-item post-reading MCQ).
+  - **Part 12: Task-fMRI reliability crisis for individual biomarker tracking**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Task-fMRI reliability crisis for individual biomarker tracking; Empirical evidence, operationalization, and real-world application of Task-fMRI reliability crisis for individual biomarker tracking
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Task-fMRI reliability crisis for individual biomarker tracking* (verified via 10-item post-reading MCQ).
+  - **Part 13: Prognostic and treatment-selection biomarkers vs. diagnostic biomarkers**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Prognostic and treatment-selection biomarkers vs. diagnostic biomarkers; Empirical evidence, operationalization, and real-world application of Prognostic and treatment-selection biomarkers vs. diagnostic biomarkers
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Prognostic and treatment-selection biomarkers vs. diagnostic biomarkers* (verified via 10-item post-reading MCQ).
+  - **Part 14: Poly-modal integration (imaging + genetics + digital phenotyping)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Poly-modal integration (imaging + genetics + digital phenotyping); Empirical evidence, operationalization, and real-world application of Poly-modal integration (imaging + genetics + digital phenotyping)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Poly-modal integration (imaging + genetics + digital phenotyping)* (verified via 10-item post-reading MCQ).
+  - **Part 15: Ethical risks of premature commercial brain-SPECT/EEG clinics**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ethical risks of premature commercial brain-SPECT/EEG clinics; Empirical evidence, operationalization, and real-world application of Ethical risks of premature commercial brain-SPECT/EEG clinics
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ethical risks of premature commercial brain-SPECT/EEG clinics* (verified via 10-item post-reading MCQ).
+  - **Part 16: Open neuroimaging benchmarks and registered biomarker trials**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Open neuroimaging benchmarks and registered biomarker trials; Empirical evidence, operationalization, and real-world application of Open neuroimaging benchmarks and registered biomarker trials
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Open neuroimaging benchmarks and registered biomarker trials* (verified via 10-item post-reading MCQ).
+  - **Part 17: Realistic roadmap to clinically actionable biomarkers**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Realistic roadmap to clinically actionable biomarkers; Empirical evidence, operationalization, and real-world application of Realistic roadmap to clinically actionable biomarkers
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Realistic roadmap to clinically actionable biomarkers* (verified via 10-item post-reading MCQ).
+
+### Unit 24: Psychopharmacology Mechanisms and Clinical Trials
+- **Stage & Progression:** Stage 5 (Dimensional Nosology, Genetics, Biomarkers, Trials, and Process — Advanced / Critical Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Psychopharmacology Mechanisms and Clinical Trials* within Abnormal Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 23 and mastery of earlier Stage 4–5 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Psychopharmacology Mechanisms and Clinical Trials* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world abnormal psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 23 (where applicable). Feeds directly into Unit 25.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Randomized Controlled Trial (RCT) design: randomization, blinding, placebo, ITT**
+    - *Topics:* Randomized Controlled Trial (RCT) design; Applied & methodological implications of randomized controlled trial (rct) design
+    - *Subtopics:* randomization; blinding; placebo; ITT
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Randomized Controlled Trial (RCT) design: randomization, blinding, placebo, ITT* (verified via 10-item post-reading MCQ).
+  - **Part 02: Publication bias and selective outcome reporting (Turner et al. NEJM)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Publication bias and selective outcome reporting (Turner et al. NEJM); Empirical evidence, operationalization, and real-world application of Publication bias and selective outcome reporting (Turner et al. NEJM)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Publication bias and selective outcome reporting (Turner et al. NEJM)* (verified via 10-item post-reading MCQ).
+  - **Part 03: Antidepressant efficacy vs. baseline severity moderation (Kirsch vs. Cipriani Lancet)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Antidepressant efficacy vs. baseline severity moderation (Kirsch vs. Cipriani Lancet); Empirical evidence, operationalization, and real-world application of Antidepressant efficacy vs. baseline severity moderation (Kirsch vs. Cipriani Lancet)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Antidepressant efficacy vs. baseline severity moderation (Kirsch vs. Cipriani Lancet)* (verified via 10-item post-reading MCQ).
+  - **Part 04: Functional unblinding in drug trials due to side effects**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Functional unblinding in drug trials due to side effects; Empirical evidence, operationalization, and real-world application of Functional unblinding in drug trials due to side effects
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Functional unblinding in drug trials due to side effects* (verified via 10-item post-reading MCQ).
+  - **Part 05: Antipsychotic receptor pharmacology: D2 occupancy threshold (~65–80%) & EPS**
+    - *Topics:* Antipsychotic receptor pharmacology; Applied & methodological implications of antipsychotic receptor pharmacology
+    - *Subtopics:* D2 occupancy threshold (~65–80%) & EPS; Empirical evidence and boundary conditions of antipsychotic receptor pharmacology
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Antipsychotic receptor pharmacology: D2 occupancy threshold (~65–80%) & EPS* (verified via 10-item post-reading MCQ).
+  - **Part 06: Atypical antipsychotic 5-HT2A, H1, M1, alpha-1 side-effect profiles**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Atypical antipsychotic 5-HT2A, H1, M1, alpha-1 side-effect profiles; Empirical evidence, operationalization, and real-world application of Atypical antipsychotic 5-HT2A, H1, M1, alpha-1 side-effect profiles
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Atypical antipsychotic 5-HT2A, H1, M1, alpha-1 side-effect profiles* (verified via 10-item post-reading MCQ).
+  - **Part 07: Clozapine monitoring (agranulocytosis, myocarditis) and unmatched efficacy**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Clozapine monitoring (agranulocytosis, myocarditis) and unmatched efficacy; Empirical evidence, operationalization, and real-world application of Clozapine monitoring (agranulocytosis, myocarditis) and unmatched efficacy
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Clozapine monitoring (agranulocytosis, myocarditis) and unmatched efficacy* (verified via 10-item post-reading MCQ).
+  - **Part 08: Rapid-acting agents: IV ketamine, intranasal esketamine, brexanolone/zuranolone**
+    - *Topics:* Rapid-acting agents; Applied & methodological implications of rapid-acting agents
+    - *Subtopics:* IV ketamine; intranasal esketamine; brexanolone/zuranolone
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Rapid-acting agents: IV ketamine, intranasal esketamine, brexanolone/zuranolone* (verified via 10-item post-reading MCQ).
+  - **Part 09: Psychedelic-assisted trials: psilocybin (MDD/TRD), MDMA (PTSD) & expectancy/blinding limits**
+    - *Topics:* Psychedelic-assisted trials; Applied & methodological implications of psychedelic-assisted trials
+    - *Subtopics:* psilocybin (MDD/TRD); MDMA (PTSD) & expectancy/blinding limits
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Psychedelic-assisted trials: psilocybin (MDD/TRD), MDMA (PTSD) & expectancy/blinding limits* (verified via 10-item post-reading MCQ).
+  - **Part 10: Antidepressant discontinuation syndrome vs. relapse; hyperbolic tapering**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Antidepressant discontinuation syndrome vs. relapse; hyperbolic tapering; Empirical evidence, operationalization, and real-world application of Antidepressant discontinuation syndrome vs. relapse; hyperbolic tapering
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Antidepressant discontinuation syndrome vs. relapse; hyperbolic tapering* (verified via 10-item post-reading MCQ).
+  - **Part 11: Benzodiazepine tolerance, cognitive impairment, and withdrawal management**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Benzodiazepine tolerance, cognitive impairment, and withdrawal management; Empirical evidence, operationalization, and real-world application of Benzodiazepine tolerance, cognitive impairment, and withdrawal management
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Benzodiazepine tolerance, cognitive impairment, and withdrawal management* (verified via 10-item post-reading MCQ).
+  - **Part 12: Polypharmacy risks, drug-drug interactions, and deprescribing**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Polypharmacy risks, drug-drug interactions, and deprescribing; Empirical evidence, operationalization, and real-world application of Polypharmacy risks, drug-drug interactions, and deprescribing
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Polypharmacy risks, drug-drug interactions, and deprescribing* (verified via 10-item post-reading MCQ).
+  - **Part 13: Sequencing and combining pharmacotherapy with psychotherapy (STAR*D, TADS, POTS)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Sequencing and combining pharmacotherapy with psychotherapy (STAR*D, TADS, POTS); Empirical evidence, operationalization, and real-world application of Sequencing and combining pharmacotherapy with psychotherapy (STAR*D, TADS, POTS)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sequencing and combining pharmacotherapy with psychotherapy (STAR*D, TADS, POTS)* (verified via 10-item post-reading MCQ).
+  - **Part 14: Placebo and nocebo optimization in clinical prescribing**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Placebo and nocebo optimization in clinical prescribing; Empirical evidence, operationalization, and real-world application of Placebo and nocebo optimization in clinical prescribing
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Placebo and nocebo optimization in clinical prescribing* (verified via 10-item post-reading MCQ).
+  - **Part 15: Pharmaceutical industry conflicts of interest and regulatory oversight**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Pharmaceutical industry conflicts of interest and regulatory oversight; Empirical evidence, operationalization, and real-world application of Pharmaceutical industry conflicts of interest and regulatory oversight
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Pharmaceutical industry conflicts of interest and regulatory oversight* (verified via 10-item post-reading MCQ).
+  - **Part 16: Global access to essential psychotropic medications**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Global access to essential psychotropic medications; Empirical evidence, operationalization, and real-world application of Global access to essential psychotropic medications
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Global access to essential psychotropic medications* (verified via 10-item post-reading MCQ).
+  - **Part 17: Future drug targets: glutamatergic, muscarinic (xanomeline-trospium), anti-inflammatory**
+    - *Topics:* Future drug targets; Applied & methodological implications of future drug targets
+    - *Subtopics:* glutamatergic; muscarinic (xanomeline-trospium); anti-inflammatory
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Future drug targets: glutamatergic, muscarinic (xanomeline-trospium), anti-inflammatory* (verified via 10-item post-reading MCQ).
+
+### Unit 25: Treatment Mechanisms and Psychotherapy Process Research
+- **Stage & Progression:** Stage 5 (Dimensional Nosology, Genetics, Biomarkers, Trials, and Process — Advanced / Critical Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Treatment Mechanisms and Psychotherapy Process Research* within Abnormal Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 24 and mastery of earlier Stage 4–5 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Treatment Mechanisms and Psychotherapy Process Research* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world abnormal psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 24 (where applicable). Feeds directly into Unit 26.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Empirically Supported Treatments (ESTs — Chambless) vs. Common Factors (Wampold)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Empirically Supported Treatments (ESTs — Chambless) vs. Common Factors (Wampold); Empirical evidence, operationalization, and real-world application of Empirically Supported Treatments (ESTs — Chambless) vs. Common Factors (Wampold)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Empirically Supported Treatments (ESTs — Chambless) vs. Common Factors (Wampold)* (verified via 10-item post-reading MCQ).
+  - **Part 02: Dodo Bird Verdict debate and dismantling/component study evidence**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Dodo Bird Verdict debate and dismantling/component study evidence; Empirical evidence, operationalization, and real-world application of Dodo Bird Verdict debate and dismantling/component study evidence
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Dodo Bird Verdict debate and dismantling/component study evidence* (verified via 10-item post-reading MCQ).
+  - **Part 03: Therapeutic alliance (Bordin): meta-analytic r ~ .28 and within-patient causality**
+    - *Topics:* Therapeutic alliance (Bordin); Applied & methodological implications of therapeutic alliance (bordin)
+    - *Subtopics:* meta-analytic r ~ .28; within-patient causality
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Therapeutic alliance (Bordin): meta-analytic r ~ .28 and within-patient causality* (verified via 10-item post-reading MCQ).
+  - **Part 04: Therapist effects: why clinician variability exceeds brand-name therapy differences**
+    - *Topics:* Therapist effects; Applied & methodological implications of therapist effects
+    - *Subtopics:* why clinician variability exceeds brand-name therapy differences; Empirical evidence and boundary conditions of therapist effects
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Therapist effects: why clinician variability exceeds brand-name therapy differences* (verified via 10-item post-reading MCQ).
+  - **Part 05: Mechanism of exposure: Emotional Processing Theory vs. Inhibitory Learning**
+    - *Topics:* Mechanism of exposure; Applied & methodological implications of mechanism of exposure
+    - *Subtopics:* Emotional Processing Theory; . Inhibitory Learning
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mechanism of exposure: Emotional Processing Theory vs. Inhibitory Learning* (verified via 10-item post-reading MCQ).
+  - **Part 06: Behavioral Activation dismantling trial (Jacobson et al. 1996)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Behavioral Activation dismantling trial (Jacobson et al. 1996); Empirical evidence, operationalization, and real-world application of Behavioral Activation dismantling trial (Jacobson et al. 1996)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Behavioral Activation dismantling trial (Jacobson et al. 1996)* (verified via 10-item post-reading MCQ).
+  - **Part 07: Sudden gains, early response, and nonlinear symptom change**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Sudden gains, early response, and nonlinear symptom change; Empirical evidence, operationalization, and real-world application of Sudden gains, early response, and nonlinear symptom change
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sudden gains, early response, and nonlinear symptom change* (verified via 10-item post-reading MCQ).
+  - **Part 08: Alliance ruptures (withdrawal vs. confrontation) and repair sequences**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Alliance ruptures (withdrawal vs. confrontation) and repair sequences; Empirical evidence, operationalization, and real-world application of Alliance ruptures (withdrawal vs. confrontation) and repair sequences
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Alliance ruptures (withdrawal vs. confrontation) and repair sequences* (verified via 10-item post-reading MCQ).
+  - **Part 09: Cultural adaptation of psychotherapies: meta-analytic superiority**
+    - *Topics:* Cultural adaptation of psychotherapies; Applied & methodological implications of cultural adaptation of psychotherapies
+    - *Subtopics:* meta-analytic superiority; Empirical evidence and boundary conditions of cultural adaptation of psychotherapies
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cultural adaptation of psychotherapies: meta-analytic superiority* (verified via 10-item post-reading MCQ).
+  - **Part 10: Iatrogenic harm and empirically harmful therapies (Lilienfeld: Scared Straight, CISD, conversion)**
+    - *Topics:* Iatrogenic harm and empirically harmful therapies (Lilienfeld; Applied & methodological implications of iatrogenic harm and empirically harmful therapies (lilienfeld
+    - *Subtopics:* Scared Straight; CISD; conversion)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Iatrogenic harm and empirically harmful therapies (Lilienfeld: Scared Straight, CISD, conversion)* (verified via 10-item post-reading MCQ).
+  - **Part 11: Measurement-Based Care (MBC) and feedback alerts rescuing off-track cases**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Measurement-Based Care (MBC) and feedback alerts rescuing off-track cases; Empirical evidence, operationalization, and real-world application of Measurement-Based Care (MBC) and feedback alerts rescuing off-track cases
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Measurement-Based Care (MBC) and feedback alerts rescuing off-track cases* (verified via 10-item post-reading MCQ).
+  - **Part 12: Drop-out predictors and engagement interventions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Drop-out predictors and engagement interventions; Empirical evidence, operationalization, and real-world application of Drop-out predictors and engagement interventions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Drop-out predictors and engagement interventions* (verified via 10-item post-reading MCQ).
+  - **Part 13: Process-Based Therapy (Hofmann & Hayes) targeting dynamic networks**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Process-Based Therapy (Hofmann & Hayes) targeting dynamic networks; Empirical evidence, operationalization, and real-world application of Process-Based Therapy (Hofmann & Hayes) targeting dynamic networks
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Process-Based Therapy (Hofmann & Hayes) targeting dynamic networks* (verified via 10-item post-reading MCQ).
+  - **Part 14: Single-session interventions and stepped-care efficiency**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Single-session interventions and stepped-care efficiency; Empirical evidence, operationalization, and real-world application of Single-session interventions and stepped-care efficiency
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Single-session interventions and stepped-care efficiency* (verified via 10-item post-reading MCQ).
+  - **Part 15: Fidelity vs. flexibility in community mental health**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Fidelity vs. flexibility in community mental health; Empirical evidence, operationalization, and real-world application of Fidelity vs. flexibility in community mental health
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Fidelity vs. flexibility in community mental health* (verified via 10-item post-reading MCQ).
+  - **Part 16: Training and deliberate practice in psychotherapy**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Training and deliberate practice in psychotherapy; Empirical evidence, operationalization, and real-world application of Training and deliberate practice in psychotherapy
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Training and deliberate practice in psychotherapy* (verified via 10-item post-reading MCQ).
+  - **Part 17: Bridging efficacy trials and real-world effectiveness**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Bridging efficacy trials and real-world effectiveness; Empirical evidence, operationalization, and real-world application of Bridging efficacy trials and real-world effectiveness
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Bridging efficacy trials and real-world effectiveness* (verified via 10-item post-reading MCQ).
+
+### Unit 26: Advanced Differential Diagnosis and Complex Comorbidity
+- **Stage & Progression:** Stage 6 (Complex Diagnosis, Global Mental Health, Prevention, and Controversies — Expert development / Independent Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Advanced Differential Diagnosis and Complex Comorbidity* within Abnormal Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 25 and mastery of earlier Stage 5–6 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Advanced Differential Diagnosis and Complex Comorbidity* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world abnormal psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 25 (where applicable). Feeds directly into Unit 27.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Medical mimics: hypothyroidism, hyperparathyroidism, B12/folate, SLE, Wilson's**
+    - *Topics:* Medical mimics; Applied & methodological implications of medical mimics
+    - *Subtopics:* hypothyroidism; hyperparathyroidism; B12/folate; SLE; Wilson's
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Medical mimics: hypothyroidism, hyperparathyroidism, B12/folate, SLE, Wilson's* (verified via 10-item post-reading MCQ).
+  - **Part 02: Autoimmune encephalitis (anti-NMDAR), temporal lobe epilepsy, brain tumors**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Autoimmune encephalitis (anti-NMDAR), temporal lobe epilepsy, brain tumors; Empirical evidence, operationalization, and real-world application of Autoimmune encephalitis (anti-NMDAR), temporal lobe epilepsy, brain tumors
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Autoimmune encephalitis (anti-NMDAR), temporal lobe epilepsy, brain tumors* (verified via 10-item post-reading MCQ).
+  - **Part 03: Substance-induced vs. primary mood and psychotic disorders (timeline rule)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Substance-induced vs. primary mood and psychotic disorders (timeline rule); Empirical evidence, operationalization, and real-world application of Substance-induced vs. primary mood and psychotic disorders (timeline rule)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Substance-induced vs. primary mood and psychotic disorders (timeline rule)* (verified via 10-item post-reading MCQ).
+  - **Part 04: Medication-induced psychiatric symptoms (corticosteroids, isotretinoin, interferon, stimulants)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Medication-induced psychiatric symptoms (corticosteroids, isotretinoin, interferon, stimulants); Empirical evidence, operationalization, and real-world application of Medication-induced psychiatric symptoms (corticosteroids, isotretinoin, interferon, stimulants)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Medication-induced psychiatric symptoms (corticosteroids, isotretinoin, interferon, stimulants)* (verified via 10-item post-reading MCQ).
+  - **Part 05: Bipolar II vs. Borderline Personality Disorder differential (episode vs. reactive shift)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Bipolar II vs. Borderline Personality Disorder differential (episode vs. reactive shift); Empirical evidence, operationalization, and real-world application of Bipolar II vs. Borderline Personality Disorder differential (episode vs. reactive shift)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Bipolar II vs. Borderline Personality Disorder differential (episode vs. reactive shift)* (verified via 10-item post-reading MCQ).
+  - **Part 06: OCD vs. OCPD vs. ASD routines vs. delusional disorder**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of OCD vs. OCPD vs. ASD routines vs. delusional disorder; Empirical evidence, operationalization, and real-world application of OCD vs. OCPD vs. ASD routines vs. delusional disorder
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *OCD vs. OCPD vs. ASD routines vs. delusional disorder* (verified via 10-item post-reading MCQ).
+  - **Part 07: Complex PTSD vs. BPD vs. dissociative identity disorder**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Complex PTSD vs. BPD vs. dissociative identity disorder; Empirical evidence, operationalization, and real-world application of Complex PTSD vs. BPD vs. dissociative identity disorder
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Complex PTSD vs. BPD vs. dissociative identity disorder* (verified via 10-item post-reading MCQ).
+  - **Part 08: Adult ADHD vs. GAD vs. MDD vs. sleep apnea vs. bipolar hypomania**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Adult ADHD vs. GAD vs. MDD vs. sleep apnea vs. bipolar hypomania; Empirical evidence, operationalization, and real-world application of Adult ADHD vs. GAD vs. MDD vs. sleep apnea vs. bipolar hypomania
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Adult ADHD vs. GAD vs. MDD vs. sleep apnea vs. bipolar hypomania* (verified via 10-item post-reading MCQ).
+  - **Part 09: Catatonia across mood disorders, schizophrenia, autism, and medical illness (Bush-Francis)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Catatonia across mood disorders, schizophrenia, autism, and medical illness (Bush-Francis); Empirical evidence, operationalization, and real-world application of Catatonia across mood disorders, schizophrenia, autism, and medical illness (Bush-Francis)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Catatonia across mood disorders, schizophrenia, autism, and medical illness (Bush-Francis)* (verified via 10-item post-reading MCQ).
+  - **Part 10: Schizoaffective vs. psychotic depression vs. bipolar with psychosis**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Schizoaffective vs. psychotic depression vs. bipolar with psychosis; Empirical evidence, operationalization, and real-world application of Schizoaffective vs. psychotic depression vs. bipolar with psychosis
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Schizoaffective vs. psychotic depression vs. bipolar with psychosis* (verified via 10-item post-reading MCQ).
+  - **Part 11: Cultural idioms of distress vs. DSM criteria (ataques de nervios, khyâl, shenjing shuairuo)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cultural idioms of distress vs. DSM criteria (ataques de nervios, khyâl, shenjing shuairuo); Empirical evidence, operationalization, and real-world application of Cultural idioms of distress vs. DSM criteria (ataques de nervios, khyâl, shenjing shuairuo)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cultural idioms of distress vs. DSM criteria (ataques de nervios, khyâl, shenjing shuairuo)* (verified via 10-item post-reading MCQ).
+  - **Part 12: Structured diagnostic decision trees and Bayesian base-rate updating**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Structured diagnostic decision trees and Bayesian base-rate updating; Empirical evidence, operationalization, and real-world application of Structured diagnostic decision trees and Bayesian base-rate updating
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Structured diagnostic decision trees and Bayesian base-rate updating* (verified via 10-item post-reading MCQ).
+  - **Part 13: Multi-informant discrepancies in pediatric and geriatric assessment**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Multi-informant discrepancies in pediatric and geriatric assessment; Empirical evidence, operationalization, and real-world application of Multi-informant discrepancies in pediatric and geriatric assessment
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Multi-informant discrepancies in pediatric and geriatric assessment* (verified via 10-item post-reading MCQ).
+  - **Part 14: Managing diagnostic uncertainty transparently in longitudinal care**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Managing diagnostic uncertainty transparently in longitudinal care; Empirical evidence, operationalization, and real-world application of Managing diagnostic uncertainty transparently in longitudinal care
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Managing diagnostic uncertainty transparently in longitudinal care* (verified via 10-item post-reading MCQ).
+  - **Part 15: Avoiding premature diagnostic overshadowing in ID/ASD/medical patients**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Avoiding premature diagnostic overshadowing in ID/ASD/medical patients; Empirical evidence, operationalization, and real-world application of Avoiding premature diagnostic overshadowing in ID/ASD/medical patients
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Avoiding premature diagnostic overshadowing in ID/ASD/medical patients* (verified via 10-item post-reading MCQ).
+  - **Part 16: Re-evaluating diagnoses over time as longitudinal course clarifies**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Re-evaluating diagnoses over time as longitudinal course clarifies; Empirical evidence, operationalization, and real-world application of Re-evaluating diagnoses over time as longitudinal course clarifies
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Re-evaluating diagnoses over time as longitudinal course clarifies* (verified via 10-item post-reading MCQ).
+  - **Part 17: Case-based integrative differential mastery**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Case-based integrative differential mastery; Empirical evidence, operationalization, and real-world application of Case-based integrative differential mastery
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Case-based integrative differential mastery* (verified via 10-item post-reading MCQ).
+
+### Unit 27: Global Mental Health and Cultural Psychopathology
+- **Stage & Progression:** Stage 6 (Complex Diagnosis, Global Mental Health, Prevention, and Controversies — Expert development / Independent Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Global Mental Health and Cultural Psychopathology* within Abnormal Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 26 and mastery of earlier Stage 5–6 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Global Mental Health and Cultural Psychopathology* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world abnormal psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 26 (where applicable). Feeds directly into Unit 28.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Global Burden of Disease: mental/substance disorders as leading DALY cause**
+    - *Topics:* Global Burden of Disease; Applied & methodological implications of global burden of disease
+    - *Subtopics:* mental/substance disorders as leading DALY cause; Empirical evidence and boundary conditions of global burden of disease
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Global Burden of Disease: mental/substance disorders as leading DALY cause* (verified via 10-item post-reading MCQ).
+  - **Part 02: Massive treatment gap (>75–85% in low- and middle-income countries)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Massive treatment gap (>75–85% in low- and middle-income countries); Empirical evidence, operationalization, and real-world application of Massive treatment gap (>75–85% in low- and middle-income countries)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Massive treatment gap (>75–85% in low- and middle-income countries)* (verified via 10-item post-reading MCQ).
+  - **Part 03: Task-sharing / task-shifting: Friendship Bench (Zimbabwe), WHO PM+, Thinking Healthy**
+    - *Topics:* Task-sharing / task-shifting; Applied & methodological implications of task-sharing / task-shifting
+    - *Subtopics:* Friendship Bench (Zimbabwe); WHO PM+; Thinking Healthy
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Task-sharing / task-shifting: Friendship Bench (Zimbabwe), WHO PM+, Thinking Healthy* (verified via 10-item post-reading MCQ).
+  - **Part 04: WHO mhGAP Intervention Guide in primary care**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of WHO mhGAP Intervention Guide in primary care; Empirical evidence, operationalization, and real-world application of WHO mhGAP Intervention Guide in primary care
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *WHO mhGAP Intervention Guide in primary care* (verified via 10-item post-reading MCQ).
+  - **Part 05: Critiques of 'exporting Western trauma/depression' (Watters, Summerfield)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Critiques of 'exporting Western trauma/depression' (Watters, Summerfield); Empirical evidence, operationalization, and real-world application of Critiques of 'exporting Western trauma/depression' (Watters, Summerfield)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Critiques of 'exporting Western trauma/depression' (Watters, Summerfield)* (verified via 10-item post-reading MCQ).
+  - **Part 06: Universal core mechanisms vs. culturally shaped symptom expressions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Universal core mechanisms vs. culturally shaped symptom expressions; Empirical evidence, operationalization, and real-world application of Universal core mechanisms vs. culturally shaped symptom expressions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Universal core mechanisms vs. culturally shaped symptom expressions* (verified via 10-item post-reading MCQ).
+  - **Part 07: Social determinants globally: poverty, debt, gender violence, conflict, climate**
+    - *Topics:* Social determinants globally; Applied & methodological implications of social determinants globally
+    - *Subtopics:* poverty; debt; gender violence; conflict; climate
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Social determinants globally: poverty, debt, gender violence, conflict, climate* (verified via 10-item post-reading MCQ).
+  - **Part 08: Traditional, spiritual, and religious healers: respectful collaboration models**
+    - *Topics:* Traditional, spiritual, and religious healers; Applied & methodological implications of traditional, spiritual, and religious healers
+    - *Subtopics:* respectful collaboration models; Empirical evidence and boundary conditions of traditional, spiritual, and religious healers
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Traditional, spiritual, and religious healers: respectful collaboration models* (verified via 10-item post-reading MCQ).
+  - **Part 09: Cross-national prevalence paradoxes (World Mental Health Surveys)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cross-national prevalence paradoxes (World Mental Health Surveys); Empirical evidence, operationalization, and real-world application of Cross-national prevalence paradoxes (World Mental Health Surveys)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cross-national prevalence paradoxes (World Mental Health Surveys)* (verified via 10-item post-reading MCQ).
+  - **Part 10: Global stigma-reduction campaigns (Time to Change, India/Africa initiatives)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Global stigma-reduction campaigns (Time to Change, India/Africa initiatives); Empirical evidence, operationalization, and real-world application of Global stigma-reduction campaigns (Time to Change, India/Africa initiatives)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Global stigma-reduction campaigns (Time to Change, India/Africa initiatives)* (verified via 10-item post-reading MCQ).
+  - **Part 11: Refugee, displaced, and conflict-affected population MHPSS**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Refugee, displaced, and conflict-affected population MHPSS; Empirical evidence, operationalization, and real-world application of Refugee, displaced, and conflict-affected population MHPSS
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Refugee, displaced, and conflict-affected population MHPSS* (verified via 10-item post-reading MCQ).
+  - **Part 12: Suicide prevention in LMICs (pesticide bans in Sri Lanka/India)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Suicide prevention in LMICs (pesticide bans in Sri Lanka/India); Empirical evidence, operationalization, and real-world application of Suicide prevention in LMICs (pesticide bans in Sri Lanka/India)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Suicide prevention in LMICs (pesticide bans in Sri Lanka/India)* (verified via 10-item post-reading MCQ).
+  - **Part 13: Decolonizing global mental health research leadership and funding**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Decolonizing global mental health research leadership and funding; Empirical evidence, operationalization, and real-world application of Decolonizing global mental health research leadership and funding
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Decolonizing global mental health research leadership and funding* (verified via 10-item post-reading MCQ).
+  - **Part 14: Digital mental health scalability in low-bandwidth settings**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Digital mental health scalability in low-bandwidth settings; Empirical evidence, operationalization, and real-world application of Digital mental health scalability in low-bandwidth settings
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Digital mental health scalability in low-bandwidth settings* (verified via 10-item post-reading MCQ).
+  - **Part 15: Human rights abuses in psychiatric institutions globally (WHO QualityRights)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Human rights abuses in psychiatric institutions globally (WHO QualityRights); Empirical evidence, operationalization, and real-world application of Human rights abuses in psychiatric institutions globally (WHO QualityRights)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Human rights abuses in psychiatric institutions globally (WHO QualityRights)* (verified via 10-item post-reading MCQ).
+  - **Part 16: Evaluating cultural equivalence of psychometric instruments**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Evaluating cultural equivalence of psychometric instruments; Empirical evidence, operationalization, and real-world application of Evaluating cultural equivalence of psychometric instruments
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evaluating cultural equivalence of psychometric instruments* (verified via 10-item post-reading MCQ).
+  - **Part 17: Synthesizing global equity with local cultural wisdom**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Synthesizing global equity with local cultural wisdom; Empirical evidence, operationalization, and real-world application of Synthesizing global equity with local cultural wisdom
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Synthesizing global equity with local cultural wisdom* (verified via 10-item post-reading MCQ).
+
+### Unit 28: Prevention, Early Intervention, and Public Health
+- **Stage & Progression:** Stage 6 (Complex Diagnosis, Global Mental Health, Prevention, and Controversies — Expert development / Independent Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Prevention, Early Intervention, and Public Health* within Abnormal Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 27 and mastery of earlier Stage 5–6 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Prevention, Early Intervention, and Public Health* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world abnormal psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 27 (where applicable). Feeds directly into Unit 29.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Institute of Medicine spectrum: universal, selective, indicated prevention**
+    - *Topics:* Institute of Medicine spectrum; Applied & methodological implications of institute of medicine spectrum
+    - *Subtopics:* universal; selective; indicated prevention
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Institute of Medicine spectrum: universal, selective, indicated prevention* (verified via 10-item post-reading MCQ).
+  - **Part 02: Ultra-High-Risk (UHR) psychosis clinics: transition rates & ethical stigma risks**
+    - *Topics:* Ultra-High-Risk (UHR) psychosis clinics; Applied & methodological implications of ultra-high-risk (uhr) psychosis clinics
+    - *Subtopics:* transition rates & ethical stigma risks; Empirical evidence and boundary conditions of ultra-high-risk (uhr) psychosis clinics
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ultra-High-Risk (UHR) psychosis clinics: transition rates & ethical stigma risks* (verified via 10-item post-reading MCQ).
+  - **Part 03: Perinatal mental health screening and preventive CBT/IPT**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Perinatal mental health screening and preventive CBT/IPT; Empirical evidence, operationalization, and real-world application of Perinatal mental health screening and preventive CBT/IPT
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Perinatal mental health screening and preventive CBT/IPT* (verified via 10-item post-reading MCQ).
+  - **Part 04: Early childhood adversity prevention: home visiting, parental support**
+    - *Topics:* Early childhood adversity prevention; Applied & methodological implications of early childhood adversity prevention
+    - *Subtopics:* home visiting; parental support
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Early childhood adversity prevention: home visiting, parental support* (verified via 10-item post-reading MCQ).
+  - **Part 05: School-based prevention: balancing benefits vs. MYRIAD/iatrogenic risks**
+    - *Topics:* School-based prevention; Applied & methodological implications of school-based prevention
+    - *Subtopics:* balancing benefits; . MYRIAD/iatrogenic risks
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *School-based prevention: balancing benefits vs. MYRIAD/iatrogenic risks* (verified via 10-item post-reading MCQ).
+  - **Part 06: Digital mental health: guided iCBT vs. unguided self-help attrition**
+    - *Topics:* Digital mental health; Applied & methodological implications of digital mental health
+    - *Subtopics:* guided iCBT; . unguided self-help attrition
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Digital mental health: guided iCBT vs. unguided self-help attrition* (verified via 10-item post-reading MCQ).
+  - **Part 07: AI mental health chatbots: accessibility vs. crisis-safety & privacy gaps**
+    - *Topics:* AI mental health chatbots; Applied & methodological implications of ai mental health chatbots
+    - *Subtopics:* accessibility; . crisis-safety & privacy gaps
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *AI mental health chatbots: accessibility vs. crisis-safety & privacy gaps* (verified via 10-item post-reading MCQ).
+  - **Part 08: Workplace psychosocial safety climate and burnout prevention**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Workplace psychosocial safety climate and burnout prevention; Empirical evidence, operationalization, and real-world application of Workplace psychosocial safety climate and burnout prevention
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Workplace psychosocial safety climate and burnout prevention* (verified via 10-item post-reading MCQ).
+  - **Part 09: Population-level suicide prevention: means restriction, 988, primary care screening**
+    - *Topics:* Population-level suicide prevention; Applied & methodological implications of population-level suicide prevention
+    - *Subtopics:* means restriction; 988; primary care screening
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Population-level suicide prevention: means restriction, 988, primary care screening* (verified via 10-item post-reading MCQ).
+  - **Part 10: Alcohol/tobacco/opioid public health policies (taxation, naloxone, MAT)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Alcohol/tobacco/opioid public health policies (taxation, naloxone, MAT); Empirical evidence, operationalization, and real-world application of Alcohol/tobacco/opioid public health policies (taxation, naloxone, MAT)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Alcohol/tobacco/opioid public health policies (taxation, naloxone, MAT)* (verified via 10-item post-reading MCQ).
+  - **Part 11: Epidemiological surveillance systems and crisis-line data**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Epidemiological surveillance systems and crisis-line data; Empirical evidence, operationalization, and real-world application of Epidemiological surveillance systems and crisis-line data
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Epidemiological surveillance systems and crisis-line data* (verified via 10-item post-reading MCQ).
+  - **Part 12: Health economic modeling: QALYs, DALYs, societal ROI of prevention**
+    - *Topics:* Health economic modeling; Applied & methodological implications of health economic modeling
+    - *Subtopics:* QALYs; DALYs; societal ROI of prevention
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Health economic modeling: QALYs, DALYs, societal ROI of prevention* (verified via 10-item post-reading MCQ).
+  - **Part 13: Implementation science (CFIR, RE-AIM) closing the 17-year translation gap**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Implementation science (CFIR, RE-AIM) closing the 17-year translation gap; Empirical evidence, operationalization, and real-world application of Implementation science (CFIR, RE-AIM) closing the 17-year translation gap
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Implementation science (CFIR, RE-AIM) closing the 17-year translation gap* (verified via 10-item post-reading MCQ).
+  - **Part 14: De-implementing harmful or low-value clinical practices**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of De-implementing harmful or low-value clinical practices; Empirical evidence, operationalization, and real-world application of De-implementing harmful or low-value clinical practices
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *De-implementing harmful or low-value clinical practices* (verified via 10-item post-reading MCQ).
+  - **Part 15: Co-designing prevention programs with lived-experience youth/adults**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Co-designing prevention programs with lived-experience youth/adults; Empirical evidence, operationalization, and real-world application of Co-designing prevention programs with lived-experience youth/adults
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Co-designing prevention programs with lived-experience youth/adults* (verified via 10-item post-reading MCQ).
+  - **Part 16: Social prescribing for loneliness and mild-moderate distress**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Social prescribing for loneliness and mild-moderate distress; Empirical evidence, operationalization, and real-world application of Social prescribing for loneliness and mild-moderate distress
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Social prescribing for loneliness and mild-moderate distress* (verified via 10-item post-reading MCQ).
+  - **Part 17: Building resilient public mental health infrastructure**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Building resilient public mental health infrastructure; Empirical evidence, operationalization, and real-world application of Building resilient public mental health infrastructure
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Building resilient public mental health infrastructure* (verified via 10-item post-reading MCQ).
+
+### Unit 29: Special Populations: Perinatal, Pediatric, and Geriatric
+- **Stage & Progression:** Stage 6 (Complex Diagnosis, Global Mental Health, Prevention, and Controversies — Expert development / Independent Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Special Populations: Perinatal, Pediatric, and Geriatric* within Abnormal Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 28 and mastery of earlier Stage 5–6 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Special Populations: Perinatal, Pediatric, and Geriatric* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world abnormal psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 28 (where applicable). Feeds directly into Unit 30.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Perinatal mood and anxiety disorders (PMADs): pregnancy and postpartum**
+    - *Topics:* Perinatal mood and anxiety disorders (PMADs); Applied & methodological implications of perinatal mood and anxiety disorders (pmads)
+    - *Subtopics:* pregnancy; postpartum
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Perinatal mood and anxiety disorders (PMADs): pregnancy and postpartum* (verified via 10-item post-reading MCQ).
+  - **Part 02: Postpartum psychosis: psychiatric emergency, bipolar link, infanticide prevention**
+    - *Topics:* Postpartum psychosis; Applied & methodological implications of postpartum psychosis
+    - *Subtopics:* psychiatric emergency; bipolar link; infanticide prevention
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Postpartum psychosis: psychiatric emergency, bipolar link, infanticide prevention* (verified via 10-item post-reading MCQ).
+  - **Part 03: Psychotropic teratogenicity risk-benefit counseling in pregnancy & lactation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Psychotropic teratogenicity risk-benefit counseling in pregnancy & lactation; Empirical evidence, operationalization, and real-world application of Psychotropic teratogenicity risk-benefit counseling in pregnancy & lactation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Psychotropic teratogenicity risk-benefit counseling in pregnancy & lactation* (verified via 10-item post-reading MCQ).
+  - **Part 04: Brexanolone and zuranolone (neurosteroid GABA-A) for postpartum depression**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Brexanolone and zuranolone (neurosteroid GABA-A) for postpartum depression; Empirical evidence, operationalization, and real-world application of Brexanolone and zuranolone (neurosteroid GABA-A) for postpartum depression
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Brexanolone and zuranolone (neurosteroid GABA-A) for postpartum depression* (verified via 10-item post-reading MCQ).
+  - **Part 05: Pediatric bipolar controversy and emergence of DMDD**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Pediatric bipolar controversy and emergence of DMDD; Empirical evidence, operationalization, and real-world application of Pediatric bipolar controversy and emergence of DMDD
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Pediatric bipolar controversy and emergence of DMDD* (verified via 10-item post-reading MCQ).
+  - **Part 06: DC:0–5 diagnostic classification for infants and toddlers**
+    - *Topics:* DC; Applied & methodological implications of dc
+    - *Subtopics:* 0–5 diagnostic classification for infants; toddlers
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *DC:0–5 diagnostic classification for infants and toddlers* (verified via 10-item post-reading MCQ).
+  - **Part 07: Developmental variations in pediatric OCD, PTSD, and depression**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Developmental variations in pediatric OCD, PTSD, and depression; Empirical evidence, operationalization, and real-world application of Developmental variations in pediatric OCD, PTSD, and depression
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Developmental variations in pediatric OCD, PTSD, and depression* (verified via 10-item post-reading MCQ).
+  - **Part 08: Youth psychotropic safety: black-box suicidality warning and monitoring**
+    - *Topics:* Youth psychotropic safety; Applied & methodological implications of youth psychotropic safety
+    - *Subtopics:* black-box suicidality warning; monitoring
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Youth psychotropic safety: black-box suicidality warning and monitoring* (verified via 10-item post-reading MCQ).
+  - **Part 09: Late-life depression: vascular depression hypothesis and executive slowing**
+    - *Topics:* Late-life depression; Applied & methodological implications of late-life depression
+    - *Subtopics:* vascular depression hypothesis; executive slowing
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Late-life depression: vascular depression hypothesis and executive slowing* (verified via 10-item post-reading MCQ).
+  - **Part 10: Late-onset psychosis vs. prodromal Lewy body / frontotemporal dementia**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Late-onset psychosis vs. prodromal Lewy body / frontotemporal dementia; Empirical evidence, operationalization, and real-world application of Late-onset psychosis vs. prodromal Lewy body / frontotemporal dementia
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Late-onset psychosis vs. prodromal Lewy body / frontotemporal dementia* (verified via 10-item post-reading MCQ).
+  - **Part 11: Beers Criteria and psychotropic polypharmacy/fall risks in older adults**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Beers Criteria and psychotropic polypharmacy/fall risks in older adults; Empirical evidence, operationalization, and real-world application of Beers Criteria and psychotropic polypharmacy/fall risks in older adults
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Beers Criteria and psychotropic polypharmacy/fall risks in older adults* (verified via 10-item post-reading MCQ).
+  - **Part 12: Intellectual disability and dual-diagnosis behavioral assessment**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Intellectual disability and dual-diagnosis behavioral assessment; Empirical evidence, operationalization, and real-world application of Intellectual disability and dual-diagnosis behavioral assessment
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Intellectual disability and dual-diagnosis behavioral assessment* (verified via 10-item post-reading MCQ).
+  - **Part 13: Deaf, hard-of-hearing, and sensory-impaired mental health equity**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Deaf, hard-of-hearing, and sensory-impaired mental health equity; Empirical evidence, operationalization, and real-world application of Deaf, hard-of-hearing, and sensory-impaired mental health equity
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Deaf, hard-of-hearing, and sensory-impaired mental health equity* (verified via 10-item post-reading MCQ).
+  - **Part 14: LGBTQ+ youth and elders: affirmative care and minority stress**
+    - *Topics:* LGBTQ+ youth and elders; Applied & methodological implications of lgbtq+ youth and elders
+    - *Subtopics:* affirmative care; minority stress
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *LGBTQ+ youth and elders: affirmative care and minority stress* (verified via 10-item post-reading MCQ).
+  - **Part 15: Correctional and unhoused populations with severe mental illness**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Correctional and unhoused populations with severe mental illness; Empirical evidence, operationalization, and real-world application of Correctional and unhoused populations with severe mental illness
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Correctional and unhoused populations with severe mental illness* (verified via 10-item post-reading MCQ).
+  - **Part 16: End-of-life existential distress, demoralization, and palliative psychiatry**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of End-of-life existential distress, demoralization, and palliative psychiatry; Empirical evidence, operationalization, and real-world application of End-of-life existential distress, demoralization, and palliative psychiatry
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *End-of-life existential distress, demoralization, and palliative psychiatry* (verified via 10-item post-reading MCQ).
+  - **Part 17: Interprofessional coordination across pediatrics, OB/GYN, and geriatrics**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Interprofessional coordination across pediatrics, OB/GYN, and geriatrics; Empirical evidence, operationalization, and real-world application of Interprofessional coordination across pediatrics, OB/GYN, and geriatrics
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Interprofessional coordination across pediatrics, OB/GYN, and geriatrics* (verified via 10-item post-reading MCQ).
+
+### Unit 30: Contemporary Controversies in Abnormal Psychology
+- **Stage & Progression:** Stage 6 (Complex Diagnosis, Global Mental Health, Prevention, and Controversies — Expert development / Independent Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Contemporary Controversies in Abnormal Psychology* within Abnormal Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 29 and mastery of earlier Stage 5–6 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Contemporary Controversies in Abnormal Psychology* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world abnormal psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 29 (where applicable). Culminates in the Stage 6 Final Competency Profile and independent capstone.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Diagnostic inflation, bracket creep, and pathologizing normal grief/sadness (Horwitz & Wakefield)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Diagnostic inflation, bracket creep, and pathologizing normal grief/sadness (Horwitz & Wakefield); Empirical evidence, operationalization, and real-world application of Diagnostic inflation, bracket creep, and pathologizing normal grief/sadness (Horwitz & Wakefield)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Diagnostic inflation, bracket creep, and pathologizing normal grief/sadness (Horwitz & Wakefield)* (verified via 10-item post-reading MCQ).
+  - **Part 02: Pharmaceutical industry influence on DSM panels and clinical guidelines**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Pharmaceutical industry influence on DSM panels and clinical guidelines; Empirical evidence, operationalization, and real-world application of Pharmaceutical industry influence on DSM panels and clinical guidelines
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Pharmaceutical industry influence on DSM panels and clinical guidelines* (verified via 10-item post-reading MCQ).
+  - **Part 03: Concept creep (Haslam): broadening definitions of trauma, abuse, addiction**
+    - *Topics:* Concept creep (Haslam); Applied & methodological implications of concept creep (haslam)
+    - *Subtopics:* broadening definitions of trauma; abuse; addiction
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Concept creep (Haslam): broadening definitions of trauma, abuse, addiction* (verified via 10-item post-reading MCQ).
+  - **Part 04: Social media self-diagnosis (TikTok/Instagram) and Hacking's looping effects**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Social media self-diagnosis (TikTok/Instagram) and Hacking's looping effects; Empirical evidence, operationalization, and real-world application of Social media self-diagnosis (TikTok/Instagram) and Hacking's looping effects
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Social media self-diagnosis (TikTok/Instagram) and Hacking's looping effects* (verified via 10-item post-reading MCQ).
+  - **Part 05: Chemical imbalance myth vs. nuanced neurobiological psychoeducation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Chemical imbalance myth vs. nuanced neurobiological psychoeducation; Empirical evidence, operationalization, and real-world application of Chemical imbalance myth vs. nuanced neurobiological psychoeducation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Chemical imbalance myth vs. nuanced neurobiological psychoeducation* (verified via 10-item post-reading MCQ).
+  - **Part 06: Psychedelic therapy hype vs. trial blinding, adverse events, and commercialization**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Psychedelic therapy hype vs. trial blinding, adverse events, and commercialization; Empirical evidence, operationalization, and real-world application of Psychedelic therapy hype vs. trial blinding, adverse events, and commercialization
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Psychedelic therapy hype vs. trial blinding, adverse events, and commercialization* (verified via 10-item post-reading MCQ).
+  - **Part 07: Neurodiversity paradigm vs. medical model in autism and ADHD**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Neurodiversity paradigm vs. medical model in autism and ADHD; Empirical evidence, operationalization, and real-world application of Neurodiversity paradigm vs. medical model in autism and ADHD
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Neurodiversity paradigm vs. medical model in autism and ADHD* (verified via 10-item post-reading MCQ).
+  - **Part 08: Coercive psychiatry, involuntary treatment, and UN CRPD human rights debates**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Coercive psychiatry, involuntary treatment, and UN CRPD human rights debates; Empirical evidence, operationalization, and real-world application of Coercive psychiatry, involuntary treatment, and UN CRPD human rights debates
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Coercive psychiatry, involuntary treatment, and UN CRPD human rights debates* (verified via 10-item post-reading MCQ).
+  - **Part 09: Mad Studies and survivor-led alternatives to inpatient hospitalization**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Mad Studies and survivor-led alternatives to inpatient hospitalization; Empirical evidence, operationalization, and real-world application of Mad Studies and survivor-led alternatives to inpatient hospitalization
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mad Studies and survivor-led alternatives to inpatient hospitalization* (verified via 10-item post-reading MCQ).
+  - **Part 10: Long-term antipsychotic maintenance vs. guided dose-reduction debates (Wunderink)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Long-term antipsychotic maintenance vs. guided dose-reduction debates (Wunderink); Empirical evidence, operationalization, and real-world application of Long-term antipsychotic maintenance vs. guided dose-reduction debates (Wunderink)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Long-term antipsychotic maintenance vs. guided dose-reduction debates (Wunderink)* (verified via 10-item post-reading MCQ).
+  - **Part 11: Reproducibility crisis in clinical psychology RCTs and neuroimaging**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Reproducibility crisis in clinical psychology RCTs and neuroimaging; Empirical evidence, operationalization, and real-world application of Reproducibility crisis in clinical psychology RCTs and neuroimaging
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Reproducibility crisis in clinical psychology RCTs and neuroimaging* (verified via 10-item post-reading MCQ).
+  - **Part 12: AI diagnostics and automated risk prediction in mental health**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of AI diagnostics and automated risk prediction in mental health; Empirical evidence, operationalization, and real-world application of AI diagnostics and automated risk prediction in mental health
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *AI diagnostics and automated risk prediction in mental health* (verified via 10-item post-reading MCQ).
+  - **Part 13: Climate distress: adaptive signal vs. clinical disorder**
+    - *Topics:* Climate distress; Applied & methodological implications of climate distress
+    - *Subtopics:* adaptive signal; . clinical disorder
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Climate distress: adaptive signal vs. clinical disorder* (verified via 10-item post-reading MCQ).
+  - **Part 14: Commercialization of mental health apps and therapist-platform gigification**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Commercialization of mental health apps and therapist-platform gigification; Empirical evidence, operationalization, and real-world application of Commercialization of mental health apps and therapist-platform gigification
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Commercialization of mental health apps and therapist-platform gigification* (verified via 10-item post-reading MCQ).
+  - **Part 15: Balancing rapid access with quality psychotherapy standards**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Balancing rapid access with quality psychotherapy standards; Empirical evidence, operationalization, and real-world application of Balancing rapid access with quality psychotherapy standards
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Balancing rapid access with quality psychotherapy standards* (verified via 10-item post-reading MCQ).
+  - **Part 16: Reforming psychiatric nosology for precision and equity**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Reforming psychiatric nosology for precision and equity; Empirical evidence, operationalization, and real-world application of Reforming psychiatric nosology for precision and equity
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Reforming psychiatric nosology for precision and equity* (verified via 10-item post-reading MCQ).
+  - **Part 17: Capstone synthesis: integrative, humane, scientific psychopathology**
+    - *Topics:* Capstone synthesis; Applied & methodological implications of capstone synthesis
+    - *Subtopics:* integrative; humane; scientific psychopathology
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Capstone synthesis: integrative, humane, scientific psychopathology* (verified via 10-item post-reading MCQ).
+
+## D. Progression Map
+1. **Stage 1 (Beginner — Foundations):** Establishes core definitions, historical evolution, scope, and foundational principles.
+2. **Stage 2 (Beginner to Intermediate — Conceptual Understanding):** Develops fluency in core theories, classifications, and explanatory models.
+3. **Stage 3 (Intermediate — Technical Competence):** Builds procedural mastery in assessment, experimental/analytical methods, and applied tools.
+4. **Stage 4 (Intermediate to Advanced — Advanced Knowledge):** Introduces specialized frameworks, complex interactions, and contemporary developments.
+5. **Stage 5 (Advanced — Critical Understanding):** Trains learners to interrogate assumptions, replication debates, ethical tensions, and competing paradigms.
+6. **Stage 6 (Expert Development — Independent Competence):** Integrates all prior stages into original research design, complex case/system architecture, and scholarly leadership.
+
+## E. Assessment Framework
+- **Per-Part Micro-Assessment:** Every part concludes with a 10-question diagnostic MCQ (recall, conceptual differentiation, scenario application, and critical thinking) with immediate feedback and spaced-revision flagging.
+- **Unit-Level Formative Checks:** Short-answer syntheses, methodological error-spotting drills, and applied case formulations.
+- **Stage-Level Summative Evaluations:** Cumulative mixed-format exams (MCQs + structured essays + data/case critique) gating progression across Beginner, Intermediate, and Advanced tiers.
+- **Capstone Independent Project (Stage 6):** Original research proposal, psychometric/statistical pipeline, or applied intervention blueprint defended against peer/expert critique.
+
+## F. Final Competency Profile
+Upon completing all 6 stages (30 units, 510 parts) of **Abnormal Psychology**, the learner can:
+- Articulate the historical, philosophical, and empirical foundations of Abnormal Psychology using precise academic terminology.
+- Compare and synthesize competing theoretical models without conflating levels of analysis.
+- Select, execute, and interpret appropriate research, quantitative, or applied methods while controlling bias and confounds.
+- Critically audit published literature for methodological rigor, generalizability, cultural fairness, and ethical compliance.
+- Design and defend independent scholarly, clinical, or applied projects from problem formulation through dissemination.
+
+## G. Quality Audit
+- **Foundational & Advanced Coverage:** Verified across 6 progressive stages (30 units, 510 distinct parts) with explicit Stage 1→6 scaffolding.
+- **Duplication & Sequencing Check:** All unit and part titles within the category are distinct and sequenced from foundational definitions to expert capstone synthesis.
+- **Theory-Practice Balance:** Stages 1–2 anchor theory/concepts; Stages 3–4 anchor methods/applications; Stages 5–6 anchor critique/independent execution.
+- **Limitations & Specialist Prerequisites:** Stage 5–6 quantitative, neurobiological, or clinical units assume mastery of Stage 3–4 methods and may benefit from parallel practice in Research Methodology and Psychological Statistics.

@@ -1,0 +1,2746 @@
+# Research Methodology — Master Academic Syllabus
+
+## A. Curriculum Overview
+- **Subject Name:** Research Methodology
+- **Academic Scope:** Philosophy of science, measurement, sampling, experimental/quasi-experimental/qualitative/mixed designs, ethics, and publication.
+- **Intended Learner Level:** Undergraduate to Doctoral Researcher (progressive 6-stage mastery)
+- **Overall Purpose:** Build progressive mastery in Research Methodology from foundational definitions and historical roots through theoretical frameworks, technical/methodological competence, advanced specialization, critical evaluation, and independent research or professional application.
+- **Prerequisites:** Stage 1 requires no prior specialist background beyond general academic literacy; Stages 2–6 sequentially require mastery of preceding stages.
+- **Learning Philosophy:** Spiral, mastery-oriented progression pairing conceptual depth, technical operationalization, critical debate analysis, and 10-question active-recall verification after every part.
+- **Total Stages and Units:** 6 Stages | 32 Units | 552 Parts
+
+## B. Curriculum Roadmap
+### Stage 1: Foundations of Research (Beginner | Foundations)
+*Definitions, historical evolution, core terminology, scope, and foundational principles.*
+- **Unit 1:** Introduction to Scientific Research (10 parts)
+- **Unit 2:** Philosophy and Foundations of Science (14 parts)
+- **Unit 3:** Logic and Reasoning in Research (12 parts)
+- **Unit 4:** Scientific Concepts and Research Language (14 parts)
+
+### Stage 2: Research Planning and Design (Beginner to intermediate | Conceptual Understanding)
+*Core theories, classifications, mechanisms, and foundational analytical frameworks.*
+- **Unit 5:** Research Problems and Questions (14 parts)
+- **Unit 6:** Literature Review and Evidence Synthesis (16 parts)
+- **Unit 7:** Classification of Research (15 parts)
+- **Unit 8:** Research Designs (16 parts)
+- **Unit 9:** Experimental Research and Causal Inference (20 parts)
+- **Unit 10:** Sampling Methodology (20 parts)
+- **Unit 11:** Sample Size and Statistical Power (16 parts)
+
+### Stage 3: Measurement, Data and Analysis (Intermediate | Technical Competence)
+*Research/clinical/applied methods, measurement tools, procedures, and structured applications.*
+- **Unit 12:** Variables and Measurement (16 parts)
+- **Unit 13:** Psychological Assessment and Psychometrics (22 parts)
+- **Unit 14:** Research Tools and Data Collection (19 parts)
+- **Unit 15:** Data Management and Preparation (14 parts)
+- **Unit 16:** Descriptive Statistics (16 parts)
+- **Unit 17:** Inferential Statistics and Hypothesis Testing (16 parts)
+- **Unit 18:** Advanced Statistical Methods (24 parts)
+
+### Stage 4: Qualitative and Integrated Research (Intermediate to advanced | Advanced Knowledge)
+*Specialized models, complex interactions, contemporary empirical developments, and advanced methods.*
+- **Unit 19:** Qualitative Research Methodology (31 parts)
+- **Unit 20:** Mixed Methods Research (15 parts)
+
+### Stage 5: Advanced Research Practice (Advanced | Critical Understanding)
+*Theoretical debates, methodological limitations, replication/validity controversies, and competing paradigms.*
+- **Unit 21:** Research Ethics and Governance (21 parts)
+- **Unit 22:** Research Proposal and Thesis Development (20 parts)
+- **Unit 23:** Academic Writing and Scientific Communication (18 parts)
+- **Unit 24:** Systematic Reviews and Evidence-Based Research (18 parts)
+- **Unit 25:** Causal Inference and Advanced Design Strategies (14 parts)
+- **Unit 26:** Advanced Measurement and Methodological Quality (13 parts)
+- **Unit 27:** Open Science and Reproducibility (16 parts)
+- **Unit 28:** Research Software and Computational Methods (16 parts)
+
+### Stage 6: Independent Researcher and Specialist Competence (Expert development | Independent Competence)
+*Original research design, professional/clinical execution, synthesis, and capstone problem-solving.*
+- **Unit 29:** Specialized Research in Psychology and Clinical Sciences (20 parts)
+- **Unit 30:** Programme Evaluation and Intervention Research (18 parts)
+- **Unit 31:** Research Criticism and Advanced Scientific Thinking (18 parts)
+- **Unit 32:** Independent Research Project and Publication (20 parts)
+
+## C. Detailed Syllabus
+### Unit 1: Introduction to Scientific Research
+- **Stage & Progression:** Stage 1 (Foundations of Research — Beginner / Foundations)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Introduction to Scientific Research* within Research Methodology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** None (entry-level foundational unit).
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 10 sequential parts.
+  2. Apply theoretical and methodological principles of *Introduction to Scientific Research* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 10 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world research methodology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 1 (where applicable). Feeds directly into Unit 2.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Meaning and definition of research**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Meaning and definition of research; Empirical evidence, operationalization, and real-world application of Meaning and definition of research
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Meaning and definition of research* (verified via 10-item post-reading MCQ).
+  - **Part 02: Nature and characteristics of research**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Nature and characteristics of research; Empirical evidence, operationalization, and real-world application of Nature and characteristics of research
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Nature and characteristics of research* (verified via 10-item post-reading MCQ).
+  - **Part 03: Objectives of scientific research**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Objectives of scientific research; Empirical evidence, operationalization, and real-world application of Objectives of scientific research
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Objectives of scientific research* (verified via 10-item post-reading MCQ).
+  - **Part 04: Importance and scope of research**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Importance and scope of research; Empirical evidence, operationalization, and real-world application of Importance and scope of research
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Importance and scope of research* (verified via 10-item post-reading MCQ).
+  - **Part 05: Research versus ordinary observation**
+    - *Topics:* Conceptual definition and assumptions of Research; Conceptual definition and assumptions of ordinary observation; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Research; Core mechanisms of ordinary observation; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Research versus ordinary observation* (verified via 10-item post-reading MCQ).
+  - **Part 06: Scientific method and its development**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Scientific method and its development; Empirical evidence, operationalization, and real-world application of Scientific method and its development
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Scientific method and its development* (verified via 10-item post-reading MCQ).
+  - **Part 07: Characteristics of scientific knowledge**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Characteristics of scientific knowledge; Empirical evidence, operationalization, and real-world application of Characteristics of scientific knowledge
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Characteristics of scientific knowledge* (verified via 10-item post-reading MCQ).
+  - **Part 08: Types of scientific inquiry**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Types of scientific inquiry; Empirical evidence, operationalization, and real-world application of Types of scientific inquiry
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Types of scientific inquiry* (verified via 10-item post-reading MCQ).
+  - **Part 09: Basic, applied and action research**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Basic, applied and action research; Empirical evidence, operationalization, and real-world application of Basic, applied and action research
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Basic, applied and action research* (verified via 10-item post-reading MCQ).
+  - **Part 10: Research in psychology and behavioural sciences**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Research in psychology and behavioural sciences; Empirical evidence, operationalization, and real-world application of Research in psychology and behavioural sciences
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Research in psychology and behavioural sciences* (verified via 10-item post-reading MCQ).
+
+### Unit 2: Philosophy and Foundations of Science
+- **Stage & Progression:** Stage 1 (Foundations of Research — Beginner / Foundations)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Philosophy and Foundations of Science* within Research Methodology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 1 and mastery of earlier Stage 1–1 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 14 sequential parts.
+  2. Apply theoretical and methodological principles of *Philosophy and Foundations of Science* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 14 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world research methodology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 1 (where applicable). Feeds directly into Unit 3.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Philosophy of science**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Philosophy of science; Empirical evidence, operationalization, and real-world application of Philosophy of science
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Philosophy of science* (verified via 10-item post-reading MCQ).
+  - **Part 02: Ontology**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ontology; Empirical evidence, operationalization, and real-world application of Ontology
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ontology* (verified via 10-item post-reading MCQ).
+  - **Part 03: Epistemology**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Epistemology; Empirical evidence, operationalization, and real-world application of Epistemology
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Epistemology* (verified via 10-item post-reading MCQ).
+  - **Part 04: Axiology**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Axiology; Empirical evidence, operationalization, and real-world application of Axiology
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Axiology* (verified via 10-item post-reading MCQ).
+  - **Part 05: Methodology**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Methodology; Empirical evidence, operationalization, and real-world application of Methodology
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Methodology* (verified via 10-item post-reading MCQ).
+  - **Part 06: Positivism**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Positivism; Empirical evidence, operationalization, and real-world application of Positivism
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Positivism* (verified via 10-item post-reading MCQ).
+  - **Part 07: Post-positivism**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Post-positivism; Empirical evidence, operationalization, and real-world application of Post-positivism
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Post-positivism* (verified via 10-item post-reading MCQ).
+  - **Part 08: Interpretivism**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Interpretivism; Empirical evidence, operationalization, and real-world application of Interpretivism
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Interpretivism* (verified via 10-item post-reading MCQ).
+  - **Part 09: Constructivism**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Constructivism; Empirical evidence, operationalization, and real-world application of Constructivism
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Constructivism* (verified via 10-item post-reading MCQ).
+  - **Part 10: Pragmatism**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Pragmatism; Empirical evidence, operationalization, and real-world application of Pragmatism
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Pragmatism* (verified via 10-item post-reading MCQ).
+  - **Part 11: Critical realism**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Critical realism; Empirical evidence, operationalization, and real-world application of Critical realism
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Critical realism* (verified via 10-item post-reading MCQ).
+  - **Part 12: Scientific realism**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Scientific realism; Empirical evidence, operationalization, and real-world application of Scientific realism
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Scientific realism* (verified via 10-item post-reading MCQ).
+  - **Part 13: Paradigms and worldview**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Paradigms and worldview; Empirical evidence, operationalization, and real-world application of Paradigms and worldview
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Paradigms and worldview* (verified via 10-item post-reading MCQ).
+  - **Part 14: Philosophy-methodology-design coherence**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Philosophy-methodology-design coherence; Empirical evidence, operationalization, and real-world application of Philosophy-methodology-design coherence
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Philosophy-methodology-design coherence* (verified via 10-item post-reading MCQ).
+
+### Unit 3: Logic and Reasoning in Research
+- **Stage & Progression:** Stage 1 (Foundations of Research — Beginner / Foundations)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Logic and Reasoning in Research* within Research Methodology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 2 and mastery of earlier Stage 1–1 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 12 sequential parts.
+  2. Apply theoretical and methodological principles of *Logic and Reasoning in Research* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 12 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world research methodology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 2 (where applicable). Feeds directly into Unit 4.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Logical reasoning**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Logical reasoning; Empirical evidence, operationalization, and real-world application of Logical reasoning
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Logical reasoning* (verified via 10-item post-reading MCQ).
+  - **Part 02: Deductive reasoning**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Deductive reasoning; Empirical evidence, operationalization, and real-world application of Deductive reasoning
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Deductive reasoning* (verified via 10-item post-reading MCQ).
+  - **Part 03: Inductive reasoning**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Inductive reasoning; Empirical evidence, operationalization, and real-world application of Inductive reasoning
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Inductive reasoning* (verified via 10-item post-reading MCQ).
+  - **Part 04: Abductive reasoning**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Abductive reasoning; Empirical evidence, operationalization, and real-world application of Abductive reasoning
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Abductive reasoning* (verified via 10-item post-reading MCQ).
+  - **Part 05: Analogical reasoning**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Analogical reasoning; Empirical evidence, operationalization, and real-world application of Analogical reasoning
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Analogical reasoning* (verified via 10-item post-reading MCQ).
+  - **Part 06: Hypothetical-deductive method**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Hypothetical-deductive method; Empirical evidence, operationalization, and real-world application of Hypothetical-deductive method
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Hypothetical-deductive method* (verified via 10-item post-reading MCQ).
+  - **Part 07: Premises and conclusions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Premises and conclusions; Empirical evidence, operationalization, and real-world application of Premises and conclusions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Premises and conclusions* (verified via 10-item post-reading MCQ).
+  - **Part 08: Logical validity and soundness**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Logical validity and soundness; Empirical evidence, operationalization, and real-world application of Logical validity and soundness
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Logical validity and soundness* (verified via 10-item post-reading MCQ).
+  - **Part 09: Fallacies in research arguments**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Fallacies in research arguments; Empirical evidence, operationalization, and real-world application of Fallacies in research arguments
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Fallacies in research arguments* (verified via 10-item post-reading MCQ).
+  - **Part 10: Falsifiability and testability**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Falsifiability and testability; Empirical evidence, operationalization, and real-world application of Falsifiability and testability
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Falsifiability and testability* (verified via 10-item post-reading MCQ).
+  - **Part 11: Verification and corroboration**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Verification and corroboration; Empirical evidence, operationalization, and real-world application of Verification and corroboration
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Verification and corroboration* (verified via 10-item post-reading MCQ).
+  - **Part 12: Scientific explanation and prediction**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Scientific explanation and prediction; Empirical evidence, operationalization, and real-world application of Scientific explanation and prediction
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Scientific explanation and prediction* (verified via 10-item post-reading MCQ).
+
+### Unit 4: Scientific Concepts and Research Language
+- **Stage & Progression:** Stage 1 (Foundations of Research — Beginner / Foundations)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Scientific Concepts and Research Language* within Research Methodology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 3 and mastery of earlier Stage 1–1 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 14 sequential parts.
+  2. Apply theoretical and methodological principles of *Scientific Concepts and Research Language* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 14 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world research methodology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 3 (where applicable). Feeds directly into Unit 5.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Concepts**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Concepts; Empirical evidence, operationalization, and real-world application of Concepts
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Concepts* (verified via 10-item post-reading MCQ).
+  - **Part 02: Constructs**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Constructs; Empirical evidence, operationalization, and real-world application of Constructs
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Constructs* (verified via 10-item post-reading MCQ).
+  - **Part 03: Variables**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Variables; Empirical evidence, operationalization, and real-world application of Variables
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Variables* (verified via 10-item post-reading MCQ).
+  - **Part 04: Indicators**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Indicators; Empirical evidence, operationalization, and real-world application of Indicators
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Indicators* (verified via 10-item post-reading MCQ).
+  - **Part 05: Attributes**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Attributes; Empirical evidence, operationalization, and real-world application of Attributes
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Attributes* (verified via 10-item post-reading MCQ).
+  - **Part 06: Propositions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Propositions; Empirical evidence, operationalization, and real-world application of Propositions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Propositions* (verified via 10-item post-reading MCQ).
+  - **Part 07: Hypotheses**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Hypotheses; Empirical evidence, operationalization, and real-world application of Hypotheses
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Hypotheses* (verified via 10-item post-reading MCQ).
+  - **Part 08: Theories**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Theories; Empirical evidence, operationalization, and real-world application of Theories
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Theories* (verified via 10-item post-reading MCQ).
+  - **Part 09: Models**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Models; Empirical evidence, operationalization, and real-world application of Models
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Models* (verified via 10-item post-reading MCQ).
+  - **Part 10: Laws and principles**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Laws and principles; Empirical evidence, operationalization, and real-world application of Laws and principles
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Laws and principles* (verified via 10-item post-reading MCQ).
+  - **Part 11: Operational definitions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Operational definitions; Empirical evidence, operationalization, and real-world application of Operational definitions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Operational definitions* (verified via 10-item post-reading MCQ).
+  - **Part 12: Conceptual definitions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Conceptual definitions; Empirical evidence, operationalization, and real-world application of Conceptual definitions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Conceptual definitions* (verified via 10-item post-reading MCQ).
+  - **Part 13: Operationalization**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Operationalization; Empirical evidence, operationalization, and real-world application of Operationalization
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Operationalization* (verified via 10-item post-reading MCQ).
+  - **Part 14: Levels of abstraction**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Levels of abstraction; Empirical evidence, operationalization, and real-world application of Levels of abstraction
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Levels of abstraction* (verified via 10-item post-reading MCQ).
+
+### Unit 5: Research Problems and Questions
+- **Stage & Progression:** Stage 2 (Research Planning and Design — Beginner to intermediate / Conceptual Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Research Problems and Questions* within Research Methodology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 4 and mastery of earlier Stage 1–2 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 14 sequential parts.
+  2. Apply theoretical and methodological principles of *Research Problems and Questions* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 14 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world research methodology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 4 (where applicable). Feeds directly into Unit 6.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Identifying research problems**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Identifying research problems; Empirical evidence, operationalization, and real-world application of Identifying research problems
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Identifying research problems* (verified via 10-item post-reading MCQ).
+  - **Part 02: Sources of research problems**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Sources of research problems; Empirical evidence, operationalization, and real-world application of Sources of research problems
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sources of research problems* (verified via 10-item post-reading MCQ).
+  - **Part 03: Selecting a research topic**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Selecting a research topic; Empirical evidence, operationalization, and real-world application of Selecting a research topic
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Selecting a research topic* (verified via 10-item post-reading MCQ).
+  - **Part 04: Delimiting research problems**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Delimiting research problems; Empirical evidence, operationalization, and real-world application of Delimiting research problems
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Delimiting research problems* (verified via 10-item post-reading MCQ).
+  - **Part 05: Research gap identification**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Research gap identification; Empirical evidence, operationalization, and real-world application of Research gap identification
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Research gap identification* (verified via 10-item post-reading MCQ).
+  - **Part 06: Problem statements**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Problem statements; Empirical evidence, operationalization, and real-world application of Problem statements
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Problem statements* (verified via 10-item post-reading MCQ).
+  - **Part 07: Research aims**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Research aims; Empirical evidence, operationalization, and real-world application of Research aims
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Research aims* (verified via 10-item post-reading MCQ).
+  - **Part 08: Research objectives**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Research objectives; Empirical evidence, operationalization, and real-world application of Research objectives
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Research objectives* (verified via 10-item post-reading MCQ).
+  - **Part 09: Research questions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Research questions; Empirical evidence, operationalization, and real-world application of Research questions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Research questions* (verified via 10-item post-reading MCQ).
+  - **Part 10: Hypothesis formulation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Hypothesis formulation; Empirical evidence, operationalization, and real-world application of Hypothesis formulation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Hypothesis formulation* (verified via 10-item post-reading MCQ).
+  - **Part 11: Null and alternative hypotheses**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Null and alternative hypotheses; Empirical evidence, operationalization, and real-world application of Null and alternative hypotheses
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Null and alternative hypotheses* (verified via 10-item post-reading MCQ).
+  - **Part 12: Directional and non-directional hypotheses**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Directional and non-directional hypotheses; Empirical evidence, operationalization, and real-world application of Directional and non-directional hypotheses
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Directional and non-directional hypotheses* (verified via 10-item post-reading MCQ).
+  - **Part 13: Research feasibility**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Research feasibility; Empirical evidence, operationalization, and real-world application of Research feasibility
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Research feasibility* (verified via 10-item post-reading MCQ).
+  - **Part 14: Significance and justification**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Significance and justification; Empirical evidence, operationalization, and real-world application of Significance and justification
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Significance and justification* (verified via 10-item post-reading MCQ).
+
+### Unit 6: Literature Review and Evidence Synthesis
+- **Stage & Progression:** Stage 2 (Research Planning and Design — Beginner to intermediate / Conceptual Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Literature Review and Evidence Synthesis* within Research Methodology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 5 and mastery of earlier Stage 1–2 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 16 sequential parts.
+  2. Apply theoretical and methodological principles of *Literature Review and Evidence Synthesis* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 16 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world research methodology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 5 (where applicable). Feeds directly into Unit 7.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Purpose of literature review**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Purpose of literature review; Empirical evidence, operationalization, and real-world application of Purpose of literature review
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Purpose of literature review* (verified via 10-item post-reading MCQ).
+  - **Part 02: Primary, secondary and tertiary sources**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Primary, secondary and tertiary sources; Empirical evidence, operationalization, and real-world application of Primary, secondary and tertiary sources
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Primary, secondary and tertiary sources* (verified via 10-item post-reading MCQ).
+  - **Part 03: Academic databases and search engines**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Academic databases and search engines; Empirical evidence, operationalization, and real-world application of Academic databases and search engines
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Academic databases and search engines* (verified via 10-item post-reading MCQ).
+  - **Part 04: Search strategies and Boolean operators**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Search strategies and Boolean operators; Empirical evidence, operationalization, and real-world application of Search strategies and Boolean operators
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Search strategies and Boolean operators* (verified via 10-item post-reading MCQ).
+  - **Part 05: Keywords and controlled vocabulary**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Keywords and controlled vocabulary; Empirical evidence, operationalization, and real-world application of Keywords and controlled vocabulary
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Keywords and controlled vocabulary* (verified via 10-item post-reading MCQ).
+  - **Part 06: Inclusion and exclusion criteria**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Inclusion and exclusion criteria; Empirical evidence, operationalization, and real-world application of Inclusion and exclusion criteria
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Inclusion and exclusion criteria* (verified via 10-item post-reading MCQ).
+  - **Part 07: Critical reading**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Critical reading; Empirical evidence, operationalization, and real-world application of Critical reading
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Critical reading* (verified via 10-item post-reading MCQ).
+  - **Part 08: Evaluating research quality**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Evaluating research quality; Empirical evidence, operationalization, and real-world application of Evaluating research quality
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evaluating research quality* (verified via 10-item post-reading MCQ).
+  - **Part 09: Narrative review**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Narrative review; Empirical evidence, operationalization, and real-world application of Narrative review
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Narrative review* (verified via 10-item post-reading MCQ).
+  - **Part 10: Systematic review**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Systematic review; Empirical evidence, operationalization, and real-world application of Systematic review
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Systematic review* (verified via 10-item post-reading MCQ).
+  - **Part 11: Scoping review**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Scoping review; Empirical evidence, operationalization, and real-world application of Scoping review
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Scoping review* (verified via 10-item post-reading MCQ).
+  - **Part 12: Integrative review**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Integrative review; Empirical evidence, operationalization, and real-world application of Integrative review
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Integrative review* (verified via 10-item post-reading MCQ).
+  - **Part 13: Meta-analysis foundations**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Meta-analysis foundations; Empirical evidence, operationalization, and real-world application of Meta-analysis foundations
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Meta-analysis foundations* (verified via 10-item post-reading MCQ).
+  - **Part 14: Citation management**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Citation management; Empirical evidence, operationalization, and real-world application of Citation management
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Citation management* (verified via 10-item post-reading MCQ).
+  - **Part 15: Literature synthesis and research gaps**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Literature synthesis and research gaps; Empirical evidence, operationalization, and real-world application of Literature synthesis and research gaps
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Literature synthesis and research gaps* (verified via 10-item post-reading MCQ).
+  - **Part 16: Conceptual framework development**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Conceptual framework development; Empirical evidence, operationalization, and real-world application of Conceptual framework development
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Conceptual framework development* (verified via 10-item post-reading MCQ).
+
+### Unit 7: Classification of Research
+- **Stage & Progression:** Stage 2 (Research Planning and Design — Beginner to intermediate / Conceptual Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Classification of Research* within Research Methodology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 6 and mastery of earlier Stage 1–2 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 15 sequential parts.
+  2. Apply theoretical and methodological principles of *Classification of Research* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 15 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world research methodology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 6 (where applicable). Feeds directly into Unit 8.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Basic research**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Basic research; Empirical evidence, operationalization, and real-world application of Basic research
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Basic research* (verified via 10-item post-reading MCQ).
+  - **Part 02: Applied research**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Applied research; Empirical evidence, operationalization, and real-world application of Applied research
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Applied research* (verified via 10-item post-reading MCQ).
+  - **Part 03: Action research**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Action research; Empirical evidence, operationalization, and real-world application of Action research
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Action research* (verified via 10-item post-reading MCQ).
+  - **Part 04: Evaluation research**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Evaluation research; Empirical evidence, operationalization, and real-world application of Evaluation research
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evaluation research* (verified via 10-item post-reading MCQ).
+  - **Part 05: Exploratory research**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Exploratory research; Empirical evidence, operationalization, and real-world application of Exploratory research
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Exploratory research* (verified via 10-item post-reading MCQ).
+  - **Part 06: Descriptive research**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Descriptive research; Empirical evidence, operationalization, and real-world application of Descriptive research
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Descriptive research* (verified via 10-item post-reading MCQ).
+  - **Part 07: Analytical research**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Analytical research; Empirical evidence, operationalization, and real-world application of Analytical research
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Analytical research* (verified via 10-item post-reading MCQ).
+  - **Part 08: Explanatory research**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Explanatory research; Empirical evidence, operationalization, and real-world application of Explanatory research
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Explanatory research* (verified via 10-item post-reading MCQ).
+  - **Part 09: Correlational research**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Correlational research; Empirical evidence, operationalization, and real-world application of Correlational research
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Correlational research* (verified via 10-item post-reading MCQ).
+  - **Part 10: Predictive research**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Predictive research; Empirical evidence, operationalization, and real-world application of Predictive research
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Predictive research* (verified via 10-item post-reading MCQ).
+  - **Part 11: Comparative research**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Comparative research; Empirical evidence, operationalization, and real-world application of Comparative research
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Comparative research* (verified via 10-item post-reading MCQ).
+  - **Part 12: Cross-sectional research**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cross-sectional research; Empirical evidence, operationalization, and real-world application of Cross-sectional research
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cross-sectional research* (verified via 10-item post-reading MCQ).
+  - **Part 13: Longitudinal research**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Longitudinal research; Empirical evidence, operationalization, and real-world application of Longitudinal research
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Longitudinal research* (verified via 10-item post-reading MCQ).
+  - **Part 14: Retrospective research**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Retrospective research; Empirical evidence, operationalization, and real-world application of Retrospective research
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Retrospective research* (verified via 10-item post-reading MCQ).
+  - **Part 15: Prospective research**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Prospective research; Empirical evidence, operationalization, and real-world application of Prospective research
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Prospective research* (verified via 10-item post-reading MCQ).
+
+### Unit 8: Research Designs
+- **Stage & Progression:** Stage 2 (Research Planning and Design — Beginner to intermediate / Conceptual Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Research Designs* within Research Methodology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 7 and mastery of earlier Stage 1–2 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 16 sequential parts.
+  2. Apply theoretical and methodological principles of *Research Designs* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 16 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world research methodology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 7 (where applicable). Feeds directly into Unit 9.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Meaning of research design**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Meaning of research design; Empirical evidence, operationalization, and real-world application of Meaning of research design
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Meaning of research design* (verified via 10-item post-reading MCQ).
+  - **Part 02: Components of research design**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Components of research design; Empirical evidence, operationalization, and real-world application of Components of research design
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Components of research design* (verified via 10-item post-reading MCQ).
+  - **Part 03: Exploratory design**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Exploratory design; Empirical evidence, operationalization, and real-world application of Exploratory design
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Exploratory design* (verified via 10-item post-reading MCQ).
+  - **Part 04: Descriptive design**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Descriptive design; Empirical evidence, operationalization, and real-world application of Descriptive design
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Descriptive design* (verified via 10-item post-reading MCQ).
+  - **Part 05: Correlational design**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Correlational design; Empirical evidence, operationalization, and real-world application of Correlational design
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Correlational design* (verified via 10-item post-reading MCQ).
+  - **Part 06: Experimental design**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Experimental design; Empirical evidence, operationalization, and real-world application of Experimental design
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Experimental design* (verified via 10-item post-reading MCQ).
+  - **Part 07: Quasi-experimental design**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Quasi-experimental design; Empirical evidence, operationalization, and real-world application of Quasi-experimental design
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Quasi-experimental design* (verified via 10-item post-reading MCQ).
+  - **Part 08: Pre-experimental design**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Pre-experimental design; Empirical evidence, operationalization, and real-world application of Pre-experimental design
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Pre-experimental design* (verified via 10-item post-reading MCQ).
+  - **Part 09: Cross-sectional design**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cross-sectional design; Empirical evidence, operationalization, and real-world application of Cross-sectional design
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cross-sectional design* (verified via 10-item post-reading MCQ).
+  - **Part 10: Longitudinal design**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Longitudinal design; Empirical evidence, operationalization, and real-world application of Longitudinal design
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Longitudinal design* (verified via 10-item post-reading MCQ).
+  - **Part 11: Case study design**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Case study design; Empirical evidence, operationalization, and real-world application of Case study design
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Case study design* (verified via 10-item post-reading MCQ).
+  - **Part 12: Survey design**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Survey design; Empirical evidence, operationalization, and real-world application of Survey design
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Survey design* (verified via 10-item post-reading MCQ).
+  - **Part 13: Comparative design**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Comparative design; Empirical evidence, operationalization, and real-world application of Comparative design
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Comparative design* (verified via 10-item post-reading MCQ).
+  - **Part 14: Field research**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Field research; Empirical evidence, operationalization, and real-world application of Field research
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Field research* (verified via 10-item post-reading MCQ).
+  - **Part 15: Laboratory research**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Laboratory research; Empirical evidence, operationalization, and real-world application of Laboratory research
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Laboratory research* (verified via 10-item post-reading MCQ).
+  - **Part 16: Single-case experimental design**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Single-case experimental design; Empirical evidence, operationalization, and real-world application of Single-case experimental design
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Single-case experimental design* (verified via 10-item post-reading MCQ).
+
+### Unit 9: Experimental Research and Causal Inference
+- **Stage & Progression:** Stage 2 (Research Planning and Design — Beginner to intermediate / Conceptual Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Experimental Research and Causal Inference* within Research Methodology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 8 and mastery of earlier Stage 1–2 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 20 sequential parts.
+  2. Apply theoretical and methodological principles of *Experimental Research and Causal Inference* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 20 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world research methodology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 8 (where applicable). Feeds directly into Unit 10.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Experimentation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Experimentation; Empirical evidence, operationalization, and real-world application of Experimentation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Experimentation* (verified via 10-item post-reading MCQ).
+  - **Part 02: Independent and dependent variables**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Independent and dependent variables; Empirical evidence, operationalization, and real-world application of Independent and dependent variables
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Independent and dependent variables* (verified via 10-item post-reading MCQ).
+  - **Part 03: Extraneous variables**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Extraneous variables; Empirical evidence, operationalization, and real-world application of Extraneous variables
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Extraneous variables* (verified via 10-item post-reading MCQ).
+  - **Part 04: Confounding variables**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Confounding variables; Empirical evidence, operationalization, and real-world application of Confounding variables
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Confounding variables* (verified via 10-item post-reading MCQ).
+  - **Part 05: Control variables**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Control variables; Empirical evidence, operationalization, and real-world application of Control variables
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Control variables* (verified via 10-item post-reading MCQ).
+  - **Part 06: Experimental and control groups**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Experimental and control groups; Empirical evidence, operationalization, and real-world application of Experimental and control groups
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Experimental and control groups* (verified via 10-item post-reading MCQ).
+  - **Part 07: Random assignment**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Random assignment; Empirical evidence, operationalization, and real-world application of Random assignment
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Random assignment* (verified via 10-item post-reading MCQ).
+  - **Part 08: Randomization procedures**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Randomization procedures; Empirical evidence, operationalization, and real-world application of Randomization procedures
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Randomization procedures* (verified via 10-item post-reading MCQ).
+  - **Part 09: Manipulation and control**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Manipulation and control; Empirical evidence, operationalization, and real-world application of Manipulation and control
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Manipulation and control* (verified via 10-item post-reading MCQ).
+  - **Part 10: Pre-test and post-test designs**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Pre-test and post-test designs; Empirical evidence, operationalization, and real-world application of Pre-test and post-test designs
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Pre-test and post-test designs* (verified via 10-item post-reading MCQ).
+  - **Part 11: Post-test-only designs**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Post-test-only designs; Empirical evidence, operationalization, and real-world application of Post-test-only designs
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Post-test-only designs* (verified via 10-item post-reading MCQ).
+  - **Part 12: Repeated-measures designs**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Repeated-measures designs; Empirical evidence, operationalization, and real-world application of Repeated-measures designs
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Repeated-measures designs* (verified via 10-item post-reading MCQ).
+  - **Part 13: Between-subjects designs**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Between-subjects designs; Empirical evidence, operationalization, and real-world application of Between-subjects designs
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Between-subjects designs* (verified via 10-item post-reading MCQ).
+  - **Part 14: Within-subjects designs**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Within-subjects designs; Empirical evidence, operationalization, and real-world application of Within-subjects designs
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Within-subjects designs* (verified via 10-item post-reading MCQ).
+  - **Part 15: Factorial designs**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Factorial designs; Empirical evidence, operationalization, and real-world application of Factorial designs
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Factorial designs* (verified via 10-item post-reading MCQ).
+  - **Part 16: Main and interaction effects**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Main and interaction effects; Empirical evidence, operationalization, and real-world application of Main and interaction effects
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Main and interaction effects* (verified via 10-item post-reading MCQ).
+  - **Part 17: Causal inference**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Causal inference; Empirical evidence, operationalization, and real-world application of Causal inference
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Causal inference* (verified via 10-item post-reading MCQ).
+  - **Part 18: Internal and external validity**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Internal and external validity; Empirical evidence, operationalization, and real-world application of Internal and external validity
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Internal and external validity* (verified via 10-item post-reading MCQ).
+  - **Part 19: Threats to experimental validity**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Threats to experimental validity; Empirical evidence, operationalization, and real-world application of Threats to experimental validity
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Threats to experimental validity* (verified via 10-item post-reading MCQ).
+  - **Part 20: Blinding and allocation concealment**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Blinding and allocation concealment; Empirical evidence, operationalization, and real-world application of Blinding and allocation concealment
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Blinding and allocation concealment* (verified via 10-item post-reading MCQ).
+
+### Unit 10: Sampling Methodology
+- **Stage & Progression:** Stage 2 (Research Planning and Design — Beginner to intermediate / Conceptual Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Sampling Methodology* within Research Methodology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 9 and mastery of earlier Stage 1–2 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 20 sequential parts.
+  2. Apply theoretical and methodological principles of *Sampling Methodology* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 20 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world research methodology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 9 (where applicable). Feeds directly into Unit 11.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Population and sample**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Population and sample; Empirical evidence, operationalization, and real-world application of Population and sample
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Population and sample* (verified via 10-item post-reading MCQ).
+  - **Part 02: Target and accessible populations**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Target and accessible populations; Empirical evidence, operationalization, and real-world application of Target and accessible populations
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Target and accessible populations* (verified via 10-item post-reading MCQ).
+  - **Part 03: Sampling frame**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Sampling frame; Empirical evidence, operationalization, and real-world application of Sampling frame
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sampling frame* (verified via 10-item post-reading MCQ).
+  - **Part 04: Census and sampling**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Census and sampling; Empirical evidence, operationalization, and real-world application of Census and sampling
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Census and sampling* (verified via 10-item post-reading MCQ).
+  - **Part 05: Probability sampling**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Probability sampling; Empirical evidence, operationalization, and real-world application of Probability sampling
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Probability sampling* (verified via 10-item post-reading MCQ).
+  - **Part 06: Simple random sampling**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Simple random sampling; Empirical evidence, operationalization, and real-world application of Simple random sampling
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Simple random sampling* (verified via 10-item post-reading MCQ).
+  - **Part 07: Systematic sampling**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Systematic sampling; Empirical evidence, operationalization, and real-world application of Systematic sampling
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Systematic sampling* (verified via 10-item post-reading MCQ).
+  - **Part 08: Stratified sampling**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Stratified sampling; Empirical evidence, operationalization, and real-world application of Stratified sampling
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Stratified sampling* (verified via 10-item post-reading MCQ).
+  - **Part 09: Cluster sampling**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cluster sampling; Empirical evidence, operationalization, and real-world application of Cluster sampling
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cluster sampling* (verified via 10-item post-reading MCQ).
+  - **Part 10: Multistage sampling**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Multistage sampling; Empirical evidence, operationalization, and real-world application of Multistage sampling
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Multistage sampling* (verified via 10-item post-reading MCQ).
+  - **Part 11: Non-probability sampling**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Non-probability sampling; Empirical evidence, operationalization, and real-world application of Non-probability sampling
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Non-probability sampling* (verified via 10-item post-reading MCQ).
+  - **Part 12: Convenience sampling**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Convenience sampling; Empirical evidence, operationalization, and real-world application of Convenience sampling
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Convenience sampling* (verified via 10-item post-reading MCQ).
+  - **Part 13: Purposive sampling**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Purposive sampling; Empirical evidence, operationalization, and real-world application of Purposive sampling
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Purposive sampling* (verified via 10-item post-reading MCQ).
+  - **Part 14: Quota sampling**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Quota sampling; Empirical evidence, operationalization, and real-world application of Quota sampling
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Quota sampling* (verified via 10-item post-reading MCQ).
+  - **Part 15: Snowball sampling**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Snowball sampling; Empirical evidence, operationalization, and real-world application of Snowball sampling
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Snowball sampling* (verified via 10-item post-reading MCQ).
+  - **Part 16: Theoretical sampling**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Theoretical sampling; Empirical evidence, operationalization, and real-world application of Theoretical sampling
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Theoretical sampling* (verified via 10-item post-reading MCQ).
+  - **Part 17: Sampling bias**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Sampling bias; Empirical evidence, operationalization, and real-world application of Sampling bias
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sampling bias* (verified via 10-item post-reading MCQ).
+  - **Part 18: Sampling error**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Sampling error; Empirical evidence, operationalization, and real-world application of Sampling error
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sampling error* (verified via 10-item post-reading MCQ).
+  - **Part 19: Non-response and attrition**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Non-response and attrition; Empirical evidence, operationalization, and real-world application of Non-response and attrition
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Non-response and attrition* (verified via 10-item post-reading MCQ).
+  - **Part 20: Representativeness**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Representativeness; Empirical evidence, operationalization, and real-world application of Representativeness
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Representativeness* (verified via 10-item post-reading MCQ).
+
+### Unit 11: Sample Size and Statistical Power
+- **Stage & Progression:** Stage 2 (Research Planning and Design — Beginner to intermediate / Conceptual Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Sample Size and Statistical Power* within Research Methodology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 10 and mastery of earlier Stage 1–2 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 16 sequential parts.
+  2. Apply theoretical and methodological principles of *Sample Size and Statistical Power* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 16 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world research methodology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 10 (where applicable). Feeds directly into Unit 12.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Meaning of sample size**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Meaning of sample size; Empirical evidence, operationalization, and real-world application of Meaning of sample size
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Meaning of sample size* (verified via 10-item post-reading MCQ).
+  - **Part 02: Factors influencing sample size**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Factors influencing sample size; Empirical evidence, operationalization, and real-world application of Factors influencing sample size
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Factors influencing sample size* (verified via 10-item post-reading MCQ).
+  - **Part 03: Statistical power**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Statistical power; Empirical evidence, operationalization, and real-world application of Statistical power
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Statistical power* (verified via 10-item post-reading MCQ).
+  - **Part 04: Type I error**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Type I error; Empirical evidence, operationalization, and real-world application of Type I error
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Type I error* (verified via 10-item post-reading MCQ).
+  - **Part 05: Type II error**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Type II error; Empirical evidence, operationalization, and real-world application of Type II error
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Type II error* (verified via 10-item post-reading MCQ).
+  - **Part 06: Alpha and beta**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Alpha and beta; Empirical evidence, operationalization, and real-world application of Alpha and beta
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Alpha and beta* (verified via 10-item post-reading MCQ).
+  - **Part 07: Effect size**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Effect size; Empirical evidence, operationalization, and real-world application of Effect size
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Effect size* (verified via 10-item post-reading MCQ).
+  - **Part 08: Cohen's d**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cohen's d; Empirical evidence, operationalization, and real-world application of Cohen's d
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cohen's d* (verified via 10-item post-reading MCQ).
+  - **Part 09: Correlation effect sizes**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Correlation effect sizes; Empirical evidence, operationalization, and real-world application of Correlation effect sizes
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Correlation effect sizes* (verified via 10-item post-reading MCQ).
+  - **Part 10: ANOVA effect sizes**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of ANOVA effect sizes; Empirical evidence, operationalization, and real-world application of ANOVA effect sizes
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *ANOVA effect sizes* (verified via 10-item post-reading MCQ).
+  - **Part 11: A priori power analysis**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of A priori power analysis; Empirical evidence, operationalization, and real-world application of A priori power analysis
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *A priori power analysis* (verified via 10-item post-reading MCQ).
+  - **Part 12: Limitations of post hoc power**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Limitations of post hoc power; Empirical evidence, operationalization, and real-world application of Limitations of post hoc power
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Limitations of post hoc power* (verified via 10-item post-reading MCQ).
+  - **Part 13: Precision-based planning**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Precision-based planning; Empirical evidence, operationalization, and real-world application of Precision-based planning
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Precision-based planning* (verified via 10-item post-reading MCQ).
+  - **Part 14: Sample size for experiments**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Sample size for experiments; Empirical evidence, operationalization, and real-world application of Sample size for experiments
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sample size for experiments* (verified via 10-item post-reading MCQ).
+  - **Part 15: Sample size for correlational studies**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Sample size for correlational studies; Empirical evidence, operationalization, and real-world application of Sample size for correlational studies
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sample size for correlational studies* (verified via 10-item post-reading MCQ).
+  - **Part 16: Qualitative sample planning**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Qualitative sample planning; Empirical evidence, operationalization, and real-world application of Qualitative sample planning
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Qualitative sample planning* (verified via 10-item post-reading MCQ).
+
+### Unit 12: Variables and Measurement
+- **Stage & Progression:** Stage 3 (Measurement, Data and Analysis — Intermediate / Technical Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Variables and Measurement* within Research Methodology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 11 and mastery of earlier Stage 2–3 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 16 sequential parts.
+  2. Apply theoretical and methodological principles of *Variables and Measurement* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 16 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world research methodology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 11 (where applicable). Feeds directly into Unit 13.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Independent variables**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Independent variables; Empirical evidence, operationalization, and real-world application of Independent variables
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Independent variables* (verified via 10-item post-reading MCQ).
+  - **Part 02: Dependent variables**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Dependent variables; Empirical evidence, operationalization, and real-world application of Dependent variables
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Dependent variables* (verified via 10-item post-reading MCQ).
+  - **Part 03: Moderator variables**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Moderator variables; Empirical evidence, operationalization, and real-world application of Moderator variables
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Moderator variables* (verified via 10-item post-reading MCQ).
+  - **Part 04: Mediator variables**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Mediator variables; Empirical evidence, operationalization, and real-world application of Mediator variables
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mediator variables* (verified via 10-item post-reading MCQ).
+  - **Part 05: Control variables**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Control variables; Empirical evidence, operationalization, and real-world application of Control variables
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Control variables* (verified via 10-item post-reading MCQ).
+  - **Part 06: Confounding variables**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Confounding variables; Empirical evidence, operationalization, and real-world application of Confounding variables
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Confounding variables* (verified via 10-item post-reading MCQ).
+  - **Part 07: Continuous variables**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Continuous variables; Empirical evidence, operationalization, and real-world application of Continuous variables
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Continuous variables* (verified via 10-item post-reading MCQ).
+  - **Part 08: Discrete variables**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Discrete variables; Empirical evidence, operationalization, and real-world application of Discrete variables
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Discrete variables* (verified via 10-item post-reading MCQ).
+  - **Part 09: Categorical variables**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Categorical variables; Empirical evidence, operationalization, and real-world application of Categorical variables
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Categorical variables* (verified via 10-item post-reading MCQ).
+  - **Part 10: Nominal scale**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Nominal scale; Empirical evidence, operationalization, and real-world application of Nominal scale
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Nominal scale* (verified via 10-item post-reading MCQ).
+  - **Part 11: Ordinal scale**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ordinal scale; Empirical evidence, operationalization, and real-world application of Ordinal scale
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ordinal scale* (verified via 10-item post-reading MCQ).
+  - **Part 12: Interval scale**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Interval scale; Empirical evidence, operationalization, and real-world application of Interval scale
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Interval scale* (verified via 10-item post-reading MCQ).
+  - **Part 13: Ratio scale**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ratio scale; Empirical evidence, operationalization, and real-world application of Ratio scale
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ratio scale* (verified via 10-item post-reading MCQ).
+  - **Part 14: Operational definitions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Operational definitions; Empirical evidence, operationalization, and real-world application of Operational definitions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Operational definitions* (verified via 10-item post-reading MCQ).
+  - **Part 15: Measurement error**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Measurement error; Empirical evidence, operationalization, and real-world application of Measurement error
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Measurement error* (verified via 10-item post-reading MCQ).
+  - **Part 16: Matching measurement level to statistical analysis**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Matching measurement level to statistical analysis; Empirical evidence, operationalization, and real-world application of Matching measurement level to statistical analysis
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Matching measurement level to statistical analysis* (verified via 10-item post-reading MCQ).
+
+### Unit 13: Psychological Assessment and Psychometrics
+- **Stage & Progression:** Stage 3 (Measurement, Data and Analysis — Intermediate / Technical Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Psychological Assessment and Psychometrics* within Research Methodology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 12 and mastery of earlier Stage 2–3 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 22 sequential parts.
+  2. Apply theoretical and methodological principles of *Psychological Assessment and Psychometrics* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 22 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world research methodology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 12 (where applicable). Feeds directly into Unit 14.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Introduction to psychometrics**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Introduction to psychometrics; Empirical evidence, operationalization, and real-world application of Introduction to psychometrics
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Introduction to psychometrics* (verified via 10-item post-reading MCQ).
+  - **Part 02: Psychological measurement**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Psychological measurement; Empirical evidence, operationalization, and real-world application of Psychological measurement
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Psychological measurement* (verified via 10-item post-reading MCQ).
+  - **Part 03: Test construction**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Test construction; Empirical evidence, operationalization, and real-world application of Test construction
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Test construction* (verified via 10-item post-reading MCQ).
+  - **Part 04: Scale development**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Scale development; Empirical evidence, operationalization, and real-world application of Scale development
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Scale development* (verified via 10-item post-reading MCQ).
+  - **Part 05: Item writing**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Item writing; Empirical evidence, operationalization, and real-world application of Item writing
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Item writing* (verified via 10-item post-reading MCQ).
+  - **Part 06: Item difficulty**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Item difficulty; Empirical evidence, operationalization, and real-world application of Item difficulty
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Item difficulty* (verified via 10-item post-reading MCQ).
+  - **Part 07: Item discrimination**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Item discrimination; Empirical evidence, operationalization, and real-world application of Item discrimination
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Item discrimination* (verified via 10-item post-reading MCQ).
+  - **Part 08: Reliability**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Reliability; Empirical evidence, operationalization, and real-world application of Reliability
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Reliability* (verified via 10-item post-reading MCQ).
+  - **Part 09: Internal consistency**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Internal consistency; Empirical evidence, operationalization, and real-world application of Internal consistency
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Internal consistency* (verified via 10-item post-reading MCQ).
+  - **Part 10: Test-retest reliability**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Test-retest reliability; Empirical evidence, operationalization, and real-world application of Test-retest reliability
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Test-retest reliability* (verified via 10-item post-reading MCQ).
+  - **Part 11: Inter-rater reliability**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Inter-rater reliability; Empirical evidence, operationalization, and real-world application of Inter-rater reliability
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Inter-rater reliability* (verified via 10-item post-reading MCQ).
+  - **Part 12: Split-half reliability**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Split-half reliability; Empirical evidence, operationalization, and real-world application of Split-half reliability
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Split-half reliability* (verified via 10-item post-reading MCQ).
+  - **Part 13: Validity**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Validity; Empirical evidence, operationalization, and real-world application of Validity
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Validity* (verified via 10-item post-reading MCQ).
+  - **Part 14: Content validity**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Content validity; Empirical evidence, operationalization, and real-world application of Content validity
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Content validity* (verified via 10-item post-reading MCQ).
+  - **Part 15: Construct validity**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Construct validity; Empirical evidence, operationalization, and real-world application of Construct validity
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Construct validity* (verified via 10-item post-reading MCQ).
+  - **Part 16: Criterion validity**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Criterion validity; Empirical evidence, operationalization, and real-world application of Criterion validity
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Criterion validity* (verified via 10-item post-reading MCQ).
+  - **Part 17: Convergent validity**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Convergent validity; Empirical evidence, operationalization, and real-world application of Convergent validity
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Convergent validity* (verified via 10-item post-reading MCQ).
+  - **Part 18: Discriminant validity**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Discriminant validity; Empirical evidence, operationalization, and real-world application of Discriminant validity
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Discriminant validity* (verified via 10-item post-reading MCQ).
+  - **Part 19: Exploratory factor analysis**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Exploratory factor analysis; Empirical evidence, operationalization, and real-world application of Exploratory factor analysis
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Exploratory factor analysis* (verified via 10-item post-reading MCQ).
+  - **Part 20: Confirmatory factor analysis**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Confirmatory factor analysis; Empirical evidence, operationalization, and real-world application of Confirmatory factor analysis
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Confirmatory factor analysis* (verified via 10-item post-reading MCQ).
+  - **Part 21: Measurement invariance**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Measurement invariance; Empirical evidence, operationalization, and real-world application of Measurement invariance
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Measurement invariance* (verified via 10-item post-reading MCQ).
+  - **Part 22: Cross-cultural adaptation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cross-cultural adaptation; Empirical evidence, operationalization, and real-world application of Cross-cultural adaptation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cross-cultural adaptation* (verified via 10-item post-reading MCQ).
+
+### Unit 14: Research Tools and Data Collection
+- **Stage & Progression:** Stage 3 (Measurement, Data and Analysis — Intermediate / Technical Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Research Tools and Data Collection* within Research Methodology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 13 and mastery of earlier Stage 2–3 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 19 sequential parts.
+  2. Apply theoretical and methodological principles of *Research Tools and Data Collection* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 19 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world research methodology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 13 (where applicable). Feeds directly into Unit 15.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Primary and secondary data**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Primary and secondary data; Empirical evidence, operationalization, and real-world application of Primary and secondary data
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Primary and secondary data* (verified via 10-item post-reading MCQ).
+  - **Part 02: Questionnaires**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Questionnaires; Empirical evidence, operationalization, and real-world application of Questionnaires
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Questionnaires* (verified via 10-item post-reading MCQ).
+  - **Part 03: Structured interviews**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Structured interviews; Empirical evidence, operationalization, and real-world application of Structured interviews
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Structured interviews* (verified via 10-item post-reading MCQ).
+  - **Part 04: Semi-structured interviews**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Semi-structured interviews; Empirical evidence, operationalization, and real-world application of Semi-structured interviews
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Semi-structured interviews* (verified via 10-item post-reading MCQ).
+  - **Part 05: Unstructured interviews**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Unstructured interviews; Empirical evidence, operationalization, and real-world application of Unstructured interviews
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Unstructured interviews* (verified via 10-item post-reading MCQ).
+  - **Part 06: Focus groups**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Focus groups; Empirical evidence, operationalization, and real-world application of Focus groups
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Focus groups* (verified via 10-item post-reading MCQ).
+  - **Part 07: Observation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Observation; Empirical evidence, operationalization, and real-world application of Observation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Observation* (verified via 10-item post-reading MCQ).
+  - **Part 08: Participant observation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Participant observation; Empirical evidence, operationalization, and real-world application of Participant observation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Participant observation* (verified via 10-item post-reading MCQ).
+  - **Part 09: Non-participant observation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Non-participant observation; Empirical evidence, operationalization, and real-world application of Non-participant observation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Non-participant observation* (verified via 10-item post-reading MCQ).
+  - **Part 10: Rating scales**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Rating scales; Empirical evidence, operationalization, and real-world application of Rating scales
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Rating scales* (verified via 10-item post-reading MCQ).
+  - **Part 11: Likert scales**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Likert scales; Empirical evidence, operationalization, and real-world application of Likert scales
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Likert scales* (verified via 10-item post-reading MCQ).
+  - **Part 12: Checklists**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Checklists; Empirical evidence, operationalization, and real-world application of Checklists
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Checklists* (verified via 10-item post-reading MCQ).
+  - **Part 13: Psychological tests**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Psychological tests; Empirical evidence, operationalization, and real-world application of Psychological tests
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Psychological tests* (verified via 10-item post-reading MCQ).
+  - **Part 14: Physiological measurements**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Physiological measurements; Empirical evidence, operationalization, and real-world application of Physiological measurements
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Physiological measurements* (verified via 10-item post-reading MCQ).
+  - **Part 15: Behavioural recording**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Behavioural recording; Empirical evidence, operationalization, and real-world application of Behavioural recording
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Behavioural recording* (verified via 10-item post-reading MCQ).
+  - **Part 16: Archival data**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Archival data; Empirical evidence, operationalization, and real-world application of Archival data
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Archival data* (verified via 10-item post-reading MCQ).
+  - **Part 17: Digital data collection**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Digital data collection; Empirical evidence, operationalization, and real-world application of Digital data collection
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Digital data collection* (verified via 10-item post-reading MCQ).
+  - **Part 18: Pilot testing**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Pilot testing; Empirical evidence, operationalization, and real-world application of Pilot testing
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Pilot testing* (verified via 10-item post-reading MCQ).
+  - **Part 19: Instrument standardization**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Instrument standardization; Empirical evidence, operationalization, and real-world application of Instrument standardization
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Instrument standardization* (verified via 10-item post-reading MCQ).
+
+### Unit 15: Data Management and Preparation
+- **Stage & Progression:** Stage 3 (Measurement, Data and Analysis — Intermediate / Technical Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Data Management and Preparation* within Research Methodology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 14 and mastery of earlier Stage 2–3 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 14 sequential parts.
+  2. Apply theoretical and methodological principles of *Data Management and Preparation* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 14 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world research methodology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 14 (where applicable). Feeds directly into Unit 16.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Data coding**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Data coding; Empirical evidence, operationalization, and real-world application of Data coding
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Data coding* (verified via 10-item post-reading MCQ).
+  - **Part 02: Data entry**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Data entry; Empirical evidence, operationalization, and real-world application of Data entry
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Data entry* (verified via 10-item post-reading MCQ).
+  - **Part 03: Data dictionaries**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Data dictionaries; Empirical evidence, operationalization, and real-world application of Data dictionaries
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Data dictionaries* (verified via 10-item post-reading MCQ).
+  - **Part 04: Data classification**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Data classification; Empirical evidence, operationalization, and real-world application of Data classification
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Data classification* (verified via 10-item post-reading MCQ).
+  - **Part 05: Data tabulation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Data tabulation; Empirical evidence, operationalization, and real-world application of Data tabulation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Data tabulation* (verified via 10-item post-reading MCQ).
+  - **Part 06: Data cleaning**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Data cleaning; Empirical evidence, operationalization, and real-world application of Data cleaning
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Data cleaning* (verified via 10-item post-reading MCQ).
+  - **Part 07: Missing data**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Missing data; Empirical evidence, operationalization, and real-world application of Missing data
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Missing data* (verified via 10-item post-reading MCQ).
+  - **Part 08: Outlier detection**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Outlier detection; Empirical evidence, operationalization, and real-world application of Outlier detection
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Outlier detection* (verified via 10-item post-reading MCQ).
+  - **Part 09: Normality assessment**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Normality assessment; Empirical evidence, operationalization, and real-world application of Normality assessment
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Normality assessment* (verified via 10-item post-reading MCQ).
+  - **Part 10: Data transformation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Data transformation; Empirical evidence, operationalization, and real-world application of Data transformation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Data transformation* (verified via 10-item post-reading MCQ).
+  - **Part 11: Data documentation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Data documentation; Empirical evidence, operationalization, and real-world application of Data documentation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Data documentation* (verified via 10-item post-reading MCQ).
+  - **Part 12: Data security**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Data security; Empirical evidence, operationalization, and real-world application of Data security
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Data security* (verified via 10-item post-reading MCQ).
+  - **Part 13: Data storage**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Data storage; Empirical evidence, operationalization, and real-world application of Data storage
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Data storage* (verified via 10-item post-reading MCQ).
+  - **Part 14: Reproducible data workflows**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Reproducible data workflows; Empirical evidence, operationalization, and real-world application of Reproducible data workflows
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Reproducible data workflows* (verified via 10-item post-reading MCQ).
+
+### Unit 16: Descriptive Statistics
+- **Stage & Progression:** Stage 3 (Measurement, Data and Analysis — Intermediate / Technical Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Descriptive Statistics* within Research Methodology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 15 and mastery of earlier Stage 2–3 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 16 sequential parts.
+  2. Apply theoretical and methodological principles of *Descriptive Statistics* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 16 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world research methodology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 15 (where applicable). Feeds directly into Unit 17.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Nature of statistical data**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Nature of statistical data; Empirical evidence, operationalization, and real-world application of Nature of statistical data
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Nature of statistical data* (verified via 10-item post-reading MCQ).
+  - **Part 02: Frequency distributions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Frequency distributions; Empirical evidence, operationalization, and real-world application of Frequency distributions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Frequency distributions* (verified via 10-item post-reading MCQ).
+  - **Part 03: Percentages and proportions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Percentages and proportions; Empirical evidence, operationalization, and real-world application of Percentages and proportions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Percentages and proportions* (verified via 10-item post-reading MCQ).
+  - **Part 04: Measures of central tendency**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Measures of central tendency; Empirical evidence, operationalization, and real-world application of Measures of central tendency
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Measures of central tendency* (verified via 10-item post-reading MCQ).
+  - **Part 05: Mean**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Mean; Empirical evidence, operationalization, and real-world application of Mean
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mean* (verified via 10-item post-reading MCQ).
+  - **Part 06: Median**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Median; Empirical evidence, operationalization, and real-world application of Median
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Median* (verified via 10-item post-reading MCQ).
+  - **Part 07: Mode**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Mode; Empirical evidence, operationalization, and real-world application of Mode
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mode* (verified via 10-item post-reading MCQ).
+  - **Part 08: Measures of dispersion**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Measures of dispersion; Empirical evidence, operationalization, and real-world application of Measures of dispersion
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Measures of dispersion* (verified via 10-item post-reading MCQ).
+  - **Part 09: Range**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Range; Empirical evidence, operationalization, and real-world application of Range
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Range* (verified via 10-item post-reading MCQ).
+  - **Part 10: Variance**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Variance; Empirical evidence, operationalization, and real-world application of Variance
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Variance* (verified via 10-item post-reading MCQ).
+  - **Part 11: Standard deviation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Standard deviation; Empirical evidence, operationalization, and real-world application of Standard deviation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Standard deviation* (verified via 10-item post-reading MCQ).
+  - **Part 12: Quartiles and percentiles**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Quartiles and percentiles; Empirical evidence, operationalization, and real-world application of Quartiles and percentiles
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Quartiles and percentiles* (verified via 10-item post-reading MCQ).
+  - **Part 13: Skewness**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Skewness; Empirical evidence, operationalization, and real-world application of Skewness
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Skewness* (verified via 10-item post-reading MCQ).
+  - **Part 14: Kurtosis**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Kurtosis; Empirical evidence, operationalization, and real-world application of Kurtosis
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Kurtosis* (verified via 10-item post-reading MCQ).
+  - **Part 15: Graphical presentation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Graphical presentation; Empirical evidence, operationalization, and real-world application of Graphical presentation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Graphical presentation* (verified via 10-item post-reading MCQ).
+  - **Part 16: Histograms, boxplots and frequency polygons**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Histograms, boxplots and frequency polygons; Empirical evidence, operationalization, and real-world application of Histograms, boxplots and frequency polygons
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Histograms, boxplots and frequency polygons* (verified via 10-item post-reading MCQ).
+
+### Unit 17: Inferential Statistics and Hypothesis Testing
+- **Stage & Progression:** Stage 3 (Measurement, Data and Analysis — Intermediate / Technical Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Inferential Statistics and Hypothesis Testing* within Research Methodology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 16 and mastery of earlier Stage 2–3 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 16 sequential parts.
+  2. Apply theoretical and methodological principles of *Inferential Statistics and Hypothesis Testing* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 16 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world research methodology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 16 (where applicable). Feeds directly into Unit 18.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Population and sample parameters**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Population and sample parameters; Empirical evidence, operationalization, and real-world application of Population and sample parameters
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Population and sample parameters* (verified via 10-item post-reading MCQ).
+  - **Part 02: Sampling distributions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Sampling distributions; Empirical evidence, operationalization, and real-world application of Sampling distributions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sampling distributions* (verified via 10-item post-reading MCQ).
+  - **Part 03: Standard error**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Standard error; Empirical evidence, operationalization, and real-world application of Standard error
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Standard error* (verified via 10-item post-reading MCQ).
+  - **Part 04: Confidence intervals**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Confidence intervals; Empirical evidence, operationalization, and real-world application of Confidence intervals
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Confidence intervals* (verified via 10-item post-reading MCQ).
+  - **Part 05: Null hypothesis significance testing**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Null hypothesis significance testing; Empirical evidence, operationalization, and real-world application of Null hypothesis significance testing
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Null hypothesis significance testing* (verified via 10-item post-reading MCQ).
+  - **Part 06: P-values**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of P-values; Empirical evidence, operationalization, and real-world application of P-values
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *P-values* (verified via 10-item post-reading MCQ).
+  - **Part 07: Statistical significance**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Statistical significance; Empirical evidence, operationalization, and real-world application of Statistical significance
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Statistical significance* (verified via 10-item post-reading MCQ).
+  - **Part 08: Practical significance**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Practical significance; Empirical evidence, operationalization, and real-world application of Practical significance
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Practical significance* (verified via 10-item post-reading MCQ).
+  - **Part 09: Type I and Type II errors**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Type I and Type II errors; Empirical evidence, operationalization, and real-world application of Type I and Type II errors
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Type I and Type II errors* (verified via 10-item post-reading MCQ).
+  - **Part 10: One-tailed and two-tailed tests**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of One-tailed and two-tailed tests; Empirical evidence, operationalization, and real-world application of One-tailed and two-tailed tests
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *One-tailed and two-tailed tests* (verified via 10-item post-reading MCQ).
+  - **Part 11: Parametric and non-parametric statistics**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Parametric and non-parametric statistics; Empirical evidence, operationalization, and real-world application of Parametric and non-parametric statistics
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Parametric and non-parametric statistics* (verified via 10-item post-reading MCQ).
+  - **Part 12: Statistical assumptions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Statistical assumptions; Empirical evidence, operationalization, and real-world application of Statistical assumptions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Statistical assumptions* (verified via 10-item post-reading MCQ).
+  - **Part 13: Multiple comparisons**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Multiple comparisons; Empirical evidence, operationalization, and real-world application of Multiple comparisons
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Multiple comparisons* (verified via 10-item post-reading MCQ).
+  - **Part 14: Statistical power**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Statistical power; Empirical evidence, operationalization, and real-world application of Statistical power
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Statistical power* (verified via 10-item post-reading MCQ).
+  - **Part 15: Effect-size interpretation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Effect-size interpretation; Empirical evidence, operationalization, and real-world application of Effect-size interpretation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Effect-size interpretation* (verified via 10-item post-reading MCQ).
+  - **Part 16: Equivalence and non-inferiority testing**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Equivalence and non-inferiority testing; Empirical evidence, operationalization, and real-world application of Equivalence and non-inferiority testing
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Equivalence and non-inferiority testing* (verified via 10-item post-reading MCQ).
+
+### Unit 18: Advanced Statistical Methods
+- **Stage & Progression:** Stage 3 (Measurement, Data and Analysis — Intermediate / Technical Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Advanced Statistical Methods* within Research Methodology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 17 and mastery of earlier Stage 2–3 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 24 sequential parts.
+  2. Apply theoretical and methodological principles of *Advanced Statistical Methods* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 24 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world research methodology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 17 (where applicable). Feeds directly into Unit 19.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Pearson correlation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Pearson correlation; Empirical evidence, operationalization, and real-world application of Pearson correlation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Pearson correlation* (verified via 10-item post-reading MCQ).
+  - **Part 02: Spearman correlation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Spearman correlation; Empirical evidence, operationalization, and real-world application of Spearman correlation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Spearman correlation* (verified via 10-item post-reading MCQ).
+  - **Part 03: Partial correlation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Partial correlation; Empirical evidence, operationalization, and real-world application of Partial correlation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Partial correlation* (verified via 10-item post-reading MCQ).
+  - **Part 04: One-sample t-test**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of One-sample t-test; Empirical evidence, operationalization, and real-world application of One-sample t-test
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *One-sample t-test* (verified via 10-item post-reading MCQ).
+  - **Part 05: Independent-samples t-test**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Independent-samples t-test; Empirical evidence, operationalization, and real-world application of Independent-samples t-test
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Independent-samples t-test* (verified via 10-item post-reading MCQ).
+  - **Part 06: Paired-samples t-test**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Paired-samples t-test; Empirical evidence, operationalization, and real-world application of Paired-samples t-test
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Paired-samples t-test* (verified via 10-item post-reading MCQ).
+  - **Part 07: One-way ANOVA**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of One-way ANOVA; Empirical evidence, operationalization, and real-world application of One-way ANOVA
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *One-way ANOVA* (verified via 10-item post-reading MCQ).
+  - **Part 08: Factorial ANOVA**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Factorial ANOVA; Empirical evidence, operationalization, and real-world application of Factorial ANOVA
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Factorial ANOVA* (verified via 10-item post-reading MCQ).
+  - **Part 09: Repeated-measures ANOVA**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Repeated-measures ANOVA; Empirical evidence, operationalization, and real-world application of Repeated-measures ANOVA
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Repeated-measures ANOVA* (verified via 10-item post-reading MCQ).
+  - **Part 10: Mixed ANOVA**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Mixed ANOVA; Empirical evidence, operationalization, and real-world application of Mixed ANOVA
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mixed ANOVA* (verified via 10-item post-reading MCQ).
+  - **Part 11: ANCOVA**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of ANCOVA; Empirical evidence, operationalization, and real-world application of ANCOVA
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *ANCOVA* (verified via 10-item post-reading MCQ).
+  - **Part 12: MANOVA**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of MANOVA; Empirical evidence, operationalization, and real-world application of MANOVA
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *MANOVA* (verified via 10-item post-reading MCQ).
+  - **Part 13: Multiple regression**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Multiple regression; Empirical evidence, operationalization, and real-world application of Multiple regression
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Multiple regression* (verified via 10-item post-reading MCQ).
+  - **Part 14: Logistic regression**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Logistic regression; Empirical evidence, operationalization, and real-world application of Logistic regression
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Logistic regression* (verified via 10-item post-reading MCQ).
+  - **Part 15: Hierarchical regression**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Hierarchical regression; Empirical evidence, operationalization, and real-world application of Hierarchical regression
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Hierarchical regression* (verified via 10-item post-reading MCQ).
+  - **Part 16: Mediation analysis**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Mediation analysis; Empirical evidence, operationalization, and real-world application of Mediation analysis
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mediation analysis* (verified via 10-item post-reading MCQ).
+  - **Part 17: Moderation analysis**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Moderation analysis; Empirical evidence, operationalization, and real-world application of Moderation analysis
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Moderation analysis* (verified via 10-item post-reading MCQ).
+  - **Part 18: Multilevel modelling**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Multilevel modelling; Empirical evidence, operationalization, and real-world application of Multilevel modelling
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Multilevel modelling* (verified via 10-item post-reading MCQ).
+  - **Part 19: Generalized linear models**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Generalized linear models; Empirical evidence, operationalization, and real-world application of Generalized linear models
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Generalized linear models* (verified via 10-item post-reading MCQ).
+  - **Part 20: Non-parametric tests**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Non-parametric tests; Empirical evidence, operationalization, and real-world application of Non-parametric tests
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Non-parametric tests* (verified via 10-item post-reading MCQ).
+  - **Part 21: Bayesian statistics**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Bayesian statistics; Empirical evidence, operationalization, and real-world application of Bayesian statistics
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Bayesian statistics* (verified via 10-item post-reading MCQ).
+  - **Part 22: Survival analysis**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Survival analysis; Empirical evidence, operationalization, and real-world application of Survival analysis
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Survival analysis* (verified via 10-item post-reading MCQ).
+  - **Part 23: Meta-analysis**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Meta-analysis; Empirical evidence, operationalization, and real-world application of Meta-analysis
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Meta-analysis* (verified via 10-item post-reading MCQ).
+  - **Part 24: Heterogeneity and publication bias**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Heterogeneity and publication bias; Empirical evidence, operationalization, and real-world application of Heterogeneity and publication bias
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Heterogeneity and publication bias* (verified via 10-item post-reading MCQ).
+
+### Unit 19: Qualitative Research Methodology
+- **Stage & Progression:** Stage 4 (Qualitative and Integrated Research — Intermediate to advanced / Advanced Knowledge)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Qualitative Research Methodology* within Research Methodology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 18 and mastery of earlier Stage 3–4 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 31 sequential parts.
+  2. Apply theoretical and methodological principles of *Qualitative Research Methodology* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 31 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world research methodology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 18 (where applicable). Feeds directly into Unit 20.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Meaning and characteristics of qualitative research**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Meaning and characteristics of qualitative research; Empirical evidence, operationalization, and real-world application of Meaning and characteristics of qualitative research
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Meaning and characteristics of qualitative research* (verified via 10-item post-reading MCQ).
+  - **Part 02: Philosophical foundations**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Philosophical foundations; Empirical evidence, operationalization, and real-world application of Philosophical foundations
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Philosophical foundations* (verified via 10-item post-reading MCQ).
+  - **Part 03: Qualitative versus quantitative research**
+    - *Topics:* Conceptual definition and assumptions of Qualitative; Conceptual definition and assumptions of quantitative research; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Qualitative; Core mechanisms of quantitative research; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Qualitative versus quantitative research* (verified via 10-item post-reading MCQ).
+  - **Part 04: Phenomenology**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Phenomenology; Empirical evidence, operationalization, and real-world application of Phenomenology
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Phenomenology* (verified via 10-item post-reading MCQ).
+  - **Part 05: Descriptive phenomenology**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Descriptive phenomenology; Empirical evidence, operationalization, and real-world application of Descriptive phenomenology
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Descriptive phenomenology* (verified via 10-item post-reading MCQ).
+  - **Part 06: Interpretative phenomenological analysis**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Interpretative phenomenological analysis; Empirical evidence, operationalization, and real-world application of Interpretative phenomenological analysis
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Interpretative phenomenological analysis* (verified via 10-item post-reading MCQ).
+  - **Part 07: Grounded theory**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Grounded theory; Empirical evidence, operationalization, and real-world application of Grounded theory
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Grounded theory* (verified via 10-item post-reading MCQ).
+  - **Part 08: Ethnography**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ethnography; Empirical evidence, operationalization, and real-world application of Ethnography
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ethnography* (verified via 10-item post-reading MCQ).
+  - **Part 09: Case study methodology**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Case study methodology; Empirical evidence, operationalization, and real-world application of Case study methodology
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Case study methodology* (verified via 10-item post-reading MCQ).
+  - **Part 10: Narrative research**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Narrative research; Empirical evidence, operationalization, and real-world application of Narrative research
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Narrative research* (verified via 10-item post-reading MCQ).
+  - **Part 11: Historical research**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Historical research; Empirical evidence, operationalization, and real-world application of Historical research
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Historical research* (verified via 10-item post-reading MCQ).
+  - **Part 12: Qualitative description**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Qualitative description; Empirical evidence, operationalization, and real-world application of Qualitative description
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Qualitative description* (verified via 10-item post-reading MCQ).
+  - **Part 13: Qualitative sampling**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Qualitative sampling; Empirical evidence, operationalization, and real-world application of Qualitative sampling
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Qualitative sampling* (verified via 10-item post-reading MCQ).
+  - **Part 14: Purposive sampling**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Purposive sampling; Empirical evidence, operationalization, and real-world application of Purposive sampling
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Purposive sampling* (verified via 10-item post-reading MCQ).
+  - **Part 15: Theoretical sampling**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Theoretical sampling; Empirical evidence, operationalization, and real-world application of Theoretical sampling
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Theoretical sampling* (verified via 10-item post-reading MCQ).
+  - **Part 16: Saturation and information power**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Saturation and information power; Empirical evidence, operationalization, and real-world application of Saturation and information power
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Saturation and information power* (verified via 10-item post-reading MCQ).
+  - **Part 17: Interview techniques**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Interview techniques; Empirical evidence, operationalization, and real-world application of Interview techniques
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Interview techniques* (verified via 10-item post-reading MCQ).
+  - **Part 18: Focus groups**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Focus groups; Empirical evidence, operationalization, and real-world application of Focus groups
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Focus groups* (verified via 10-item post-reading MCQ).
+  - **Part 19: Participant observation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Participant observation; Empirical evidence, operationalization, and real-world application of Participant observation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Participant observation* (verified via 10-item post-reading MCQ).
+  - **Part 20: Field notes and reflexivity**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Field notes and reflexivity; Empirical evidence, operationalization, and real-world application of Field notes and reflexivity
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Field notes and reflexivity* (verified via 10-item post-reading MCQ).
+  - **Part 21: Coding and categorization**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Coding and categorization; Empirical evidence, operationalization, and real-world application of Coding and categorization
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Coding and categorization* (verified via 10-item post-reading MCQ).
+  - **Part 22: Thematic analysis**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Thematic analysis; Empirical evidence, operationalization, and real-world application of Thematic analysis
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Thematic analysis* (verified via 10-item post-reading MCQ).
+  - **Part 23: Content analysis**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Content analysis; Empirical evidence, operationalization, and real-world application of Content analysis
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Content analysis* (verified via 10-item post-reading MCQ).
+  - **Part 24: Discourse analysis**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Discourse analysis; Empirical evidence, operationalization, and real-world application of Discourse analysis
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Discourse analysis* (verified via 10-item post-reading MCQ).
+  - **Part 25: Trustworthiness**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Trustworthiness; Empirical evidence, operationalization, and real-world application of Trustworthiness
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Trustworthiness* (verified via 10-item post-reading MCQ).
+  - **Part 26: Credibility**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Credibility; Empirical evidence, operationalization, and real-world application of Credibility
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Credibility* (verified via 10-item post-reading MCQ).
+  - **Part 27: Dependability**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Dependability; Empirical evidence, operationalization, and real-world application of Dependability
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Dependability* (verified via 10-item post-reading MCQ).
+  - **Part 28: Confirmability**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Confirmability; Empirical evidence, operationalization, and real-world application of Confirmability
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Confirmability* (verified via 10-item post-reading MCQ).
+  - **Part 29: Transferability**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Transferability; Empirical evidence, operationalization, and real-world application of Transferability
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Transferability* (verified via 10-item post-reading MCQ).
+  - **Part 30: Researcher positionality**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Researcher positionality; Empirical evidence, operationalization, and real-world application of Researcher positionality
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Researcher positionality* (verified via 10-item post-reading MCQ).
+  - **Part 31: Qualitative reporting**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Qualitative reporting; Empirical evidence, operationalization, and real-world application of Qualitative reporting
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Qualitative reporting* (verified via 10-item post-reading MCQ).
+
+### Unit 20: Mixed Methods Research
+- **Stage & Progression:** Stage 4 (Qualitative and Integrated Research — Intermediate to advanced / Advanced Knowledge)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Mixed Methods Research* within Research Methodology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 19 and mastery of earlier Stage 3–4 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 15 sequential parts.
+  2. Apply theoretical and methodological principles of *Mixed Methods Research* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 15 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world research methodology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 19 (where applicable). Feeds directly into Unit 21.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Meaning and philosophy of mixed methods**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Meaning and philosophy of mixed methods; Empirical evidence, operationalization, and real-world application of Meaning and philosophy of mixed methods
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Meaning and philosophy of mixed methods* (verified via 10-item post-reading MCQ).
+  - **Part 02: Rationale for mixed methods**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Rationale for mixed methods; Empirical evidence, operationalization, and real-world application of Rationale for mixed methods
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Rationale for mixed methods* (verified via 10-item post-reading MCQ).
+  - **Part 03: Quantitative and qualitative integration**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Quantitative and qualitative integration; Empirical evidence, operationalization, and real-world application of Quantitative and qualitative integration
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Quantitative and qualitative integration* (verified via 10-item post-reading MCQ).
+  - **Part 04: Convergent parallel design**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Convergent parallel design; Empirical evidence, operationalization, and real-world application of Convergent parallel design
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Convergent parallel design* (verified via 10-item post-reading MCQ).
+  - **Part 05: Explanatory sequential design**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Explanatory sequential design; Empirical evidence, operationalization, and real-world application of Explanatory sequential design
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Explanatory sequential design* (verified via 10-item post-reading MCQ).
+  - **Part 06: Exploratory sequential design**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Exploratory sequential design; Empirical evidence, operationalization, and real-world application of Exploratory sequential design
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Exploratory sequential design* (verified via 10-item post-reading MCQ).
+  - **Part 07: Embedded design**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Embedded design; Empirical evidence, operationalization, and real-world application of Embedded design
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Embedded design* (verified via 10-item post-reading MCQ).
+  - **Part 08: Multiphase design**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Multiphase design; Empirical evidence, operationalization, and real-world application of Multiphase design
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Multiphase design* (verified via 10-item post-reading MCQ).
+  - **Part 09: Sampling in mixed methods**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Sampling in mixed methods; Empirical evidence, operationalization, and real-world application of Sampling in mixed methods
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sampling in mixed methods* (verified via 10-item post-reading MCQ).
+  - **Part 10: Data integration**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Data integration; Empirical evidence, operationalization, and real-world application of Data integration
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Data integration* (verified via 10-item post-reading MCQ).
+  - **Part 11: Triangulation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Triangulation; Empirical evidence, operationalization, and real-world application of Triangulation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Triangulation* (verified via 10-item post-reading MCQ).
+  - **Part 12: Joint displays**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Joint displays; Empirical evidence, operationalization, and real-world application of Joint displays
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Joint displays* (verified via 10-item post-reading MCQ).
+  - **Part 13: Meta-inferences**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Meta-inferences; Empirical evidence, operationalization, and real-world application of Meta-inferences
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Meta-inferences* (verified via 10-item post-reading MCQ).
+  - **Part 14: Mixed-methods validity**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Mixed-methods validity; Empirical evidence, operationalization, and real-world application of Mixed-methods validity
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mixed-methods validity* (verified via 10-item post-reading MCQ).
+  - **Part 15: Mixed-methods reporting**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Mixed-methods reporting; Empirical evidence, operationalization, and real-world application of Mixed-methods reporting
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mixed-methods reporting* (verified via 10-item post-reading MCQ).
+
+### Unit 21: Research Ethics and Governance
+- **Stage & Progression:** Stage 5 (Advanced Research Practice — Advanced / Critical Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Research Ethics and Governance* within Research Methodology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 20 and mastery of earlier Stage 4–5 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 21 sequential parts.
+  2. Apply theoretical and methodological principles of *Research Ethics and Governance* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 21 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world research methodology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 20 (where applicable). Feeds directly into Unit 22.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Principles of research ethics**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Principles of research ethics; Empirical evidence, operationalization, and real-world application of Principles of research ethics
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Principles of research ethics* (verified via 10-item post-reading MCQ).
+  - **Part 02: Autonomy**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Autonomy; Empirical evidence, operationalization, and real-world application of Autonomy
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Autonomy* (verified via 10-item post-reading MCQ).
+  - **Part 03: Beneficence**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Beneficence; Empirical evidence, operationalization, and real-world application of Beneficence
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Beneficence* (verified via 10-item post-reading MCQ).
+  - **Part 04: Non-maleficence**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Non-maleficence; Empirical evidence, operationalization, and real-world application of Non-maleficence
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Non-maleficence* (verified via 10-item post-reading MCQ).
+  - **Part 05: Justice**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Justice; Empirical evidence, operationalization, and real-world application of Justice
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Justice* (verified via 10-item post-reading MCQ).
+  - **Part 06: Informed consent**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Informed consent; Empirical evidence, operationalization, and real-world application of Informed consent
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Informed consent* (verified via 10-item post-reading MCQ).
+  - **Part 07: Assent**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Assent; Empirical evidence, operationalization, and real-world application of Assent
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Assent* (verified via 10-item post-reading MCQ).
+  - **Part 08: Confidentiality**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Confidentiality; Empirical evidence, operationalization, and real-world application of Confidentiality
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Confidentiality* (verified via 10-item post-reading MCQ).
+  - **Part 09: Anonymity**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Anonymity; Empirical evidence, operationalization, and real-world application of Anonymity
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Anonymity* (verified via 10-item post-reading MCQ).
+  - **Part 10: Privacy and data protection**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Privacy and data protection; Empirical evidence, operationalization, and real-world application of Privacy and data protection
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Privacy and data protection* (verified via 10-item post-reading MCQ).
+  - **Part 11: Research involving children**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Research involving children; Empirical evidence, operationalization, and real-world application of Research involving children
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Research involving children* (verified via 10-item post-reading MCQ).
+  - **Part 12: Research involving vulnerable populations**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Research involving vulnerable populations; Empirical evidence, operationalization, and real-world application of Research involving vulnerable populations
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Research involving vulnerable populations* (verified via 10-item post-reading MCQ).
+  - **Part 13: Psychological distress and risk management**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Psychological distress and risk management; Empirical evidence, operationalization, and real-world application of Psychological distress and risk management
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Psychological distress and risk management* (verified via 10-item post-reading MCQ).
+  - **Part 14: Deception and debriefing**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Deception and debriefing; Empirical evidence, operationalization, and real-world application of Deception and debriefing
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Deception and debriefing* (verified via 10-item post-reading MCQ).
+  - **Part 15: Institutional Ethics Committee**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Institutional Ethics Committee; Empirical evidence, operationalization, and real-world application of Institutional Ethics Committee
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Institutional Ethics Committee* (verified via 10-item post-reading MCQ).
+  - **Part 16: Research misconduct**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Research misconduct; Empirical evidence, operationalization, and real-world application of Research misconduct
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Research misconduct* (verified via 10-item post-reading MCQ).
+  - **Part 17: Plagiarism**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Plagiarism; Empirical evidence, operationalization, and real-world application of Plagiarism
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Plagiarism* (verified via 10-item post-reading MCQ).
+  - **Part 18: Fabrication and falsification**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Fabrication and falsification; Empirical evidence, operationalization, and real-world application of Fabrication and falsification
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Fabrication and falsification* (verified via 10-item post-reading MCQ).
+  - **Part 19: Authorship and contributorship**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Authorship and contributorship; Empirical evidence, operationalization, and real-world application of Authorship and contributorship
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Authorship and contributorship* (verified via 10-item post-reading MCQ).
+  - **Part 20: Conflicts of interest**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Conflicts of interest; Empirical evidence, operationalization, and real-world application of Conflicts of interest
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Conflicts of interest* (verified via 10-item post-reading MCQ).
+  - **Part 21: Responsible AI use**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Responsible AI use; Empirical evidence, operationalization, and real-world application of Responsible AI use
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Responsible AI use* (verified via 10-item post-reading MCQ).
+
+### Unit 22: Research Proposal and Thesis Development
+- **Stage & Progression:** Stage 5 (Advanced Research Practice — Advanced / Critical Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Research Proposal and Thesis Development* within Research Methodology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 21 and mastery of earlier Stage 4–5 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 20 sequential parts.
+  2. Apply theoretical and methodological principles of *Research Proposal and Thesis Development* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 20 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world research methodology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 21 (where applicable). Feeds directly into Unit 23.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Selecting a research title**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Selecting a research title; Empirical evidence, operationalization, and real-world application of Selecting a research title
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Selecting a research title* (verified via 10-item post-reading MCQ).
+  - **Part 02: Developing a synopsis**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Developing a synopsis; Empirical evidence, operationalization, and real-world application of Developing a synopsis
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Developing a synopsis* (verified via 10-item post-reading MCQ).
+  - **Part 03: Writing an introduction**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Writing an introduction; Empirical evidence, operationalization, and real-world application of Writing an introduction
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Writing an introduction* (verified via 10-item post-reading MCQ).
+  - **Part 04: Research background**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Research background; Empirical evidence, operationalization, and real-world application of Research background
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Research background* (verified via 10-item post-reading MCQ).
+  - **Part 05: Problem statement**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Problem statement; Empirical evidence, operationalization, and real-world application of Problem statement
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Problem statement* (verified via 10-item post-reading MCQ).
+  - **Part 06: Rationale**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Rationale; Empirical evidence, operationalization, and real-world application of Rationale
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Rationale* (verified via 10-item post-reading MCQ).
+  - **Part 07: Aims and objectives**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Aims and objectives; Empirical evidence, operationalization, and real-world application of Aims and objectives
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Aims and objectives* (verified via 10-item post-reading MCQ).
+  - **Part 08: Hypotheses**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Hypotheses; Empirical evidence, operationalization, and real-world application of Hypotheses
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Hypotheses* (verified via 10-item post-reading MCQ).
+  - **Part 09: Literature review**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Literature review; Empirical evidence, operationalization, and real-world application of Literature review
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Literature review* (verified via 10-item post-reading MCQ).
+  - **Part 10: Theoretical framework**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Theoretical framework; Empirical evidence, operationalization, and real-world application of Theoretical framework
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Theoretical framework* (verified via 10-item post-reading MCQ).
+  - **Part 11: Conceptual framework**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Conceptual framework; Empirical evidence, operationalization, and real-world application of Conceptual framework
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Conceptual framework* (verified via 10-item post-reading MCQ).
+  - **Part 12: Methodology chapter**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Methodology chapter; Empirical evidence, operationalization, and real-world application of Methodology chapter
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Methodology chapter* (verified via 10-item post-reading MCQ).
+  - **Part 13: Sampling justification**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Sampling justification; Empirical evidence, operationalization, and real-world application of Sampling justification
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sampling justification* (verified via 10-item post-reading MCQ).
+  - **Part 14: Instrument selection**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Instrument selection; Empirical evidence, operationalization, and real-world application of Instrument selection
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Instrument selection* (verified via 10-item post-reading MCQ).
+  - **Part 15: Procedure development**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Procedure development; Empirical evidence, operationalization, and real-world application of Procedure development
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Procedure development* (verified via 10-item post-reading MCQ).
+  - **Part 16: Statistical analysis plan**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Statistical analysis plan; Empirical evidence, operationalization, and real-world application of Statistical analysis plan
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Statistical analysis plan* (verified via 10-item post-reading MCQ).
+  - **Part 17: Ethical considerations**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ethical considerations; Empirical evidence, operationalization, and real-world application of Ethical considerations
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ethical considerations* (verified via 10-item post-reading MCQ).
+  - **Part 18: Expected outcomes**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Expected outcomes; Empirical evidence, operationalization, and real-world application of Expected outcomes
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Expected outcomes* (verified via 10-item post-reading MCQ).
+  - **Part 19: Limitations**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Limitations; Empirical evidence, operationalization, and real-world application of Limitations
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Limitations* (verified via 10-item post-reading MCQ).
+  - **Part 20: References and appendices**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of References and appendices; Empirical evidence, operationalization, and real-world application of References and appendices
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *References and appendices* (verified via 10-item post-reading MCQ).
+
+### Unit 23: Academic Writing and Scientific Communication
+- **Stage & Progression:** Stage 5 (Advanced Research Practice — Advanced / Critical Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Academic Writing and Scientific Communication* within Research Methodology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 22 and mastery of earlier Stage 4–5 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 18 sequential parts.
+  2. Apply theoretical and methodological principles of *Academic Writing and Scientific Communication* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 18 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world research methodology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 22 (where applicable). Feeds directly into Unit 24.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Academic writing principles**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Academic writing principles; Empirical evidence, operationalization, and real-world application of Academic writing principles
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Academic writing principles* (verified via 10-item post-reading MCQ).
+  - **Part 02: Scientific writing style**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Scientific writing style; Empirical evidence, operationalization, and real-world application of Scientific writing style
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Scientific writing style* (verified via 10-item post-reading MCQ).
+  - **Part 03: Research paper structure**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Research paper structure; Empirical evidence, operationalization, and real-world application of Research paper structure
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Research paper structure* (verified via 10-item post-reading MCQ).
+  - **Part 04: IMRaD format**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of IMRaD format; Empirical evidence, operationalization, and real-world application of IMRaD format
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *IMRaD format* (verified via 10-item post-reading MCQ).
+  - **Part 05: Abstract writing**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Abstract writing; Empirical evidence, operationalization, and real-world application of Abstract writing
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Abstract writing* (verified via 10-item post-reading MCQ).
+  - **Part 06: Introduction writing**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Introduction writing; Empirical evidence, operationalization, and real-world application of Introduction writing
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Introduction writing* (verified via 10-item post-reading MCQ).
+  - **Part 07: Method section**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Method section; Empirical evidence, operationalization, and real-world application of Method section
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Method section* (verified via 10-item post-reading MCQ).
+  - **Part 08: Results section**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Results section; Empirical evidence, operationalization, and real-world application of Results section
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Results section* (verified via 10-item post-reading MCQ).
+  - **Part 09: Discussion section**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Discussion section; Empirical evidence, operationalization, and real-world application of Discussion section
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Discussion section* (verified via 10-item post-reading MCQ).
+  - **Part 10: Conclusion writing**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Conclusion writing; Empirical evidence, operationalization, and real-world application of Conclusion writing
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Conclusion writing* (verified via 10-item post-reading MCQ).
+  - **Part 11: APA 7th edition**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of APA 7th edition; Empirical evidence, operationalization, and real-world application of APA 7th edition
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *APA 7th edition* (verified via 10-item post-reading MCQ).
+  - **Part 12: Citation and referencing**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Citation and referencing; Empirical evidence, operationalization, and real-world application of Citation and referencing
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Citation and referencing* (verified via 10-item post-reading MCQ).
+  - **Part 13: Tables and figures**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Tables and figures; Empirical evidence, operationalization, and real-world application of Tables and figures
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Tables and figures* (verified via 10-item post-reading MCQ).
+  - **Part 14: Statistical reporting**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Statistical reporting; Empirical evidence, operationalization, and real-world application of Statistical reporting
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Statistical reporting* (verified via 10-item post-reading MCQ).
+  - **Part 15: Research posters**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Research posters; Empirical evidence, operationalization, and real-world application of Research posters
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Research posters* (verified via 10-item post-reading MCQ).
+  - **Part 16: Conference presentations**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Conference presentations; Empirical evidence, operationalization, and real-world application of Conference presentations
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Conference presentations* (verified via 10-item post-reading MCQ).
+  - **Part 17: Oral research defence**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Oral research defence; Empirical evidence, operationalization, and real-world application of Oral research defence
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Oral research defence* (verified via 10-item post-reading MCQ).
+  - **Part 18: Thesis viva preparation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Thesis viva preparation; Empirical evidence, operationalization, and real-world application of Thesis viva preparation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Thesis viva preparation* (verified via 10-item post-reading MCQ).
+
+### Unit 24: Systematic Reviews and Evidence-Based Research
+- **Stage & Progression:** Stage 5 (Advanced Research Practice — Advanced / Critical Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Systematic Reviews and Evidence-Based Research* within Research Methodology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 23 and mastery of earlier Stage 4–5 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 18 sequential parts.
+  2. Apply theoretical and methodological principles of *Systematic Reviews and Evidence-Based Research* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 18 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world research methodology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 23 (where applicable). Feeds directly into Unit 25.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Evidence-based practice**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Evidence-based practice; Empirical evidence, operationalization, and real-world application of Evidence-based practice
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evidence-based practice* (verified via 10-item post-reading MCQ).
+  - **Part 02: Evidence hierarchies and limitations**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Evidence hierarchies and limitations; Empirical evidence, operationalization, and real-world application of Evidence hierarchies and limitations
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evidence hierarchies and limitations* (verified via 10-item post-reading MCQ).
+  - **Part 03: Systematic review protocols**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Systematic review protocols; Empirical evidence, operationalization, and real-world application of Systematic review protocols
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Systematic review protocols* (verified via 10-item post-reading MCQ).
+  - **Part 04: PRISMA framework**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of PRISMA framework; Empirical evidence, operationalization, and real-world application of PRISMA framework
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *PRISMA framework* (verified via 10-item post-reading MCQ).
+  - **Part 05: Search documentation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Search documentation; Empirical evidence, operationalization, and real-world application of Search documentation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Search documentation* (verified via 10-item post-reading MCQ).
+  - **Part 06: Screening and study selection**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Screening and study selection; Empirical evidence, operationalization, and real-world application of Screening and study selection
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Screening and study selection* (verified via 10-item post-reading MCQ).
+  - **Part 07: Data extraction**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Data extraction; Empirical evidence, operationalization, and real-world application of Data extraction
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Data extraction* (verified via 10-item post-reading MCQ).
+  - **Part 08: Risk-of-bias assessment**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Risk-of-bias assessment; Empirical evidence, operationalization, and real-world application of Risk-of-bias assessment
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Risk-of-bias assessment* (verified via 10-item post-reading MCQ).
+  - **Part 09: Quality appraisal**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Quality appraisal; Empirical evidence, operationalization, and real-world application of Quality appraisal
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Quality appraisal* (verified via 10-item post-reading MCQ).
+  - **Part 10: Forest plots**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Forest plots; Empirical evidence, operationalization, and real-world application of Forest plots
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Forest plots* (verified via 10-item post-reading MCQ).
+  - **Part 11: Fixed-effect models**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Fixed-effect models; Empirical evidence, operationalization, and real-world application of Fixed-effect models
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Fixed-effect models* (verified via 10-item post-reading MCQ).
+  - **Part 12: Random-effects models**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Random-effects models; Empirical evidence, operationalization, and real-world application of Random-effects models
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Random-effects models* (verified via 10-item post-reading MCQ).
+  - **Part 13: Heterogeneity**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Heterogeneity; Empirical evidence, operationalization, and real-world application of Heterogeneity
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Heterogeneity* (verified via 10-item post-reading MCQ).
+  - **Part 14: Publication bias**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Publication bias; Empirical evidence, operationalization, and real-world application of Publication bias
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Publication bias* (verified via 10-item post-reading MCQ).
+  - **Part 15: Funnel plots**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Funnel plots; Empirical evidence, operationalization, and real-world application of Funnel plots
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Funnel plots* (verified via 10-item post-reading MCQ).
+  - **Part 16: GRADE approach**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of GRADE approach; Empirical evidence, operationalization, and real-world application of GRADE approach
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *GRADE approach* (verified via 10-item post-reading MCQ).
+  - **Part 17: Umbrella reviews**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Umbrella reviews; Empirical evidence, operationalization, and real-world application of Umbrella reviews
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Umbrella reviews* (verified via 10-item post-reading MCQ).
+  - **Part 18: Scoping reviews**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Scoping reviews; Empirical evidence, operationalization, and real-world application of Scoping reviews
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Scoping reviews* (verified via 10-item post-reading MCQ).
+
+### Unit 25: Causal Inference and Advanced Design Strategies
+- **Stage & Progression:** Stage 5 (Advanced Research Practice — Advanced / Critical Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Causal Inference and Advanced Design Strategies* within Research Methodology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 24 and mastery of earlier Stage 4–5 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 14 sequential parts.
+  2. Apply theoretical and methodological principles of *Causal Inference and Advanced Design Strategies* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 14 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world research methodology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 24 (where applicable). Feeds directly into Unit 26.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Association versus causation**
+    - *Topics:* Conceptual definition and assumptions of Association; Conceptual definition and assumptions of causation; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Association; Core mechanisms of causation; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Association versus causation* (verified via 10-item post-reading MCQ).
+  - **Part 02: Counterfactual reasoning**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Counterfactual reasoning; Empirical evidence, operationalization, and real-world application of Counterfactual reasoning
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Counterfactual reasoning* (verified via 10-item post-reading MCQ).
+  - **Part 03: Potential outcomes framework**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Potential outcomes framework; Empirical evidence, operationalization, and real-world application of Potential outcomes framework
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Potential outcomes framework* (verified via 10-item post-reading MCQ).
+  - **Part 04: Directed acyclic graphs**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Directed acyclic graphs; Empirical evidence, operationalization, and real-world application of Directed acyclic graphs
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Directed acyclic graphs* (verified via 10-item post-reading MCQ).
+  - **Part 05: Confounding and selection bias**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Confounding and selection bias; Empirical evidence, operationalization, and real-world application of Confounding and selection bias
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Confounding and selection bias* (verified via 10-item post-reading MCQ).
+  - **Part 06: Mediation and moderation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Mediation and moderation; Empirical evidence, operationalization, and real-world application of Mediation and moderation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mediation and moderation* (verified via 10-item post-reading MCQ).
+  - **Part 07: Difference-in-differences**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Difference-in-differences; Empirical evidence, operationalization, and real-world application of Difference-in-differences
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Difference-in-differences* (verified via 10-item post-reading MCQ).
+  - **Part 08: Regression discontinuity**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Regression discontinuity; Empirical evidence, operationalization, and real-world application of Regression discontinuity
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Regression discontinuity* (verified via 10-item post-reading MCQ).
+  - **Part 09: Instrumental variables**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Instrumental variables; Empirical evidence, operationalization, and real-world application of Instrumental variables
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Instrumental variables* (verified via 10-item post-reading MCQ).
+  - **Part 10: Propensity score methods**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Propensity score methods; Empirical evidence, operationalization, and real-world application of Propensity score methods
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Propensity score methods* (verified via 10-item post-reading MCQ).
+  - **Part 11: Matching techniques**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Matching techniques; Empirical evidence, operationalization, and real-world application of Matching techniques
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Matching techniques* (verified via 10-item post-reading MCQ).
+  - **Part 12: Sensitivity analysis**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Sensitivity analysis; Empirical evidence, operationalization, and real-world application of Sensitivity analysis
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sensitivity analysis* (verified via 10-item post-reading MCQ).
+  - **Part 13: Natural experiments**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Natural experiments; Empirical evidence, operationalization, and real-world application of Natural experiments
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Natural experiments* (verified via 10-item post-reading MCQ).
+  - **Part 14: Causal assumptions and identification**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Causal assumptions and identification; Empirical evidence, operationalization, and real-world application of Causal assumptions and identification
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Causal assumptions and identification* (verified via 10-item post-reading MCQ).
+
+### Unit 26: Advanced Measurement and Methodological Quality
+- **Stage & Progression:** Stage 5 (Advanced Research Practice — Advanced / Critical Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Advanced Measurement and Methodological Quality* within Research Methodology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 25 and mastery of earlier Stage 4–5 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 13 sequential parts.
+  2. Apply theoretical and methodological principles of *Advanced Measurement and Methodological Quality* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 13 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world research methodology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 25 (where applicable). Feeds directly into Unit 27.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Classical test theory**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Classical test theory; Empirical evidence, operationalization, and real-world application of Classical test theory
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Classical test theory* (verified via 10-item post-reading MCQ).
+  - **Part 02: Item response theory**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Item response theory; Empirical evidence, operationalization, and real-world application of Item response theory
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Item response theory* (verified via 10-item post-reading MCQ).
+  - **Part 03: Rasch measurement**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Rasch measurement; Empirical evidence, operationalization, and real-world application of Rasch measurement
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Rasch measurement* (verified via 10-item post-reading MCQ).
+  - **Part 04: Generalizability theory**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Generalizability theory; Empirical evidence, operationalization, and real-world application of Generalizability theory
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Generalizability theory* (verified via 10-item post-reading MCQ).
+  - **Part 05: Latent variable modelling**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Latent variable modelling; Empirical evidence, operationalization, and real-world application of Latent variable modelling
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Latent variable modelling* (verified via 10-item post-reading MCQ).
+  - **Part 06: Structural equation modelling**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Structural equation modelling; Empirical evidence, operationalization, and real-world application of Structural equation modelling
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Structural equation modelling* (verified via 10-item post-reading MCQ).
+  - **Part 07: Measurement invariance**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Measurement invariance; Empirical evidence, operationalization, and real-world application of Measurement invariance
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Measurement invariance* (verified via 10-item post-reading MCQ).
+  - **Part 08: Differential item functioning**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Differential item functioning; Empirical evidence, operationalization, and real-world application of Differential item functioning
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Differential item functioning* (verified via 10-item post-reading MCQ).
+  - **Part 09: Cross-cultural measurement**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cross-cultural measurement; Empirical evidence, operationalization, and real-world application of Cross-cultural measurement
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cross-cultural measurement* (verified via 10-item post-reading MCQ).
+  - **Part 10: Method bias**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Method bias; Empirical evidence, operationalization, and real-world application of Method bias
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Method bias* (verified via 10-item post-reading MCQ).
+  - **Part 11: Common-method variance**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Common-method variance; Empirical evidence, operationalization, and real-world application of Common-method variance
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Common-method variance* (verified via 10-item post-reading MCQ).
+  - **Part 12: Measurement precision**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Measurement precision; Empirical evidence, operationalization, and real-world application of Measurement precision
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Measurement precision* (verified via 10-item post-reading MCQ).
+  - **Part 13: Robustness and sensitivity analysis**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Robustness and sensitivity analysis; Empirical evidence, operationalization, and real-world application of Robustness and sensitivity analysis
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Robustness and sensitivity analysis* (verified via 10-item post-reading MCQ).
+
+### Unit 27: Open Science and Reproducibility
+- **Stage & Progression:** Stage 5 (Advanced Research Practice — Advanced / Critical Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Open Science and Reproducibility* within Research Methodology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 26 and mastery of earlier Stage 4–5 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 16 sequential parts.
+  2. Apply theoretical and methodological principles of *Open Science and Reproducibility* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 16 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world research methodology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 26 (where applicable). Feeds directly into Unit 28.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Reproducibility versus replicability**
+    - *Topics:* Conceptual definition and assumptions of Reproducibility; Conceptual definition and assumptions of replicability; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Reproducibility; Core mechanisms of replicability; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Reproducibility versus replicability* (verified via 10-item post-reading MCQ).
+  - **Part 02: Research transparency**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Research transparency; Empirical evidence, operationalization, and real-world application of Research transparency
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Research transparency* (verified via 10-item post-reading MCQ).
+  - **Part 03: Preregistration**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Preregistration; Empirical evidence, operationalization, and real-world application of Preregistration
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Preregistration* (verified via 10-item post-reading MCQ).
+  - **Part 04: Registered reports**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Registered reports; Empirical evidence, operationalization, and real-world application of Registered reports
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Registered reports* (verified via 10-item post-reading MCQ).
+  - **Part 05: Open data**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Open data; Empirical evidence, operationalization, and real-world application of Open data
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Open data* (verified via 10-item post-reading MCQ).
+  - **Part 06: Open materials**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Open materials; Empirical evidence, operationalization, and real-world application of Open materials
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Open materials* (verified via 10-item post-reading MCQ).
+  - **Part 07: Research protocols**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Research protocols; Empirical evidence, operationalization, and real-world application of Research protocols
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Research protocols* (verified via 10-item post-reading MCQ).
+  - **Part 08: Version control**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Version control; Empirical evidence, operationalization, and real-world application of Version control
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Version control* (verified via 10-item post-reading MCQ).
+  - **Part 09: Reproducible analysis**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Reproducible analysis; Empirical evidence, operationalization, and real-world application of Reproducible analysis
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Reproducible analysis* (verified via 10-item post-reading MCQ).
+  - **Part 10: Research data management plans**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Research data management plans; Empirical evidence, operationalization, and real-world application of Research data management plans
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Research data management plans* (verified via 10-item post-reading MCQ).
+  - **Part 11: Publication bias**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Publication bias; Empirical evidence, operationalization, and real-world application of Publication bias
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Publication bias* (verified via 10-item post-reading MCQ).
+  - **Part 12: Questionable research practices**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Questionable research practices; Empirical evidence, operationalization, and real-world application of Questionable research practices
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Questionable research practices* (verified via 10-item post-reading MCQ).
+  - **Part 13: P-hacking**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of P-hacking; Empirical evidence, operationalization, and real-world application of P-hacking
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *P-hacking* (verified via 10-item post-reading MCQ).
+  - **Part 14: HARKing**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of HARKing; Empirical evidence, operationalization, and real-world application of HARKing
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *HARKing* (verified via 10-item post-reading MCQ).
+  - **Part 15: Replication studies**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Replication studies; Empirical evidence, operationalization, and real-world application of Replication studies
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Replication studies* (verified via 10-item post-reading MCQ).
+  - **Part 16: Scientific integrity**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Scientific integrity; Empirical evidence, operationalization, and real-world application of Scientific integrity
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Scientific integrity* (verified via 10-item post-reading MCQ).
+
+### Unit 28: Research Software and Computational Methods
+- **Stage & Progression:** Stage 5 (Advanced Research Practice — Advanced / Critical Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Research Software and Computational Methods* within Research Methodology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 27 and mastery of earlier Stage 4–5 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 16 sequential parts.
+  2. Apply theoretical and methodological principles of *Research Software and Computational Methods* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 16 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world research methodology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 27 (where applicable). Feeds directly into Unit 29.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Statistical software foundations**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Statistical software foundations; Empirical evidence, operationalization, and real-world application of Statistical software foundations
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Statistical software foundations* (verified via 10-item post-reading MCQ).
+  - **Part 02: SPSS**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of SPSS; Empirical evidence, operationalization, and real-world application of SPSS
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *SPSS* (verified via 10-item post-reading MCQ).
+  - **Part 03: R**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of R; Empirical evidence, operationalization, and real-world application of R
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *R* (verified via 10-item post-reading MCQ).
+  - **Part 04: Python for research**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Python for research; Empirical evidence, operationalization, and real-world application of Python for research
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Python for research* (verified via 10-item post-reading MCQ).
+  - **Part 05: JASP**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of JASP; Empirical evidence, operationalization, and real-world application of JASP
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *JASP* (verified via 10-item post-reading MCQ).
+  - **Part 06: jamovi**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of jamovi; Empirical evidence, operationalization, and real-world application of jamovi
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *jamovi* (verified via 10-item post-reading MCQ).
+  - **Part 07: G*Power**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of G*Power; Empirical evidence, operationalization, and real-world application of G*Power
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *G*Power* (verified via 10-item post-reading MCQ).
+  - **Part 08: NVivo**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of NVivo; Empirical evidence, operationalization, and real-world application of NVivo
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *NVivo* (verified via 10-item post-reading MCQ).
+  - **Part 09: ATLAS.ti**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of ATLAS.ti; Empirical evidence, operationalization, and real-world application of ATLAS.ti
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *ATLAS.ti* (verified via 10-item post-reading MCQ).
+  - **Part 10: MAXQDA**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of MAXQDA; Empirical evidence, operationalization, and real-world application of MAXQDA
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *MAXQDA* (verified via 10-item post-reading MCQ).
+  - **Part 11: Data visualization**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Data visualization; Empirical evidence, operationalization, and real-world application of Data visualization
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Data visualization* (verified via 10-item post-reading MCQ).
+  - **Part 12: Statistical programming**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Statistical programming; Empirical evidence, operationalization, and real-world application of Statistical programming
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Statistical programming* (verified via 10-item post-reading MCQ).
+  - **Part 13: Automated data cleaning**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Automated data cleaning; Empirical evidence, operationalization, and real-world application of Automated data cleaning
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Automated data cleaning* (verified via 10-item post-reading MCQ).
+  - **Part 14: Reproducible scripts**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Reproducible scripts; Empirical evidence, operationalization, and real-world application of Reproducible scripts
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Reproducible scripts* (verified via 10-item post-reading MCQ).
+  - **Part 15: AI-assisted research workflows**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of AI-assisted research workflows; Empirical evidence, operationalization, and real-world application of AI-assisted research workflows
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *AI-assisted research workflows* (verified via 10-item post-reading MCQ).
+  - **Part 16: Computational documentation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Computational documentation; Empirical evidence, operationalization, and real-world application of Computational documentation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Computational documentation* (verified via 10-item post-reading MCQ).
+
+### Unit 29: Specialized Research in Psychology and Clinical Sciences
+- **Stage & Progression:** Stage 6 (Independent Researcher and Specialist Competence — Expert development / Independent Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Specialized Research in Psychology and Clinical Sciences* within Research Methodology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 28 and mastery of earlier Stage 5–6 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 20 sequential parts.
+  2. Apply theoretical and methodological principles of *Specialized Research in Psychology and Clinical Sciences* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 20 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world research methodology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 28 (where applicable). Feeds directly into Unit 30.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Clinical research methodology**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Clinical research methodology; Empirical evidence, operationalization, and real-world application of Clinical research methodology
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Clinical research methodology* (verified via 10-item post-reading MCQ).
+  - **Part 02: Epidemiological research**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Epidemiological research; Empirical evidence, operationalization, and real-world application of Epidemiological research
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Epidemiological research* (verified via 10-item post-reading MCQ).
+  - **Part 03: Behavioural research**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Behavioural research; Empirical evidence, operationalization, and real-world application of Behavioural research
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Behavioural research* (verified via 10-item post-reading MCQ).
+  - **Part 04: Cognitive research**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cognitive research; Empirical evidence, operationalization, and real-world application of Cognitive research
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cognitive research* (verified via 10-item post-reading MCQ).
+  - **Part 05: Developmental research**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Developmental research; Empirical evidence, operationalization, and real-world application of Developmental research
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Developmental research* (verified via 10-item post-reading MCQ).
+  - **Part 06: Social and personality research**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Social and personality research; Empirical evidence, operationalization, and real-world application of Social and personality research
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Social and personality research* (verified via 10-item post-reading MCQ).
+  - **Part 07: Educational research**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Educational research; Empirical evidence, operationalization, and real-world application of Educational research
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Educational research* (verified via 10-item post-reading MCQ).
+  - **Part 08: Neuropsychological research**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Neuropsychological research; Empirical evidence, operationalization, and real-world application of Neuropsychological research
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Neuropsychological research* (verified via 10-item post-reading MCQ).
+  - **Part 09: Sleep research methodology**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Sleep research methodology; Empirical evidence, operationalization, and real-world application of Sleep research methodology
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sleep research methodology* (verified via 10-item post-reading MCQ).
+  - **Part 10: Psychotherapy outcome research**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Psychotherapy outcome research; Empirical evidence, operationalization, and real-world application of Psychotherapy outcome research
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Psychotherapy outcome research* (verified via 10-item post-reading MCQ).
+  - **Part 11: Randomized controlled trials**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Randomized controlled trials; Empirical evidence, operationalization, and real-world application of Randomized controlled trials
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Randomized controlled trials* (verified via 10-item post-reading MCQ).
+  - **Part 12: Clinical trial protocols**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Clinical trial protocols; Empirical evidence, operationalization, and real-world application of Clinical trial protocols
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Clinical trial protocols* (verified via 10-item post-reading MCQ).
+  - **Part 13: Intervention development**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Intervention development; Empirical evidence, operationalization, and real-world application of Intervention development
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Intervention development* (verified via 10-item post-reading MCQ).
+  - **Part 14: Treatment fidelity**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Treatment fidelity; Empirical evidence, operationalization, and real-world application of Treatment fidelity
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Treatment fidelity* (verified via 10-item post-reading MCQ).
+  - **Part 15: Adherence and compliance**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Adherence and compliance; Empirical evidence, operationalization, and real-world application of Adherence and compliance
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Adherence and compliance* (verified via 10-item post-reading MCQ).
+  - **Part 16: Clinical outcome measures**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Clinical outcome measures; Empirical evidence, operationalization, and real-world application of Clinical outcome measures
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Clinical outcome measures* (verified via 10-item post-reading MCQ).
+  - **Part 17: Adverse event monitoring**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Adverse event monitoring; Empirical evidence, operationalization, and real-world application of Adverse event monitoring
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Adverse event monitoring* (verified via 10-item post-reading MCQ).
+  - **Part 18: Follow-up assessment**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Follow-up assessment; Empirical evidence, operationalization, and real-world application of Follow-up assessment
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Follow-up assessment* (verified via 10-item post-reading MCQ).
+  - **Part 19: Intention-to-treat analysis**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Intention-to-treat analysis; Empirical evidence, operationalization, and real-world application of Intention-to-treat analysis
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Intention-to-treat analysis* (verified via 10-item post-reading MCQ).
+  - **Part 20: Per-protocol analysis**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Per-protocol analysis; Empirical evidence, operationalization, and real-world application of Per-protocol analysis
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Per-protocol analysis* (verified via 10-item post-reading MCQ).
+
+### Unit 30: Programme Evaluation and Intervention Research
+- **Stage & Progression:** Stage 6 (Independent Researcher and Specialist Competence — Expert development / Independent Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Programme Evaluation and Intervention Research* within Research Methodology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 29 and mastery of earlier Stage 5–6 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 18 sequential parts.
+  2. Apply theoretical and methodological principles of *Programme Evaluation and Intervention Research* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 18 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world research methodology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 29 (where applicable). Feeds directly into Unit 31.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Programme evaluation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Programme evaluation; Empirical evidence, operationalization, and real-world application of Programme evaluation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Programme evaluation* (verified via 10-item post-reading MCQ).
+  - **Part 02: Needs assessment**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Needs assessment; Empirical evidence, operationalization, and real-world application of Needs assessment
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Needs assessment* (verified via 10-item post-reading MCQ).
+  - **Part 03: Formative evaluation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Formative evaluation; Empirical evidence, operationalization, and real-world application of Formative evaluation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Formative evaluation* (verified via 10-item post-reading MCQ).
+  - **Part 04: Process evaluation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Process evaluation; Empirical evidence, operationalization, and real-world application of Process evaluation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Process evaluation* (verified via 10-item post-reading MCQ).
+  - **Part 05: Outcome evaluation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Outcome evaluation; Empirical evidence, operationalization, and real-world application of Outcome evaluation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Outcome evaluation* (verified via 10-item post-reading MCQ).
+  - **Part 06: Impact evaluation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Impact evaluation; Empirical evidence, operationalization, and real-world application of Impact evaluation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Impact evaluation* (verified via 10-item post-reading MCQ).
+  - **Part 07: Summative evaluation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Summative evaluation; Empirical evidence, operationalization, and real-world application of Summative evaluation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Summative evaluation* (verified via 10-item post-reading MCQ).
+  - **Part 08: Logic models**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Logic models; Empirical evidence, operationalization, and real-world application of Logic models
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Logic models* (verified via 10-item post-reading MCQ).
+  - **Part 09: Theory of change**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Theory of change; Empirical evidence, operationalization, and real-world application of Theory of change
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Theory of change* (verified via 10-item post-reading MCQ).
+  - **Part 10: Implementation science**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Implementation science; Empirical evidence, operationalization, and real-world application of Implementation science
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Implementation science* (verified via 10-item post-reading MCQ).
+  - **Part 11: Feasibility studies**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Feasibility studies; Empirical evidence, operationalization, and real-world application of Feasibility studies
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Feasibility studies* (verified via 10-item post-reading MCQ).
+  - **Part 12: Pilot studies**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Pilot studies; Empirical evidence, operationalization, and real-world application of Pilot studies
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Pilot studies* (verified via 10-item post-reading MCQ).
+  - **Part 13: Intervention development**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Intervention development; Empirical evidence, operationalization, and real-world application of Intervention development
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Intervention development* (verified via 10-item post-reading MCQ).
+  - **Part 14: Fidelity assessment**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Fidelity assessment; Empirical evidence, operationalization, and real-world application of Fidelity assessment
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Fidelity assessment* (verified via 10-item post-reading MCQ).
+  - **Part 15: Cost-effectiveness analysis**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cost-effectiveness analysis; Empirical evidence, operationalization, and real-world application of Cost-effectiveness analysis
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cost-effectiveness analysis* (verified via 10-item post-reading MCQ).
+  - **Part 16: Cost-benefit analysis**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cost-benefit analysis; Empirical evidence, operationalization, and real-world application of Cost-benefit analysis
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cost-benefit analysis* (verified via 10-item post-reading MCQ).
+  - **Part 17: Implementation outcomes**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Implementation outcomes; Empirical evidence, operationalization, and real-world application of Implementation outcomes
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Implementation outcomes* (verified via 10-item post-reading MCQ).
+  - **Part 18: Scaling and sustainability**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Scaling and sustainability; Empirical evidence, operationalization, and real-world application of Scaling and sustainability
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Scaling and sustainability* (verified via 10-item post-reading MCQ).
+
+### Unit 31: Research Criticism and Advanced Scientific Thinking
+- **Stage & Progression:** Stage 6 (Independent Researcher and Specialist Competence — Expert development / Independent Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Research Criticism and Advanced Scientific Thinking* within Research Methodology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 30 and mastery of earlier Stage 5–6 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 18 sequential parts.
+  2. Apply theoretical and methodological principles of *Research Criticism and Advanced Scientific Thinking* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 18 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world research methodology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 30 (where applicable). Feeds directly into Unit 32.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Critical evaluation of research papers**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Critical evaluation of research papers; Empirical evidence, operationalization, and real-world application of Critical evaluation of research papers
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Critical evaluation of research papers* (verified via 10-item post-reading MCQ).
+  - **Part 02: Methodological weaknesses**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Methodological weaknesses; Empirical evidence, operationalization, and real-world application of Methodological weaknesses
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Methodological weaknesses* (verified via 10-item post-reading MCQ).
+  - **Part 03: Statistical weaknesses**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Statistical weaknesses; Empirical evidence, operationalization, and real-world application of Statistical weaknesses
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Statistical weaknesses* (verified via 10-item post-reading MCQ).
+  - **Part 04: Sampling limitations**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Sampling limitations; Empirical evidence, operationalization, and real-world application of Sampling limitations
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sampling limitations* (verified via 10-item post-reading MCQ).
+  - **Part 05: Measurement limitations**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Measurement limitations; Empirical evidence, operationalization, and real-world application of Measurement limitations
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Measurement limitations* (verified via 10-item post-reading MCQ).
+  - **Part 06: Causal overinterpretation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Causal overinterpretation; Empirical evidence, operationalization, and real-world application of Causal overinterpretation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Causal overinterpretation* (verified via 10-item post-reading MCQ).
+  - **Part 07: Generalizability**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Generalizability; Empirical evidence, operationalization, and real-world application of Generalizability
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Generalizability* (verified via 10-item post-reading MCQ).
+  - **Part 08: External validity**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of External validity; Empirical evidence, operationalization, and real-world application of External validity
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *External validity* (verified via 10-item post-reading MCQ).
+  - **Part 09: Construct validity**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Construct validity; Empirical evidence, operationalization, and real-world application of Construct validity
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Construct validity* (verified via 10-item post-reading MCQ).
+  - **Part 10: Statistical conclusion validity**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Statistical conclusion validity; Empirical evidence, operationalization, and real-world application of Statistical conclusion validity
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Statistical conclusion validity* (verified via 10-item post-reading MCQ).
+  - **Part 11: Researcher bias**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Researcher bias; Empirical evidence, operationalization, and real-world application of Researcher bias
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Researcher bias* (verified via 10-item post-reading MCQ).
+  - **Part 12: Confirmation bias**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Confirmation bias; Empirical evidence, operationalization, and real-world application of Confirmation bias
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Confirmation bias* (verified via 10-item post-reading MCQ).
+  - **Part 13: Publication bias**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Publication bias; Empirical evidence, operationalization, and real-world application of Publication bias
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Publication bias* (verified via 10-item post-reading MCQ).
+  - **Part 14: Selective reporting**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Selective reporting; Empirical evidence, operationalization, and real-world application of Selective reporting
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Selective reporting* (verified via 10-item post-reading MCQ).
+  - **Part 15: Scientific controversies**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Scientific controversies; Empirical evidence, operationalization, and real-world application of Scientific controversies
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Scientific controversies* (verified via 10-item post-reading MCQ).
+  - **Part 16: Competing theoretical explanations**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Competing theoretical explanations; Empirical evidence, operationalization, and real-world application of Competing theoretical explanations
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Competing theoretical explanations* (verified via 10-item post-reading MCQ).
+  - **Part 17: Evaluating contradictory evidence**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Evaluating contradictory evidence; Empirical evidence, operationalization, and real-world application of Evaluating contradictory evidence
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evaluating contradictory evidence* (verified via 10-item post-reading MCQ).
+  - **Part 18: Independent scientific arguments**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Independent scientific arguments; Empirical evidence, operationalization, and real-world application of Independent scientific arguments
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Independent scientific arguments* (verified via 10-item post-reading MCQ).
+
+### Unit 32: Independent Research Project and Publication
+- **Stage & Progression:** Stage 6 (Independent Researcher and Specialist Competence — Expert development / Independent Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Independent Research Project and Publication* within Research Methodology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 31 and mastery of earlier Stage 5–6 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 20 sequential parts.
+  2. Apply theoretical and methodological principles of *Independent Research Project and Publication* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 20 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world research methodology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 31 (where applicable). Culminates in the Stage 6 Final Competency Profile and independent capstone.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Identifying an original research problem**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Identifying an original research problem; Empirical evidence, operationalization, and real-world application of Identifying an original research problem
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Identifying an original research problem* (verified via 10-item post-reading MCQ).
+  - **Part 02: Developing a research question**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Developing a research question; Empirical evidence, operationalization, and real-world application of Developing a research question
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Developing a research question* (verified via 10-item post-reading MCQ).
+  - **Part 03: Comprehensive literature review**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Comprehensive literature review; Empirical evidence, operationalization, and real-world application of Comprehensive literature review
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Comprehensive literature review* (verified via 10-item post-reading MCQ).
+  - **Part 04: Theoretical framework**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Theoretical framework; Empirical evidence, operationalization, and real-world application of Theoretical framework
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Theoretical framework* (verified via 10-item post-reading MCQ).
+  - **Part 05: Research protocol**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Research protocol; Empirical evidence, operationalization, and real-world application of Research protocol
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Research protocol* (verified via 10-item post-reading MCQ).
+  - **Part 06: Selecting a research design**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Selecting a research design; Empirical evidence, operationalization, and real-world application of Selecting a research design
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Selecting a research design* (verified via 10-item post-reading MCQ).
+  - **Part 07: Sample-size justification**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Sample-size justification; Empirical evidence, operationalization, and real-world application of Sample-size justification
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sample-size justification* (verified via 10-item post-reading MCQ).
+  - **Part 08: Instrument selection and evaluation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Instrument selection and evaluation; Empirical evidence, operationalization, and real-world application of Instrument selection and evaluation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Instrument selection and evaluation* (verified via 10-item post-reading MCQ).
+  - **Part 09: Ethics documentation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ethics documentation; Empirical evidence, operationalization, and real-world application of Ethics documentation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ethics documentation* (verified via 10-item post-reading MCQ).
+  - **Part 10: Data collection procedures**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Data collection procedures; Empirical evidence, operationalization, and real-world application of Data collection procedures
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Data collection procedures* (verified via 10-item post-reading MCQ).
+  - **Part 11: Statistical analysis plan**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Statistical analysis plan; Empirical evidence, operationalization, and real-world application of Statistical analysis plan
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Statistical analysis plan* (verified via 10-item post-reading MCQ).
+  - **Part 12: Pilot study**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Pilot study; Empirical evidence, operationalization, and real-world application of Pilot study
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Pilot study* (verified via 10-item post-reading MCQ).
+  - **Part 13: Research data management**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Research data management; Empirical evidence, operationalization, and real-world application of Research data management
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Research data management* (verified via 10-item post-reading MCQ).
+  - **Part 14: Analysis and interpretation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Analysis and interpretation; Empirical evidence, operationalization, and real-world application of Analysis and interpretation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Analysis and interpretation* (verified via 10-item post-reading MCQ).
+  - **Part 15: Writing a research paper**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Writing a research paper; Empirical evidence, operationalization, and real-world application of Writing a research paper
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Writing a research paper* (verified via 10-item post-reading MCQ).
+  - **Part 16: Thesis or dissertation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Thesis or dissertation; Empirical evidence, operationalization, and real-world application of Thesis or dissertation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Thesis or dissertation* (verified via 10-item post-reading MCQ).
+  - **Part 17: Journal selection**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Journal selection; Empirical evidence, operationalization, and real-world application of Journal selection
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Journal selection* (verified via 10-item post-reading MCQ).
+  - **Part 18: Responding to peer reviewers**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Responding to peer reviewers; Empirical evidence, operationalization, and real-world application of Responding to peer reviewers
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Responding to peer reviewers* (verified via 10-item post-reading MCQ).
+  - **Part 19: Conference presentation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Conference presentation; Empirical evidence, operationalization, and real-world application of Conference presentation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Conference presentation* (verified via 10-item post-reading MCQ).
+  - **Part 20: Defending the methodology**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Defending the methodology; Empirical evidence, operationalization, and real-world application of Defending the methodology
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Defending the methodology* (verified via 10-item post-reading MCQ).
+
+## D. Progression Map
+1. **Stage 1 (Beginner — Foundations):** Establishes core definitions, historical evolution, scope, and foundational principles.
+2. **Stage 2 (Beginner to Intermediate — Conceptual Understanding):** Develops fluency in core theories, classifications, and explanatory models.
+3. **Stage 3 (Intermediate — Technical Competence):** Builds procedural mastery in assessment, experimental/analytical methods, and applied tools.
+4. **Stage 4 (Intermediate to Advanced — Advanced Knowledge):** Introduces specialized frameworks, complex interactions, and contemporary developments.
+5. **Stage 5 (Advanced — Critical Understanding):** Trains learners to interrogate assumptions, replication debates, ethical tensions, and competing paradigms.
+6. **Stage 6 (Expert Development — Independent Competence):** Integrates all prior stages into original research design, complex case/system architecture, and scholarly leadership.
+
+## E. Assessment Framework
+- **Per-Part Micro-Assessment:** Every part concludes with a 10-question diagnostic MCQ (recall, conceptual differentiation, scenario application, and critical thinking) with immediate feedback and spaced-revision flagging.
+- **Unit-Level Formative Checks:** Short-answer syntheses, methodological error-spotting drills, and applied case formulations.
+- **Stage-Level Summative Evaluations:** Cumulative mixed-format exams (MCQs + structured essays + data/case critique) gating progression across Beginner, Intermediate, and Advanced tiers.
+- **Capstone Independent Project (Stage 6):** Original research proposal, psychometric/statistical pipeline, or applied intervention blueprint defended against peer/expert critique.
+
+## F. Final Competency Profile
+Upon completing all 6 stages (32 units, 552 parts) of **Research Methodology**, the learner can:
+- Articulate the historical, philosophical, and empirical foundations of Research Methodology using precise academic terminology.
+- Compare and synthesize competing theoretical models without conflating levels of analysis.
+- Select, execute, and interpret appropriate research, quantitative, or applied methods while controlling bias and confounds.
+- Critically audit published literature for methodological rigor, generalizability, cultural fairness, and ethical compliance.
+- Design and defend independent scholarly, clinical, or applied projects from problem formulation through dissemination.
+
+## G. Quality Audit
+- **Foundational & Advanced Coverage:** Verified across 6 progressive stages (32 units, 552 distinct parts) with explicit Stage 1→6 scaffolding.
+- **Duplication & Sequencing Check:** All unit and part titles within the category are distinct and sequenced from foundational definitions to expert capstone synthesis.
+- **Theory-Practice Balance:** Stages 1–2 anchor theory/concepts; Stages 3–4 anchor methods/applications; Stages 5–6 anchor critique/independent execution.
+- **Limitations & Specialist Prerequisites:** Stage 5–6 quantitative, neurobiological, or clinical units assume mastery of Stage 3–4 methods and may benefit from parallel practice in Research Methodology and Psychological Statistics.

@@ -1,0 +1,2548 @@
+# Experimental Psychology — Master Academic Syllabus
+
+## A. Curriculum Overview
+- **Subject Name:** Experimental Psychology
+- **Academic Scope:** Experimental control, psychophysics, chronometry, factorial/within-subjects designs, replication, and open-science laboratory execution.
+- **Intended Learner Level:** Undergraduate to Experimental Researcher (progressive 6-stage mastery)
+- **Overall Purpose:** Build progressive mastery in Experimental Psychology from foundational definitions and historical roots through theoretical frameworks, technical/methodological competence, advanced specialization, critical evaluation, and independent research or professional application.
+- **Prerequisites:** Stage 1 requires no prior specialist background beyond general academic literacy; Stages 2–6 sequentially require mastery of preceding stages.
+- **Learning Philosophy:** Spiral, mastery-oriented progression pairing conceptual depth, technical operationalization, critical debate analysis, and 10-question active-recall verification after every part.
+- **Total Stages and Units:** 6 Stages | 30 Units | 510 Parts
+
+## B. Curriculum Roadmap
+### Stage 1: Philosophy, Measurement, Psychophysics, and Validity Control (Beginner | Foundations)
+*Definitions, historical evolution, core terminology, scope, and foundational principles.*
+- **Unit 1:** Philosophy and Logic of Experimental Psychology (17 parts)
+- **Unit 2:** Variables, Measurement, and Psychophysics Basics (17 parts)
+- **Unit 3:** Signal Detection Theory and Choice Response Time (17 parts)
+- **Unit 4:** Controlling Extraneous Variables and Threats to Validity (17 parts)
+- **Unit 5:** Research Ethics and Lab Governance (17 parts)
+
+### Stage 2: Core Experimental, Small-N, and Quasi-Experimental Designs (Beginner to intermediate | Conceptual Understanding)
+*Core theories, classifications, mechanisms, and foundational analytical frameworks.*
+- **Unit 6:** Between-Subjects Experimental Designs (17 parts)
+- **Unit 7:** Within-Subjects (Repeated-Measures) Designs (17 parts)
+- **Unit 8:** Factorial Experimental Designs (17 parts)
+- **Unit 9:** Small-N and Single-Case Experimental Designs (17 parts)
+- **Unit 10:** Quasi-Experimental and Natural Experiment Designs (17 parts)
+
+### Stage 3: Lab Instrumentation, Psychophysiology, and Core Paradigms (Intermediate | Technical Competence)
+*Research/clinical/applied methods, measurement tools, procedures, and structured applications.*
+- **Unit 11:** Programming and Instrumentation in Behavioral Labs (17 parts)
+- **Unit 12:** Psychophysiology in Experimental Psychology (17 parts)
+- **Unit 13:** Experimental Paradigms in Perception and Attention (17 parts)
+- **Unit 14:** Experimental Paradigms in Learning and Memory (17 parts)
+- **Unit 15:** Experimental Paradigms in Judgment, Decision, and Language (17 parts)
+
+### Stage 4: Modeling, Power, Open Science, and Field Experimentation (Intermediate to advanced | Advanced Knowledge)
+*Specialized models, complex interactions, contemporary empirical developments, and advanced methods.*
+- **Unit 16:** Mixed-Effects Modeling for Experimental Data (17 parts)
+- **Unit 17:** Statistical Power, Sample Size, and Precision Planning (17 parts)
+- **Unit 18:** Replication, Preregistration, and Open Experimental Science (17 parts)
+- **Unit 19:** Cognitive Modeling and Parameter Estimation (17 parts)
+- **Unit 20:** Field Experiments and Ecological Experimental Design (17 parts)
+
+### Stage 5: Bayesian Inference, Causal DAGs, Neuro-Design, and Reliability (Advanced | Critical Understanding)
+*Theoretical debates, methodological limitations, replication/validity controversies, and competing paradigms.*
+- **Unit 21:** Bayesian Experimental Inference and Sequential Testing (17 parts)
+- **Unit 22:** Causal Inference, Directed Acyclic Graphs, and Mediation (17 parts)
+- **Unit 23:** Advanced Neuroimaging and Electrophysiological Experimentation (17 parts)
+- **Unit 24:** Psychometric Reliability of Experimental Tasks (17 parts)
+- **Unit 25:** Stimulus Sampling and the Generalizability Crisis (17 parts)
+
+### Stage 6: VR/HCI, Comparative, Clinical Trials, Synthesis, and Theory (Expert development | Independent Competence)
+*Original research design, professional/clinical execution, synthesis, and capstone problem-solving.*
+- **Unit 26:** Human-Computer Interaction and Virtual Reality Experiments (17 parts)
+- **Unit 27:** Comparative and Animal Experimental Psychology (17 parts)
+- **Unit 28:** Clinical Trials and Intervention Experimentation (17 parts)
+- **Unit 29:** Meta-Analysis and Evidence Synthesis of Experiments (17 parts)
+- **Unit 30:** Theory Formalization and Future of Experimental Science (17 parts)
+
+## C. Detailed Syllabus
+### Unit 1: Philosophy and Logic of Experimental Psychology
+- **Stage & Progression:** Stage 1 (Philosophy, Measurement, Psychophysics, and Validity Control — Beginner / Foundations)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Philosophy and Logic of Experimental Psychology* within Experimental Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** None (entry-level foundational unit).
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Philosophy and Logic of Experimental Psychology* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world experimental psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 1 (where applicable). Feeds directly into Unit 2.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Historical emergence: Fechner's psychophysics and Wundt's Leipzig lab (1879)**
+    - *Topics:* Historical emergence; Applied & methodological implications of historical emergence
+    - *Subtopics:* Fechner's psychophysics; Wundt's Leipzig lab (1879)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Historical emergence: Fechner's psychophysics and Wundt's Leipzig lab (1879)* (verified via 10-item post-reading MCQ).
+  - **Part 02: Scientific method vs. authority, intuition, and tenacity**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Scientific method vs. authority, intuition, and tenacity; Empirical evidence, operationalization, and real-world application of Scientific method vs. authority, intuition, and tenacity
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Scientific method vs. authority, intuition, and tenacity* (verified via 10-item post-reading MCQ).
+  - **Part 03: Empiricism, rationalism, and operationalism (Bridgman)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Empiricism, rationalism, and operationalism (Bridgman); Empirical evidence, operationalization, and real-world application of Empiricism, rationalism, and operationalism (Bridgman)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Empiricism, rationalism, and operationalism (Bridgman)* (verified via 10-item post-reading MCQ).
+  - **Part 04: Karl Popper's falsifiability and asymmetry of proof vs. disproof**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Karl Popper's falsifiability and asymmetry of proof vs. disproof; Empirical evidence, operationalization, and real-world application of Karl Popper's falsifiability and asymmetry of proof vs. disproof
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Karl Popper's falsifiability and asymmetry of proof vs. disproof* (verified via 10-item post-reading MCQ).
+  - **Part 05: Thomas Kuhn's paradigms, normal science, anomalies, revolutions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Thomas Kuhn's paradigms, normal science, anomalies, revolutions; Empirical evidence, operationalization, and real-world application of Thomas Kuhn's paradigms, normal science, anomalies, revolutions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Thomas Kuhn's paradigms, normal science, anomalies, revolutions* (verified via 10-item post-reading MCQ).
+  - **Part 06: Lakatos's research programs: hard core vs. protective belt**
+    - *Topics:* Lakatos's research programs; Applied & methodological implications of lakatos's research programs
+    - *Subtopics:* hard core; . protective belt
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Lakatos's research programs: hard core vs. protective belt* (verified via 10-item post-reading MCQ).
+  - **Part 07: Strong inference (Platt): designing crucial experiments between competing hypotheses**
+    - *Topics:* Strong inference (Platt); Applied & methodological implications of strong inference (platt)
+    - *Subtopics:* designing crucial experiments between competing hypotheses; Empirical evidence and boundary conditions of strong inference (platt)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Strong inference (Platt): designing crucial experiments between competing hypotheses* (verified via 10-item post-reading MCQ).
+  - **Part 08: Induction, deduction, and hypothetico-deductive method**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Induction, deduction, and hypothetico-deductive method; Empirical evidence, operationalization, and real-world application of Induction, deduction, and hypothetico-deductive method
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Induction, deduction, and hypothetico-deductive method* (verified via 10-item post-reading MCQ).
+  - **Part 09: Mill's canons and causal criteria: temporal precedence, covariation, non-spuriousness**
+    - *Topics:* Mill's canons and causal criteria; Applied & methodological implications of mill's canons and causal criteria
+    - *Subtopics:* temporal precedence; covariation; non-spuriousness
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mill's canons and causal criteria: temporal precedence, covariation, non-spuriousness* (verified via 10-item post-reading MCQ).
+  - **Part 10: Operational definitions and avoiding mono-operation bias**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Operational definitions and avoiding mono-operation bias; Empirical evidence, operationalization, and real-world application of Operational definitions and avoiding mono-operation bias
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Operational definitions and avoiding mono-operation bias* (verified via 10-item post-reading MCQ).
+  - **Part 11: Theory, model, hypothesis, and empirical law distinctions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Theory, model, hypothesis, and empirical law distinctions; Empirical evidence, operationalization, and real-world application of Theory, model, hypothesis, and empirical law distinctions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Theory, model, hypothesis, and empirical law distinctions* (verified via 10-item post-reading MCQ).
+  - **Part 12: Experimental vs. correlational vs. observational inquiry**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Experimental vs. correlational vs. observational inquiry; Empirical evidence, operationalization, and real-world application of Experimental vs. correlational vs. observational inquiry
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Experimental vs. correlational vs. observational inquiry* (verified via 10-item post-reading MCQ).
+  - **Part 13: Parsimony (Occam's razor) in theory selection**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Parsimony (Occam's razor) in theory selection; Empirical evidence, operationalization, and real-world application of Parsimony (Occam's razor) in theory selection
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Parsimony (Occam's razor) in theory selection* (verified via 10-item post-reading MCQ).
+  - **Part 14: Limits of introspection and rise of objective behavioral chronometry**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Limits of introspection and rise of objective behavioral chronometry; Empirical evidence, operationalization, and real-world application of Limits of introspection and rise of objective behavioral chronometry
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Limits of introspection and rise of objective behavioral chronometry* (verified via 10-item post-reading MCQ).
+  - **Part 15: Scientific realism vs. instrumentalism**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Scientific realism vs. instrumentalism; Empirical evidence, operationalization, and real-world application of Scientific realism vs. instrumentalism
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Scientific realism vs. instrumentalism* (verified via 10-item post-reading MCQ).
+  - **Part 16: Replication crisis roots and modern self-correction**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Replication crisis roots and modern self-correction; Empirical evidence, operationalization, and real-world application of Replication crisis roots and modern self-correction
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Replication crisis roots and modern self-correction* (verified via 10-item post-reading MCQ).
+  - **Part 17: Ethical ethos of scientific skepticism and humility**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ethical ethos of scientific skepticism and humility; Empirical evidence, operationalization, and real-world application of Ethical ethos of scientific skepticism and humility
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ethical ethos of scientific skepticism and humility* (verified via 10-item post-reading MCQ).
+
+### Unit 2: Variables, Measurement, and Psychophysics Basics
+- **Stage & Progression:** Stage 1 (Philosophy, Measurement, Psychophysics, and Validity Control — Beginner / Foundations)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Variables, Measurement, and Psychophysics Basics* within Experimental Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 1 and mastery of earlier Stage 1–1 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Variables, Measurement, and Psychophysics Basics* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world experimental psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 1 (where applicable). Feeds directly into Unit 3.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Independent variables (manipulated) vs. subject/organismic variables**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Independent variables (manipulated) vs. subject/organismic variables; Empirical evidence, operationalization, and real-world application of Independent variables (manipulated) vs. subject/organismic variables
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Independent variables (manipulated) vs. subject/organismic variables* (verified via 10-item post-reading MCQ).
+  - **Part 02: Dependent variables: behavioral, physiological, self-report, neural**
+    - *Topics:* Dependent variables; Applied & methodological implications of dependent variables
+    - *Subtopics:* behavioral; physiological; self-report; neural
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Dependent variables: behavioral, physiological, self-report, neural* (verified via 10-item post-reading MCQ).
+  - **Part 03: Extraneous variables vs. confounding variables**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Extraneous variables vs. confounding variables; Empirical evidence, operationalization, and real-world application of Extraneous variables vs. confounding variables
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Extraneous variables vs. confounding variables* (verified via 10-item post-reading MCQ).
+  - **Part 04: Mediators (mechanisms) vs. moderators (boundary conditions)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Mediators (mechanisms) vs. moderators (boundary conditions); Empirical evidence, operationalization, and real-world application of Mediators (mechanisms) vs. moderators (boundary conditions)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mediators (mechanisms) vs. moderators (boundary conditions)* (verified via 10-item post-reading MCQ).
+  - **Part 05: Stevens's measurement scales: nominal, ordinal, interval, ratio**
+    - *Topics:* Stevens's measurement scales; Applied & methodological implications of stevens's measurement scales
+    - *Subtopics:* nominal; ordinal; interval; ratio
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Stevens's measurement scales: nominal, ordinal, interval, ratio* (verified via 10-item post-reading MCQ).
+  - **Part 06: Validity vs. reliability of laboratory dependent measures**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Validity vs. reliability of laboratory dependent measures; Empirical evidence, operationalization, and real-world application of Validity vs. reliability of laboratory dependent measures
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Validity vs. reliability of laboratory dependent measures* (verified via 10-item post-reading MCQ).
+  - **Part 07: Sensitivity, floor effects, and ceiling effects in task calibration**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Sensitivity, floor effects, and ceiling effects in task calibration; Empirical evidence, operationalization, and real-world application of Sensitivity, floor effects, and ceiling effects in task calibration
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sensitivity, floor effects, and ceiling effects in task calibration* (verified via 10-item post-reading MCQ).
+  - **Part 08: Fechner's classical psychophysics: absolute threshold (RL) and difference threshold (DL/JND)**
+    - *Topics:* Fechner's classical psychophysics; Applied & methodological implications of fechner's classical psychophysics
+    - *Subtopics:* absolute threshold (RL); difference threshold (DL/JND)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Fechner's classical psychophysics: absolute threshold (RL) and difference threshold (DL/JND)* (verified via 10-item post-reading MCQ).
+  - **Part 09: Method of limits (ascending/descending, habituation/anticipation errors)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Method of limits (ascending/descending, habituation/anticipation errors); Empirical evidence, operationalization, and real-world application of Method of limits (ascending/descending, habituation/anticipation errors)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Method of limits (ascending/descending, habituation/anticipation errors)* (verified via 10-item post-reading MCQ).
+  - **Part 10: Method of constant stimuli (psychometric function)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Method of constant stimuli (psychometric function); Empirical evidence, operationalization, and real-world application of Method of constant stimuli (psychometric function)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Method of constant stimuli (psychometric function)* (verified via 10-item post-reading MCQ).
+  - **Part 11: Method of adjustment (average error)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Method of adjustment (average error); Empirical evidence, operationalization, and real-world application of Method of adjustment (average error)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Method of adjustment (average error)* (verified via 10-item post-reading MCQ).
+  - **Part 12: Weber's law (Delta I / I = k) and boundary breakdowns**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Weber's law (Delta I / I = k) and boundary breakdowns; Empirical evidence, operationalization, and real-world application of Weber's law (Delta I / I = k) and boundary breakdowns
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Weber's law (Delta I / I = k) and boundary breakdowns* (verified via 10-item post-reading MCQ).
+  - **Part 13: Fechner's logarithmic law (S = k log I)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Fechner's logarithmic law (S = k log I); Empirical evidence, operationalization, and real-world application of Fechner's logarithmic law (S = k log I)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Fechner's logarithmic law (S = k log I)* (verified via 10-item post-reading MCQ).
+  - **Part 14: Stevens's power law (S = k I^n) via magnitude estimation & cross-modality matching**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Stevens's power law (S = k I^n) via magnitude estimation & cross-modality matching; Empirical evidence, operationalization, and real-world application of Stevens's power law (S = k I^n) via magnitude estimation & cross-modality matching
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Stevens's power law (S = k I^n) via magnitude estimation & cross-modality matching* (verified via 10-item post-reading MCQ).
+  - **Part 15: Reaction time (RT), accuracy, and speed-accuracy trade-off**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Reaction time (RT), accuracy, and speed-accuracy trade-off; Empirical evidence, operationalization, and real-world application of Reaction time (RT), accuracy, and speed-accuracy trade-off
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Reaction time (RT), accuracy, and speed-accuracy trade-off* (verified via 10-item post-reading MCQ).
+  - **Part 16: Donders's subtraction logic (simple, go/no-go, choice RT)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Donders's subtraction logic (simple, go/no-go, choice RT); Empirical evidence, operationalization, and real-world application of Donders's subtraction logic (simple, go/no-go, choice RT)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Donders's subtraction logic (simple, go/no-go, choice RT)* (verified via 10-item post-reading MCQ).
+  - **Part 17: Hick-Hyman law (choice RT linear with log2 bits of information)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Hick-Hyman law (choice RT linear with log2 bits of information); Empirical evidence, operationalization, and real-world application of Hick-Hyman law (choice RT linear with log2 bits of information)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Hick-Hyman law (choice RT linear with log2 bits of information)* (verified via 10-item post-reading MCQ).
+
+### Unit 3: Signal Detection Theory and Choice Response Time
+- **Stage & Progression:** Stage 1 (Philosophy, Measurement, Psychophysics, and Validity Control — Beginner / Foundations)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Signal Detection Theory and Choice Response Time* within Experimental Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 2 and mastery of earlier Stage 1–1 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Signal Detection Theory and Choice Response Time* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world experimental psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 2 (where applicable). Feeds directly into Unit 4.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Critique of classical threshold theory: confounding sensitivity with response bias**
+    - *Topics:* Critique of classical threshold theory; Applied & methodological implications of critique of classical threshold theory
+    - *Subtopics:* confounding sensitivity with response bias; Empirical evidence and boundary conditions of critique of classical threshold theory
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Critique of classical threshold theory: confounding sensitivity with response bias* (verified via 10-item post-reading MCQ).
+  - **Part 02: SDT perceptual evidence distributions: Noise vs. Signal+Noise**
+    - *Topics:* SDT perceptual evidence distributions; Applied & methodological implications of sdt perceptual evidence distributions
+    - *Subtopics:* Noise; . Signal+Noise
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *SDT perceptual evidence distributions: Noise vs. Signal+Noise* (verified via 10-item post-reading MCQ).
+  - **Part 03: 2x2 outcome matrix: Hits, Misses, False Alarms, Correct Rejections**
+    - *Topics:* 2x2 outcome matrix; Applied & methodological implications of 2x2 outcome matrix
+    - *Subtopics:* Hits; Misses; False Alarms; Correct Rejections
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *2x2 outcome matrix: Hits, Misses, False Alarms, Correct Rejections* (verified via 10-item post-reading MCQ).
+  - **Part 04: Calculating Sensitivity (d') in z-space**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Calculating Sensitivity (d') in z-space; Empirical evidence, operationalization, and real-world application of Calculating Sensitivity (d') in z-space
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Calculating Sensitivity (d') in z-space* (verified via 10-item post-reading MCQ).
+  - **Part 05: Calculating Response Criterion / Bias (beta and c)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Calculating Response Criterion / Bias (beta and c); Empirical evidence, operationalization, and real-world application of Calculating Response Criterion / Bias (beta and c)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Calculating Response Criterion / Bias (beta and c)* (verified via 10-item post-reading MCQ).
+  - **Part 06: Factors shifting criterion: payoffs (reward/penalty) and signal base rate**
+    - *Topics:* Factors shifting criterion; Applied & methodological implications of factors shifting criterion
+    - *Subtopics:* payoffs (reward/penalty); signal base rate
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Factors shifting criterion: payoffs (reward/penalty) and signal base rate* (verified via 10-item post-reading MCQ).
+  - **Part 07: Receiver Operating Characteristic (ROC) curves and Area Under Curve (AUC)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Receiver Operating Characteristic (ROC) curves and Area Under Curve (AUC); Empirical evidence, operationalization, and real-world application of Receiver Operating Characteristic (ROC) curves and Area Under Curve (AUC)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Receiver Operating Characteristic (ROC) curves and Area Under Curve (AUC)* (verified via 10-item post-reading MCQ).
+  - **Part 08: Yes-No vs. Two-Alternative Forced-Choice (2AFC) paradigms**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Yes-No vs. Two-Alternative Forced-Choice (2AFC) paradigms; Empirical evidence, operationalization, and real-world application of Yes-No vs. Two-Alternative Forced-Choice (2AFC) paradigms
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Yes-No vs. Two-Alternative Forced-Choice (2AFC) paradigms* (verified via 10-item post-reading MCQ).
+  - **Part 09: Unequal-variance SDT and confidence-rating ROCs in recognition memory**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Unequal-variance SDT and confidence-rating ROCs in recognition memory; Empirical evidence, operationalization, and real-world application of Unequal-variance SDT and confidence-rating ROCs in recognition memory
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Unequal-variance SDT and confidence-rating ROCs in recognition memory* (verified via 10-item post-reading MCQ).
+  - **Part 10: Applying SDT to eyewitness lineups, medical radiology, and threat detection**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Applying SDT to eyewitness lineups, medical radiology, and threat detection; Empirical evidence, operationalization, and real-world application of Applying SDT to eyewitness lineups, medical radiology, and threat detection
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Applying SDT to eyewitness lineups, medical radiology, and threat detection* (verified via 10-item post-reading MCQ).
+  - **Part 11: Ex-Gaussian decomposition of RT distributions (mu, sigma, tau)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ex-Gaussian decomposition of RT distributions (mu, sigma, tau); Empirical evidence, operationalization, and real-world application of Ex-Gaussian decomposition of RT distributions (mu, sigma, tau)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ex-Gaussian decomposition of RT distributions (mu, sigma, tau)* (verified via 10-item post-reading MCQ).
+  - **Part 12: Inverse efficiency score and balanced integration score**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Inverse efficiency score and balanced integration score; Empirical evidence, operationalization, and real-world application of Inverse efficiency score and balanced integration score
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Inverse efficiency score and balanced integration score* (verified via 10-item post-reading MCQ).
+  - **Part 13: Sequential sampling intuition (drift rate and decision threshold)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Sequential sampling intuition (drift rate and decision threshold); Empirical evidence, operationalization, and real-world application of Sequential sampling intuition (drift rate and decision threshold)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sequential sampling intuition (drift rate and decision threshold)* (verified via 10-item post-reading MCQ).
+  - **Part 14: Managing anticipatory fast guesses and slow-lapse outlier trimming**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Managing anticipatory fast guesses and slow-lapse outlier trimming; Empirical evidence, operationalization, and real-world application of Managing anticipatory fast guesses and slow-lapse outlier trimming
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Managing anticipatory fast guesses and slow-lapse outlier trimming* (verified via 10-item post-reading MCQ).
+  - **Part 15: Sternberg's additive factors vs. cascade models**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Sternberg's additive factors vs. cascade models; Empirical evidence, operationalization, and real-world application of Sternberg's additive factors vs. cascade models
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sternberg's additive factors vs. cascade models* (verified via 10-item post-reading MCQ).
+  - **Part 16: Adaptive psychophysical staircases (2-up/1-down, QUEST)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Adaptive psychophysical staircases (2-up/1-down, QUEST); Empirical evidence, operationalization, and real-world application of Adaptive psychophysical staircases (2-up/1-down, QUEST)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Adaptive psychophysical staircases (2-up/1-down, QUEST)* (verified via 10-item post-reading MCQ).
+  - **Part 17: Software implementation of SDT and RT analyses**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Software implementation of SDT and RT analyses; Empirical evidence, operationalization, and real-world application of Software implementation of SDT and RT analyses
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Software implementation of SDT and RT analyses* (verified via 10-item post-reading MCQ).
+
+### Unit 4: Controlling Extraneous Variables and Threats to Validity
+- **Stage & Progression:** Stage 1 (Philosophy, Measurement, Psychophysics, and Validity Control — Beginner / Foundations)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Controlling Extraneous Variables and Threats to Validity* within Experimental Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 3 and mastery of earlier Stage 1–1 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Controlling Extraneous Variables and Threats to Validity* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world experimental psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 3 (where applicable). Feeds directly into Unit 5.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Cook and Campbell's four validities: internal, external, construct, statistical conclusion**
+    - *Topics:* Cook and Campbell's four validities; Applied & methodological implications of cook and campbell's four validities
+    - *Subtopics:* internal; external; construct; statistical conclusion
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cook and Campbell's four validities: internal, external, construct, statistical conclusion* (verified via 10-item post-reading MCQ).
+  - **Part 02: Threats to internal validity: history, maturation, testing, instrumentation**
+    - *Topics:* Threats to internal validity; Applied & methodological implications of threats to internal validity
+    - *Subtopics:* history; maturation; testing; instrumentation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Threats to internal validity: history, maturation, testing, instrumentation* (verified via 10-item post-reading MCQ).
+  - **Part 03: Statistical regression to the mean in extreme-group selection**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Statistical regression to the mean in extreme-group selection; Empirical evidence, operationalization, and real-world application of Statistical regression to the mean in extreme-group selection
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Statistical regression to the mean in extreme-group selection* (verified via 10-item post-reading MCQ).
+  - **Part 04: Selection bias and selection-by-maturation interactions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Selection bias and selection-by-maturation interactions; Empirical evidence, operationalization, and real-world application of Selection bias and selection-by-maturation interactions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Selection bias and selection-by-maturation interactions* (verified via 10-item post-reading MCQ).
+  - **Part 05: Differential attrition (mortality) and survivorship bias**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Differential attrition (mortality) and survivorship bias; Empirical evidence, operationalization, and real-world application of Differential attrition (mortality) and survivorship bias
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Differential attrition (mortality) and survivorship bias* (verified via 10-item post-reading MCQ).
+  - **Part 06: Diffusion of treatment, compensatory equalization, compensatory rivalry, resentful demoralization**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Diffusion of treatment, compensatory equalization, compensatory rivalry, resentful demoralization; Empirical evidence, operationalization, and real-world application of Diffusion of treatment, compensatory equalization, compensatory rivalry, resentful demoralization
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Diffusion of treatment, compensatory equalization, compensatory rivalry, resentful demoralization* (verified via 10-item post-reading MCQ).
+  - **Part 07: Experimenter expectancy effects (Rosenthal's bright/dull rats) and double-blind design**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Experimenter expectancy effects (Rosenthal's bright/dull rats) and double-blind design; Empirical evidence, operationalization, and real-world application of Experimenter expectancy effects (Rosenthal's bright/dull rats) and double-blind design
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Experimenter expectancy effects (Rosenthal's bright/dull rats) and double-blind design* (verified via 10-item post-reading MCQ).
+  - **Part 08: Demand characteristics (Orne): good, apprehensive, and 'screw-you' participant roles**
+    - *Topics:* Demand characteristics (Orne); Applied & methodological implications of demand characteristics (orne)
+    - *Subtopics:* good; apprehensive; 'screw-you' participant roles
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Demand characteristics (Orne): good, apprehensive, and 'screw-you' participant roles* (verified via 10-item post-reading MCQ).
+  - **Part 09: Automating instructions and stimulus delivery to standardize sessions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Automating instructions and stimulus delivery to standardize sessions; Empirical evidence, operationalization, and real-world application of Automating instructions and stimulus delivery to standardize sessions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Automating instructions and stimulus delivery to standardize sessions* (verified via 10-item post-reading MCQ).
+  - **Part 10: Random assignment vs. random sampling (internal vs. external validity)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Random assignment vs. random sampling (internal vs. external validity); Empirical evidence, operationalization, and real-world application of Random assignment vs. random sampling (internal vs. external validity)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Random assignment vs. random sampling (internal vs. external validity)* (verified via 10-item post-reading MCQ).
+  - **Part 11: Control group selection: no-treatment, waitlist, active attention/placebo, yoked**
+    - *Topics:* Control group selection; Applied & methodological implications of control group selection
+    - *Subtopics:* no-treatment; waitlist; active attention/placebo; yoked
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Control group selection: no-treatment, waitlist, active attention/placebo, yoked* (verified via 10-item post-reading MCQ).
+  - **Part 12: Manipulation checks: placement, demand risk, and interpretation**
+    - *Topics:* Manipulation checks; Applied & methodological implications of manipulation checks
+    - *Subtopics:* placement; demand risk; interpretation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Manipulation checks: placement, demand risk, and interpretation* (verified via 10-item post-reading MCQ).
+  - **Part 13: Constancy of conditions (lighting, noise, time of day, experimenter)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Constancy of conditions (lighting, noise, time of day, experimenter); Empirical evidence, operationalization, and real-world application of Constancy of conditions (lighting, noise, time of day, experimenter)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Constancy of conditions (lighting, noise, time of day, experimenter)* (verified via 10-item post-reading MCQ).
+  - **Part 14: Balancing and elimination techniques for nuisance variables**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Balancing and elimination techniques for nuisance variables; Empirical evidence, operationalization, and real-world application of Balancing and elimination techniques for nuisance variables
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Balancing and elimination techniques for nuisance variables* (verified via 10-item post-reading MCQ).
+  - **Part 15: Construct validity threats: evaluation apprehension, mono-method bias**
+    - *Topics:* Construct validity threats; Applied & methodological implications of construct validity threats
+    - *Subtopics:* evaluation apprehension; mono-method bias
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Construct validity threats: evaluation apprehension, mono-method bias* (verified via 10-item post-reading MCQ).
+  - **Part 16: External validity threats: WEIRD samples, lab artificiality, pretest sensitization**
+    - *Topics:* External validity threats; Applied & methodological implications of external validity threats
+    - *Subtopics:* WEIRD samples; lab artificiality; pretest sensitization
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *External validity threats: WEIRD samples, lab artificiality, pretest sensitization* (verified via 10-item post-reading MCQ).
+  - **Part 17: Trade-offs between tight internal control and ecological generalizability**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Trade-offs between tight internal control and ecological generalizability; Empirical evidence, operationalization, and real-world application of Trade-offs between tight internal control and ecological generalizability
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Trade-offs between tight internal control and ecological generalizability* (verified via 10-item post-reading MCQ).
+
+### Unit 5: Research Ethics and Lab Governance
+- **Stage & Progression:** Stage 1 (Philosophy, Measurement, Psychophysics, and Validity Control — Beginner / Foundations)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Research Ethics and Lab Governance* within Experimental Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 4 and mastery of earlier Stage 1–1 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Research Ethics and Lab Governance* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world experimental psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 4 (where applicable). Feeds directly into Unit 6.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Historical abuses: Nuremberg, Tuskegee, Willowbrook, Milgram/Zimbardo critiques**
+    - *Topics:* Historical abuses; Applied & methodological implications of historical abuses
+    - *Subtopics:* Nuremberg; Tuskegee; Willowbrook; Milgram/Zimbardo critiques
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Historical abuses: Nuremberg, Tuskegee, Willowbrook, Milgram/Zimbardo critiques* (verified via 10-item post-reading MCQ).
+  - **Part 02: Nuremberg Code and Declaration of Helsinki**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Nuremberg Code and Declaration of Helsinki; Empirical evidence, operationalization, and real-world application of Nuremberg Code and Declaration of Helsinki
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Nuremberg Code and Declaration of Helsinki* (verified via 10-item post-reading MCQ).
+  - **Part 03: Belmont Report: Respect for Persons, Beneficence, Justice**
+    - *Topics:* Belmont Report; Applied & methodological implications of belmont report
+    - *Subtopics:* Respect for Persons; Beneficence; Justice
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Belmont Report: Respect for Persons, Beneficence, Justice* (verified via 10-item post-reading MCQ).
+  - **Part 04: APA Ethical Standards 8.01–8.15 for Research and Publication**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of APA Ethical Standards 8.01–8.15 for Research and Publication; Empirical evidence, operationalization, and real-world application of APA Ethical Standards 8.01–8.15 for Research and Publication
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *APA Ethical Standards 8.01–8.15 for Research and Publication* (verified via 10-item post-reading MCQ).
+  - **Part 05: Institutional Review Boards (IRB): exempt, expedited, full-board review**
+    - *Topics:* Institutional Review Boards (IRB); Applied & methodological implications of institutional review boards (irb)
+    - *Subtopics:* exempt; expedited; full-board review
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Institutional Review Boards (IRB): exempt, expedited, full-board review* (verified via 10-item post-reading MCQ).
+  - **Part 06: Informed consent: comprehension, voluntariness, right to withdraw without penalty**
+    - *Topics:* Informed consent; Applied & methodological implications of informed consent
+    - *Subtopics:* comprehension; voluntariness; right to withdraw without penalty
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Informed consent: comprehension, voluntariness, right to withdraw without penalty* (verified via 10-item post-reading MCQ).
+  - **Part 07: Research with minors (parental permission + child assent) and vulnerable groups**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Research with minors (parental permission + child assent) and vulnerable groups; Empirical evidence, operationalization, and real-world application of Research with minors (parental permission + child assent) and vulnerable groups
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Research with minors (parental permission + child assent) and vulnerable groups* (verified via 10-item post-reading MCQ).
+  - **Part 08: Deception: active vs. passive, scientific justification, prohibiting harm/pain**
+    - *Topics:* Deception; Applied & methodological implications of deception
+    - *Subtopics:* active; . passive; scientific justification; prohibiting harm/pain
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Deception: active vs. passive, scientific justification, prohibiting harm/pain* (verified via 10-item post-reading MCQ).
+  - **Part 09: Post-experimental debriefing: dehoaxing and desensitizing**
+    - *Topics:* Post-experimental debriefing; Applied & methodological implications of post-experimental debriefing
+    - *Subtopics:* dehoaxing; desensitizing
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Post-experimental debriefing: dehoaxing and desensitizing* (verified via 10-item post-reading MCQ).
+  - **Part 10: Confidentiality, anonymization, and data security in digital labs**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Confidentiality, anonymization, and data security in digital labs; Empirical evidence, operationalization, and real-world application of Confidentiality, anonymization, and data security in digital labs
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Confidentiality, anonymization, and data security in digital labs* (verified via 10-item post-reading MCQ).
+  - **Part 11: Online crowdsourcing ethics (fair pay, bot filtering, consent)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Online crowdsourcing ethics (fair pay, bot filtering, consent); Empirical evidence, operationalization, and real-world application of Online crowdsourcing ethics (fair pay, bot filtering, consent)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Online crowdsourcing ethics (fair pay, bot filtering, consent)* (verified via 10-item post-reading MCQ).
+  - **Part 12: Animal research ethics: IACUC, 3Rs (Replacement, Reduction, Refinement)**
+    - *Topics:* Animal research ethics; Applied & methodological implications of animal research ethics
+    - *Subtopics:* IACUC; 3Rs (Replacement; Reduction; Refinement)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Animal research ethics: IACUC, 3Rs (Replacement, Reduction, Refinement)* (verified via 10-item post-reading MCQ).
+  - **Part 13: Research misconduct: fabrication, falsification, plagiarism (FFP)**
+    - *Topics:* Research misconduct; Applied & methodological implications of research misconduct
+    - *Subtopics:* fabrication; falsification; plagiarism (FFP)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Research misconduct: fabrication, falsification, plagiarism (FFP)* (verified via 10-item post-reading MCQ).
+  - **Part 14: Questionable Research Practices vs. outright fraud**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Questionable Research Practices vs. outright fraud; Empirical evidence, operationalization, and real-world application of Questionable Research Practices vs. outright fraud
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Questionable Research Practices vs. outright fraud* (verified via 10-item post-reading MCQ).
+  - **Part 15: Authorship credit (CRediT taxonomy), mentoring, and data ownership**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Authorship credit (CRediT taxonomy), mentoring, and data ownership; Empirical evidence, operationalization, and real-world application of Authorship credit (CRediT taxonomy), mentoring, and data ownership
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Authorship credit (CRediT taxonomy), mentoring, and data ownership* (verified via 10-item post-reading MCQ).
+  - **Part 16: Conflict of interest disclosure**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Conflict of interest disclosure; Empirical evidence, operationalization, and real-world application of Conflict of interest disclosure
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Conflict of interest disclosure* (verified via 10-item post-reading MCQ).
+  - **Part 17: Whistleblowing and lab culture of integrity**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Whistleblowing and lab culture of integrity; Empirical evidence, operationalization, and real-world application of Whistleblowing and lab culture of integrity
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Whistleblowing and lab culture of integrity* (verified via 10-item post-reading MCQ).
+
+### Unit 6: Between-Subjects Experimental Designs
+- **Stage & Progression:** Stage 2 (Core Experimental, Small-N, and Quasi-Experimental Designs — Beginner to intermediate / Conceptual Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Between-Subjects Experimental Designs* within Experimental Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 5 and mastery of earlier Stage 1–2 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Between-Subjects Experimental Designs* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world experimental psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 5 (where applicable). Feeds directly into Unit 7.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Core logic of independent-groups randomized experiments**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Core logic of independent-groups randomized experiments; Empirical evidence, operationalization, and real-world application of Core logic of independent-groups randomized experiments
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Core logic of independent-groups randomized experiments* (verified via 10-item post-reading MCQ).
+  - **Part 02: Two-group posttest-only randomized design**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Two-group posttest-only randomized design; Empirical evidence, operationalization, and real-world application of Two-group posttest-only randomized design
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Two-group posttest-only randomized design* (verified via 10-item post-reading MCQ).
+  - **Part 03: Two-group pretest-posttest randomized design (power & attrition checks)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Two-group pretest-posttest randomized design (power & attrition checks); Empirical evidence, operationalization, and real-world application of Two-group pretest-posttest randomized design (power & attrition checks)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Two-group pretest-posttest randomized design (power & attrition checks)* (verified via 10-item post-reading MCQ).
+  - **Part 04: Solomon four-group design isolating pretest sensitization**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Solomon four-group design isolating pretest sensitization; Empirical evidence, operationalization, and real-world application of Solomon four-group design isolating pretest sensitization
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Solomon four-group design isolating pretest sensitization* (verified via 10-item post-reading MCQ).
+  - **Part 05: Multilevel single-factor designs (3+ levels) for nonlinear/dose-response curves**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Multilevel single-factor designs (3+ levels) for nonlinear/dose-response curves; Empirical evidence, operationalization, and real-world application of Multilevel single-factor designs (3+ levels) for nonlinear/dose-response curves
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Multilevel single-factor designs (3+ levels) for nonlinear/dose-response curves* (verified via 10-item post-reading MCQ).
+  - **Part 06: Block randomization and stratified random assignment**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Block randomization and stratified random assignment; Empirical evidence, operationalization, and real-world application of Block randomization and stratified random assignment
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Block randomization and stratified random assignment* (verified via 10-item post-reading MCQ).
+  - **Part 07: Matched-groups (matched-subjects) design on a correlated pretest/blocking variable**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Matched-groups (matched-subjects) design on a correlated pretest/blocking variable; Empirical evidence, operationalization, and real-world application of Matched-groups (matched-subjects) design on a correlated pretest/blocking variable
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Matched-groups (matched-subjects) design on a correlated pretest/blocking variable* (verified via 10-item post-reading MCQ).
+  - **Part 08: Natural / ex post facto subject-variable designs and causal limits**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Natural / ex post facto subject-variable designs and causal limits; Empirical evidence, operationalization, and real-world application of Natural / ex post facto subject-variable designs and causal limits
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Natural / ex post facto subject-variable designs and causal limits* (verified via 10-item post-reading MCQ).
+  - **Part 09: Partitioning variance: between-group systematic + error vs. within-group individual differences**
+    - *Topics:* Partitioning variance; Applied & methodological implications of partitioning variance
+    - *Subtopics:* between-group systematic + error; . within-group individual differences
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Partitioning variance: between-group systematic + error vs. within-group individual differences* (verified via 10-item post-reading MCQ).
+  - **Part 10: Minimizing error variance through homogeneity, standardized protocols, reliable measures**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Minimizing error variance through homogeneity, standardized protocols, reliable measures; Empirical evidence, operationalization, and real-world application of Minimizing error variance through homogeneity, standardized protocols, reliable measures
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Minimizing error variance through homogeneity, standardized protocols, reliable measures* (verified via 10-item post-reading MCQ).
+  - **Part 11: Sample size costs of between-subjects designs vs. within-subjects**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Sample size costs of between-subjects designs vs. within-subjects; Empirical evidence, operationalization, and real-world application of Sample size costs of between-subjects designs vs. within-subjects
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sample size costs of between-subjects designs vs. within-subjects* (verified via 10-item post-reading MCQ).
+  - **Part 12: Checking randomization balance and handling non-compliance**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Checking randomization balance and handling non-compliance; Empirical evidence, operationalization, and real-world application of Checking randomization balance and handling non-compliance
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Checking randomization balance and handling non-compliance* (verified via 10-item post-reading MCQ).
+  - **Part 13: Analyzing two-group designs: Welch's t-test default**
+    - *Topics:* Analyzing two-group designs; Applied & methodological implications of analyzing two-group designs
+    - *Subtopics:* Welch's t-test default; Empirical evidence and boundary conditions of analyzing two-group designs
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Analyzing two-group designs: Welch's t-test default* (verified via 10-item post-reading MCQ).
+  - **Part 14: Analyzing multilevel designs: one-way ANOVA, planned contrasts, post-hoc tests**
+    - *Topics:* Analyzing multilevel designs; Applied & methodological implications of analyzing multilevel designs
+    - *Subtopics:* one-way ANOVA; planned contrasts; post-hoc tests
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Analyzing multilevel designs: one-way ANOVA, planned contrasts, post-hoc tests* (verified via 10-item post-reading MCQ).
+  - **Part 15: Parametric vs. nonparametric (Mann-Whitney, Kruskal-Wallis) choices**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Parametric vs. nonparametric (Mann-Whitney, Kruskal-Wallis) choices; Empirical evidence, operationalization, and real-world application of Parametric vs. nonparametric (Mann-Whitney, Kruskal-Wallis) choices
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Parametric vs. nonparametric (Mann-Whitney, Kruskal-Wallis) choices* (verified via 10-item post-reading MCQ).
+  - **Part 16: Effect sizes: Cohen's d, Hedges' g, eta-squared, omega-squared**
+    - *Topics:* Effect sizes; Applied & methodological implications of effect sizes
+    - *Subtopics:* Cohen's d; Hedges' g; eta-squared; omega-squared
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Effect sizes: Cohen's d, Hedges' g, eta-squared, omega-squared* (verified via 10-item post-reading MCQ).
+  - **Part 17: Writing clear Method and Results sections for between-subjects experiments**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Writing clear Method and Results sections for between-subjects experiments; Empirical evidence, operationalization, and real-world application of Writing clear Method and Results sections for between-subjects experiments
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Writing clear Method and Results sections for between-subjects experiments* (verified via 10-item post-reading MCQ).
+
+### Unit 7: Within-Subjects (Repeated-Measures) Designs
+- **Stage & Progression:** Stage 2 (Core Experimental, Small-N, and Quasi-Experimental Designs — Beginner to intermediate / Conceptual Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Within-Subjects (Repeated-Measures) Designs* within Experimental Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 6 and mastery of earlier Stage 1–2 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Within-Subjects (Repeated-Measures) Designs* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world experimental psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 6 (where applicable). Feeds directly into Unit 8.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Logic of each participant serving as their own baseline control**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Logic of each participant serving as their own baseline control; Empirical evidence, operationalization, and real-world application of Logic of each participant serving as their own baseline control
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Logic of each participant serving as their own baseline control* (verified via 10-item post-reading MCQ).
+  - **Part 02: Massive power gain by partitioning out inter-individual variance**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Massive power gain by partitioning out inter-individual variance; Empirical evidence, operationalization, and real-world application of Massive power gain by partitioning out inter-individual variance
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Massive power gain by partitioning out inter-individual variance* (verified via 10-item post-reading MCQ).
+  - **Part 03: Order effects: practice, fatigue, boredom, sensitization**
+    - *Topics:* Order effects; Applied & methodological implications of order effects
+    - *Subtopics:* practice; fatigue; boredom; sensitization
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Order effects: practice, fatigue, boredom, sensitization* (verified via 10-item post-reading MCQ).
+  - **Part 04: Carryover effects and asymmetric transfer between conditions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Carryover effects and asymmetric transfer between conditions; Empirical evidence, operationalization, and real-world application of Carryover effects and asymmetric transfer between conditions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Carryover effects and asymmetric transfer between conditions* (verified via 10-item post-reading MCQ).
+  - **Part 05: Complete counterbalancing (all k! orders) for small k**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Complete counterbalancing (all k! orders) for small k; Empirical evidence, operationalization, and real-world application of Complete counterbalancing (all k! orders) for small k
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Complete counterbalancing (all k! orders) for small k* (verified via 10-item post-reading MCQ).
+  - **Part 06: ABBA counterbalancing for linear practice effects**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of ABBA counterbalancing for linear practice effects; Empirical evidence, operationalization, and real-world application of ABBA counterbalancing for linear practice effects
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *ABBA counterbalancing for linear practice effects* (verified via 10-item post-reading MCQ).
+  - **Part 07: Latin square and balanced Latin square (Williams design) for larger k**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Latin square and balanced Latin square (Williams design) for larger k; Empirical evidence, operationalization, and real-world application of Latin square and balanced Latin square (Williams design) for larger k
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Latin square and balanced Latin square (Williams design) for larger k* (verified via 10-item post-reading MCQ).
+  - **Part 08: Trial-by-trial randomization vs. blocked presentation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Trial-by-trial randomization vs. blocked presentation; Empirical evidence, operationalization, and real-world application of Trial-by-trial randomization vs. blocked presentation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Trial-by-trial randomization vs. blocked presentation* (verified via 10-item post-reading MCQ).
+  - **Part 09: When within-subjects designs are impossible (irreversible learning, surgery, trauma)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of When within-subjects designs are impossible (irreversible learning, surgery, trauma); Empirical evidence, operationalization, and real-world application of When within-subjects designs are impossible (irreversible learning, surgery, trauma)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *When within-subjects designs are impossible (irreversible learning, surgery, trauma)* (verified via 10-item post-reading MCQ).
+  - **Part 10: Differential carryover detection and switching to between-subjects**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Differential carryover detection and switching to between-subjects; Empirical evidence, operationalization, and real-world application of Differential carryover detection and switching to between-subjects
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Differential carryover detection and switching to between-subjects* (verified via 10-item post-reading MCQ).
+  - **Part 11: Range effects (Poulton) when participants see all conditions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Range effects (Poulton) when participants see all conditions; Empirical evidence, operationalization, and real-world application of Range effects (Poulton) when participants see all conditions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Range effects (Poulton) when participants see all conditions* (verified via 10-item post-reading MCQ).
+  - **Part 12: Demand characteristics amplified by within-subjects contrast**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Demand characteristics amplified by within-subjects contrast; Empirical evidence, operationalization, and real-world application of Demand characteristics amplified by within-subjects contrast
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Demand characteristics amplified by within-subjects contrast* (verified via 10-item post-reading MCQ).
+  - **Part 13: Analyzing two conditions: paired-samples t-test and d_z vs. d_av**
+    - *Topics:* Analyzing two conditions; Applied & methodological implications of analyzing two conditions
+    - *Subtopics:* paired-samples t-test; d_z; . d_av
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Analyzing two conditions: paired-samples t-test and d_z vs. d_av* (verified via 10-item post-reading MCQ).
+  - **Part 14: Analyzing k conditions: repeated-measures ANOVA and sphericity (Greenhouse-Geisser)**
+    - *Topics:* Analyzing k conditions; Applied & methodological implications of analyzing k conditions
+    - *Subtopics:* repeated-measures ANOVA; sphericity (Greenhouse-Geisser)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Analyzing k conditions: repeated-measures ANOVA and sphericity (Greenhouse-Geisser)* (verified via 10-item post-reading MCQ).
+  - **Part 15: Transitioning from RM-ANOVA to Linear Mixed-Effects Models**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Transitioning from RM-ANOVA to Linear Mixed-Effects Models; Empirical evidence, operationalization, and real-world application of Transitioning from RM-ANOVA to Linear Mixed-Effects Models
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Transitioning from RM-ANOVA to Linear Mixed-Effects Models* (verified via 10-item post-reading MCQ).
+  - **Part 16: Nonparametric Friedman and Wilcoxon signed-rank tests**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Nonparametric Friedman and Wilcoxon signed-rank tests; Empirical evidence, operationalization, and real-world application of Nonparametric Friedman and Wilcoxon signed-rank tests
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Nonparametric Friedman and Wilcoxon signed-rank tests* (verified via 10-item post-reading MCQ).
+  - **Part 17: Reporting within-subjects counterbalancing and error bars (Cousineau-Morey)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Reporting within-subjects counterbalancing and error bars (Cousineau-Morey); Empirical evidence, operationalization, and real-world application of Reporting within-subjects counterbalancing and error bars (Cousineau-Morey)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Reporting within-subjects counterbalancing and error bars (Cousineau-Morey)* (verified via 10-item post-reading MCQ).
+
+### Unit 8: Factorial Experimental Designs
+- **Stage & Progression:** Stage 2 (Core Experimental, Small-N, and Quasi-Experimental Designs — Beginner to intermediate / Conceptual Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Factorial Experimental Designs* within Experimental Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 7 and mastery of earlier Stage 1–2 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Factorial Experimental Designs* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world experimental psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 7 (where applicable). Feeds directly into Unit 9.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Factorial notation (2x2, 2x3, 2x2x2): factors, levels, cells**
+    - *Topics:* Factorial notation (2x2, 2x3, 2x2x2); Applied & methodological implications of factorial notation (2x2, 2x3, 2x2x2)
+    - *Subtopics:* factors; levels; cells
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Factorial notation (2x2, 2x3, 2x2x2): factors, levels, cells* (verified via 10-item post-reading MCQ).
+  - **Part 02: Why factorial designs outperform separate one-factor experiments**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Why factorial designs outperform separate one-factor experiments; Empirical evidence, operationalization, and real-world application of Why factorial designs outperform separate one-factor experiments
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Why factorial designs outperform separate one-factor experiments* (verified via 10-item post-reading MCQ).
+  - **Part 03: Main effects (marginal means) vs. simple effects (cell comparisons)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Main effects (marginal means) vs. simple effects (cell comparisons); Empirical evidence, operationalization, and real-world application of Main effects (marginal means) vs. simple effects (cell comparisons)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Main effects (marginal means) vs. simple effects (cell comparisons)* (verified via 10-item post-reading MCQ).
+  - **Part 04: Statistical interactions: ordinal (spreading) vs. disordinal (crossover)**
+    - *Topics:* Statistical interactions; Applied & methodological implications of statistical interactions
+    - *Subtopics:* ordinal (spreading); . disordinal (crossover)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Statistical interactions: ordinal (spreading) vs. disordinal (crossover)* (verified via 10-item post-reading MCQ).
+  - **Part 05: Why main effects can be misleading when a crossover interaction exists**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Why main effects can be misleading when a crossover interaction exists; Empirical evidence, operationalization, and real-world application of Why main effects can be misleading when a crossover interaction exists
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Why main effects can be misleading when a crossover interaction exists* (verified via 10-item post-reading MCQ).
+  - **Part 06: Between-subjects, within-subjects, and mixed (split-plot) factorials**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Between-subjects, within-subjects, and mixed (split-plot) factorials; Empirical evidence, operationalization, and real-world application of Between-subjects, within-subjects, and mixed (split-plot) factorials
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Between-subjects, within-subjects, and mixed (split-plot) factorials* (verified via 10-item post-reading MCQ).
+  - **Part 07: Person x Situation (subject x manipulated variable) factorial designs**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Person x Situation (subject x manipulated variable) factorial designs; Empirical evidence, operationalization, and real-world application of Person x Situation (subject x manipulated variable) factorial designs
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Person x Situation (subject x manipulated variable) factorial designs* (verified via 10-item post-reading MCQ).
+  - **Part 08: Three-way interactions and interpretive complexity**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Three-way interactions and interpretive complexity; Empirical evidence, operationalization, and real-world application of Three-way interactions and interpretive complexity
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Three-way interactions and interpretive complexity* (verified via 10-item post-reading MCQ).
+  - **Part 09: Powering interactions: why attenuated interactions need 4x–16x sample size (Giner-Sorolla)**
+    - *Topics:* Powering interactions; Applied & methodological implications of powering interactions
+    - *Subtopics:* why attenuated interactions need 4x–16x sample size (Giner-Sorolla); Empirical evidence and boundary conditions of powering interactions
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Powering interactions: why attenuated interactions need 4x–16x sample size (Giner-Sorolla)* (verified via 10-item post-reading MCQ).
+  - **Part 10: Type I, Type II, and Type III Sums of Squares in unbalanced cells**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Type I, Type II, and Type III Sums of Squares in unbalanced cells; Empirical evidence, operationalization, and real-world application of Type I, Type II, and Type III Sums of Squares in unbalanced cells
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Type I, Type II, and Type III Sums of Squares in unbalanced cells* (verified via 10-item post-reading MCQ).
+  - **Part 11: Scale-dependent artifacts in non-crossover interactions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Scale-dependent artifacts in non-crossover interactions; Empirical evidence, operationalization, and real-world application of Scale-dependent artifacts in non-crossover interactions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Scale-dependent artifacts in non-crossover interactions* (verified via 10-item post-reading MCQ).
+  - **Part 12: Planned orthogonal contrasts vs. post-hoc familywise error control**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Planned orthogonal contrasts vs. post-hoc familywise error control; Empirical evidence, operationalization, and real-world application of Planned orthogonal contrasts vs. post-hoc familywise error control
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Planned orthogonal contrasts vs. post-hoc familywise error control* (verified via 10-item post-reading MCQ).
+  - **Part 13: Simple main effects follow-up with error control**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Simple main effects follow-up with error control; Empirical evidence, operationalization, and real-world application of Simple main effects follow-up with error control
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Simple main effects follow-up with error control* (verified via 10-item post-reading MCQ).
+  - **Part 14: Partial eta-squared vs. generalized eta-squared**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Partial eta-squared vs. generalized eta-squared; Empirical evidence, operationalization, and real-world application of Partial eta-squared vs. generalized eta-squared
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Partial eta-squared vs. generalized eta-squared* (verified via 10-item post-reading MCQ).
+  - **Part 15: Visualizing interactions: line/bar/raincloud plots with proper CIs**
+    - *Topics:* Visualizing interactions; Applied & methodological implications of visualizing interactions
+    - *Subtopics:* line/bar/raincloud plots with proper CIs; Empirical evidence and boundary conditions of visualizing interactions
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Visualizing interactions: line/bar/raincloud plots with proper CIs* (verified via 10-item post-reading MCQ).
+  - **Part 16: Preregistering directional interaction predictions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Preregistering directional interaction predictions; Empirical evidence, operationalization, and real-world application of Preregistering directional interaction predictions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Preregistering directional interaction predictions* (verified via 10-item post-reading MCQ).
+  - **Part 17: Interpreting null interactions cleanly**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Interpreting null interactions cleanly; Empirical evidence, operationalization, and real-world application of Interpreting null interactions cleanly
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Interpreting null interactions cleanly* (verified via 10-item post-reading MCQ).
+
+### Unit 9: Small-N and Single-Case Experimental Designs
+- **Stage & Progression:** Stage 2 (Core Experimental, Small-N, and Quasi-Experimental Designs — Beginner to intermediate / Conceptual Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Small-N and Single-Case Experimental Designs* within Experimental Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 8 and mastery of earlier Stage 1–2 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Small-N and Single-Case Experimental Designs* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world experimental psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 8 (where applicable). Feeds directly into Unit 10.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Historical idiographic roots: Fechner, Ebbinghaus, Pavlov, Skinner, psychophysics**
+    - *Topics:* Historical idiographic roots; Applied & methodological implications of historical idiographic roots
+    - *Subtopics:* Fechner; Ebbinghaus; Pavlov; Skinner; psychophysics
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Historical idiographic roots: Fechner, Ebbinghaus, Pavlov, Skinner, psychophysics* (verified via 10-item post-reading MCQ).
+  - **Part 02: Why averaging across subjects can distort individual learning curves (Estes)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Why averaging across subjects can distort individual learning curves (Estes); Empirical evidence, operationalization, and real-world application of Why averaging across subjects can distort individual learning curves (Estes)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Why averaging across subjects can distort individual learning curves (Estes)* (verified via 10-item post-reading MCQ).
+  - **Part 03: Baseline logic: stability, level, trend, variability before intervention**
+    - *Topics:* Baseline logic; Applied & methodological implications of baseline logic
+    - *Subtopics:* stability; level; trend; variability before intervention
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Baseline logic: stability, level, trend, variability before intervention* (verified via 10-item post-reading MCQ).
+  - **Part 04: ABAB (reversal / withdrawal) design and ethical/irreversibility constraints**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of ABAB (reversal / withdrawal) design and ethical/irreversibility constraints; Empirical evidence, operationalization, and real-world application of ABAB (reversal / withdrawal) design and ethical/irreversibility constraints
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *ABAB (reversal / withdrawal) design and ethical/irreversibility constraints* (verified via 10-item post-reading MCQ).
+  - **Part 05: Multiple-baseline designs: across behaviors, across settings, across participants**
+    - *Topics:* Multiple-baseline designs; Applied & methodological implications of multiple-baseline designs
+    - *Subtopics:* across behaviors; across settings; across participants
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Multiple-baseline designs: across behaviors, across settings, across participants* (verified via 10-item post-reading MCQ).
+  - **Part 06: Concurrent vs. non-concurrent multiple-baseline strength**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Concurrent vs. non-concurrent multiple-baseline strength; Empirical evidence, operationalization, and real-world application of Concurrent vs. non-concurrent multiple-baseline strength
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Concurrent vs. non-concurrent multiple-baseline strength* (verified via 10-item post-reading MCQ).
+  - **Part 07: Changing-criterion design for gradual shaping**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Changing-criterion design for gradual shaping; Empirical evidence, operationalization, and real-world application of Changing-criterion design for gradual shaping
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Changing-criterion design for gradual shaping* (verified via 10-item post-reading MCQ).
+  - **Part 08: Alternating-treatments (multielement) design for rapid comparison**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Alternating-treatments (multielement) design for rapid comparison; Empirical evidence, operationalization, and real-world application of Alternating-treatments (multielement) design for rapid comparison
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Alternating-treatments (multielement) design for rapid comparison* (verified via 10-item post-reading MCQ).
+  - **Part 09: Visual analysis: level, trend, variability, immediacy of effect, overlap, consistency**
+    - *Topics:* Visual analysis; Applied & methodological implications of visual analysis
+    - *Subtopics:* level; trend; variability; immediacy of effect; overlap; consistency
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Visual analysis: level, trend, variability, immediacy of effect, overlap, consistency* (verified via 10-item post-reading MCQ).
+  - **Part 10: What Works Clearinghouse (WWC) design and evidence standards**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of What Works Clearinghouse (WWC) design and evidence standards; Empirical evidence, operationalization, and real-world application of What Works Clearinghouse (WWC) design and evidence standards
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *What Works Clearinghouse (WWC) design and evidence standards* (verified via 10-item post-reading MCQ).
+  - **Part 11: Quantitative indices: Tau-U, NAP, BC-SMD**
+    - *Topics:* Quantitative indices; Applied & methodological implications of quantitative indices
+    - *Subtopics:* Tau-U; NAP; BC-SMD
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Quantitative indices: Tau-U, NAP, BC-SMD* (verified via 10-item post-reading MCQ).
+  - **Part 12: Randomization tests for single-case experiments**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Randomization tests for single-case experiments; Empirical evidence, operationalization, and real-world application of Randomization tests for single-case experiments
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Randomization tests for single-case experiments* (verified via 10-item post-reading MCQ).
+  - **Part 13: Autocorrelation challenges in time-series behavioral data**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Autocorrelation challenges in time-series behavioral data; Empirical evidence, operationalization, and real-world application of Autocorrelation challenges in time-series behavioral data
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Autocorrelation challenges in time-series behavioral data* (verified via 10-item post-reading MCQ).
+  - **Part 14: Small-N high-trial-count designs in vision science and neuroimaging**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Small-N high-trial-count designs in vision science and neuroimaging; Empirical evidence, operationalization, and real-world application of Small-N high-trial-count designs in vision science and neuroimaging
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Small-N high-trial-count designs in vision science and neuroimaging* (verified via 10-item post-reading MCQ).
+  - **Part 15: Establishing external validity via systematic direct replication**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Establishing external validity via systematic direct replication; Empirical evidence, operationalization, and real-world application of Establishing external validity via systematic direct replication
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Establishing external validity via systematic direct replication* (verified via 10-item post-reading MCQ).
+  - **Part 16: Masked visual analysis to prevent response-guided bias**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Masked visual analysis to prevent response-guided bias; Empirical evidence, operationalization, and real-world application of Masked visual analysis to prevent response-guided bias
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Masked visual analysis to prevent response-guided bias* (verified via 10-item post-reading MCQ).
+  - **Part 17: Reporting single-case experiments (SCRIBE guidelines)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Reporting single-case experiments (SCRIBE guidelines); Empirical evidence, operationalization, and real-world application of Reporting single-case experiments (SCRIBE guidelines)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Reporting single-case experiments (SCRIBE guidelines)* (verified via 10-item post-reading MCQ).
+
+### Unit 10: Quasi-Experimental and Natural Experiment Designs
+- **Stage & Progression:** Stage 2 (Core Experimental, Small-N, and Quasi-Experimental Designs — Beginner to intermediate / Conceptual Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Quasi-Experimental and Natural Experiment Designs* within Experimental Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 9 and mastery of earlier Stage 1–2 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Quasi-Experimental and Natural Experiment Designs* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world experimental psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 9 (where applicable). Feeds directly into Unit 11.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: When random assignment is unethical, illegal, or logistically impossible**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of When random assignment is unethical, illegal, or logistically impossible; Empirical evidence, operationalization, and real-world application of When random assignment is unethical, illegal, or logistically impossible
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *When random assignment is unethical, illegal, or logistically impossible* (verified via 10-item post-reading MCQ).
+  - **Part 02: Pre-experimental flaws: one-shot case study, one-group pretest-posttest, static-group**
+    - *Topics:* Pre-experimental flaws; Applied & methodological implications of pre-experimental flaws
+    - *Subtopics:* one-shot case study; one-group pretest-posttest; static-group
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Pre-experimental flaws: one-shot case study, one-group pretest-posttest, static-group* (verified via 10-item post-reading MCQ).
+  - **Part 03: Nonequivalent Control Group Pretest-Posttest design**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Nonequivalent Control Group Pretest-Posttest design; Empirical evidence, operationalization, and real-world application of Nonequivalent Control Group Pretest-Posttest design
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Nonequivalent Control Group Pretest-Posttest design* (verified via 10-item post-reading MCQ).
+  - **Part 04: Selection-maturation, regression, and Lord's paradox threats in intact groups**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Selection-maturation, regression, and Lord's paradox threats in intact groups; Empirical evidence, operationalization, and real-world application of Selection-maturation, regression, and Lord's paradox threats in intact groups
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Selection-maturation, regression, and Lord's paradox threats in intact groups* (verified via 10-item post-reading MCQ).
+  - **Part 05: Interrupted Time-Series (ITS) design and ITS with comparison group**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Interrupted Time-Series (ITS) design and ITS with comparison group; Empirical evidence, operationalization, and real-world application of Interrupted Time-Series (ITS) design and ITS with comparison group
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Interrupted Time-Series (ITS) design and ITS with comparison group* (verified via 10-item post-reading MCQ).
+  - **Part 06: Controlling seasonality and autocorrelation in ITS**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Controlling seasonality and autocorrelation in ITS; Empirical evidence, operationalization, and real-world application of Controlling seasonality and autocorrelation in ITS
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Controlling seasonality and autocorrelation in ITS* (verified via 10-item post-reading MCQ).
+  - **Part 07: Regression Discontinuity (RD) design: sharp vs. fuzzy cutoffs**
+    - *Topics:* Regression Discontinuity (RD) design; Applied & methodological implications of regression discontinuity (rd) design
+    - *Subtopics:* sharp; . fuzzy cutoffs
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Regression Discontinuity (RD) design: sharp vs. fuzzy cutoffs* (verified via 10-item post-reading MCQ).
+  - **Part 08: Difference-in-Differences (DiD) and testing the parallel trends assumption**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Difference-in-Differences (DiD) and testing the parallel trends assumption; Empirical evidence, operationalization, and real-world application of Difference-in-Differences (DiD) and testing the parallel trends assumption
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Difference-in-Differences (DiD) and testing the parallel trends assumption* (verified via 10-item post-reading MCQ).
+  - **Part 09: Synthetic control methods for single treated units (states/schools)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Synthetic control methods for single treated units (states/schools); Empirical evidence, operationalization, and real-world application of Synthetic control methods for single treated units (states/schools)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Synthetic control methods for single treated units (states/schools)* (verified via 10-item post-reading MCQ).
+  - **Part 10: Natural experiments: policy shifts, draft lotteries, birth-date cutoffs, weather**
+    - *Topics:* Natural experiments; Applied & methodological implications of natural experiments
+    - *Subtopics:* policy shifts; draft lotteries; birth-date cutoffs; weather
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Natural experiments: policy shifts, draft lotteries, birth-date cutoffs, weather* (verified via 10-item post-reading MCQ).
+  - **Part 11: Propensity score matching and inverse probability of treatment weighting (IPTW)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Propensity score matching and inverse probability of treatment weighting (IPTW); Empirical evidence, operationalization, and real-world application of Propensity score matching and inverse probability of treatment weighting (IPTW)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Propensity score matching and inverse probability of treatment weighting (IPTW)* (verified via 10-item post-reading MCQ).
+  - **Part 12: Instrumental variables (IV) for unmeasured confounding**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Instrumental variables (IV) for unmeasured confounding; Empirical evidence, operationalization, and real-world application of Instrumental variables (IV) for unmeasured confounding
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Instrumental variables (IV) for unmeasured confounding* (verified via 10-item post-reading MCQ).
+  - **Part 13: Cohort and cross-sequential developmental quasi-experiments**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cohort and cross-sequential developmental quasi-experiments; Empirical evidence, operationalization, and real-world application of Cohort and cross-sequential developmental quasi-experiments
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cohort and cross-sequential developmental quasi-experiments* (verified via 10-item post-reading MCQ).
+  - **Part 14: Ruling out plausible rival hypotheses systematically (Shadish, Cook, Campbell)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ruling out plausible rival hypotheses systematically (Shadish, Cook, Campbell); Empirical evidence, operationalization, and real-world application of Ruling out plausible rival hypotheses systematically (Shadish, Cook, Campbell)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ruling out plausible rival hypotheses systematically (Shadish, Cook, Campbell)* (verified via 10-item post-reading MCQ).
+  - **Part 15: External validity advantages of field quasi-experiments**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of External validity advantages of field quasi-experiments; Empirical evidence, operationalization, and real-world application of External validity advantages of field quasi-experiments
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *External validity advantages of field quasi-experiments* (verified via 10-item post-reading MCQ).
+  - **Part 16: Triangulating lab RCTs with field natural experiments**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Triangulating lab RCTs with field natural experiments; Empirical evidence, operationalization, and real-world application of Triangulating lab RCTs with field natural experiments
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Triangulating lab RCTs with field natural experiments* (verified via 10-item post-reading MCQ).
+  - **Part 17: Transparent reporting of causal assumptions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Transparent reporting of causal assumptions; Empirical evidence, operationalization, and real-world application of Transparent reporting of causal assumptions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Transparent reporting of causal assumptions* (verified via 10-item post-reading MCQ).
+
+### Unit 11: Programming and Instrumentation in Behavioral Labs
+- **Stage & Progression:** Stage 3 (Lab Instrumentation, Psychophysiology, and Core Paradigms — Intermediate / Technical Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Programming and Instrumentation in Behavioral Labs* within Experimental Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 10 and mastery of earlier Stage 2–3 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Programming and Instrumentation in Behavioral Labs* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world experimental psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 10 (where applicable). Feeds directly into Unit 12.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Experimental software stacks: PsychoPy, E-Prime, Psychtoolbox (MATLAB), jsPsych**
+    - *Topics:* Experimental software stacks; Applied & methodological implications of experimental software stacks
+    - *Subtopics:* PsychoPy; E-Prime; Psychtoolbox (MATLAB); jsPsych
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Experimental software stacks: PsychoPy, E-Prime, Psychtoolbox (MATLAB), jsPsych* (verified via 10-item post-reading MCQ).
+  - **Part 02: Display hardware: refresh rates (60/120/144 Hz), V-sync, CRT vs. OLED/LCD latency**
+    - *Topics:* Display hardware; Applied & methodological implications of display hardware
+    - *Subtopics:* refresh rates (60/120/144 Hz); V-sync; CRT; . OLED/LCD latency
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Display hardware: refresh rates (60/120/144 Hz), V-sync, CRT vs. OLED/LCD latency* (verified via 10-item post-reading MCQ).
+  - **Part 03: Frame-accurate visual stimulus timing and photodiode verification**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Frame-accurate visual stimulus timing and photodiode verification; Empirical evidence, operationalization, and real-world application of Frame-accurate visual stimulus timing and photodiode verification
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Frame-accurate visual stimulus timing and photodiode verification* (verified via 10-item post-reading MCQ).
+  - **Part 04: Input device polling: USB keyboard jitter vs. dedicated response boxes**
+    - *Topics:* Input device polling; Applied & methodological implications of input device polling
+    - *Subtopics:* USB keyboard jitter; . dedicated response boxes
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Input device polling: USB keyboard jitter vs. dedicated response boxes* (verified via 10-item post-reading MCQ).
+  - **Part 05: Audio onset timing, ASIO/WASAPI drivers, and voice-key calibration**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Audio onset timing, ASIO/WASAPI drivers, and voice-key calibration; Empirical evidence, operationalization, and real-world application of Audio onset timing, ASIO/WASAPI drivers, and voice-key calibration
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Audio onset timing, ASIO/WASAPI drivers, and voice-key calibration* (verified via 10-item post-reading MCQ).
+  - **Part 06: Online experiment platforms: Pavlovia, Gorilla, Qualtrics, Prolific, MTurk**
+    - *Topics:* Online experiment platforms; Applied & methodological implications of online experiment platforms
+    - *Subtopics:* Pavlovia; Gorilla; Qualtrics; Prolific; MTurk
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Online experiment platforms: Pavlovia, Gorilla, Qualtrics, Prolific, MTurk* (verified via 10-item post-reading MCQ).
+  - **Part 07: Timing precision and browser/OS variability in web-based experiments**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Timing precision and browser/OS variability in web-based experiments; Empirical evidence, operationalization, and real-world application of Timing precision and browser/OS variability in web-based experiments
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Timing precision and browser/OS variability in web-based experiments* (verified via 10-item post-reading MCQ).
+  - **Part 08: Data quality in online studies: attention checks, bot/VPN detection, attrition**
+    - *Topics:* Data quality in online studies; Applied & methodological implications of data quality in online studies
+    - *Subtopics:* attention checks; bot/VPN detection; attrition
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Data quality in online studies: attention checks, bot/VPN detection, attrition* (verified via 10-item post-reading MCQ).
+  - **Part 09: Eye-tracking: corneal reflection, 60–2000 Hz sampling, calibration, AOIs, fixations/saccades**
+    - *Topics:* Eye-tracking; Applied & methodological implications of eye-tracking
+    - *Subtopics:* corneal reflection; 60–2000 Hz sampling; calibration; AOIs; fixations/saccades
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Eye-tracking: corneal reflection, 60–2000 Hz sampling, calibration, AOIs, fixations/saccades* (verified via 10-item post-reading MCQ).
+  - **Part 10: Pupillometry: separating cognitive effort from luminance reflex & blink artifacts**
+    - *Topics:* Pupillometry; Applied & methodological implications of pupillometry
+    - *Subtopics:* separating cognitive effort from luminance reflex & blink artifacts; Empirical evidence and boundary conditions of pupillometry
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Pupillometry: separating cognitive effort from luminance reflex & blink artifacts* (verified via 10-item post-reading MCQ).
+  - **Part 11: Mouse-tracking (MouseTracker) for continuous decision conflict**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Mouse-tracking (MouseTracker) for continuous decision conflict; Empirical evidence, operationalization, and real-world application of Mouse-tracking (MouseTracker) for continuous decision conflict
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mouse-tracking (MouseTracker) for continuous decision conflict* (verified via 10-item post-reading MCQ).
+  - **Part 12: Touchscreen, motion-capture, and haptic interfaces**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Touchscreen, motion-capture, and haptic interfaces; Empirical evidence, operationalization, and real-world application of Touchscreen, motion-capture, and haptic interfaces
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Touchscreen, motion-capture, and haptic interfaces* (verified via 10-item post-reading MCQ).
+  - **Part 13: Synchronizing behavioral triggers with EEG/fMRI/physio (TTL parallel/serial, LSL)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Synchronizing behavioral triggers with EEG/fMRI/physio (TTL parallel/serial, LSL); Empirical evidence, operationalization, and real-world application of Synchronizing behavioral triggers with EEG/fMRI/physio (TTL parallel/serial, LSL)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Synchronizing behavioral triggers with EEG/fMRI/physio (TTL parallel/serial, LSL)* (verified via 10-item post-reading MCQ).
+  - **Part 14: Version control (Git) and modular experiment scripting**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Version control (Git) and modular experiment scripting; Empirical evidence, operationalization, and real-world application of Version control (Git) and modular experiment scripting
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Version control (Git) and modular experiment scripting* (verified via 10-item post-reading MCQ).
+  - **Part 15: Piloting, debugging log files, and sanity-checking raw output**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Piloting, debugging log files, and sanity-checking raw output; Empirical evidence, operationalization, and real-world application of Piloting, debugging log files, and sanity-checking raw output
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Piloting, debugging log files, and sanity-checking raw output* (verified via 10-item post-reading MCQ).
+  - **Part 16: Fair compensation and ethical standards for online crowdworkers**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Fair compensation and ethical standards for online crowdworkers; Empirical evidence, operationalization, and real-world application of Fair compensation and ethical standards for online crowdworkers
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Fair compensation and ethical standards for online crowdworkers* (verified via 10-item post-reading MCQ).
+  - **Part 17: Archiving open experimental code and stimuli**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Archiving open experimental code and stimuli; Empirical evidence, operationalization, and real-world application of Archiving open experimental code and stimuli
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Archiving open experimental code and stimuli* (verified via 10-item post-reading MCQ).
+
+### Unit 12: Psychophysiology in Experimental Psychology
+- **Stage & Progression:** Stage 3 (Lab Instrumentation, Psychophysiology, and Core Paradigms — Intermediate / Technical Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Psychophysiology in Experimental Psychology* within Experimental Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 11 and mastery of earlier Stage 2–3 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Psychophysiology in Experimental Psychology* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world experimental psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 11 (where applicable). Feeds directly into Unit 13.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Cacioppo's taxonomy of psychophysiological inference (outcomes, markers, concomitants, invariants)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cacioppo's taxonomy of psychophysiological inference (outcomes, markers, concomitants, invariants); Empirical evidence, operationalization, and real-world application of Cacioppo's taxonomy of psychophysiological inference (outcomes, markers, concomitants, invariants)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cacioppo's taxonomy of psychophysiological inference (outcomes, markers, concomitants, invariants)* (verified via 10-item post-reading MCQ).
+  - **Part 02: Electrodermal activity (EDA): tonic skin conductance level vs. phasic SCR**
+    - *Topics:* Electrodermal activity (EDA); Applied & methodological implications of electrodermal activity (eda)
+    - *Subtopics:* tonic skin conductance level; . phasic SCR
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Electrodermal activity (EDA): tonic skin conductance level vs. phasic SCR* (verified via 10-item post-reading MCQ).
+  - **Part 03: Electrocardiography (ECG): heart rate, respiratory sinus arrhythmia (RSA/HRV)**
+    - *Topics:* Electrocardiography (ECG); Applied & methodological implications of electrocardiography (ecg)
+    - *Subtopics:* heart rate; respiratory sinus arrhythmia (RSA/HRV)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Electrocardiography (ECG): heart rate, respiratory sinus arrhythmia (RSA/HRV)* (verified via 10-item post-reading MCQ).
+  - **Part 04: Paced breathing, posture, and physical activity confounds in HRV**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Paced breathing, posture, and physical activity confounds in HRV; Empirical evidence, operationalization, and real-world application of Paced breathing, posture, and physical activity confounds in HRV
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Paced breathing, posture, and physical activity confounds in HRV* (verified via 10-item post-reading MCQ).
+  - **Part 05: Facial electromyography (EMG): corrugator supercilii, zygomaticus major, orbicularis oculi**
+    - *Topics:* Facial electromyography (EMG); Applied & methodological implications of facial electromyography (emg)
+    - *Subtopics:* corrugator supercilii; zygomaticus major; orbicularis oculi
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Facial electromyography (EMG): corrugator supercilii, zygomaticus major, orbicularis oculi* (verified via 10-item post-reading MCQ).
+  - **Part 06: Startle eyeblink reflex and fear-potentiated startle probes**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Startle eyeblink reflex and fear-potentiated startle probes; Empirical evidence, operationalization, and real-world application of Startle eyeblink reflex and fear-potentiated startle probes
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Startle eyeblink reflex and fear-potentiated startle probes* (verified via 10-item post-reading MCQ).
+  - **Part 07: EEG acquisition: 10-20 system, impedance, referencing, sampling rate**
+    - *Topics:* EEG acquisition; Applied & methodological implications of eeg acquisition
+    - *Subtopics:* 10-20 system; impedance; referencing; sampling rate
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *EEG acquisition: 10-20 system, impedance, referencing, sampling rate* (verified via 10-item post-reading MCQ).
+  - **Part 08: EEG preprocessing: bandpass filtering, epoching, baseline correction, ICA (blinks/ECG)**
+    - *Topics:* EEG preprocessing; Applied & methodological implications of eeg preprocessing
+    - *Subtopics:* bandpass filtering; epoching; baseline correction; ICA (blinks/ECG)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *EEG preprocessing: bandpass filtering, epoching, baseline correction, ICA (blinks/ECG)* (verified via 10-item post-reading MCQ).
+  - **Part 09: Core cognitive ERPs: P1/N1, N170, MMN, N2, P300, N400, P600, ERN, LPP**
+    - *Topics:* Core cognitive ERPs; Applied & methodological implications of core cognitive erps
+    - *Subtopics:* P1/N1; N170; MMN; N2; P300; N400; P600; ERN; LPP
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Core cognitive ERPs: P1/N1, N170, MMN, N2, P300, N400, P600, ERN, LPP* (verified via 10-item post-reading MCQ).
+  - **Part 10: Time-frequency analysis: event-related desynchronization (alpha/mu) & theta**
+    - *Topics:* Time-frequency analysis; Applied & methodological implications of time-frequency analysis
+    - *Subtopics:* event-related desynchronization (alpha/mu) & theta; Empirical evidence and boundary conditions of time-frequency analysis
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Time-frequency analysis: event-related desynchronization (alpha/mu) & theta* (verified via 10-item post-reading MCQ).
+  - **Part 11: Salivary biomarkers: cortisol awakening response, TSST reactivity, alpha-amylase**
+    - *Topics:* Salivary biomarkers; Applied & methodological implications of salivary biomarkers
+    - *Subtopics:* cortisol awakening response; TSST reactivity; alpha-amylase
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Salivary biomarkers: cortisol awakening response, TSST reactivity, alpha-amylase* (verified via 10-item post-reading MCQ).
+  - **Part 12: Respiration, blood pressure, and impedance cardiography**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Respiration, blood pressure, and impedance cardiography; Empirical evidence, operationalization, and real-world application of Respiration, blood pressure, and impedance cardiography
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Respiration, blood pressure, and impedance cardiography* (verified via 10-item post-reading MCQ).
+  - **Part 13: Functional near-infrared spectroscopy (fNIRS) for mobile/infant labs**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Functional near-infrared spectroscopy (fNIRS) for mobile/infant labs; Empirical evidence, operationalization, and real-world application of Functional near-infrared spectroscopy (fNIRS) for mobile/infant labs
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Functional near-infrared spectroscopy (fNIRS) for mobile/infant labs* (verified via 10-item post-reading MCQ).
+  - **Part 14: Controlling circadian phase, caffeine, nicotine, and menstrual cycle**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Controlling circadian phase, caffeine, nicotine, and menstrual cycle; Empirical evidence, operationalization, and real-world application of Controlling circadian phase, caffeine, nicotine, and menstrual cycle
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Controlling circadian phase, caffeine, nicotine, and menstrual cycle* (verified via 10-item post-reading MCQ).
+  - **Part 15: Artifact rejection vs. interpolation transparency**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Artifact rejection vs. interpolation transparency; Empirical evidence, operationalization, and real-world application of Artifact rejection vs. interpolation transparency
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Artifact rejection vs. interpolation transparency* (verified via 10-item post-reading MCQ).
+  - **Part 16: Multiverse sensitivity in EEG/physio preprocessing**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Multiverse sensitivity in EEG/physio preprocessing; Empirical evidence, operationalization, and real-world application of Multiverse sensitivity in EEG/physio preprocessing
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Multiverse sensitivity in EEG/physio preprocessing* (verified via 10-item post-reading MCQ).
+  - **Part 17: Reporting standards (SPR guidelines)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Reporting standards (SPR guidelines); Empirical evidence, operationalization, and real-world application of Reporting standards (SPR guidelines)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Reporting standards (SPR guidelines)* (verified via 10-item post-reading MCQ).
+
+### Unit 13: Experimental Paradigms in Perception and Attention
+- **Stage & Progression:** Stage 3 (Lab Instrumentation, Psychophysiology, and Core Paradigms — Intermediate / Technical Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Experimental Paradigms in Perception and Attention* within Experimental Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 12 and mastery of earlier Stage 2–3 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Experimental Paradigms in Perception and Attention* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world experimental psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 12 (where applicable). Feeds directly into Unit 14.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Adaptive psychophysical staircases (QUEST, Psi, 2-up/1-down)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Adaptive psychophysical staircases (QUEST, Psi, 2-up/1-down); Empirical evidence, operationalization, and real-world application of Adaptive psychophysical staircases (QUEST, Psi, 2-up/1-down)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Adaptive psychophysical staircases (QUEST, Psi, 2-up/1-down)* (verified via 10-item post-reading MCQ).
+  - **Part 02: Visual search: slope (ms/item) for feature pop-out vs. conjunction search**
+    - *Topics:* Visual search; Applied & methodological implications of visual search
+    - *Subtopics:* slope (ms/item) for feature pop-out; . conjunction search
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Visual search: slope (ms/item) for feature pop-out vs. conjunction search* (verified via 10-item post-reading MCQ).
+  - **Part 03: Posner spatial cueing: endogenous vs. exogenous, validity effect, IOR**
+    - *Topics:* Posner spatial cueing; Applied & methodological implications of posner spatial cueing
+    - *Subtopics:* endogenous; . exogenous; validity effect; IOR
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Posner spatial cueing: endogenous vs. exogenous, validity effect, IOR* (verified via 10-item post-reading MCQ).
+  - **Part 04: Rapid Serial Visual Presentation (RSVP) and attentional blink**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Rapid Serial Visual Presentation (RSVP) and attentional blink; Empirical evidence, operationalization, and real-world application of Rapid Serial Visual Presentation (RSVP) and attentional blink
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Rapid Serial Visual Presentation (RSVP) and attentional blink* (verified via 10-item post-reading MCQ).
+  - **Part 05: Binocular rivalry and Continuous Flash Suppression (CFS)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Binocular rivalry and Continuous Flash Suppression (CFS); Empirical evidence, operationalization, and real-world application of Binocular rivalry and Continuous Flash Suppression (CFS)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Binocular rivalry and Continuous Flash Suppression (CFS)* (verified via 10-item post-reading MCQ).
+  - **Part 06: Masking paradigms: backward pattern, metacontrast, object substitution**
+    - *Topics:* Masking paradigms; Applied & methodological implications of masking paradigms
+    - *Subtopics:* backward pattern; metacontrast; object substitution
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Masking paradigms: backward pattern, metacontrast, object substitution* (verified via 10-item post-reading MCQ).
+  - **Part 07: Change blindness: flicker paradigm, mudsplashes, real-world swap**
+    - *Topics:* Change blindness; Applied & methodological implications of change blindness
+    - *Subtopics:* flicker paradigm; mudsplashes; real-world swap
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Change blindness: flicker paradigm, mudsplashes, real-world swap* (verified via 10-item post-reading MCQ).
+  - **Part 08: Inattentional blindness static vs. dynamic tracking tasks**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Inattentional blindness static vs. dynamic tracking tasks; Empirical evidence, operationalization, and real-world application of Inattentional blindness static vs. dynamic tracking tasks
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Inattentional blindness static vs. dynamic tracking tasks* (verified via 10-item post-reading MCQ).
+  - **Part 09: Conflict tasks: Stroop, Eriksen flanker, Simon, and Gratton sequential adaptation**
+    - *Topics:* Conflict tasks; Applied & methodological implications of conflict tasks
+    - *Subtopics:* Stroop; Eriksen flanker; Simon; Gratton sequential adaptation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Conflict tasks: Stroop, Eriksen flanker, Simon, and Gratton sequential adaptation* (verified via 10-item post-reading MCQ).
+  - **Part 10: Task-switching paradigms: alternating runs vs. cued task switching**
+    - *Topics:* Task-switching paradigms; Applied & methodological implications of task-switching paradigms
+    - *Subtopics:* alternating runs; . cued task switching
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Task-switching paradigms: alternating runs vs. cued task switching* (verified via 10-item post-reading MCQ).
+  - **Part 11: Stop-Signal Task (SST) and integration method SSRT estimation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Stop-Signal Task (SST) and integration method SSRT estimation; Empirical evidence, operationalization, and real-world application of Stop-Signal Task (SST) and integration method SSRT estimation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Stop-Signal Task (SST) and integration method SSRT estimation* (verified via 10-item post-reading MCQ).
+  - **Part 12: Sustained Attention to Response Task (SART) and mind-wandering probes**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Sustained Attention to Response Task (SART) and mind-wandering probes; Empirical evidence, operationalization, and real-world application of Sustained Attention to Response Task (SART) and mind-wandering probes
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sustained Attention to Response Task (SART) and mind-wandering probes* (verified via 10-item post-reading MCQ).
+  - **Part 13: Dichotic listening and shadowing paradigms**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Dichotic listening and shadowing paradigms; Empirical evidence, operationalization, and real-world application of Dichotic listening and shadowing paradigms
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Dichotic listening and shadowing paradigms* (verified via 10-item post-reading MCQ).
+  - **Part 14: Cross-modal paradigms: McGurk, ventriloquist, rubber-hand illusion**
+    - *Topics:* Cross-modal paradigms; Applied & methodological implications of cross-modal paradigms
+    - *Subtopics:* McGurk; ventriloquist; rubber-hand illusion
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cross-modal paradigms: McGurk, ventriloquist, rubber-hand illusion* (verified via 10-item post-reading MCQ).
+  - **Part 15: Visual illusions (Müller-Lyer, Ponzo, Kanizsa) as perceptual probes**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Visual illusions (Müller-Lyer, Ponzo, Kanizsa) as perceptual probes; Empirical evidence, operationalization, and real-world application of Visual illusions (Müller-Lyer, Ponzo, Kanizsa) as perceptual probes
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Visual illusions (Müller-Lyer, Ponzo, Kanizsa) as perceptual probes* (verified via 10-item post-reading MCQ).
+  - **Part 16: Psychometric reliability of attentional tasks**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Psychometric reliability of attentional tasks; Empirical evidence, operationalization, and real-world application of Psychometric reliability of attentional tasks
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Psychometric reliability of attentional tasks* (verified via 10-item post-reading MCQ).
+  - **Part 17: Controlling low-level visual properties (luminance, contrast, spatial frequency)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Controlling low-level visual properties (luminance, contrast, spatial frequency); Empirical evidence, operationalization, and real-world application of Controlling low-level visual properties (luminance, contrast, spatial frequency)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Controlling low-level visual properties (luminance, contrast, spatial frequency)* (verified via 10-item post-reading MCQ).
+
+### Unit 14: Experimental Paradigms in Learning and Memory
+- **Stage & Progression:** Stage 3 (Lab Instrumentation, Psychophysiology, and Core Paradigms — Intermediate / Technical Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Experimental Paradigms in Learning and Memory* within Experimental Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 13 and mastery of earlier Stage 2–3 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Experimental Paradigms in Learning and Memory* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world experimental psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 13 (where applicable). Feeds directly into Unit 15.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Pavlovian conditioning: delay, trace, differential, blocking, latent inhibition**
+    - *Topics:* Pavlovian conditioning; Applied & methodological implications of pavlovian conditioning
+    - *Subtopics:* delay; trace; differential; blocking; latent inhibition
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Pavlovian conditioning: delay, trace, differential, blocking, latent inhibition* (verified via 10-item post-reading MCQ).
+  - **Part 02: Fear conditioning, extinction, and renewal/reinstatement in humans (SCR, FPS)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Fear conditioning, extinction, and renewal/reinstatement in humans (SCR, FPS); Empirical evidence, operationalization, and real-world application of Fear conditioning, extinction, and renewal/reinstatement in humans (SCR, FPS)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Fear conditioning, extinction, and renewal/reinstatement in humans (SCR, FPS)* (verified via 10-item post-reading MCQ).
+  - **Part 03: Operant schedules, concurrent choice, and outcome devaluation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Operant schedules, concurrent choice, and outcome devaluation; Empirical evidence, operationalization, and real-world application of Operant schedules, concurrent choice, and outcome devaluation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Operant schedules, concurrent choice, and outcome devaluation* (verified via 10-item post-reading MCQ).
+  - **Part 04: Brown-Peterson short-term forgetting and release from proactive interference**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Brown-Peterson short-term forgetting and release from proactive interference; Empirical evidence, operationalization, and real-world application of Brown-Peterson short-term forgetting and release from proactive interference
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Brown-Peterson short-term forgetting and release from proactive interference* (verified via 10-item post-reading MCQ).
+  - **Part 05: Sternberg memory scanning and N-back working memory**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Sternberg memory scanning and N-back working memory; Empirical evidence, operationalization, and real-world application of Sternberg memory scanning and N-back working memory
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sternberg memory scanning and N-back working memory* (verified via 10-item post-reading MCQ).
+  - **Part 06: Complex span tasks: OSPAN, RSPAN, Symmetry Span**
+    - *Topics:* Complex span tasks; Applied & methodological implications of complex span tasks
+    - *Subtopics:* OSPAN; RSPAN; Symmetry Span
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Complex span tasks: OSPAN, RSPAN, Symmetry Span* (verified via 10-item post-reading MCQ).
+  - **Part 07: Free recall, serial recall, and cued recall scoring (clustering, contiguity)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Free recall, serial recall, and cued recall scoring (clustering, contiguity); Empirical evidence, operationalization, and real-world application of Free recall, serial recall, and cued recall scoring (clustering, contiguity)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Free recall, serial recall, and cued recall scoring (clustering, contiguity)* (verified via 10-item post-reading MCQ).
+  - **Part 08: Old-new recognition, Remember/Know, and confidence ROCs**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Old-new recognition, Remember/Know, and confidence ROCs; Empirical evidence, operationalization, and real-world application of Old-new recognition, Remember/Know, and confidence ROCs
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Old-new recognition, Remember/Know, and confidence ROCs* (verified via 10-item post-reading MCQ).
+  - **Part 09: Process Dissociation Procedure (Jacoby): inclusion vs. exclusion**
+    - *Topics:* Process Dissociation Procedure (Jacoby); Applied & methodological implications of process dissociation procedure (jacoby)
+    - *Subtopics:* inclusion; . exclusion
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Process Dissociation Procedure (Jacoby): inclusion vs. exclusion* (verified via 10-item post-reading MCQ).
+  - **Part 10: DRM false memory lists and misinformation post-event paradigms**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of DRM false memory lists and misinformation post-event paradigms; Empirical evidence, operationalization, and real-world application of DRM false memory lists and misinformation post-event paradigms
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *DRM false memory lists and misinformation post-event paradigms* (verified via 10-item post-reading MCQ).
+  - **Part 11: Directed forgetting (item-method vs. list-method) and Think/No-Think**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Directed forgetting (item-method vs. list-method) and Think/No-Think; Empirical evidence, operationalization, and real-world application of Directed forgetting (item-method vs. list-method) and Think/No-Think
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Directed forgetting (item-method vs. list-method) and Think/No-Think* (verified via 10-item post-reading MCQ).
+  - **Part 12: Retrieval-Induced Forgetting (RIF) three-phase paradigm**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Retrieval-Induced Forgetting (RIF) three-phase paradigm; Empirical evidence, operationalization, and real-world application of Retrieval-Induced Forgetting (RIF) three-phase paradigm
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Retrieval-Induced Forgetting (RIF) three-phase paradigm* (verified via 10-item post-reading MCQ).
+  - **Part 13: Implicit memory: word-stem completion, perceptual identification, mirror reading**
+    - *Topics:* Implicit memory; Applied & methodological implications of implicit memory
+    - *Subtopics:* word-stem completion; perceptual identification; mirror reading
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Implicit memory: word-stem completion, perceptual identification, mirror reading* (verified via 10-item post-reading MCQ).
+  - **Part 14: Serial Reaction Time (SRT) implicit sequence learning**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Serial Reaction Time (SRT) implicit sequence learning; Empirical evidence, operationalization, and real-world application of Serial Reaction Time (SRT) implicit sequence learning
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Serial Reaction Time (SRT) implicit sequence learning* (verified via 10-item post-reading MCQ).
+  - **Part 15: Testing effect, spacing, and interleaving experimental protocols**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Testing effect, spacing, and interleaving experimental protocols; Empirical evidence, operationalization, and real-world application of Testing effect, spacing, and interleaving experimental protocols
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Testing effect, spacing, and interleaving experimental protocols* (verified via 10-item post-reading MCQ).
+  - **Part 16: Sleep-nap and targeted memory reactivation (TMR) protocols**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Sleep-nap and targeted memory reactivation (TMR) protocols; Empirical evidence, operationalization, and real-world application of Sleep-nap and targeted memory reactivation (TMR) protocols
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sleep-nap and targeted memory reactivation (TMR) protocols* (verified via 10-item post-reading MCQ).
+  - **Part 17: Controlling word frequency, concreteness, and valence across lists**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Controlling word frequency, concreteness, and valence across lists; Empirical evidence, operationalization, and real-world application of Controlling word frequency, concreteness, and valence across lists
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Controlling word frequency, concreteness, and valence across lists* (verified via 10-item post-reading MCQ).
+
+### Unit 15: Experimental Paradigms in Judgment, Decision, and Language
+- **Stage & Progression:** Stage 3 (Lab Instrumentation, Psychophysiology, and Core Paradigms — Intermediate / Technical Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Experimental Paradigms in Judgment, Decision, and Language* within Experimental Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 14 and mastery of earlier Stage 2–3 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Experimental Paradigms in Judgment, Decision, and Language* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world experimental psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 14 (where applicable). Feeds directly into Unit 16.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Lexical decision task and masked semantic/orthographic priming**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Lexical decision task and masked semantic/orthographic priming; Empirical evidence, operationalization, and real-world application of Lexical decision task and masked semantic/orthographic priming
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Lexical decision task and masked semantic/orthographic priming* (verified via 10-item post-reading MCQ).
+  - **Part 02: Self-paced reading (moving window) for syntactic ambiguity**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Self-paced reading (moving window) for syntactic ambiguity; Empirical evidence, operationalization, and real-world application of Self-paced reading (moving window) for syntactic ambiguity
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Self-paced reading (moving window) for syntactic ambiguity* (verified via 10-item post-reading MCQ).
+  - **Part 03: Eye-tracking during reading: first fixation, gaze duration, go-past, regressions**
+    - *Topics:* Eye-tracking during reading; Applied & methodological implications of eye-tracking during reading
+    - *Subtopics:* first fixation; gaze duration; go-past; regressions
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Eye-tracking during reading: first fixation, gaze duration, go-past, regressions* (verified via 10-item post-reading MCQ).
+  - **Part 04: Visual world paradigm: eye-tracking spoken language comprehension**
+    - *Topics:* Visual world paradigm; Applied & methodological implications of visual world paradigm
+    - *Subtopics:* eye-tracking spoken language comprehension; Empirical evidence and boundary conditions of visual world paradigm
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Visual world paradigm: eye-tracking spoken language comprehension* (verified via 10-item post-reading MCQ).
+  - **Part 05: Picture-word interference and speech production chronometry**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Picture-word interference and speech production chronometry; Empirical evidence, operationalization, and real-world application of Picture-word interference and speech production chronometry
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Picture-word interference and speech production chronometry* (verified via 10-item post-reading MCQ).
+  - **Part 06: Implicit Association Test (IAT) and D-score algorithm**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Implicit Association Test (IAT) and D-score algorithm; Empirical evidence, operationalization, and real-world application of Implicit Association Test (IAT) and D-score algorithm
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Implicit Association Test (IAT) and D-score algorithm* (verified via 10-item post-reading MCQ).
+  - **Part 07: Affect Misattribution Procedure (AMP) and Evaluative Priming**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Affect Misattribution Procedure (AMP) and Evaluative Priming; Empirical evidence, operationalization, and real-world application of Affect Misattribution Procedure (AMP) and Evaluative Priming
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Affect Misattribution Procedure (AMP) and Evaluative Priming* (verified via 10-item post-reading MCQ).
+  - **Part 08: Delay discounting titration and intertemporal choice**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Delay discounting titration and intertemporal choice; Empirical evidence, operationalization, and real-world application of Delay discounting titration and intertemporal choice
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Delay discounting titration and intertemporal choice* (verified via 10-item post-reading MCQ).
+  - **Part 09: Risky choice: certainty effect, framing, Iowa Gambling Task, BART**
+    - *Topics:* Risky choice; Applied & methodological implications of risky choice
+    - *Subtopics:* certainty effect; framing; Iowa Gambling Task; BART
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Risky choice: certainty effect, framing, Iowa Gambling Task, BART* (verified via 10-item post-reading MCQ).
+  - **Part 10: Behavioral economic games: Ultimatum, Dictator, Trust, Public Goods**
+    - *Topics:* Behavioral economic games; Applied & methodological implications of behavioral economic games
+    - *Subtopics:* Ultimatum; Dictator; Trust; Public Goods
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Behavioral economic games: Ultimatum, Dictator, Trust, Public Goods* (verified via 10-item post-reading MCQ).
+  - **Part 11: Two-step Markov decision task (model-based vs. model-free RL)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Two-step Markov decision task (model-based vs. model-free RL); Empirical evidence, operationalization, and real-world application of Two-step Markov decision task (model-based vs. model-free RL)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Two-step Markov decision task (model-based vs. model-free RL)* (verified via 10-item post-reading MCQ).
+  - **Part 12: Drift-diffusion speeded perceptual and value-based choice**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Drift-diffusion speeded perceptual and value-based choice; Empirical evidence, operationalization, and real-world application of Drift-diffusion speeded perceptual and value-based choice
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Drift-diffusion speeded perceptual and value-based choice* (verified via 10-item post-reading MCQ).
+  - **Part 13: Wason selection task and Cognitive Reflection Test (CRT)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Wason selection task and Cognitive Reflection Test (CRT); Empirical evidence, operationalization, and real-world application of Wason selection task and Cognitive Reflection Test (CRT)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Wason selection task and Cognitive Reflection Test (CRT)* (verified via 10-item post-reading MCQ).
+  - **Part 14: Vignette experiments and factorial survey / conjoint designs**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Vignette experiments and factorial survey / conjoint designs; Empirical evidence, operationalization, and real-world application of Vignette experiments and factorial survey / conjoint designs
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Vignette experiments and factorial survey / conjoint designs* (verified via 10-item post-reading MCQ).
+  - **Part 15: Incentive compatibility in decision experiments (real vs. hypothetical stakes)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Incentive compatibility in decision experiments (real vs. hypothetical stakes); Empirical evidence, operationalization, and real-world application of Incentive compatibility in decision experiments (real vs. hypothetical stakes)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Incentive compatibility in decision experiments (real vs. hypothetical stakes)* (verified via 10-item post-reading MCQ).
+  - **Part 16: Comprehension checks in economic/reasoning tasks**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Comprehension checks in economic/reasoning tasks; Empirical evidence, operationalization, and real-world application of Comprehension checks in economic/reasoning tasks
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Comprehension checks in economic/reasoning tasks* (verified via 10-item post-reading MCQ).
+  - **Part 17: Stimulus-set balancing across conditions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Stimulus-set balancing across conditions; Empirical evidence, operationalization, and real-world application of Stimulus-set balancing across conditions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Stimulus-set balancing across conditions* (verified via 10-item post-reading MCQ).
+
+### Unit 16: Mixed-Effects Modeling for Experimental Data
+- **Stage & Progression:** Stage 4 (Modeling, Power, Open Science, and Field Experimentation — Intermediate to advanced / Advanced Knowledge)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Mixed-Effects Modeling for Experimental Data* within Experimental Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 15 and mastery of earlier Stage 3–4 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Mixed-Effects Modeling for Experimental Data* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world experimental psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 15 (where applicable). Feeds directly into Unit 17.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Why averaging across trials/participants or items discards variance**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Why averaging across trials/participants or items discards variance; Empirical evidence, operationalization, and real-world application of Why averaging across trials/participants or items discards variance
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Why averaging across trials/participants or items discards variance* (verified via 10-item post-reading MCQ).
+  - **Part 02: Clark's 'language-as-fixed-effect fallacy' and crossed random effects**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Clark's 'language-as-fixed-effect fallacy' and crossed random effects; Empirical evidence, operationalization, and real-world application of Clark's 'language-as-fixed-effect fallacy' and crossed random effects
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Clark's 'language-as-fixed-effect fallacy' and crossed random effects* (verified via 10-item post-reading MCQ).
+  - **Part 03: Linear Mixed-Effects Models (LMMs): fixed effects, random intercepts, random slopes**
+    - *Topics:* Linear Mixed-Effects Models (LMMs); Applied & methodological implications of linear mixed-effects models (lmms)
+    - *Subtopics:* fixed effects; random intercepts; random slopes
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Linear Mixed-Effects Models (LMMs): fixed effects, random intercepts, random slopes* (verified via 10-item post-reading MCQ).
+  - **Part 04: Barr et al. 'keep it maximal' vs. Matuschek parsimonious selection**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Barr et al. 'keep it maximal' vs. Matuschek parsimonious selection; Empirical evidence, operationalization, and real-world application of Barr et al. 'keep it maximal' vs. Matuschek parsimonious selection
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Barr et al. 'keep it maximal' vs. Matuschek parsimonious selection* (verified via 10-item post-reading MCQ).
+  - **Part 05: Handling singular fits and non-convergence systematically**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Handling singular fits and non-convergence systematically; Empirical evidence, operationalization, and real-world application of Handling singular fits and non-convergence systematically
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Handling singular fits and non-convergence systematically* (verified via 10-item post-reading MCQ).
+  - **Part 06: Generalized Linear Mixed Models (GLMMs) for binary accuracy & count data**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Generalized Linear Mixed Models (GLMMs) for binary accuracy & count data; Empirical evidence, operationalization, and real-world application of Generalized Linear Mixed Models (GLMMs) for binary accuracy & count data
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Generalized Linear Mixed Models (GLMMs) for binary accuracy & count data* (verified via 10-item post-reading MCQ).
+  - **Part 07: Gamma / inverse-Gaussian / log-normal GLMMs for skewed reaction times**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Gamma / inverse-Gaussian / log-normal GLMMs for skewed reaction times; Empirical evidence, operationalization, and real-world application of Gamma / inverse-Gaussian / log-normal GLMMs for skewed reaction times
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Gamma / inverse-Gaussian / log-normal GLMMs for skewed reaction times* (verified via 10-item post-reading MCQ).
+  - **Part 08: Contrast coding: dummy/treatment, sum/deviation (-0.5/+0.5), Helmert, sliding**
+    - *Topics:* Contrast coding; Applied & methodological implications of contrast coding
+    - *Subtopics:* dummy/treatment; sum/deviation (-0.5/+0.5); Helmert; sliding
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Contrast coding: dummy/treatment, sum/deviation (-0.5/+0.5), Helmert, sliding* (verified via 10-item post-reading MCQ).
+  - **Part 09: Why dummy coding misleads main effects in interactions!**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Why dummy coding misleads main effects in interactions!; Empirical evidence, operationalization, and real-world application of Why dummy coding misleads main effects in interactions!
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Why dummy coding misleads main effects in interactions!* (verified via 10-item post-reading MCQ).
+  - **Part 10: Satterthwaite and Kenward-Roger degrees of freedom (lmerTest)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Satterthwaite and Kenward-Roger degrees of freedom (lmerTest); Empirical evidence, operationalization, and real-world application of Satterthwaite and Kenward-Roger degrees of freedom (lmerTest)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Satterthwaite and Kenward-Roger degrees of freedom (lmerTest)* (verified via 10-item post-reading MCQ).
+  - **Part 11: Model comparison via likelihood ratio tests (ML vs. REML)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Model comparison via likelihood ratio tests (ML vs. REML); Empirical evidence, operationalization, and real-world application of Model comparison via likelihood ratio tests (ML vs. REML)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Model comparison via likelihood ratio tests (ML vs. REML)* (verified via 10-item post-reading MCQ).
+  - **Part 12: Power simulation for mixed models (simr, faux)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Power simulation for mixed models (simr, faux); Empirical evidence, operationalization, and real-world application of Power simulation for mixed models (simr, faux)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Power simulation for mixed models (simr, faux)* (verified via 10-item post-reading MCQ).
+  - **Part 13: Intraclass correlation and R-squared (marginal vs. conditional)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Intraclass correlation and R-squared (marginal vs. conditional); Empirical evidence, operationalization, and real-world application of Intraclass correlation and R-squared (marginal vs. conditional)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Intraclass correlation and R-squared (marginal vs. conditional)* (verified via 10-item post-reading MCQ).
+  - **Part 14: Plotting model-predicted marginal means and CIs**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Plotting model-predicted marginal means and CIs; Empirical evidence, operationalization, and real-world application of Plotting model-predicted marginal means and CIs
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Plotting model-predicted marginal means and CIs* (verified via 10-item post-reading MCQ).
+  - **Part 15: Bayesian mixed models (brms) when frequentist models fail to converge**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Bayesian mixed models (brms) when frequentist models fail to converge; Empirical evidence, operationalization, and real-world application of Bayesian mixed models (brms) when frequentist models fail to converge
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Bayesian mixed models (brms) when frequentist models fail to converge* (verified via 10-item post-reading MCQ).
+  - **Part 16: Checking residual assumptions and influential participants/items**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Checking residual assumptions and influential participants/items; Empirical evidence, operationalization, and real-world application of Checking residual assumptions and influential participants/items
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Checking residual assumptions and influential participants/items* (verified via 10-item post-reading MCQ).
+  - **Part 17: Transparent reporting of random-effects structures**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Transparent reporting of random-effects structures; Empirical evidence, operationalization, and real-world application of Transparent reporting of random-effects structures
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Transparent reporting of random-effects structures* (verified via 10-item post-reading MCQ).
+
+### Unit 17: Statistical Power, Sample Size, and Precision Planning
+- **Stage & Progression:** Stage 4 (Modeling, Power, Open Science, and Field Experimentation — Intermediate to advanced / Advanced Knowledge)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Statistical Power, Sample Size, and Precision Planning* within Experimental Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 16 and mastery of earlier Stage 3–4 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Statistical Power, Sample Size, and Precision Planning* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world experimental psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 16 (where applicable). Feeds directly into Unit 18.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Neyman-Pearson framework: alpha, beta, power (1 - beta), Type M & Type S errors**
+    - *Topics:* Neyman-Pearson framework; Applied & methodological implications of neyman-pearson framework
+    - *Subtopics:* alpha; beta; power (1 - beta); Type M & Type S errors
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Neyman-Pearson framework: alpha, beta, power (1 - beta), Type M & Type S errors* (verified via 10-item post-reading MCQ).
+  - **Part 02: Effect sizes: Cohen's d (d_s, d_z, d_rm), Hedges' g, partial eta-squared, omega-squared**
+    - *Topics:* Effect sizes; Applied & methodological implications of effect sizes
+    - *Subtopics:* Cohen's d (d_s; d_z; d_rm); Hedges' g; partial eta-squared; omega-squared
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Effect sizes: Cohen's d (d_s, d_z, d_rm), Hedges' g, partial eta-squared, omega-squared* (verified via 10-item post-reading MCQ).
+  - **Part 03: G*Power calculations for t-tests, ANOVAs, correlations**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of G*Power calculations for t-tests, ANOVAs, correlations; Empirical evidence, operationalization, and real-world application of G*Power calculations for t-tests, ANOVAs, correlations
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *G*Power calculations for t-tests, ANOVAs, correlations* (verified via 10-item post-reading MCQ).
+  - **Part 04: Simulation-based power for complex interactions and mixed models**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Simulation-based power for complex interactions and mixed models; Empirical evidence, operationalization, and real-world application of Simulation-based power for complex interactions and mixed models
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Simulation-based power for complex interactions and mixed models* (verified via 10-item post-reading MCQ).
+  - **Part 05: Interaction power trap: attenuated interactions require 4x–16x N**
+    - *Topics:* Interaction power trap; Applied & methodological implications of interaction power trap
+    - *Subtopics:* attenuated interactions require 4x–16x N; Empirical evidence and boundary conditions of interaction power trap
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Interaction power trap: attenuated interactions require 4x–16x N* (verified via 10-item post-reading MCQ).
+  - **Part 06: Trial count vs. participant count trade-offs (Baker et al. power contours)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Trial count vs. participant count trade-offs (Baker et al. power contours); Empirical evidence, operationalization, and real-world application of Trial count vs. participant count trade-offs (Baker et al. power contours)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Trial count vs. participant count trade-offs (Baker et al. power contours)* (verified via 10-item post-reading MCQ).
+  - **Part 07: Accuracy in Parameter Estimation (AIPE): planning N for narrow CIs**
+    - *Topics:* Accuracy in Parameter Estimation (AIPE); Applied & methodological implications of accuracy in parameter estimation (aipe)
+    - *Subtopics:* planning N for narrow CIs; Empirical evidence and boundary conditions of accuracy in parameter estimation (aipe)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Accuracy in Parameter Estimation (AIPE): planning N for narrow CIs* (verified via 10-item post-reading MCQ).
+  - **Part 08: Smallest Effect Size of Interest (SESOI) and equivalence testing (TOST)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Smallest Effect Size of Interest (SESOI) and equivalence testing (TOST); Empirical evidence, operationalization, and real-world application of Smallest Effect Size of Interest (SESOI) and equivalence testing (TOST)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Smallest Effect Size of Interest (SESOI) and equivalence testing (TOST)* (verified via 10-item post-reading MCQ).
+  - **Part 09: Sequential analysis with alpha-spending (Pocock, O'Brien-Fleming, Lakens)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Sequential analysis with alpha-spending (Pocock, O'Brien-Fleming, Lakens); Empirical evidence, operationalization, and real-world application of Sequential analysis with alpha-spending (Pocock, O'Brien-Fleming, Lakens)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sequential analysis with alpha-spending (Pocock, O'Brien-Fleming, Lakens)* (verified via 10-item post-reading MCQ).
+  - **Part 10: Why post-hoc ('observed') power is mathematically redundant with p-value**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Why post-hoc ('observed') power is mathematically redundant with p-value; Empirical evidence, operationalization, and real-world application of Why post-hoc ('observed') power is mathematically redundant with p-value
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Why post-hoc ('observed') power is mathematically redundant with p-value* (verified via 10-item post-reading MCQ).
+  - **Part 11: Adjusting expected effect sizes for publication bias inflation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Adjusting expected effect sizes for publication bias inflation; Empirical evidence, operationalization, and real-world application of Adjusting expected effect sizes for publication bias inflation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Adjusting expected effect sizes for publication bias inflation* (verified via 10-item post-reading MCQ).
+  - **Part 12: Accounting for attrition and excluded trials in target recruitment**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Accounting for attrition and excluded trials in target recruitment; Empirical evidence, operationalization, and real-world application of Accounting for attrition and excluded trials in target recruitment
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Accounting for attrition and excluded trials in target recruitment* (verified via 10-item post-reading MCQ).
+  - **Part 13: Adaptive Bayesian sequential stopping**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Adaptive Bayesian sequential stopping; Empirical evidence, operationalization, and real-world application of Adaptive Bayesian sequential stopping
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Adaptive Bayesian sequential stopping* (verified via 10-item post-reading MCQ).
+  - **Part 14: Powering neuroimaging and EEG studies realistically**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Powering neuroimaging and EEG studies realistically; Empirical evidence, operationalization, and real-world application of Powering neuroimaging and EEG studies realistically
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Powering neuroimaging and EEG studies realistically* (verified via 10-item post-reading MCQ).
+  - **Part 15: Cost-effectiveness of multi-lab collaborations for high power**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cost-effectiveness of multi-lab collaborations for high power; Empirical evidence, operationalization, and real-world application of Cost-effectiveness of multi-lab collaborations for high power
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cost-effectiveness of multi-lab collaborations for high power* (verified via 10-item post-reading MCQ).
+  - **Part 16: Justifying sample size in preregistrations and grants**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Justifying sample size in preregistrations and grants; Empirical evidence, operationalization, and real-world application of Justifying sample size in preregistrations and grants
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Justifying sample size in preregistrations and grants* (verified via 10-item post-reading MCQ).
+  - **Part 17: Interpreting underpowered null vs. significant findings**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Interpreting underpowered null vs. significant findings; Empirical evidence, operationalization, and real-world application of Interpreting underpowered null vs. significant findings
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Interpreting underpowered null vs. significant findings* (verified via 10-item post-reading MCQ).
+
+### Unit 18: Replication, Preregistration, and Open Experimental Science
+- **Stage & Progression:** Stage 4 (Modeling, Power, Open Science, and Field Experimentation — Intermediate to advanced / Advanced Knowledge)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Replication, Preregistration, and Open Experimental Science* within Experimental Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 17 and mastery of earlier Stage 3–4 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Replication, Preregistration, and Open Experimental Science* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world experimental psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 17 (where applicable). Feeds directly into Unit 19.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Questionable Research Practices (QRPs): p-hacking, HARKing, optional stopping, selective outcome**
+    - *Topics:* Questionable Research Practices (QRPs); Applied & methodological implications of questionable research practices (qrps)
+    - *Subtopics:* p-hacking; HARKing; optional stopping; selective outcome
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Questionable Research Practices (QRPs): p-hacking, HARKing, optional stopping, selective outcome* (verified via 10-item post-reading MCQ).
+  - **Part 02: File-drawer problem and publication bias diagnostics (funnel plots, p-curve, z-curve)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of File-drawer problem and publication bias diagnostics (funnel plots, p-curve, z-curve); Empirical evidence, operationalization, and real-world application of File-drawer problem and publication bias diagnostics (funnel plots, p-curve, z-curve)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *File-drawer problem and publication bias diagnostics (funnel plots, p-curve, z-curve)* (verified via 10-item post-reading MCQ).
+  - **Part 03: Preregistration templates (OSF, AsPredicted): hypotheses, exclusions, stopping, analysis**
+    - *Topics:* Preregistration templates (OSF, AsPredicted); Applied & methodological implications of preregistration templates (osf, aspredicted)
+    - *Subtopics:* hypotheses; exclusions; stopping; analysis
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Preregistration templates (OSF, AsPredicted): hypotheses, exclusions, stopping, analysis* (verified via 10-item post-reading MCQ).
+  - **Part 04: Deviation transparency: distinguishing confirmatory from exploratory analyses**
+    - *Topics:* Deviation transparency; Applied & methodological implications of deviation transparency
+    - *Subtopics:* distinguishing confirmatory from exploratory analyses; Empirical evidence and boundary conditions of deviation transparency
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Deviation transparency: distinguishing confirmatory from exploratory analyses* (verified via 10-item post-reading MCQ).
+  - **Part 05: Registered Reports (Chambers): peer review of protocol before data collection**
+    - *Topics:* Registered Reports (Chambers); Applied & methodological implications of registered reports (chambers)
+    - *Subtopics:* peer review of protocol before data collection; Empirical evidence and boundary conditions of registered reports (chambers)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Registered Reports (Chambers): peer review of protocol before data collection* (verified via 10-item post-reading MCQ).
+  - **Part 06: Direct vs. conceptual vs. systematic replication**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Direct vs. conceptual vs. systematic replication; Empirical evidence, operationalization, and real-world application of Direct vs. conceptual vs. systematic replication
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Direct vs. conceptual vs. systematic replication* (verified via 10-item post-reading MCQ).
+  - **Part 07: Evaluating replication outcomes: significance, CI overlap, small telescopes (Simonsohn)**
+    - *Topics:* Evaluating replication outcomes; Applied & methodological implications of evaluating replication outcomes
+    - *Subtopics:* significance; CI overlap; small telescopes (Simonsohn)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evaluating replication outcomes: significance, CI overlap, small telescopes (Simonsohn)* (verified via 10-item post-reading MCQ).
+  - **Part 08: Many Labs, Reproducibility Project, and EEGManyLabs findings**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Many Labs, Reproducibility Project, and EEGManyLabs findings; Empirical evidence, operationalization, and real-world application of Many Labs, Reproducibility Project, and EEGManyLabs findings
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Many Labs, Reproducibility Project, and EEGManyLabs findings* (verified via 10-item post-reading MCQ).
+  - **Part 09: Multiverse and specification-curve analysis for data-processing choices**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Multiverse and specification-curve analysis for data-processing choices; Empirical evidence, operationalization, and real-world application of Multiverse and specification-curve analysis for data-processing choices
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Multiverse and specification-curve analysis for data-processing choices* (verified via 10-item post-reading MCQ).
+  - **Part 10: Sharing open stimuli, experiment code, and de-identified trial-level data**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Sharing open stimuli, experiment code, and de-identified trial-level data; Empirical evidence, operationalization, and real-world application of Sharing open stimuli, experiment code, and de-identified trial-level data
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sharing open stimuli, experiment code, and de-identified trial-level data* (verified via 10-item post-reading MCQ).
+  - **Part 11: FAIR principles (Findable, Accessible, Interoperable, Reusable)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of FAIR principles (Findable, Accessible, Interoperable, Reusable); Empirical evidence, operationalization, and real-world application of FAIR principles (Findable, Accessible, Interoperable, Reusable)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *FAIR principles (Findable, Accessible, Interoperable, Reusable)* (verified via 10-item post-reading MCQ).
+  - **Part 12: Reproducible computational environments (R Markdown, Quarto, Docker)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Reproducible computational environments (R Markdown, Quarto, Docker); Empirical evidence, operationalization, and real-world application of Reproducible computational environments (R Markdown, Quarto, Docker)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Reproducible computational environments (R Markdown, Quarto, Docker)* (verified via 10-item post-reading MCQ).
+  - **Part 13: Adversarial collaborations resolving theoretical deadlocks**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Adversarial collaborations resolving theoretical deadlocks; Empirical evidence, operationalization, and real-world application of Adversarial collaborations resolving theoretical deadlocks
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Adversarial collaborations resolving theoretical deadlocks* (verified via 10-item post-reading MCQ).
+  - **Part 14: Error-checking tools: Statcheck, GRIM, SPRITE**
+    - *Topics:* Error-checking tools; Applied & methodological implications of error-checking tools
+    - *Subtopics:* Statcheck; GRIM; SPRITE
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Error-checking tools: Statcheck, GRIM, SPRITE* (verified via 10-item post-reading MCQ).
+  - **Part 15: Incentive reforms: badges, TOP guidelines, open-science hiring**
+    - *Topics:* Incentive reforms; Applied & methodological implications of incentive reforms
+    - *Subtopics:* badges; TOP guidelines; open-science hiring
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Incentive reforms: badges, TOP guidelines, open-science hiring* (verified via 10-item post-reading MCQ).
+  - **Part 16: Balancing openness with participant privacy and proprietary tools**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Balancing openness with participant privacy and proprietary tools; Empirical evidence, operationalization, and real-world application of Balancing openness with participant privacy and proprietary tools
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Balancing openness with participant privacy and proprietary tools* (verified via 10-item post-reading MCQ).
+  - **Part 17: Cultivating a constructive, non-punitive replication culture**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cultivating a constructive, non-punitive replication culture; Empirical evidence, operationalization, and real-world application of Cultivating a constructive, non-punitive replication culture
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cultivating a constructive, non-punitive replication culture* (verified via 10-item post-reading MCQ).
+
+### Unit 19: Cognitive Modeling and Parameter Estimation
+- **Stage & Progression:** Stage 4 (Modeling, Power, Open Science, and Field Experimentation — Intermediate to advanced / Advanced Knowledge)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Cognitive Modeling and Parameter Estimation* within Experimental Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 18 and mastery of earlier Stage 3–4 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Cognitive Modeling and Parameter Estimation* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world experimental psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 18 (where applicable). Feeds directly into Unit 20.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Descriptive stats vs. generative mechanistic models**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Descriptive stats vs. generative mechanistic models; Empirical evidence, operationalization, and real-world application of Descriptive stats vs. generative mechanistic models
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Descriptive stats vs. generative mechanistic models* (verified via 10-item post-reading MCQ).
+  - **Part 02: Drift-Diffusion Model (DDM): drift rate (v), boundary (a), bias (z), non-decision time (Ter)**
+    - *Topics:* Drift-Diffusion Model (DDM); Applied & methodological implications of drift-diffusion model (ddm)
+    - *Subtopics:* drift rate (v); boundary (a); bias (z); non-decision time (Ter)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Drift-Diffusion Model (DDM): drift rate (v), boundary (a), bias (z), non-decision time (Ter)* (verified via 10-item post-reading MCQ).
+  - **Part 03: Between-trial variability parameters in DDM**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Between-trial variability parameters in DDM; Empirical evidence, operationalization, and real-world application of Between-trial variability parameters in DDM
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Between-trial variability parameters in DDM* (verified via 10-item post-reading MCQ).
+  - **Part 04: Linear Ballistic Accumulator (LBA) model for multi-choice tasks**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Linear Ballistic Accumulator (LBA) model for multi-choice tasks; Empirical evidence, operationalization, and real-world application of Linear Ballistic Accumulator (LBA) model for multi-choice tasks
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Linear Ballistic Accumulator (LBA) model for multi-choice tasks* (verified via 10-item post-reading MCQ).
+  - **Part 05: Reinforcement learning models: Rescorla-Wagner, Q-learning, learning rate, inverse temp**
+    - *Topics:* Reinforcement learning models; Applied & methodological implications of reinforcement learning models
+    - *Subtopics:* Rescorla-Wagner; Q-learning; learning rate; inverse temp
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Reinforcement learning models: Rescorla-Wagner, Q-learning, learning rate, inverse temp* (verified via 10-item post-reading MCQ).
+  - **Part 06: Model-based vs. model-free hybrid RL parameterizations**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Model-based vs. model-free hybrid RL parameterizations; Empirical evidence, operationalization, and real-world application of Model-based vs. model-free hybrid RL parameterizations
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Model-based vs. model-free hybrid RL parameterizations* (verified via 10-item post-reading MCQ).
+  - **Part 07: Bayesian observer models: likelihood x prior -> posterior**
+    - *Topics:* Bayesian observer models; Applied & methodological implications of bayesian observer models
+    - *Subtopics:* likelihood x prior -> posterior; Empirical evidence and boundary conditions of bayesian observer models
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Bayesian observer models: likelihood x prior -> posterior* (verified via 10-item post-reading MCQ).
+  - **Part 08: Maximum Likelihood Estimation (MLE) and local minima optimization**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Maximum Likelihood Estimation (MLE) and local minima optimization; Empirical evidence, operationalization, and real-world application of Maximum Likelihood Estimation (MLE) and local minima optimization
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Maximum Likelihood Estimation (MLE) and local minima optimization* (verified via 10-item post-reading MCQ).
+  - **Part 09: Hierarchical Bayesian parameter estimation (HDDM, Stan)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Hierarchical Bayesian parameter estimation (HDDM, Stan); Empirical evidence, operationalization, and real-world application of Hierarchical Bayesian parameter estimation (HDDM, Stan)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Hierarchical Bayesian parameter estimation (HDDM, Stan)* (verified via 10-item post-reading MCQ).
+  - **Part 10: Model comparison: AIC, BIC, WAIC, LOO-CV, Bayes factors**
+    - *Topics:* Model comparison; Applied & methodological implications of model comparison
+    - *Subtopics:* AIC; BIC; WAIC; LOO-CV; Bayes factors
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Model comparison: AIC, BIC, WAIC, LOO-CV, Bayes factors* (verified via 10-item post-reading MCQ).
+  - **Part 11: Parameter recovery simulations: ensuring parameters are identifiable**
+    - *Topics:* Parameter recovery simulations; Applied & methodological implications of parameter recovery simulations
+    - *Subtopics:* ensuring parameters are identifiable; Empirical evidence and boundary conditions of parameter recovery simulations
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Parameter recovery simulations: ensuring parameters are identifiable* (verified via 10-item post-reading MCQ).
+  - **Part 12: Model recovery simulations: ensuring models are distinguishable (Wilson & Collins)**
+    - *Topics:* Model recovery simulations; Applied & methodological implications of model recovery simulations
+    - *Subtopics:* ensuring models are distinguishable (Wilson & Collins); Empirical evidence and boundary conditions of model recovery simulations
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Model recovery simulations: ensuring models are distinguishable (Wilson & Collins)* (verified via 10-item post-reading MCQ).
+  - **Part 13: Posterior predictive checks for qualitative falsification**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Posterior predictive checks for qualitative falsification; Empirical evidence, operationalization, and real-world application of Posterior predictive checks for qualitative falsification
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Posterior predictive checks for qualitative falsification* (verified via 10-item post-reading MCQ).
+  - **Part 14: Overfitting vs. underfitting and out-of-sample cross-validation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Overfitting vs. underfitting and out-of-sample cross-validation; Empirical evidence, operationalization, and real-world application of Overfitting vs. underfitting and out-of-sample cross-validation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Overfitting vs. underfitting and out-of-sample cross-validation* (verified via 10-item post-reading MCQ).
+  - **Part 15: Linking latent model parameters to neural/EEG signals (joint modeling)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Linking latent model parameters to neural/EEG signals (joint modeling); Empirical evidence, operationalization, and real-world application of Linking latent model parameters to neural/EEG signals (joint modeling)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Linking latent model parameters to neural/EEG signals (joint modeling)* (verified via 10-item post-reading MCQ).
+  - **Part 16: Common pitfalls in clinical group comparisons of model parameters**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Common pitfalls in clinical group comparisons of model parameters; Empirical evidence, operationalization, and real-world application of Common pitfalls in clinical group comparisons of model parameters
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Common pitfalls in clinical group comparisons of model parameters* (verified via 10-item post-reading MCQ).
+  - **Part 17: Open modeling tutorials and reproducible scripts**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Open modeling tutorials and reproducible scripts; Empirical evidence, operationalization, and real-world application of Open modeling tutorials and reproducible scripts
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Open modeling tutorials and reproducible scripts* (verified via 10-item post-reading MCQ).
+
+### Unit 20: Field Experiments and Ecological Experimental Design
+- **Stage & Progression:** Stage 4 (Modeling, Power, Open Science, and Field Experimentation — Intermediate to advanced / Advanced Knowledge)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Field Experiments and Ecological Experimental Design* within Experimental Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 19 and mastery of earlier Stage 3–4 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Field Experiments and Ecological Experimental Design* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world experimental psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 19 (where applicable). Feeds directly into Unit 21.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Lab vs. field experiments: internal control vs. ecological realism**
+    - *Topics:* Lab vs. field experiments; Applied & methodological implications of lab vs. field experiments
+    - *Subtopics:* internal control; . ecological realism
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Lab vs. field experiments: internal control vs. ecological realism* (verified via 10-item post-reading MCQ).
+  - **Part 02: Randomized Controlled Trials (RCTs) in schools, hospitals, firms, governments**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Randomized Controlled Trials (RCTs) in schools, hospitals, firms, governments; Empirical evidence, operationalization, and real-world application of Randomized Controlled Trials (RCTs) in schools, hospitals, firms, governments
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Randomized Controlled Trials (RCTs) in schools, hospitals, firms, governments* (verified via 10-item post-reading MCQ).
+  - **Part 03: Cluster randomization (schools/clinics) and spillover prevention**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cluster randomization (schools/clinics) and spillover prevention; Empirical evidence, operationalization, and real-world application of Cluster randomization (schools/clinics) and spillover prevention
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cluster randomization (schools/clinics) and spillover prevention* (verified via 10-item post-reading MCQ).
+  - **Part 04: Audit studies and correspondence experiments (resumes, housing)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Audit studies and correspondence experiments (resumes, housing); Empirical evidence, operationalization, and real-world application of Audit studies and correspondence experiments (resumes, housing)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Audit studies and correspondence experiments (resumes, housing)* (verified via 10-item post-reading MCQ).
+  - **Part 05: Online platform A/B testing and digital behavioral experiments**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Online platform A/B testing and digital behavioral experiments; Empirical evidence, operationalization, and real-world application of Online platform A/B testing and digital behavioral experiments
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Online platform A/B testing and digital behavioral experiments* (verified via 10-item post-reading MCQ).
+  - **Part 06: Non-compliance: Intent-to-Treat (ITT) vs. Per-Protocol vs. CACE/LATE**
+    - *Topics:* Non-compliance; Applied & methodological implications of non-compliance
+    - *Subtopics:* Intent-to-Treat (ITT); . Per-Protocol; . CACE/LATE
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Non-compliance: Intent-to-Treat (ITT) vs. Per-Protocol vs. CACE/LATE* (verified via 10-item post-reading MCQ).
+  - **Part 07: Differential attrition bounds (Lee bounds) and sensitivity analyses**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Differential attrition bounds (Lee bounds) and sensitivity analyses; Empirical evidence, operationalization, and real-world application of Differential attrition bounds (Lee bounds) and sensitivity analyses
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Differential attrition bounds (Lee bounds) and sensitivity analyses* (verified via 10-item post-reading MCQ).
+  - **Part 08: Stepped-wedge designs when withholding intervention is unethical**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Stepped-wedge designs when withholding intervention is unethical; Empirical evidence, operationalization, and real-world application of Stepped-wedge designs when withholding intervention is unethical
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Stepped-wedge designs when withholding intervention is unethical* (verified via 10-item post-reading MCQ).
+  - **Part 09: MOST (Multiphase Optimization Strategy) factorial screening in the field**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of MOST (Multiphase Optimization Strategy) factorial screening in the field; Empirical evidence, operationalization, and real-world application of MOST (Multiphase Optimization Strategy) factorial screening in the field
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *MOST (Multiphase Optimization Strategy) factorial screening in the field* (verified via 10-item post-reading MCQ).
+  - **Part 10: Natural field experiments vs. framed field experiments (Harrison & List)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Natural field experiments vs. framed field experiments (Harrison & List); Empirical evidence, operationalization, and real-world application of Natural field experiments vs. framed field experiments (Harrison & List)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Natural field experiments vs. framed field experiments (Harrison & List)* (verified via 10-item post-reading MCQ).
+  - **Part 11: Ethical consent waivers in unobtrusive public field experiments**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ethical consent waivers in unobtrusive public field experiments; Empirical evidence, operationalization, and real-world application of Ethical consent waivers in unobtrusive public field experiments
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ethical consent waivers in unobtrusive public field experiments* (verified via 10-item post-reading MCQ).
+  - **Part 12: Hawthorne and John Henry effects in field settings**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Hawthorne and John Henry effects in field settings; Empirical evidence, operationalization, and real-world application of Hawthorne and John Henry effects in field settings
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Hawthorne and John Henry effects in field settings* (verified via 10-item post-reading MCQ).
+  - **Part 13: Heterogeneity of treatment effects across contexts**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Heterogeneity of treatment effects across contexts; Empirical evidence, operationalization, and real-world application of Heterogeneity of treatment effects across contexts
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Heterogeneity of treatment effects across contexts* (verified via 10-item post-reading MCQ).
+  - **Part 14: Partnering with organizations and navigating operational constraints**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Partnering with organizations and navigating operational constraints; Empirical evidence, operationalization, and real-world application of Partnering with organizations and navigating operational constraints
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Partnering with organizations and navigating operational constraints* (verified via 10-item post-reading MCQ).
+  - **Part 15: Scaling interventions and tracking long-term persistence**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Scaling interventions and tracking long-term persistence; Empirical evidence, operationalization, and real-world application of Scaling interventions and tracking long-term persistence
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Scaling interventions and tracking long-term persistence* (verified via 10-item post-reading MCQ).
+  - **Part 16: Pre-analysis plans (PAPs) in field economics and psychology**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Pre-analysis plans (PAPs) in field economics and psychology; Empirical evidence, operationalization, and real-world application of Pre-analysis plans (PAPs) in field economics and psychology
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Pre-analysis plans (PAPs) in field economics and psychology* (verified via 10-item post-reading MCQ).
+  - **Part 17: Synthesizing lab mechanisms with field impact**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Synthesizing lab mechanisms with field impact; Empirical evidence, operationalization, and real-world application of Synthesizing lab mechanisms with field impact
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Synthesizing lab mechanisms with field impact* (verified via 10-item post-reading MCQ).
+
+### Unit 21: Bayesian Experimental Inference and Sequential Testing
+- **Stage & Progression:** Stage 5 (Bayesian Inference, Causal DAGs, Neuro-Design, and Reliability — Advanced / Critical Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Bayesian Experimental Inference and Sequential Testing* within Experimental Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 20 and mastery of earlier Stage 4–5 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Bayesian Experimental Inference and Sequential Testing* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world experimental psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 20 (where applicable). Feeds directly into Unit 22.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Frequentist p-value misunderstandings vs. Bayesian probability**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Frequentist p-value misunderstandings vs. Bayesian probability; Empirical evidence, operationalization, and real-world application of Frequentist p-value misunderstandings vs. Bayesian probability
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Frequentist p-value misunderstandings vs. Bayesian probability* (verified via 10-item post-reading MCQ).
+  - **Part 02: Bayes' theorem for hypotheses: prior odds x Bayes Factor = posterior odds**
+    - *Topics:* Bayes' theorem for hypotheses; Applied & methodological implications of bayes' theorem for hypotheses
+    - *Subtopics:* prior odds x Bayes Factor = posterior odds; Empirical evidence and boundary conditions of bayes' theorem for hypotheses
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Bayes' theorem for hypotheses: prior odds x Bayes Factor = posterior odds* (verified via 10-item post-reading MCQ).
+  - **Part 03: Bayes Factors (BF10, BF01): quantifying evidence for H1 vs. H0**
+    - *Topics:* Bayes Factors (BF10, BF01); Applied & methodological implications of bayes factors (bf10, bf01)
+    - *Subtopics:* quantifying evidence for H1; . H0
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Bayes Factors (BF10, BF01): quantifying evidence for H1 vs. H0* (verified via 10-item post-reading MCQ).
+  - **Part 04: Jeffreys / Lee & Wagenmakers evidence thresholds**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Jeffreys / Lee & Wagenmakers evidence thresholds; Empirical evidence, operationalization, and real-world application of Jeffreys / Lee & Wagenmakers evidence thresholds
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Jeffreys / Lee & Wagenmakers evidence thresholds* (verified via 10-item post-reading MCQ).
+  - **Part 05: Default JZS priors vs. informed substantive priors**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Default JZS priors vs. informed substantive priors; Empirical evidence, operationalization, and real-world application of Default JZS priors vs. informed substantive priors
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Default JZS priors vs. informed substantive priors* (verified via 10-item post-reading MCQ).
+  - **Part 06: Savage-Dickey density ratio for nested hypothesis testing**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Savage-Dickey density ratio for nested hypothesis testing; Empirical evidence, operationalization, and real-world application of Savage-Dickey density ratio for nested hypothesis testing
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Savage-Dickey density ratio for nested hypothesis testing* (verified via 10-item post-reading MCQ).
+  - **Part 07: Bayesian sequential testing: optional stopping without alpha inflation (Schönbrodt)**
+    - *Topics:* Bayesian sequential testing; Applied & methodological implications of bayesian sequential testing
+    - *Subtopics:* optional stopping without alpha inflation (Schönbrodt); Empirical evidence and boundary conditions of bayesian sequential testing
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Bayesian sequential testing: optional stopping without alpha inflation (Schönbrodt)* (verified via 10-item post-reading MCQ).
+  - **Part 08: Bayesian parameter estimation: Highest Density Interval (HDI) & ROPE**
+    - *Topics:* Bayesian parameter estimation; Applied & methodological implications of bayesian parameter estimation
+    - *Subtopics:* Highest Density Interval (HDI) & ROPE; Empirical evidence and boundary conditions of bayesian parameter estimation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Bayesian parameter estimation: Highest Density Interval (HDI) & ROPE* (verified via 10-item post-reading MCQ).
+  - **Part 09: Prior sensitivity analysis / Bayes factor robustness checks**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Prior sensitivity analysis / Bayes factor robustness checks; Empirical evidence, operationalization, and real-world application of Prior sensitivity analysis / Bayes factor robustness checks
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Prior sensitivity analysis / Bayes factor robustness checks* (verified via 10-item post-reading MCQ).
+  - **Part 10: Bayesian ANOVA, t-tests, and mixed-effects models (JASP, BayesFactor, brms)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Bayesian ANOVA, t-tests, and mixed-effects models (JASP, BayesFactor, brms); Empirical evidence, operationalization, and real-world application of Bayesian ANOVA, t-tests, and mixed-effects models (JASP, BayesFactor, brms)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Bayesian ANOVA, t-tests, and mixed-effects models (JASP, BayesFactor, brms)* (verified via 10-item post-reading MCQ).
+  - **Part 11: Hierarchical Bayesian modeling shrinking noisy individual estimates**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Hierarchical Bayesian modeling shrinking noisy individual estimates; Empirical evidence, operationalization, and real-world application of Hierarchical Bayesian modeling shrinking noisy individual estimates
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Hierarchical Bayesian modeling shrinking noisy individual estimates* (verified via 10-item post-reading MCQ).
+  - **Part 12: Posterior predictive p-values and model checking**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Posterior predictive p-values and model checking; Empirical evidence, operationalization, and real-world application of Posterior predictive p-values and model checking
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Posterior predictive p-values and model checking* (verified via 10-item post-reading MCQ).
+  - **Part 13: Bayesian meta-analysis of experimental replications**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Bayesian meta-analysis of experimental replications; Empirical evidence, operationalization, and real-world application of Bayesian meta-analysis of experimental replications
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Bayesian meta-analysis of experimental replications* (verified via 10-item post-reading MCQ).
+  - **Part 14: Reconciling frequentist equivalence testing (TOST) with Bayes Factors**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Reconciling frequentist equivalence testing (TOST) with Bayes Factors; Empirical evidence, operationalization, and real-world application of Reconciling frequentist equivalence testing (TOST) with Bayes Factors
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Reconciling frequentist equivalence testing (TOST) with Bayes Factors* (verified via 10-item post-reading MCQ).
+  - **Part 15: Handling Jeffreys-Lindley paradox in large samples**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Handling Jeffreys-Lindley paradox in large samples; Empirical evidence, operationalization, and real-world application of Handling Jeffreys-Lindley paradox in large samples
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Handling Jeffreys-Lindley paradox in large samples* (verified via 10-item post-reading MCQ).
+  - **Part 16: Reporting standards for Bayesian analyses (van Doorn, Kruschke)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Reporting standards for Bayesian analyses (van Doorn, Kruschke); Empirical evidence, operationalization, and real-world application of Reporting standards for Bayesian analyses (van Doorn, Kruschke)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Reporting standards for Bayesian analyses (van Doorn, Kruschke)* (verified via 10-item post-reading MCQ).
+  - **Part 17: When to prefer Bayesian vs. frequentist inference**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of When to prefer Bayesian vs. frequentist inference; Empirical evidence, operationalization, and real-world application of When to prefer Bayesian vs. frequentist inference
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *When to prefer Bayesian vs. frequentist inference* (verified via 10-item post-reading MCQ).
+
+### Unit 22: Causal Inference, Directed Acyclic Graphs, and Mediation
+- **Stage & Progression:** Stage 5 (Bayesian Inference, Causal DAGs, Neuro-Design, and Reliability — Advanced / Critical Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Causal Inference, Directed Acyclic Graphs, and Mediation* within Experimental Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 21 and mastery of earlier Stage 4–5 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Causal Inference, Directed Acyclic Graphs, and Mediation* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world experimental psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 21 (where applicable). Feeds directly into Unit 23.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Rubin's Potential Outcomes framework: Y(1), Y(0), SUTVA, ignorability**
+    - *Topics:* Rubin's Potential Outcomes framework; Applied & methodological implications of rubin's potential outcomes framework
+    - *Subtopics:* Y(1); Y(0); SUTVA; ignorability
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Rubin's Potential Outcomes framework: Y(1), Y(0), SUTVA, ignorability* (verified via 10-item post-reading MCQ).
+  - **Part 02: Directed Acyclic Graphs (DAGs — Pearl): nodes, arrows, d-separation**
+    - *Topics:* Directed Acyclic Graphs (DAGs — Pearl); Applied & methodological implications of directed acyclic graphs (dags — pearl)
+    - *Subtopics:* nodes; arrows; d-separation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Directed Acyclic Graphs (DAGs — Pearl): nodes, arrows, d-separation* (verified via 10-item post-reading MCQ).
+  - **Part 03: Three elementary structures: chains (mediators), forks (confounders), colliders**
+    - *Topics:* Three elementary structures; Applied & methodological implications of three elementary structures
+    - *Subtopics:* chains (mediators); forks (confounders); colliders
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Three elementary structures: chains (mediators), forks (confounders), colliders* (verified via 10-item post-reading MCQ).
+  - **Part 04: Why conditioning on a collider induces spurious correlation (Berkson's paradox)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Why conditioning on a collider induces spurious correlation (Berkson's paradox); Empirical evidence, operationalization, and real-world application of Why conditioning on a collider induces spurious correlation (Berkson's paradox)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Why conditioning on a collider induces spurious correlation (Berkson's paradox)* (verified via 10-item post-reading MCQ).
+  - **Part 05: Post-treatment bias: why controlling for manipulation checks/mediators breaks randomization**
+    - *Topics:* Post-treatment bias; Applied & methodological implications of post-treatment bias
+    - *Subtopics:* why controlling for manipulation checks/mediators breaks randomization; Empirical evidence and boundary conditions of post-treatment bias
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Post-treatment bias: why controlling for manipulation checks/mediators breaks randomization* (verified via 10-item post-reading MCQ).
+  - **Part 06: Backdoor criterion for selecting adjustment covariates**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Backdoor criterion for selecting adjustment covariates; Empirical evidence, operationalization, and real-world application of Backdoor criterion for selecting adjustment covariates
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Backdoor criterion for selecting adjustment covariates* (verified via 10-item post-reading MCQ).
+  - **Part 07: Experimental manipulation-of-mediator designs (Spencer, Zanna, Fong)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Experimental manipulation-of-mediator designs (Spencer, Zanna, Fong); Empirical evidence, operationalization, and real-world application of Experimental manipulation-of-mediator designs (Spencer, Zanna, Fong)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Experimental manipulation-of-mediator designs (Spencer, Zanna, Fong)* (verified via 10-item post-reading MCQ).
+  - **Part 08: Limits of statistical mediation (Baron-Kenny / PROCESS) even in experiments**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Limits of statistical mediation (Baron-Kenny / PROCESS) even in experiments; Empirical evidence, operationalization, and real-world application of Limits of statistical mediation (Baron-Kenny / PROCESS) even in experiments
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Limits of statistical mediation (Baron-Kenny / PROCESS) even in experiments* (verified via 10-item post-reading MCQ).
+  - **Part 09: Sequential ignorability assumptions (Imai) and sensitivity analysis (rho)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Sequential ignorability assumptions (Imai) and sensitivity analysis (rho); Empirical evidence, operationalization, and real-world application of Sequential ignorability assumptions (Imai) and sensitivity analysis (rho)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sequential ignorability assumptions (Imai) and sensitivity analysis (rho)* (verified via 10-item post-reading MCQ).
+  - **Part 10: Causal moderation vs. effect modification (VanderWeele)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Causal moderation vs. effect modification (VanderWeele); Empirical evidence, operationalization, and real-world application of Causal moderation vs. effect modification (VanderWeele)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Causal moderation vs. effect modification (VanderWeele)* (verified via 10-item post-reading MCQ).
+  - **Part 11: Instrumental variables in randomized encouragement designs**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Instrumental variables in randomized encouragement designs; Empirical evidence, operationalization, and real-world application of Instrumental variables in randomized encouragement designs
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Instrumental variables in randomized encouragement designs* (verified via 10-item post-reading MCQ).
+  - **Part 12: Time-varying treatments and g-methods / marginal structural models**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Time-varying treatments and g-methods / marginal structural models; Empirical evidence, operationalization, and real-world application of Time-varying treatments and g-methods / marginal structural models
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Time-varying treatments and g-methods / marginal structural models* (verified via 10-item post-reading MCQ).
+  - **Part 13: Transportability and selection diagrams across populations**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Transportability and selection diagrams across populations; Empirical evidence, operationalization, and real-world application of Transportability and selection diagrams across populations
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Transportability and selection diagrams across populations* (verified via 10-item post-reading MCQ).
+  - **Part 14: Avoiding 'Table 2 fallacy' in regression adjustment**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Avoiding 'Table 2 fallacy' in regression adjustment; Empirical evidence, operationalization, and real-world application of Avoiding 'Table 2 fallacy' in regression adjustment
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Avoiding 'Table 2 fallacy' in regression adjustment* (verified via 10-item post-reading MCQ).
+  - **Part 15: Causal discovery algorithms vs. theory-driven DAGs**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Causal discovery algorithms vs. theory-driven DAGs; Empirical evidence, operationalization, and real-world application of Causal discovery algorithms vs. theory-driven DAGs
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Causal discovery algorithms vs. theory-driven DAGs* (verified via 10-item post-reading MCQ).
+  - **Part 16: Preregistering DAGs before data collection**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Preregistering DAGs before data collection; Empirical evidence, operationalization, and real-world application of Preregistering DAGs before data collection
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Preregistering DAGs before data collection* (verified via 10-item post-reading MCQ).
+  - **Part 17: Teaching causal diagrams in experimental methods**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Teaching causal diagrams in experimental methods; Empirical evidence, operationalization, and real-world application of Teaching causal diagrams in experimental methods
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Teaching causal diagrams in experimental methods* (verified via 10-item post-reading MCQ).
+
+### Unit 23: Advanced Neuroimaging and Electrophysiological Experimentation
+- **Stage & Progression:** Stage 5 (Bayesian Inference, Causal DAGs, Neuro-Design, and Reliability — Advanced / Critical Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Advanced Neuroimaging and Electrophysiological Experimentation* within Experimental Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 22 and mastery of earlier Stage 4–5 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Advanced Neuroimaging and Electrophysiological Experimentation* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world experimental psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 22 (where applicable). Feeds directly into Unit 24.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Block vs. event-related vs. mixed fMRI designs: efficiency trade-offs**
+    - *Topics:* Block vs. event-related vs. mixed fMRI designs; Applied & methodological implications of block vs. event-related vs. mixed fmri designs
+    - *Subtopics:* efficiency trade-offs; Empirical evidence and boundary conditions of block vs. event-related vs. mixed fmri designs
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Block vs. event-related vs. mixed fMRI designs: efficiency trade-offs* (verified via 10-item post-reading MCQ).
+  - **Part 02: Rapid event-related jittering and HRF deconvolution**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Rapid event-related jittering and HRF deconvolution; Empirical evidence, operationalization, and real-world application of Rapid event-related jittering and HRF deconvolution
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Rapid event-related jittering and HRF deconvolution* (verified via 10-item post-reading MCQ).
+  - **Part 03: Condition-rich designs for Representational Similarity Analysis (RSA)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Condition-rich designs for Representational Similarity Analysis (RSA); Empirical evidence, operationalization, and real-world application of Condition-rich designs for Representational Similarity Analysis (RSA)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Condition-rich designs for Representational Similarity Analysis (RSA)* (verified via 10-item post-reading MCQ).
+  - **Part 04: MVPA cross-validation: leave-one-run-out vs. trial-level leakage**
+    - *Topics:* MVPA cross-validation; Applied & methodological implications of mvpa cross-validation
+    - *Subtopics:* leave-one-run-out; . trial-level leakage
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *MVPA cross-validation: leave-one-run-out vs. trial-level leakage* (verified via 10-item post-reading MCQ).
+  - **Part 05: Double-dipping / circular analysis (Kriegeskorte) prevention**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Double-dipping / circular analysis (Kriegeskorte) prevention; Empirical evidence, operationalization, and real-world application of Double-dipping / circular analysis (Kriegeskorte) prevention
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Double-dipping / circular analysis (Kriegeskorte) prevention* (verified via 10-item post-reading MCQ).
+  - **Part 06: Cluster-level inference pitfalls (Eklund) vs. TFCE & permutation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cluster-level inference pitfalls (Eklund) vs. TFCE & permutation; Empirical evidence, operationalization, and real-world application of Cluster-level inference pitfalls (Eklund) vs. TFCE & permutation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cluster-level inference pitfalls (Eklund) vs. TFCE & permutation* (verified via 10-item post-reading MCQ).
+  - **Part 07: EEG/ERP cluster-based permutation testing (Maris & Oostenveld) for multiple time/channel points**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of EEG/ERP cluster-based permutation testing (Maris & Oostenveld) for multiple time/channel points; Empirical evidence, operationalization, and real-world application of EEG/ERP cluster-based permutation testing (Maris & Oostenveld) for multiple time/channel points
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *EEG/ERP cluster-based permutation testing (Maris & Oostenveld) for multiple time/channel points* (verified via 10-item post-reading MCQ).
+  - **Part 08: Time-frequency baseline normalization and edge artifacts**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Time-frequency baseline normalization and edge artifacts; Empirical evidence, operationalization, and real-world application of Time-frequency baseline normalization and edge artifacts
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Time-frequency baseline normalization and edge artifacts* (verified via 10-item post-reading MCQ).
+  - **Part 09: TMS experimental controls: vertex sham, coil tilt, acoustic masking, timing**
+    - *Topics:* TMS experimental controls; Applied & methodological implications of tms experimental controls
+    - *Subtopics:* vertex sham; coil tilt; acoustic masking; timing
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *TMS experimental controls: vertex sham, coil tilt, acoustic masking, timing* (verified via 10-item post-reading MCQ).
+  - **Part 10: tDCS/tACS blinding checks and electric-field modeling**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of tDCS/tACS blinding checks and electric-field modeling; Empirical evidence, operationalization, and real-world application of tDCS/tACS blinding checks and electric-field modeling
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *tDCS/tACS blinding checks and electric-field modeling* (verified via 10-item post-reading MCQ).
+  - **Part 11: Closed-loop real-time fMRI/EEG neurofeedback controls (yoked sham)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Closed-loop real-time fMRI/EEG neurofeedback controls (yoked sham); Empirical evidence, operationalization, and real-world application of Closed-loop real-time fMRI/EEG neurofeedback controls (yoked sham)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Closed-loop real-time fMRI/EEG neurofeedback controls (yoked sham)* (verified via 10-item post-reading MCQ).
+  - **Part 12: Addressing head motion, respiration, and physiological noise in fMRI**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Addressing head motion, respiration, and physiological noise in fMRI; Empirical evidence, operationalization, and real-world application of Addressing head motion, respiration, and physiological noise in fMRI
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Addressing head motion, respiration, and physiological noise in fMRI* (verified via 10-item post-reading MCQ).
+  - **Part 13: BIDS formatting and fMRIPrep / MNE-BIDS standardization**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of BIDS formatting and fMRIPrep / MNE-BIDS standardization; Empirical evidence, operationalization, and real-world application of BIDS formatting and fMRIPrep / MNE-BIDS standardization
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *BIDS formatting and fMRIPrep / MNE-BIDS standardization* (verified via 10-item post-reading MCQ).
+  - **Part 14: Preregistering ROI masks and analysis pipelines**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Preregistering ROI masks and analysis pipelines; Empirical evidence, operationalization, and real-world application of Preregistering ROI masks and analysis pipelines
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Preregistering ROI masks and analysis pipelines* (verified via 10-item post-reading MCQ).
+  - **Part 15: Powering within-subject vs. individual-difference brain studies**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Powering within-subject vs. individual-difference brain studies; Empirical evidence, operationalization, and real-world application of Powering within-subject vs. individual-difference brain studies
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Powering within-subject vs. individual-difference brain studies* (verified via 10-item post-reading MCQ).
+  - **Part 16: Multivariate reliability vs. univariate voxel reliability**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Multivariate reliability vs. univariate voxel reliability; Empirical evidence, operationalization, and real-world application of Multivariate reliability vs. univariate voxel reliability
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Multivariate reliability vs. univariate voxel reliability* (verified via 10-item post-reading MCQ).
+  - **Part 17: Open neuroimaging repositories (OpenNeuro)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Open neuroimaging repositories (OpenNeuro); Empirical evidence, operationalization, and real-world application of Open neuroimaging repositories (OpenNeuro)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Open neuroimaging repositories (OpenNeuro)* (verified via 10-item post-reading MCQ).
+
+### Unit 24: Psychometric Reliability of Experimental Tasks
+- **Stage & Progression:** Stage 5 (Bayesian Inference, Causal DAGs, Neuro-Design, and Reliability — Advanced / Critical Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Psychometric Reliability of Experimental Tasks* within Experimental Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 23 and mastery of earlier Stage 4–5 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Psychometric Reliability of Experimental Tasks* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world experimental psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 23 (where applicable). Feeds directly into Unit 25.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: The reliability paradox (Hedge, Powell, Sumner 2018)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of The reliability paradox (Hedge, Powell, Sumner 2018); Empirical evidence, operationalization, and real-world application of The reliability paradox (Hedge, Powell, Sumner 2018)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *The reliability paradox (Hedge, Powell, Sumner 2018)* (verified via 10-item post-reading MCQ).
+  - **Part 02: Why classic robust tasks (Stroop, flanker, Posner, IAT) have low test-retest r**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Why classic robust tasks (Stroop, flanker, Posner, IAT) have low test-retest r; Empirical evidence, operationalization, and real-world application of Why classic robust tasks (Stroop, flanker, Posner, IAT) have low test-retest r
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Why classic robust tasks (Stroop, flanker, Posner, IAT) have low test-retest r* (verified via 10-item post-reading MCQ).
+  - **Part 03: Mathematics of reliability: between-subject variance / (between + within trial noise)**
+    - *Topics:* Mathematics of reliability; Applied & methodological implications of mathematics of reliability
+    - *Subtopics:* between-subject variance / (between + within trial noise); Empirical evidence and boundary conditions of mathematics of reliability
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mathematics of reliability: between-subject variance / (between + within trial noise)* (verified via 10-item post-reading MCQ).
+  - **Part 04: Why minimizing individual differences helped experimentalists find group effects**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Why minimizing individual differences helped experimentalists find group effects; Empirical evidence, operationalization, and real-world application of Why minimizing individual differences helped experimentalists find group effects
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Why minimizing individual differences helped experimentalists find group effects* (verified via 10-item post-reading MCQ).
+  - **Part 05: Consequences for clinical biomarkers, genetics, and brain-behavior correlations**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Consequences for clinical biomarkers, genetics, and brain-behavior correlations; Empirical evidence, operationalization, and real-world application of Consequences for clinical biomarkers, genetics, and brain-behavior correlations
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Consequences for clinical biomarkers, genetics, and brain-behavior correlations* (verified via 10-item post-reading MCQ).
+  - **Part 06: Hierarchical Bayesian generative modeling to separate trial noise from trait parameters (Rouder)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Hierarchical Bayesian generative modeling to separate trial noise from trait parameters (Rouder); Empirical evidence, operationalization, and real-world application of Hierarchical Bayesian generative modeling to separate trial noise from trait parameters (Rouder)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Hierarchical Bayesian generative modeling to separate trial noise from trait parameters (Rouder)* (verified via 10-item post-reading MCQ).
+  - **Part 07: Split-half reliability via permutation/odd-even splits**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Split-half reliability via permutation/odd-even splits; Empirical evidence, operationalization, and real-world application of Split-half reliability via permutation/odd-even splits
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Split-half reliability via permutation/odd-even splits* (verified via 10-item post-reading MCQ).
+  - **Part 08: Increasing trial counts vs. redesigning task variance**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Increasing trial counts vs. redesigning task variance; Empirical evidence, operationalization, and real-world application of Increasing trial counts vs. redesigning task variance
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Increasing trial counts vs. redesigning task variance* (verified via 10-item post-reading MCQ).
+  - **Part 09: Practice effects and longitudinal retest instability**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Practice effects and longitudinal retest instability; Empirical evidence, operationalization, and real-world application of Practice effects and longitudinal retest instability
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Practice effects and longitudinal retest instability* (verified via 10-item post-reading MCQ).
+  - **Part 10: Measurement error attenuation in correlations and regressions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Measurement error attenuation in correlations and regressions; Empirical evidence, operationalization, and real-world application of Measurement error attenuation in correlations and regressions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Measurement error attenuation in correlations and regressions* (verified via 10-item post-reading MCQ).
+  - **Part 11: Composite scores vs. difference scores vs. residualized scores**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Composite scores vs. difference scores vs. residualized scores; Empirical evidence, operationalization, and real-world application of Composite scores vs. difference scores vs. residualized scores
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Composite scores vs. difference scores vs. residualized scores* (verified via 10-item post-reading MCQ).
+  - **Part 12: Scoring metrics: D-score, drift rate, IES, log-RT**
+    - *Topics:* Scoring metrics; Applied & methodological implications of scoring metrics
+    - *Subtopics:* D-score; drift rate; IES; log-RT
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Scoring metrics: D-score, drift rate, IES, log-RT* (verified via 10-item post-reading MCQ).
+  - **Part 13: Designing experimental tasks specifically for individual differences**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Designing experimental tasks specifically for individual differences; Empirical evidence, operationalization, and real-world application of Designing experimental tasks specifically for individual differences
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Designing experimental tasks specifically for individual differences* (verified via 10-item post-reading MCQ).
+  - **Part 14: Adaptive testing (CAT/staircase) for efficient individual estimation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Adaptive testing (CAT/staircase) for efficient individual estimation; Empirical evidence, operationalization, and real-world application of Adaptive testing (CAT/staircase) for efficient individual estimation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Adaptive testing (CAT/staircase) for efficient individual estimation* (verified via 10-item post-reading MCQ).
+  - **Part 15: Psychometric evaluation of behavioral economic and RL tasks**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Psychometric evaluation of behavioral economic and RL tasks; Empirical evidence, operationalization, and real-world application of Psychometric evaluation of behavioral economic and RL tasks
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Psychometric evaluation of behavioral economic and RL tasks* (verified via 10-item post-reading MCQ).
+  - **Part 16: Reporting task reliability routinely alongside experimental effects**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Reporting task reliability routinely alongside experimental effects; Empirical evidence, operationalization, and real-world application of Reporting task reliability routinely alongside experimental effects
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Reporting task reliability routinely alongside experimental effects* (verified via 10-item post-reading MCQ).
+  - **Part 17: Reconciling experimental and correlational disciplines (Cronbach's two disciplines)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Reconciling experimental and correlational disciplines (Cronbach's two disciplines); Empirical evidence, operationalization, and real-world application of Reconciling experimental and correlational disciplines (Cronbach's two disciplines)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Reconciling experimental and correlational disciplines (Cronbach's two disciplines)* (verified via 10-item post-reading MCQ).
+
+### Unit 25: Stimulus Sampling and the Generalizability Crisis
+- **Stage & Progression:** Stage 5 (Bayesian Inference, Causal DAGs, Neuro-Design, and Reliability — Advanced / Critical Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Stimulus Sampling and the Generalizability Crisis* within Experimental Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 24 and mastery of earlier Stage 4–5 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Stimulus Sampling and the Generalizability Crisis* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world experimental psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 24 (where applicable). Feeds directly into Unit 26.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Yarkoni's generalizability crisis (2022): treating stimuli as fixed effects**
+    - *Topics:* Yarkoni's generalizability crisis (2022); Applied & methodological implications of yarkoni's generalizability crisis (2022)
+    - *Subtopics:* treating stimuli as fixed effects; Empirical evidence and boundary conditions of yarkoni's generalizability crisis (2022)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Yarkoni's generalizability crisis (2022): treating stimuli as fixed effects* (verified via 10-item post-reading MCQ).
+  - **Part 02: Why F1 (by-subject) and F2 (by-item) ANOVAs fail vs. crossed mixed models**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Why F1 (by-subject) and F2 (by-item) ANOVAs fail vs. crossed mixed models; Empirical evidence, operationalization, and real-world application of Why F1 (by-subject) and F2 (by-item) ANOVAs fail vs. crossed mixed models
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Why F1 (by-subject) and F2 (by-item) ANOVAs fail vs. crossed mixed models* (verified via 10-item post-reading MCQ).
+  - **Part 03: Random-stimulus mixed models (participants AND stimuli as random)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Random-stimulus mixed models (participants AND stimuli as random); Empirical evidence, operationalization, and real-world application of Random-stimulus mixed models (participants AND stimuli as random)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Random-stimulus mixed models (participants AND stimuli as random)* (verified via 10-item post-reading MCQ).
+  - **Part 04: Inflation of false positives when stimulus variance is ignored (Judd, Westfall, Kenny)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Inflation of false positives when stimulus variance is ignored (Judd, Westfall, Kenny); Empirical evidence, operationalization, and real-world application of Inflation of false positives when stimulus variance is ignored (Judd, Westfall, Kenny)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Inflation of false positives when stimulus variance is ignored (Judd, Westfall, Kenny)* (verified via 10-item post-reading MCQ).
+  - **Part 05: Stimulus normative databases: words (SUBTLEX), faces (CFD), images (OASIS, IAPS)**
+    - *Topics:* Stimulus normative databases; Applied & methodological implications of stimulus normative databases
+    - *Subtopics:* words (SUBTLEX); faces (CFD); images (OASIS; IAPS)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Stimulus normative databases: words (SUBTLEX), faces (CFD), images (OASIS, IAPS)* (verified via 10-item post-reading MCQ).
+  - **Part 06: Controlling lexical, visual, and semantic confounds across conditions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Controlling lexical, visual, and semantic confounds across conditions; Empirical evidence, operationalization, and real-world application of Controlling lexical, visual, and semantic confounds across conditions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Controlling lexical, visual, and semantic confounds across conditions* (verified via 10-item post-reading MCQ).
+  - **Part 07: Automated stimulus matching tools (Match, SOS)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Automated stimulus matching tools (Match, SOS); Empirical evidence, operationalization, and real-world application of Automated stimulus matching tools (Match, SOS)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Automated stimulus matching tools (Match, SOS)* (verified via 10-item post-reading MCQ).
+  - **Part 08: Conceptual breadth: single-stimulus paradigms (e.g., 1 vignette) failing generalization**
+    - *Topics:* Conceptual breadth; Applied & methodological implications of conceptual breadth
+    - *Subtopics:* single-stimulus paradigms (e.g.; 1 vignette) failing generalization
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Conceptual breadth: single-stimulus paradigms (e.g., 1 vignette) failing generalization* (verified via 10-item post-reading MCQ).
+  - **Part 09: Ecological sampling of real-world stimuli vs. curated lab sets**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ecological sampling of real-world stimuli vs. curated lab sets; Empirical evidence, operationalization, and real-world application of Ecological sampling of real-world stimuli vs. curated lab sets
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ecological sampling of real-world stimuli vs. curated lab sets* (verified via 10-item post-reading MCQ).
+  - **Part 10: Manipulation checks: construct validity vs. demand artifacts**
+    - *Topics:* Manipulation checks; Applied & methodological implications of manipulation checks
+    - *Subtopics:* construct validity; . demand artifacts
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Manipulation checks: construct validity vs. demand artifacts* (verified via 10-item post-reading MCQ).
+  - **Part 11: Transportability across cultures, ages, and historical periods**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Transportability across cultures, ages, and historical periods; Empirical evidence, operationalization, and real-world application of Transportability across cultures, ages, and historical periods
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Transportability across cultures, ages, and historical periods* (verified via 10-item post-reading MCQ).
+  - **Part 12: Multi-lab stimulus-heterogeneous replication designs**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Multi-lab stimulus-heterogeneous replication designs; Empirical evidence, operationalization, and real-world application of Multi-lab stimulus-heterogeneous replication designs
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Multi-lab stimulus-heterogeneous replication designs* (verified via 10-item post-reading MCQ).
+  - **Part 13: Meta-regression of stimulus and design moderators**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Meta-regression of stimulus and design moderators; Empirical evidence, operationalization, and real-world application of Meta-regression of stimulus and design moderators
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Meta-regression of stimulus and design moderators* (verified via 10-item post-reading MCQ).
+  - **Part 14: Reporting stimulus sets and item-level variance openly**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Reporting stimulus sets and item-level variance openly; Empirical evidence, operationalization, and real-world application of Reporting stimulus sets and item-level variance openly
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Reporting stimulus sets and item-level variance openly* (verified via 10-item post-reading MCQ).
+  - **Part 15: Power trade-offs between number of stimuli and participants**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Power trade-offs between number of stimuli and participants; Empirical evidence, operationalization, and real-world application of Power trade-offs between number of stimuli and participants
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Power trade-offs between number of stimuli and participants* (verified via 10-item post-reading MCQ).
+  - **Part 16: Computational synthesis of balanced stimuli**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Computational synthesis of balanced stimuli; Empirical evidence, operationalization, and real-world application of Computational synthesis of balanced stimuli
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Computational synthesis of balanced stimuli* (verified via 10-item post-reading MCQ).
+  - **Part 17: Building generalizable experimental theories**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Building generalizable experimental theories; Empirical evidence, operationalization, and real-world application of Building generalizable experimental theories
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Building generalizable experimental theories* (verified via 10-item post-reading MCQ).
+
+### Unit 26: Human-Computer Interaction and Virtual Reality Experiments
+- **Stage & Progression:** Stage 6 (VR/HCI, Comparative, Clinical Trials, Synthesis, and Theory — Expert development / Independent Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Human-Computer Interaction and Virtual Reality Experiments* within Experimental Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 25 and mastery of earlier Stage 5–6 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Human-Computer Interaction and Virtual Reality Experiments* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world experimental psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 25 (where applicable). Feeds directly into Unit 27.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Immersive Virtual Reality (VR) solving the control-realism trade-off (Blascovich)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Immersive Virtual Reality (VR) solving the control-realism trade-off (Blascovich); Empirical evidence, operationalization, and real-world application of Immersive Virtual Reality (VR) solving the control-realism trade-off (Blascovich)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Immersive Virtual Reality (VR) solving the control-realism trade-off (Blascovich)* (verified via 10-item post-reading MCQ).
+  - **Part 02: Presence, immersion, place illusion, and plausibility illusion (Slater)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Presence, immersion, place illusion, and plausibility illusion (Slater); Empirical evidence, operationalization, and real-world application of Presence, immersion, place illusion, and plausibility illusion (Slater)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Presence, immersion, place illusion, and plausibility illusion (Slater)* (verified via 10-item post-reading MCQ).
+  - **Part 03: Avatar embodiment illusions (rubber hand, full-body swap) and Proteus effect**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Avatar embodiment illusions (rubber hand, full-body swap) and Proteus effect; Empirical evidence, operationalization, and real-world application of Avatar embodiment illusions (rubber hand, full-body swap) and Proteus effect
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Avatar embodiment illusions (rubber hand, full-body swap) and Proteus effect* (verified via 10-item post-reading MCQ).
+  - **Part 04: Cybersickness: sensory conflict, frame rate, field of view, attrition bias**
+    - *Topics:* Cybersickness; Applied & methodological implications of cybersickness
+    - *Subtopics:* sensory conflict; frame rate; field of view; attrition bias
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cybersickness: sensory conflict, frame rate, field of view, attrition bias* (verified via 10-item post-reading MCQ).
+  - **Part 05: Spatial tracking, eye-tracking in HMDs, and haptic feedback**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Spatial tracking, eye-tracking in HMDs, and haptic feedback; Empirical evidence, operationalization, and real-world application of Spatial tracking, eye-tracking in HMDs, and haptic feedback
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Spatial tracking, eye-tracking in HMDs, and haptic feedback* (verified via 10-item post-reading MCQ).
+  - **Part 06: Human-AI interaction experiments: explainability, trust calibration, over-reliance**
+    - *Topics:* Human-AI interaction experiments; Applied & methodological implications of human-ai interaction experiments
+    - *Subtopics:* explainability; trust calibration; over-reliance
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Human-AI interaction experiments: explainability, trust calibration, over-reliance* (verified via 10-item post-reading MCQ).
+  - **Part 07: Wizard-of-Oz paradigms for prototyping intelligent systems**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Wizard-of-Oz paradigms for prototyping intelligent systems; Empirical evidence, operationalization, and real-world application of Wizard-of-Oz paradigms for prototyping intelligent systems
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Wizard-of-Oz paradigms for prototyping intelligent systems* (verified via 10-item post-reading MCQ).
+  - **Part 08: Usability testing vs. controlled experimental A/B comparisons**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Usability testing vs. controlled experimental A/B comparisons; Empirical evidence, operationalization, and real-world application of Usability testing vs. controlled experimental A/B comparisons
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Usability testing vs. controlled experimental A/B comparisons* (verified via 10-item post-reading MCQ).
+  - **Part 09: Longitudinal novelty decay vs. genuine learning in tech labs**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Longitudinal novelty decay vs. genuine learning in tech labs; Empirical evidence, operationalization, and real-world application of Longitudinal novelty decay vs. genuine learning in tech labs
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Longitudinal novelty decay vs. genuine learning in tech labs* (verified via 10-item post-reading MCQ).
+  - **Part 10: Multi-armed bandit and adaptive online experimentation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Multi-armed bandit and adaptive online experimentation; Empirical evidence, operationalization, and real-world application of Multi-armed bandit and adaptive online experimentation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Multi-armed bandit and adaptive online experimentation* (verified via 10-item post-reading MCQ).
+  - **Part 11: Ethical boundaries in immersive VR fear, moral dilemma, and trauma paradigms**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ethical boundaries in immersive VR fear, moral dilemma, and trauma paradigms; Empirical evidence, operationalization, and real-world application of Ethical boundaries in immersive VR fear, moral dilemma, and trauma paradigms
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ethical boundaries in immersive VR fear, moral dilemma, and trauma paradigms* (verified via 10-item post-reading MCQ).
+  - **Part 12: Data privacy of biometric tracking (gaze, gait, kinematics) in XR**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Data privacy of biometric tracking (gaze, gait, kinematics) in XR; Empirical evidence, operationalization, and real-world application of Data privacy of biometric tracking (gaze, gait, kinematics) in XR
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Data privacy of biometric tracking (gaze, gait, kinematics) in XR* (verified via 10-item post-reading MCQ).
+  - **Part 13: Reproducibility of 3D virtual environments and open assets**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Reproducibility of 3D virtual environments and open assets; Empirical evidence, operationalization, and real-world application of Reproducibility of 3D virtual environments and open assets
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Reproducibility of 3D virtual environments and open assets* (verified via 10-item post-reading MCQ).
+  - **Part 14: Cross-platform comparability (desktop vs. CAVE vs. HMD)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cross-platform comparability (desktop vs. CAVE vs. HMD); Empirical evidence, operationalization, and real-world application of Cross-platform comparability (desktop vs. CAVE vs. HMD)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cross-platform comparability (desktop vs. CAVE vs. HMD)* (verified via 10-item post-reading MCQ).
+  - **Part 15: Designing accessible VR/HCI experiments for diverse bodies**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Designing accessible VR/HCI experiments for diverse bodies; Empirical evidence, operationalization, and real-world application of Designing accessible VR/HCI experiments for diverse bodies
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Designing accessible VR/HCI experiments for diverse bodies* (verified via 10-item post-reading MCQ).
+  - **Part 16: Ecological field deployments of AR/mobile interventions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ecological field deployments of AR/mobile interventions; Empirical evidence, operationalization, and real-world application of Ecological field deployments of AR/mobile interventions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ecological field deployments of AR/mobile interventions* (verified via 10-item post-reading MCQ).
+  - **Part 17: Future of behavioral labs in spatial computing**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Future of behavioral labs in spatial computing; Empirical evidence, operationalization, and real-world application of Future of behavioral labs in spatial computing
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Future of behavioral labs in spatial computing* (verified via 10-item post-reading MCQ).
+
+### Unit 27: Comparative and Animal Experimental Psychology
+- **Stage & Progression:** Stage 6 (VR/HCI, Comparative, Clinical Trials, Synthesis, and Theory — Expert development / Independent Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Comparative and Animal Experimental Psychology* within Experimental Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 26 and mastery of earlier Stage 5–6 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Comparative and Animal Experimental Psychology* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world experimental psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 26 (where applicable). Feeds directly into Unit 28.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Automated operant chambers (Skinner boxes) and touchscreen batteries**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Automated operant chambers (Skinner boxes) and touchscreen batteries; Empirical evidence, operationalization, and real-world application of Automated operant chambers (Skinner boxes) and touchscreen batteries
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Automated operant chambers (Skinner boxes) and touchscreen batteries* (verified via 10-item post-reading MCQ).
+  - **Part 02: Spatial mazes: radial-arm, Morris water maze, Barnes maze, T-maze**
+    - *Topics:* Spatial mazes; Applied & methodological implications of spatial mazes
+    - *Subtopics:* radial-arm; Morris water maze; Barnes maze; T-maze
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Spatial mazes: radial-arm, Morris water maze, Barnes maze, T-maze* (verified via 10-item post-reading MCQ).
+  - **Part 03: Conditioned place preference (CPP) and intravenous drug self-administration**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Conditioned place preference (CPP) and intravenous drug self-administration; Empirical evidence, operationalization, and real-world application of Conditioned place preference (CPP) and intravenous drug self-administration
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Conditioned place preference (CPP) and intravenous drug self-administration* (verified via 10-item post-reading MCQ).
+  - **Part 04: Pavlovian fear conditioning, extinction, renewal, and reinstatement**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Pavlovian fear conditioning, extinction, renewal, and reinstatement; Empirical evidence, operationalization, and real-world application of Pavlovian fear conditioning, extinction, renewal, and reinstatement
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Pavlovian fear conditioning, extinction, renewal, and reinstatement* (verified via 10-item post-reading MCQ).
+  - **Part 05: Anxiety assays: elevated plus maze, open field, light-dark box (critiques)**
+    - *Topics:* Anxiety assays; Applied & methodological implications of anxiety assays
+    - *Subtopics:* elevated plus maze; open field; light-dark box (critiques)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Anxiety assays: elevated plus maze, open field, light-dark box (critiques)* (verified via 10-item post-reading MCQ).
+  - **Part 06: Behavioral despair / coping assays: forced swim & tail suspension validity debates**
+    - *Topics:* Behavioral despair / coping assays; Applied & methodological implications of behavioral despair / coping assays
+    - *Subtopics:* forced swim & tail suspension validity debates; Empirical evidence and boundary conditions of behavioral despair / coping assays
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Behavioral despair / coping assays: forced swim & tail suspension validity debates* (verified via 10-item post-reading MCQ).
+  - **Part 07: Optogenetic and chemogenetic within-subject reversible circuit controls**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Optogenetic and chemogenetic within-subject reversible circuit controls; Empirical evidence, operationalization, and real-world application of Optogenetic and chemogenetic within-subject reversible circuit controls
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Optogenetic and chemogenetic within-subject reversible circuit controls* (verified via 10-item post-reading MCQ).
+  - **Part 08: Housing, enrichment, circadian phase (reverse light cycle), and handling stress**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Housing, enrichment, circadian phase (reverse light cycle), and handling stress; Empirical evidence, operationalization, and real-world application of Housing, enrichment, circadian phase (reverse light cycle), and handling stress
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Housing, enrichment, circadian phase (reverse light cycle), and handling stress* (verified via 10-item post-reading MCQ).
+  - **Part 09: Experimenter sex and olfaction confounds in rodent labs (Sorge et al.)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Experimenter sex and olfaction confounds in rodent labs (Sorge et al.); Empirical evidence, operationalization, and real-world application of Experimenter sex and olfaction confounds in rodent labs (Sorge et al.)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Experimenter sex and olfaction confounds in rodent labs (Sorge et al.)* (verified via 10-item post-reading MCQ).
+  - **Part 10: Blinding, randomization, and ARRIVE 2.0 reporting guidelines**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Blinding, randomization, and ARRIVE 2.0 reporting guidelines; Empirical evidence, operationalization, and real-world application of Blinding, randomization, and ARRIVE 2.0 reporting guidelines
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Blinding, randomization, and ARRIVE 2.0 reporting guidelines* (verified via 10-item post-reading MCQ).
+  - **Part 11: Cross-species behavioral homology vs. anthropomorphism**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cross-species behavioral homology vs. anthropomorphism; Empirical evidence, operationalization, and real-world application of Cross-species behavioral homology vs. anthropomorphism
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cross-species behavioral homology vs. anthropomorphism* (verified via 10-item post-reading MCQ).
+  - **Part 12: Translational failure of preclinical psychiatric drugs and validity reform**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Translational failure of preclinical psychiatric drugs and validity reform; Empirical evidence, operationalization, and real-world application of Translational failure of preclinical psychiatric drugs and validity reform
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Translational failure of preclinical psychiatric drugs and validity reform* (verified via 10-item post-reading MCQ).
+  - **Part 13: Automated markerless pose estimation (DeepLabCut, SLEAP) and ethograms**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Automated markerless pose estimation (DeepLabCut, SLEAP) and ethograms; Empirical evidence, operationalization, and real-world application of Automated markerless pose estimation (DeepLabCut, SLEAP) and ethograms
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Automated markerless pose estimation (DeepLabCut, SLEAP) and ethograms* (verified via 10-item post-reading MCQ).
+  - **Part 14: Wild and sanctuary comparative cognition experiments (corvids, apes, dogs)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Wild and sanctuary comparative cognition experiments (corvids, apes, dogs); Empirical evidence, operationalization, and real-world application of Wild and sanctuary comparative cognition experiments (corvids, apes, dogs)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Wild and sanctuary comparative cognition experiments (corvids, apes, dogs)* (verified via 10-item post-reading MCQ).
+  - **Part 15: Ethical harm-benefit analysis and humane endpoints**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ethical harm-benefit analysis and humane endpoints; Empirical evidence, operationalization, and real-world application of Ethical harm-benefit analysis and humane endpoints
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ethical harm-benefit analysis and humane endpoints* (verified via 10-item post-reading MCQ).
+  - **Part 16: Preregistration of animal experiments (preclinicaltrials.eu)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Preregistration of animal experiments (preclinicaltrials.eu); Empirical evidence, operationalization, and real-world application of Preregistration of animal experiments (preclinicaltrials.eu)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Preregistration of animal experiments (preclinicaltrials.eu)* (verified via 10-item post-reading MCQ).
+  - **Part 17: Synthesizing animal and human experimental psychology**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Synthesizing animal and human experimental psychology; Empirical evidence, operationalization, and real-world application of Synthesizing animal and human experimental psychology
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Synthesizing animal and human experimental psychology* (verified via 10-item post-reading MCQ).
+
+### Unit 28: Clinical Trials and Intervention Experimentation
+- **Stage & Progression:** Stage 6 (VR/HCI, Comparative, Clinical Trials, Synthesis, and Theory — Expert development / Independent Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Clinical Trials and Intervention Experimentation* within Experimental Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 27 and mastery of earlier Stage 5–6 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Clinical Trials and Intervention Experimentation* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world experimental psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 27 (where applicable). Feeds directly into Unit 29.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: NIH Stage Model and Phase I–IV adaptation for behavioral interventions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of NIH Stage Model and Phase I–IV adaptation for behavioral interventions; Empirical evidence, operationalization, and real-world application of NIH Stage Model and Phase I–IV adaptation for behavioral interventions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *NIH Stage Model and Phase I–IV adaptation for behavioral interventions* (verified via 10-item post-reading MCQ).
+  - **Part 02: Selecting control conditions: waitlist inflation (Gold), TAU, active attention control**
+    - *Topics:* Selecting control conditions; Applied & methodological implications of selecting control conditions
+    - *Subtopics:* waitlist inflation (Gold); TAU; active attention control
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Selecting control conditions: waitlist inflation (Gold), TAU, active attention control* (verified via 10-item post-reading MCQ).
+  - **Part 03: Designing structurally equivalent placebo/control psychotherapies**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Designing structurally equivalent placebo/control psychotherapies; Empirical evidence, operationalization, and real-world application of Designing structurally equivalent placebo/control psychotherapies
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Designing structurally equivalent placebo/control psychotherapies* (verified via 10-item post-reading MCQ).
+  - **Part 04: Blinding assessors and measuring patient expectancy/credibility (CEQ)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Blinding assessors and measuring patient expectancy/credibility (CEQ); Empirical evidence, operationalization, and real-world application of Blinding assessors and measuring patient expectancy/credibility (CEQ)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Blinding assessors and measuring patient expectancy/credibility (CEQ)* (verified via 10-item post-reading MCQ).
+  - **Part 05: CONSORT and CONSORT-SPI (Social & Psychological Interventions) guidelines**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of CONSORT and CONSORT-SPI (Social & Psychological Interventions) guidelines; Empirical evidence, operationalization, and real-world application of CONSORT and CONSORT-SPI (Social & Psychological Interventions) guidelines
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *CONSORT and CONSORT-SPI (Social & Psychological Interventions) guidelines* (verified via 10-item post-reading MCQ).
+  - **Part 06: Adaptive clinical designs: SMART (sequential multiple assignment)**
+    - *Topics:* Adaptive clinical designs; Applied & methodological implications of adaptive clinical designs
+    - *Subtopics:* SMART (sequential multiple assignment); Empirical evidence and boundary conditions of adaptive clinical designs
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Adaptive clinical designs: SMART (sequential multiple assignment)* (verified via 10-item post-reading MCQ).
+  - **Part 07: Micro-Randomized Trials (MRT) for mobile health push notifications**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Micro-Randomized Trials (MRT) for mobile health push notifications; Empirical evidence, operationalization, and real-world application of Micro-Randomized Trials (MRT) for mobile health push notifications
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Micro-Randomized Trials (MRT) for mobile health push notifications* (verified via 10-item post-reading MCQ).
+  - **Part 08: Non-inferiority and equivalence clinical trials (setting margin delta)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Non-inferiority and equivalence clinical trials (setting margin delta); Empirical evidence, operationalization, and real-world application of Non-inferiority and equivalence clinical trials (setting margin delta)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Non-inferiority and equivalence clinical trials (setting margin delta)* (verified via 10-item post-reading MCQ).
+  - **Part 09: Intention-to-Treat (ITT), handling missing follow-up, and sensitivity analyses**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Intention-to-Treat (ITT), handling missing follow-up, and sensitivity analyses; Empirical evidence, operationalization, and real-world application of Intention-to-Treat (ITT), handling missing follow-up, and sensitivity analyses
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Intention-to-Treat (ITT), handling missing follow-up, and sensitivity analyses* (verified via 10-item post-reading MCQ).
+  - **Part 10: Treatment fidelity, therapist nesting, and crossed therapist-site effects**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Treatment fidelity, therapist nesting, and crossed therapist-site effects; Empirical evidence, operationalization, and real-world application of Treatment fidelity, therapist nesting, and crossed therapist-site effects
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Treatment fidelity, therapist nesting, and crossed therapist-site effects* (verified via 10-item post-reading MCQ).
+  - **Part 11: Data and Safety Monitoring Boards (DSMB) and adverse event tracking**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Data and Safety Monitoring Boards (DSMB) and adverse event tracking; Empirical evidence, operationalization, and real-world application of Data and Safety Monitoring Boards (DSMB) and adverse event tracking
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Data and Safety Monitoring Boards (DSMB) and adverse event tracking* (verified via 10-item post-reading MCQ).
+  - **Part 12: Mechanism-focused experimental medicine (NIH SOBC target engagement)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Mechanism-focused experimental medicine (NIH SOBC target engagement); Empirical evidence, operationalization, and real-world application of Mechanism-focused experimental medicine (NIH SOBC target engagement)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mechanism-focused experimental medicine (NIH SOBC target engagement)* (verified via 10-item post-reading MCQ).
+  - **Part 13: Preregistering primary vs. secondary clinical outcomes (ClinicalTrials.gov)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Preregistering primary vs. secondary clinical outcomes (ClinicalTrials.gov); Empirical evidence, operationalization, and real-world application of Preregistering primary vs. secondary clinical outcomes (ClinicalTrials.gov)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Preregistering primary vs. secondary clinical outcomes (ClinicalTrials.gov)* (verified via 10-item post-reading MCQ).
+  - **Part 14: Preventing researcher allegiance bias in comparative trials**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Preventing researcher allegiance bias in comparative trials; Empirical evidence, operationalization, and real-world application of Preventing researcher allegiance bias in comparative trials
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Preventing researcher allegiance bias in comparative trials* (verified via 10-item post-reading MCQ).
+  - **Part 15: Pragmatic clinical trials embedded in healthcare systems**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Pragmatic clinical trials embedded in healthcare systems; Empirical evidence, operationalization, and real-world application of Pragmatic clinical trials embedded in healthcare systems
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Pragmatic clinical trials embedded in healthcare systems* (verified via 10-item post-reading MCQ).
+  - **Part 16: Economic and cost-utility evaluation alongside RCTs**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Economic and cost-utility evaluation alongside RCTs; Empirical evidence, operationalization, and real-world application of Economic and cost-utility evaluation alongside RCTs
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Economic and cost-utility evaluation alongside RCTs* (verified via 10-item post-reading MCQ).
+  - **Part 17: Translating trial results into clinical practice guidelines**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Translating trial results into clinical practice guidelines; Empirical evidence, operationalization, and real-world application of Translating trial results into clinical practice guidelines
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Translating trial results into clinical practice guidelines* (verified via 10-item post-reading MCQ).
+
+### Unit 29: Meta-Analysis and Evidence Synthesis of Experiments
+- **Stage & Progression:** Stage 6 (VR/HCI, Comparative, Clinical Trials, Synthesis, and Theory — Expert development / Independent Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Meta-Analysis and Evidence Synthesis of Experiments* within Experimental Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 28 and mastery of earlier Stage 5–6 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Meta-Analysis and Evidence Synthesis of Experiments* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world experimental psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 28 (where applicable). Feeds directly into Unit 30.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Systematic search, PRISMA 2020 flow, and screening reliability**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Systematic search, PRISMA 2020 flow, and screening reliability; Empirical evidence, operationalization, and real-world application of Systematic search, PRISMA 2020 flow, and screening reliability
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Systematic search, PRISMA 2020 flow, and screening reliability* (verified via 10-item post-reading MCQ).
+  - **Part 02: Converting F, t, d, r, OR, and medians into common effect sizes**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Converting F, t, d, r, OR, and medians into common effect sizes; Empirical evidence, operationalization, and real-world application of Converting F, t, d, r, OR, and medians into common effect sizes
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Converting F, t, d, r, OR, and medians into common effect sizes* (verified via 10-item post-reading MCQ).
+  - **Part 03: Fixed-effect vs. random-effects models (REML, Paule-Mandel)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Fixed-effect vs. random-effects models (REML, Paule-Mandel); Empirical evidence, operationalization, and real-world application of Fixed-effect vs. random-effects models (REML, Paule-Mandel)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Fixed-effect vs. random-effects models (REML, Paule-Mandel)* (verified via 10-item post-reading MCQ).
+  - **Part 04: Handling dependent effect sizes: three-level models & Robust Variance Estimation (RVE)**
+    - *Topics:* Handling dependent effect sizes; Applied & methodological implications of handling dependent effect sizes
+    - *Subtopics:* three-level models & Robust Variance Estimation (RVE); Empirical evidence and boundary conditions of handling dependent effect sizes
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Handling dependent effect sizes: three-level models & Robust Variance Estimation (RVE)* (verified via 10-item post-reading MCQ).
+  - **Part 05: Heterogeneity metrics: Cochran's Q, I-squared, tau-squared, prediction intervals**
+    - *Topics:* Heterogeneity metrics; Applied & methodological implications of heterogeneity metrics
+    - *Subtopics:* Cochran's Q; I-squared; tau-squared; prediction intervals
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Heterogeneity metrics: Cochran's Q, I-squared, tau-squared, prediction intervals* (verified via 10-item post-reading MCQ).
+  - **Part 06: Why prediction intervals matter more than average effect size alone**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Why prediction intervals matter more than average effect size alone; Empirical evidence, operationalization, and real-world application of Why prediction intervals matter more than average effect size alone
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Why prediction intervals matter more than average effect size alone* (verified via 10-item post-reading MCQ).
+  - **Part 07: Subgroup analysis and meta-regression (avoiding ecological fallacy)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Subgroup analysis and meta-regression (avoiding ecological fallacy); Empirical evidence, operationalization, and real-world application of Subgroup analysis and meta-regression (avoiding ecological fallacy)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Subgroup analysis and meta-regression (avoiding ecological fallacy)* (verified via 10-item post-reading MCQ).
+  - **Part 08: Publication bias diagnostics: contour-enhanced funnel plots, Egger's test**
+    - *Topics:* Publication bias diagnostics; Applied & methodological implications of publication bias diagnostics
+    - *Subtopics:* contour-enhanced funnel plots; Egger's test
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Publication bias diagnostics: contour-enhanced funnel plots, Egger's test* (verified via 10-item post-reading MCQ).
+  - **Part 09: Selection models (Vevea-Hedges), PET-PEESE, p-curve, z-curve**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Selection models (Vevea-Hedges), PET-PEESE, p-curve, z-curve; Empirical evidence, operationalization, and real-world application of Selection models (Vevea-Hedges), PET-PEESE, p-curve, z-curve
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Selection models (Vevea-Hedges), PET-PEESE, p-curve, z-curve* (verified via 10-item post-reading MCQ).
+  - **Part 10: Risk-of-bias appraisal (Cochrane RoB 2) for experimental studies**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Risk-of-bias appraisal (Cochrane RoB 2) for experimental studies; Empirical evidence, operationalization, and real-world application of Risk-of-bias appraisal (Cochrane RoB 2) for experimental studies
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Risk-of-bias appraisal (Cochrane RoB 2) for experimental studies* (verified via 10-item post-reading MCQ).
+  - **Part 11: Individual Participant Data (IPD) meta-analysis advantages**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Individual Participant Data (IPD) meta-analysis advantages; Empirical evidence, operationalization, and real-world application of Individual Participant Data (IPD) meta-analysis advantages
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Individual Participant Data (IPD) meta-analysis advantages* (verified via 10-item post-reading MCQ).
+  - **Part 12: Network meta-analysis comparing multiple experimental conditions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Network meta-analysis comparing multiple experimental conditions; Empirical evidence, operationalization, and real-world application of Network meta-analysis comparing multiple experimental conditions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Network meta-analysis comparing multiple experimental conditions* (verified via 10-item post-reading MCQ).
+  - **Part 13: Living meta-analyses and community-augmented platforms (MetaLab)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Living meta-analyses and community-augmented platforms (MetaLab); Empirical evidence, operationalization, and real-world application of Living meta-analyses and community-augmented platforms (MetaLab)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Living meta-analyses and community-augmented platforms (MetaLab)* (verified via 10-item post-reading MCQ).
+  - **Part 14: Resolving conflicting meta-analyses and umbrella reviews**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Resolving conflicting meta-analyses and umbrella reviews; Empirical evidence, operationalization, and real-world application of Resolving conflicting meta-analyses and umbrella reviews
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Resolving conflicting meta-analyses and umbrella reviews* (verified via 10-item post-reading MCQ).
+  - **Part 15: Reproducible R meta-analysis pipelines (metafor, clubSandwich)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Reproducible R meta-analysis pipelines (metafor, clubSandwich); Empirical evidence, operationalization, and real-world application of Reproducible R meta-analysis pipelines (metafor, clubSandwich)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Reproducible R meta-analysis pipelines (metafor, clubSandwich)* (verified via 10-item post-reading MCQ).
+  - **Part 16: Limitations of meta-analyzing low-quality primary experiments ('garbage in, garbage out')**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Limitations of meta-analyzing low-quality primary experiments ('garbage in, garbage out'); Empirical evidence, operationalization, and real-world application of Limitations of meta-analyzing low-quality primary experiments ('garbage in, garbage out')
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Limitations of meta-analyzing low-quality primary experiments ('garbage in, garbage out')* (verified via 10-item post-reading MCQ).
+  - **Part 17: Guiding future primary experiments from synthesis gaps**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Guiding future primary experiments from synthesis gaps; Empirical evidence, operationalization, and real-world application of Guiding future primary experiments from synthesis gaps
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Guiding future primary experiments from synthesis gaps* (verified via 10-item post-reading MCQ).
+
+### Unit 30: Theory Formalization and Future of Experimental Science
+- **Stage & Progression:** Stage 6 (VR/HCI, Comparative, Clinical Trials, Synthesis, and Theory — Expert development / Independent Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Theory Formalization and Future of Experimental Science* within Experimental Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 29 and mastery of earlier Stage 5–6 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Theory Formalization and Future of Experimental Science* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world experimental psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 29 (where applicable). Culminates in the Stage 6 Final Competency Profile and independent capstone.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Why vague verbal theories generate unfalsifiable experimental literatures**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Why vague verbal theories generate unfalsifiable experimental literatures; Empirical evidence, operationalization, and real-world application of Why vague verbal theories generate unfalsifiable experimental literatures
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Why vague verbal theories generate unfalsifiable experimental literatures* (verified via 10-item post-reading MCQ).
+  - **Part 02: Formalizing theories mathematically and computationally (Borsboom, Guest & Martin)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Formalizing theories mathematically and computationally (Borsboom, Guest & Martin); Empirical evidence, operationalization, and real-world application of Formalizing theories mathematically and computationally (Borsboom, Guest & Martin)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Formalizing theories mathematically and computationally (Borsboom, Guest & Martin)* (verified via 10-item post-reading MCQ).
+  - **Part 03: Theory Construction Methodology (TCM) step-by-step**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Theory Construction Methodology (TCM) step-by-step; Empirical evidence, operationalization, and real-world application of Theory Construction Methodology (TCM) step-by-step
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Theory Construction Methodology (TCM) step-by-step* (verified via 10-item post-reading MCQ).
+  - **Part 04: Severe testing philosophy (Mayo): risking bold, specific predictions**
+    - *Topics:* Severe testing philosophy (Mayo); Applied & methodological implications of severe testing philosophy (mayo)
+    - *Subtopics:* risking bold; specific predictions
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Severe testing philosophy (Mayo): risking bold, specific predictions* (verified via 10-item post-reading MCQ).
+  - **Part 05: Big Team Science: ManyBabies, Psychological Science Accelerator, EEGManyLabs**
+    - *Topics:* Big Team Science; Applied & methodological implications of big team science
+    - *Subtopics:* ManyBabies; Psychological Science Accelerator; EEGManyLabs
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Big Team Science: ManyBabies, Psychological Science Accelerator, EEGManyLabs* (verified via 10-item post-reading MCQ).
+  - **Part 06: Automated hypothesis generation and closed-loop active experimentation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Automated hypothesis generation and closed-loop active experimentation; Empirical evidence, operationalization, and real-world application of Automated hypothesis generation and closed-loop active experimentation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Automated hypothesis generation and closed-loop active experimentation* (verified via 10-item post-reading MCQ).
+  - **Part 07: Synthetic participants (LLMs) in piloting: utility vs. bias and homogenization risks**
+    - *Topics:* Synthetic participants (LLMs) in piloting; Applied & methodological implications of synthetic participants (llms) in piloting
+    - *Subtopics:* utility; . bias; homogenization risks
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Synthetic participants (LLMs) in piloting: utility vs. bias and homogenization risks* (verified via 10-item post-reading MCQ).
+  - **Part 08: High-throughput online vs. deep laboratory phenotyping**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of High-throughput online vs. deep laboratory phenotyping; Empirical evidence, operationalization, and real-world application of High-throughput online vs. deep laboratory phenotyping
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *High-throughput online vs. deep laboratory phenotyping* (verified via 10-item post-reading MCQ).
+  - **Part 09: Incentive reform: rewarding data curation, null findings, and replication**
+    - *Topics:* Incentive reform; Applied & methodological implications of incentive reform
+    - *Subtopics:* rewarding data curation; null findings; replication
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Incentive reform: rewarding data curation, null findings, and replication* (verified via 10-item post-reading MCQ).
+  - **Part 10: Training experimentalists in software engineering, stats, and causal DAGs**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Training experimentalists in software engineering, stats, and causal DAGs; Empirical evidence, operationalization, and real-world application of Training experimentalists in software engineering, stats, and causal DAGs
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Training experimentalists in software engineering, stats, and causal DAGs* (verified via 10-item post-reading MCQ).
+  - **Part 11: Integrating qualitative phenomenology with quantitative experiments**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Integrating qualitative phenomenology with quantitative experiments; Empirical evidence, operationalization, and real-world application of Integrating qualitative phenomenology with quantitative experiments
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Integrating qualitative phenomenology with quantitative experiments* (verified via 10-item post-reading MCQ).
+  - **Part 12: Citizen science and participatory experimental design**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Citizen science and participatory experimental design; Empirical evidence, operationalization, and real-world application of Citizen science and participatory experimental design
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Citizen science and participatory experimental design* (verified via 10-item post-reading MCQ).
+  - **Part 13: Ethical governance of AI-accelerated behavioral experimentation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ethical governance of AI-accelerated behavioral experimentation; Empirical evidence, operationalization, and real-world application of Ethical governance of AI-accelerated behavioral experimentation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ethical governance of AI-accelerated behavioral experimentation* (verified via 10-item post-reading MCQ).
+  - **Part 14: Protecting human subjects in ubiquitous digital experimentation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Protecting human subjects in ubiquitous digital experimentation; Empirical evidence, operationalization, and real-world application of Protecting human subjects in ubiquitous digital experimentation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Protecting human subjects in ubiquitous digital experimentation* (verified via 10-item post-reading MCQ).
+  - **Part 15: Preserving historical experimental apparatus and paradigms**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Preserving historical experimental apparatus and paradigms; Empirical evidence, operationalization, and real-world application of Preserving historical experimental apparatus and paradigms
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Preserving historical experimental apparatus and paradigms* (verified via 10-item post-reading MCQ).
+  - **Part 16: Grand open theoretical challenges across experimental psychology**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Grand open theoretical challenges across experimental psychology; Empirical evidence, operationalization, and real-world application of Grand open theoretical challenges across experimental psychology
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Grand open theoretical challenges across experimental psychology* (verified via 10-item post-reading MCQ).
+  - **Part 17: Capstone: designing a rigorous, preregistered, multi-experiment research program**
+    - *Topics:* Capstone; Applied & methodological implications of capstone
+    - *Subtopics:* designing a rigorous; preregistered; multi-experiment research program
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Capstone: designing a rigorous, preregistered, multi-experiment research program* (verified via 10-item post-reading MCQ).
+
+## D. Progression Map
+1. **Stage 1 (Beginner — Foundations):** Establishes core definitions, historical evolution, scope, and foundational principles.
+2. **Stage 2 (Beginner to Intermediate — Conceptual Understanding):** Develops fluency in core theories, classifications, and explanatory models.
+3. **Stage 3 (Intermediate — Technical Competence):** Builds procedural mastery in assessment, experimental/analytical methods, and applied tools.
+4. **Stage 4 (Intermediate to Advanced — Advanced Knowledge):** Introduces specialized frameworks, complex interactions, and contemporary developments.
+5. **Stage 5 (Advanced — Critical Understanding):** Trains learners to interrogate assumptions, replication debates, ethical tensions, and competing paradigms.
+6. **Stage 6 (Expert Development — Independent Competence):** Integrates all prior stages into original research design, complex case/system architecture, and scholarly leadership.
+
+## E. Assessment Framework
+- **Per-Part Micro-Assessment:** Every part concludes with a 10-question diagnostic MCQ (recall, conceptual differentiation, scenario application, and critical thinking) with immediate feedback and spaced-revision flagging.
+- **Unit-Level Formative Checks:** Short-answer syntheses, methodological error-spotting drills, and applied case formulations.
+- **Stage-Level Summative Evaluations:** Cumulative mixed-format exams (MCQs + structured essays + data/case critique) gating progression across Beginner, Intermediate, and Advanced tiers.
+- **Capstone Independent Project (Stage 6):** Original research proposal, psychometric/statistical pipeline, or applied intervention blueprint defended against peer/expert critique.
+
+## F. Final Competency Profile
+Upon completing all 6 stages (30 units, 510 parts) of **Experimental Psychology**, the learner can:
+- Articulate the historical, philosophical, and empirical foundations of Experimental Psychology using precise academic terminology.
+- Compare and synthesize competing theoretical models without conflating levels of analysis.
+- Select, execute, and interpret appropriate research, quantitative, or applied methods while controlling bias and confounds.
+- Critically audit published literature for methodological rigor, generalizability, cultural fairness, and ethical compliance.
+- Design and defend independent scholarly, clinical, or applied projects from problem formulation through dissemination.
+
+## G. Quality Audit
+- **Foundational & Advanced Coverage:** Verified across 6 progressive stages (30 units, 510 distinct parts) with explicit Stage 1→6 scaffolding.
+- **Duplication & Sequencing Check:** All unit and part titles within the category are distinct and sequenced from foundational definitions to expert capstone synthesis.
+- **Theory-Practice Balance:** Stages 1–2 anchor theory/concepts; Stages 3–4 anchor methods/applications; Stages 5–6 anchor critique/independent execution.
+- **Limitations & Specialist Prerequisites:** Stage 5–6 quantitative, neurobiological, or clinical units assume mastery of Stage 3–4 methods and may benefit from parallel practice in Research Methodology and Psychological Statistics.

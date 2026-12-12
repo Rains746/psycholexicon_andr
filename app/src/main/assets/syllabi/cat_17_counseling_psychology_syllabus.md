@@ -1,0 +1,2548 @@
+# Counseling Psychology — Master Academic Syllabus
+
+## A. Curriculum Overview
+- **Subject Name:** Counseling Psychology
+- **Academic Scope:** Helping microskills, therapeutic alliance, counseling theories, multicultural humility, career/group/couples counseling, and supervision.
+- **Intended Learner Level:** Graduate / Counseling Practitioner (progressive 6-stage mastery)
+- **Overall Purpose:** Build progressive mastery in Counseling Psychology from foundational definitions and historical roots through theoretical frameworks, technical/methodological competence, advanced specialization, critical evaluation, and independent research or professional application.
+- **Prerequisites:** Stage 1 requires no prior specialist background beyond general academic literacy; Stages 2–6 sequentially require mastery of preceding stages.
+- **Learning Philosophy:** Spiral, mastery-oriented progression pairing conceptual depth, technical operationalization, critical debate analysis, and 10-question active-recall verification after every part.
+- **Total Stages and Units:** 6 Stages | 30 Units | 510 Parts
+
+## B. Curriculum Roadmap
+### Stage 1: Foundations of Counseling Psychology, Helping Skills, and Ethics (Beginner | Foundations)
+*Definitions, historical evolution, core terminology, scope, and foundational principles.*
+- **Unit 1:** Identity, History, and Scope of Counseling Psychology (17 parts)
+- **Unit 2:** Foundational Helping Skills and Therapeutic Microskills (17 parts)
+- **Unit 3:** The Therapeutic Alliance and Relationship Dynamics (17 parts)
+- **Unit 4:** Intake Assessment, Case Conceptualization, and Treatment Planning (17 parts)
+- **Unit 5:** Professional Ethics, Law, and Boundary Management (17 parts)
+
+### Stage 2: Core Counseling Theories and Integrative Frameworks (Beginner to intermediate | Conceptual Understanding)
+*Core theories, classifications, mechanisms, and foundational analytical frameworks.*
+- **Unit 6:** Humanistic, Person-Centered, and Existential Counseling (17 parts)
+- **Unit 7:** Psychodynamic and Relational Counseling Approaches (17 parts)
+- **Unit 8:** Cognitive, Behavioral, and Third-Wave Counseling Approaches (17 parts)
+- **Unit 9:** Solution-Focused, Narrative, and Feminist/Systemic Therapies (17 parts)
+- **Unit 10:** Psychotherapy Integration and Evidence-Based Practice (17 parts)
+
+### Stage 3: Multicultural Competence, Career Counseling, and Group Work (Intermediate | Technical Competence)
+*Research/clinical/applied methods, measurement tools, procedures, and structured applications.*
+- **Unit 11:** Multicultural Counseling Competence and Social Justice (17 parts)
+- **Unit 12:** Career Counseling, Vocational Psychology, and Work Adjustment (17 parts)
+- **Unit 13:** Group Counseling Theory, Dynamics, and Facilitation (17 parts)
+- **Unit 14:** Couples, Family, and Systemic Counseling (17 parts)
+- **Unit 15:** Crisis Intervention, Trauma, and Grief Counseling (17 parts)
+
+### Stage 4: Assessment in Counseling, Lifespan Specialties, and Supervision (Intermediate to advanced | Advanced Knowledge)
+*Specialized models, complex interactions, contemporary empirical developments, and advanced methods.*
+- **Unit 16:** Psychological Testing and Assessment in Counseling (17 parts)
+- **Unit 17:** Counseling Children, Adolescents, and College Students (17 parts)
+- **Unit 18:** Counseling Older Adults, Addiction, and Health Contexts (17 parts)
+- **Unit 19:** Clinical Supervision and Consultation (17 parts)
+- **Unit 20:** Program Evaluation, Outcomes Research, and Practice Management (17 parts)
+
+### Stage 5: Specialized Modalities, Process Research, and Complex Cases (Advanced | Critical Understanding)
+*Theoretical debates, methodological limitations, replication/validity controversies, and competing paradigms.*
+- **Unit 21:** Psychotherapy Process and Outcome Research (17 parts)
+- **Unit 22:** Complex Trauma, Dissociation, and Personality Dynamics (17 parts)
+- **Unit 23:** Advanced Couples, Sex, and Relational Therapy (17 parts)
+- **Unit 24:** Prevention, Outreach, and Community-Embedded Counseling (17 parts)
+- **Unit 25:** Global Counseling, Spirituality, and Decolonizing Practice (17 parts)
+
+### Stage 6: Mastery Synthesis, Clinical Leadership, and Scholar-Practitioner Capstone (Expert development | Independent Competence)
+*Original research design, professional/clinical execution, synthesis, and capstone problem-solving.*
+- **Unit 26:** Mastery-Level Case Conceptualization and Integrative Execution (17 parts)
+- **Unit 27:** Clinical Leadership, Center Directorship, and Crisis Systems (17 parts)
+- **Unit 28:** Advanced Supervision, Training, and Gatekeeping Mastery (17 parts)
+- **Unit 29:** Counseling Research Leadership and Social Justice Scholarship (17 parts)
+- **Unit 30:** Lifelong Counselor Identity, Wisdom, and Ethical Stewardship (17 parts)
+
+## C. Detailed Syllabus
+### Unit 1: Identity, History, and Scope of Counseling Psychology
+- **Stage & Progression:** Stage 1 (Foundations of Counseling Psychology, Helping Skills, and Ethics — Beginner / Foundations)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Identity, History, and Scope of Counseling Psychology* within Counseling Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** None (entry-level foundational unit).
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Identity, History, and Scope of Counseling Psychology* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world counseling psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 1 (where applicable). Feeds directly into Unit 2.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Distinguishing counseling psychology from clinical psychology and social work**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Distinguishing counseling psychology from clinical psychology and social work; Empirical evidence, operationalization, and real-world application of Distinguishing counseling psychology from clinical psychology and social work
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Distinguishing counseling psychology from clinical psychology and social work* (verified via 10-item post-reading MCQ).
+  - **Part 02: Historical roots: vocational guidance (Frank Parsons) and mental hygiene**
+    - *Topics:* Historical roots; Applied & methodological implications of historical roots
+    - *Subtopics:* vocational guidance (Frank Parsons); mental hygiene
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Historical roots: vocational guidance (Frank Parsons) and mental hygiene* (verified via 10-item post-reading MCQ).
+  - **Part 03: Post-WWII VA counseling expansion and Greyston/Ann Arbor conferences**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Post-WWII VA counseling expansion and Greyston/Ann Arbor conferences; Empirical evidence, operationalization, and real-world application of Post-WWII VA counseling expansion and Greyston/Ann Arbor conferences
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Post-WWII VA counseling expansion and Greyston/Ann Arbor conferences* (verified via 10-item post-reading MCQ).
+  - **Part 04: Five unifying themes: developmental, strengths-based, brief, person-environment, prevention**
+    - *Topics:* Five unifying themes; Applied & methodological implications of five unifying themes
+    - *Subtopics:* developmental; strengths-based; brief; person-environment; prevention
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Five unifying themes: developmental, strengths-based, brief, person-environment, prevention* (verified via 10-item post-reading MCQ).
+  - **Part 05: Scientist-practitioner and practitioner-scholar training models**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Scientist-practitioner and practitioner-scholar training models; Empirical evidence, operationalization, and real-world application of Scientist-practitioner and practitioner-scholar training models
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Scientist-practitioner and practitioner-scholar training models* (verified via 10-item post-reading MCQ).
+  - **Part 06: Wellness and developmental orientation vs strict medical model**
+    - *Topics:* Conceptual definition and assumptions of Wellness and developmental orientation; Conceptual definition and assumptions of strict medical model; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Wellness and developmental orientation; Core mechanisms of strict medical model; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Wellness and developmental orientation vs strict medical model* (verified via 10-item post-reading MCQ).
+  - **Part 07: Settings: university counseling centers, community clinics, hospitals, private practice**
+    - *Topics:* Settings; Applied & methodological implications of settings
+    - *Subtopics:* university counseling centers; community clinics; hospitals; private practice
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Settings: university counseling centers, community clinics, hospitals, private practice* (verified via 10-item post-reading MCQ).
+  - **Part 08: Core professional organizations (APA Div 17, ACA, BACP, RCI/Indian contexts)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Core professional organizations (APA Div 17, ACA, BACP, RCI/Indian contexts); Empirical evidence, operationalization, and real-world application of Core professional organizations (APA Div 17, ACA, BACP, RCI/Indian contexts)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Core professional organizations (APA Div 17, ACA, BACP, RCI/Indian contexts)* (verified via 10-item post-reading MCQ).
+  - **Part 09: Licensure pathways, supervision requirements, and scope of practice**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Licensure pathways, supervision requirements, and scope of practice; Empirical evidence, operationalization, and real-world application of Licensure pathways, supervision requirements, and scope of practice
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Licensure pathways, supervision requirements, and scope of practice* (verified via 10-item post-reading MCQ).
+  - **Part 10: Common factors model (Wampold, Lambert): alliance, empathy, expectations**
+    - *Topics:* Common factors model (Wampold, Lambert); Applied & methodological implications of common factors model (wampold, lambert)
+    - *Subtopics:* alliance; empathy; expectations
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Common factors model (Wampold, Lambert): alliance, empathy, expectations* (verified via 10-item post-reading MCQ).
+  - **Part 11: Dodo bird verdict debates vs specific evidence-based ingredients**
+    - *Topics:* Conceptual definition and assumptions of Dodo bird verdict debates; Conceptual definition and assumptions of specific evidence-based ingredients; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Dodo bird verdict debates; Core mechanisms of specific evidence-based ingredients; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Dodo bird verdict debates vs specific evidence-based ingredients* (verified via 10-item post-reading MCQ).
+  - **Part 12: Client factors and extratherapeutic variables in therapy outcome**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Client factors and extratherapeutic variables in therapy outcome; Empirical evidence, operationalization, and real-world application of Client factors and extratherapeutic variables in therapy outcome
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Client factors and extratherapeutic variables in therapy outcome* (verified via 10-item post-reading MCQ).
+  - **Part 13: Therapist effects: why some clinicians achieve consistently better outcomes**
+    - *Topics:* Therapist effects; Applied & methodological implications of therapist effects
+    - *Subtopics:* why some clinicians achieve consistently better outcomes; Empirical evidence and boundary conditions of therapist effects
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Therapist effects: why some clinicians achieve consistently better outcomes* (verified via 10-item post-reading MCQ).
+  - **Part 14: Deliberate practice in developing counseling expertise**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Deliberate practice in developing counseling expertise; Empirical evidence, operationalization, and real-world application of Deliberate practice in developing counseling expertise
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Deliberate practice in developing counseling expertise* (verified via 10-item post-reading MCQ).
+  - **Part 15: Self-awareness, personal therapy, and managing therapist reactivity**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Self-awareness, personal therapy, and managing therapist reactivity; Empirical evidence, operationalization, and real-world application of Self-awareness, personal therapy, and managing therapist reactivity
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Self-awareness, personal therapy, and managing therapist reactivity* (verified via 10-item post-reading MCQ).
+  - **Part 16: Prevention, psychoeducation, and outreach missions of counseling**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Prevention, psychoeducation, and outreach missions of counseling; Empirical evidence, operationalization, and real-world application of Prevention, psychoeducation, and outreach missions of counseling
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Prevention, psychoeducation, and outreach missions of counseling* (verified via 10-item post-reading MCQ).
+  - **Part 17: Lifespan transitions as normative focal points in counseling**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Lifespan transitions as normative focal points in counseling; Empirical evidence, operationalization, and real-world application of Lifespan transitions as normative focal points in counseling
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Lifespan transitions as normative focal points in counseling* (verified via 10-item post-reading MCQ).
+
+### Unit 2: Foundational Helping Skills and Therapeutic Microskills
+- **Stage & Progression:** Stage 1 (Foundations of Counseling Psychology, Helping Skills, and Ethics — Beginner / Foundations)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Foundational Helping Skills and Therapeutic Microskills* within Counseling Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 1 and mastery of earlier Stage 1–1 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Foundational Helping Skills and Therapeutic Microskills* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world counseling psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 1 (where applicable). Feeds directly into Unit 3.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Clara Hill's Three-Stage Helping Model: Exploration, Insight, Action**
+    - *Topics:* Clara Hill's Three-Stage Helping Model; Applied & methodological implications of clara hill's three-stage helping model
+    - *Subtopics:* Exploration; Insight; Action
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Clara Hill's Three-Stage Helping Model: Exploration, Insight, Action* (verified via 10-item post-reading MCQ).
+  - **Part 02: Ivey's Microcounseling hierarchy and intentionality**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ivey's Microcounseling hierarchy and intentionality; Empirical evidence, operationalization, and real-world application of Ivey's Microcounseling hierarchy and intentionality
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ivey's Microcounseling hierarchy and intentionality* (verified via 10-item post-reading MCQ).
+  - **Part 03: Attending behavior (SOLER): posture, eye contact, vocal tone, cultural variations**
+    - *Topics:* Attending behavior (SOLER); Applied & methodological implications of attending behavior (soler)
+    - *Subtopics:* posture; eye contact; vocal tone; cultural variations
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Attending behavior (SOLER): posture, eye contact, vocal tone, cultural variations* (verified via 10-item post-reading MCQ).
+  - **Part 04: Silence as a purposeful therapeutic intervention**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Silence as a purposeful therapeutic intervention; Empirical evidence, operationalization, and real-world application of Silence as a purposeful therapeutic intervention
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Silence as a purposeful therapeutic intervention* (verified via 10-item post-reading MCQ).
+  - **Part 05: Minimal encouragers and nonverbal tracking**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Minimal encouragers and nonverbal tracking; Empirical evidence, operationalization, and real-world application of Minimal encouragers and nonverbal tracking
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Minimal encouragers and nonverbal tracking* (verified via 10-item post-reading MCQ).
+  - **Part 06: Open-ended vs closed-ended questions (avoiding 'interrogation' and 'why')**
+    - *Topics:* Conceptual definition and assumptions of Open-ended; Conceptual definition and assumptions of closed-ended questions (avoiding 'interrogation' and 'why'); Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Open-ended; Core mechanisms of closed-ended questions (avoiding 'interrogation' and 'why'); Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Open-ended vs closed-ended questions (avoiding 'interrogation' and 'why')* (verified via 10-item post-reading MCQ).
+  - **Part 07: Restatement and paraphrasing for cognitive content accuracy**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Restatement and paraphrasing for cognitive content accuracy; Empirical evidence, operationalization, and real-world application of Restatement and paraphrasing for cognitive content accuracy
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Restatement and paraphrasing for cognitive content accuracy* (verified via 10-item post-reading MCQ).
+  - **Part 08: Reflection of feeling: naming explicit and implicit emotions accurately**
+    - *Topics:* Reflection of feeling; Applied & methodological implications of reflection of feeling
+    - *Subtopics:* naming explicit; implicit emotions accurately
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Reflection of feeling: naming explicit and implicit emotions accurately* (verified via 10-item post-reading MCQ).
+  - **Part 09: Validation: acknowledging emotional sense without necessarily endorsing behavior**
+    - *Topics:* Validation; Applied & methodological implications of validation
+    - *Subtopics:* acknowledging emotional sense without necessarily endorsing behavior; Empirical evidence and boundary conditions of validation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Validation: acknowledging emotional sense without necessarily endorsing behavior* (verified via 10-item post-reading MCQ).
+  - **Part 10: Summarizing to integrate themes, track progress, and transition**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Summarizing to integrate themes, track progress, and transition; Empirical evidence, operationalization, and real-world application of Summarizing to integrate themes, track progress, and transition
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Summarizing to integrate themes, track progress, and transition* (verified via 10-item post-reading MCQ).
+  - **Part 11: Immediacy: addressing the here-and-now therapeutic relationship**
+    - *Topics:* Immediacy; Applied & methodological implications of immediacy
+    - *Subtopics:* addressing the here-; -now therapeutic relationship
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Immediacy: addressing the here-and-now therapeutic relationship* (verified via 10-item post-reading MCQ).
+  - **Part 12: Self-disclosure: intentional, brief, client-serving vs boundary-crossing**
+    - *Topics:* Self-disclosure; Applied & methodological implications of self-disclosure
+    - *Subtopics:* intentional; brief; client-serving; boundary-crossing
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Self-disclosure: intentional, brief, client-serving vs boundary-crossing* (verified via 10-item post-reading MCQ).
+  - **Part 13: Challenging / confrontation: gentle discrepancy highlighting**
+    - *Topics:* Challenging / confrontation; Applied & methodological implications of challenging / confrontation
+    - *Subtopics:* gentle discrepancy highlighting; Empirical evidence and boundary conditions of challenging / confrontation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Challenging / confrontation: gentle discrepancy highlighting* (verified via 10-item post-reading MCQ).
+  - **Part 14: Interpretation and offering new perspectives tentatively**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Interpretation and offering new perspectives tentatively; Empirical evidence, operationalization, and real-world application of Interpretation and offering new perspectives tentatively
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Interpretation and offering new perspectives tentatively* (verified via 10-item post-reading MCQ).
+  - **Part 15: Structuring sessions: opening, pacing, agenda-setting, closing**
+    - *Topics:* Structuring sessions; Applied & methodological implications of structuring sessions
+    - *Subtopics:* opening; pacing; agenda-setting; closing
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Structuring sessions: opening, pacing, agenda-setting, closing* (verified via 10-item post-reading MCQ).
+  - **Part 16: Managing client rambling, crisis hijacking, or silent withdrawal**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Managing client rambling, crisis hijacking, or silent withdrawal; Empirical evidence, operationalization, and real-world application of Managing client rambling, crisis hijacking, or silent withdrawal
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Managing client rambling, crisis hijacking, or silent withdrawal* (verified via 10-item post-reading MCQ).
+  - **Part 17: Recording and coding microskills for reflective skill growth**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Recording and coding microskills for reflective skill growth; Empirical evidence, operationalization, and real-world application of Recording and coding microskills for reflective skill growth
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Recording and coding microskills for reflective skill growth* (verified via 10-item post-reading MCQ).
+
+### Unit 3: The Therapeutic Alliance and Relationship Dynamics
+- **Stage & Progression:** Stage 1 (Foundations of Counseling Psychology, Helping Skills, and Ethics — Beginner / Foundations)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *The Therapeutic Alliance and Relationship Dynamics* within Counseling Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 2 and mastery of earlier Stage 1–1 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *The Therapeutic Alliance and Relationship Dynamics* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world counseling psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 2 (where applicable). Feeds directly into Unit 4.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Bordin's tripartite alliance: bond, agreement on goals, agreement on tasks**
+    - *Topics:* Bordin's tripartite alliance; Applied & methodological implications of bordin's tripartite alliance
+    - *Subtopics:* bond; agreement on goals; agreement on tasks
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Bordin's tripartite alliance: bond, agreement on goals, agreement on tasks* (verified via 10-item post-reading MCQ).
+  - **Part 02: Carl Rogers's core conditions: congruence, unconditional positive regard, empathy**
+    - *Topics:* Carl Rogers's core conditions; Applied & methodological implications of carl rogers's core conditions
+    - *Subtopics:* congruence; unconditional positive regard; empathy
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Carl Rogers's core conditions: congruence, unconditional positive regard, empathy* (verified via 10-item post-reading MCQ).
+  - **Part 03: Real relationship (Gelso): genuineness and realistic perception**
+    - *Topics:* Real relationship (Gelso); Applied & methodological implications of real relationship (gelso)
+    - *Subtopics:* genuineness; realistic perception
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Real relationship (Gelso): genuineness and realistic perception* (verified via 10-item post-reading MCQ).
+  - **Part 04: Transference and countertransference in relational counseling**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Transference and countertransference in relational counseling; Empirical evidence, operationalization, and real-world application of Transference and countertransference in relational counseling
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Transference and countertransference in relational counseling* (verified via 10-item post-reading MCQ).
+  - **Part 05: Managing countertransference: self-insight, empathy, anxiety management, conceptualizing**
+    - *Topics:* Managing countertransference; Applied & methodological implications of managing countertransference
+    - *Subtopics:* self-insight; empathy; anxiety management; conceptualizing
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Managing countertransference: self-insight, empathy, anxiety management, conceptualizing* (verified via 10-item post-reading MCQ).
+  - **Part 06: Alliance ruptures: withdrawal ruptures vs confrontation ruptures (Safran & Muran)**
+    - *Topics:* Alliance ruptures; Applied & methodological implications of alliance ruptures
+    - *Subtopics:* withdrawal ruptures; confrontation ruptures (Safran & Muran)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Alliance ruptures: withdrawal ruptures vs confrontation ruptures (Safran & Muran)* (verified via 10-item post-reading MCQ).
+  - **Part 07: Rupture repair sequence as a potent mechanism of change**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Rupture repair sequence as a potent mechanism of change; Empirical evidence, operationalization, and real-world application of Rupture repair sequence as a potent mechanism of change
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Rupture repair sequence as a potent mechanism of change* (verified via 10-item post-reading MCQ).
+  - **Part 08: Session-by-session feedback (SRS/ORS, PCOMS) preventing dropout**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Session-by-session feedback (SRS/ORS, PCOMS) preventing dropout; Empirical evidence, operationalization, and real-world application of Session-by-session feedback (SRS/ORS, PCOMS) preventing dropout
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Session-by-session feedback (SRS/ORS, PCOMS) preventing dropout* (verified via 10-item post-reading MCQ).
+  - **Part 09: Premature termination rates and early-session engagement strategies**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Premature termination rates and early-session engagement strategies; Empirical evidence, operationalization, and real-world application of Premature termination rates and early-session engagement strategies
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Premature termination rates and early-session engagement strategies* (verified via 10-item post-reading MCQ).
+  - **Part 10: Attachment styles of client and counselor shaping the alliance**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Attachment styles of client and counselor shaping the alliance; Empirical evidence, operationalization, and real-world application of Attachment styles of client and counselor shaping the alliance
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Attachment styles of client and counselor shaping the alliance* (verified via 10-item post-reading MCQ).
+  - **Part 11: Working with involuntary, mandated, or ambivalent clients**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Working with involuntary, mandated, or ambivalent clients; Empirical evidence, operationalization, and real-world application of Working with involuntary, mandated, or ambivalent clients
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Working with involuntary, mandated, or ambivalent clients* (verified via 10-item post-reading MCQ).
+  - **Part 12: Cultural humility and broaching race, gender, and power in session**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cultural humility and broaching race, gender, and power in session; Empirical evidence, operationalization, and real-world application of Cultural humility and broaching race, gender, and power in session
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cultural humility and broaching race, gender, and power in session* (verified via 10-item post-reading MCQ).
+  - **Part 13: Repairing cultural microaggressions committed by the counselor**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Repairing cultural microaggressions committed by the counselor; Empirical evidence, operationalization, and real-world application of Repairing cultural microaggressions committed by the counselor
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Repairing cultural microaggressions committed by the counselor* (verified via 10-item post-reading MCQ).
+  - **Part 14: Telecounseling alliance: camera presence, privacy, and screen fatigue**
+    - *Topics:* Telecounseling alliance; Applied & methodological implications of telecounseling alliance
+    - *Subtopics:* camera presence; privacy; screen fatigue
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Telecounseling alliance: camera presence, privacy, and screen fatigue* (verified via 10-item post-reading MCQ).
+  - **Part 15: Maintaining warmth alongside firm professional boundaries**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Maintaining warmth alongside firm professional boundaries; Empirical evidence, operationalization, and real-world application of Maintaining warmth alongside firm professional boundaries
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Maintaining warmth alongside firm professional boundaries* (verified via 10-item post-reading MCQ).
+  - **Part 16: Termination: planned endings, reviewing gains, and relapse planning**
+    - *Topics:* Termination; Applied & methodological implications of termination
+    - *Subtopics:* planned endings; reviewing gains; relapse planning
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Termination: planned endings, reviewing gains, and relapse planning* (verified via 10-item post-reading MCQ).
+  - **Part 17: Measuring therapeutic alliance (WAI) in routine practice**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Measuring therapeutic alliance (WAI) in routine practice; Empirical evidence, operationalization, and real-world application of Measuring therapeutic alliance (WAI) in routine practice
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Measuring therapeutic alliance (WAI) in routine practice* (verified via 10-item post-reading MCQ).
+
+### Unit 4: Intake Assessment, Case Conceptualization, and Treatment Planning
+- **Stage & Progression:** Stage 1 (Foundations of Counseling Psychology, Helping Skills, and Ethics — Beginner / Foundations)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Intake Assessment, Case Conceptualization, and Treatment Planning* within Counseling Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 3 and mastery of earlier Stage 1–1 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Intake Assessment, Case Conceptualization, and Treatment Planning* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world counseling psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 3 (where applicable). Feeds directly into Unit 5.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Initial clinical intake interview structure and rapport building**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Initial clinical intake interview structure and rapport building; Empirical evidence, operationalization, and real-world application of Initial clinical intake interview structure and rapport building
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Initial clinical intake interview structure and rapport building* (verified via 10-item post-reading MCQ).
+  - **Part 02: Presenting problem, history of present illness, and precipitant triggers**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Presenting problem, history of present illness, and precipitant triggers; Empirical evidence, operationalization, and real-world application of Presenting problem, history of present illness, and precipitant triggers
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Presenting problem, history of present illness, and precipitant triggers* (verified via 10-item post-reading MCQ).
+  - **Part 03: Developmental, family, educational, medical, and substance history**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Developmental, family, educational, medical, and substance history; Empirical evidence, operationalization, and real-world application of Developmental, family, educational, medical, and substance history
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Developmental, family, educational, medical, and substance history* (verified via 10-item post-reading MCQ).
+  - **Part 04: Mental Status Examination (MSE) domains and behavioral observations**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Mental Status Examination (MSE) domains and behavioral observations; Empirical evidence, operationalization, and real-world application of Mental Status Examination (MSE) domains and behavioral observations
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mental Status Examination (MSE) domains and behavioral observations* (verified via 10-item post-reading MCQ).
+  - **Part 05: Assessing client strengths, coping resources, and social support**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Assessing client strengths, coping resources, and social support; Empirical evidence, operationalization, and real-world application of Assessing client strengths, coping resources, and social support
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Assessing client strengths, coping resources, and social support* (verified via 10-item post-reading MCQ).
+  - **Part 06: Cultural Formulation Interview (CFI) in intake assessment**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cultural Formulation Interview (CFI) in intake assessment; Empirical evidence, operationalization, and real-world application of Cultural Formulation Interview (CFI) in intake assessment
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cultural Formulation Interview (CFI) in intake assessment* (verified via 10-item post-reading MCQ).
+  - **Part 07: Differential use of DSM-5-TR / ICD-11 alongside non-pathologizing formulation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Differential use of DSM-5-TR / ICD-11 alongside non-pathologizing formulation; Empirical evidence, operationalization, and real-world application of Differential use of DSM-5-TR / ICD-11 alongside non-pathologizing formulation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Differential use of DSM-5-TR / ICD-11 alongside non-pathologizing formulation* (verified via 10-item post-reading MCQ).
+  - **Part 08: Risk assessment: suicidal ideation, intent, plan, means, protective factors**
+    - *Topics:* Risk assessment; Applied & methodological implications of risk assessment
+    - *Subtopics:* suicidal ideation; intent; plan; means; protective factors
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Risk assessment: suicidal ideation, intent, plan, means, protective factors* (verified via 10-item post-reading MCQ).
+  - **Part 09: Homicidal/violence risk and child/elder abuse mandated reporting**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Homicidal/violence risk and child/elder abuse mandated reporting; Empirical evidence, operationalization, and real-world application of Homicidal/violence risk and child/elder abuse mandated reporting
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Homicidal/violence risk and child/elder abuse mandated reporting* (verified via 10-item post-reading MCQ).
+  - **Part 10: Safety planning (Stanley-Brown) vs ineffective no-harm contracts**
+    - *Topics:* Conceptual definition and assumptions of Safety planning (Stanley-Brown); Conceptual definition and assumptions of ineffective no-harm contracts; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Safety planning (Stanley-Brown); Core mechanisms of ineffective no-harm contracts; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Safety planning (Stanley-Brown) vs ineffective no-harm contracts* (verified via 10-item post-reading MCQ).
+  - **Part 11: Biopsychosocial and theoretical case conceptualization**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Biopsychosocial and theoretical case conceptualization; Empirical evidence, operationalization, and real-world application of Biopsychosocial and theoretical case conceptualization
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Biopsychosocial and theoretical case conceptualization* (verified via 10-item post-reading MCQ).
+  - **Part 12: Writing SMART treatment goals collaboratively with the client**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Writing SMART treatment goals collaboratively with the client; Empirical evidence, operationalization, and real-world application of Writing SMART treatment goals collaboratively with the client
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Writing SMART treatment goals collaboratively with the client* (verified via 10-item post-reading MCQ).
+  - **Part 13: Selecting interventions matched to client preferences and culture**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Selecting interventions matched to client preferences and culture; Empirical evidence, operationalization, and real-world application of Selecting interventions matched to client preferences and culture
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Selecting interventions matched to client preferences and culture* (verified via 10-item post-reading MCQ).
+  - **Part 14: Progress notes: SOAP, DAP, and BIRP clinical documentation**
+    - *Topics:* Progress notes; Applied & methodological implications of progress notes
+    - *Subtopics:* SOAP; DAP; BIRP clinical documentation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Progress notes: SOAP, DAP, and BIRP clinical documentation* (verified via 10-item post-reading MCQ).
+  - **Part 15: Privacy-preserving clinical notes vs psychotherapy notes**
+    - *Topics:* Conceptual definition and assumptions of Privacy-preserving clinical notes; Conceptual definition and assumptions of psychotherapy notes; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Privacy-preserving clinical notes; Core mechanisms of psychotherapy notes; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Privacy-preserving clinical notes vs psychotherapy notes* (verified via 10-item post-reading MCQ).
+  - **Part 16: Coordinating care with psychiatrists, physicians, and schools**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Coordinating care with psychiatrists, physicians, and schools; Empirical evidence, operationalization, and real-world application of Coordinating care with psychiatrists, physicians, and schools
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Coordinating care with psychiatrists, physicians, and schools* (verified via 10-item post-reading MCQ).
+  - **Part 17: Routine outcome monitoring (PHQ-9, GAD-7, CORE-OM) across treatment**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Routine outcome monitoring (PHQ-9, GAD-7, CORE-OM) across treatment; Empirical evidence, operationalization, and real-world application of Routine outcome monitoring (PHQ-9, GAD-7, CORE-OM) across treatment
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Routine outcome monitoring (PHQ-9, GAD-7, CORE-OM) across treatment* (verified via 10-item post-reading MCQ).
+
+### Unit 5: Professional Ethics, Law, and Boundary Management
+- **Stage & Progression:** Stage 1 (Foundations of Counseling Psychology, Helping Skills, and Ethics — Beginner / Foundations)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Professional Ethics, Law, and Boundary Management* within Counseling Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 4 and mastery of earlier Stage 1–1 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Professional Ethics, Law, and Boundary Management* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world counseling psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 4 (where applicable). Feeds directly into Unit 6.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Core ethical principles: beneficence, nonmaleficence, autonomy, justice, fidelity**
+    - *Topics:* Core ethical principles; Applied & methodological implications of core ethical principles
+    - *Subtopics:* beneficence; nonmaleficence; autonomy; justice; fidelity
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Core ethical principles: beneficence, nonmaleficence, autonomy, justice, fidelity* (verified via 10-item post-reading MCQ).
+  - **Part 02: Informed consent: limits of confidentiality, fees, risks, alternatives**
+    - *Topics:* Informed consent; Applied & methodological implications of informed consent
+    - *Subtopics:* limits of confidentiality; fees; risks; alternatives
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Informed consent: limits of confidentiality, fees, risks, alternatives* (verified via 10-item post-reading MCQ).
+  - **Part 03: Confidentiality, HIPAA/data protection, and secure electronic records**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Confidentiality, HIPAA/data protection, and secure electronic records; Empirical evidence, operationalization, and real-world application of Confidentiality, HIPAA/data protection, and secure electronic records
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Confidentiality, HIPAA/data protection, and secure electronic records* (verified via 10-item post-reading MCQ).
+  - **Part 04: Exceptions to confidentiality: imminent harm, abuse, court subpoenas**
+    - *Topics:* Exceptions to confidentiality; Applied & methodological implications of exceptions to confidentiality
+    - *Subtopics:* imminent harm; abuse; court subpoenas
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Exceptions to confidentiality: imminent harm, abuse, court subpoenas* (verified via 10-item post-reading MCQ).
+  - **Part 05: Tarasoff duty to warn/protect and jurisdiction-specific variations**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Tarasoff duty to warn/protect and jurisdiction-specific variations; Empirical evidence, operationalization, and real-world application of Tarasoff duty to warn/protect and jurisdiction-specific variations
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Tarasoff duty to warn/protect and jurisdiction-specific variations* (verified via 10-item post-reading MCQ).
+  - **Part 06: Dual and multiple relationships: boundary crossings vs boundary violations**
+    - *Topics:* Dual and multiple relationships; Applied & methodological implications of dual and multiple relationships
+    - *Subtopics:* boundary crossings; boundary violations
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Dual and multiple relationships: boundary crossings vs boundary violations* (verified via 10-item post-reading MCQ).
+  - **Part 07: Rural, small-community, and campus dual-relationship navigation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Rural, small-community, and campus dual-relationship navigation; Empirical evidence, operationalization, and real-world application of Rural, small-community, and campus dual-relationship navigation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Rural, small-community, and campus dual-relationship navigation* (verified via 10-item post-reading MCQ).
+  - **Part 08: Strict prohibition of sexual/romantic relationships with clients and trainees**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Strict prohibition of sexual/romantic relationships with clients and trainees; Empirical evidence, operationalization, and real-world application of Strict prohibition of sexual/romantic relationships with clients and trainees
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Strict prohibition of sexual/romantic relationships with clients and trainees* (verified via 10-item post-reading MCQ).
+  - **Part 09: Gift-giving, bartering, and social media boundary policies**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Gift-giving, bartering, and social media boundary policies; Empirical evidence, operationalization, and real-world application of Gift-giving, bartering, and social media boundary policies
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Gift-giving, bartering, and social media boundary policies* (verified via 10-item post-reading MCQ).
+  - **Part 10: Counseling minors: assent, parental rights, and adolescent confidentiality**
+    - *Topics:* Counseling minors; Applied & methodological implications of counseling minors
+    - *Subtopics:* assent; parental rights; adolescent confidentiality
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Counseling minors: assent, parental rights, and adolescent confidentiality* (verified via 10-item post-reading MCQ).
+  - **Part 11: Couples and family confidentiality ('no secrets' vs conditional privacy policies)**
+    - *Topics:* Conceptual definition and assumptions of Couples and family confidentiality ('no secrets'; Conceptual definition and assumptions of conditional privacy policies); Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Couples and family confidentiality ('no secrets'; Core mechanisms of conditional privacy policies); Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Couples and family confidentiality ('no secrets' vs conditional privacy policies)* (verified via 10-item post-reading MCQ).
+  - **Part 12: Competence boundaries, referral ethics, and avoiding abandonment**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Competence boundaries, referral ethics, and avoiding abandonment; Empirical evidence, operationalization, and real-world application of Competence boundaries, referral ethics, and avoiding abandonment
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Competence boundaries, referral ethics, and avoiding abandonment* (verified via 10-item post-reading MCQ).
+  - **Part 13: Ethical decision-making models (Corey, Kitchener, Forester-Miller)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ethical decision-making models (Corey, Kitchener, Forester-Miller); Empirical evidence, operationalization, and real-world application of Ethical decision-making models (Corey, Kitchener, Forester-Miller)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ethical decision-making models (Corey, Kitchener, Forester-Miller)* (verified via 10-item post-reading MCQ).
+  - **Part 14: Supervision ethics, vicarious liability, and trainee evaluation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Supervision ethics, vicarious liability, and trainee evaluation; Empirical evidence, operationalization, and real-world application of Supervision ethics, vicarious liability, and trainee evaluation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Supervision ethics, vicarious liability, and trainee evaluation* (verified via 10-item post-reading MCQ).
+  - **Part 15: Fee transparency, sliding scales, and pro bono responsibilities**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Fee transparency, sliding scales, and pro bono responsibilities; Empirical evidence, operationalization, and real-world application of Fee transparency, sliding scales, and pro bono responsibilities
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Fee transparency, sliding scales, and pro bono responsibilities* (verified via 10-item post-reading MCQ).
+  - **Part 16: Cultural and value conflicts: non-discrimination vs referral ethics**
+    - *Topics:* Cultural and value conflicts; Applied & methodological implications of cultural and value conflicts
+    - *Subtopics:* non-discrimination; referral ethics
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cultural and value conflicts: non-discrimination vs referral ethics* (verified via 10-item post-reading MCQ).
+  - **Part 17: Self-care as an ethical imperative to prevent counselor impairment**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Self-care as an ethical imperative to prevent counselor impairment; Empirical evidence, operationalization, and real-world application of Self-care as an ethical imperative to prevent counselor impairment
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Self-care as an ethical imperative to prevent counselor impairment* (verified via 10-item post-reading MCQ).
+
+### Unit 6: Humanistic, Person-Centered, and Existential Counseling
+- **Stage & Progression:** Stage 2 (Core Counseling Theories and Integrative Frameworks — Beginner to intermediate / Conceptual Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Humanistic, Person-Centered, and Existential Counseling* within Counseling Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 5 and mastery of earlier Stage 1–2 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Humanistic, Person-Centered, and Existential Counseling* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world counseling psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 5 (where applicable). Feeds directly into Unit 7.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Carl Rogers's actualizing tendency and organismic valuing process**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Carl Rogers's actualizing tendency and organismic valuing process; Empirical evidence, operationalization, and real-world application of Carl Rogers's actualizing tendency and organismic valuing process
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Carl Rogers's actualizing tendency and organismic valuing process* (verified via 10-item post-reading MCQ).
+  - **Part 02: Conditions of worth, incongruence, and psychological maladjustment**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Conditions of worth, incongruence, and psychological maladjustment; Empirical evidence, operationalization, and real-world application of Conditions of worth, incongruence, and psychological maladjustment
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Conditions of worth, incongruence, and psychological maladjustment* (verified via 10-item post-reading MCQ).
+  - **Part 03: Nondirective stance and trusting the client's internal frame of reference**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Nondirective stance and trusting the client's internal frame of reference; Empirical evidence, operationalization, and real-world application of Nondirective stance and trusting the client's internal frame of reference
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Nondirective stance and trusting the client's internal frame of reference* (verified via 10-item post-reading MCQ).
+  - **Part 04: Empathic attunement: tracking core meaning and felt sense**
+    - *Topics:* Empathic attunement; Applied & methodological implications of empathic attunement
+    - *Subtopics:* tracking core meaning; felt sense
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Empathic attunement: tracking core meaning and felt sense* (verified via 10-item post-reading MCQ).
+  - **Part 05: Focusing (Gendlin) and Emotion-Focused Therapy (Greenberg) extensions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Focusing (Gendlin) and Emotion-Focused Therapy (Greenberg) extensions; Empirical evidence, operationalization, and real-world application of Focusing (Gendlin) and Emotion-Focused Therapy (Greenberg) extensions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Focusing (Gendlin) and Emotion-Focused Therapy (Greenberg) extensions* (verified via 10-item post-reading MCQ).
+  - **Part 06: Primary adaptive vs maladaptive vs secondary emotions in EFT**
+    - *Topics:* Conceptual definition and assumptions of Primary adaptive; Conceptual definition and assumptions of maladaptive; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Primary adaptive; Core mechanisms of maladaptive; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Primary adaptive vs maladaptive vs secondary emotions in EFT* (verified via 10-item post-reading MCQ).
+  - **Part 07: Chair work (empty chair, two-chair dialogue) for unfinished business**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Chair work (empty chair, two-chair dialogue) for unfinished business; Empirical evidence, operationalization, and real-world application of Chair work (empty chair, two-chair dialogue) for unfinished business
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Chair work (empty chair, two-chair dialogue) for unfinished business* (verified via 10-item post-reading MCQ).
+  - **Part 08: Existential counseling (Yalom, Frankl, May): four ultimate concerns**
+    - *Topics:* Existential counseling (Yalom, Frankl, May); Applied & methodological implications of existential counseling (yalom, frankl, may)
+    - *Subtopics:* four ultimate concerns; Empirical evidence and boundary conditions of existential counseling (yalom, frankl, may)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Existential counseling (Yalom, Frankl, May): four ultimate concerns* (verified via 10-item post-reading MCQ).
+  - **Part 09: Death anxiety, existential isolation, freedom/responsibility, meaninglessness**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Death anxiety, existential isolation, freedom/responsibility, meaninglessness; Empirical evidence, operationalization, and real-world application of Death anxiety, existential isolation, freedom/responsibility, meaninglessness
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Death anxiety, existential isolation, freedom/responsibility, meaninglessness* (verified via 10-item post-reading MCQ).
+  - **Part 10: Authenticity, bad faith, and confronting existential guilt**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Authenticity, bad faith, and confronting existential guilt; Empirical evidence, operationalization, and real-world application of Authenticity, bad faith, and confronting existential guilt
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Authenticity, bad faith, and confronting existential guilt* (verified via 10-item post-reading MCQ).
+  - **Part 11: Gestalt therapy (Perls): here-and-now awareness, figure-ground, contact**
+    - *Topics:* Gestalt therapy (Perls); Applied & methodological implications of gestalt therapy (perls)
+    - *Subtopics:* here-; -now awareness; figure-ground; contact
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Gestalt therapy (Perls): here-and-now awareness, figure-ground, contact* (verified via 10-item post-reading MCQ).
+  - **Part 12: Gestalt defense mechanisms: introjection, projection, retroflection, confluence**
+    - *Topics:* Gestalt defense mechanisms; Applied & methodological implications of gestalt defense mechanisms
+    - *Subtopics:* introjection; projection; retroflection; confluence
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Gestalt defense mechanisms: introjection, projection, retroflection, confluence* (verified via 10-item post-reading MCQ).
+  - **Part 13: Experimenting in Gestalt therapy vs manualized exercises**
+    - *Topics:* Conceptual definition and assumptions of Experimenting in Gestalt therapy; Conceptual definition and assumptions of manualized exercises; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Experimenting in Gestalt therapy; Core mechanisms of manualized exercises; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Experimenting in Gestalt therapy vs manualized exercises* (verified via 10-item post-reading MCQ).
+  - **Part 14: Empirical evidence for humanistic and experiential therapies**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Empirical evidence for humanistic and experiential therapies; Empirical evidence, operationalization, and real-world application of Empirical evidence for humanistic and experiential therapies
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Empirical evidence for humanistic and experiential therapies* (verified via 10-item post-reading MCQ).
+  - **Part 15: Strengths and limitations with severe psychopathology or crisis**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Strengths and limitations with severe psychopathology or crisis; Empirical evidence, operationalization, and real-world application of Strengths and limitations with severe psychopathology or crisis
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Strengths and limitations with severe psychopathology or crisis* (verified via 10-item post-reading MCQ).
+  - **Part 16: Cultural adaptations of person-centered and existential work**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cultural adaptations of person-centered and existential work; Empirical evidence, operationalization, and real-world application of Cultural adaptations of person-centered and existential work
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cultural adaptations of person-centered and existential work* (verified via 10-item post-reading MCQ).
+  - **Part 17: Integrating humanistic core conditions across all modalities**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Integrating humanistic core conditions across all modalities; Empirical evidence, operationalization, and real-world application of Integrating humanistic core conditions across all modalities
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Integrating humanistic core conditions across all modalities* (verified via 10-item post-reading MCQ).
+
+### Unit 7: Psychodynamic and Relational Counseling Approaches
+- **Stage & Progression:** Stage 2 (Core Counseling Theories and Integrative Frameworks — Beginner to intermediate / Conceptual Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Psychodynamic and Relational Counseling Approaches* within Counseling Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 6 and mastery of earlier Stage 1–2 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Psychodynamic and Relational Counseling Approaches* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world counseling psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 6 (where applicable). Feeds directly into Unit 8.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Evolution from classical drive theory to ego psychology, object relations, relational**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Evolution from classical drive theory to ego psychology, object relations, relational; Empirical evidence, operationalization, and real-world application of Evolution from classical drive theory to ego psychology, object relations, relational
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evolution from classical drive theory to ego psychology, object relations, relational* (verified via 10-item post-reading MCQ).
+  - **Part 02: Core psychodynamic assumptions: unconscious processes, defense, early patterns**
+    - *Topics:* Core psychodynamic assumptions; Applied & methodological implications of core psychodynamic assumptions
+    - *Subtopics:* unconscious processes; defense; early patterns
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Core psychodynamic assumptions: unconscious processes, defense, early patterns* (verified via 10-item post-reading MCQ).
+  - **Part 03: Shedler's seven distinctive features of psychodynamic therapy**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Shedler's seven distinctive features of psychodynamic therapy; Empirical evidence, operationalization, and real-world application of Shedler's seven distinctive features of psychodynamic therapy
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Shedler's seven distinctive features of psychodynamic therapy* (verified via 10-item post-reading MCQ).
+  - **Part 04: Defense mechanisms hierarchy: immature, neurotic, mature (Vaillant)**
+    - *Topics:* Defense mechanisms hierarchy; Applied & methodological implications of defense mechanisms hierarchy
+    - *Subtopics:* immature; neurotic; mature (Vaillant)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Defense mechanisms hierarchy: immature, neurotic, mature (Vaillant)* (verified via 10-item post-reading MCQ).
+  - **Part 05: Object relations (Klein, Winnicott, Fairbairn): internal working models**
+    - *Topics:* Object relations (Klein, Winnicott, Fairbairn); Applied & methodological implications of object relations (klein, winnicott, fairbairn)
+    - *Subtopics:* internal working models; Empirical evidence and boundary conditions of object relations (klein, winnicott, fairbairn)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Object relations (Klein, Winnicott, Fairbairn): internal working models* (verified via 10-item post-reading MCQ).
+  - **Part 06: Winnicott's holding environment, good-enough parent, true/false self**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Winnicott's holding environment, good-enough parent, true/false self; Empirical evidence, operationalization, and real-world application of Winnicott's holding environment, good-enough parent, true/false self
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Winnicott's holding environment, good-enough parent, true/false self* (verified via 10-item post-reading MCQ).
+  - **Part 07: Attachment-informed counseling (Bowlby, Wallin): earned security**
+    - *Topics:* Attachment-informed counseling (Bowlby, Wallin); Applied & methodological implications of attachment-informed counseling (bowlby, wallin)
+    - *Subtopics:* earned security; Empirical evidence and boundary conditions of attachment-informed counseling (bowlby, wallin)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Attachment-informed counseling (Bowlby, Wallin): earned security* (verified via 10-item post-reading MCQ).
+  - **Part 08: Time-Limited Dynamic Psychotherapy (TLDP) and Cyclical Maladaptive Patterns**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Time-Limited Dynamic Psychotherapy (TLDP) and Cyclical Maladaptive Patterns; Empirical evidence, operationalization, and real-world application of Time-Limited Dynamic Psychotherapy (TLDP) and Cyclical Maladaptive Patterns
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Time-Limited Dynamic Psychotherapy (TLDP) and Cyclical Maladaptive Patterns* (verified via 10-item post-reading MCQ).
+  - **Part 09: Core Conflictual Relationship Theme (CCRT) formulation (Luborsky)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Core Conflictual Relationship Theme (CCRT) formulation (Luborsky); Empirical evidence, operationalization, and real-world application of Core Conflictual Relationship Theme (CCRT) formulation (Luborsky)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Core Conflictual Relationship Theme (CCRT) formulation (Luborsky)* (verified via 10-item post-reading MCQ).
+  - **Part 10: Interpersonal Psychotherapy (IPT): grief, role disputes, role transitions, deficits**
+    - *Topics:* Interpersonal Psychotherapy (IPT); Applied & methodological implications of interpersonal psychotherapy (ipt)
+    - *Subtopics:* grief; role disputes; role transitions; deficits
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Interpersonal Psychotherapy (IPT): grief, role disputes, role transitions, deficits* (verified via 10-item post-reading MCQ).
+  - **Part 11: Working with transference, countertransference, and resistance gently**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Working with transference, countertransference, and resistance gently; Empirical evidence, operationalization, and real-world application of Working with transference, countertransference, and resistance gently
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Working with transference, countertransference, and resistance gently* (verified via 10-item post-reading MCQ).
+  - **Part 12: Insight, working through, and corrective emotional experiences**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Insight, working through, and corrective emotional experiences; Empirical evidence, operationalization, and real-world application of Insight, working through, and corrective emotional experiences
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Insight, working through, and corrective emotional experiences* (verified via 10-item post-reading MCQ).
+  - **Part 13: Mentalization-Based Treatment (MBT) principles for affect regulation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Mentalization-Based Treatment (MBT) principles for affect regulation; Empirical evidence, operationalization, and real-world application of Mentalization-Based Treatment (MBT) principles for affect regulation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mentalization-Based Treatment (MBT) principles for affect regulation* (verified via 10-item post-reading MCQ).
+  - **Part 14: Short-term psychodynamic empirical efficacy (Abbass, Leichsenring)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Short-term psychodynamic empirical efficacy (Abbass, Leichsenring); Empirical evidence, operationalization, and real-world application of Short-term psychodynamic empirical efficacy (Abbass, Leichsenring)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Short-term psychodynamic empirical efficacy (Abbass, Leichsenring)* (verified via 10-item post-reading MCQ).
+  - **Part 15: Adapting psychodynamic concepts for brief college/community clinics**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Adapting psychodynamic concepts for brief college/community clinics; Empirical evidence, operationalization, and real-world application of Adapting psychodynamic concepts for brief college/community clinics
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Adapting psychodynamic concepts for brief college/community clinics* (verified via 10-item post-reading MCQ).
+  - **Part 16: Cultural critiques of Western family assumptions in psychoanalysis**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cultural critiques of Western family assumptions in psychoanalysis; Empirical evidence, operationalization, and real-world application of Cultural critiques of Western family assumptions in psychoanalysis
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cultural critiques of Western family assumptions in psychoanalysis* (verified via 10-item post-reading MCQ).
+  - **Part 17: Writing a concise psychodynamic/relational formulation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Writing a concise psychodynamic/relational formulation; Empirical evidence, operationalization, and real-world application of Writing a concise psychodynamic/relational formulation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Writing a concise psychodynamic/relational formulation* (verified via 10-item post-reading MCQ).
+
+### Unit 8: Cognitive, Behavioral, and Third-Wave Counseling Approaches
+- **Stage & Progression:** Stage 2 (Core Counseling Theories and Integrative Frameworks — Beginner to intermediate / Conceptual Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Cognitive, Behavioral, and Third-Wave Counseling Approaches* within Counseling Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 7 and mastery of earlier Stage 1–2 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Cognitive, Behavioral, and Third-Wave Counseling Approaches* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world counseling psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 7 (where applicable). Feeds directly into Unit 9.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Beck's Cognitive Therapy: schemas, core beliefs, intermediate rules, automatic thoughts**
+    - *Topics:* Beck's Cognitive Therapy; Applied & methodological implications of beck's cognitive therapy
+    - *Subtopics:* schemas; core beliefs; intermediate rules; automatic thoughts
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Beck's Cognitive Therapy: schemas, core beliefs, intermediate rules, automatic thoughts* (verified via 10-item post-reading MCQ).
+  - **Part 02: Cognitive distortions (catastrophizing, all-or-nothing, mind reading)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cognitive distortions (catastrophizing, all-or-nothing, mind reading); Empirical evidence, operationalization, and real-world application of Cognitive distortions (catastrophizing, all-or-nothing, mind reading)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cognitive distortions (catastrophizing, all-or-nothing, mind reading)* (verified via 10-item post-reading MCQ).
+  - **Part 03: Collaborative empiricism, Socratic questioning, and thought records**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Collaborative empiricism, Socratic questioning, and thought records; Empirical evidence, operationalization, and real-world application of Collaborative empiricism, Socratic questioning, and thought records
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Collaborative empiricism, Socratic questioning, and thought records* (verified via 10-item post-reading MCQ).
+  - **Part 04: Behavioral experiments for testing maladaptive predictions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Behavioral experiments for testing maladaptive predictions; Empirical evidence, operationalization, and real-world application of Behavioral experiments for testing maladaptive predictions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Behavioral experiments for testing maladaptive predictions* (verified via 10-item post-reading MCQ).
+  - **Part 05: Ellis's Rational Emotive Behavior Therapy (REBT): ABCDE model**
+    - *Topics:* Ellis's Rational Emotive Behavior Therapy (REBT); Applied & methodological implications of ellis's rational emotive behavior therapy (rebt)
+    - *Subtopics:* ABCDE model; Empirical evidence and boundary conditions of ellis's rational emotive behavior therapy (rebt)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ellis's Rational Emotive Behavior Therapy (REBT): ABCDE model* (verified via 10-item post-reading MCQ).
+  - **Part 06: Demandingness ('musts') vs preferences and unconditional self-acceptance**
+    - *Topics:* Conceptual definition and assumptions of Demandingness ('musts'); Conceptual definition and assumptions of preferences and unconditional self-acceptance; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Demandingness ('musts'); Core mechanisms of preferences and unconditional self-acceptance; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Demandingness ('musts') vs preferences and unconditional self-acceptance* (verified via 10-item post-reading MCQ).
+  - **Part 07: Behavioral counseling: exposure, activation, skills training, contingency**
+    - *Topics:* Behavioral counseling; Applied & methodological implications of behavioral counseling
+    - *Subtopics:* exposure; activation; skills training; contingency
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Behavioral counseling: exposure, activation, skills training, contingency* (verified via 10-item post-reading MCQ).
+  - **Part 08: Acceptance and Commitment Therapy (ACT) Hexaflex six processes**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Acceptance and Commitment Therapy (ACT) Hexaflex six processes; Empirical evidence, operationalization, and real-world application of Acceptance and Commitment Therapy (ACT) Hexaflex six processes
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Acceptance and Commitment Therapy (ACT) Hexaflex six processes* (verified via 10-item post-reading MCQ).
+  - **Part 09: Cognitive defusion, acceptance, present moment, self-as-context, values, action**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cognitive defusion, acceptance, present moment, self-as-context, values, action; Empirical evidence, operationalization, and real-world application of Cognitive defusion, acceptance, present moment, self-as-context, values, action
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cognitive defusion, acceptance, present moment, self-as-context, values, action* (verified via 10-item post-reading MCQ).
+  - **Part 10: Dialectical Behavior Therapy (DBT): mindfulness, distress tolerance, emotion regulation, interpersonal effectiveness**
+    - *Topics:* Dialectical Behavior Therapy (DBT); Applied & methodological implications of dialectical behavior therapy (dbt)
+    - *Subtopics:* mindfulness; distress tolerance; emotion regulation; interpersonal effectiveness
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Dialectical Behavior Therapy (DBT): mindfulness, distress tolerance, emotion regulation, interpersonal effectiveness* (verified via 10-item post-reading MCQ).
+  - **Part 11: DBT biosocial theory and validation-plus-change dialectics**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of DBT biosocial theory and validation-plus-change dialectics; Empirical evidence, operationalization, and real-world application of DBT biosocial theory and validation-plus-change dialectics
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *DBT biosocial theory and validation-plus-change dialectics* (verified via 10-item post-reading MCQ).
+  - **Part 12: Mindfulness-Based Cognitive Therapy (MBCT) for depressive relapse prevention**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Mindfulness-Based Cognitive Therapy (MBCT) for depressive relapse prevention; Empirical evidence, operationalization, and real-world application of Mindfulness-Based Cognitive Therapy (MBCT) for depressive relapse prevention
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mindfulness-Based Cognitive Therapy (MBCT) for depressive relapse prevention* (verified via 10-item post-reading MCQ).
+  - **Part 13: Schema Therapy (Young): early maladaptive schemas and schema modes**
+    - *Topics:* Schema Therapy (Young); Applied & methodological implications of schema therapy (young)
+    - *Subtopics:* early maladaptive schemas; schema modes
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Schema Therapy (Young): early maladaptive schemas and schema modes* (verified via 10-item post-reading MCQ).
+  - **Part 14: Compassion-Focused Therapy (Gilbert) for high shame and self-criticism**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Compassion-Focused Therapy (Gilbert) for high shame and self-criticism; Empirical evidence, operationalization, and real-world application of Compassion-Focused Therapy (Gilbert) for high shame and self-criticism
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Compassion-Focused Therapy (Gilbert) for high shame and self-criticism* (verified via 10-item post-reading MCQ).
+  - **Part 15: Cultural adaptation of CBT/ACT values and beliefs**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cultural adaptation of CBT/ACT values and beliefs; Empirical evidence, operationalization, and real-world application of Cultural adaptation of CBT/ACT values and beliefs
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cultural adaptation of CBT/ACT values and beliefs* (verified via 10-item post-reading MCQ).
+  - **Part 16: Empirical meta-analytic status of second- and third-wave CBTs**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Empirical meta-analytic status of second- and third-wave CBTs; Empirical evidence, operationalization, and real-world application of Empirical meta-analytic status of second- and third-wave CBTs
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Empirical meta-analytic status of second- and third-wave CBTs* (verified via 10-item post-reading MCQ).
+  - **Part 17: Avoiding rigid worksheet-pushing at the expense of alliance**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Avoiding rigid worksheet-pushing at the expense of alliance; Empirical evidence, operationalization, and real-world application of Avoiding rigid worksheet-pushing at the expense of alliance
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Avoiding rigid worksheet-pushing at the expense of alliance* (verified via 10-item post-reading MCQ).
+
+### Unit 9: Solution-Focused, Narrative, and Feminist/Systemic Therapies
+- **Stage & Progression:** Stage 2 (Core Counseling Theories and Integrative Frameworks — Beginner to intermediate / Conceptual Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Solution-Focused, Narrative, and Feminist/Systemic Therapies* within Counseling Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 8 and mastery of earlier Stage 1–2 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Solution-Focused, Narrative, and Feminist/Systemic Therapies* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world counseling psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 8 (where applicable). Feeds directly into Unit 10.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Solution-Focused Brief Therapy (SFBT, de Shazer & Berg) core tenets**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Solution-Focused Brief Therapy (SFBT, de Shazer & Berg) core tenets; Empirical evidence, operationalization, and real-world application of Solution-Focused Brief Therapy (SFBT, de Shazer & Berg) core tenets
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Solution-Focused Brief Therapy (SFBT, de Shazer & Berg) core tenets* (verified via 10-item post-reading MCQ).
+  - **Part 02: Miracle question, exception-finding, scaling questions, coping questions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Miracle question, exception-finding, scaling questions, coping questions; Empirical evidence, operationalization, and real-world application of Miracle question, exception-finding, scaling questions, coping questions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Miracle question, exception-finding, scaling questions, coping questions* (verified via 10-item post-reading MCQ).
+  - **Part 03: Client as expert; co-constructing preferred futures in brief sessions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Client as expert; co-constructing preferred futures in brief sessions; Empirical evidence, operationalization, and real-world application of Client as expert; co-constructing preferred futures in brief sessions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Client as expert; co-constructing preferred futures in brief sessions* (verified via 10-item post-reading MCQ).
+  - **Part 04: Narrative Therapy (White & Epston): externalizing the problem**
+    - *Topics:* Narrative Therapy (White & Epston); Applied & methodological implications of narrative therapy (white & epston)
+    - *Subtopics:* externalizing the problem; Empirical evidence and boundary conditions of narrative therapy (white & epston)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Narrative Therapy (White & Epston): externalizing the problem* (verified via 10-item post-reading MCQ).
+  - **Part 05: Deconstructing dominant problem-saturated stories and unique outcomes**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Deconstructing dominant problem-saturated stories and unique outcomes; Empirical evidence, operationalization, and real-world application of Deconstructing dominant problem-saturated stories and unique outcomes
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Deconstructing dominant problem-saturated stories and unique outcomes* (verified via 10-item post-reading MCQ).
+  - **Part 06: Re-authoring, outsider-witness practices, and therapeutic documents**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Re-authoring, outsider-witness practices, and therapeutic documents; Empirical evidence, operationalization, and real-world application of Re-authoring, outsider-witness practices, and therapeutic documents
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Re-authoring, outsider-witness practices, and therapeutic documents* (verified via 10-item post-reading MCQ).
+  - **Part 07: Feminist Therapy: 'the personal is political' and egalitarian power**
+    - *Topics:* Feminist Therapy; Applied & methodological implications of feminist therapy
+    - *Subtopics:* 'the personal is political'; egalitarian power
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Feminist Therapy: 'the personal is political' and egalitarian power* (verified via 10-item post-reading MCQ).
+  - **Part 08: Gender-role analysis, power analysis, and empowerment strategies**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Gender-role analysis, power analysis, and empowerment strategies; Empirical evidence, operationalization, and real-world application of Gender-role analysis, power analysis, and empowerment strategies
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Gender-role analysis, power analysis, and empowerment strategies* (verified via 10-item post-reading MCQ).
+  - **Part 09: Intersectional feminist counseling addressing race, class, ability, sexuality**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Intersectional feminist counseling addressing race, class, ability, sexuality; Empirical evidence, operationalization, and real-world application of Intersectional feminist counseling addressing race, class, ability, sexuality
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Intersectional feminist counseling addressing race, class, ability, sexuality* (verified via 10-item post-reading MCQ).
+  - **Part 10: Multicultural Counseling and Therapy (MCT) as a fourth force**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Multicultural Counseling and Therapy (MCT) as a fourth force; Empirical evidence, operationalization, and real-world application of Multicultural Counseling and Therapy (MCT) as a fourth force
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Multicultural Counseling and Therapy (MCT) as a fourth force* (verified via 10-item post-reading MCQ).
+  - **Part 11: Liberation Psychology (Martin-Baro): conscientization and systemic advocacy**
+    - *Topics:* Liberation Psychology (Martin-Baro); Applied & methodological implications of liberation psychology (martin-baro)
+    - *Subtopics:* conscientization; systemic advocacy
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Liberation Psychology (Martin-Baro): conscientization and systemic advocacy* (verified via 10-item post-reading MCQ).
+  - **Part 12: Bowen Family Systems: differentiation of self, triangles, genograms**
+    - *Topics:* Bowen Family Systems; Applied & methodological implications of bowen family systems
+    - *Subtopics:* differentiation of self; triangles; genograms
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Bowen Family Systems: differentiation of self, triangles, genograms* (verified via 10-item post-reading MCQ).
+  - **Part 13: Structural Family Therapy (Minuchin): boundaries, subsystems, joining**
+    - *Topics:* Structural Family Therapy (Minuchin); Applied & methodological implications of structural family therapy (minuchin)
+    - *Subtopics:* boundaries; subsystems; joining
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Structural Family Therapy (Minuchin): boundaries, subsystems, joining* (verified via 10-item post-reading MCQ).
+  - **Part 14: Strategic and Milan systemic family interventions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Strategic and Milan systemic family interventions; Empirical evidence, operationalization, and real-world application of Strategic and Milan systemic family interventions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Strategic and Milan systemic family interventions* (verified via 10-item post-reading MCQ).
+  - **Part 15: Empirical evidence and strengths/limits of postmodern approaches**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Empirical evidence and strengths/limits of postmodern approaches; Empirical evidence, operationalization, and real-world application of Empirical evidence and strengths/limits of postmodern approaches
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Empirical evidence and strengths/limits of postmodern approaches* (verified via 10-item post-reading MCQ).
+  - **Part 16: Combining SFBT pragmatism with deeper emotional processing**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Combining SFBT pragmatism with deeper emotional processing; Empirical evidence, operationalization, and real-world application of Combining SFBT pragmatism with deeper emotional processing
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Combining SFBT pragmatism with deeper emotional processing* (verified via 10-item post-reading MCQ).
+  - **Part 17: Conducting a collaborative genogram and systemic assessment**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Conducting a collaborative genogram and systemic assessment; Empirical evidence, operationalization, and real-world application of Conducting a collaborative genogram and systemic assessment
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Conducting a collaborative genogram and systemic assessment* (verified via 10-item post-reading MCQ).
+
+### Unit 10: Psychotherapy Integration and Evidence-Based Practice
+- **Stage & Progression:** Stage 2 (Core Counseling Theories and Integrative Frameworks — Beginner to intermediate / Conceptual Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Psychotherapy Integration and Evidence-Based Practice* within Counseling Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 9 and mastery of earlier Stage 1–2 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Psychotherapy Integration and Evidence-Based Practice* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world counseling psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 9 (where applicable). Feeds directly into Unit 11.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Historical shift from 'schoolism' to psychotherapy integration**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Historical shift from 'schoolism' to psychotherapy integration; Empirical evidence, operationalization, and real-world application of Historical shift from 'schoolism' to psychotherapy integration
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Historical shift from 'schoolism' to psychotherapy integration* (verified via 10-item post-reading MCQ).
+  - **Part 02: Four pathways to integration: technical eclecticism, theoretical integration, common factors, assimilative integration**
+    - *Topics:* Four pathways to integration; Applied & methodological implications of four pathways to integration
+    - *Subtopics:* technical eclecticism; theoretical integration; common factors; assimilative integration
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Four pathways to integration: technical eclecticism, theoretical integration, common factors, assimilative integration* (verified via 10-item post-reading MCQ).
+  - **Part 03: Lazarus's Multimodal Therapy (BASIC ID) technical eclecticism**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Lazarus's Multimodal Therapy (BASIC ID) technical eclecticism; Empirical evidence, operationalization, and real-world application of Lazarus's Multimodal Therapy (BASIC ID) technical eclecticism
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Lazarus's Multimodal Therapy (BASIC ID) technical eclecticism* (verified via 10-item post-reading MCQ).
+  - **Part 04: Prochaska and DiClemente's Transtheoretical integration across stages**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Prochaska and DiClemente's Transtheoretical integration across stages; Empirical evidence, operationalization, and real-world application of Prochaska and DiClemente's Transtheoretical integration across stages
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Prochaska and DiClemente's Transtheoretical integration across stages* (verified via 10-item post-reading MCQ).
+  - **Part 05: Wachtel's Cyclical Psychodynamics blending psychodynamic and behavioral**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Wachtel's Cyclical Psychodynamics blending psychodynamic and behavioral; Empirical evidence, operationalization, and real-world application of Wachtel's Cyclical Psychodynamics blending psychodynamic and behavioral
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Wachtel's Cyclical Psychodynamics blending psychodynamic and behavioral* (verified via 10-item post-reading MCQ).
+  - **Part 06: Unified Protocol (Barlow) transdiagnostic CBT for emotional disorders**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Unified Protocol (Barlow) transdiagnostic CBT for emotional disorders; Empirical evidence, operationalization, and real-world application of Unified Protocol (Barlow) transdiagnostic CBT for emotional disorders
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Unified Protocol (Barlow) transdiagnostic CBT for emotional disorders* (verified via 10-item post-reading MCQ).
+  - **Part 07: APA Evidence-Based Practice in Psychology (EBPP): research + expertise + client values**
+    - *Topics:* APA Evidence-Based Practice in Psychology (EBPP); Applied & methodological implications of apa evidence-based practice in psychology (ebpp)
+    - *Subtopics:* research + expertise + client values; Empirical evidence and boundary conditions of apa evidence-based practice in psychology (ebpp)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *APA Evidence-Based Practice in Psychology (EBPP): research + expertise + client values* (verified via 10-item post-reading MCQ).
+  - **Part 08: Empirically Supported Treatments (ESTs) vs Empirically Supported Relationships (Norcross)**
+    - *Topics:* Conceptual definition and assumptions of Empirically Supported Treatments (ESTs); Conceptual definition and assumptions of Empirically Supported Relationships (Norcross); Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Empirically Supported Treatments (ESTs); Core mechanisms of Empirically Supported Relationships (Norcross); Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Empirically Supported Treatments (ESTs) vs Empirically Supported Relationships (Norcross)* (verified via 10-item post-reading MCQ).
+  - **Part 09: Tailoring therapy to client reactance, stage of change, coping style, culture**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Tailoring therapy to client reactance, stage of change, coping style, culture; Empirical evidence, operationalization, and real-world application of Tailoring therapy to client reactance, stage of change, coping style, culture
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Tailoring therapy to client reactance, stage of change, coping style, culture* (verified via 10-item post-reading MCQ).
+  - **Part 10: Process-Based Therapy (Hofmann & Hayes): targeting biopsychosocial processes**
+    - *Topics:* Process-Based Therapy (Hofmann & Hayes); Applied & methodological implications of process-based therapy (hofmann & hayes)
+    - *Subtopics:* targeting biopsychosocial processes; Empirical evidence and boundary conditions of process-based therapy (hofmann & hayes)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Process-Based Therapy (Hofmann & Hayes): targeting biopsychosocial processes* (verified via 10-item post-reading MCQ).
+  - **Part 11: Preventing incoherent 'hodgepodge' eclecticism via clear case formulation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Preventing incoherent 'hodgepodge' eclecticism via clear case formulation; Empirical evidence, operationalization, and real-world application of Preventing incoherent 'hodgepodge' eclecticism via clear case formulation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Preventing incoherent 'hodgepodge' eclecticism via clear case formulation* (verified via 10-item post-reading MCQ).
+  - **Part 12: Integrating pharmacotherapy collaboration with counseling**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Integrating pharmacotherapy collaboration with counseling; Empirical evidence, operationalization, and real-world application of Integrating pharmacotherapy collaboration with counseling
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Integrating pharmacotherapy collaboration with counseling* (verified via 10-item post-reading MCQ).
+  - **Part 13: Adapting manualized treatments with fidelity and clinical flexibility**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Adapting manualized treatments with fidelity and clinical flexibility; Empirical evidence, operationalization, and real-world application of Adapting manualized treatments with fidelity and clinical flexibility
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Adapting manualized treatments with fidelity and clinical flexibility* (verified via 10-item post-reading MCQ).
+  - **Part 14: Evaluating personal theoretical orientation fit as a developing counselor**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Evaluating personal theoretical orientation fit as a developing counselor; Empirical evidence, operationalization, and real-world application of Evaluating personal theoretical orientation fit as a developing counselor
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evaluating personal theoretical orientation fit as a developing counselor* (verified via 10-item post-reading MCQ).
+  - **Part 15: Outcome-informed integrative practice using routine feedback**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Outcome-informed integrative practice using routine feedback; Empirical evidence, operationalization, and real-world application of Outcome-informed integrative practice using routine feedback
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Outcome-informed integrative practice using routine feedback* (verified via 10-item post-reading MCQ).
+  - **Part 16: Critiques of over-manualization vs unanchored intuition**
+    - *Topics:* Conceptual definition and assumptions of Critiques of over-manualization; Conceptual definition and assumptions of unanchored intuition; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Critiques of over-manualization; Core mechanisms of unanchored intuition; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Critiques of over-manualization vs unanchored intuition* (verified via 10-item post-reading MCQ).
+  - **Part 17: Drafting an integrative personal philosophy of counseling**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Drafting an integrative personal philosophy of counseling; Empirical evidence, operationalization, and real-world application of Drafting an integrative personal philosophy of counseling
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Drafting an integrative personal philosophy of counseling* (verified via 10-item post-reading MCQ).
+
+### Unit 11: Multicultural Counseling Competence and Social Justice
+- **Stage & Progression:** Stage 3 (Multicultural Competence, Career Counseling, and Group Work — Intermediate / Technical Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Multicultural Counseling Competence and Social Justice* within Counseling Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 10 and mastery of earlier Stage 2–3 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Multicultural Counseling Competence and Social Justice* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world counseling psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 10 (where applicable). Feeds directly into Unit 12.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Sue et al. tripartite model: awareness, knowledge, skills (+ action)**
+    - *Topics:* Sue et al. tripartite model; Applied & methodological implications of sue et al. tripartite model
+    - *Subtopics:* awareness; knowledge; skills (+ action)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sue et al. tripartite model: awareness, knowledge, skills (+ action)* (verified via 10-item post-reading MCQ).
+  - **Part 02: Cultural humility (Tervalon & Murray-Garcia) vs static 'competence' checklists**
+    - *Topics:* Conceptual definition and assumptions of Cultural humility (Tervalon & Murray-Garcia); Conceptual definition and assumptions of static 'competence' checklists; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Cultural humility (Tervalon & Murray-Garcia); Core mechanisms of static 'competence' checklists; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cultural humility (Tervalon & Murray-Garcia) vs static 'competence' checklists* (verified via 10-item post-reading MCQ).
+  - **Part 03: ADDRESSING framework (Hays) for intersectional identity assessment**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of ADDRESSING framework (Hays) for intersectional identity assessment; Empirical evidence, operationalization, and real-world application of ADDRESSING framework (Hays) for intersectional identity assessment
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *ADDRESSING framework (Hays) for intersectional identity assessment* (verified via 10-item post-reading MCQ).
+  - **Part 04: Racial and ethnic identity development models (Cross, Helms)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Racial and ethnic identity development models (Cross, Helms); Empirical evidence, operationalization, and real-world application of Racial and ethnic identity development models (Cross, Helms)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Racial and ethnic identity development models (Cross, Helms)* (verified via 10-item post-reading MCQ).
+  - **Part 05: Acculturation strategies (Berry): integration, assimilation, separation, marginalization**
+    - *Topics:* Acculturation strategies (Berry); Applied & methodological implications of acculturation strategies (berry)
+    - *Subtopics:* integration; assimilation; separation; marginalization
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Acculturation strategies (Berry): integration, assimilation, separation, marginalization* (verified via 10-item post-reading MCQ).
+  - **Part 06: Minority stress, microaggressions, and racial trauma assessment**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Minority stress, microaggressions, and racial trauma assessment; Empirical evidence, operationalization, and real-world application of Minority stress, microaggressions, and racial trauma assessment
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Minority stress, microaggressions, and racial trauma assessment* (verified via 10-item post-reading MCQ).
+  - **Part 07: LGBTQ+ affirmative counseling: identity development and family rejection**
+    - *Topics:* LGBTQ+ affirmative counseling; Applied & methodological implications of lgbtq+ affirmative counseling
+    - *Subtopics:* identity development; family rejection
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *LGBTQ+ affirmative counseling: identity development and family rejection* (verified via 10-item post-reading MCQ).
+  - **Part 08: Transgender and non-binary affirmative care (WPATH standards, depathologizing)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Transgender and non-binary affirmative care (WPATH standards, depathologizing); Empirical evidence, operationalization, and real-world application of Transgender and non-binary affirmative care (WPATH standards, depathologizing)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Transgender and non-binary affirmative care (WPATH standards, depathologizing)* (verified via 10-item post-reading MCQ).
+  - **Part 09: Disability-affirmative counseling: medical vs social model of disability**
+    - *Topics:* Disability-affirmative counseling; Applied & methodological implications of disability-affirmative counseling
+    - *Subtopics:* medical; social model of disability
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Disability-affirmative counseling: medical vs social model of disability* (verified via 10-item post-reading MCQ).
+  - **Part 10: Neurodiversity-affirming adaptations for autistic and ADHD clients**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Neurodiversity-affirming adaptations for autistic and ADHD clients; Empirical evidence, operationalization, and real-world application of Neurodiversity-affirming adaptations for autistic and ADHD clients
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Neurodiversity-affirming adaptations for autistic and ADHD clients* (verified via 10-item post-reading MCQ).
+  - **Part 11: Social class, poverty stress, and classism in counseling access**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Social class, poverty stress, and classism in counseling access; Empirical evidence, operationalization, and real-world application of Social class, poverty stress, and classism in counseling access
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Social class, poverty stress, and classism in counseling access* (verified via 10-item post-reading MCQ).
+  - **Part 12: Religious and spiritual diversity: ethical integration and avoiding proselytizing**
+    - *Topics:* Religious and spiritual diversity; Applied & methodological implications of religious and spiritual diversity
+    - *Subtopics:* ethical integration; avoiding proselytizing
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Religious and spiritual diversity: ethical integration and avoiding proselytizing* (verified via 10-item post-reading MCQ).
+  - **Part 13: Culturally adapted counseling in South Asian, collectivist, and family-centric contexts**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Culturally adapted counseling in South Asian, collectivist, and family-centric contexts; Empirical evidence, operationalization, and real-world application of Culturally adapted counseling in South Asian, collectivist, and family-centric contexts
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Culturally adapted counseling in South Asian, collectivist, and family-centric contexts* (verified via 10-item post-reading MCQ).
+  - **Part 14: Broaching cultural differences proactively and non-defensively**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Broaching cultural differences proactively and non-defensively; Empirical evidence, operationalization, and real-world application of Broaching cultural differences proactively and non-defensively
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Broaching cultural differences proactively and non-defensively* (verified via 10-item post-reading MCQ).
+  - **Part 15: Counseling advocacy competencies (ACA): client, school/community, public arena**
+    - *Topics:* Counseling advocacy competencies (ACA); Applied & methodological implications of counseling advocacy competencies (aca)
+    - *Subtopics:* client; school/community; public arena
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Counseling advocacy competencies (ACA): client, school/community, public arena* (verified via 10-item post-reading MCQ).
+  - **Part 16: Evaluating cultural bias in standardized psychological assessments**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Evaluating cultural bias in standardized psychological assessments; Empirical evidence, operationalization, and real-world application of Evaluating cultural bias in standardized psychological assessments
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evaluating cultural bias in standardized psychological assessments* (verified via 10-item post-reading MCQ).
+  - **Part 17: Ongoing self-examination of implicit bias and privilege**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ongoing self-examination of implicit bias and privilege; Empirical evidence, operationalization, and real-world application of Ongoing self-examination of implicit bias and privilege
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ongoing self-examination of implicit bias and privilege* (verified via 10-item post-reading MCQ).
+
+### Unit 12: Career Counseling, Vocational Psychology, and Work Adjustment
+- **Stage & Progression:** Stage 3 (Multicultural Competence, Career Counseling, and Group Work — Intermediate / Technical Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Career Counseling, Vocational Psychology, and Work Adjustment* within Counseling Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 11 and mastery of earlier Stage 2–3 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Career Counseling, Vocational Psychology, and Work Adjustment* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world counseling psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 11 (where applicable). Feeds directly into Unit 13.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Trait-and-factor foundations (Parsons) and Holland's RIASEC hexagonal model**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Trait-and-factor foundations (Parsons) and Holland's RIASEC hexagonal model; Empirical evidence, operationalization, and real-world application of Trait-and-factor foundations (Parsons) and Holland's RIASEC hexagonal model
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Trait-and-factor foundations (Parsons) and Holland's RIASEC hexagonal model* (verified via 10-item post-reading MCQ).
+  - **Part 02: Congruence, differentiation, and consistency in Holland codes**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Congruence, differentiation, and consistency in Holland codes; Empirical evidence, operationalization, and real-world application of Congruence, differentiation, and consistency in Holland codes
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Congruence, differentiation, and consistency in Holland codes* (verified via 10-item post-reading MCQ).
+  - **Part 03: Donald Super's Life-Span, Life-Space career development theory**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Donald Super's Life-Span, Life-Space career development theory; Empirical evidence, operationalization, and real-world application of Donald Super's Life-Span, Life-Space career development theory
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Donald Super's Life-Span, Life-Space career development theory* (verified via 10-item post-reading MCQ).
+  - **Part 04: Career maturity, adaptability, and life rainbow roles**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Career maturity, adaptability, and life rainbow roles; Empirical evidence, operationalization, and real-world application of Career maturity, adaptability, and life rainbow roles
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Career maturity, adaptability, and life rainbow roles* (verified via 10-item post-reading MCQ).
+  - **Part 05: Gottfredson's Theory of Circumscription and Compromise**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Gottfredson's Theory of Circumscription and Compromise; Empirical evidence, operationalization, and real-world application of Gottfredson's Theory of Circumscription and Compromise
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Gottfredson's Theory of Circumscription and Compromise* (verified via 10-item post-reading MCQ).
+  - **Part 06: Social Cognitive Career Theory (SCCT, Lent, Brown, Hackett)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Social Cognitive Career Theory (SCCT, Lent, Brown, Hackett); Empirical evidence, operationalization, and real-world application of Social Cognitive Career Theory (SCCT, Lent, Brown, Hackett)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Social Cognitive Career Theory (SCCT, Lent, Brown, Hackett)* (verified via 10-item post-reading MCQ).
+  - **Part 07: Savickas's Career Construction Theory and Life Design interviews**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Savickas's Career Construction Theory and Life Design interviews; Empirical evidence, operationalization, and real-world application of Savickas's Career Construction Theory and Life Design interviews
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Savickas's Career Construction Theory and Life Design interviews* (verified via 10-item post-reading MCQ).
+  - **Part 08: Psychology of Working Theory (Duffy & Blustein): decent work and constraints**
+    - *Topics:* Psychology of Working Theory (Duffy & Blustein); Applied & methodological implications of psychology of working theory (duffy & blustein)
+    - *Subtopics:* decent work; constraints
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Psychology of Working Theory (Duffy & Blustein): decent work and constraints* (verified via 10-item post-reading MCQ).
+  - **Part 09: Career assessment tools: Strong Interest Inventory, SDS, O*NET**
+    - *Topics:* Career assessment tools; Applied & methodological implications of career assessment tools
+    - *Subtopics:* Strong Interest Inventory; SDS; O*NET
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Career assessment tools: Strong Interest Inventory, SDS, O*NET* (verified via 10-item post-reading MCQ).
+  - **Part 10: Values clarification, transferable skills, and narrative career counseling**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Values clarification, transferable skills, and narrative career counseling; Empirical evidence, operationalization, and real-world application of Values clarification, transferable skills, and narrative career counseling
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Values clarification, transferable skills, and narrative career counseling* (verified via 10-item post-reading MCQ).
+  - **Part 11: Addressing career indecision, anxiety, and imposter feelings**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Addressing career indecision, anxiety, and imposter feelings; Empirical evidence, operationalization, and real-world application of Addressing career indecision, anxiety, and imposter feelings
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Addressing career indecision, anxiety, and imposter feelings* (verified via 10-item post-reading MCQ).
+  - **Part 12: Unemployment, job loss grief, and mid-career transitions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Unemployment, job loss grief, and mid-career transitions; Empirical evidence, operationalization, and real-world application of Unemployment, job loss grief, and mid-career transitions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Unemployment, job loss grief, and mid-career transitions* (verified via 10-item post-reading MCQ).
+  - **Part 13: Work-family interface, dual-career couples, and caregiving**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Work-family interface, dual-career couples, and caregiving; Empirical evidence, operationalization, and real-world application of Work-family interface, dual-career couples, and caregiving
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Work-family interface, dual-career couples, and caregiving* (verified via 10-item post-reading MCQ).
+  - **Part 14: Navigating workplace discrimination, glass ceilings, and neurodivergence**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Navigating workplace discrimination, glass ceilings, and neurodivergence; Empirical evidence, operationalization, and real-world application of Navigating workplace discrimination, glass ceilings, and neurodivergence
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Navigating workplace discrimination, glass ceilings, and neurodivergence* (verified via 10-item post-reading MCQ).
+  - **Part 15: AI disruption, gig economy precarity, and lifelong reskilling counseling**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of AI disruption, gig economy precarity, and lifelong reskilling counseling; Empirical evidence, operationalization, and real-world application of AI disruption, gig economy precarity, and lifelong reskilling counseling
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *AI disruption, gig economy precarity, and lifelong reskilling counseling* (verified via 10-item post-reading MCQ).
+  - **Part 16: Integrating mental health counseling with career counseling**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Integrating mental health counseling with career counseling; Empirical evidence, operationalization, and real-world application of Integrating mental health counseling with career counseling
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Integrating mental health counseling with career counseling* (verified via 10-item post-reading MCQ).
+  - **Part 17: Conducting a structured 3-session career counseling intake and plan**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Conducting a structured 3-session career counseling intake and plan; Empirical evidence, operationalization, and real-world application of Conducting a structured 3-session career counseling intake and plan
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Conducting a structured 3-session career counseling intake and plan* (verified via 10-item post-reading MCQ).
+
+### Unit 13: Group Counseling Theory, Dynamics, and Facilitation
+- **Stage & Progression:** Stage 3 (Multicultural Competence, Career Counseling, and Group Work — Intermediate / Technical Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Group Counseling Theory, Dynamics, and Facilitation* within Counseling Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 12 and mastery of earlier Stage 2–3 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Group Counseling Theory, Dynamics, and Facilitation* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world counseling psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 12 (where applicable). Feeds directly into Unit 14.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Types of groups: psychoeducational, counseling, psychotherapy, task/support**
+    - *Topics:* Types of groups; Applied & methodological implications of types of groups
+    - *Subtopics:* psychoeducational; counseling; psychotherapy; task/support
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Types of groups: psychoeducational, counseling, psychotherapy, task/support* (verified via 10-item post-reading MCQ).
+  - **Part 02: Yalom's eleven therapeutic factors (universality, altruism, cohesion, interpersonal learning)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Yalom's eleven therapeutic factors (universality, altruism, cohesion, interpersonal learning); Empirical evidence, operationalization, and real-world application of Yalom's eleven therapeutic factors (universality, altruism, cohesion, interpersonal learning)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Yalom's eleven therapeutic factors (universality, altruism, cohesion, interpersonal learning)* (verified via 10-item post-reading MCQ).
+  - **Part 03: Group developmental stages: forming, storming, norming, performing, adjourning**
+    - *Topics:* Group developmental stages; Applied & methodological implications of group developmental stages
+    - *Subtopics:* forming; storming; norming; performing; adjourning
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Group developmental stages: forming, storming, norming, performing, adjourning* (verified via 10-item post-reading MCQ).
+  - **Part 04: Pre-group screening, selection criteria, and informed consent**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Pre-group screening, selection criteria, and informed consent; Empirical evidence, operationalization, and real-world application of Pre-group screening, selection criteria, and informed consent
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Pre-group screening, selection criteria, and informed consent* (verified via 10-item post-reading MCQ).
+  - **Part 05: Preparing members and establishing group norms and confidentiality limits**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Preparing members and establishing group norms and confidentiality limits; Empirical evidence, operationalization, and real-world application of Preparing members and establishing group norms and confidentiality limits
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Preparing members and establishing group norms and confidentiality limits* (verified via 10-item post-reading MCQ).
+  - **Part 06: Co-facilitation benefits, coordination, and modeling healthy disagreement**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Co-facilitation benefits, coordination, and modeling healthy disagreement; Empirical evidence, operationalization, and real-world application of Co-facilitation benefits, coordination, and modeling healthy disagreement
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Co-facilitation benefits, coordination, and modeling healthy disagreement* (verified via 10-item post-reading MCQ).
+  - **Part 07: Here-and-now process illumination vs content-level storytelling**
+    - *Topics:* Conceptual definition and assumptions of Here-and-now process illumination; Conceptual definition and assumptions of content-level storytelling; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Here-and-now process illumination; Core mechanisms of content-level storytelling; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Here-and-now process illumination vs content-level storytelling* (verified via 10-item post-reading MCQ).
+  - **Part 08: Group leadership skills: linking, blocking, drawing out, cutting off**
+    - *Topics:* Group leadership skills; Applied & methodological implications of group leadership skills
+    - *Subtopics:* linking; blocking; drawing out; cutting off
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Group leadership skills: linking, blocking, drawing out, cutting off* (verified via 10-item post-reading MCQ).
+  - **Part 09: Managing challenging group behaviors: monopolizing, rescuing, silence, scapegoating**
+    - *Topics:* Managing challenging group behaviors; Applied & methodological implications of managing challenging group behaviors
+    - *Subtopics:* monopolizing; rescuing; silence; scapegoating
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Managing challenging group behaviors: monopolizing, rescuing, silence, scapegoating* (verified via 10-item post-reading MCQ).
+  - **Part 10: Addressing conflict and subgrouping constructively**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Addressing conflict and subgrouping constructively; Empirical evidence, operationalization, and real-world application of Addressing conflict and subgrouping constructively
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Addressing conflict and subgrouping constructively* (verified via 10-item post-reading MCQ).
+  - **Part 11: Cultural dynamics, privilege, and safety in diverse groups**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cultural dynamics, privilege, and safety in diverse groups; Empirical evidence, operationalization, and real-world application of Cultural dynamics, privilege, and safety in diverse groups
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cultural dynamics, privilege, and safety in diverse groups* (verified via 10-item post-reading MCQ).
+  - **Part 12: Structured groups: CBT, DBT skills, grief, substance recovery, process groups**
+    - *Topics:* Structured groups; Applied & methodological implications of structured groups
+    - *Subtopics:* CBT; DBT skills; grief; substance recovery; process groups
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Structured groups: CBT, DBT skills, grief, substance recovery, process groups* (verified via 10-item post-reading MCQ).
+  - **Part 13: Online and hybrid group counseling logistics and privacy safeguards**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Online and hybrid group counseling logistics and privacy safeguards; Empirical evidence, operationalization, and real-world application of Online and hybrid group counseling logistics and privacy safeguards
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Online and hybrid group counseling logistics and privacy safeguards* (verified via 10-item post-reading MCQ).
+  - **Part 14: Evaluating group cohesion and individual outcome metrics (GQ, OQ-45)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Evaluating group cohesion and individual outcome metrics (GQ, OQ-45); Empirical evidence, operationalization, and real-world application of Evaluating group cohesion and individual outcome metrics (GQ, OQ-45)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evaluating group cohesion and individual outcome metrics (GQ, OQ-45)* (verified via 10-item post-reading MCQ).
+  - **Part 15: Ethical handling of out-of-group contact and accidental disclosures**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ethical handling of out-of-group contact and accidental disclosures; Empirical evidence, operationalization, and real-world application of Ethical handling of out-of-group contact and accidental disclosures
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ethical handling of out-of-group contact and accidental disclosures* (verified via 10-item post-reading MCQ).
+  - **Part 16: Termination rituals and consolidating interpersonal gains in groups**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Termination rituals and consolidating interpersonal gains in groups; Empirical evidence, operationalization, and real-world application of Termination rituals and consolidating interpersonal gains in groups
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Termination rituals and consolidating interpersonal gains in groups* (verified via 10-item post-reading MCQ).
+  - **Part 17: Designing a complete 8-week group counseling curriculum**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Designing a complete 8-week group counseling curriculum; Empirical evidence, operationalization, and real-world application of Designing a complete 8-week group counseling curriculum
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Designing a complete 8-week group counseling curriculum* (verified via 10-item post-reading MCQ).
+
+### Unit 14: Couples, Family, and Systemic Counseling
+- **Stage & Progression:** Stage 3 (Multicultural Competence, Career Counseling, and Group Work — Intermediate / Technical Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Couples, Family, and Systemic Counseling* within Counseling Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 13 and mastery of earlier Stage 2–3 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Couples, Family, and Systemic Counseling* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world counseling psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 13 (where applicable). Feeds directly into Unit 15.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Systemic epistemology: circular causality vs linear blame**
+    - *Topics:* Systemic epistemology; Applied & methodological implications of systemic epistemology
+    - *Subtopics:* circular causality; linear blame
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Systemic epistemology: circular causality vs linear blame* (verified via 10-item post-reading MCQ).
+  - **Part 02: Assessment of couple dynamics: communication, conflict, intimacy, finances**
+    - *Topics:* Assessment of couple dynamics; Applied & methodological implications of assessment of couple dynamics
+    - *Subtopics:* communication; conflict; intimacy; finances
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Assessment of couple dynamics: communication, conflict, intimacy, finances* (verified via 10-item post-reading MCQ).
+  - **Part 03: Gottman Method Couples Therapy: Four Horsemen and antidotes**
+    - *Topics:* Gottman Method Couples Therapy; Applied & methodological implications of gottman method couples therapy
+    - *Subtopics:* Four Horsemen; antidotes
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Gottman Method Couples Therapy: Four Horsemen and antidotes* (verified via 10-item post-reading MCQ).
+  - **Part 04: Sound Relationship House: love maps, fondness, turning toward, shared meaning**
+    - *Topics:* Sound Relationship House; Applied & methodological implications of sound relationship house
+    - *Subtopics:* love maps; fondness; turning toward; shared meaning
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sound Relationship House: love maps, fondness, turning toward, shared meaning* (verified via 10-item post-reading MCQ).
+  - **Part 05: Emotionally Focused Therapy (EFT) for Couples (Johnson): attachment cycles**
+    - *Topics:* Emotionally Focused Therapy (EFT) for Couples (Johnson); Applied & methodological implications of emotionally focused therapy (eft) for couples (johnson)
+    - *Subtopics:* attachment cycles; Empirical evidence and boundary conditions of emotionally focused therapy (eft) for couples (johnson)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Emotionally Focused Therapy (EFT) for Couples (Johnson): attachment cycles* (verified via 10-item post-reading MCQ).
+  - **Part 06: De-escalation, restructuring attachment bonds (withdrawer re-engagement), consolidation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of De-escalation, restructuring attachment bonds (withdrawer re-engagement), consolidation; Empirical evidence, operationalization, and real-world application of De-escalation, restructuring attachment bonds (withdrawer re-engagement), consolidation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *De-escalation, restructuring attachment bonds (withdrawer re-engagement), consolidation* (verified via 10-item post-reading MCQ).
+  - **Part 07: Behavioral Couples Therapy (IBCT, Jacobson & Christensen): acceptance + change**
+    - *Topics:* Behavioral Couples Therapy (IBCT, Jacobson & Christensen); Applied & methodological implications of behavioral couples therapy (ibct, jacobson & christensen)
+    - *Subtopics:* acceptance + change; Empirical evidence and boundary conditions of behavioral couples therapy (ibct, jacobson & christensen)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Behavioral Couples Therapy (IBCT, Jacobson & Christensen): acceptance + change* (verified via 10-item post-reading MCQ).
+  - **Part 08: Infidelity recovery: crisis stabilization, transparency, meaning, rebuilding**
+    - *Topics:* Infidelity recovery; Applied & methodological implications of infidelity recovery
+    - *Subtopics:* crisis stabilization; transparency; meaning; rebuilding
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Infidelity recovery: crisis stabilization, transparency, meaning, rebuilding* (verified via 10-item post-reading MCQ).
+  - **Part 09: Intimate partner violence (IPV) screening: why standard conjoint therapy is contraindicated for coercive control**
+    - *Topics:* Intimate partner violence (IPV) screening; Applied & methodological implications of intimate partner violence (ipv) screening
+    - *Subtopics:* why standard conjoint therapy is contraindicated for coercive control; Empirical evidence and boundary conditions of intimate partner violence (ipv) screening
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Intimate partner violence (IPV) screening: why standard conjoint therapy is contraindicated for coercive control* (verified via 10-item post-reading MCQ).
+  - **Part 10: Parenting alliances, blended families, and co-parenting after divorce**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Parenting alliances, blended families, and co-parenting after divorce; Empirical evidence, operationalization, and real-world application of Parenting alliances, blended families, and co-parenting after divorce
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Parenting alliances, blended families, and co-parenting after divorce* (verified via 10-item post-reading MCQ).
+  - **Part 11: Multigenerational family patterns and Bowenian differentiation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Multigenerational family patterns and Bowenian differentiation; Empirical evidence, operationalization, and real-world application of Multigenerational family patterns and Bowenian differentiation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Multigenerational family patterns and Bowenian differentiation* (verified via 10-item post-reading MCQ).
+  - **Part 12: Culturally diverse family structures (joint families, filial piety, elders)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Culturally diverse family structures (joint families, filial piety, elders); Empirical evidence, operationalization, and real-world application of Culturally diverse family structures (joint families, filial piety, elders)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Culturally diverse family structures (joint families, filial piety, elders)* (verified via 10-item post-reading MCQ).
+  - **Part 13: Working with parent-adolescent conflict and individuation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Working with parent-adolescent conflict and individuation; Empirical evidence, operationalization, and real-world application of Working with parent-adolescent conflict and individuation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Working with parent-adolescent conflict and individuation* (verified via 10-item post-reading MCQ).
+  - **Part 14: Handling secrets, triangulation, and uneven motivation in couples**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Handling secrets, triangulation, and uneven motivation in couples; Empirical evidence, operationalization, and real-world application of Handling secrets, triangulation, and uneven motivation in couples
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Handling secrets, triangulation, and uneven motivation in couples* (verified via 10-item post-reading MCQ).
+  - **Part 15: Discernment counseling for mixed-agenda couples**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Discernment counseling for mixed-agenda couples; Empirical evidence, operationalization, and real-world application of Discernment counseling for mixed-agenda couples
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Discernment counseling for mixed-agenda couples* (verified via 10-item post-reading MCQ).
+  - **Part 16: Evaluating couples and family therapy outcomes**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Evaluating couples and family therapy outcomes; Empirical evidence, operationalization, and real-world application of Evaluating couples and family therapy outcomes
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evaluating couples and family therapy outcomes* (verified via 10-item post-reading MCQ).
+  - **Part 17: Case formulation of a distressed couple's pursuer-distancer cycle**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Case formulation of a distressed couple's pursuer-distancer cycle; Empirical evidence, operationalization, and real-world application of Case formulation of a distressed couple's pursuer-distancer cycle
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Case formulation of a distressed couple's pursuer-distancer cycle* (verified via 10-item post-reading MCQ).
+
+### Unit 15: Crisis Intervention, Trauma, and Grief Counseling
+- **Stage & Progression:** Stage 3 (Multicultural Competence, Career Counseling, and Group Work — Intermediate / Technical Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Crisis Intervention, Trauma, and Grief Counseling* within Counseling Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 14 and mastery of earlier Stage 2–3 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Crisis Intervention, Trauma, and Grief Counseling* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world counseling psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 14 (where applicable). Feeds directly into Unit 16.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Distinguishing stress, crisis, emergency, and psychological trauma**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Distinguishing stress, crisis, emergency, and psychological trauma; Empirical evidence, operationalization, and real-world application of Distinguishing stress, crisis, emergency, and psychological trauma
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Distinguishing stress, crisis, emergency, and psychological trauma* (verified via 10-item post-reading MCQ).
+  - **Part 02: Roberts's Seven-Stage Crisis Intervention Model**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Roberts's Seven-Stage Crisis Intervention Model; Empirical evidence, operationalization, and real-world application of Roberts's Seven-Stage Crisis Intervention Model
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Roberts's Seven-Stage Crisis Intervention Model* (verified via 10-item post-reading MCQ).
+  - **Part 03: Psychological First Aid (PFA) for acute disasters and community trauma**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Psychological First Aid (PFA) for acute disasters and community trauma; Empirical evidence, operationalization, and real-world application of Psychological First Aid (PFA) for acute disasters and community trauma
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Psychological First Aid (PFA) for acute disasters and community trauma* (verified via 10-item post-reading MCQ).
+  - **Part 04: Debriefing cautions: why mandatory CISD can worsen PTSD**
+    - *Topics:* Debriefing cautions; Applied & methodological implications of debriefing cautions
+    - *Subtopics:* why mandatory CISD can worsen PTSD; Empirical evidence and boundary conditions of debriefing cautions
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Debriefing cautions: why mandatory CISD can worsen PTSD* (verified via 10-item post-reading MCQ).
+  - **Part 05: Suicide risk assessment, lethal means counseling, and collaborative safety planning**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Suicide risk assessment, lethal means counseling, and collaborative safety planning; Empirical evidence, operationalization, and real-world application of Suicide risk assessment, lethal means counseling, and collaborative safety planning
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Suicide risk assessment, lethal means counseling, and collaborative safety planning* (verified via 10-item post-reading MCQ).
+  - **Part 06: Non-suicidal self-injury (NSSI) functional assessment and DBT/emotion skills**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Non-suicidal self-injury (NSSI) functional assessment and DBT/emotion skills; Empirical evidence, operationalization, and real-world application of Non-suicidal self-injury (NSSI) functional assessment and DBT/emotion skills
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Non-suicidal self-injury (NSSI) functional assessment and DBT/emotion skills* (verified via 10-item post-reading MCQ).
+  - **Part 07: Judith Herman's three-phase trauma recovery: safety, remembrance/mourning, reconnection**
+    - *Topics:* Judith Herman's three-phase trauma recovery; Applied & methodological implications of judith herman's three-phase trauma recovery
+    - *Subtopics:* safety; remembrance/mourning; reconnection
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Judith Herman's three-phase trauma recovery: safety, remembrance/mourning, reconnection* (verified via 10-item post-reading MCQ).
+  - **Part 08: Trauma-informed care principles: safety, trustworthiness, choice, collaboration, empowerment**
+    - *Topics:* Trauma-informed care principles; Applied & methodological implications of trauma-informed care principles
+    - *Subtopics:* safety; trustworthiness; choice; collaboration; empowerment
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Trauma-informed care principles: safety, trustworthiness, choice, collaboration, empowerment* (verified via 10-item post-reading MCQ).
+  - **Part 09: Evidence-based trauma therapies: CPT, Prolonged Exposure, EMDR, TF-CBT**
+    - *Topics:* Evidence-based trauma therapies; Applied & methodological implications of evidence-based trauma therapies
+    - *Subtopics:* CPT; Prolonged Exposure; EMDR; TF-CBT
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evidence-based trauma therapies: CPT, Prolonged Exposure, EMDR, TF-CBT* (verified via 10-item post-reading MCQ).
+  - **Part 10: Stabilization, grounding, and window-of-tolerance regulation skills**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Stabilization, grounding, and window-of-tolerance regulation skills; Empirical evidence, operationalization, and real-world application of Stabilization, grounding, and window-of-tolerance regulation skills
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Stabilization, grounding, and window-of-tolerance regulation skills* (verified via 10-item post-reading MCQ).
+  - **Part 11: Sexual assault, domestic violence, and campus crisis response**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Sexual assault, domestic violence, and campus crisis response; Empirical evidence, operationalization, and real-world application of Sexual assault, domestic violence, and campus crisis response
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sexual assault, domestic violence, and campus crisis response* (verified via 10-item post-reading MCQ).
+  - **Part 12: Worden's Four Tasks of Mourning and Dual Process bereavement model**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Worden's Four Tasks of Mourning and Dual Process bereavement model; Empirical evidence, operationalization, and real-world application of Worden's Four Tasks of Mourning and Dual Process bereavement model
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Worden's Four Tasks of Mourning and Dual Process bereavement model* (verified via 10-item post-reading MCQ).
+  - **Part 13: Differentiating normative grief, depression, and Prolonged Grief Disorder**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Differentiating normative grief, depression, and Prolonged Grief Disorder; Empirical evidence, operationalization, and real-world application of Differentiating normative grief, depression, and Prolonged Grief Disorder
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Differentiating normative grief, depression, and Prolonged Grief Disorder* (verified via 10-item post-reading MCQ).
+  - **Part 14: Supporting disenfranchised grief (pet loss, miscarriage, stigmatized death)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Supporting disenfranchised grief (pet loss, miscarriage, stigmatized death); Empirical evidence, operationalization, and real-world application of Supporting disenfranchised grief (pet loss, miscarriage, stigmatized death)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Supporting disenfranchised grief (pet loss, miscarriage, stigmatized death)* (verified via 10-item post-reading MCQ).
+  - **Part 15: Vicarious traumatization, secondary traumatic stress, and compassion fatigue**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Vicarious traumatization, secondary traumatic stress, and compassion fatigue; Empirical evidence, operationalization, and real-world application of Vicarious traumatization, secondary traumatic stress, and compassion fatigue
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Vicarious traumatization, secondary traumatic stress, and compassion fatigue* (verified via 10-item post-reading MCQ).
+  - **Part 16: Organizational peer support and debriefing for counselors post-crisis**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Organizational peer support and debriefing for counselors post-crisis; Empirical evidence, operationalization, and real-world application of Organizational peer support and debriefing for counselors post-crisis
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Organizational peer support and debriefing for counselors post-crisis* (verified via 10-item post-reading MCQ).
+  - **Part 17: Legal and documentation standards in high-risk crisis cases**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Legal and documentation standards in high-risk crisis cases; Empirical evidence, operationalization, and real-world application of Legal and documentation standards in high-risk crisis cases
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Legal and documentation standards in high-risk crisis cases* (verified via 10-item post-reading MCQ).
+
+### Unit 16: Psychological Testing and Assessment in Counseling
+- **Stage & Progression:** Stage 4 (Assessment in Counseling, Lifespan Specialties, and Supervision — Intermediate to advanced / Advanced Knowledge)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Psychological Testing and Assessment in Counseling* within Counseling Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 15 and mastery of earlier Stage 3–4 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Psychological Testing and Assessment in Counseling* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world counseling psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 15 (where applicable). Feeds directly into Unit 17.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Role of standardized assessment as an adjunct to counseling dialogue**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Role of standardized assessment as an adjunct to counseling dialogue; Empirical evidence, operationalization, and real-world application of Role of standardized assessment as an adjunct to counseling dialogue
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Role of standardized assessment as an adjunct to counseling dialogue* (verified via 10-item post-reading MCQ).
+  - **Part 02: Selecting reliable, valid, and culturally fair instruments**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Selecting reliable, valid, and culturally fair instruments; Empirical evidence, operationalization, and real-world application of Selecting reliable, valid, and culturally fair instruments
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Selecting reliable, valid, and culturally fair instruments* (verified via 10-item post-reading MCQ).
+  - **Part 03: Interpreting percentiles, T-scores, stanines, and confidence bands**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Interpreting percentiles, T-scores, stanines, and confidence bands; Empirical evidence, operationalization, and real-world application of Interpreting percentiles, T-scores, stanines, and confidence bands
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Interpreting percentiles, T-scores, stanines, and confidence bands* (verified via 10-item post-reading MCQ).
+  - **Part 04: Personality inventories in counseling: NEO-PI-3, MMPI-3, PAI**
+    - *Topics:* Personality inventories in counseling; Applied & methodological implications of personality inventories in counseling
+    - *Subtopics:* NEO-PI-3; MMPI-3; PAI
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Personality inventories in counseling: NEO-PI-3, MMPI-3, PAI* (verified via 10-item post-reading MCQ).
+  - **Part 05: Symptom and outcome measures: BDI-II, BAI, PHQ-9, OQ-45, CORE-10**
+    - *Topics:* Symptom and outcome measures; Applied & methodological implications of symptom and outcome measures
+    - *Subtopics:* BDI-II; BAI; PHQ-9; OQ-45; CORE-10
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Symptom and outcome measures: BDI-II, BAI, PHQ-9, OQ-45, CORE-10* (verified via 10-item post-reading MCQ).
+  - **Part 06: Vocational interest, values, and aptitude batteries**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Vocational interest, values, and aptitude batteries; Empirical evidence, operationalization, and real-world application of Vocational interest, values, and aptitude batteries
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Vocational interest, values, and aptitude batteries* (verified via 10-item post-reading MCQ).
+  - **Part 07: Collaborative and Therapeutic Assessment (Finn) turning testing into intervention**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Collaborative and Therapeutic Assessment (Finn) turning testing into intervention; Empirical evidence, operationalization, and real-world application of Collaborative and Therapeutic Assessment (Finn) turning testing into intervention
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Collaborative and Therapeutic Assessment (Finn) turning testing into intervention* (verified via 10-item post-reading MCQ).
+  - **Part 08: Feedback sessions: collaborative verification, narrative framing, avoiding jargon**
+    - *Topics:* Feedback sessions; Applied & methodological implications of feedback sessions
+    - *Subtopics:* collaborative verification; narrative framing; avoiding jargon
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Feedback sessions: collaborative verification, narrative framing, avoiding jargon* (verified via 10-item post-reading MCQ).
+  - **Part 09: Computer-based test interpretations (CBTI) strengths and clinical perils**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Computer-based test interpretations (CBTI) strengths and clinical perils; Empirical evidence, operationalization, and real-world application of Computer-based test interpretations (CBTI) strengths and clinical perils
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Computer-based test interpretations (CBTI) strengths and clinical perils* (verified via 10-item post-reading MCQ).
+  - **Part 10: Test security, copyright, and user qualification levels (A, B, C)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Test security, copyright, and user qualification levels (A, B, C); Empirical evidence, operationalization, and real-world application of Test security, copyright, and user qualification levels (A, B, C)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Test security, copyright, and user qualification levels (A, B, C)* (verified via 10-item post-reading MCQ).
+  - **Part 11: Assessing cognitive screening (MoCA, MMSE) and referring for neuropsych**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Assessing cognitive screening (MoCA, MMSE) and referring for neuropsych; Empirical evidence, operationalization, and real-world application of Assessing cognitive screening (MoCA, MMSE) and referring for neuropsych
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Assessing cognitive screening (MoCA, MMSE) and referring for neuropsych* (verified via 10-item post-reading MCQ).
+  - **Part 12: Detecting response styles: malingering, defensiveness, acquiescence**
+    - *Topics:* Detecting response styles; Applied & methodological implications of detecting response styles
+    - *Subtopics:* malingering; defensiveness; acquiescence
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Detecting response styles: malingering, defensiveness, acquiescence* (verified via 10-item post-reading MCQ).
+  - **Part 13: Evaluating cultural, linguistic, and educational bias in test norms**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Evaluating cultural, linguistic, and educational bias in test norms; Empirical evidence, operationalization, and real-world application of Evaluating cultural, linguistic, and educational bias in test norms
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evaluating cultural, linguistic, and educational bias in test norms* (verified via 10-item post-reading MCQ).
+  - **Part 14: Communicating assessment results clearly to clients, parents, and schools**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Communicating assessment results clearly to clients, parents, and schools; Empirical evidence, operationalization, and real-world application of Communicating assessment results clearly to clients, parents, and schools
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Communicating assessment results clearly to clients, parents, and schools* (verified via 10-item post-reading MCQ).
+  - **Part 15: Integrating qualitative tools (lifelines, card sorts, genograms) with quantitative**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Integrating qualitative tools (lifelines, card sorts, genograms) with quantitative; Empirical evidence, operationalization, and real-world application of Integrating qualitative tools (lifelines, card sorts, genograms) with quantitative
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Integrating qualitative tools (lifelines, card sorts, genograms) with quantitative* (verified via 10-item post-reading MCQ).
+  - **Part 16: Ethical prohibitions against diagnosing solely from a single screening score**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ethical prohibitions against diagnosing solely from a single screening score; Empirical evidence, operationalization, and real-world application of Ethical prohibitions against diagnosing solely from a single screening score
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ethical prohibitions against diagnosing solely from a single screening score* (verified via 10-item post-reading MCQ).
+  - **Part 17: Writing clear, jargon-free integrative assessment reports**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Writing clear, jargon-free integrative assessment reports; Empirical evidence, operationalization, and real-world application of Writing clear, jargon-free integrative assessment reports
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Writing clear, jargon-free integrative assessment reports* (verified via 10-item post-reading MCQ).
+
+### Unit 17: Counseling Children, Adolescents, and College Students
+- **Stage & Progression:** Stage 4 (Assessment in Counseling, Lifespan Specialties, and Supervision — Intermediate to advanced / Advanced Knowledge)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Counseling Children, Adolescents, and College Students* within Counseling Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 16 and mastery of earlier Stage 3–4 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Counseling Children, Adolescents, and College Students* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world counseling psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 16 (where applicable). Feeds directly into Unit 18.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Developmental tailoring of counseling across childhood and adolescence**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Developmental tailoring of counseling across childhood and adolescence; Empirical evidence, operationalization, and real-world application of Developmental tailoring of counseling across childhood and adolescence
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Developmental tailoring of counseling across childhood and adolescence* (verified via 10-item post-reading MCQ).
+  - **Part 02: Child-Centered Play Therapy (Axline, Landreth): toys as words, play as language**
+    - *Topics:* Child-Centered Play Therapy (Axline, Landreth); Applied & methodological implications of child-centered play therapy (axline, landreth)
+    - *Subtopics:* toys as words; play as language
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Child-Centered Play Therapy (Axline, Landreth): toys as words, play as language* (verified via 10-item post-reading MCQ).
+  - **Part 03: Directive vs non-directive play therapy and sandtray techniques**
+    - *Topics:* Conceptual definition and assumptions of Directive; Conceptual definition and assumptions of non-directive play therapy and sandtray techniques; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Directive; Core mechanisms of non-directive play therapy and sandtray techniques; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Directive vs non-directive play therapy and sandtray techniques* (verified via 10-item post-reading MCQ).
+  - **Part 04: Filial therapy and parent-child interaction coaching**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Filial therapy and parent-child interaction coaching; Empirical evidence, operationalization, and real-world application of Filial therapy and parent-child interaction coaching
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Filial therapy and parent-child interaction coaching* (verified via 10-item post-reading MCQ).
+  - **Part 05: Engaging reluctant adolescents: autonomy, transparency, non-judgmental stance**
+    - *Topics:* Engaging reluctant adolescents; Applied & methodological implications of engaging reluctant adolescents
+    - *Subtopics:* autonomy; transparency; non-judgmental stance
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Engaging reluctant adolescents: autonomy, transparency, non-judgmental stance* (verified via 10-item post-reading MCQ).
+  - **Part 06: School counseling (ASCA National Model): academic, career, social-emotional**
+    - *Topics:* School counseling (ASCA National Model); Applied & methodological implications of school counseling (asca national model)
+    - *Subtopics:* academic; career; social-emotional
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *School counseling (ASCA National Model): academic, career, social-emotional* (verified via 10-item post-reading MCQ).
+  - **Part 07: MTSS / RTI tiered interventions in schools**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of MTSS / RTI tiered interventions in schools; Empirical evidence, operationalization, and real-world application of MTSS / RTI tiered interventions in schools
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *MTSS / RTI tiered interventions in schools* (verified via 10-item post-reading MCQ).
+  - **Part 08: Addressing school refusal, bullying, exam anxiety, and perfectionism**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Addressing school refusal, bullying, exam anxiety, and perfectionism; Empirical evidence, operationalization, and real-world application of Addressing school refusal, bullying, exam anxiety, and perfectionism
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Addressing school refusal, bullying, exam anxiety, and perfectionism* (verified via 10-item post-reading MCQ).
+  - **Part 09: College counseling centers: developmental transitions, homesickness, identity**
+    - *Topics:* College counseling centers; Applied & methodological implications of college counseling centers
+    - *Subtopics:* developmental transitions; homesickness; identity
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *College counseling centers: developmental transitions, homesickness, identity* (verified via 10-item post-reading MCQ).
+  - **Part 10: Stepped care and brief single-session models for high-demand campus centers**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Stepped care and brief single-session models for high-demand campus centers; Empirical evidence, operationalization, and real-world application of Stepped care and brief single-session models for high-demand campus centers
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Stepped care and brief single-session models for high-demand campus centers* (verified via 10-item post-reading MCQ).
+  - **Part 11: Substance use, academic burnout, and sleep dysregulation in emerging adults**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Substance use, academic burnout, and sleep dysregulation in emerging adults; Empirical evidence, operationalization, and real-world application of Substance use, academic burnout, and sleep dysregulation in emerging adults
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Substance use, academic burnout, and sleep dysregulation in emerging adults* (verified via 10-item post-reading MCQ).
+  - **Part 12: Supporting first-generation, international, and marginalized college students**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Supporting first-generation, international, and marginalized college students; Empirical evidence, operationalization, and real-world application of Supporting first-generation, international, and marginalized college students
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Supporting first-generation, international, and marginalized college students* (verified via 10-item post-reading MCQ).
+  - **Part 13: Navigating FERPA/confidentiality with parents and campus threat teams**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Navigating FERPA/confidentiality with parents and campus threat teams; Empirical evidence, operationalization, and real-world application of Navigating FERPA/confidentiality with parents and campus threat teams
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Navigating FERPA/confidentiality with parents and campus threat teams* (verified via 10-item post-reading MCQ).
+  - **Part 14: Working with eating disorders and body image in youth**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Working with eating disorders and body image in youth; Empirical evidence, operationalization, and real-world application of Working with eating disorders and body image in youth
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Working with eating disorders and body image in youth* (verified via 10-item post-reading MCQ).
+  - **Part 15: Transitioning adolescents to adult mental health services**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Transitioning adolescents to adult mental health services; Empirical evidence, operationalization, and real-world application of Transitioning adolescents to adult mental health services
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Transitioning adolescents to adult mental health services* (verified via 10-item post-reading MCQ).
+  - **Part 16: Collaborative consultation with teachers and school psychologists**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Collaborative consultation with teachers and school psychologists; Empirical evidence, operationalization, and real-world application of Collaborative consultation with teachers and school psychologists
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Collaborative consultation with teachers and school psychologists* (verified via 10-item post-reading MCQ).
+  - **Part 17: Evaluating youth counseling outcomes with multi-informant ratings**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Evaluating youth counseling outcomes with multi-informant ratings; Empirical evidence, operationalization, and real-world application of Evaluating youth counseling outcomes with multi-informant ratings
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evaluating youth counseling outcomes with multi-informant ratings* (verified via 10-item post-reading MCQ).
+
+### Unit 18: Counseling Older Adults, Addiction, and Health Contexts
+- **Stage & Progression:** Stage 4 (Assessment in Counseling, Lifespan Specialties, and Supervision — Intermediate to advanced / Advanced Knowledge)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Counseling Older Adults, Addiction, and Health Contexts* within Counseling Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 17 and mastery of earlier Stage 3–4 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Counseling Older Adults, Addiction, and Health Contexts* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world counseling psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 17 (where applicable). Feeds directly into Unit 19.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Gerontological counseling: countering ageist assumptions of rigidity**
+    - *Topics:* Gerontological counseling; Applied & methodological implications of gerontological counseling
+    - *Subtopics:* countering ageist assumptions of rigidity; Empirical evidence and boundary conditions of gerontological counseling
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Gerontological counseling: countering ageist assumptions of rigidity* (verified via 10-item post-reading MCQ).
+  - **Part 02: Life review therapy and meaning consolidation in late adulthood**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Life review therapy and meaning consolidation in late adulthood; Empirical evidence, operationalization, and real-world application of Life review therapy and meaning consolidation in late adulthood
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Life review therapy and meaning consolidation in late adulthood* (verified via 10-item post-reading MCQ).
+  - **Part 03: Differentiating late-life depression, grief, and early neurocognitive decline**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Differentiating late-life depression, grief, and early neurocognitive decline; Empirical evidence, operationalization, and real-world application of Differentiating late-life depression, grief, and early neurocognitive decline
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Differentiating late-life depression, grief, and early neurocognitive decline* (verified via 10-item post-reading MCQ).
+  - **Part 04: Caregiver burnout counseling for adult children and spouses**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Caregiver burnout counseling for adult children and spouses; Empirical evidence, operationalization, and real-world application of Caregiver burnout counseling for adult children and spouses
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Caregiver burnout counseling for adult children and spouses* (verified via 10-item post-reading MCQ).
+  - **Part 05: End-of-life, retirement identity loss, and relocation transitions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of End-of-life, retirement identity loss, and relocation transitions; Empirical evidence, operationalization, and real-world application of End-of-life, retirement identity loss, and relocation transitions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *End-of-life, retirement identity loss, and relocation transitions* (verified via 10-item post-reading MCQ).
+  - **Part 06: Substance use and behavioral addictions counseling overview**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Substance use and behavioral addictions counseling overview; Empirical evidence, operationalization, and real-world application of Substance use and behavioral addictions counseling overview
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Substance use and behavioral addictions counseling overview* (verified via 10-item post-reading MCQ).
+  - **Part 07: Harm reduction vs abstinence-based treatment philosophies**
+    - *Topics:* Conceptual definition and assumptions of Harm reduction; Conceptual definition and assumptions of abstinence-based treatment philosophies; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Harm reduction; Core mechanisms of abstinence-based treatment philosophies; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Harm reduction vs abstinence-based treatment philosophies* (verified via 10-item post-reading MCQ).
+  - **Part 08: Motivational Interviewing and Stages of Change in addiction counseling**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Motivational Interviewing and Stages of Change in addiction counseling; Empirical evidence, operationalization, and real-world application of Motivational Interviewing and Stages of Change in addiction counseling
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Motivational Interviewing and Stages of Change in addiction counseling* (verified via 10-item post-reading MCQ).
+  - **Part 09: CBT relapse prevention: high-risk situations, urge surfing, refusal skills**
+    - *Topics:* CBT relapse prevention; Applied & methodological implications of cbt relapse prevention
+    - *Subtopics:* high-risk situations; urge surfing; refusal skills
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *CBT relapse prevention: high-risk situations, urge surfing, refusal skills* (verified via 10-item post-reading MCQ).
+  - **Part 10: Community Reinforcement Approach (CRA) and 12-Step facilitation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Community Reinforcement Approach (CRA) and 12-Step facilitation; Empirical evidence, operationalization, and real-world application of Community Reinforcement Approach (CRA) and 12-Step facilitation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Community Reinforcement Approach (CRA) and 12-Step facilitation* (verified via 10-item post-reading MCQ).
+  - **Part 11: Co-occurring disorders (dual diagnosis) integrated treatment**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Co-occurring disorders (dual diagnosis) integrated treatment; Empirical evidence, operationalization, and real-world application of Co-occurring disorders (dual diagnosis) integrated treatment
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Co-occurring disorders (dual diagnosis) integrated treatment* (verified via 10-item post-reading MCQ).
+  - **Part 12: Gambling, gaming, and compulsive sexual behavior assessment**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Gambling, gaming, and compulsive sexual behavior assessment; Empirical evidence, operationalization, and real-world application of Gambling, gaming, and compulsive sexual behavior assessment
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Gambling, gaming, and compulsive sexual behavior assessment* (verified via 10-item post-reading MCQ).
+  - **Part 13: Rehabilitation counseling: adapting to acquired disability and chronic pain**
+    - *Topics:* Rehabilitation counseling; Applied & methodological implications of rehabilitation counseling
+    - *Subtopics:* adapting to acquired disability; chronic pain
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Rehabilitation counseling: adapting to acquired disability and chronic pain* (verified via 10-item post-reading MCQ).
+  - **Part 14: Vocational rehabilitation, workplace accommodations, and stigma resilience**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Vocational rehabilitation, workplace accommodations, and stigma resilience; Empirical evidence, operationalization, and real-world application of Vocational rehabilitation, workplace accommodations, and stigma resilience
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Vocational rehabilitation, workplace accommodations, and stigma resilience* (verified via 10-item post-reading MCQ).
+  - **Part 15: Integrating counseling into primary care and specialty medical clinics**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Integrating counseling into primary care and specialty medical clinics; Empirical evidence, operationalization, and real-world application of Integrating counseling into primary care and specialty medical clinics
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Integrating counseling into primary care and specialty medical clinics* (verified via 10-item post-reading MCQ).
+  - **Part 16: Family involvement and boundary setting in addiction recovery**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Family involvement and boundary setting in addiction recovery; Empirical evidence, operationalization, and real-world application of Family involvement and boundary setting in addiction recovery
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Family involvement and boundary setting in addiction recovery* (verified via 10-item post-reading MCQ).
+  - **Part 17: Evaluating long-term recovery capital and quality-of-life gains**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Evaluating long-term recovery capital and quality-of-life gains; Empirical evidence, operationalization, and real-world application of Evaluating long-term recovery capital and quality-of-life gains
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evaluating long-term recovery capital and quality-of-life gains* (verified via 10-item post-reading MCQ).
+
+### Unit 19: Clinical Supervision and Consultation
+- **Stage & Progression:** Stage 4 (Assessment in Counseling, Lifespan Specialties, and Supervision — Intermediate to advanced / Advanced Knowledge)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Clinical Supervision and Consultation* within Counseling Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 18 and mastery of earlier Stage 3–4 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Clinical Supervision and Consultation* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world counseling psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 18 (where applicable). Feeds directly into Unit 20.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Purposes of supervision: gatekeeping, skill development, client welfare**
+    - *Topics:* Purposes of supervision; Applied & methodological implications of purposes of supervision
+    - *Subtopics:* gatekeeping; skill development; client welfare
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Purposes of supervision: gatekeeping, skill development, client welfare* (verified via 10-item post-reading MCQ).
+  - **Part 02: Developmental models: Stoltenberg & McNeill's IDM (Levels 1-3i)**
+    - *Topics:* Developmental models; Applied & methodological implications of developmental models
+    - *Subtopics:* Stoltenberg & McNeill's IDM (Levels 1-3i); Empirical evidence and boundary conditions of developmental models
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Developmental models: Stoltenberg & McNeill's IDM (Levels 1-3i)* (verified via 10-item post-reading MCQ).
+  - **Part 03: Discrimination Model (Bernard): teacher, counselor, consultant roles x process/conceptual/personalization**
+    - *Topics:* Discrimination Model (Bernard); Applied & methodological implications of discrimination model (bernard)
+    - *Subtopics:* teacher; counselor; consultant roles x process/conceptual/personalization
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Discrimination Model (Bernard): teacher, counselor, consultant roles x process/conceptual/personalization* (verified via 10-item post-reading MCQ).
+  - **Part 04: Social-role and competency-based supervision models**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Social-role and competency-based supervision models; Empirical evidence, operationalization, and real-world application of Social-role and competency-based supervision models
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Social-role and competency-based supervision models* (verified via 10-item post-reading MCQ).
+  - **Part 05: Supervision contract: expectations, evaluation criteria, emergency protocols**
+    - *Topics:* Supervision contract; Applied & methodological implications of supervision contract
+    - *Subtopics:* expectations; evaluation criteria; emergency protocols
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Supervision contract: expectations, evaluation criteria, emergency protocols* (verified via 10-item post-reading MCQ).
+  - **Part 06: Parallel process in supervision (dynamics mirroring client-counselor)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Parallel process in supervision (dynamics mirroring client-counselor); Empirical evidence, operationalization, and real-world application of Parallel process in supervision (dynamics mirroring client-counselor)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Parallel process in supervision (dynamics mirroring client-counselor)* (verified via 10-item post-reading MCQ).
+  - **Part 07: Using video/audio review vs inaccurate self-report in supervision**
+    - *Topics:* Conceptual definition and assumptions of Using video/audio review; Conceptual definition and assumptions of inaccurate self-report in supervision; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Using video/audio review; Core mechanisms of inaccurate self-report in supervision; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Using video/audio review vs inaccurate self-report in supervision* (verified via 10-item post-reading MCQ).
+  - **Part 08: Delivering constructive, specific, non-shaming formative feedback**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Delivering constructive, specific, non-shaming formative feedback; Empirical evidence, operationalization, and real-world application of Delivering constructive, specific, non-shaming formative feedback
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Delivering constructive, specific, non-shaming formative feedback* (verified via 10-item post-reading MCQ).
+  - **Part 09: Multicultural and feminist supervision: addressing power and bias**
+    - *Topics:* Multicultural and feminist supervision; Applied & methodological implications of multicultural and feminist supervision
+    - *Subtopics:* addressing power; bias
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Multicultural and feminist supervision: addressing power and bias* (verified via 10-item post-reading MCQ).
+  - **Part 10: Managing trainee resistance, anxiety, and countertransference**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Managing trainee resistance, anxiety, and countertransference; Empirical evidence, operationalization, and real-world application of Managing trainee resistance, anxiety, and countertransference
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Managing trainee resistance, anxiety, and countertransference* (verified via 10-item post-reading MCQ).
+  - **Part 11: Ethical gatekeeping: remediation plans and dismissal when necessary**
+    - *Topics:* Ethical gatekeeping; Applied & methodological implications of ethical gatekeeping
+    - *Subtopics:* remediation plans; dismissal when necessary
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ethical gatekeeping: remediation plans and dismissal when necessary* (verified via 10-item post-reading MCQ).
+  - **Part 12: Group supervision and peer consultation models**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Group supervision and peer consultation models; Empirical evidence, operationalization, and real-world application of Group supervision and peer consultation models
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Group supervision and peer consultation models* (verified via 10-item post-reading MCQ).
+  - **Part 13: Telesupervision ethics, security, and cross-jurisdiction rules**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Telesupervision ethics, security, and cross-jurisdiction rules; Empirical evidence, operationalization, and real-world application of Telesupervision ethics, security, and cross-jurisdiction rules
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Telesupervision ethics, security, and cross-jurisdiction rules* (verified via 10-item post-reading MCQ).
+  - **Part 14: Mental health consultation (Caplan): client-centered, consultee-centered, program-centered**
+    - *Topics:* Mental health consultation (Caplan); Applied & methodological implications of mental health consultation (caplan)
+    - *Subtopics:* client-centered; consultee-centered; program-centered
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mental health consultation (Caplan): client-centered, consultee-centered, program-centered* (verified via 10-item post-reading MCQ).
+  - **Part 15: School, organizational, and community consultation skills**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of School, organizational, and community consultation skills; Empirical evidence, operationalization, and real-world application of School, organizational, and community consultation skills
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *School, organizational, and community consultation skills* (verified via 10-item post-reading MCQ).
+  - **Part 16: Evaluating supervision effectiveness and alliance (SWAI)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Evaluating supervision effectiveness and alliance (SWAI); Empirical evidence, operationalization, and real-world application of Evaluating supervision effectiveness and alliance (SWAI)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evaluating supervision effectiveness and alliance (SWAI)* (verified via 10-item post-reading MCQ).
+  - **Part 17: Transitioning from supervisee to autonomous supervisor**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Transitioning from supervisee to autonomous supervisor; Empirical evidence, operationalization, and real-world application of Transitioning from supervisee to autonomous supervisor
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Transitioning from supervisee to autonomous supervisor* (verified via 10-item post-reading MCQ).
+
+### Unit 20: Program Evaluation, Outcomes Research, and Practice Management
+- **Stage & Progression:** Stage 4 (Assessment in Counseling, Lifespan Specialties, and Supervision — Intermediate to advanced / Advanced Knowledge)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Program Evaluation, Outcomes Research, and Practice Management* within Counseling Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 19 and mastery of earlier Stage 3–4 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Program Evaluation, Outcomes Research, and Practice Management* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world counseling psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 19 (where applicable). Feeds directly into Unit 21.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Practice-based evidence (PBE) complementing randomized clinical trials**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Practice-based evidence (PBE) complementing randomized clinical trials; Empirical evidence, operationalization, and real-world application of Practice-based evidence (PBE) complementing randomized clinical trials
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Practice-based evidence (PBE) complementing randomized clinical trials* (verified via 10-item post-reading MCQ).
+  - **Part 02: Routine Outcome Monitoring (ROM) and clinical support tools for 'not-on-track' clients**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Routine Outcome Monitoring (ROM) and clinical support tools for 'not-on-track' clients; Empirical evidence, operationalization, and real-world application of Routine Outcome Monitoring (ROM) and clinical support tools for 'not-on-track' clients
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Routine Outcome Monitoring (ROM) and clinical support tools for 'not-on-track' clients* (verified via 10-item post-reading MCQ).
+  - **Part 03: Reliable Change Index (RCI) and clinically significant change (Jacobson & Truax)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Reliable Change Index (RCI) and clinically significant change (Jacobson & Truax); Empirical evidence, operationalization, and real-world application of Reliable Change Index (RCI) and clinically significant change (Jacobson & Truax)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Reliable Change Index (RCI) and clinically significant change (Jacobson & Truax)* (verified via 10-item post-reading MCQ).
+  - **Part 04: Needs assessment and logic models for community counseling programs**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Needs assessment and logic models for community counseling programs; Empirical evidence, operationalization, and real-world application of Needs assessment and logic models for community counseling programs
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Needs assessment and logic models for community counseling programs* (verified via 10-item post-reading MCQ).
+  - **Part 05: Formative, process, and summative program evaluation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Formative, process, and summative program evaluation; Empirical evidence, operationalization, and real-world application of Formative, process, and summative program evaluation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Formative, process, and summative program evaluation* (verified via 10-item post-reading MCQ).
+  - **Part 06: Measuring client satisfaction, access equity, and waitlist reduction**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Measuring client satisfaction, access equity, and waitlist reduction; Empirical evidence, operationalization, and real-world application of Measuring client satisfaction, access equity, and waitlist reduction
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Measuring client satisfaction, access equity, and waitlist reduction* (verified via 10-item post-reading MCQ).
+  - **Part 07: Qualitative evaluation of client experiences of therapy**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Qualitative evaluation of client experiences of therapy; Empirical evidence, operationalization, and real-world application of Qualitative evaluation of client experiences of therapy
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Qualitative evaluation of client experiences of therapy* (verified via 10-item post-reading MCQ).
+  - **Part 08: Single-case time-series evaluation in private practice**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Single-case time-series evaluation in private practice; Empirical evidence, operationalization, and real-world application of Single-case time-series evaluation in private practice
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Single-case time-series evaluation in private practice* (verified via 10-item post-reading MCQ).
+  - **Part 09: Establishing an ethical private practice: business structure, insurance, fees**
+    - *Topics:* Establishing an ethical private practice; Applied & methodological implications of establishing an ethical private practice
+    - *Subtopics:* business structure; insurance; fees
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Establishing an ethical private practice: business structure, insurance, fees* (verified via 10-item post-reading MCQ).
+  - **Part 10: Informed consent, cancellation policies, and sliding-scale equity**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Informed consent, cancellation policies, and sliding-scale equity; Empirical evidence, operationalization, and real-world application of Informed consent, cancellation policies, and sliding-scale equity
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Informed consent, cancellation policies, and sliding-scale equity* (verified via 10-item post-reading MCQ).
+  - **Part 11: Digital security: encrypted telehealth, EHRs, and disaster recovery**
+    - *Topics:* Digital security; Applied & methodological implications of digital security
+    - *Subtopics:* encrypted telehealth; EHRs; disaster recovery
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Digital security: encrypted telehealth, EHRs, and disaster recovery* (verified via 10-item post-reading MCQ).
+  - **Part 12: Marketing counseling services ethically without deceptive testimonials**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Marketing counseling services ethically without deceptive testimonials; Empirical evidence, operationalization, and real-world application of Marketing counseling services ethically without deceptive testimonials
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Marketing counseling services ethically without deceptive testimonials* (verified via 10-item post-reading MCQ).
+  - **Part 13: Preventing isolation and burnout in solo practice via peer consult groups**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Preventing isolation and burnout in solo practice via peer consult groups; Empirical evidence, operationalization, and real-world application of Preventing isolation and burnout in solo practice via peer consult groups
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Preventing isolation and burnout in solo practice via peer consult groups* (verified via 10-item post-reading MCQ).
+  - **Part 14: Continuing education and deliberate practice throughout a career**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Continuing education and deliberate practice throughout a career; Empirical evidence, operationalization, and real-world application of Continuing education and deliberate practice throughout a career
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Continuing education and deliberate practice throughout a career* (verified via 10-item post-reading MCQ).
+  - **Part 15: Grant writing for community mental health and school outreach**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Grant writing for community mental health and school outreach; Empirical evidence, operationalization, and real-world application of Grant writing for community mental health and school outreach
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Grant writing for community mental health and school outreach* (verified via 10-item post-reading MCQ).
+  - **Part 16: Communicating clinic outcomes to boards and funders**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Communicating clinic outcomes to boards and funders; Empirical evidence, operationalization, and real-world application of Communicating clinic outcomes to boards and funders
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Communicating clinic outcomes to boards and funders* (verified via 10-item post-reading MCQ).
+  - **Part 17: Designing a sustainable, high-integrity counseling practice plan**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Designing a sustainable, high-integrity counseling practice plan; Empirical evidence, operationalization, and real-world application of Designing a sustainable, high-integrity counseling practice plan
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Designing a sustainable, high-integrity counseling practice plan* (verified via 10-item post-reading MCQ).
+
+### Unit 21: Psychotherapy Process and Outcome Research
+- **Stage & Progression:** Stage 5 (Specialized Modalities, Process Research, and Complex Cases — Advanced / Critical Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Psychotherapy Process and Outcome Research* within Counseling Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 20 and mastery of earlier Stage 4–5 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Psychotherapy Process and Outcome Research* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world counseling psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 20 (where applicable). Feeds directly into Unit 22.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: History of outcome research: Eysenck's challenge to modern meta-analyses**
+    - *Topics:* History of outcome research; Applied & methodological implications of history of outcome research
+    - *Subtopics:* Eysenck's challenge to modern meta-analyses; Empirical evidence and boundary conditions of history of outcome research
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *History of outcome research: Eysenck's challenge to modern meta-analyses* (verified via 10-item post-reading MCQ).
+  - **Part 02: Efficacy vs effectiveness vs efficiency in psychotherapy**
+    - *Topics:* Conceptual definition and assumptions of Efficacy; Conceptual definition and assumptions of effectiveness; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Efficacy; Core mechanisms of effectiveness; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Efficacy vs effectiveness vs efficiency in psychotherapy* (verified via 10-item post-reading MCQ).
+  - **Part 03: Deconstructing therapy mechanisms: mediation, dismantling, component studies**
+    - *Topics:* Deconstructing therapy mechanisms; Applied & methodological implications of deconstructing therapy mechanisms
+    - *Subtopics:* mediation; dismantling; component studies
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Deconstructing therapy mechanisms: mediation, dismantling, component studies* (verified via 10-item post-reading MCQ).
+  - **Part 04: Observational coding of therapy sessions (alliance, empathy, depth)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Observational coding of therapy sessions (alliance, empathy, depth); Empirical evidence, operationalization, and real-world application of Observational coding of therapy sessions (alliance, empathy, depth)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Observational coding of therapy sessions (alliance, empathy, depth)* (verified via 10-item post-reading MCQ).
+  - **Part 05: Sudden gains (Tang & DeRubeis) and early rapid response patterns**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Sudden gains (Tang & DeRubeis) and early rapid response patterns; Empirical evidence, operationalization, and real-world application of Sudden gains (Tang & DeRubeis) and early rapid response patterns
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sudden gains (Tang & DeRubeis) and early rapid response patterns* (verified via 10-item post-reading MCQ).
+  - **Part 06: Deterioration and negative effects in psychotherapy (Lambert)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Deterioration and negative effects in psychotherapy (Lambert); Empirical evidence, operationalization, and real-world application of Deterioration and negative effects in psychotherapy (Lambert)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Deterioration and negative effects in psychotherapy (Lambert)* (verified via 10-item post-reading MCQ).
+  - **Part 07: Therapist responsiveness and appropriate improvisation vs adherence**
+    - *Topics:* Conceptual definition and assumptions of Therapist responsiveness and appropriate improvisation; Conceptual definition and assumptions of adherence; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Therapist responsiveness and appropriate improvisation; Core mechanisms of adherence; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Therapist responsiveness and appropriate improvisation vs adherence* (verified via 10-item post-reading MCQ).
+  - **Part 08: Disentangling within-therapist vs between-therapist alliance effects**
+    - *Topics:* Conceptual definition and assumptions of Disentangling within-therapist; Conceptual definition and assumptions of between-therapist alliance effects; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Disentangling within-therapist; Core mechanisms of between-therapist alliance effects; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Disentangling within-therapist vs between-therapist alliance effects* (verified via 10-item post-reading MCQ).
+  - **Part 09: Match-making research: matching clients to therapists' historical strengths**
+    - *Topics:* Match-making research; Applied & methodological implications of match-making research
+    - *Subtopics:* matching clients to therapists' historical strengths; Empirical evidence and boundary conditions of match-making research
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Match-making research: matching clients to therapists' historical strengths* (verified via 10-item post-reading MCQ).
+  - **Part 10: Single-session therapy (SST) and walk-in clinic empirical evidence**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Single-session therapy (SST) and walk-in clinic empirical evidence; Empirical evidence, operationalization, and real-world application of Single-session therapy (SST) and walk-in clinic empirical evidence
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Single-session therapy (SST) and walk-in clinic empirical evidence* (verified via 10-item post-reading MCQ).
+  - **Part 11: AI-assisted session transcription and feedback tools (e.g., Lyssn) ethics**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of AI-assisted session transcription and feedback tools (e.g., Lyssn) ethics; Empirical evidence, operationalization, and real-world application of AI-assisted session transcription and feedback tools (e.g., Lyssn) ethics
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *AI-assisted session transcription and feedback tools (e.g., Lyssn) ethics* (verified via 10-item post-reading MCQ).
+  - **Part 12: Cultural adaptation meta-analyses (Benish, Hall): effect size gains**
+    - *Topics:* Cultural adaptation meta-analyses (Benish, Hall); Applied & methodological implications of cultural adaptation meta-analyses (benish, hall)
+    - *Subtopics:* effect size gains; Empirical evidence and boundary conditions of cultural adaptation meta-analyses (benish, hall)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cultural adaptation meta-analyses (Benish, Hall): effect size gains* (verified via 10-item post-reading MCQ).
+  - **Part 13: Longitudinal post-termination follow-ups: CBT vs psychodynamic durability**
+    - *Topics:* Longitudinal post-termination follow-ups; Applied & methodological implications of longitudinal post-termination follow-ups
+    - *Subtopics:* CBT; psychodynamic durability
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Longitudinal post-termination follow-ups: CBT vs psychodynamic durability* (verified via 10-item post-reading MCQ).
+  - **Part 14: Qualitative meta-synthesis of helpful and hindering therapy events**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Qualitative meta-synthesis of helpful and hindering therapy events; Empirical evidence, operationalization, and real-world application of Qualitative meta-synthesis of helpful and hindering therapy events
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Qualitative meta-synthesis of helpful and hindering therapy events* (verified via 10-item post-reading MCQ).
+  - **Part 15: Designing practice-research networks (PRNs) across community clinics**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Designing practice-research networks (PRNs) across community clinics; Empirical evidence, operationalization, and real-world application of Designing practice-research networks (PRNs) across community clinics
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Designing practice-research networks (PRNs) across community clinics* (verified via 10-item post-reading MCQ).
+  - **Part 16: Critically reading psychotherapy RCTs for allegiance bias**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Critically reading psychotherapy RCTs for allegiance bias; Empirical evidence, operationalization, and real-world application of Critically reading psychotherapy RCTs for allegiance bias
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Critically reading psychotherapy RCTs for allegiance bias* (verified via 10-item post-reading MCQ).
+  - **Part 17: Translating process research into daily clinical habits**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Translating process research into daily clinical habits; Empirical evidence, operationalization, and real-world application of Translating process research into daily clinical habits
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Translating process research into daily clinical habits* (verified via 10-item post-reading MCQ).
+
+### Unit 22: Complex Trauma, Dissociation, and Personality Dynamics
+- **Stage & Progression:** Stage 5 (Specialized Modalities, Process Research, and Complex Cases — Advanced / Critical Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Complex Trauma, Dissociation, and Personality Dynamics* within Counseling Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 21 and mastery of earlier Stage 4–5 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Complex Trauma, Dissociation, and Personality Dynamics* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world counseling psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 21 (where applicable). Feeds directly into Unit 23.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Complex PTSD (ICD-11): affective dysregulation, negative self-concept, relational disturbance**
+    - *Topics:* Complex PTSD (ICD-11); Applied & methodological implications of complex ptsd (icd-11)
+    - *Subtopics:* affective dysregulation; negative self-concept; relational disturbance
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Complex PTSD (ICD-11): affective dysregulation, negative self-concept, relational disturbance* (verified via 10-item post-reading MCQ).
+  - **Part 02: Structural dissociation theory and trauma-related phobias of inner experience**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Structural dissociation theory and trauma-related phobias of inner experience; Empirical evidence, operationalization, and real-world application of Structural dissociation theory and trauma-related phobias of inner experience
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Structural dissociation theory and trauma-related phobias of inner experience* (verified via 10-item post-reading MCQ).
+  - **Part 03: Grounding, dual awareness, and titration to prevent retraumatization**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Grounding, dual awareness, and titration to prevent retraumatization; Empirical evidence, operationalization, and real-world application of Grounding, dual awareness, and titration to prevent retraumatization
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Grounding, dual awareness, and titration to prevent retraumatization* (verified via 10-item post-reading MCQ).
+  - **Part 04: Adapting phase-oriented trauma treatment for severe emotion dysregulation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Adapting phase-oriented trauma treatment for severe emotion dysregulation; Empirical evidence, operationalization, and real-world application of Adapting phase-oriented trauma treatment for severe emotion dysregulation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Adapting phase-oriented trauma treatment for severe emotion dysregulation* (verified via 10-item post-reading MCQ).
+  - **Part 05: Counseling clients with Borderline Personality Disorder patterns: DBT & MBT**
+    - *Topics:* Counseling clients with Borderline Personality Disorder patterns; Applied & methodological implications of counseling clients with borderline personality disorder patterns
+    - *Subtopics:* DBT & MBT; Empirical evidence and boundary conditions of counseling clients with borderline personality disorder patterns
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Counseling clients with Borderline Personality Disorder patterns: DBT & MBT* (verified via 10-item post-reading MCQ).
+  - **Part 06: Managing chronic suicidality without therapist burnout or defensive hospitalization**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Managing chronic suicidality without therapist burnout or defensive hospitalization; Empirical evidence, operationalization, and real-world application of Managing chronic suicidality without therapist burnout or defensive hospitalization
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Managing chronic suicidality without therapist burnout or defensive hospitalization* (verified via 10-item post-reading MCQ).
+  - **Part 07: Narcissistic vulnerability, shame, and grandiosity in the alliance**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Narcissistic vulnerability, shame, and grandiosity in the alliance; Empirical evidence, operationalization, and real-world application of Narcissistic vulnerability, shame, and grandiosity in the alliance
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Narcissistic vulnerability, shame, and grandiosity in the alliance* (verified via 10-item post-reading MCQ).
+  - **Part 08: Avoidant, dependent, and obsessive-compulsive personality styles in counseling**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Avoidant, dependent, and obsessive-compulsive personality styles in counseling; Empirical evidence, operationalization, and real-world application of Avoidant, dependent, and obsessive-compulsive personality styles in counseling
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Avoidant, dependent, and obsessive-compulsive personality styles in counseling* (verified via 10-item post-reading MCQ).
+  - **Part 09: Co-occurring substance use and severe trauma (Seeking Safety)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Co-occurring substance use and severe trauma (Seeking Safety); Empirical evidence, operationalization, and real-world application of Co-occurring substance use and severe trauma (Seeking Safety)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Co-occurring substance use and severe trauma (Seeking Safety)* (verified via 10-item post-reading MCQ).
+  - **Part 10: Treating shame as a core barrier to self-disclosure and change**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Treating shame as a core barrier to self-disclosure and change; Empirical evidence, operationalization, and real-world application of Treating shame as a core barrier to self-disclosure and change
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Treating shame as a core barrier to self-disclosure and change* (verified via 10-item post-reading MCQ).
+  - **Part 11: Working with fragmented narratives and somatic trauma memories**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Working with fragmented narratives and somatic trauma memories; Empirical evidence, operationalization, and real-world application of Working with fragmented narratives and somatic trauma memories
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Working with fragmented narratives and somatic trauma memories* (verified via 10-item post-reading MCQ).
+  - **Part 12: Boundaries and crisis-call protocols with high-acuity clients**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Boundaries and crisis-call protocols with high-acuity clients; Empirical evidence, operationalization, and real-world application of Boundaries and crisis-call protocols with high-acuity clients
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Boundaries and crisis-call protocols with high-acuity clients* (verified via 10-item post-reading MCQ).
+  - **Part 13: Collaborating with intensive outpatient (IOP) and inpatient teams**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Collaborating with intensive outpatient (IOP) and inpatient teams; Empirical evidence, operationalization, and real-world application of Collaborating with intensive outpatient (IOP) and inpatient teams
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Collaborating with intensive outpatient (IOP) and inpatient teams* (verified via 10-item post-reading MCQ).
+  - **Part 14: Navigating transference storms and splitting in multidisciplinary clinics**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Navigating transference storms and splitting in multidisciplinary clinics; Empirical evidence, operationalization, and real-world application of Navigating transference storms and splitting in multidisciplinary clinics
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Navigating transference storms and splitting in multidisciplinary clinics* (verified via 10-item post-reading MCQ).
+  - **Part 15: Preventing therapist secondary traumatization in trauma-heavy caseloads**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Preventing therapist secondary traumatization in trauma-heavy caseloads; Empirical evidence, operationalization, and real-world application of Preventing therapist secondary traumatization in trauma-heavy caseloads
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Preventing therapist secondary traumatization in trauma-heavy caseloads* (verified via 10-item post-reading MCQ).
+  - **Part 16: Measuring functional and relational recovery in complex cases**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Measuring functional and relational recovery in complex cases; Empirical evidence, operationalization, and real-world application of Measuring functional and relational recovery in complex cases
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Measuring functional and relational recovery in complex cases* (verified via 10-item post-reading MCQ).
+  - **Part 17: Case formulation for a client with C-PTSD and relational instability**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Case formulation for a client with C-PTSD and relational instability; Empirical evidence, operationalization, and real-world application of Case formulation for a client with C-PTSD and relational instability
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Case formulation for a client with C-PTSD and relational instability* (verified via 10-item post-reading MCQ).
+
+### Unit 23: Advanced Couples, Sex, and Relational Therapy
+- **Stage & Progression:** Stage 5 (Specialized Modalities, Process Research, and Complex Cases — Advanced / Critical Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Advanced Couples, Sex, and Relational Therapy* within Counseling Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 22 and mastery of earlier Stage 4–5 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Advanced Couples, Sex, and Relational Therapy* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world counseling psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 22 (where applicable). Feeds directly into Unit 24.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Advanced EFT enactments: softening the blamer and engaging the withdrawer**
+    - *Topics:* Advanced EFT enactments; Applied & methodological implications of advanced eft enactments
+    - *Subtopics:* softening the blamer; engaging the withdrawer
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Advanced EFT enactments: softening the blamer and engaging the withdrawer* (verified via 10-item post-reading MCQ).
+  - **Part 02: Integrating trauma history into couple attachment dynamics**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Integrating trauma history into couple attachment dynamics; Empirical evidence, operationalization, and real-world application of Integrating trauma history into couple attachment dynamics
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Integrating trauma history into couple attachment dynamics* (verified via 10-item post-reading MCQ).
+  - **Part 03: Sex therapy foundations (PLISSIT model, Sensate Focus)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Sex therapy foundations (PLISSIT model, Sensate Focus); Empirical evidence, operationalization, and real-world application of Sex therapy foundations (PLISSIT model, Sensate Focus)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sex therapy foundations (PLISSIT model, Sensate Focus)* (verified via 10-item post-reading MCQ).
+  - **Part 04: Addressing desire discrepancy, erectile/orgasmic concerns, and genito-pelvic pain**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Addressing desire discrepancy, erectile/orgasmic concerns, and genito-pelvic pain; Empirical evidence, operationalization, and real-world application of Addressing desire discrepancy, erectile/orgasmic concerns, and genito-pelvic pain
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Addressing desire discrepancy, erectile/orgasmic concerns, and genito-pelvic pain* (verified via 10-item post-reading MCQ).
+  - **Part 05: Consensual non-monogamy (CNM) and polyamory affirmative counseling**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Consensual non-monogamy (CNM) and polyamory affirmative counseling; Empirical evidence, operationalization, and real-world application of Consensual non-monogamy (CNM) and polyamory affirmative counseling
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Consensual non-monogamy (CNM) and polyamory affirmative counseling* (verified via 10-item post-reading MCQ).
+  - **Part 06: Intercultural, interfaith, and interracial couple navigation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Intercultural, interfaith, and interracial couple navigation; Empirical evidence, operationalization, and real-world application of Intercultural, interfaith, and interracial couple navigation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Intercultural, interfaith, and interracial couple navigation* (verified via 10-item post-reading MCQ).
+  - **Part 07: LGBTQ+ couples: minority stress, legal disparities, chosen family**
+    - *Topics:* LGBTQ+ couples; Applied & methodological implications of lgbtq+ couples
+    - *Subtopics:* minority stress; legal disparities; chosen family
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *LGBTQ+ couples: minority stress, legal disparities, chosen family* (verified via 10-item post-reading MCQ).
+  - **Part 08: High-conflict divorce, co-parenting coordination, and child buffering**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of High-conflict divorce, co-parenting coordination, and child buffering; Empirical evidence, operationalization, and real-world application of High-conflict divorce, co-parenting coordination, and child buffering
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *High-conflict divorce, co-parenting coordination, and child buffering* (verified via 10-item post-reading MCQ).
+  - **Part 09: Counseling couples through infertility, perinatal loss, and chronic illness**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Counseling couples through infertility, perinatal loss, and chronic illness; Empirical evidence, operationalization, and real-world application of Counseling couples through infertility, perinatal loss, and chronic illness
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Counseling couples through infertility, perinatal loss, and chronic illness* (verified via 10-item post-reading MCQ).
+  - **Part 10: Financial infidelity, power imbalances, and shared decision-making**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Financial infidelity, power imbalances, and shared decision-making; Empirical evidence, operationalization, and real-world application of Financial infidelity, power imbalances, and shared decision-making
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Financial infidelity, power imbalances, and shared decision-making* (verified via 10-item post-reading MCQ).
+  - **Part 11: Pornography conflict: moral incongruence vs compulsive behavior**
+    - *Topics:* Pornography conflict; Applied & methodological implications of pornography conflict
+    - *Subtopics:* moral incongruence; compulsive behavior
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Pornography conflict: moral incongruence vs compulsive behavior* (verified via 10-item post-reading MCQ).
+  - **Part 12: Repairing deep attachment injuries (affairs, abandonment during crisis)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Repairing deep attachment injuries (affairs, abandonment during crisis); Empirical evidence, operationalization, and real-world application of Repairing deep attachment injuries (affairs, abandonment during crisis)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Repairing deep attachment injuries (affairs, abandonment during crisis)* (verified via 10-item post-reading MCQ).
+  - **Part 13: Navigating unilateral divorce decisions ethically in discernment work**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Navigating unilateral divorce decisions ethically in discernment work; Empirical evidence, operationalization, and real-world application of Navigating unilateral divorce decisions ethically in discernment work
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Navigating unilateral divorce decisions ethically in discernment work* (verified via 10-item post-reading MCQ).
+  - **Part 14: Telehealth couples therapy: managing escalation across screens**
+    - *Topics:* Telehealth couples therapy; Applied & methodological implications of telehealth couples therapy
+    - *Subtopics:* managing escalation across screens; Empirical evidence and boundary conditions of telehealth couples therapy
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Telehealth couples therapy: managing escalation across screens* (verified via 10-item post-reading MCQ).
+  - **Part 15: Outcome tracking in systemic couples therapy (SCORE-15, DAS)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Outcome tracking in systemic couples therapy (SCORE-15, DAS); Empirical evidence, operationalization, and real-world application of Outcome tracking in systemic couples therapy (SCORE-15, DAS)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Outcome tracking in systemic couples therapy (SCORE-15, DAS)* (verified via 10-item post-reading MCQ).
+  - **Part 16: Ethical handling of individual secrets discovered in couples intakes**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ethical handling of individual secrets discovered in couples intakes; Empirical evidence, operationalization, and real-world application of Ethical handling of individual secrets discovered in couples intakes
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ethical handling of individual secrets discovered in couples intakes* (verified via 10-item post-reading MCQ).
+  - **Part 17: Role-playing and scripting a high-emotion EFT softening enactment**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Role-playing and scripting a high-emotion EFT softening enactment; Empirical evidence, operationalization, and real-world application of Role-playing and scripting a high-emotion EFT softening enactment
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Role-playing and scripting a high-emotion EFT softening enactment* (verified via 10-item post-reading MCQ).
+
+### Unit 24: Prevention, Outreach, and Community-Embedded Counseling
+- **Stage & Progression:** Stage 5 (Specialized Modalities, Process Research, and Complex Cases — Advanced / Critical Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Prevention, Outreach, and Community-Embedded Counseling* within Counseling Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 23 and mastery of earlier Stage 4–5 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Prevention, Outreach, and Community-Embedded Counseling* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world counseling psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 23 (where applicable). Feeds directly into Unit 25.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Primary, secondary, and tertiary prevention frameworks in counseling**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Primary, secondary, and tertiary prevention frameworks in counseling; Empirical evidence, operationalization, and real-world application of Primary, secondary, and tertiary prevention frameworks in counseling
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Primary, secondary, and tertiary prevention frameworks in counseling* (verified via 10-item post-reading MCQ).
+  - **Part 02: Universal, selective, and indicated prevention programs**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Universal, selective, and indicated prevention programs; Empirical evidence, operationalization, and real-world application of Universal, selective, and indicated prevention programs
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Universal, selective, and indicated prevention programs* (verified via 10-item post-reading MCQ).
+  - **Part 03: Psychoeducational workshop design: active learning, stigma reduction**
+    - *Topics:* Psychoeducational workshop design; Applied & methodological implications of psychoeducational workshop design
+    - *Subtopics:* active learning; stigma reduction
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Psychoeducational workshop design: active learning, stigma reduction* (verified via 10-item post-reading MCQ).
+  - **Part 04: Campus mental health public health models (gatekeeper training, QPR)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Campus mental health public health models (gatekeeper training, QPR); Empirical evidence, operationalization, and real-world application of Campus mental health public health models (gatekeeper training, QPR)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Campus mental health public health models (gatekeeper training, QPR)* (verified via 10-item post-reading MCQ).
+  - **Part 05: Task-shifting and training lay/paraprofessional counselors safely**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Task-shifting and training lay/paraprofessional counselors safely; Empirical evidence, operationalization, and real-world application of Task-shifting and training lay/paraprofessional counselors safely
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Task-shifting and training lay/paraprofessional counselors safely* (verified via 10-item post-reading MCQ).
+  - **Part 06: Counseling in humanitarian, refugee, and displaced-person settings**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Counseling in humanitarian, refugee, and displaced-person settings; Empirical evidence, operationalization, and real-world application of Counseling in humanitarian, refugee, and displaced-person settings
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Counseling in humanitarian, refugee, and displaced-person settings* (verified via 10-item post-reading MCQ).
+  - **Part 07: Addressing climate anxiety and ecological grief in youth and adults**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Addressing climate anxiety and ecological grief in youth and adults; Empirical evidence, operationalization, and real-world application of Addressing climate anxiety and ecological grief in youth and adults
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Addressing climate anxiety and ecological grief in youth and adults* (verified via 10-item post-reading MCQ).
+  - **Part 08: Workplace mental health consulting and critical incident response**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Workplace mental health consulting and critical incident response; Empirical evidence, operationalization, and real-world application of Workplace mental health consulting and critical incident response
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Workplace mental health consulting and critical incident response* (verified via 10-item post-reading MCQ).
+  - **Part 09: Digital mental health integration: guided self-help and stepped care**
+    - *Topics:* Digital mental health integration; Applied & methodological implications of digital mental health integration
+    - *Subtopics:* guided self-help; stepped care
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Digital mental health integration: guided self-help and stepped care* (verified via 10-item post-reading MCQ).
+  - **Part 10: Partnering with faith leaders, elders, and community centers**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Partnering with faith leaders, elders, and community centers; Empirical evidence, operationalization, and real-world application of Partnering with faith leaders, elders, and community centers
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Partnering with faith leaders, elders, and community centers* (verified via 10-item post-reading MCQ).
+  - **Part 11: Preventing eating disorders and substance misuse via peer norms**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Preventing eating disorders and substance misuse via peer norms; Empirical evidence, operationalization, and real-world application of Preventing eating disorders and substance misuse via peer norms
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Preventing eating disorders and substance misuse via peer norms* (verified via 10-item post-reading MCQ).
+  - **Part 12: Evaluating reach and cost-effectiveness of outreach initiatives**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Evaluating reach and cost-effectiveness of outreach initiatives; Empirical evidence, operationalization, and real-world application of Evaluating reach and cost-effectiveness of outreach initiatives
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evaluating reach and cost-effectiveness of outreach initiatives* (verified via 10-item post-reading MCQ).
+  - **Part 13: Social justice advocacy: testifying, policy briefs, systemic reform**
+    - *Topics:* Social justice advocacy; Applied & methodological implications of social justice advocacy
+    - *Subtopics:* testifying; policy briefs; systemic reform
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Social justice advocacy: testifying, policy briefs, systemic reform* (verified via 10-item post-reading MCQ).
+  - **Part 14: Navigating institutional pushback when advocating for marginalized clients**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Navigating institutional pushback when advocating for marginalized clients; Empirical evidence, operationalization, and real-world application of Navigating institutional pushback when advocating for marginalized clients
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Navigating institutional pushback when advocating for marginalized clients* (verified via 10-item post-reading MCQ).
+  - **Part 15: Ethical boundaries of non-traditional 'counseling in the community'**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ethical boundaries of non-traditional 'counseling in the community'; Empirical evidence, operationalization, and real-world application of Ethical boundaries of non-traditional 'counseling in the community'
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ethical boundaries of non-traditional 'counseling in the community'* (verified via 10-item post-reading MCQ).
+  - **Part 16: Sustaining community partnerships with reciprocal accountability**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Sustaining community partnerships with reciprocal accountability; Empirical evidence, operationalization, and real-world application of Sustaining community partnerships with reciprocal accountability
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sustaining community partnerships with reciprocal accountability* (verified via 10-item post-reading MCQ).
+  - **Part 17: Designing a multi-tiered campus or community prevention blueprint**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Designing a multi-tiered campus or community prevention blueprint; Empirical evidence, operationalization, and real-world application of Designing a multi-tiered campus or community prevention blueprint
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Designing a multi-tiered campus or community prevention blueprint* (verified via 10-item post-reading MCQ).
+
+### Unit 25: Global Counseling, Spirituality, and Decolonizing Practice
+- **Stage & Progression:** Stage 5 (Specialized Modalities, Process Research, and Complex Cases — Advanced / Critical Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Global Counseling, Spirituality, and Decolonizing Practice* within Counseling Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 24 and mastery of earlier Stage 4–5 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Global Counseling, Spirituality, and Decolonizing Practice* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world counseling psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 24 (where applicable). Feeds directly into Unit 26.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Global mental health treatment gap and cultural concepts of distress**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Global mental health treatment gap and cultural concepts of distress; Empirical evidence, operationalization, and real-world application of Global mental health treatment gap and cultural concepts of distress
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Global mental health treatment gap and cultural concepts of distress* (verified via 10-item post-reading MCQ).
+  - **Part 02: Decolonizing counseling psychology: questioning Western individualism**
+    - *Topics:* Decolonizing counseling psychology; Applied & methodological implications of decolonizing counseling psychology
+    - *Subtopics:* questioning Western individualism; Empirical evidence and boundary conditions of decolonizing counseling psychology
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Decolonizing counseling psychology: questioning Western individualism* (verified via 10-item post-reading MCQ).
+  - **Part 03: Indigenous healing practices, storytelling, and collective rituals**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Indigenous healing practices, storytelling, and collective rituals; Empirical evidence, operationalization, and real-world application of Indigenous healing practices, storytelling, and collective rituals
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Indigenous healing practices, storytelling, and collective rituals* (verified via 10-item post-reading MCQ).
+  - **Part 04: Integrating yoga, pranayama, and contemplative traditions respectfully**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Integrating yoga, pranayama, and contemplative traditions respectfully; Empirical evidence, operationalization, and real-world application of Integrating yoga, pranayama, and contemplative traditions respectfully
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Integrating yoga, pranayama, and contemplative traditions respectfully* (verified via 10-item post-reading MCQ).
+  - **Part 05: Spiritually integrated psychotherapy (Pargament) and ethical guardrails**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Spiritually integrated psychotherapy (Pargament) and ethical guardrails; Empirical evidence, operationalization, and real-world application of Spiritually integrated psychotherapy (Pargament) and ethical guardrails
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Spiritually integrated psychotherapy (Pargament) and ethical guardrails* (verified via 10-item post-reading MCQ).
+  - **Part 06: Addressing spiritual bypass and religious trauma/abuse**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Addressing spiritual bypass and religious trauma/abuse; Empirical evidence, operationalization, and real-world application of Addressing spiritual bypass and religious trauma/abuse
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Addressing spiritual bypass and religious trauma/abuse* (verified via 10-item post-reading MCQ).
+  - **Part 07: Counseling in post-colonial and multilingual societies (e.g., India, Africa, LatAm)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Counseling in post-colonial and multilingual societies (e.g., India, Africa, LatAm); Empirical evidence, operationalization, and real-world application of Counseling in post-colonial and multilingual societies (e.g., India, Africa, LatAm)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Counseling in post-colonial and multilingual societies (e.g., India, Africa, LatAm)* (verified via 10-item post-reading MCQ).
+  - **Part 08: Adapting Western theories (CBT, EFT, ACT) without erasing local wisdom**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Adapting Western theories (CBT, EFT, ACT) without erasing local wisdom; Empirical evidence, operationalization, and real-world application of Adapting Western theories (CBT, EFT, ACT) without erasing local wisdom
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Adapting Western theories (CBT, EFT, ACT) without erasing local wisdom* (verified via 10-item post-reading MCQ).
+  - **Part 09: Cross-national telecounseling: licensing, time zones, emergency protocols**
+    - *Topics:* Cross-national telecounseling; Applied & methodological implications of cross-national telecounseling
+    - *Subtopics:* licensing; time zones; emergency protocols
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cross-national telecounseling: licensing, time zones, emergency protocols* (verified via 10-item post-reading MCQ).
+  - **Part 10: Refugee and asylum-seeker psychological evaluations and trauma care**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Refugee and asylum-seeker psychological evaluations and trauma care; Empirical evidence, operationalization, and real-world application of Refugee and asylum-seeker psychological evaluations and trauma care
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Refugee and asylum-seeker psychological evaluations and trauma care* (verified via 10-item post-reading MCQ).
+  - **Part 11: Working effectively with trained interpreters in clinical sessions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Working effectively with trained interpreters in clinical sessions; Empirical evidence, operationalization, and real-world application of Working effectively with trained interpreters in clinical sessions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Working effectively with trained interpreters in clinical sessions* (verified via 10-item post-reading MCQ).
+  - **Part 12: Global counselor identity, training standards, and credential mobility**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Global counselor identity, training standards, and credential mobility; Empirical evidence, operationalization, and real-world application of Global counselor identity, training standards, and credential mobility
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Global counselor identity, training standards, and credential mobility* (verified via 10-item post-reading MCQ).
+  - **Part 13: Ethical dilemmas when client cultural norms conflict with human rights**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ethical dilemmas when client cultural norms conflict with human rights; Empirical evidence, operationalization, and real-world application of Ethical dilemmas when client cultural norms conflict with human rights
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ethical dilemmas when client cultural norms conflict with human rights* (verified via 10-item post-reading MCQ).
+  - **Part 14: Synthesizing community-level and individual-level healing**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Synthesizing community-level and individual-level healing; Empirical evidence, operationalization, and real-world application of Synthesizing community-level and individual-level healing
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Synthesizing community-level and individual-level healing* (verified via 10-item post-reading MCQ).
+  - **Part 15: Reading global counseling literature beyond North American/European journals**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Reading global counseling literature beyond North American/European journals; Empirical evidence, operationalization, and real-world application of Reading global counseling literature beyond North American/European journals
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Reading global counseling literature beyond North American/European journals* (verified via 10-item post-reading MCQ).
+  - **Part 16: Building culturally responsive clinical training curricula**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Building culturally responsive clinical training curricula; Empirical evidence, operationalization, and real-world application of Building culturally responsive clinical training curricula
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Building culturally responsive clinical training curricula* (verified via 10-item post-reading MCQ).
+  - **Part 17: Reflective synthesis on global counseling humility**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Reflective synthesis on global counseling humility; Empirical evidence, operationalization, and real-world application of Reflective synthesis on global counseling humility
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Reflective synthesis on global counseling humility* (verified via 10-item post-reading MCQ).
+
+### Unit 26: Mastery-Level Case Conceptualization and Integrative Execution
+- **Stage & Progression:** Stage 6 (Mastery Synthesis, Clinical Leadership, and Scholar-Practitioner Capstone — Expert development / Independent Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Mastery-Level Case Conceptualization and Integrative Execution* within Counseling Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 25 and mastery of earlier Stage 5–6 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Mastery-Level Case Conceptualization and Integrative Execution* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world counseling psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 25 (where applicable). Feeds directly into Unit 27.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Synthesizing developmental, cultural, systemic, and intrapsychic lenses**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Synthesizing developmental, cultural, systemic, and intrapsychic lenses; Empirical evidence, operationalization, and real-world application of Synthesizing developmental, cultural, systemic, and intrapsychic lenses
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Synthesizing developmental, cultural, systemic, and intrapsychic lenses* (verified via 10-item post-reading MCQ).
+  - **Part 02: Formulating multi-morbid, treatment-resistant clinical presentations**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Formulating multi-morbid, treatment-resistant clinical presentations; Empirical evidence, operationalization, and real-world application of Formulating multi-morbid, treatment-resistant clinical presentations
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Formulating multi-morbid, treatment-resistant clinical presentations* (verified via 10-item post-reading MCQ).
+  - **Part 03: Real-time responsiveness: shifting flexibly between exploration, insight, action**
+    - *Topics:* Real-time responsiveness; Applied & methodological implications of real-time responsiveness
+    - *Subtopics:* shifting flexibly between exploration; insight; action
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Real-time responsiveness: shifting flexibly between exploration, insight, action* (verified via 10-item post-reading MCQ).
+  - **Part 04: Working fluently with subtle alliance ruptures and unspoken shame**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Working fluently with subtle alliance ruptures and unspoken shame; Empirical evidence, operationalization, and real-world application of Working fluently with subtle alliance ruptures and unspoken shame
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Working fluently with subtle alliance ruptures and unspoken shame* (verified via 10-item post-reading MCQ).
+  - **Part 05: Integrating routine outcome data seamlessly into therapeutic dialogue**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Integrating routine outcome data seamlessly into therapeutic dialogue; Empirical evidence, operationalization, and real-world application of Integrating routine outcome data seamlessly into therapeutic dialogue
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Integrating routine outcome data seamlessly into therapeutic dialogue* (verified via 10-item post-reading MCQ).
+  - **Part 06: Navigating complex ethical gray zones with consultation and documentation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Navigating complex ethical gray zones with consultation and documentation; Empirical evidence, operationalization, and real-world application of Navigating complex ethical gray zones with consultation and documentation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Navigating complex ethical gray zones with consultation and documentation* (verified via 10-item post-reading MCQ).
+  - **Part 07: Coordinating psychiatric, medical, legal, and family systems smoothly**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Coordinating psychiatric, medical, legal, and family systems smoothly; Empirical evidence, operationalization, and real-world application of Coordinating psychiatric, medical, legal, and family systems smoothly
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Coordinating psychiatric, medical, legal, and family systems smoothly* (verified via 10-item post-reading MCQ).
+  - **Part 08: Managing sudden crises while preserving long-term therapeutic frame**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Managing sudden crises while preserving long-term therapeutic frame; Empirical evidence, operationalization, and real-world application of Managing sudden crises while preserving long-term therapeutic frame
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Managing sudden crises while preserving long-term therapeutic frame* (verified via 10-item post-reading MCQ).
+  - **Part 09: Tailoring pacing for neurodivergent, trauma-affected, and diverse clients**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Tailoring pacing for neurodivergent, trauma-affected, and diverse clients; Empirical evidence, operationalization, and real-world application of Tailoring pacing for neurodivergent, trauma-affected, and diverse clients
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Tailoring pacing for neurodivergent, trauma-affected, and diverse clients* (verified via 10-item post-reading MCQ).
+  - **Part 10: Evaluating treatment progress objectively and initiating healthy endings**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Evaluating treatment progress objectively and initiating healthy endings; Empirical evidence, operationalization, and real-world application of Evaluating treatment progress objectively and initiating healthy endings
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evaluating treatment progress objectively and initiating healthy endings* (verified via 10-item post-reading MCQ).
+  - **Part 11: Conducting deliberate practice loops on recorded clinical sessions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Conducting deliberate practice loops on recorded clinical sessions; Empirical evidence, operationalization, and real-world application of Conducting deliberate practice loops on recorded clinical sessions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Conducting deliberate practice loops on recorded clinical sessions* (verified via 10-item post-reading MCQ).
+  - **Part 12: Articulating clear theoretical rationales for every clinical pivot**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Articulating clear theoretical rationales for every clinical pivot; Empirical evidence, operationalization, and real-world application of Articulating clear theoretical rationales for every clinical pivot
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Articulating clear theoretical rationales for every clinical pivot* (verified via 10-item post-reading MCQ).
+  - **Part 13: Balancing deep emotional presence with analytical clarity**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Balancing deep emotional presence with analytical clarity; Empirical evidence, operationalization, and real-world application of Balancing deep emotional presence with analytical clarity
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Balancing deep emotional presence with analytical clarity* (verified via 10-item post-reading MCQ).
+  - **Part 14: Addressing personal blind spots and countertransference proactively**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Addressing personal blind spots and countertransference proactively; Empirical evidence, operationalization, and real-world application of Addressing personal blind spots and countertransference proactively
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Addressing personal blind spots and countertransference proactively* (verified via 10-item post-reading MCQ).
+  - **Part 15: Mentoring peers through complex clinical case consultations**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Mentoring peers through complex clinical case consultations; Empirical evidence, operationalization, and real-world application of Mentoring peers through complex clinical case consultations
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mentoring peers through complex clinical case consultations* (verified via 10-item post-reading MCQ).
+  - **Part 16: Presenting formal oral and written case conceptualizations**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Presenting formal oral and written case conceptualizations; Empirical evidence, operationalization, and real-world application of Presenting formal oral and written case conceptualizations
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Presenting formal oral and written case conceptualizations* (verified via 10-item post-reading MCQ).
+  - **Part 17: Capstone comprehensive clinical case defense**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Capstone comprehensive clinical case defense; Empirical evidence, operationalization, and real-world application of Capstone comprehensive clinical case defense
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Capstone comprehensive clinical case defense* (verified via 10-item post-reading MCQ).
+
+### Unit 27: Clinical Leadership, Center Directorship, and Crisis Systems
+- **Stage & Progression:** Stage 6 (Mastery Synthesis, Clinical Leadership, and Scholar-Practitioner Capstone — Expert development / Independent Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Clinical Leadership, Center Directorship, and Crisis Systems* within Counseling Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 26 and mastery of earlier Stage 5–6 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Clinical Leadership, Center Directorship, and Crisis Systems* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world counseling psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 26 (where applicable). Feeds directly into Unit 28.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Directing university counseling centers or community mental health clinics**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Directing university counseling centers or community mental health clinics; Empirical evidence, operationalization, and real-world application of Directing university counseling centers or community mental health clinics
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Directing university counseling centers or community mental health clinics* (verified via 10-item post-reading MCQ).
+  - **Part 02: Designing stepped-care triage to eliminate waitlists without burnout**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Designing stepped-care triage to eliminate waitlists without burnout; Empirical evidence, operationalization, and real-world application of Designing stepped-care triage to eliminate waitlists without burnout
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Designing stepped-care triage to eliminate waitlists without burnout* (verified via 10-item post-reading MCQ).
+  - **Part 03: Staffing, hiring, and retaining diverse clinical teams**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Staffing, hiring, and retaining diverse clinical teams; Empirical evidence, operationalization, and real-world application of Staffing, hiring, and retaining diverse clinical teams
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Staffing, hiring, and retaining diverse clinical teams* (verified via 10-item post-reading MCQ).
+  - **Part 04: Establishing clinic-wide risk management and postvention protocols**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Establishing clinic-wide risk management and postvention protocols; Empirical evidence, operationalization, and real-world application of Establishing clinic-wide risk management and postvention protocols
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Establishing clinic-wide risk management and postvention protocols* (verified via 10-item post-reading MCQ).
+  - **Part 05: Leading institutional trauma and campus/community crisis response**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Leading institutional trauma and campus/community crisis response; Empirical evidence, operationalization, and real-world application of Leading institutional trauma and campus/community crisis response
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Leading institutional trauma and campus/community crisis response* (verified via 10-item post-reading MCQ).
+  - **Part 06: Managing clinic budgets, grants, and insurance/reimbursement compliance**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Managing clinic budgets, grants, and insurance/reimbursement compliance; Empirical evidence, operationalization, and real-world application of Managing clinic budgets, grants, and insurance/reimbursement compliance
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Managing clinic budgets, grants, and insurance/reimbursement compliance* (verified via 10-item post-reading MCQ).
+  - **Part 07: Building quality assurance, peer review, and outcome dashboards**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Building quality assurance, peer review, and outcome dashboards; Empirical evidence, operationalization, and real-world application of Building quality assurance, peer review, and outcome dashboards
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Building quality assurance, peer review, and outcome dashboards* (verified via 10-item post-reading MCQ).
+  - **Part 08: Creating psychologically safe, anti-racist, inclusive clinic cultures**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Creating psychologically safe, anti-racist, inclusive clinic cultures; Empirical evidence, operationalization, and real-world application of Creating psychologically safe, anti-racist, inclusive clinic cultures
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Creating psychologically safe, anti-racist, inclusive clinic cultures* (verified via 10-item post-reading MCQ).
+  - **Part 09: Preventing clinician burnout through sustainable caseloads and supervision**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Preventing clinician burnout through sustainable caseloads and supervision; Empirical evidence, operationalization, and real-world application of Preventing clinician burnout through sustainable caseloads and supervision
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Preventing clinician burnout through sustainable caseloads and supervision* (verified via 10-item post-reading MCQ).
+  - **Part 10: Advocating to senior leadership for mental health infrastructure**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Advocating to senior leadership for mental health infrastructure; Empirical evidence, operationalization, and real-world application of Advocating to senior leadership for mental health infrastructure
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Advocating to senior leadership for mental health infrastructure* (verified via 10-item post-reading MCQ).
+  - **Part 11: Integrating digital therapeutics and AI triage safely into clinic ops**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Integrating digital therapeutics and AI triage safely into clinic ops; Empirical evidence, operationalization, and real-world application of Integrating digital therapeutics and AI triage safely into clinic ops
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Integrating digital therapeutics and AI triage safely into clinic ops* (verified via 10-item post-reading MCQ).
+  - **Part 12: Developing accredited internship and postdoctoral training programs**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Developing accredited internship and postdoctoral training programs; Empirical evidence, operationalization, and real-world application of Developing accredited internship and postdoctoral training programs
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Developing accredited internship and postdoctoral training programs* (verified via 10-item post-reading MCQ).
+  - **Part 13: Handling legal subpoenas, licensing board complaints, and media inquiries**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Handling legal subpoenas, licensing board complaints, and media inquiries; Empirical evidence, operationalization, and real-world application of Handling legal subpoenas, licensing board complaints, and media inquiries
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Handling legal subpoenas, licensing board complaints, and media inquiries* (verified via 10-item post-reading MCQ).
+  - **Part 14: Evaluating clinic equity: who is accessing care and who drops out**
+    - *Topics:* Evaluating clinic equity; Applied & methodological implications of evaluating clinic equity
+    - *Subtopics:* who is accessing care; who drops out
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evaluating clinic equity: who is accessing care and who drops out* (verified via 10-item post-reading MCQ).
+  - **Part 15: Forging regional partnerships with hospitals and crisis hotlines**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Forging regional partnerships with hospitals and crisis hotlines; Empirical evidence, operationalization, and real-world application of Forging regional partnerships with hospitals and crisis hotlines
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Forging regional partnerships with hospitals and crisis hotlines* (verified via 10-item post-reading MCQ).
+  - **Part 16: Leading organizational change during clinic transitions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Leading organizational change during clinic transitions; Empirical evidence, operationalization, and real-world application of Leading organizational change during clinic transitions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Leading organizational change during clinic transitions* (verified via 10-item post-reading MCQ).
+  - **Part 17: Capstone blueprint for a modern counseling center architecture**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Capstone blueprint for a modern counseling center architecture; Empirical evidence, operationalization, and real-world application of Capstone blueprint for a modern counseling center architecture
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Capstone blueprint for a modern counseling center architecture* (verified via 10-item post-reading MCQ).
+
+### Unit 28: Advanced Supervision, Training, and Gatekeeping Mastery
+- **Stage & Progression:** Stage 6 (Mastery Synthesis, Clinical Leadership, and Scholar-Practitioner Capstone — Expert development / Independent Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Advanced Supervision, Training, and Gatekeeping Mastery* within Counseling Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 27 and mastery of earlier Stage 5–6 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Advanced Supervision, Training, and Gatekeeping Mastery* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world counseling psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 27 (where applicable). Feeds directly into Unit 29.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Designing competency-based clinical supervision curricula**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Designing competency-based clinical supervision curricula; Empirical evidence, operationalization, and real-world application of Designing competency-based clinical supervision curricula
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Designing competency-based clinical supervision curricula* (verified via 10-item post-reading MCQ).
+  - **Part 02: Evaluating trainee clinical, ethical, and multicultural competencies**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Evaluating trainee clinical, ethical, and multicultural competencies; Empirical evidence, operationalization, and real-world application of Evaluating trainee clinical, ethical, and multicultural competencies
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evaluating trainee clinical, ethical, and multicultural competencies* (verified via 10-item post-reading MCQ).
+  - **Part 03: Navigating difficult gatekeeping conversations and formal remediation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Navigating difficult gatekeeping conversations and formal remediation; Empirical evidence, operationalization, and real-world application of Navigating difficult gatekeeping conversations and formal remediation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Navigating difficult gatekeeping conversations and formal remediation* (verified via 10-item post-reading MCQ).
+  - **Part 04: Supervising across theoretical orientations without imposing rigidity**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Supervising across theoretical orientations without imposing rigidity; Empirical evidence, operationalization, and real-world application of Supervising across theoretical orientations without imposing rigidity
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Supervising across theoretical orientations without imposing rigidity* (verified via 10-item post-reading MCQ).
+  - **Part 05: Facilitating courageous conversations about race, gender, and power in supervision**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Facilitating courageous conversations about race, gender, and power in supervision; Empirical evidence, operationalization, and real-world application of Facilitating courageous conversations about race, gender, and power in supervision
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Facilitating courageous conversations about race, gender, and power in supervision* (verified via 10-item post-reading MCQ).
+  - **Part 06: Training new supervisors ('supervision of supervision')**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Training new supervisors ('supervision of supervision'); Empirical evidence, operationalization, and real-world application of Training new supervisors ('supervision of supervision')
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Training new supervisors ('supervision of supervision')* (verified via 10-item post-reading MCQ).
+  - **Part 07: Resolving trainee-supervisor alliance ruptures constructively**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Resolving trainee-supervisor alliance ruptures constructively; Empirical evidence, operationalization, and real-world application of Resolving trainee-supervisor alliance ruptures constructively
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Resolving trainee-supervisor alliance ruptures constructively* (verified via 10-item post-reading MCQ).
+  - **Part 08: Evaluating video-recorded sessions using validated microskill/alliance rubrics**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Evaluating video-recorded sessions using validated microskill/alliance rubrics; Empirical evidence, operationalization, and real-world application of Evaluating video-recorded sessions using validated microskill/alliance rubrics
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evaluating video-recorded sessions using validated microskill/alliance rubrics* (verified via 10-item post-reading MCQ).
+  - **Part 09: Balancing supportive mentoring with objective evaluative accountability**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Balancing supportive mentoring with objective evaluative accountability; Empirical evidence, operationalization, and real-world application of Balancing supportive mentoring with objective evaluative accountability
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Balancing supportive mentoring with objective evaluative accountability* (verified via 10-item post-reading MCQ).
+  - **Part 10: Addressing trainee personal distress, impairment, and wellness referrals**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Addressing trainee personal distress, impairment, and wellness referrals; Empirical evidence, operationalization, and real-world application of Addressing trainee personal distress, impairment, and wellness referrals
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Addressing trainee personal distress, impairment, and wellness referrals* (verified via 10-item post-reading MCQ).
+  - **Part 11: Managing ethical and legal liability for supervisees' high-risk clients**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Managing ethical and legal liability for supervisees' high-risk clients; Empirical evidence, operationalization, and real-world application of Managing ethical and legal liability for supervisees' high-risk clients
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Managing ethical and legal liability for supervisees' high-risk clients* (verified via 10-item post-reading MCQ).
+  - **Part 12: Designing innovative simulation and deliberate-practice training labs**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Designing innovative simulation and deliberate-practice training labs; Empirical evidence, operationalization, and real-world application of Designing innovative simulation and deliberate-practice training labs
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Designing innovative simulation and deliberate-practice training labs* (verified via 10-item post-reading MCQ).
+  - **Part 13: Supporting international and first-generation counseling trainees**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Supporting international and first-generation counseling trainees; Empirical evidence, operationalization, and real-world application of Supporting international and first-generation counseling trainees
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Supporting international and first-generation counseling trainees* (verified via 10-item post-reading MCQ).
+  - **Part 14: Contributing to professional accreditation and licensing standards**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Contributing to professional accreditation and licensing standards; Empirical evidence, operationalization, and real-world application of Contributing to professional accreditation and licensing standards
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Contributing to professional accreditation and licensing standards* (verified via 10-item post-reading MCQ).
+  - **Part 15: Publishing scholarship on counseling pedagogy and supervision**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Publishing scholarship on counseling pedagogy and supervision; Empirical evidence, operationalization, and real-world application of Publishing scholarship on counseling pedagogy and supervision
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Publishing scholarship on counseling pedagogy and supervision* (verified via 10-item post-reading MCQ).
+  - **Part 16: Modeling lifelong reflective humility as a master supervisor**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Modeling lifelong reflective humility as a master supervisor; Empirical evidence, operationalization, and real-world application of Modeling lifelong reflective humility as a master supervisor
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Modeling lifelong reflective humility as a master supervisor* (verified via 10-item post-reading MCQ).
+  - **Part 17: Capstone supervision philosophy and remediation case simulation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Capstone supervision philosophy and remediation case simulation; Empirical evidence, operationalization, and real-world application of Capstone supervision philosophy and remediation case simulation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Capstone supervision philosophy and remediation case simulation* (verified via 10-item post-reading MCQ).
+
+### Unit 29: Counseling Research Leadership and Social Justice Scholarship
+- **Stage & Progression:** Stage 6 (Mastery Synthesis, Clinical Leadership, and Scholar-Practitioner Capstone — Expert development / Independent Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Counseling Research Leadership and Social Justice Scholarship* within Counseling Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 28 and mastery of earlier Stage 5–6 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Counseling Research Leadership and Social Justice Scholarship* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world counseling psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 28 (where applicable). Feeds directly into Unit 30.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Designing practice-based and community-participatory research studies**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Designing practice-based and community-participatory research studies; Empirical evidence, operationalization, and real-world application of Designing practice-based and community-participatory research studies
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Designing practice-based and community-participatory research studies* (verified via 10-item post-reading MCQ).
+  - **Part 02: Evaluating mechanisms of change and cultural adaptations in therapy**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Evaluating mechanisms of change and cultural adaptations in therapy; Empirical evidence, operationalization, and real-world application of Evaluating mechanisms of change and cultural adaptations in therapy
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evaluating mechanisms of change and cultural adaptations in therapy* (verified via 10-item post-reading MCQ).
+  - **Part 03: Using multilevel modeling to examine therapist and clinic effects**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Using multilevel modeling to examine therapist and clinic effects; Empirical evidence, operationalization, and real-world application of Using multilevel modeling to examine therapist and clinic effects
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Using multilevel modeling to examine therapist and clinic effects* (verified via 10-item post-reading MCQ).
+  - **Part 04: Conducting mixed-methods studies centering marginalized client voices**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Conducting mixed-methods studies centering marginalized client voices; Empirical evidence, operationalization, and real-world application of Conducting mixed-methods studies centering marginalized client voices
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Conducting mixed-methods studies centering marginalized client voices* (verified via 10-item post-reading MCQ).
+  - **Part 05: Pre-registering counseling trials and avoiding researcher allegiance bias**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Pre-registering counseling trials and avoiding researcher allegiance bias; Empirical evidence, operationalization, and real-world application of Pre-registering counseling trials and avoiding researcher allegiance bias
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Pre-registering counseling trials and avoiding researcher allegiance bias* (verified via 10-item post-reading MCQ).
+  - **Part 06: Writing competitive grants for mental health equity and prevention**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Writing competitive grants for mental health equity and prevention; Empirical evidence, operationalization, and real-world application of Writing competitive grants for mental health equity and prevention
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Writing competitive grants for mental health equity and prevention* (verified via 10-item post-reading MCQ).
+  - **Part 07: Publishing in Journal of Counseling Psychology and Counseling Psychologist**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Publishing in Journal of Counseling Psychology and Counseling Psychologist; Empirical evidence, operationalization, and real-world application of Publishing in Journal of Counseling Psychology and Counseling Psychologist
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Publishing in Journal of Counseling Psychology and Counseling Psychologist* (verified via 10-item post-reading MCQ).
+  - **Part 08: Translating research into accessible training workshops and policy briefs**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Translating research into accessible training workshops and policy briefs; Empirical evidence, operationalization, and real-world application of Translating research into accessible training workshops and policy briefs
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Translating research into accessible training workshops and policy briefs* (verified via 10-item post-reading MCQ).
+  - **Part 09: Partnering with policymakers on licensure parity and telehealth access**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Partnering with policymakers on licensure parity and telehealth access; Empirical evidence, operationalization, and real-world application of Partnering with policymakers on licensure parity and telehealth access
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Partnering with policymakers on licensure parity and telehealth access* (verified via 10-item post-reading MCQ).
+  - **Part 10: Auditing algorithmic mental health tools for bias and clinical safety**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Auditing algorithmic mental health tools for bias and clinical safety; Empirical evidence, operationalization, and real-world application of Auditing algorithmic mental health tools for bias and clinical safety
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Auditing algorithmic mental health tools for bias and clinical safety* (verified via 10-item post-reading MCQ).
+  - **Part 11: Leading national/international task forces on counseling standards**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Leading national/international task forces on counseling standards; Empirical evidence, operationalization, and real-world application of Leading national/international task forces on counseling standards
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Leading national/international task forces on counseling standards* (verified via 10-item post-reading MCQ).
+  - **Part 12: Mentoring early-career practitioner-scholars**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Mentoring early-career practitioner-scholars; Empirical evidence, operationalization, and real-world application of Mentoring early-career practitioner-scholars
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mentoring early-career practitioner-scholars* (verified via 10-item post-reading MCQ).
+  - **Part 13: Conducting peer review with constructive developmental rigor**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Conducting peer review with constructive developmental rigor; Empirical evidence, operationalization, and real-world application of Conducting peer review with constructive developmental rigor
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Conducting peer review with constructive developmental rigor* (verified via 10-item post-reading MCQ).
+  - **Part 14: Addressing structural determinants of distress in scholarly advocacy**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Addressing structural determinants of distress in scholarly advocacy; Empirical evidence, operationalization, and real-world application of Addressing structural determinants of distress in scholarly advocacy
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Addressing structural determinants of distress in scholarly advocacy* (verified via 10-item post-reading MCQ).
+  - **Part 15: Synthesizing qualitative and quantitative evidence for practice guidelines**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Synthesizing qualitative and quantitative evidence for practice guidelines; Empirical evidence, operationalization, and real-world application of Synthesizing qualitative and quantitative evidence for practice guidelines
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Synthesizing qualitative and quantitative evidence for practice guidelines* (verified via 10-item post-reading MCQ).
+  - **Part 16: Charting an impactful 5-year counseling scholarship agenda**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Charting an impactful 5-year counseling scholarship agenda; Empirical evidence, operationalization, and real-world application of Charting an impactful 5-year counseling scholarship agenda
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Charting an impactful 5-year counseling scholarship agenda* (verified via 10-item post-reading MCQ).
+  - **Part 17: Capstone counseling research & advocacy proposal**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Capstone counseling research & advocacy proposal; Empirical evidence, operationalization, and real-world application of Capstone counseling research & advocacy proposal
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Capstone counseling research & advocacy proposal* (verified via 10-item post-reading MCQ).
+
+### Unit 30: Lifelong Counselor Identity, Wisdom, and Ethical Stewardship
+- **Stage & Progression:** Stage 6 (Mastery Synthesis, Clinical Leadership, and Scholar-Practitioner Capstone — Expert development / Independent Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Lifelong Counselor Identity, Wisdom, and Ethical Stewardship* within Counseling Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 29 and mastery of earlier Stage 5–6 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Lifelong Counselor Identity, Wisdom, and Ethical Stewardship* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world counseling psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 29 (where applicable). Culminates in the Stage 6 Final Competency Profile and independent capstone.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Synthesizing personal values, theoretical mastery, and cultural humility**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Synthesizing personal values, theoretical mastery, and cultural humility; Empirical evidence, operationalization, and real-world application of Synthesizing personal values, theoretical mastery, and cultural humility
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Synthesizing personal values, theoretical mastery, and cultural humility* (verified via 10-item post-reading MCQ).
+  - **Part 02: Sustaining emotional vitality across decades of clinical witnessing**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Sustaining emotional vitality across decades of clinical witnessing; Empirical evidence, operationalization, and real-world application of Sustaining emotional vitality across decades of clinical witnessing
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sustaining emotional vitality across decades of clinical witnessing* (verified via 10-item post-reading MCQ).
+  - **Part 03: Building restorative personal practices, community, and creative outlets**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Building restorative personal practices, community, and creative outlets; Empirical evidence, operationalization, and real-world application of Building restorative personal practices, community, and creative outlets
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Building restorative personal practices, community, and creative outlets* (verified via 10-item post-reading MCQ).
+  - **Part 04: Navigating AI-era shifts: preserving irreducibly human therapeutic presence**
+    - *Topics:* Navigating AI-era shifts; Applied & methodological implications of navigating ai-era shifts
+    - *Subtopics:* preserving irreducibly human therapeutic presence; Empirical evidence and boundary conditions of navigating ai-era shifts
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Navigating AI-era shifts: preserving irreducibly human therapeutic presence* (verified via 10-item post-reading MCQ).
+  - **Part 05: Honoring client resilience and agency above clinical ego**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Honoring client resilience and agency above clinical ego; Empirical evidence, operationalization, and real-world application of Honoring client resilience and agency above clinical ego
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Honoring client resilience and agency above clinical ego* (verified via 10-item post-reading MCQ).
+  - **Part 06: Recognizing limits of counseling and partnering with systemic change**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Recognizing limits of counseling and partnering with systemic change; Empirical evidence, operationalization, and real-world application of Recognizing limits of counseling and partnering with systemic change
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Recognizing limits of counseling and partnering with systemic change* (verified via 10-item post-reading MCQ).
+  - **Part 07: Cultivating elder wisdom, mentoring, and generative leadership**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cultivating elder wisdom, mentoring, and generative leadership; Empirical evidence, operationalization, and real-world application of Cultivating elder wisdom, mentoring, and generative leadership
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cultivating elder wisdom, mentoring, and generative leadership* (verified via 10-item post-reading MCQ).
+  - **Part 08: Periodic ethical and legal self-audits as laws and tech evolve**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Periodic ethical and legal self-audits as laws and tech evolve; Empirical evidence, operationalization, and real-world application of Periodic ethical and legal self-audits as laws and tech evolve
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Periodic ethical and legal self-audits as laws and tech evolve* (verified via 10-item post-reading MCQ).
+  - **Part 09: Embracing uncertainty and complexity in human suffering and growth**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Embracing uncertainty and complexity in human suffering and growth; Empirical evidence, operationalization, and real-world application of Embracing uncertainty and complexity in human suffering and growth
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Embracing uncertainty and complexity in human suffering and growth* (verified via 10-item post-reading MCQ).
+  - **Part 10: Learning continuously from clients, supervisees, and diverse cultures**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Learning continuously from clients, supervisees, and diverse cultures; Empirical evidence, operationalization, and real-world application of Learning continuously from clients, supervisees, and diverse cultures
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Learning continuously from clients, supervisees, and diverse cultures* (verified via 10-item post-reading MCQ).
+  - **Part 11: Contributing pro bono service and public mental health literacy**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Contributing pro bono service and public mental health literacy; Empirical evidence, operationalization, and real-world application of Contributing pro bono service and public mental health literacy
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Contributing pro bono service and public mental health literacy* (verified via 10-item post-reading MCQ).
+  - **Part 12: Preparing for career transitions, legacy, and succession in practice**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Preparing for career transitions, legacy, and succession in practice; Empirical evidence, operationalization, and real-world application of Preparing for career transitions, legacy, and succession in practice
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Preparing for career transitions, legacy, and succession in practice* (verified via 10-item post-reading MCQ).
+  - **Part 13: Evaluating personal growth from novice helper to master practitioner**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Evaluating personal growth from novice helper to master practitioner; Empirical evidence, operationalization, and real-world application of Evaluating personal growth from novice helper to master practitioner
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evaluating personal growth from novice helper to master practitioner* (verified via 10-item post-reading MCQ).
+  - **Part 14: Integrating evidence, artistry, and compassion in every encounter**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Integrating evidence, artistry, and compassion in every encounter; Empirical evidence, operationalization, and real-world application of Integrating evidence, artistry, and compassion in every encounter
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Integrating evidence, artistry, and compassion in every encounter* (verified via 10-item post-reading MCQ).
+  - **Part 15: Articulating a mature, living professional manifesto**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Articulating a mature, living professional manifesto; Empirical evidence, operationalization, and real-world application of Articulating a mature, living professional manifesto
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Articulating a mature, living professional manifesto* (verified via 10-item post-reading MCQ).
+  - **Part 16: Final peer-reviewed integrative portfolio presentation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Final peer-reviewed integrative portfolio presentation; Empirical evidence, operationalization, and real-world application of Final peer-reviewed integrative portfolio presentation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Final peer-reviewed integrative portfolio presentation* (verified via 10-item post-reading MCQ).
+  - **Part 17: Comprehensive Counseling Psychology mastery defense**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Comprehensive Counseling Psychology mastery defense; Empirical evidence, operationalization, and real-world application of Comprehensive Counseling Psychology mastery defense
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Comprehensive Counseling Psychology mastery defense* (verified via 10-item post-reading MCQ).
+
+## D. Progression Map
+1. **Stage 1 (Beginner — Foundations):** Establishes core definitions, historical evolution, scope, and foundational principles.
+2. **Stage 2 (Beginner to Intermediate — Conceptual Understanding):** Develops fluency in core theories, classifications, and explanatory models.
+3. **Stage 3 (Intermediate — Technical Competence):** Builds procedural mastery in assessment, experimental/analytical methods, and applied tools.
+4. **Stage 4 (Intermediate to Advanced — Advanced Knowledge):** Introduces specialized frameworks, complex interactions, and contemporary developments.
+5. **Stage 5 (Advanced — Critical Understanding):** Trains learners to interrogate assumptions, replication debates, ethical tensions, and competing paradigms.
+6. **Stage 6 (Expert Development — Independent Competence):** Integrates all prior stages into original research design, complex case/system architecture, and scholarly leadership.
+
+## E. Assessment Framework
+- **Per-Part Micro-Assessment:** Every part concludes with a 10-question diagnostic MCQ (recall, conceptual differentiation, scenario application, and critical thinking) with immediate feedback and spaced-revision flagging.
+- **Unit-Level Formative Checks:** Short-answer syntheses, methodological error-spotting drills, and applied case formulations.
+- **Stage-Level Summative Evaluations:** Cumulative mixed-format exams (MCQs + structured essays + data/case critique) gating progression across Beginner, Intermediate, and Advanced tiers.
+- **Capstone Independent Project (Stage 6):** Original research proposal, psychometric/statistical pipeline, or applied intervention blueprint defended against peer/expert critique.
+
+## F. Final Competency Profile
+Upon completing all 6 stages (30 units, 510 parts) of **Counseling Psychology**, the learner can:
+- Articulate the historical, philosophical, and empirical foundations of Counseling Psychology using precise academic terminology.
+- Compare and synthesize competing theoretical models without conflating levels of analysis.
+- Select, execute, and interpret appropriate research, quantitative, or applied methods while controlling bias and confounds.
+- Critically audit published literature for methodological rigor, generalizability, cultural fairness, and ethical compliance.
+- Design and defend independent scholarly, clinical, or applied projects from problem formulation through dissemination.
+
+## G. Quality Audit
+- **Foundational & Advanced Coverage:** Verified across 6 progressive stages (30 units, 510 distinct parts) with explicit Stage 1→6 scaffolding.
+- **Duplication & Sequencing Check:** All unit and part titles within the category are distinct and sequenced from foundational definitions to expert capstone synthesis.
+- **Theory-Practice Balance:** Stages 1–2 anchor theory/concepts; Stages 3–4 anchor methods/applications; Stages 5–6 anchor critique/independent execution.
+- **Limitations & Specialist Prerequisites:** Stage 5–6 quantitative, neurobiological, or clinical units assume mastery of Stage 3–4 methods and may benefit from parallel practice in Research Methodology and Psychological Statistics.

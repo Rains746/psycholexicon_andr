@@ -1,0 +1,2548 @@
+# Positive Psychology — Master Academic Syllabus
+
+## A. Curriculum Overview
+- **Subject Name:** Positive Psychology
+- **Academic Scope:** Hedonic/eudaimonic well-being, positive emotions, character strengths, flow, resilience, PTG, PPIs, positive education/orgs, and PP 2.0/3.0.
+- **Intended Learner Level:** Undergraduate to Applied Well-Being Specialist (progressive 6-stage mastery)
+- **Overall Purpose:** Build progressive mastery in Positive Psychology from foundational definitions and historical roots through theoretical frameworks, technical/methodological competence, advanced specialization, critical evaluation, and independent research or professional application.
+- **Prerequisites:** Stage 1 requires no prior specialist background beyond general academic literacy; Stages 2–6 sequentially require mastery of preceding stages.
+- **Learning Philosophy:** Spiral, mastery-oriented progression pairing conceptual depth, technical operationalization, critical debate analysis, and 10-question active-recall verification after every part.
+- **Total Stages and Units:** 6 Stages | 30 Units | 510 Parts
+
+## B. Curriculum Roadmap
+### Stage 1: Foundations of Positive Psychology, Hedonic and Eudaimonic Well-Being (Beginner | Foundations)
+*Definitions, historical evolution, core terminology, scope, and foundational principles.*
+- **Unit 1:** Origins, Scope, and Paradigms of Positive Psychology (17 parts)
+- **Unit 2:** Positive Emotions and the Broaden-and-Build Theory (17 parts)
+- **Unit 3:** Happiness Determinants, Money, and Circumstantial Myths (17 parts)
+- **Unit 4:** Character Strengths, Virtues, and Talent Development (17 parts)
+- **Unit 5:** Flow, Intrinsic Motivation, and Optimal Experience (17 parts)
+
+### Stage 2: Gratitude, Mindfulness, Optimism, and Meaning (Beginner to intermediate | Conceptual Understanding)
+*Core theories, classifications, mechanisms, and foundational analytical frameworks.*
+- **Unit 6:** Gratitude, Appreciation, and Prosocial Reciprocity (17 parts)
+- **Unit 7:** Mindfulness, Compassion, and Self-Compassion (17 parts)
+- **Unit 8:** Optimism, Hope, and Future-Oriented Thinking (17 parts)
+- **Unit 9:** Meaning in Life, Purpose, and Existential Positive Psychology (17 parts)
+- **Unit 10:** Positive Relationships, Forgiveness, and Prosociality (17 parts)
+
+### Stage 3: Resilience, Post-Traumatic Growth, and Positive Interventions (Intermediate | Technical Competence)
+*Research/clinical/applied methods, measurement tools, procedures, and structured applications.*
+- **Unit 11:** Resilience, Coping Flexibility, and Adversity Navigation (17 parts)
+- **Unit 12:** Post-Traumatic Growth (PTG) and Wisdom Development (17 parts)
+- **Unit 13:** Positive Psychology Interventions (PPIs): Efficacy and Person-Activity Fit (17 parts)
+- **Unit 14:** Positive Education and Youth Flourishing (17 parts)
+- **Unit 15:** Positive Organizational Scholarship (POS) and Thriving at Work (17 parts)
+
+### Stage 4: Positive Clinical Psychology, Coaching, and Cultural Perspectives (Intermediate to advanced | Advanced Knowledge)
+*Specialized models, complex interactions, contemporary empirical developments, and advanced methods.*
+- **Unit 16:** Positive Clinical Psychology and Dual-Factor Mental Health (17 parts)
+- **Unit 17:** Evidence-Based Coaching Psychology (17 parts)
+- **Unit 18:** Cross-Cultural, Indigenous, and Non-Western Well-Being (17 parts)
+- **Unit 19:** Positive Aging, Leisure, Creativity, and Aesthetic Flourishing (17 parts)
+- **Unit 20:** Positive Institutions, Economics, and Well-Being Public Policy (17 parts)
+
+### Stage 5: Methodological Rigor, Psychometrics, and Second/Third Wave Theory (Advanced | Critical Understanding)
+*Theoretical debates, methodological limitations, replication/validity controversies, and competing paradigms.*
+- **Unit 21:** Methodological Critiques and Open-Science Reform in Positive Psychology (17 parts)
+- **Unit 22:** Second Wave (PP 2.0) and Third Wave Positive Psychology (17 parts)
+- **Unit 23:** Neurobiology and Psychophysiology of Flourishing (17 parts)
+- **Unit 24:** Dynamic and Idiographic Modeling of Well-Being (17 parts)
+- **Unit 25:** Ethical, Philosophical, and Societal Critiques of Happiness Science (17 parts)
+
+### Stage 6: Mastery Synthesis, Systemic Design, and Applied Flourishing Leadership (Expert development | Independent Competence)
+*Original research design, professional/clinical execution, synthesis, and capstone problem-solving.*
+- **Unit 26:** Designing Rigorous Multi-Component Well-Being Programs (17 parts)
+- **Unit 27:** Positive Psychology in Clinical, Educational, and Organizational Systems (17 parts)
+- **Unit 28:** Advanced Research Leadership in Flourishing Science (17 parts)
+- **Unit 29:** Executive & Master Coaching Integration (17 parts)
+- **Unit 30:** Personal & Professional Flourishing Synthesis (17 parts)
+
+## C. Detailed Syllabus
+### Unit 1: Origins, Scope, and Paradigms of Positive Psychology
+- **Stage & Progression:** Stage 1 (Foundations of Positive Psychology, Hedonic and Eudaimonic Well-Being — Beginner / Foundations)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Origins, Scope, and Paradigms of Positive Psychology* within Positive Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** None (entry-level foundational unit).
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Origins, Scope, and Paradigms of Positive Psychology* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world positive psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 1 (where applicable). Feeds directly into Unit 2.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Martin Seligman's 1998 APA presidential address and paradigm shift**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Martin Seligman's 1998 APA presidential address and paradigm shift; Empirical evidence, operationalization, and real-world application of Martin Seligman's 1998 APA presidential address and paradigm shift
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Martin Seligman's 1998 APA presidential address and paradigm shift* (verified via 10-item post-reading MCQ).
+  - **Part 02: Historical precursors: Aristotle's eudaimonia, William James, Maslow, Rogers**
+    - *Topics:* Historical precursors; Applied & methodological implications of historical precursors
+    - *Subtopics:* Aristotle's eudaimonia; William James; Maslow; Rogers
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Historical precursors: Aristotle's eudaimonia, William James, Maslow, Rogers* (verified via 10-item post-reading MCQ).
+  - **Part 03: Balancing pathology ('disease model') with flourishing and strengths**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Balancing pathology ('disease model') with flourishing and strengths; Empirical evidence, operationalization, and real-world application of Balancing pathology ('disease model') with flourishing and strengths
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Balancing pathology ('disease model') with flourishing and strengths* (verified via 10-item post-reading MCQ).
+  - **Part 04: Three pillars of positive psychology: experiences, traits, institutions**
+    - *Topics:* Three pillars of positive psychology; Applied & methodological implications of three pillars of positive psychology
+    - *Subtopics:* experiences; traits; institutions
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Three pillars of positive psychology: experiences, traits, institutions* (verified via 10-item post-reading MCQ).
+  - **Part 05: Distinguishing empirical positive psychology from pop self-help**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Distinguishing empirical positive psychology from pop self-help; Empirical evidence, operationalization, and real-world application of Distinguishing empirical positive psychology from pop self-help
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Distinguishing empirical positive psychology from pop self-help* (verified via 10-item post-reading MCQ).
+  - **Part 06: Critiques of 'toxic positivity' and coercive happiness culture**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Critiques of 'toxic positivity' and coercive happiness culture; Empirical evidence, operationalization, and real-world application of Critiques of 'toxic positivity' and coercive happiness culture
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Critiques of 'toxic positivity' and coercive happiness culture* (verified via 10-item post-reading MCQ).
+  - **Part 07: Second Wave Positive Psychology (PP 2.0): embracing the dark side**
+    - *Topics:* Second Wave Positive Psychology (PP 2.0); Applied & methodological implications of second wave positive psychology (pp 2.0)
+    - *Subtopics:* embracing the dark side; Empirical evidence and boundary conditions of second wave positive psychology (pp 2.0)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Second Wave Positive Psychology (PP 2.0): embracing the dark side* (verified via 10-item post-reading MCQ).
+  - **Part 08: Third Wave Positive Psychology: systemic, cultural, and ecological turns**
+    - *Topics:* Third Wave Positive Psychology; Applied & methodological implications of third wave positive psychology
+    - *Subtopics:* systemic; cultural; ecological turns
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Third Wave Positive Psychology: systemic, cultural, and ecological turns* (verified via 10-item post-reading MCQ).
+  - **Part 09: Keyes's Two-Continua Model: mental health vs mental illness**
+    - *Topics:* Keyes's Two-Continua Model; Applied & methodological implications of keyes's two-continua model
+    - *Subtopics:* mental health; mental illness
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Keyes's Two-Continua Model: mental health vs mental illness* (verified via 10-item post-reading MCQ).
+  - **Part 10: Languishing, moderate mental health, and flourishing prevalence**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Languishing, moderate mental health, and flourishing prevalence; Empirical evidence, operationalization, and real-world application of Languishing, moderate mental health, and flourishing prevalence
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Languishing, moderate mental health, and flourishing prevalence* (verified via 10-item post-reading MCQ).
+  - **Part 11: Hedonic well-being (pleasure, positive affect) vs Eudaimonic (meaning, growth)**
+    - *Topics:* Conceptual definition and assumptions of Hedonic well-being (pleasure, positive affect); Conceptual definition and assumptions of Eudaimonic (meaning, growth); Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Hedonic well-being (pleasure, positive affect); Core mechanisms of Eudaimonic (meaning, growth); Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Hedonic well-being (pleasure, positive affect) vs Eudaimonic (meaning, growth)* (verified via 10-item post-reading MCQ).
+  - **Part 12: Subjective Well-Being (SWB) tripartite model (Diener): life satisfaction, PA, NA**
+    - *Topics:* Subjective Well-Being (SWB) tripartite model (Diener); Applied & methodological implications of subjective well-being (swb) tripartite model (diener)
+    - *Subtopics:* life satisfaction; PA; NA
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Subjective Well-Being (SWB) tripartite model (Diener): life satisfaction, PA, NA* (verified via 10-item post-reading MCQ).
+  - **Part 13: Ryff's Six-Factor Psychological Well-Being (PWB) model**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ryff's Six-Factor Psychological Well-Being (PWB) model; Empirical evidence, operationalization, and real-world application of Ryff's Six-Factor Psychological Well-Being (PWB) model
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ryff's Six-Factor Psychological Well-Being (PWB) model* (verified via 10-item post-reading MCQ).
+  - **Part 14: Seligman's PERMA model (and PERMA+4 workplace extensions)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Seligman's PERMA model (and PERMA+4 workplace extensions); Empirical evidence, operationalization, and real-world application of Seligman's PERMA model (and PERMA+4 workplace extensions)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Seligman's PERMA model (and PERMA+4 workplace extensions)* (verified via 10-item post-reading MCQ).
+  - **Part 15: Measurement tools: SWLS, PANAS, SPANE, Flourishing Scale**
+    - *Topics:* Measurement tools; Applied & methodological implications of measurement tools
+    - *Subtopics:* SWLS; PANAS; SPANE; Flourishing Scale
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Measurement tools: SWLS, PANAS, SPANE, Flourishing Scale* (verified via 10-item post-reading MCQ).
+  - **Part 16: Cross-sectional vs longitudinal and experimental designs in well-being**
+    - *Topics:* Conceptual definition and assumptions of Cross-sectional; Conceptual definition and assumptions of longitudinal and experimental designs in well-being; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Cross-sectional; Core mechanisms of longitudinal and experimental designs in well-being; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cross-sectional vs longitudinal and experimental designs in well-being* (verified via 10-item post-reading MCQ).
+  - **Part 17: Cultural relativity in defining a 'good life'**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cultural relativity in defining a 'good life'; Empirical evidence, operationalization, and real-world application of Cultural relativity in defining a 'good life'
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cultural relativity in defining a 'good life'* (verified via 10-item post-reading MCQ).
+
+### Unit 2: Positive Emotions and the Broaden-and-Build Theory
+- **Stage & Progression:** Stage 1 (Foundations of Positive Psychology, Hedonic and Eudaimonic Well-Being — Beginner / Foundations)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Positive Emotions and the Broaden-and-Build Theory* within Positive Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 1 and mastery of earlier Stage 1–1 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Positive Emotions and the Broaden-and-Build Theory* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world positive psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 1 (where applicable). Feeds directly into Unit 3.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Evolutionary functions of negative vs positive emotions**
+    - *Topics:* Conceptual definition and assumptions of Evolutionary functions of negative; Conceptual definition and assumptions of positive emotions; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Evolutionary functions of negative; Core mechanisms of positive emotions; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evolutionary functions of negative vs positive emotions* (verified via 10-item post-reading MCQ).
+  - **Part 02: Fredrickson's Broaden-and-Build Theory of positive emotions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Fredrickson's Broaden-and-Build Theory of positive emotions; Empirical evidence, operationalization, and real-world application of Fredrickson's Broaden-and-Build Theory of positive emotions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Fredrickson's Broaden-and-Build Theory of positive emotions* (verified via 10-item post-reading MCQ).
+  - **Part 03: Broadening thought-action repertoires (visual attention, creativity)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Broadening thought-action repertoires (visual attention, creativity); Empirical evidence, operationalization, and real-world application of Broadening thought-action repertoires (visual attention, creativity)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Broadening thought-action repertoires (visual attention, creativity)* (verified via 10-item post-reading MCQ).
+  - **Part 04: Building durable physical, intellectual, social, and psychological resources**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Building durable physical, intellectual, social, and psychological resources; Empirical evidence, operationalization, and real-world application of Building durable physical, intellectual, social, and psychological resources
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Building durable physical, intellectual, social, and psychological resources* (verified via 10-item post-reading MCQ).
+  - **Part 05: Undoing hypothesis: cardiovascular recovery after stress via positive affect**
+    - *Topics:* Undoing hypothesis; Applied & methodological implications of undoing hypothesis
+    - *Subtopics:* cardiovascular recovery after stress via positive affect; Empirical evidence and boundary conditions of undoing hypothesis
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Undoing hypothesis: cardiovascular recovery after stress via positive affect* (verified via 10-item post-reading MCQ).
+  - **Part 06: Upward spirals of positive emotions and resilience**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Upward spirals of positive emotions and resilience; Empirical evidence, operationalization, and real-world application of Upward spirals of positive emotions and resilience
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Upward spirals of positive emotions and resilience* (verified via 10-item post-reading MCQ).
+  - **Part 07: Ten key positive emotions: joy, gratitude, serenity, interest, hope, pride, amusement, inspiration, awe, love**
+    - *Topics:* Ten key positive emotions; Applied & methodological implications of ten key positive emotions
+    - *Subtopics:* joy; gratitude; serenity; interest; hope; pride; amusement; inspiration; awe; love
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ten key positive emotions: joy, gratitude, serenity, interest, hope, pride, amusement, inspiration, awe, love* (verified via 10-item post-reading MCQ).
+  - **Part 08: Awe (Keltner & Haidt): vastness, accommodation, and the 'small self'**
+    - *Topics:* Awe (Keltner & Haidt); Applied & methodological implications of awe (keltner & haidt)
+    - *Subtopics:* vastness; accommodation; the 'small self'
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Awe (Keltner & Haidt): vastness, accommodation, and the 'small self'* (verified via 10-item post-reading MCQ).
+  - **Part 09: Elevation (moral beauty) and kama muta (being moved)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Elevation (moral beauty) and kama muta (being moved); Empirical evidence, operationalization, and real-world application of Elevation (moral beauty) and kama muta (being moved)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Elevation (moral beauty) and kama muta (being moved)* (verified via 10-item post-reading MCQ).
+  - **Part 10: Positivity resonance (Fredrickson): shared positive affect and biobehavioral synchrony**
+    - *Topics:* Positivity resonance (Fredrickson); Applied & methodological implications of positivity resonance (fredrickson)
+    - *Subtopics:* shared positive affect; biobehavioral synchrony
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Positivity resonance (Fredrickson): shared positive affect and biobehavioral synchrony* (verified via 10-item post-reading MCQ).
+  - **Part 11: Affective forecasting errors: impact bias and immune neglect**
+    - *Topics:* Affective forecasting errors; Applied & methodological implications of affective forecasting errors
+    - *Subtopics:* impact bias; immune neglect
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Affective forecasting errors: impact bias and immune neglect* (verified via 10-item post-reading MCQ).
+  - **Part 12: Hedonic treadmill (Brickman & Campbell) and revised set-point theory**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Hedonic treadmill (Brickman & Campbell) and revised set-point theory; Empirical evidence, operationalization, and real-world application of Hedonic treadmill (Brickman & Campbell) and revised set-point theory
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Hedonic treadmill (Brickman & Campbell) and revised set-point theory* (verified via 10-item post-reading MCQ).
+  - **Part 13: Hedonic adaptation prevention model (Sheldon & Lyubomirsky)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Hedonic adaptation prevention model (Sheldon & Lyubomirsky); Empirical evidence, operationalization, and real-world application of Hedonic adaptation prevention model (Sheldon & Lyubomirsky)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Hedonic adaptation prevention model (Sheldon & Lyubomirsky)* (verified via 10-item post-reading MCQ).
+  - **Part 14: Emodiversity (variety of emotions) vs simple positivity**
+    - *Topics:* Conceptual definition and assumptions of Emodiversity (variety of emotions); Conceptual definition and assumptions of simple positivity; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Emodiversity (variety of emotions); Core mechanisms of simple positivity; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Emodiversity (variety of emotions) vs simple positivity* (verified via 10-item post-reading MCQ).
+  - **Part 15: Prioritizing positivity vs overvaluing happiness (Mauss paradox)**
+    - *Topics:* Conceptual definition and assumptions of Prioritizing positivity; Conceptual definition and assumptions of overvaluing happiness (Mauss paradox); Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Prioritizing positivity; Core mechanisms of overvaluing happiness (Mauss paradox); Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Prioritizing positivity vs overvaluing happiness (Mauss paradox)* (verified via 10-item post-reading MCQ).
+  - **Part 16: Physiological correlates of positive affect (vagal tone, inflammation)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Physiological correlates of positive affect (vagal tone, inflammation); Empirical evidence, operationalization, and real-world application of Physiological correlates of positive affect (vagal tone, inflammation)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Physiological correlates of positive affect (vagal tone, inflammation)* (verified via 10-item post-reading MCQ).
+  - **Part 17: Measuring micro-moments of positive emotion with EMA**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Measuring micro-moments of positive emotion with EMA; Empirical evidence, operationalization, and real-world application of Measuring micro-moments of positive emotion with EMA
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Measuring micro-moments of positive emotion with EMA* (verified via 10-item post-reading MCQ).
+
+### Unit 3: Happiness Determinants, Money, and Circumstantial Myths
+- **Stage & Progression:** Stage 1 (Foundations of Positive Psychology, Hedonic and Eudaimonic Well-Being — Beginner / Foundations)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Happiness Determinants, Money, and Circumstantial Myths* within Positive Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 2 and mastery of earlier Stage 1–1 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Happiness Determinants, Money, and Circumstantial Myths* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world positive psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 2 (where applicable). Feeds directly into Unit 4.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Lyubomirsky's sustainable happiness pie chart debates (genes, circumstances, intentional activity)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Lyubomirsky's sustainable happiness pie chart debates (genes, circumstances, intentional activity); Empirical evidence, operationalization, and real-world application of Lyubomirsky's sustainable happiness pie chart debates (genes, circumstances, intentional activity)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Lyubomirsky's sustainable happiness pie chart debates (genes, circumstances, intentional activity)* (verified via 10-item post-reading MCQ).
+  - **Part 02: Heritability of subjective well-being (~30-40%) and gene-environment interplay**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Heritability of subjective well-being (~30-40%) and gene-environment interplay; Empirical evidence, operationalization, and real-world application of Heritability of subjective well-being (~30-40%) and gene-environment interplay
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Heritability of subjective well-being (~30-40%) and gene-environment interplay* (verified via 10-item post-reading MCQ).
+  - **Part 03: Personality predictors: Extraversion, Neuroticism, Conscientiousness**
+    - *Topics:* Personality predictors; Applied & methodological implications of personality predictors
+    - *Subtopics:* Extraversion; Neuroticism; Conscientiousness
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Personality predictors: Extraversion, Neuroticism, Conscientiousness* (verified via 10-item post-reading MCQ).
+  - **Part 04: Easterlin Paradox: national GDP growth vs stagnant average happiness**
+    - *Topics:* Easterlin Paradox; Applied & methodological implications of easterlin paradox
+    - *Subtopics:* national GDP growth; stagnant average happiness
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Easterlin Paradox: national GDP growth vs stagnant average happiness* (verified via 10-item post-reading MCQ).
+  - **Part 05: Income and well-being: Kahneman & Deaton vs Killingsworth high-income findings**
+    - *Topics:* Income and well-being; Applied & methodological implications of income and well-being
+    - *Subtopics:* Kahneman & Deaton; Killingsworth high-income findings
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Income and well-being: Kahneman & Deaton vs Killingsworth high-income findings* (verified via 10-item post-reading MCQ).
+  - **Part 06: Prosocial spending (Dunn): spending on others boosts happiness more than self**
+    - *Topics:* Prosocial spending (Dunn); Applied & methodological implications of prosocial spending (dunn)
+    - *Subtopics:* spending on others boosts happiness more than self; Empirical evidence and boundary conditions of prosocial spending (dunn)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Prosocial spending (Dunn): spending on others boosts happiness more than self* (verified via 10-item post-reading MCQ).
+  - **Part 07: Experiential purchases versus material possessions (Gilovich)**
+    - *Topics:* Conceptual definition and assumptions of Experiential purchases; Conceptual definition and assumptions of material possessions (Gilovich); Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Experiential purchases; Core mechanisms of material possessions (Gilovich); Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Experiential purchases versus material possessions (Gilovich)* (verified via 10-item post-reading MCQ).
+  - **Part 08: Time affluence vs material affluence and buying time to cut stress**
+    - *Topics:* Conceptual definition and assumptions of Time affluence; Conceptual definition and assumptions of material affluence and buying time to cut stress; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Time affluence; Core mechanisms of material affluence and buying time to cut stress; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Time affluence vs material affluence and buying time to cut stress* (verified via 10-item post-reading MCQ).
+  - **Part 09: Age and well-being U-curve debates and socioemotional selectivity theory**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Age and well-being U-curve debates and socioemotional selectivity theory; Empirical evidence, operationalization, and real-world application of Age and well-being U-curve debates and socioemotional selectivity theory
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Age and well-being U-curve debates and socioemotional selectivity theory* (verified via 10-item post-reading MCQ).
+  - **Part 10: Marriage, parenthood, and the 'focusing illusion'**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Marriage, parenthood, and the 'focusing illusion'; Empirical evidence, operationalization, and real-world application of Marriage, parenthood, and the 'focusing illusion'
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Marriage, parenthood, and the 'focusing illusion'* (verified via 10-item post-reading MCQ).
+  - **Part 11: Social connection as the strongest consistent predictor (Harvard Grant Study)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Social connection as the strongest consistent predictor (Harvard Grant Study); Empirical evidence, operationalization, and real-world application of Social connection as the strongest consistent predictor (Harvard Grant Study)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Social connection as the strongest consistent predictor (Harvard Grant Study)* (verified via 10-item post-reading MCQ).
+  - **Part 12: Weak ties (Sandstrom & Dunn) and everyday stranger interactions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Weak ties (Sandstrom & Dunn) and everyday stranger interactions; Empirical evidence, operationalization, and real-world application of Weak ties (Sandstrom & Dunn) and everyday stranger interactions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Weak ties (Sandstrom & Dunn) and everyday stranger interactions* (verified via 10-item post-reading MCQ).
+  - **Part 13: Nature exposure, green/blue spaces, and urban well-being**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Nature exposure, green/blue spaces, and urban well-being; Empirical evidence, operationalization, and real-world application of Nature exposure, green/blue spaces, and urban well-being
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Nature exposure, green/blue spaces, and urban well-being* (verified via 10-item post-reading MCQ).
+  - **Part 14: Physical health, sleep, and exercise reciprocity with happiness**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Physical health, sleep, and exercise reciprocity with happiness; Empirical evidence, operationalization, and real-world application of Physical health, sleep, and exercise reciprocity with happiness
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Physical health, sleep, and exercise reciprocity with happiness* (verified via 10-item post-reading MCQ).
+  - **Part 15: World Happiness Report methodology (Cantril Ladder) and Nordic welfare factors**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of World Happiness Report methodology (Cantril Ladder) and Nordic welfare factors; Empirical evidence, operationalization, and real-world application of World Happiness Report methodology (Cantril Ladder) and Nordic welfare factors
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *World Happiness Report methodology (Cantril Ladder) and Nordic welfare factors* (verified via 10-item post-reading MCQ).
+  - **Part 16: Why chasing happiness directly often backfires**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Why chasing happiness directly often backfires; Empirical evidence, operationalization, and real-world application of Why chasing happiness directly often backfires
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Why chasing happiness directly often backfires* (verified via 10-item post-reading MCQ).
+  - **Part 17: Distinguishing life evaluation from momentary affective experience**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Distinguishing life evaluation from momentary affective experience; Empirical evidence, operationalization, and real-world application of Distinguishing life evaluation from momentary affective experience
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Distinguishing life evaluation from momentary affective experience* (verified via 10-item post-reading MCQ).
+
+### Unit 4: Character Strengths, Virtues, and Talent Development
+- **Stage & Progression:** Stage 1 (Foundations of Positive Psychology, Hedonic and Eudaimonic Well-Being — Beginner / Foundations)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Character Strengths, Virtues, and Talent Development* within Positive Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 3 and mastery of earlier Stage 1–1 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Character Strengths, Virtues, and Talent Development* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world positive psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 3 (where applicable). Feeds directly into Unit 5.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Peterson and Seligman's Values in Action (VIA) classification**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Peterson and Seligman's Values in Action (VIA) classification; Empirical evidence, operationalization, and real-world application of Peterson and Seligman's Values in Action (VIA) classification
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Peterson and Seligman's Values in Action (VIA) classification* (verified via 10-item post-reading MCQ).
+  - **Part 02: Six core virtues: wisdom, courage, humanity, justice, temperance, transcendence**
+    - *Topics:* Six core virtues; Applied & methodological implications of six core virtues
+    - *Subtopics:* wisdom; courage; humanity; justice; temperance; transcendence
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Six core virtues: wisdom, courage, humanity, justice, temperance, transcendence* (verified via 10-item post-reading MCQ).
+  - **Part 03: 24 character strengths and criteria for inclusion**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of 24 character strengths and criteria for inclusion; Empirical evidence, operationalization, and real-world application of 24 character strengths and criteria for inclusion
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *24 character strengths and criteria for inclusion* (verified via 10-item post-reading MCQ).
+  - **Part 04: Signature strengths: identification, ownership, and celebration**
+    - *Topics:* Signature strengths; Applied & methodological implications of signature strengths
+    - *Subtopics:* identification; ownership; celebration
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Signature strengths: identification, ownership, and celebration* (verified via 10-item post-reading MCQ).
+  - **Part 05: Using signature strengths in a new way intervention**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Using signature strengths in a new way intervention; Empirical evidence, operationalization, and real-world application of Using signature strengths in a new way intervention
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Using signature strengths in a new way intervention* (verified via 10-item post-reading MCQ).
+  - **Part 06: Strengths overuse, underuse, and optimal balance (Niemiec)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Strengths overuse, underuse, and optimal balance (Niemiec); Empirical evidence, operationalization, and real-world application of Strengths overuse, underuse, and optimal balance (Niemiec)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Strengths overuse, underuse, and optimal balance (Niemiec)* (verified via 10-item post-reading MCQ).
+  - **Part 07: Strengths-based parenting and education outcomes**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Strengths-based parenting and education outcomes; Empirical evidence, operationalization, and real-world application of Strengths-based parenting and education outcomes
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Strengths-based parenting and education outcomes* (verified via 10-item post-reading MCQ).
+  - **Part 08: Gallup CliftonStrengths vs VIA conceptual and psychometric differences**
+    - *Topics:* Conceptual definition and assumptions of Gallup CliftonStrengths; Conceptual definition and assumptions of VIA conceptual and psychometric differences; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Gallup CliftonStrengths; Core mechanisms of VIA conceptual and psychometric differences; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Gallup CliftonStrengths vs VIA conceptual and psychometric differences* (verified via 10-item post-reading MCQ).
+  - **Part 09: Grit (Duckworth): passion and perseverance for long-term goals**
+    - *Topics:* Grit (Duckworth); Applied & methodological implications of grit (duckworth)
+    - *Subtopics:* passion; perseverance for long-term goals
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Grit (Duckworth): passion and perseverance for long-term goals* (verified via 10-item post-reading MCQ).
+  - **Part 10: Critiques of grit: overlap with Conscientiousness and structural neglect**
+    - *Topics:* Critiques of grit; Applied & methodological implications of critiques of grit
+    - *Subtopics:* overlap with Conscientiousness; structural neglect
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Critiques of grit: overlap with Conscientiousness and structural neglect* (verified via 10-item post-reading MCQ).
+  - **Part 11: Growth mindset (Dweck) vs fixed mindset and recent meta-analytic nuances**
+    - *Topics:* Conceptual definition and assumptions of Growth mindset (Dweck); Conceptual definition and assumptions of fixed mindset and recent meta-analytic nuances; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Growth mindset (Dweck); Core mechanisms of fixed mindset and recent meta-analytic nuances; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Growth mindset (Dweck) vs fixed mindset and recent meta-analytic nuances* (verified via 10-item post-reading MCQ).
+  - **Part 12: Intellectual humility and open-minded thinking**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Intellectual humility and open-minded thinking; Empirical evidence, operationalization, and real-world application of Intellectual humility and open-minded thinking
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Intellectual humility and open-minded thinking* (verified via 10-item post-reading MCQ).
+  - **Part 13: Curiosity (Kashdan): joyous exploration vs deprivation sensitivity**
+    - *Topics:* Curiosity (Kashdan); Applied & methodological implications of curiosity (kashdan)
+    - *Subtopics:* joyous exploration; deprivation sensitivity
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Curiosity (Kashdan): joyous exploration vs deprivation sensitivity* (verified via 10-item post-reading MCQ).
+  - **Part 14: Creativity, divergent thinking, and everyday 'little-c' creativity**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Creativity, divergent thinking, and everyday 'little-c' creativity; Empirical evidence, operationalization, and real-world application of Creativity, divergent thinking, and everyday 'little-c' creativity
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Creativity, divergent thinking, and everyday 'little-c' creativity* (verified via 10-item post-reading MCQ).
+  - **Part 15: Moral courage and prosocial integrity under social pressure**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Moral courage and prosocial integrity under social pressure; Empirical evidence, operationalization, and real-world application of Moral courage and prosocial integrity under social pressure
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Moral courage and prosocial integrity under social pressure* (verified via 10-item post-reading MCQ).
+  - **Part 16: Aligning character strengths with vocational calling**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Aligning character strengths with vocational calling; Empirical evidence, operationalization, and real-world application of Aligning character strengths with vocational calling
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Aligning character strengths with vocational calling* (verified via 10-item post-reading MCQ).
+  - **Part 17: Cross-cultural universality vs cultural weighting of VIA virtues**
+    - *Topics:* Conceptual definition and assumptions of Cross-cultural universality; Conceptual definition and assumptions of cultural weighting of VIA virtues; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Cross-cultural universality; Core mechanisms of cultural weighting of VIA virtues; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cross-cultural universality vs cultural weighting of VIA virtues* (verified via 10-item post-reading MCQ).
+
+### Unit 5: Flow, Intrinsic Motivation, and Optimal Experience
+- **Stage & Progression:** Stage 1 (Foundations of Positive Psychology, Hedonic and Eudaimonic Well-Being — Beginner / Foundations)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Flow, Intrinsic Motivation, and Optimal Experience* within Positive Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 4 and mastery of earlier Stage 1–1 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Flow, Intrinsic Motivation, and Optimal Experience* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world positive psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 4 (where applicable). Feeds directly into Unit 6.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Mihaly Csikszentmihalyi's discovery of flow and Experience Sampling Method (ESM)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Mihaly Csikszentmihalyi's discovery of flow and Experience Sampling Method (ESM); Empirical evidence, operationalization, and real-world application of Mihaly Csikszentmihalyi's discovery of flow and Experience Sampling Method (ESM)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mihaly Csikszentmihalyi's discovery of flow and Experience Sampling Method (ESM)* (verified via 10-item post-reading MCQ).
+  - **Part 02: Nine dimensions of flow (challenge-skill balance, clear goals, immediate feedback)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Nine dimensions of flow (challenge-skill balance, clear goals, immediate feedback); Empirical evidence, operationalization, and real-world application of Nine dimensions of flow (challenge-skill balance, clear goals, immediate feedback)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Nine dimensions of flow (challenge-skill balance, clear goals, immediate feedback)* (verified via 10-item post-reading MCQ).
+  - **Part 03: Action-awareness merging, loss of self-consciousness, time transformation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Action-awareness merging, loss of self-consciousness, time transformation; Empirical evidence, operationalization, and real-world application of Action-awareness merging, loss of self-consciousness, time transformation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Action-awareness merging, loss of self-consciousness, time transformation* (verified via 10-item post-reading MCQ).
+  - **Part 04: Autotelic experience and the autotelic personality**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Autotelic experience and the autotelic personality; Empirical evidence, operationalization, and real-world application of Autotelic experience and the autotelic personality
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Autotelic experience and the autotelic personality* (verified via 10-item post-reading MCQ).
+  - **Part 05: Challenge-skill channel model: flow vs anxiety vs boredom vs apathy**
+    - *Topics:* Challenge-skill channel model; Applied & methodological implications of challenge-skill channel model
+    - *Subtopics:* flow; anxiety; boredom; apathy
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Challenge-skill channel model: flow vs anxiety vs boredom vs apathy* (verified via 10-item post-reading MCQ).
+  - **Part 06: Microflow in daily routines vs deep flow in creative/athletic pursuits**
+    - *Topics:* Conceptual definition and assumptions of Microflow in daily routines; Conceptual definition and assumptions of deep flow in creative/athletic pursuits; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Microflow in daily routines; Core mechanisms of deep flow in creative/athletic pursuits; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Microflow in daily routines vs deep flow in creative/athletic pursuits* (verified via 10-item post-reading MCQ).
+  - **Part 07: Neurobiology of flow: transient hypofrontality and locus coeruleus-NE**
+    - *Topics:* Neurobiology of flow; Applied & methodological implications of neurobiology of flow
+    - *Subtopics:* transient hypofrontality; locus coeruleus-NE
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Neurobiology of flow: transient hypofrontality and locus coeruleus-NE* (verified via 10-item post-reading MCQ).
+  - **Part 08: Self-Determination Theory (Deci & Ryan): basic psychological needs**
+    - *Topics:* Self-Determination Theory (Deci & Ryan); Applied & methodological implications of self-determination theory (deci & ryan)
+    - *Subtopics:* basic psychological needs; Empirical evidence and boundary conditions of self-determination theory (deci & ryan)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Self-Determination Theory (Deci & Ryan): basic psychological needs* (verified via 10-item post-reading MCQ).
+  - **Part 09: Autonomy, competence, and relatedness as universal nutrients**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Autonomy, competence, and relatedness as universal nutrients; Empirical evidence, operationalization, and real-world application of Autonomy, competence, and relatedness as universal nutrients
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Autonomy, competence, and relatedness as universal nutrients* (verified via 10-item post-reading MCQ).
+  - **Part 10: Intrinsic vs extrinsic vs identified/integrated regulation continuum**
+    - *Topics:* Conceptual definition and assumptions of Intrinsic; Conceptual definition and assumptions of extrinsic; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Intrinsic; Core mechanisms of extrinsic; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Intrinsic vs extrinsic vs identified/integrated regulation continuum* (verified via 10-item post-reading MCQ).
+  - **Part 11: Overjustification effect when tangible rewards undermine intrinsic drive**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Overjustification effect when tangible rewards undermine intrinsic drive; Empirical evidence, operationalization, and real-world application of Overjustification effect when tangible rewards undermine intrinsic drive
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Overjustification effect when tangible rewards undermine intrinsic drive* (verified via 10-item post-reading MCQ).
+  - **Part 12: Passion model (Vallerand): harmonious passion vs obsessive passion**
+    - *Topics:* Passion model (Vallerand); Applied & methodological implications of passion model (vallerand)
+    - *Subtopics:* harmonious passion; obsessive passion
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Passion model (Vallerand): harmonious passion vs obsessive passion* (verified via 10-item post-reading MCQ).
+  - **Part 13: Savoring (Bryant & Veroff): reminiscing, savoring the moment, anticipating**
+    - *Topics:* Savoring (Bryant & Veroff); Applied & methodological implications of savoring (bryant & veroff)
+    - *Subtopics:* reminiscing; savoring the moment; anticipating
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Savoring (Bryant & Veroff): reminiscing, savoring the moment, anticipating* (verified via 10-item post-reading MCQ).
+  - **Part 14: Strategies that amplify vs dampen savoring (kill-joy thinking)**
+    - *Topics:* Conceptual definition and assumptions of Strategies that amplify; Conceptual definition and assumptions of dampen savoring (kill-joy thinking); Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Strategies that amplify; Core mechanisms of dampen savoring (kill-joy thinking); Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Strategies that amplify vs dampen savoring (kill-joy thinking)* (verified via 10-item post-reading MCQ).
+  - **Part 15: Dark side of flow in gambling, gaming, and dangerous extremes**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Dark side of flow in gambling, gaming, and dangerous extremes; Empirical evidence, operationalization, and real-world application of Dark side of flow in gambling, gaming, and dangerous extremes
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Dark side of flow in gambling, gaming, and dangerous extremes* (verified via 10-item post-reading MCQ).
+  - **Part 16: Designing classrooms and workplaces for flow states**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Designing classrooms and workplaces for flow states; Empirical evidence, operationalization, and real-world application of Designing classrooms and workplaces for flow states
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Designing classrooms and workplaces for flow states* (verified via 10-item post-reading MCQ).
+  - **Part 17: Measuring flow with Flow State Scale and ESM logs**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Measuring flow with Flow State Scale and ESM logs; Empirical evidence, operationalization, and real-world application of Measuring flow with Flow State Scale and ESM logs
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Measuring flow with Flow State Scale and ESM logs* (verified via 10-item post-reading MCQ).
+
+### Unit 6: Gratitude, Appreciation, and Prosocial Reciprocity
+- **Stage & Progression:** Stage 2 (Gratitude, Mindfulness, Optimism, and Meaning — Beginner to intermediate / Conceptual Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Gratitude, Appreciation, and Prosocial Reciprocity* within Positive Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 5 and mastery of earlier Stage 1–2 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Gratitude, Appreciation, and Prosocial Reciprocity* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world positive psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 5 (where applicable). Feeds directly into Unit 7.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Defining gratitude: state emotion, mood, and dispositional trait**
+    - *Topics:* Defining gratitude; Applied & methodological implications of defining gratitude
+    - *Subtopics:* state emotion; mood; dispositional trait
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Defining gratitude: state emotion, mood, and dispositional trait* (verified via 10-item post-reading MCQ).
+  - **Part 02: McCullough, Emmons, and Tsang's moral barometer, motive, and reinforcer**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of McCullough, Emmons, and Tsang's moral barometer, motive, and reinforcer; Empirical evidence, operationalization, and real-world application of McCullough, Emmons, and Tsang's moral barometer, motive, and reinforcer
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *McCullough, Emmons, and Tsang's moral barometer, motive, and reinforcer* (verified via 10-item post-reading MCQ).
+  - **Part 03: Find-Remind-and-Bind theory of gratitude in relationships (Algoe)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Find-Remind-and-Bind theory of gratitude in relationships (Algoe); Empirical evidence, operationalization, and real-world application of Find-Remind-and-Bind theory of gratitude in relationships (Algoe)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Find-Remind-and-Bind theory of gratitude in relationships (Algoe)* (verified via 10-item post-reading MCQ).
+  - **Part 04: Gratitude versus indebtedness and obligation**
+    - *Topics:* Conceptual definition and assumptions of Gratitude; Conceptual definition and assumptions of indebtedness and obligation; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Gratitude; Core mechanisms of indebtedness and obligation; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Gratitude versus indebtedness and obligation* (verified via 10-item post-reading MCQ).
+  - **Part 05: Counting Blessings ('Three Good Things') intervention protocols**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Counting Blessings ('Three Good Things') intervention protocols; Empirical evidence, operationalization, and real-world application of Counting Blessings ('Three Good Things') intervention protocols
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Counting Blessings ('Three Good Things') intervention protocols* (verified via 10-item post-reading MCQ).
+  - **Part 06: Gratitude Visit / Gratitude Letter and its durability**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Gratitude Visit / Gratitude Letter and its durability; Empirical evidence, operationalization, and real-world application of Gratitude Visit / Gratitude Letter and its durability
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Gratitude Visit / Gratitude Letter and its durability* (verified via 10-item post-reading MCQ).
+  - **Part 07: Meta-analytic effect sizes of gratitude interventions (realistic expectations)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Meta-analytic effect sizes of gratitude interventions (realistic expectations); Empirical evidence, operationalization, and real-world application of Meta-analytic effect sizes of gratitude interventions (realistic expectations)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Meta-analytic effect sizes of gratitude interventions (realistic expectations)* (verified via 10-item post-reading MCQ).
+  - **Part 08: Hedonic adaptation to gratitude journaling: why weekly beats daily**
+    - *Topics:* Hedonic adaptation to gratitude journaling; Applied & methodological implications of hedonic adaptation to gratitude journaling
+    - *Subtopics:* why weekly beats daily; Empirical evidence and boundary conditions of hedonic adaptation to gratitude journaling
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Hedonic adaptation to gratitude journaling: why weekly beats daily* (verified via 10-item post-reading MCQ).
+  - **Part 09: Gratitude's impact on sleep, blood pressure, and prosociality**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Gratitude's impact on sleep, blood pressure, and prosociality; Empirical evidence, operationalization, and real-world application of Gratitude's impact on sleep, blood pressure, and prosociality
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Gratitude's impact on sleep, blood pressure, and prosociality* (verified via 10-item post-reading MCQ).
+  - **Part 10: Organizational gratitude: expressing thanks in leadership and teams**
+    - *Topics:* Organizational gratitude; Applied & methodological implications of organizational gratitude
+    - *Subtopics:* expressing thanks in leadership; teams
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Organizational gratitude: expressing thanks in leadership and teams* (verified via 10-item post-reading MCQ).
+  - **Part 11: Gratitude in adversity vs bypassing legitimate grief**
+    - *Topics:* Conceptual definition and assumptions of Gratitude in adversity; Conceptual definition and assumptions of bypassing legitimate grief; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Gratitude in adversity; Core mechanisms of bypassing legitimate grief; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Gratitude in adversity vs bypassing legitimate grief* (verified via 10-item post-reading MCQ).
+  - **Part 12: Cultivating gratitude in children and adolescents**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cultivating gratitude in children and adolescents; Empirical evidence, operationalization, and real-world application of Cultivating gratitude in children and adolescents
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cultivating gratitude in children and adolescents* (verified via 10-item post-reading MCQ).
+  - **Part 13: Appreciation of beauty and excellence as a related strength**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Appreciation of beauty and excellence as a related strength; Empirical evidence, operationalization, and real-world application of Appreciation of beauty and excellence as a related strength
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Appreciation of beauty and excellence as a related strength* (verified via 10-item post-reading MCQ).
+  - **Part 14: Cross-cultural expressions of gratitude (apology-gratitude overlap in Japan)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cross-cultural expressions of gratitude (apology-gratitude overlap in Japan); Empirical evidence, operationalization, and real-world application of Cross-cultural expressions of gratitude (apology-gratitude overlap in Japan)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cross-cultural expressions of gratitude (apology-gratitude overlap in Japan)* (verified via 10-item post-reading MCQ).
+  - **Part 15: Measuring gratitude (GQ-6, GRAT) and response biases**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Measuring gratitude (GQ-6, GRAT) and response biases; Empirical evidence, operationalization, and real-world application of Measuring gratitude (GQ-6, GRAT) and response biases
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Measuring gratitude (GQ-6, GRAT) and response biases* (verified via 10-item post-reading MCQ).
+  - **Part 16: Integrating gratitude into couples therapy and conflict buffering**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Integrating gratitude into couples therapy and conflict buffering; Empirical evidence, operationalization, and real-world application of Integrating gratitude into couples therapy and conflict buffering
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Integrating gratitude into couples therapy and conflict buffering* (verified via 10-item post-reading MCQ).
+  - **Part 17: Designing sustainable, non-performative gratitude practices**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Designing sustainable, non-performative gratitude practices; Empirical evidence, operationalization, and real-world application of Designing sustainable, non-performative gratitude practices
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Designing sustainable, non-performative gratitude practices* (verified via 10-item post-reading MCQ).
+
+### Unit 7: Mindfulness, Compassion, and Self-Compassion
+- **Stage & Progression:** Stage 2 (Gratitude, Mindfulness, Optimism, and Meaning — Beginner to intermediate / Conceptual Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Mindfulness, Compassion, and Self-Compassion* within Positive Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 6 and mastery of earlier Stage 1–2 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Mindfulness, Compassion, and Self-Compassion* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world positive psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 6 (where applicable). Feeds directly into Unit 8.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Contemplative roots vs secular operationalization (Kabat-Zinn)**
+    - *Topics:* Conceptual definition and assumptions of Contemplative roots; Conceptual definition and assumptions of secular operationalization (Kabat-Zinn); Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Contemplative roots; Core mechanisms of secular operationalization (Kabat-Zinn); Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Contemplative roots vs secular operationalization (Kabat-Zinn)* (verified via 10-item post-reading MCQ).
+  - **Part 02: Two-component model: self-regulation of attention + open/curious orientation**
+    - *Topics:* Two-component model; Applied & methodological implications of two-component model
+    - *Subtopics:* self-regulation of attention + open/curious orientation; Empirical evidence and boundary conditions of two-component model
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Two-component model: self-regulation of attention + open/curious orientation* (verified via 10-item post-reading MCQ).
+  - **Part 03: Decentering (metacognitive awareness) from thoughts and feelings**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Decentering (metacognitive awareness) from thoughts and feelings; Empirical evidence, operationalization, and real-world application of Decentering (metacognitive awareness) from thoughts and feelings
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Decentering (metacognitive awareness) from thoughts and feelings* (verified via 10-item post-reading MCQ).
+  - **Part 04: Ellen Langer's socio-cognitive mindfulness (novelty distinction)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ellen Langer's socio-cognitive mindfulness (novelty distinction); Empirical evidence, operationalization, and real-world application of Ellen Langer's socio-cognitive mindfulness (novelty distinction)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ellen Langer's socio-cognitive mindfulness (novelty distinction)* (verified via 10-item post-reading MCQ).
+  - **Part 05: Default Mode Network (DMN) modulation and attentional networks in meditation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Default Mode Network (DMN) modulation and attentional networks in meditation; Empirical evidence, operationalization, and real-world application of Default Mode Network (DMN) modulation and attentional networks in meditation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Default Mode Network (DMN) modulation and attentional networks in meditation* (verified via 10-item post-reading MCQ).
+  - **Part 06: Mindfulness-Based Interventions (MBSR, MBCT) clinical efficacy**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Mindfulness-Based Interventions (MBSR, MBCT) clinical efficacy; Empirical evidence, operationalization, and real-world application of Mindfulness-Based Interventions (MBSR, MBCT) clinical efficacy
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mindfulness-Based Interventions (MBSR, MBCT) clinical efficacy* (verified via 10-item post-reading MCQ).
+  - **Part 07: Adverse effects and contraindications in meditation (Britton research)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Adverse effects and contraindications in meditation (Britton research); Empirical evidence, operationalization, and real-world application of Adverse effects and contraindications in meditation (Britton research)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Adverse effects and contraindications in meditation (Britton research)* (verified via 10-item post-reading MCQ).
+  - **Part 08: Kristin Neff's Self-Compassion triad: self-kindness, common humanity, mindfulness**
+    - *Topics:* Kristin Neff's Self-Compassion triad; Applied & methodological implications of kristin neff's self-compassion triad
+    - *Subtopics:* self-kindness; common humanity; mindfulness
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Kristin Neff's Self-Compassion triad: self-kindness, common humanity, mindfulness* (verified via 10-item post-reading MCQ).
+  - **Part 09: Self-compassion vs self-esteem (contingent, narcissistic, fragile)**
+    - *Topics:* Conceptual definition and assumptions of Self-compassion; Conceptual definition and assumptions of self-esteem (contingent, narcissistic, fragile); Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Self-compassion; Core mechanisms of self-esteem (contingent, narcissistic, fragile); Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Self-compassion vs self-esteem (contingent, narcissistic, fragile)* (verified via 10-item post-reading MCQ).
+  - **Part 10: Physiological soothing system (mammalian care, oxytocin, HRV) in CFT**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Physiological soothing system (mammalian care, oxytocin, HRV) in CFT; Empirical evidence, operationalization, and real-world application of Physiological soothing system (mammalian care, oxytocin, HRV) in CFT
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Physiological soothing system (mammalian care, oxytocin, HRV) in CFT* (verified via 10-item post-reading MCQ).
+  - **Part 11: Loving-Kindness Meditation (LKM / Metta) and positive emotion generation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Loving-Kindness Meditation (LKM / Metta) and positive emotion generation; Empirical evidence, operationalization, and real-world application of Loving-Kindness Meditation (LKM / Metta) and positive emotion generation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Loving-Kindness Meditation (LKM / Metta) and positive emotion generation* (verified via 10-item post-reading MCQ).
+  - **Part 12: Compassion versus empathic distress (Klimecki & Singer fMRI findings)**
+    - *Topics:* Conceptual definition and assumptions of Compassion; Conceptual definition and assumptions of empathic distress (Klimecki & Singer fMRI findings); Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Compassion; Core mechanisms of empathic distress (Klimecki & Singer fMRI findings); Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Compassion versus empathic distress (Klimecki & Singer fMRI findings)* (verified via 10-item post-reading MCQ).
+  - **Part 13: Compassion cultivation training for healthcare and helping professionals**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Compassion cultivation training for healthcare and helping professionals; Empirical evidence, operationalization, and real-world application of Compassion cultivation training for healthcare and helping professionals
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Compassion cultivation training for healthcare and helping professionals* (verified via 10-item post-reading MCQ).
+  - **Part 14: Fears of compassion and self-criticism barriers**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Fears of compassion and self-criticism barriers; Empirical evidence, operationalization, and real-world application of Fears of compassion and self-criticism barriers
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Fears of compassion and self-criticism barriers* (verified via 10-item post-reading MCQ).
+  - **Part 15: Mindful eating, mindful parenting, and workplace mindfulness limits**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Mindful eating, mindful parenting, and workplace mindfulness limits; Empirical evidence, operationalization, and real-world application of Mindful eating, mindful parenting, and workplace mindfulness limits
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mindful eating, mindful parenting, and workplace mindfulness limits* (verified via 10-item post-reading MCQ).
+  - **Part 16: Evaluating mindfulness hype ('McMindfulness' structural critiques)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Evaluating mindfulness hype ('McMindfulness' structural critiques); Empirical evidence, operationalization, and real-world application of Evaluating mindfulness hype ('McMindfulness' structural critiques)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evaluating mindfulness hype ('McMindfulness' structural critiques)* (verified via 10-item post-reading MCQ).
+  - **Part 17: Measuring mindfulness (FFMQ, MAAS) and self-compassion (SCS)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Measuring mindfulness (FFMQ, MAAS) and self-compassion (SCS); Empirical evidence, operationalization, and real-world application of Measuring mindfulness (FFMQ, MAAS) and self-compassion (SCS)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Measuring mindfulness (FFMQ, MAAS) and self-compassion (SCS)* (verified via 10-item post-reading MCQ).
+
+### Unit 8: Optimism, Hope, and Future-Oriented Thinking
+- **Stage & Progression:** Stage 2 (Gratitude, Mindfulness, Optimism, and Meaning — Beginner to intermediate / Conceptual Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Optimism, Hope, and Future-Oriented Thinking* within Positive Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 7 and mastery of earlier Stage 1–2 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Optimism, Hope, and Future-Oriented Thinking* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world positive psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 7 (where applicable). Feeds directly into Unit 9.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Dispositional optimism (Scheier & Carver): generalized positive expectancies**
+    - *Topics:* Dispositional optimism (Scheier & Carver); Applied & methodological implications of dispositional optimism (scheier & carver)
+    - *Subtopics:* generalized positive expectancies; Empirical evidence and boundary conditions of dispositional optimism (scheier & carver)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Dispositional optimism (Scheier & Carver): generalized positive expectancies* (verified via 10-item post-reading MCQ).
+  - **Part 02: Explanatory style (Seligman & Abramson): internal/external, stable/unstable, global/specific**
+    - *Topics:* Explanatory style (Seligman & Abramson); Applied & methodological implications of explanatory style (seligman & abramson)
+    - *Subtopics:* internal/external; stable/unstable; global/specific
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Explanatory style (Seligman & Abramson): internal/external, stable/unstable, global/specific* (verified via 10-item post-reading MCQ).
+  - **Part 03: Optimism's links to coping, persistence, and cardiovascular health**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Optimism's links to coping, persistence, and cardiovascular health; Empirical evidence, operationalization, and real-world application of Optimism's links to coping, persistence, and cardiovascular health
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Optimism's links to coping, persistence, and cardiovascular health* (verified via 10-item post-reading MCQ).
+  - **Part 04: Defensive pessimism (Norem) as an adaptive alternative strategy**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Defensive pessimism (Norem) as an adaptive alternative strategy; Empirical evidence, operationalization, and real-world application of Defensive pessimism (Norem) as an adaptive alternative strategy
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Defensive pessimism (Norem) as an adaptive alternative strategy* (verified via 10-item post-reading MCQ).
+  - **Part 05: Unrealistic optimism and optimistic bias in health/financial risk**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Unrealistic optimism and optimistic bias in health/financial risk; Empirical evidence, operationalization, and real-world application of Unrealistic optimism and optimistic bias in health/financial risk
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Unrealistic optimism and optimistic bias in health/financial risk* (verified via 10-item post-reading MCQ).
+  - **Part 06: Snyder's Hope Theory: goals, pathways thinking, agency thinking**
+    - *Topics:* Snyder's Hope Theory; Applied & methodological implications of snyder's hope theory
+    - *Subtopics:* goals; pathways thinking; agency thinking
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Snyder's Hope Theory: goals, pathways thinking, agency thinking* (verified via 10-item post-reading MCQ).
+  - **Part 07: Distinguishing hope from optimism, wishful thinking, and self-efficacy**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Distinguishing hope from optimism, wishful thinking, and self-efficacy; Empirical evidence, operationalization, and real-world application of Distinguishing hope from optimism, wishful thinking, and self-efficacy
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Distinguishing hope from optimism, wishful thinking, and self-efficacy* (verified via 10-item post-reading MCQ).
+  - **Part 08: Best Possible Self (BPS) writing intervention for optimism**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Best Possible Self (BPS) writing intervention for optimism; Empirical evidence, operationalization, and real-world application of Best Possible Self (BPS) writing intervention for optimism
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Best Possible Self (BPS) writing intervention for optimism* (verified via 10-item post-reading MCQ).
+  - **Part 09: Mental contrasting (WOOP: Wish, Outcome, Obstacle, Plan) by Oettingen**
+    - *Topics:* Mental contrasting (WOOP; Applied & methodological implications of mental contrasting (woop
+    - *Subtopics:* Wish; Outcome; Obstacle; Plan) by Oettingen
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mental contrasting (WOOP: Wish, Outcome, Obstacle, Plan) by Oettingen* (verified via 10-item post-reading MCQ).
+  - **Part 10: Why positive fantasizing alone lowers systolic blood pressure and effort**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Why positive fantasizing alone lowers systolic blood pressure and effort; Empirical evidence, operationalization, and real-world application of Why positive fantasizing alone lowers systolic blood pressure and effort
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Why positive fantasizing alone lowers systolic blood pressure and effort* (verified via 10-item post-reading MCQ).
+  - **Part 11: Prospection (Seligman et al.): episodic future simulation and mental time travel**
+    - *Topics:* Prospection (Seligman et al.); Applied & methodological implications of prospection (seligman et al.)
+    - *Subtopics:* episodic future simulation; mental time travel
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Prospection (Seligman et al.): episodic future simulation and mental time travel* (verified via 10-item post-reading MCQ).
+  - **Part 12: Tragic optimism (Frankl): hope amid unavoidable suffering**
+    - *Topics:* Tragic optimism (Frankl); Applied & methodological implications of tragic optimism (frankl)
+    - *Subtopics:* hope amid unavoidable suffering; Empirical evidence and boundary conditions of tragic optimism (frankl)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Tragic optimism (Frankl): hope amid unavoidable suffering* (verified via 10-item post-reading MCQ).
+  - **Part 13: Learned optimism and ABCDE disputation for children and adults**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Learned optimism and ABCDE disputation for children and adults; Empirical evidence, operationalization, and real-world application of Learned optimism and ABCDE disputation for children and adults
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Learned optimism and ABCDE disputation for children and adults* (verified via 10-item post-reading MCQ).
+  - **Part 14: Cultural differences in optimism vs dialectical realism**
+    - *Topics:* Conceptual definition and assumptions of Cultural differences in optimism; Conceptual definition and assumptions of dialectical realism; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Cultural differences in optimism; Core mechanisms of dialectical realism; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cultural differences in optimism vs dialectical realism* (verified via 10-item post-reading MCQ).
+  - **Part 15: Measuring hope (Adult Hope Scale) and optimism (LOT-R)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Measuring hope (Adult Hope Scale) and optimism (LOT-R); Empirical evidence, operationalization, and real-world application of Measuring hope (Adult Hope Scale) and optimism (LOT-R)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Measuring hope (Adult Hope Scale) and optimism (LOT-R)* (verified via 10-item post-reading MCQ).
+  - **Part 16: Hope interventions in oncology, homelessness, and education**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Hope interventions in oncology, homelessness, and education; Empirical evidence, operationalization, and real-world application of Hope interventions in oncology, homelessness, and education
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Hope interventions in oncology, homelessness, and education* (verified via 10-item post-reading MCQ).
+  - **Part 17: Balancing realistic threat appraisal with hopeful agency**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Balancing realistic threat appraisal with hopeful agency; Empirical evidence, operationalization, and real-world application of Balancing realistic threat appraisal with hopeful agency
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Balancing realistic threat appraisal with hopeful agency* (verified via 10-item post-reading MCQ).
+
+### Unit 9: Meaning in Life, Purpose, and Existential Positive Psychology
+- **Stage & Progression:** Stage 2 (Gratitude, Mindfulness, Optimism, and Meaning — Beginner to intermediate / Conceptual Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Meaning in Life, Purpose, and Existential Positive Psychology* within Positive Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 8 and mastery of earlier Stage 1–2 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Meaning in Life, Purpose, and Existential Positive Psychology* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world positive psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 8 (where applicable). Feeds directly into Unit 10.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Viktor Frankl's logotherapy and will to meaning**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Viktor Frankl's logotherapy and will to meaning; Empirical evidence, operationalization, and real-world application of Viktor Frankl's logotherapy and will to meaning
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Viktor Frankl's logotherapy and will to meaning* (verified via 10-item post-reading MCQ).
+  - **Part 02: Tripartite model of meaning in life (Martela & Steger): coherence, purpose, significance**
+    - *Topics:* Tripartite model of meaning in life (Martela & Steger); Applied & methodological implications of tripartite model of meaning in life (martela & steger)
+    - *Subtopics:* coherence; purpose; significance
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Tripartite model of meaning in life (Martela & Steger): coherence, purpose, significance* (verified via 10-item post-reading MCQ).
+  - **Part 03: Presence of meaning versus search for meaning**
+    - *Topics:* Conceptual definition and assumptions of Presence of meaning; Conceptual definition and assumptions of search for meaning; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Presence of meaning; Core mechanisms of search for meaning; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Presence of meaning versus search for meaning* (verified via 10-item post-reading MCQ).
+  - **Part 04: Meaning versus happiness (Baumeister): takers vs givers, past/future vs present**
+    - *Topics:* Meaning versus happiness (Baumeister); Applied & methodological implications of meaning versus happiness (baumeister)
+    - *Subtopics:* takers; givers; past/future; present
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Meaning versus happiness (Baumeister): takers vs givers, past/future vs present* (verified via 10-item post-reading MCQ).
+  - **Part 05: Sources of meaning: relationships, work/craft, legacy, transcendence, nature**
+    - *Topics:* Sources of meaning; Applied & methodological implications of sources of meaning
+    - *Subtopics:* relationships; work/craft; legacy; transcendence; nature
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sources of meaning: relationships, work/craft, legacy, transcendence, nature* (verified via 10-item post-reading MCQ).
+  - **Part 06: Purpose in life (Damon) and its mortality/cognitive protection**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Purpose in life (Damon) and its mortality/cognitive protection; Empirical evidence, operationalization, and real-world application of Purpose in life (Damon) and its mortality/cognitive protection
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Purpose in life (Damon) and its mortality/cognitive protection* (verified via 10-item post-reading MCQ).
+  - **Part 07: Calling vs career vs job (Wrzesniewski) and the dark side of unfulfilled callings**
+    - *Topics:* Conceptual definition and assumptions of Calling; Conceptual definition and assumptions of career; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Calling; Core mechanisms of career; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Calling vs career vs job (Wrzesniewski) and the dark side of unfulfilled callings* (verified via 10-item post-reading MCQ).
+  - **Part 08: Meaning-making model (Park): global meaning vs appraised situational meaning**
+    - *Topics:* Meaning-making model (Park); Applied & methodological implications of meaning-making model (park)
+    - *Subtopics:* global meaning; appraised situational meaning
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Meaning-making model (Park): global meaning vs appraised situational meaning* (verified via 10-item post-reading MCQ).
+  - **Part 09: Existential vacuum, boredom, and alienation in modern societies**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Existential vacuum, boredom, and alienation in modern societies; Empirical evidence, operationalization, and real-world application of Existential vacuum, boredom, and alienation in modern societies
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Existential vacuum, boredom, and alienation in modern societies* (verified via 10-item post-reading MCQ).
+  - **Part 10: Terror Management Theory (TMT) and meaning as symbolic immortality**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Terror Management Theory (TMT) and meaning as symbolic immortality; Empirical evidence, operationalization, and real-world application of Terror Management Theory (TMT) and meaning as symbolic immortality
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Terror Management Theory (TMT) and meaning as symbolic immortality* (verified via 10-item post-reading MCQ).
+  - **Part 11: Frankl's three pathways to meaning: creative, experiential, attitudinal values**
+    - *Topics:* Frankl's three pathways to meaning; Applied & methodological implications of frankl's three pathways to meaning
+    - *Subtopics:* creative; experiential; attitudinal values
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Frankl's three pathways to meaning: creative, experiential, attitudinal values* (verified via 10-item post-reading MCQ).
+  - **Part 12: Meaning in life across developmental stages (youth identity to elder integrity)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Meaning in life across developmental stages (youth identity to elder integrity); Empirical evidence, operationalization, and real-world application of Meaning in life across developmental stages (youth identity to elder integrity)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Meaning in life across developmental stages (youth identity to elder integrity)* (verified via 10-item post-reading MCQ).
+  - **Part 13: Awe and self-transcendence as gateways to significance**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Awe and self-transcendence as gateways to significance; Empirical evidence, operationalization, and real-world application of Awe and self-transcendence as gateways to significance
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Awe and self-transcendence as gateways to significance* (verified via 10-item post-reading MCQ).
+  - **Part 14: Ikigai (Japanese concept) and Western misunderstandings of the Venn diagram**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ikigai (Japanese concept) and Western misunderstandings of the Venn diagram; Empirical evidence, operationalization, and real-world application of Ikigai (Japanese concept) and Western misunderstandings of the Venn diagram
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ikigai (Japanese concept) and Western misunderstandings of the Venn diagram* (verified via 10-item post-reading MCQ).
+  - **Part 15: Measuring meaning (MLQ, MEMS) and daily meaning diaries**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Measuring meaning (MLQ, MEMS) and daily meaning diaries; Empirical evidence, operationalization, and real-world application of Measuring meaning (MLQ, MEMS) and daily meaning diaries
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Measuring meaning (MLQ, MEMS) and daily meaning diaries* (verified via 10-item post-reading MCQ).
+  - **Part 16: Meaning-centered interventions in clinical and aging populations**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Meaning-centered interventions in clinical and aging populations; Empirical evidence, operationalization, and real-world application of Meaning-centered interventions in clinical and aging populations
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Meaning-centered interventions in clinical and aging populations* (verified via 10-item post-reading MCQ).
+  - **Part 17: Crafting a personal purpose statement grounded in action**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Crafting a personal purpose statement grounded in action; Empirical evidence, operationalization, and real-world application of Crafting a personal purpose statement grounded in action
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Crafting a personal purpose statement grounded in action* (verified via 10-item post-reading MCQ).
+
+### Unit 10: Positive Relationships, Forgiveness, and Prosociality
+- **Stage & Progression:** Stage 2 (Gratitude, Mindfulness, Optimism, and Meaning — Beginner to intermediate / Conceptual Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Positive Relationships, Forgiveness, and Prosociality* within Positive Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 9 and mastery of earlier Stage 1–2 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Positive Relationships, Forgiveness, and Prosociality* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world positive psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 9 (where applicable). Feeds directly into Unit 11.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Capitalization (Gable): sharing good news and active-constructive responding**
+    - *Topics:* Capitalization (Gable); Applied & methodological implications of capitalization (gable)
+    - *Subtopics:* sharing good news; active-constructive responding
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Capitalization (Gable): sharing good news and active-constructive responding* (verified via 10-item post-reading MCQ).
+  - **Part 02: Four response styles (active-constructive vs passive/destructive) in couples**
+    - *Topics:* Conceptual definition and assumptions of Four response styles (active-constructive; Conceptual definition and assumptions of passive/destructive) in couples; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Four response styles (active-constructive; Core mechanisms of passive/destructive) in couples; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Four response styles (active-constructive vs passive/destructive) in couples* (verified via 10-item post-reading MCQ).
+  - **Part 03: Gottman's 5:1 positivity-to-negativity ratio in stable marriages**
+    - *Topics:* Gottman's 5; Applied & methodological implications of gottman's 5
+    - *Subtopics:* 1 positivity-to-negativity ratio in stable marriages; Empirical evidence and boundary conditions of gottman's 5
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Gottman's 5:1 positivity-to-negativity ratio in stable marriages* (verified via 10-item post-reading MCQ).
+  - **Part 04: Self-expansion model (Aron) in close romantic relationships**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Self-expansion model (Aron) in close romantic relationships; Empirical evidence, operationalization, and real-world application of Self-expansion model (Aron) in close romantic relationships
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Self-expansion model (Aron) in close romantic relationships* (verified via 10-item post-reading MCQ).
+  - **Part 05: High-quality connections (Dutton) at work and in brief encounters**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of High-quality connections (Dutton) at work and in brief encounters; Empirical evidence, operationalization, and real-world application of High-quality connections (Dutton) at work and in brief encounters
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *High-quality connections (Dutton) at work and in brief encounters* (verified via 10-item post-reading MCQ).
+  - **Part 06: Compassion, altruism, and empathy-altruism hypothesis (Batson)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Compassion, altruism, and empathy-altruism hypothesis (Batson); Empirical evidence, operationalization, and real-world application of Compassion, altruism, and empathy-altruism hypothesis (Batson)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Compassion, altruism, and empathy-altruism hypothesis (Batson)* (verified via 10-item post-reading MCQ).
+  - **Part 07: Volunteering and prosociality boosting helper well-being and longevity**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Volunteering and prosociality boosting helper well-being and longevity; Empirical evidence, operationalization, and real-world application of Volunteering and prosociality boosting helper well-being and longevity
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Volunteering and prosociality boosting helper well-being and longevity* (verified via 10-item post-reading MCQ).
+  - **Part 08: Defining forgiveness: releasing resentment vs condoning, forgetting, or reconciling**
+    - *Topics:* Defining forgiveness; Applied & methodological implications of defining forgiveness
+    - *Subtopics:* releasing resentment; condoning; forgetting; or reconciling
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Defining forgiveness: releasing resentment vs condoning, forgetting, or reconciling* (verified via 10-item post-reading MCQ).
+  - **Part 09: Enright's Process Model of Forgiveness (uncovering, decision, work, deepening)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Enright's Process Model of Forgiveness (uncovering, decision, work, deepening); Empirical evidence, operationalization, and real-world application of Enright's Process Model of Forgiveness (uncovering, decision, work, deepening)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Enright's Process Model of Forgiveness (uncovering, decision, work, deepening)* (verified via 10-item post-reading MCQ).
+  - **Part 10: Worthington's REACH Forgiveness model (Recall, Empathize, Altruistic gift, Commit, Hold)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Worthington's REACH Forgiveness model (Recall, Empathize, Altruistic gift, Commit, Hold); Empirical evidence, operationalization, and real-world application of Worthington's REACH Forgiveness model (Recall, Empathize, Altruistic gift, Commit, Hold)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Worthington's REACH Forgiveness model (Recall, Empathize, Altruistic gift, Commit, Hold)* (verified via 10-item post-reading MCQ).
+  - **Part 11: Self-forgiveness vs pseudo-self-forgiveness (letting oneself off the hook)**
+    - *Topics:* Conceptual definition and assumptions of Self-forgiveness; Conceptual definition and assumptions of pseudo-self-forgiveness (letting oneself off the hook); Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Self-forgiveness; Core mechanisms of pseudo-self-forgiveness (letting oneself off the hook); Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Self-forgiveness vs pseudo-self-forgiveness (letting oneself off the hook)* (verified via 10-item post-reading MCQ).
+  - **Part 12: Physiological benefits of forgiveness (lower cortisol, blood pressure)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Physiological benefits of forgiveness (lower cortisol, blood pressure); Empirical evidence, operationalization, and real-world application of Physiological benefits of forgiveness (lower cortisol, blood pressure)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Physiological benefits of forgiveness (lower cortisol, blood pressure)* (verified via 10-item post-reading MCQ).
+  - **Part 13: Humility and relational repair after interpersonal offenses**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Humility and relational repair after interpersonal offenses; Empirical evidence, operationalization, and real-world application of Humility and relational repair after interpersonal offenses
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Humility and relational repair after interpersonal offenses* (verified via 10-item post-reading MCQ).
+  - **Part 14: Attachment security as a foundation for flourishing relationships**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Attachment security as a foundation for flourishing relationships; Empirical evidence, operationalization, and real-world application of Attachment security as a foundation for flourishing relationships
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Attachment security as a foundation for flourishing relationships* (verified via 10-item post-reading MCQ).
+  - **Part 15: Loneliness interventions: cognitive reframing vs mere social contact**
+    - *Topics:* Loneliness interventions; Applied & methodological implications of loneliness interventions
+    - *Subtopics:* cognitive reframing; mere social contact
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Loneliness interventions: cognitive reframing vs mere social contact* (verified via 10-item post-reading MCQ).
+  - **Part 16: Digital connection vs face-to-face social nourishment**
+    - *Topics:* Conceptual definition and assumptions of Digital connection; Conceptual definition and assumptions of face-to-face social nourishment; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Digital connection; Core mechanisms of face-to-face social nourishment; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Digital connection vs face-to-face social nourishment* (verified via 10-item post-reading MCQ).
+  - **Part 17: Building relational rituals of connection and appreciation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Building relational rituals of connection and appreciation; Empirical evidence, operationalization, and real-world application of Building relational rituals of connection and appreciation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Building relational rituals of connection and appreciation* (verified via 10-item post-reading MCQ).
+
+### Unit 11: Resilience, Coping Flexibility, and Adversity Navigation
+- **Stage & Progression:** Stage 3 (Resilience, Post-Traumatic Growth, and Positive Interventions — Intermediate / Technical Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Resilience, Coping Flexibility, and Adversity Navigation* within Positive Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 10 and mastery of earlier Stage 2–3 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Resilience, Coping Flexibility, and Adversity Navigation* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world positive psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 10 (where applicable). Feeds directly into Unit 12.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Defining resilience: dynamic process of positive adaptation, not mere invulnerability**
+    - *Topics:* Defining resilience; Applied & methodological implications of defining resilience
+    - *Subtopics:* dynamic process of positive adaptation; not mere invulnerability
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Defining resilience: dynamic process of positive adaptation, not mere invulnerability* (verified via 10-item post-reading MCQ).
+  - **Part 02: Masten's 'ordinary magic' in developmental resilience**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Masten's 'ordinary magic' in developmental resilience; Empirical evidence, operationalization, and real-world application of Masten's 'ordinary magic' in developmental resilience
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Masten's 'ordinary magic' in developmental resilience* (verified via 10-item post-reading MCQ).
+  - **Part 03: Bonanno's four outcome trajectories: resilience, recovery, chronic, delayed**
+    - *Topics:* Bonanno's four outcome trajectories; Applied & methodological implications of bonanno's four outcome trajectories
+    - *Subtopics:* resilience; recovery; chronic; delayed
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Bonanno's four outcome trajectories: resilience, recovery, chronic, delayed* (verified via 10-item post-reading MCQ).
+  - **Part 04: Protective factors: individual, relational, and community systems**
+    - *Topics:* Protective factors; Applied & methodological implications of protective factors
+    - *Subtopics:* individual; relational; community systems
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Protective factors: individual, relational, and community systems* (verified via 10-item post-reading MCQ).
+  - **Part 05: Steeling effect (Rutter): manageable stress inoculating against future adversity**
+    - *Topics:* Steeling effect (Rutter); Applied & methodological implications of steeling effect (rutter)
+    - *Subtopics:* manageable stress inoculating against future adversity; Empirical evidence and boundary conditions of steeling effect (rutter)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Steeling effect (Rutter): manageable stress inoculating against future adversity* (verified via 10-item post-reading MCQ).
+  - **Part 06: Regulatory flexibility (Bonanno): context sensitivity, repertoire, feedback**
+    - *Topics:* Regulatory flexibility (Bonanno); Applied & methodological implications of regulatory flexibility (bonanno)
+    - *Subtopics:* context sensitivity; repertoire; feedback
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Regulatory flexibility (Bonanno): context sensitivity, repertoire, feedback* (verified via 10-item post-reading MCQ).
+  - **Part 07: Psychological flexibility in ACT as a core resilience mechanism**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Psychological flexibility in ACT as a core resilience mechanism; Empirical evidence, operationalization, and real-world application of Psychological flexibility in ACT as a core resilience mechanism
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Psychological flexibility in ACT as a core resilience mechanism* (verified via 10-item post-reading MCQ).
+  - **Part 08: Cognitive reappraisal vs acceptance under uncontrollable stressors**
+    - *Topics:* Conceptual definition and assumptions of Cognitive reappraisal; Conceptual definition and assumptions of acceptance under uncontrollable stressors; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Cognitive reappraisal; Core mechanisms of acceptance under uncontrollable stressors; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cognitive reappraisal vs acceptance under uncontrollable stressors* (verified via 10-item post-reading MCQ).
+  - **Part 09: Humor and playfulness as adaptive coping and perspective tools**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Humor and playfulness as adaptive coping and perspective tools; Empirical evidence, operationalization, and real-world application of Humor and playfulness as adaptive coping and perspective tools
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Humor and playfulness as adaptive coping and perspective tools* (verified via 10-item post-reading MCQ).
+  - **Part 10: Penn Resiliency Program (PRP) meta-analytic outcomes and lessons**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Penn Resiliency Program (PRP) meta-analytic outcomes and lessons; Empirical evidence, operationalization, and real-world application of Penn Resiliency Program (PRP) meta-analytic outcomes and lessons
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Penn Resiliency Program (PRP) meta-analytic outcomes and lessons* (verified via 10-item post-reading MCQ).
+  - **Part 11: Military resilience training (CSF2) successes and ethical controversies**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Military resilience training (CSF2) successes and ethical controversies; Empirical evidence, operationalization, and real-world application of Military resilience training (CSF2) successes and ethical controversies
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Military resilience training (CSF2) successes and ethical controversies* (verified via 10-item post-reading MCQ).
+  - **Part 12: Resilience in marginalized communities: systemic barriers vs individual grit**
+    - *Topics:* Resilience in marginalized communities; Applied & methodological implications of resilience in marginalized communities
+    - *Subtopics:* systemic barriers; individual grit
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Resilience in marginalized communities: systemic barriers vs individual grit* (verified via 10-item post-reading MCQ).
+  - **Part 13: Avoiding 'resilience blaming' when institutions fail workers**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Avoiding 'resilience blaming' when institutions fail workers; Empirical evidence, operationalization, and real-world application of Avoiding 'resilience blaming' when institutions fail workers
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Avoiding 'resilience blaming' when institutions fail workers* (verified via 10-item post-reading MCQ).
+  - **Part 14: Measuring resilience (CD-RISC, BRS) and trajectory modeling**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Measuring resilience (CD-RISC, BRS) and trajectory modeling; Empirical evidence, operationalization, and real-world application of Measuring resilience (CD-RISC, BRS) and trajectory modeling
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Measuring resilience (CD-RISC, BRS) and trajectory modeling* (verified via 10-item post-reading MCQ).
+  - **Part 15: Stress mindset (Crum): 'stress-is-enhancing' vs 'stress-is-debilitating'**
+    - *Topics:* Stress mindset (Crum); Applied & methodological implications of stress mindset (crum)
+    - *Subtopics:* 'stress-is-enhancing'; 'stress-is-debilitating'
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Stress mindset (Crum): 'stress-is-enhancing' vs 'stress-is-debilitating'* (verified via 10-item post-reading MCQ).
+  - **Part 16: Building personal and team resilience ecosystems**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Building personal and team resilience ecosystems; Empirical evidence, operationalization, and real-world application of Building personal and team resilience ecosystems
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Building personal and team resilience ecosystems* (verified via 10-item post-reading MCQ).
+  - **Part 17: Case analysis of recovery trajectories after major loss**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Case analysis of recovery trajectories after major loss; Empirical evidence, operationalization, and real-world application of Case analysis of recovery trajectories after major loss
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Case analysis of recovery trajectories after major loss* (verified via 10-item post-reading MCQ).
+
+### Unit 12: Post-Traumatic Growth (PTG) and Wisdom Development
+- **Stage & Progression:** Stage 3 (Resilience, Post-Traumatic Growth, and Positive Interventions — Intermediate / Technical Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Post-Traumatic Growth (PTG) and Wisdom Development* within Positive Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 11 and mastery of earlier Stage 2–3 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Post-Traumatic Growth (PTG) and Wisdom Development* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world positive psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 11 (where applicable). Feeds directly into Unit 13.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Tedeschi and Calhoun's Post-Traumatic Growth (PTG) model**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Tedeschi and Calhoun's Post-Traumatic Growth (PTG) model; Empirical evidence, operationalization, and real-world application of Tedeschi and Calhoun's Post-Traumatic Growth (PTG) model
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Tedeschi and Calhoun's Post-Traumatic Growth (PTG) model* (verified via 10-item post-reading MCQ).
+  - **Part 02: Five domains of PTG: relationships, new possibilities, personal strength, spiritual change, appreciation of life**
+    - *Topics:* Five domains of PTG; Applied & methodological implications of five domains of ptg
+    - *Subtopics:* relationships; new possibilities; personal strength; spiritual change; appreciation of life
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Five domains of PTG: relationships, new possibilities, personal strength, spiritual change, appreciation of life* (verified via 10-item post-reading MCQ).
+  - **Part 03: Distinguishing PTG from resilience (seismic shattering of core beliefs)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Distinguishing PTG from resilience (seismic shattering of core beliefs); Empirical evidence, operationalization, and real-world application of Distinguishing PTG from resilience (seismic shattering of core beliefs)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Distinguishing PTG from resilience (seismic shattering of core beliefs)* (verified via 10-item post-reading MCQ).
+  - **Part 04: Intrusive rumination transitioning to deliberate constructive rumination**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Intrusive rumination transitioning to deliberate constructive rumination; Empirical evidence, operationalization, and real-world application of Intrusive rumination transitioning to deliberate constructive rumination
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Intrusive rumination transitioning to deliberate constructive rumination* (verified via 10-item post-reading MCQ).
+  - **Part 05: Coexistence of PTG and ongoing PTSD distress**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Coexistence of PTG and ongoing PTSD distress; Empirical evidence, operationalization, and real-world application of Coexistence of PTG and ongoing PTSD distress
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Coexistence of PTG and ongoing PTSD distress* (verified via 10-item post-reading MCQ).
+  - **Part 06: Illusory vs real growth debates (Frazier, Jayawickreme) in prospective studies**
+    - *Topics:* Conceptual definition and assumptions of Illusory; Conceptual definition and assumptions of real growth debates (Frazier, Jayawickreme) in prospective studies; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Illusory; Core mechanisms of real growth debates (Frazier, Jayawickreme) in prospective studies; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Illusory vs real growth debates (Frazier, Jayawickreme) in prospective studies* (verified via 10-item post-reading MCQ).
+  - **Part 07: Critiques of retrospective PTGI bias (perceived vs actual pre-post change)**
+    - *Topics:* Conceptual definition and assumptions of Critiques of retrospective PTGI bias (perceived; Conceptual definition and assumptions of actual pre-post change); Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Critiques of retrospective PTGI bias (perceived; Core mechanisms of actual pre-post change); Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Critiques of retrospective PTGI bias (perceived vs actual pre-post change)* (verified via 10-item post-reading MCQ).
+  - **Part 08: Expert companionship in facilitating safe post-traumatic processing**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Expert companionship in facilitating safe post-traumatic processing; Empirical evidence, operationalization, and real-world application of Expert companionship in facilitating safe post-traumatic processing
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Expert companionship in facilitating safe post-traumatic processing* (verified via 10-item post-reading MCQ).
+  - **Part 09: Berlin Wisdom Paradigm (Baltes): factual, procedural, lifespan, relativism, uncertainty**
+    - *Topics:* Berlin Wisdom Paradigm (Baltes); Applied & methodological implications of berlin wisdom paradigm (baltes)
+    - *Subtopics:* factual; procedural; lifespan; relativism; uncertainty
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Berlin Wisdom Paradigm (Baltes): factual, procedural, lifespan, relativism, uncertainty* (verified via 10-item post-reading MCQ).
+  - **Part 10: Sternberg's Balance Theory of Wisdom (common good, intrapersonal/interpersonal/extrapersonal)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Sternberg's Balance Theory of Wisdom (common good, intrapersonal/interpersonal/extrapersonal); Empirical evidence, operationalization, and real-world application of Sternberg's Balance Theory of Wisdom (common good, intrapersonal/interpersonal/extrapersonal)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sternberg's Balance Theory of Wisdom (common good, intrapersonal/interpersonal/extrapersonal)* (verified via 10-item post-reading MCQ).
+  - **Part 11: Grossmann's wise reasoning: intellectual humility, perspective-taking, compromise**
+    - *Topics:* Grossmann's wise reasoning; Applied & methodological implications of grossmann's wise reasoning
+    - *Subtopics:* intellectual humility; perspective-taking; compromise
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Grossmann's wise reasoning: intellectual humility, perspective-taking, compromise* (verified via 10-item post-reading MCQ).
+  - **Part 12: Empirical links between adversity, reflection, and wisdom**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Empirical links between adversity, reflection, and wisdom; Empirical evidence, operationalization, and real-world application of Empirical links between adversity, reflection, and wisdom
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Empirical links between adversity, reflection, and wisdom* (verified via 10-item post-reading MCQ).
+  - **Part 13: Moral injury and post-traumatic spiritual struggle**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Moral injury and post-traumatic spiritual struggle; Empirical evidence, operationalization, and real-world application of Moral injury and post-traumatic spiritual struggle
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Moral injury and post-traumatic spiritual struggle* (verified via 10-item post-reading MCQ).
+  - **Part 14: Narrative identity and redemptive life stories (McAdams)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Narrative identity and redemptive life stories (McAdams); Empirical evidence, operationalization, and real-world application of Narrative identity and redemptive life stories (McAdams)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Narrative identity and redemptive life stories (McAdams)* (verified via 10-item post-reading MCQ).
+  - **Part 15: Facilitating meaning reconstruction after life-altering crises**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Facilitating meaning reconstruction after life-altering crises; Empirical evidence, operationalization, and real-world application of Facilitating meaning reconstruction after life-altering crises
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Facilitating meaning reconstruction after life-altering crises* (verified via 10-item post-reading MCQ).
+  - **Part 16: Guarding against pressuring survivors to 'find the silver lining'**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Guarding against pressuring survivors to 'find the silver lining'; Empirical evidence, operationalization, and real-world application of Guarding against pressuring survivors to 'find the silver lining'
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Guarding against pressuring survivors to 'find the silver lining'* (verified via 10-item post-reading MCQ).
+  - **Part 17: Longitudinal assessment of personality and value shifts post-trauma**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Longitudinal assessment of personality and value shifts post-trauma; Empirical evidence, operationalization, and real-world application of Longitudinal assessment of personality and value shifts post-trauma
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Longitudinal assessment of personality and value shifts post-trauma* (verified via 10-item post-reading MCQ).
+
+### Unit 13: Positive Psychology Interventions (PPIs): Efficacy and Person-Activity Fit
+- **Stage & Progression:** Stage 3 (Resilience, Post-Traumatic Growth, and Positive Interventions — Intermediate / Technical Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Positive Psychology Interventions (PPIs): Efficacy and Person-Activity Fit* within Positive Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 12 and mastery of earlier Stage 2–3 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Positive Psychology Interventions (PPIs): Efficacy and Person-Activity Fit* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world positive psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 12 (where applicable). Feeds directly into Unit 14.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Defining Positive Psychology Interventions (Sin & Lyubomirsky criteria)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Defining Positive Psychology Interventions (Sin & Lyubomirsky criteria); Empirical evidence, operationalization, and real-world application of Defining Positive Psychology Interventions (Sin & Lyubomirsky criteria)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Defining Positive Psychology Interventions (Sin & Lyubomirsky criteria)* (verified via 10-item post-reading MCQ).
+  - **Part 02: Meta-analytic evidence on PPIs for well-being and depression (Bolier, Koydemir, Carr)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Meta-analytic evidence on PPIs for well-being and depression (Bolier, Koydemir, Carr); Empirical evidence, operationalization, and real-world application of Meta-analytic evidence on PPIs for well-being and depression (Bolier, Koydemir, Carr)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Meta-analytic evidence on PPIs for well-being and depression (Bolier, Koydemir, Carr)* (verified via 10-item post-reading MCQ).
+  - **Part 03: Small-to-moderate effect sizes and publication bias corrections**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Small-to-moderate effect sizes and publication bias corrections; Empirical evidence, operationalization, and real-world application of Small-to-moderate effect sizes and publication bias corrections
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Small-to-moderate effect sizes and publication bias corrections* (verified via 10-item post-reading MCQ).
+  - **Part 04: Person-Activity Fit (Lyubomirsky): matching PPIs to traits, culture, and values**
+    - *Topics:* Person-Activity Fit (Lyubomirsky); Applied & methodological implications of person-activity fit (lyubomirsky)
+    - *Subtopics:* matching PPIs to traits; culture; values
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Person-Activity Fit (Lyubomirsky): matching PPIs to traits, culture, and values* (verified via 10-item post-reading MCQ).
+  - **Part 05: Dosage, timing, variety, and social support moderators of PPIs**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Dosage, timing, variety, and social support moderators of PPIs; Empirical evidence, operationalization, and real-world application of Dosage, timing, variety, and social support moderators of PPIs
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Dosage, timing, variety, and social support moderators of PPIs* (verified via 10-item post-reading MCQ).
+  - **Part 06: Optimal effort and motivation: why forced happiness tasks fail**
+    - *Topics:* Optimal effort and motivation; Applied & methodological implications of optimal effort and motivation
+    - *Subtopics:* why forced happiness tasks fail; Empirical evidence and boundary conditions of optimal effort and motivation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Optimal effort and motivation: why forced happiness tasks fail* (verified via 10-item post-reading MCQ).
+  - **Part 07: Comparing single-component vs multi-component PPIs (Fordyce, Seligman PPT)**
+    - *Topics:* Conceptual definition and assumptions of Comparing single-component; Conceptual definition and assumptions of multi-component PPIs (Fordyce, Seligman PPT); Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Comparing single-component; Core mechanisms of multi-component PPIs (Fordyce, Seligman PPT); Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Comparing single-component vs multi-component PPIs (Fordyce, Seligman PPT)* (verified via 10-item post-reading MCQ).
+  - **Part 08: Positive Psychotherapy (PPT) 14-session clinical protocol (Rashid & Seligman)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Positive Psychotherapy (PPT) 14-session clinical protocol (Rashid & Seligman); Empirical evidence, operationalization, and real-world application of Positive Psychotherapy (PPT) 14-session clinical protocol (Rashid & Seligman)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Positive Psychotherapy (PPT) 14-session clinical protocol (Rashid & Seligman)* (verified via 10-item post-reading MCQ).
+  - **Part 09: Well-Being Therapy (Fava) for residual depression and relapse prevention**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Well-Being Therapy (Fava) for residual depression and relapse prevention; Empirical evidence, operationalization, and real-world application of Well-Being Therapy (Fava) for residual depression and relapse prevention
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Well-Being Therapy (Fava) for residual depression and relapse prevention* (verified via 10-item post-reading MCQ).
+  - **Part 10: Quality of Life Therapy (Frisch) across 16 life domains**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Quality of Life Therapy (Frisch) across 16 life domains; Empirical evidence, operationalization, and real-world application of Quality of Life Therapy (Frisch) across 16 life domains
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Quality of Life Therapy (Frisch) across 16 life domains* (verified via 10-item post-reading MCQ).
+  - **Part 11: Strengths-based CBT (Padesky & Mooney) four-step resilience model**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Strengths-based CBT (Padesky & Mooney) four-step resilience model; Empirical evidence, operationalization, and real-world application of Strengths-based CBT (Padesky & Mooney) four-step resilience model
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Strengths-based CBT (Padesky & Mooney) four-step resilience model* (verified via 10-item post-reading MCQ).
+  - **Part 12: Active-constructive responding and capitalization training**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Active-constructive responding and capitalization training; Empirical evidence, operationalization, and real-world application of Active-constructive responding and capitalization training
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Active-constructive responding and capitalization training* (verified via 10-item post-reading MCQ).
+  - **Part 13: Digital and app-based PPIs: attrition and personalization challenges**
+    - *Topics:* Digital and app-based PPIs; Applied & methodological implications of digital and app-based ppis
+    - *Subtopics:* attrition; personalization challenges
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Digital and app-based PPIs: attrition and personalization challenges* (verified via 10-item post-reading MCQ).
+  - **Part 14: Adverse or iatrogenic effects of PPIs in severely depressed or perfectionistic clients**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Adverse or iatrogenic effects of PPIs in severely depressed or perfectionistic clients; Empirical evidence, operationalization, and real-world application of Adverse or iatrogenic effects of PPIs in severely depressed or perfectionistic clients
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Adverse or iatrogenic effects of PPIs in severely depressed or perfectionistic clients* (verified via 10-item post-reading MCQ).
+  - **Part 15: Active control groups in PPI trials (beyond waitlist)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Active control groups in PPI trials (beyond waitlist); Empirical evidence, operationalization, and real-world application of Active control groups in PPI trials (beyond waitlist)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Active control groups in PPI trials (beyond waitlist)* (verified via 10-item post-reading MCQ).
+  - **Part 16: Designing and piloting a multi-week PPI curriculum**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Designing and piloting a multi-week PPI curriculum; Empirical evidence, operationalization, and real-world application of Designing and piloting a multi-week PPI curriculum
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Designing and piloting a multi-week PPI curriculum* (verified via 10-item post-reading MCQ).
+  - **Part 17: Evaluating cultural fit before deploying Western PPIs globally**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Evaluating cultural fit before deploying Western PPIs globally; Empirical evidence, operationalization, and real-world application of Evaluating cultural fit before deploying Western PPIs globally
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evaluating cultural fit before deploying Western PPIs globally* (verified via 10-item post-reading MCQ).
+
+### Unit 14: Positive Education and Youth Flourishing
+- **Stage & Progression:** Stage 3 (Resilience, Post-Traumatic Growth, and Positive Interventions — Intermediate / Technical Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Positive Education and Youth Flourishing* within Positive Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 13 and mastery of earlier Stage 2–3 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Positive Education and Youth Flourishing* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world positive psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 13 (where applicable). Feeds directly into Unit 15.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Definition and rationale of Positive Education (Seligman, Geelong Grammar)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Definition and rationale of Positive Education (Seligman, Geelong Grammar); Empirical evidence, operationalization, and real-world application of Definition and rationale of Positive Education (Seligman, Geelong Grammar)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Definition and rationale of Positive Education (Seligman, Geelong Grammar)* (verified via 10-item post-reading MCQ).
+  - **Part 02: Implicit vs explicit positive education curricula**
+    - *Topics:* Conceptual definition and assumptions of Implicit; Conceptual definition and assumptions of explicit positive education curricula; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Implicit; Core mechanisms of explicit positive education curricula; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Implicit vs explicit positive education curricula* (verified via 10-item post-reading MCQ).
+  - **Part 03: Whole-school well-being frameworks (LEARN, SEARCH, EPOCH)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Whole-school well-being frameworks (LEARN, SEARCH, EPOCH); Empirical evidence, operationalization, and real-world application of Whole-school well-being frameworks (LEARN, SEARCH, EPOCH)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Whole-school well-being frameworks (LEARN, SEARCH, EPOCH)* (verified via 10-item post-reading MCQ).
+  - **Part 04: Social and Emotional Learning (SEL) overlap and distinctions (CASEL)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Social and Emotional Learning (SEL) overlap and distinctions (CASEL); Empirical evidence, operationalization, and real-world application of Social and Emotional Learning (SEL) overlap and distinctions (CASEL)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Social and Emotional Learning (SEL) overlap and distinctions (CASEL)* (verified via 10-item post-reading MCQ).
+  - **Part 05: Teaching growth mindset, emotion regulation, and character strengths to youth**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Teaching growth mindset, emotion regulation, and character strengths to youth; Empirical evidence, operationalization, and real-world application of Teaching growth mindset, emotion regulation, and character strengths to youth
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Teaching growth mindset, emotion regulation, and character strengths to youth* (verified via 10-item post-reading MCQ).
+  - **Part 06: School climate, teacher well-being, and student belonging**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of School climate, teacher well-being, and student belonging; Empirical evidence, operationalization, and real-world application of School climate, teacher well-being, and student belonging
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *School climate, teacher well-being, and student belonging* (verified via 10-item post-reading MCQ).
+  - **Part 07: Preventing adolescent anxiety and depression via school-wide skills**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Preventing adolescent anxiety and depression via school-wide skills; Empirical evidence, operationalization, and real-world application of Preventing adolescent anxiety and depression via school-wide skills
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Preventing adolescent anxiety and depression via school-wide skills* (verified via 10-item post-reading MCQ).
+  - **Part 08: Critiques of universal school mindfulness/resilience trials (MYRIAD trial lessons)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Critiques of universal school mindfulness/resilience trials (MYRIAD trial lessons); Empirical evidence, operationalization, and real-world application of Critiques of universal school mindfulness/resilience trials (MYRIAD trial lessons)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Critiques of universal school mindfulness/resilience trials (MYRIAD trial lessons)* (verified via 10-item post-reading MCQ).
+  - **Part 09: Student engagement, academic buoyancy, and mastery-oriented classrooms**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Student engagement, academic buoyancy, and mastery-oriented classrooms; Empirical evidence, operationalization, and real-world application of Student engagement, academic buoyancy, and mastery-oriented classrooms
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Student engagement, academic buoyancy, and mastery-oriented classrooms* (verified via 10-item post-reading MCQ).
+  - **Part 10: Strengths-based feedback vs deficit-focused report cards**
+    - *Topics:* Conceptual definition and assumptions of Strengths-based feedback; Conceptual definition and assumptions of deficit-focused report cards; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Strengths-based feedback; Core mechanisms of deficit-focused report cards; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Strengths-based feedback vs deficit-focused report cards* (verified via 10-item post-reading MCQ).
+  - **Part 11: Peer kindness, anti-bullying, and upstander culture**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Peer kindness, anti-bullying, and upstander culture; Empirical evidence, operationalization, and real-world application of Peer kindness, anti-bullying, and upstander culture
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Peer kindness, anti-bullying, and upstander culture* (verified via 10-item post-reading MCQ).
+  - **Part 12: Play, recess, and unstructured autonomy in child flourishing**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Play, recess, and unstructured autonomy in child flourishing; Empirical evidence, operationalization, and real-world application of Play, recess, and unstructured autonomy in child flourishing
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Play, recess, and unstructured autonomy in child flourishing* (verified via 10-item post-reading MCQ).
+  - **Part 13: Digital media literacy and protecting adolescent sleep/attention**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Digital media literacy and protecting adolescent sleep/attention; Empirical evidence, operationalization, and real-world application of Digital media literacy and protecting adolescent sleep/attention
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Digital media literacy and protecting adolescent sleep/attention* (verified via 10-item post-reading MCQ).
+  - **Part 14: Higher education flourishing courses (e.g., Yale Science of Well-Being)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Higher education flourishing courses (e.g., Yale Science of Well-Being); Empirical evidence, operationalization, and real-world application of Higher education flourishing courses (e.g., Yale Science of Well-Being)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Higher education flourishing courses (e.g., Yale Science of Well-Being)* (verified via 10-item post-reading MCQ).
+  - **Part 15: Measuring youth well-being across developmental stages**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Measuring youth well-being across developmental stages; Empirical evidence, operationalization, and real-world application of Measuring youth well-being across developmental stages
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Measuring youth well-being across developmental stages* (verified via 10-item post-reading MCQ).
+  - **Part 16: Parent-school partnerships in nurturing autonomy and competence**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Parent-school partnerships in nurturing autonomy and competence; Empirical evidence, operationalization, and real-world application of Parent-school partnerships in nurturing autonomy and competence
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Parent-school partnerships in nurturing autonomy and competence* (verified via 10-item post-reading MCQ).
+  - **Part 17: Policy integration of well-being indicators in national school audits**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Policy integration of well-being indicators in national school audits; Empirical evidence, operationalization, and real-world application of Policy integration of well-being indicators in national school audits
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Policy integration of well-being indicators in national school audits* (verified via 10-item post-reading MCQ).
+
+### Unit 15: Positive Organizational Scholarship (POS) and Thriving at Work
+- **Stage & Progression:** Stage 3 (Resilience, Post-Traumatic Growth, and Positive Interventions — Intermediate / Technical Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Positive Organizational Scholarship (POS) and Thriving at Work* within Positive Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 14 and mastery of earlier Stage 2–3 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Positive Organizational Scholarship (POS) and Thriving at Work* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world positive psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 14 (where applicable). Feeds directly into Unit 16.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Positive Organizational Scholarship (Cameron & Dutton) foundations**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Positive Organizational Scholarship (Cameron & Dutton) foundations; Empirical evidence, operationalization, and real-world application of Positive Organizational Scholarship (Cameron & Dutton) foundations
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Positive Organizational Scholarship (Cameron & Dutton) foundations* (verified via 10-item post-reading MCQ).
+  - **Part 02: Positive Organizational Behavior (Luthans): PsyCap (HERO: Hope, Efficacy, Resilience, Optimism)**
+    - *Topics:* Positive Organizational Behavior (Luthans); Applied & methodological implications of positive organizational behavior (luthans)
+    - *Subtopics:* PsyCap (HERO: Hope; Efficacy; Resilience; Optimism)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Positive Organizational Behavior (Luthans): PsyCap (HERO: Hope, Efficacy, Resilience, Optimism)* (verified via 10-item post-reading MCQ).
+  - **Part 03: Measuring and developing Psychological Capital (PsyCap) in teams**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Measuring and developing Psychological Capital (PsyCap) in teams; Empirical evidence, operationalization, and real-world application of Measuring and developing Psychological Capital (PsyCap) in teams
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Measuring and developing Psychological Capital (PsyCap) in teams* (verified via 10-item post-reading MCQ).
+  - **Part 04: Thriving at work (Spreitzer): vitality plus learning**
+    - *Topics:* Thriving at work (Spreitzer); Applied & methodological implications of thriving at work (spreitzer)
+    - *Subtopics:* vitality plus learning; Empirical evidence and boundary conditions of thriving at work (spreitzer)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Thriving at work (Spreitzer): vitality plus learning* (verified via 10-item post-reading MCQ).
+  - **Part 05: Job crafting and strengths use at work**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Job crafting and strengths use at work; Empirical evidence, operationalization, and real-world application of Job crafting and strengths use at work
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Job crafting and strengths use at work* (verified via 10-item post-reading MCQ).
+  - **Part 06: Virtuousness in organizations: compassion, forgiveness, integrity**
+    - *Topics:* Virtuousness in organizations; Applied & methodological implications of virtuousness in organizations
+    - *Subtopics:* compassion; forgiveness; integrity
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Virtuousness in organizations: compassion, forgiveness, integrity* (verified via 10-item post-reading MCQ).
+  - **Part 07: Positive leadership practices: energizing networks and meaning-making**
+    - *Topics:* Positive leadership practices; Applied & methodological implications of positive leadership practices
+    - *Subtopics:* energizing networks; meaning-making
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Positive leadership practices: energizing networks and meaning-making* (verified via 10-item post-reading MCQ).
+  - **Part 08: Psychological safety and appreciative inquiry (Cooperrider) in org change**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Psychological safety and appreciative inquiry (Cooperrider) in org change; Empirical evidence, operationalization, and real-world application of Psychological safety and appreciative inquiry (Cooperrider) in org change
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Psychological safety and appreciative inquiry (Cooperrider) in org change* (verified via 10-item post-reading MCQ).
+  - **Part 09: Work-life harmony, boundary management, and recovery**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Work-life harmony, boundary management, and recovery; Empirical evidence, operationalization, and real-world application of Work-life harmony, boundary management, and recovery
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Work-life harmony, boundary management, and recovery* (verified via 10-item post-reading MCQ).
+  - **Part 10: Compassionate leadership during layoffs and organizational crises**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Compassionate leadership during layoffs and organizational crises; Empirical evidence, operationalization, and real-world application of Compassionate leadership during layoffs and organizational crises
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Compassionate leadership during layoffs and organizational crises* (verified via 10-item post-reading MCQ).
+  - **Part 11: Burnout prevention through autonomy, recognition, and fair workload**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Burnout prevention through autonomy, recognition, and fair workload; Empirical evidence, operationalization, and real-world application of Burnout prevention through autonomy, recognition, and fair workload
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Burnout prevention through autonomy, recognition, and fair workload* (verified via 10-item post-reading MCQ).
+  - **Part 12: Calling orientation and protecting workers from calling exploitation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Calling orientation and protecting workers from calling exploitation; Empirical evidence, operationalization, and real-world application of Calling orientation and protecting workers from calling exploitation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Calling orientation and protecting workers from calling exploitation* (verified via 10-item post-reading MCQ).
+  - **Part 13: Well-being washing: why yoga apps cannot fix toxic management**
+    - *Topics:* Well-being washing; Applied & methodological implications of well-being washing
+    - *Subtopics:* why yoga apps cannot fix toxic management; Empirical evidence and boundary conditions of well-being washing
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Well-being washing: why yoga apps cannot fix toxic management* (verified via 10-item post-reading MCQ).
+  - **Part 14: Measuring organizational flourishing beyond engagement surveys**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Measuring organizational flourishing beyond engagement surveys; Empirical evidence, operationalization, and real-world application of Measuring organizational flourishing beyond engagement surveys
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Measuring organizational flourishing beyond engagement surveys* (verified via 10-item post-reading MCQ).
+  - **Part 15: Designing positive onboarding and strengths-based performance reviews**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Designing positive onboarding and strengths-based performance reviews; Empirical evidence, operationalization, and real-world application of Designing positive onboarding and strengths-based performance reviews
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Designing positive onboarding and strengths-based performance reviews* (verified via 10-item post-reading MCQ).
+  - **Part 16: Social impact enterprises and prosocial organizational identity**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Social impact enterprises and prosocial organizational identity; Empirical evidence, operationalization, and real-world application of Social impact enterprises and prosocial organizational identity
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Social impact enterprises and prosocial organizational identity* (verified via 10-item post-reading MCQ).
+  - **Part 17: Case study: transforming a high-burnout team with POS principles**
+    - *Topics:* Case study; Applied & methodological implications of case study
+    - *Subtopics:* transforming a high-burnout team with POS principles; Empirical evidence and boundary conditions of case study
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Case study: transforming a high-burnout team with POS principles* (verified via 10-item post-reading MCQ).
+
+### Unit 16: Positive Clinical Psychology and Dual-Factor Mental Health
+- **Stage & Progression:** Stage 4 (Positive Clinical Psychology, Coaching, and Cultural Perspectives — Intermediate to advanced / Advanced Knowledge)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Positive Clinical Psychology and Dual-Factor Mental Health* within Positive Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 15 and mastery of earlier Stage 3–4 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Positive Clinical Psychology and Dual-Factor Mental Health* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world positive psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 15 (where applicable). Feeds directly into Unit 17.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Wood and Tarrier's Positive Clinical Psychology manifesto**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Wood and Tarrier's Positive Clinical Psychology manifesto; Empirical evidence, operationalization, and real-world application of Wood and Tarrier's Positive Clinical Psychology manifesto
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Wood and Tarrier's Positive Clinical Psychology manifesto* (verified via 10-item post-reading MCQ).
+  - **Part 02: Moving beyond zero-sum 'negative vs positive' silos**
+    - *Topics:* Conceptual definition and assumptions of Moving beyond zero-sum 'negative; Conceptual definition and assumptions of positive' silos; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Moving beyond zero-sum 'negative; Core mechanisms of positive' silos; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Moving beyond zero-sum 'negative vs positive' silos* (verified via 10-item post-reading MCQ).
+  - **Part 03: Integrating symptom reduction with well-being promotion in clinical care**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Integrating symptom reduction with well-being promotion in clinical care; Empirical evidence, operationalization, and real-world application of Integrating symptom reduction with well-being promotion in clinical care
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Integrating symptom reduction with well-being promotion in clinical care* (verified via 10-item post-reading MCQ).
+  - **Part 04: Positive affect deficits (anhedonia) in depression and schizophrenia**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Positive affect deficits (anhedonia) in depression and schizophrenia; Empirical evidence, operationalization, and real-world application of Positive affect deficits (anhedonia) in depression and schizophrenia
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Positive affect deficits (anhedonia) in depression and schizophrenia* (verified via 10-item post-reading MCQ).
+  - **Part 05: Positive Affect Treatment (PAT) by Craske for reward sensitivity**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Positive Affect Treatment (PAT) by Craske for reward sensitivity; Empirical evidence, operationalization, and real-world application of Positive Affect Treatment (PAT) by Craske for reward sensitivity
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Positive Affect Treatment (PAT) by Craske for reward sensitivity* (verified via 10-item post-reading MCQ).
+  - **Part 06: Savoring and positive memory specificity training in depression**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Savoring and positive memory specificity training in depression; Empirical evidence, operationalization, and real-world application of Savoring and positive memory specificity training in depression
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Savoring and positive memory specificity training in depression* (verified via 10-item post-reading MCQ).
+  - **Part 07: Positive psychology in bipolar disorder: managing elevated reward sensitivity**
+    - *Topics:* Positive psychology in bipolar disorder; Applied & methodological implications of positive psychology in bipolar disorder
+    - *Subtopics:* managing elevated reward sensitivity; Empirical evidence and boundary conditions of positive psychology in bipolar disorder
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Positive psychology in bipolar disorder: managing elevated reward sensitivity* (verified via 10-item post-reading MCQ).
+  - **Part 08: Positive interventions for schizophrenia: recovery model and strengths**
+    - *Topics:* Positive interventions for schizophrenia; Applied & methodological implications of positive interventions for schizophrenia
+    - *Subtopics:* recovery model; strengths
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Positive interventions for schizophrenia: recovery model and strengths* (verified via 10-item post-reading MCQ).
+  - **Part 09: Substance use recovery: building recovery capital and meaning**
+    - *Topics:* Substance use recovery; Applied & methodological implications of substance use recovery
+    - *Subtopics:* building recovery capital; meaning
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Substance use recovery: building recovery capital and meaning* (verified via 10-item post-reading MCQ).
+  - **Part 10: Suicide prevention: reasons for living, hope, and belongingness**
+    - *Topics:* Suicide prevention; Applied & methodological implications of suicide prevention
+    - *Subtopics:* reasons for living; hope; belongingness
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Suicide prevention: reasons for living, hope, and belongingness* (verified via 10-item post-reading MCQ).
+  - **Part 11: Positive psychotherapy in trauma and PTSD recovery**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Positive psychotherapy in trauma and PTSD recovery; Empirical evidence, operationalization, and real-world application of Positive psychotherapy in trauma and PTSD recovery
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Positive psychotherapy in trauma and PTSD recovery* (verified via 10-item post-reading MCQ).
+  - **Part 12: Assessing strengths, values, and protective factors in clinical intakes**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Assessing strengths, values, and protective factors in clinical intakes; Empirical evidence, operationalization, and real-world application of Assessing strengths, values, and protective factors in clinical intakes
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Assessing strengths, values, and protective factors in clinical intakes* (verified via 10-item post-reading MCQ).
+  - **Part 13: Well-Being Therapy (Fava) targeting Ryff's six dimensions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Well-Being Therapy (Fava) targeting Ryff's six dimensions; Empirical evidence, operationalization, and real-world application of Well-Being Therapy (Fava) targeting Ryff's six dimensions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Well-Being Therapy (Fava) targeting Ryff's six dimensions* (verified via 10-item post-reading MCQ).
+  - **Part 14: Positive psychiatry (Jeste): neuroplasticity and healthy aging**
+    - *Topics:* Positive psychiatry (Jeste); Applied & methodological implications of positive psychiatry (jeste)
+    - *Subtopics:* neuroplasticity; healthy aging
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Positive psychiatry (Jeste): neuroplasticity and healthy aging* (verified via 10-item post-reading MCQ).
+  - **Part 15: Ethical boundaries: never invalidating trauma with forced gratitude**
+    - *Topics:* Ethical boundaries; Applied & methodological implications of ethical boundaries
+    - *Subtopics:* never invalidating trauma with forced gratitude; Empirical evidence and boundary conditions of ethical boundaries
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ethical boundaries: never invalidating trauma with forced gratitude* (verified via 10-item post-reading MCQ).
+  - **Part 16: Outcome monitoring using dual-factor (symptoms + flourishing) metrics**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Outcome monitoring using dual-factor (symptoms + flourishing) metrics; Empirical evidence, operationalization, and real-world application of Outcome monitoring using dual-factor (symptoms + flourishing) metrics
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Outcome monitoring using dual-factor (symptoms + flourishing) metrics* (verified via 10-item post-reading MCQ).
+  - **Part 17: Formulating an integrated positive-clinical treatment plan**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Formulating an integrated positive-clinical treatment plan; Empirical evidence, operationalization, and real-world application of Formulating an integrated positive-clinical treatment plan
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Formulating an integrated positive-clinical treatment plan* (verified via 10-item post-reading MCQ).
+
+### Unit 17: Evidence-Based Coaching Psychology
+- **Stage & Progression:** Stage 4 (Positive Clinical Psychology, Coaching, and Cultural Perspectives — Intermediate to advanced / Advanced Knowledge)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Evidence-Based Coaching Psychology* within Positive Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 16 and mastery of earlier Stage 3–4 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Evidence-Based Coaching Psychology* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world positive psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 16 (where applicable). Feeds directly into Unit 18.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Distinguishing positive psychology coaching from therapy and mentoring**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Distinguishing positive psychology coaching from therapy and mentoring; Empirical evidence, operationalization, and real-world application of Distinguishing positive psychology coaching from therapy and mentoring
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Distinguishing positive psychology coaching from therapy and mentoring* (verified via 10-item post-reading MCQ).
+  - **Part 02: Coaching ethics, scope of practice, and mental health referral boundaries**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Coaching ethics, scope of practice, and mental health referral boundaries; Empirical evidence, operationalization, and real-world application of Coaching ethics, scope of practice, and mental health referral boundaries
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Coaching ethics, scope of practice, and mental health referral boundaries* (verified via 10-item post-reading MCQ).
+  - **Part 03: Grant's cognitive-behavioral solution-focused coaching framework**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Grant's cognitive-behavioral solution-focused coaching framework; Empirical evidence, operationalization, and real-world application of Grant's cognitive-behavioral solution-focused coaching framework
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Grant's cognitive-behavioral solution-focused coaching framework* (verified via 10-item post-reading MCQ).
+  - **Part 04: Appreciative coaching and strengths-based goal attainment**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Appreciative coaching and strengths-based goal attainment; Empirical evidence, operationalization, and real-world application of Appreciative coaching and strengths-based goal attainment
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Appreciative coaching and strengths-based goal attainment* (verified via 10-item post-reading MCQ).
+  - **Part 05: Self-Determination Theory coaching for autonomous motivation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Self-Determination Theory coaching for autonomous motivation; Empirical evidence, operationalization, and real-world application of Self-Determination Theory coaching for autonomous motivation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Self-Determination Theory coaching for autonomous motivation* (verified via 10-item post-reading MCQ).
+  - **Part 06: Solution-Focused Brief Coaching: miracle question and scaling**
+    - *Topics:* Solution-Focused Brief Coaching; Applied & methodological implications of solution-focused brief coaching
+    - *Subtopics:* miracle question; scaling
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Solution-Focused Brief Coaching: miracle question and scaling* (verified via 10-item post-reading MCQ).
+  - **Part 07: Motivational Interviewing techniques in health and life coaching**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Motivational Interviewing techniques in health and life coaching; Empirical evidence, operationalization, and real-world application of Motivational Interviewing techniques in health and life coaching
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Motivational Interviewing techniques in health and life coaching* (verified via 10-item post-reading MCQ).
+  - **Part 08: WOOP / mental contrasting and implementation intentions in coaching**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of WOOP / mental contrasting and implementation intentions in coaching; Empirical evidence, operationalization, and real-world application of WOOP / mental contrasting and implementation intentions in coaching
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *WOOP / mental contrasting and implementation intentions in coaching* (verified via 10-item post-reading MCQ).
+  - **Part 09: Coaching for leadership presence, resilience, and career transitions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Coaching for leadership presence, resilience, and career transitions; Empirical evidence, operationalization, and real-world application of Coaching for leadership presence, resilience, and career transitions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Coaching for leadership presence, resilience, and career transitions* (verified via 10-item post-reading MCQ).
+  - **Part 10: Group and peer coaching models in organizations and universities**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Group and peer coaching models in organizations and universities; Empirical evidence, operationalization, and real-world application of Group and peer coaching models in organizations and universities
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Group and peer coaching models in organizations and universities* (verified via 10-item post-reading MCQ).
+  - **Part 11: Empirical meta-analyses of coaching effectiveness (Theeboom, Jones)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Empirical meta-analyses of coaching effectiveness (Theeboom, Jones); Empirical evidence, operationalization, and real-world application of Empirical meta-analyses of coaching effectiveness (Theeboom, Jones)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Empirical meta-analyses of coaching effectiveness (Theeboom, Jones)* (verified via 10-item post-reading MCQ).
+  - **Part 12: Measuring coaching outcomes: goal attainment scaling (GAS) and SWB**
+    - *Topics:* Measuring coaching outcomes; Applied & methodological implications of measuring coaching outcomes
+    - *Subtopics:* goal attainment scaling (GAS); SWB
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Measuring coaching outcomes: goal attainment scaling (GAS) and SWB* (verified via 10-item post-reading MCQ).
+  - **Part 13: Avoiding unregulated coaching pseudoscience and 'toxic hustle'**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Avoiding unregulated coaching pseudoscience and 'toxic hustle'; Empirical evidence, operationalization, and real-world application of Avoiding unregulated coaching pseudoscience and 'toxic hustle'
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Avoiding unregulated coaching pseudoscience and 'toxic hustle'* (verified via 10-item post-reading MCQ).
+  - **Part 14: Cross-cultural sensitivity in coaching goal autonomy**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cross-cultural sensitivity in coaching goal autonomy; Empirical evidence, operationalization, and real-world application of Cross-cultural sensitivity in coaching goal autonomy
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cross-cultural sensitivity in coaching goal autonomy* (verified via 10-item post-reading MCQ).
+  - **Part 15: Digital coaching platforms and AI-assisted coaching ethics**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Digital coaching platforms and AI-assisted coaching ethics; Empirical evidence, operationalization, and real-world application of Digital coaching platforms and AI-assisted coaching ethics
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Digital coaching platforms and AI-assisted coaching ethics* (verified via 10-item post-reading MCQ).
+  - **Part 16: Reflective practice and supervision for coaching psychologists**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Reflective practice and supervision for coaching psychologists; Empirical evidence, operationalization, and real-world application of Reflective practice and supervision for coaching psychologists
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Reflective practice and supervision for coaching psychologists* (verified via 10-item post-reading MCQ).
+  - **Part 17: Conducting a structured 6-session positive coaching arc**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Conducting a structured 6-session positive coaching arc; Empirical evidence, operationalization, and real-world application of Conducting a structured 6-session positive coaching arc
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Conducting a structured 6-session positive coaching arc* (verified via 10-item post-reading MCQ).
+
+### Unit 18: Cross-Cultural, Indigenous, and Non-Western Well-Being
+- **Stage & Progression:** Stage 4 (Positive Clinical Psychology, Coaching, and Cultural Perspectives — Intermediate to advanced / Advanced Knowledge)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Cross-Cultural, Indigenous, and Non-Western Well-Being* within Positive Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 17 and mastery of earlier Stage 3–4 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Cross-Cultural, Indigenous, and Non-Western Well-Being* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world positive psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 17 (where applicable). Feeds directly into Unit 19.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: WEIRD bias in early positive psychology research**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of WEIRD bias in early positive psychology research; Empirical evidence, operationalization, and real-world application of WEIRD bias in early positive psychology research
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *WEIRD bias in early positive psychology research* (verified via 10-item post-reading MCQ).
+  - **Part 02: Individualistic (independent) vs collectivistic (interdependent) happiness**
+    - *Topics:* Conceptual definition and assumptions of Individualistic (independent); Conceptual definition and assumptions of collectivistic (interdependent) happiness; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Individualistic (independent); Core mechanisms of collectivistic (interdependent) happiness; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Individualistic (independent) vs collectivistic (interdependent) happiness* (verified via 10-item post-reading MCQ).
+  - **Part 03: Ideal affect (Tsai): high-arousal positive (excitement) vs low-arousal (calm)**
+    - *Topics:* Ideal affect (Tsai); Applied & methodological implications of ideal affect (tsai)
+    - *Subtopics:* high-arousal positive (excitement); low-arousal (calm)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ideal affect (Tsai): high-arousal positive (excitement) vs low-arousal (calm)* (verified via 10-item post-reading MCQ).
+  - **Part 04: Dialectical well-being in East Asian traditions (yin-yang balance)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Dialectical well-being in East Asian traditions (yin-yang balance); Empirical evidence, operationalization, and real-world application of Dialectical well-being in East Asian traditions (yin-yang balance)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Dialectical well-being in East Asian traditions (yin-yang balance)* (verified via 10-item post-reading MCQ).
+  - **Part 05: Fear of happiness (Joshanloo) and evil-eye beliefs across cultures**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Fear of happiness (Joshanloo) and evil-eye beliefs across cultures; Empirical evidence, operationalization, and real-world application of Fear of happiness (Joshanloo) and evil-eye beliefs across cultures
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Fear of happiness (Joshanloo) and evil-eye beliefs across cultures* (verified via 10-item post-reading MCQ).
+  - **Part 06: Ubuntu ('I am because we are') and African communal flourishing**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ubuntu ('I am because we are') and African communal flourishing; Empirical evidence, operationalization, and real-world application of Ubuntu ('I am because we are') and African communal flourishing
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ubuntu ('I am because we are') and African communal flourishing* (verified via 10-item post-reading MCQ).
+  - **Part 07: Buen Vivir (Sumak Kawsay) Indigenous Latin American harmony with nature**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Buen Vivir (Sumak Kawsay) Indigenous Latin American harmony with nature; Empirical evidence, operationalization, and real-world application of Buen Vivir (Sumak Kawsay) Indigenous Latin American harmony with nature
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Buen Vivir (Sumak Kawsay) Indigenous Latin American harmony with nature* (verified via 10-item post-reading MCQ).
+  - **Part 08: Buddhist psychology: sukha (authentic well-being), equanimity, non-attachment**
+    - *Topics:* Buddhist psychology; Applied & methodological implications of buddhist psychology
+    - *Subtopics:* sukha (authentic well-being); equanimity; non-attachment
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Buddhist psychology: sukha (authentic well-being), equanimity, non-attachment* (verified via 10-item post-reading MCQ).
+  - **Part 09: Hindu/Yogic concepts: ananda, seva (selfless service), svadharma**
+    - *Topics:* Hindu/Yogic concepts; Applied & methodological implications of hindu/yogic concepts
+    - *Subtopics:* ananda; seva (selfless service); svadharma
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Hindu/Yogic concepts: ananda, seva (selfless service), svadharma* (verified via 10-item post-reading MCQ).
+  - **Part 10: Islamic positive psychology: shukr (gratitude), sabr (patience), tazkiyah**
+    - *Topics:* Islamic positive psychology; Applied & methodological implications of islamic positive psychology
+    - *Subtopics:* shukr (gratitude); sabr (patience); tazkiyah
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Islamic positive psychology: shukr (gratitude), sabr (patience), tazkiyah* (verified via 10-item post-reading MCQ).
+  - **Part 11: Indigenous perspectives on land, ancestors, and collective healing**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Indigenous perspectives on land, ancestors, and collective healing; Empirical evidence, operationalization, and real-world application of Indigenous perspectives on land, ancestors, and collective healing
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Indigenous perspectives on land, ancestors, and collective healing* (verified via 10-item post-reading MCQ).
+  - **Part 12: Measurement invariance failures when translating Western scales**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Measurement invariance failures when translating Western scales; Empirical evidence, operationalization, and real-world application of Measurement invariance failures when translating Western scales
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Measurement invariance failures when translating Western scales* (verified via 10-item post-reading MCQ).
+  - **Part 13: Emic vs etic approaches in global well-being measurement**
+    - *Topics:* Conceptual definition and assumptions of Emic; Conceptual definition and assumptions of etic approaches in global well-being measurement; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Emic; Core mechanisms of etic approaches in global well-being measurement; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Emic vs etic approaches in global well-being measurement* (verified via 10-item post-reading MCQ).
+  - **Part 14: Global Wellbeing Initiative (Gallup World Poll) expanding beyond Western SWB**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Global Wellbeing Initiative (Gallup World Poll) expanding beyond Western SWB; Empirical evidence, operationalization, and real-world application of Global Wellbeing Initiative (Gallup World Poll) expanding beyond Western SWB
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Global Wellbeing Initiative (Gallup World Poll) expanding beyond Western SWB* (verified via 10-item post-reading MCQ).
+  - **Part 15: Adapting PPIs respectfully for collectivist and spiritual communities**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Adapting PPIs respectfully for collectivist and spiritual communities; Empirical evidence, operationalization, and real-world application of Adapting PPIs respectfully for collectivist and spiritual communities
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Adapting PPIs respectfully for collectivist and spiritual communities* (verified via 10-item post-reading MCQ).
+  - **Part 16: Cultural humility in teaching and researching global flourishing**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cultural humility in teaching and researching global flourishing; Empirical evidence, operationalization, and real-world application of Cultural humility in teaching and researching global flourishing
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cultural humility in teaching and researching global flourishing* (verified via 10-item post-reading MCQ).
+  - **Part 17: Comparative synthesis of Western and Eastern models of the good life**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Comparative synthesis of Western and Eastern models of the good life; Empirical evidence, operationalization, and real-world application of Comparative synthesis of Western and Eastern models of the good life
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Comparative synthesis of Western and Eastern models of the good life* (verified via 10-item post-reading MCQ).
+
+### Unit 19: Positive Aging, Leisure, Creativity, and Aesthetic Flourishing
+- **Stage & Progression:** Stage 4 (Positive Clinical Psychology, Coaching, and Cultural Perspectives — Intermediate to advanced / Advanced Knowledge)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Positive Aging, Leisure, Creativity, and Aesthetic Flourishing* within Positive Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 18 and mastery of earlier Stage 3–4 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Positive Aging, Leisure, Creativity, and Aesthetic Flourishing* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world positive psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 18 (where applicable). Feeds directly into Unit 20.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Successful aging (Rowe & Kahn) vs gerotranscendence (Tornstam)**
+    - *Topics:* Conceptual definition and assumptions of Successful aging (Rowe & Kahn); Conceptual definition and assumptions of gerotranscendence (Tornstam); Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Successful aging (Rowe & Kahn); Core mechanisms of gerotranscendence (Tornstam); Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Successful aging (Rowe & Kahn) vs gerotranscendence (Tornstam)* (verified via 10-item post-reading MCQ).
+  - **Part 02: Carstensen's Socioemotional Selectivity Theory and positivity effect**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Carstensen's Socioemotional Selectivity Theory and positivity effect; Empirical evidence, operationalization, and real-world application of Carstensen's Socioemotional Selectivity Theory and positivity effect
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Carstensen's Socioemotional Selectivity Theory and positivity effect* (verified via 10-item post-reading MCQ).
+  - **Part 03: Selective Optimization with Compensation (SOC) model in aging**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Selective Optimization with Compensation (SOC) model in aging; Empirical evidence, operationalization, and real-world application of Selective Optimization with Compensation (SOC) model in aging
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Selective Optimization with Compensation (SOC) model in aging* (verified via 10-item post-reading MCQ).
+  - **Part 04: Generativity (Erikson) and mentoring younger generations**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Generativity (Erikson) and mentoring younger generations; Empirical evidence, operationalization, and real-world application of Generativity (Erikson) and mentoring younger generations
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Generativity (Erikson) and mentoring younger generations* (verified via 10-item post-reading MCQ).
+  - **Part 05: Combating ageism and internalized negative aging stereotypes (Levy)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Combating ageism and internalized negative aging stereotypes (Levy); Empirical evidence, operationalization, and real-world application of Combating ageism and internalized negative aging stereotypes (Levy)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Combating ageism and internalized negative aging stereotypes (Levy)* (verified via 10-item post-reading MCQ).
+  - **Part 06: Leisure psychology: serious leisure vs casual leisure and recovery**
+    - *Topics:* Leisure psychology; Applied & methodological implications of leisure psychology
+    - *Subtopics:* serious leisure; casual leisure; recovery
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Leisure psychology: serious leisure vs casual leisure and recovery* (verified via 10-item post-reading MCQ).
+  - **Part 07: Arts, music, and museum engagement as social prescribing for well-being**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Arts, music, and museum engagement as social prescribing for well-being; Empirical evidence, operationalization, and real-world application of Arts, music, and museum engagement as social prescribing for well-being
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Arts, music, and museum engagement as social prescribing for well-being* (verified via 10-item post-reading MCQ).
+  - **Part 08: Neuroaesthetics: awe, beauty, and emotional resonance in art/nature**
+    - *Topics:* Neuroaesthetics; Applied & methodological implications of neuroaesthetics
+    - *Subtopics:* awe; beauty; emotional resonance in art/nature
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Neuroaesthetics: awe, beauty, and emotional resonance in art/nature* (verified via 10-item post-reading MCQ).
+  - **Part 09: Everyday creativity, flow in hobbies, and psychological vitality**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Everyday creativity, flow in hobbies, and psychological vitality; Empirical evidence, operationalization, and real-world application of Everyday creativity, flow in hobbies, and psychological vitality
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Everyday creativity, flow in hobbies, and psychological vitality* (verified via 10-item post-reading MCQ).
+  - **Part 10: Physical environment, biophilic design, and restorative architecture**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Physical environment, biophilic design, and restorative architecture; Empirical evidence, operationalization, and real-world application of Physical environment, biophilic design, and restorative architecture
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Physical environment, biophilic design, and restorative architecture* (verified via 10-item post-reading MCQ).
+  - **Part 11: Humor psychology: affiliative and self-enhancing vs aggressive/self-defeating**
+    - *Topics:* Humor psychology; Applied & methodological implications of humor psychology
+    - *Subtopics:* affiliative; self-enhancing; aggressive/self-defeating
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Humor psychology: affiliative and self-enhancing vs aggressive/self-defeating* (verified via 10-item post-reading MCQ).
+  - **Part 12: Animal-assisted interactions and companion animals in well-being**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Animal-assisted interactions and companion animals in well-being; Empirical evidence, operationalization, and real-world application of Animal-assisted interactions and companion animals in well-being
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Animal-assisted interactions and companion animals in well-being* (verified via 10-item post-reading MCQ).
+  - **Part 13: Travel, novelty, and micro-adventures for breaking hedonic adaptation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Travel, novelty, and micro-adventures for breaking hedonic adaptation; Empirical evidence, operationalization, and real-world application of Travel, novelty, and micro-adventures for breaking hedonic adaptation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Travel, novelty, and micro-adventures for breaking hedonic adaptation* (verified via 10-item post-reading MCQ).
+  - **Part 14: Digital minimalism and intentional leisure without passive scrolling**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Digital minimalism and intentional leisure without passive scrolling; Empirical evidence, operationalization, and real-world application of Digital minimalism and intentional leisure without passive scrolling
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Digital minimalism and intentional leisure without passive scrolling* (verified via 10-item post-reading MCQ).
+  - **Part 15: Designing age-friendly cities and intergenerational communities**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Designing age-friendly cities and intergenerational communities; Empirical evidence, operationalization, and real-world application of Designing age-friendly cities and intergenerational communities
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Designing age-friendly cities and intergenerational communities* (verified via 10-item post-reading MCQ).
+  - **Part 16: Life review and reminiscence therapy in late-life meaning**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Life review and reminiscence therapy in late-life meaning; Empirical evidence, operationalization, and real-world application of Life review and reminiscence therapy in late-life meaning
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Life review and reminiscence therapy in late-life meaning* (verified via 10-item post-reading MCQ).
+  - **Part 17: Evaluating community arts-on-prescription programs**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Evaluating community arts-on-prescription programs; Empirical evidence, operationalization, and real-world application of Evaluating community arts-on-prescription programs
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evaluating community arts-on-prescription programs* (verified via 10-item post-reading MCQ).
+
+### Unit 20: Positive Institutions, Economics, and Well-Being Public Policy
+- **Stage & Progression:** Stage 4 (Positive Clinical Psychology, Coaching, and Cultural Perspectives — Intermediate to advanced / Advanced Knowledge)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Positive Institutions, Economics, and Well-Being Public Policy* within Positive Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 19 and mastery of earlier Stage 3–4 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Positive Institutions, Economics, and Well-Being Public Policy* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world positive psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 19 (where applicable). Feeds directly into Unit 21.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Beyond GDP: Bhutan's Gross National Happiness (GNH) index**
+    - *Topics:* Beyond GDP; Applied & methodological implications of beyond gdp
+    - *Subtopics:* Bhutan's Gross National Happiness (GNH) index; Empirical evidence and boundary conditions of beyond gdp
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Beyond GDP: Bhutan's Gross National Happiness (GNH) index* (verified via 10-item post-reading MCQ).
+  - **Part 02: OECD Better Life Index and New Zealand's Wellbeing Budget**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of OECD Better Life Index and New Zealand's Wellbeing Budget; Empirical evidence, operationalization, and real-world application of OECD Better Life Index and New Zealand's Wellbeing Budget
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *OECD Better Life Index and New Zealand's Wellbeing Budget* (verified via 10-item post-reading MCQ).
+  - **Part 03: WELLBYs (Wellbeing-Adjusted Life Years) in cost-benefit policy**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of WELLBYs (Wellbeing-Adjusted Life Years) in cost-benefit policy; Empirical evidence, operationalization, and real-world application of WELLBYs (Wellbeing-Adjusted Life Years) in cost-benefit policy
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *WELLBYs (Wellbeing-Adjusted Life Years) in cost-benefit policy* (verified via 10-item post-reading MCQ).
+  - **Part 04: Designing cities for walkability, third places, and social trust**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Designing cities for walkability, third places, and social trust; Empirical evidence, operationalization, and real-world application of Designing cities for walkability, third places, and social trust
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Designing cities for walkability, third places, and social trust* (verified via 10-item post-reading MCQ).
+  - **Part 05: Workplace policy: paid family leave, living wages, predictable schedules**
+    - *Topics:* Workplace policy; Applied & methodological implications of workplace policy
+    - *Subtopics:* paid family leave; living wages; predictable schedules
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Workplace policy: paid family leave, living wages, predictable schedules* (verified via 10-item post-reading MCQ).
+  - **Part 06: Social safety nets reducing chronic scarcity and cognitive bandwidth tax**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Social safety nets reducing chronic scarcity and cognitive bandwidth tax; Empirical evidence, operationalization, and real-world application of Social safety nets reducing chronic scarcity and cognitive bandwidth tax
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Social safety nets reducing chronic scarcity and cognitive bandwidth tax* (verified via 10-item post-reading MCQ).
+  - **Part 07: Civic engagement, volunteering infrastructure, and democratic trust**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Civic engagement, volunteering infrastructure, and democratic trust; Empirical evidence, operationalization, and real-world application of Civic engagement, volunteering infrastructure, and democratic trust
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Civic engagement, volunteering infrastructure, and democratic trust* (verified via 10-item post-reading MCQ).
+  - **Part 08: Positive journalism / solutions journalism countering negativity bias**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Positive journalism / solutions journalism countering negativity bias; Empirical evidence, operationalization, and real-world application of Positive journalism / solutions journalism countering negativity bias
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Positive journalism / solutions journalism countering negativity bias* (verified via 10-item post-reading MCQ).
+  - **Part 09: Ethical technology design: humane tech supporting autonomy and connection**
+    - *Topics:* Ethical technology design; Applied & methodological implications of ethical technology design
+    - *Subtopics:* humane tech supporting autonomy; connection
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ethical technology design: humane tech supporting autonomy and connection* (verified via 10-item post-reading MCQ).
+  - **Part 10: Environmental sustainability and pro-environmental well-being synergies**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Environmental sustainability and pro-environmental well-being synergies; Empirical evidence, operationalization, and real-world application of Environmental sustainability and pro-environmental well-being synergies
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Environmental sustainability and pro-environmental well-being synergies* (verified via 10-item post-reading MCQ).
+  - **Part 11: Prison rehabilitation and restorative justice grounded in strengths**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Prison rehabilitation and restorative justice grounded in strengths; Empirical evidence, operationalization, and real-world application of Prison rehabilitation and restorative justice grounded in strengths
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Prison rehabilitation and restorative justice grounded in strengths* (verified via 10-item post-reading MCQ).
+  - **Part 12: Healthcare system design prioritizing patient dignity and clinician joy**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Healthcare system design prioritizing patient dignity and clinician joy; Empirical evidence, operationalization, and real-world application of Healthcare system design prioritizing patient dignity and clinician joy
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Healthcare system design prioritizing patient dignity and clinician joy* (verified via 10-item post-reading MCQ).
+  - **Part 13: Evaluating policy impacts on well-being inequality (variance, not just mean)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Evaluating policy impacts on well-being inequality (variance, not just mean); Empirical evidence, operationalization, and real-world application of Evaluating policy impacts on well-being inequality (variance, not just mean)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evaluating policy impacts on well-being inequality (variance, not just mean)* (verified via 10-item post-reading MCQ).
+  - **Part 14: Pitfalls of weaponizing happiness metrics to ignore structural injustice**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Pitfalls of weaponizing happiness metrics to ignore structural injustice; Empirical evidence, operationalization, and real-world application of Pitfalls of weaponizing happiness metrics to ignore structural injustice
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Pitfalls of weaponizing happiness metrics to ignore structural injustice* (verified via 10-item post-reading MCQ).
+  - **Part 15: Integrating behavioral economics and positive psychology in policy**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Integrating behavioral economics and positive psychology in policy; Empirical evidence, operationalization, and real-world application of Integrating behavioral economics and positive psychology in policy
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Integrating behavioral economics and positive psychology in policy* (verified via 10-item post-reading MCQ).
+  - **Part 16: International standards for measuring national subjective well-being**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of International standards for measuring national subjective well-being; Empirical evidence, operationalization, and real-world application of International standards for measuring national subjective well-being
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *International standards for measuring national subjective well-being* (verified via 10-item post-reading MCQ).
+  - **Part 17: Drafting a well-being policy impact assessment**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Drafting a well-being policy impact assessment; Empirical evidence, operationalization, and real-world application of Drafting a well-being policy impact assessment
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Drafting a well-being policy impact assessment* (verified via 10-item post-reading MCQ).
+
+### Unit 21: Methodological Critiques and Open-Science Reform in Positive Psychology
+- **Stage & Progression:** Stage 5 (Methodological Rigor, Psychometrics, and Second/Third Wave Theory — Advanced / Critical Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Methodological Critiques and Open-Science Reform in Positive Psychology* within Positive Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 20 and mastery of earlier Stage 4–5 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Methodological Critiques and Open-Science Reform in Positive Psychology* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world positive psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 20 (where applicable). Feeds directly into Unit 22.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Replication crisis lessons in positive psychology (e.g., ego depletion, power posing)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Replication crisis lessons in positive psychology (e.g., ego depletion, power posing); Empirical evidence, operationalization, and real-world application of Replication crisis lessons in positive psychology (e.g., ego depletion, power posing)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Replication crisis lessons in positive psychology (e.g., ego depletion, power posing)* (verified via 10-item post-reading MCQ).
+  - **Part 02: Underpowered PPI studies and inflated meta-analytic effect sizes (White et al.)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Underpowered PPI studies and inflated meta-analytic effect sizes (White et al.); Empirical evidence, operationalization, and real-world application of Underpowered PPI studies and inflated meta-analytic effect sizes (White et al.)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Underpowered PPI studies and inflated meta-analytic effect sizes (White et al.)* (verified via 10-item post-reading MCQ).
+  - **Part 03: Critical Ratio (Losada) retraction and mathematical modeling errors**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Critical Ratio (Losada) retraction and mathematical modeling errors; Empirical evidence, operationalization, and real-world application of Critical Ratio (Losada) retraction and mathematical modeling errors
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Critical Ratio (Losada) retraction and mathematical modeling errors* (verified via 10-item post-reading MCQ).
+  - **Part 04: Common method bias when predictor and outcome are both self-report SWB**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Common method bias when predictor and outcome are both self-report SWB; Empirical evidence, operationalization, and real-world application of Common method bias when predictor and outcome are both self-report SWB
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Common method bias when predictor and outcome are both self-report SWB* (verified via 10-item post-reading MCQ).
+  - **Part 05: Jangle fallacy: overlapping constructs (grit, resilience, optimism, self-efficacy)**
+    - *Topics:* Jangle fallacy; Applied & methodological implications of jangle fallacy
+    - *Subtopics:* overlapping constructs (grit; resilience; optimism; self-efficacy)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Jangle fallacy: overlapping constructs (grit, resilience, optimism, self-efficacy)* (verified via 10-item post-reading MCQ).
+  - **Part 06: Factor-analytic and discriminant validity checks across positive traits**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Factor-analytic and discriminant validity checks across positive traits; Empirical evidence, operationalization, and real-world application of Factor-analytic and discriminant validity checks across positive traits
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Factor-analytic and discriminant validity checks across positive traits* (verified via 10-item post-reading MCQ).
+  - **Part 07: Experimenter demand and expectancy effects in happiness interventions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Experimenter demand and expectancy effects in happiness interventions; Empirical evidence, operationalization, and real-world application of Experimenter demand and expectancy effects in happiness interventions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Experimenter demand and expectancy effects in happiness interventions* (verified via 10-item post-reading MCQ).
+  - **Part 08: Pre-registration, Registered Reports, and open data in well-being science**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Pre-registration, Registered Reports, and open data in well-being science; Empirical evidence, operationalization, and real-world application of Pre-registration, Registered Reports, and open data in well-being science
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Pre-registration, Registered Reports, and open data in well-being science* (verified via 10-item post-reading MCQ).
+  - **Part 09: Moving beyond college WEIRD samples to diverse global populations**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Moving beyond college WEIRD samples to diverse global populations; Empirical evidence, operationalization, and real-world application of Moving beyond college WEIRD samples to diverse global populations
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Moving beyond college WEIRD samples to diverse global populations* (verified via 10-item post-reading MCQ).
+  - **Part 10: Multi-method measurement: informant reports, ESM, behavioral tasks, biomarkers**
+    - *Topics:* Multi-method measurement; Applied & methodological implications of multi-method measurement
+    - *Subtopics:* informant reports; ESM; behavioral tasks; biomarkers
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Multi-method measurement: informant reports, ESM, behavioral tasks, biomarkers* (verified via 10-item post-reading MCQ).
+  - **Part 11: Correcting for publication bias in positive psychology meta-analyses**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Correcting for publication bias in positive psychology meta-analyses; Empirical evidence, operationalization, and real-world application of Correcting for publication bias in positive psychology meta-analyses
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Correcting for publication bias in positive psychology meta-analyses* (verified via 10-item post-reading MCQ).
+  - **Part 12: Distinguishing statistical significance from meaningful life change**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Distinguishing statistical significance from meaningful life change; Empirical evidence, operationalization, and real-world application of Distinguishing statistical significance from meaningful life change
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Distinguishing statistical significance from meaningful life change* (verified via 10-item post-reading MCQ).
+  - **Part 13: Longitudinal causal inference (RI-CLPM) in well-being determinants**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Longitudinal causal inference (RI-CLPM) in well-being determinants; Empirical evidence, operationalization, and real-world application of Longitudinal causal inference (RI-CLPM) in well-being determinants
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Longitudinal causal inference (RI-CLPM) in well-being determinants* (verified via 10-item post-reading MCQ).
+  - **Part 14: Evaluating commercial 'happiness certifications' with scientific skepticism**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Evaluating commercial 'happiness certifications' with scientific skepticism; Empirical evidence, operationalization, and real-world application of Evaluating commercial 'happiness certifications' with scientific skepticism
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evaluating commercial 'happiness certifications' with scientific skepticism* (verified via 10-item post-reading MCQ).
+  - **Part 15: Constructive self-correction within positive psychology**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Constructive self-correction within positive psychology; Empirical evidence, operationalization, and real-world application of Constructive self-correction within positive psychology
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Constructive self-correction within positive psychology* (verified via 10-item post-reading MCQ).
+  - **Part 16: Designing a rigorous, active-controlled, pre-registered PPI trial**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Designing a rigorous, active-controlled, pre-registered PPI trial; Empirical evidence, operationalization, and real-world application of Designing a rigorous, active-controlled, pre-registered PPI trial
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Designing a rigorous, active-controlled, pre-registered PPI trial* (verified via 10-item post-reading MCQ).
+  - **Part 17: Reviewing positive psychology manuscripts for methodological rigor**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Reviewing positive psychology manuscripts for methodological rigor; Empirical evidence, operationalization, and real-world application of Reviewing positive psychology manuscripts for methodological rigor
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Reviewing positive psychology manuscripts for methodological rigor* (verified via 10-item post-reading MCQ).
+
+### Unit 22: Second Wave (PP 2.0) and Third Wave Positive Psychology
+- **Stage & Progression:** Stage 5 (Methodological Rigor, Psychometrics, and Second/Third Wave Theory — Advanced / Critical Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Second Wave (PP 2.0) and Third Wave Positive Psychology* within Positive Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 21 and mastery of earlier Stage 4–5 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Second Wave (PP 2.0) and Third Wave Positive Psychology* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world positive psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 21 (where applicable). Feeds directly into Unit 23.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Paul Wong's Second Wave Positive Psychology (PP 2.0) dialectic**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Paul Wong's Second Wave Positive Psychology (PP 2.0) dialectic; Empirical evidence, operationalization, and real-world application of Paul Wong's Second Wave Positive Psychology (PP 2.0) dialectic
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Paul Wong's Second Wave Positive Psychology (PP 2.0) dialectic* (verified via 10-item post-reading MCQ).
+  - **Part 02: Integrating suffering, mortality, and shadow into human flourishing**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Integrating suffering, mortality, and shadow into human flourishing; Empirical evidence, operationalization, and real-world application of Integrating suffering, mortality, and shadow into human flourishing
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Integrating suffering, mortality, and shadow into human flourishing* (verified via 10-item post-reading MCQ).
+  - **Part 03: Dual-systems approach: managing negatives + cultivating positives**
+    - *Topics:* Dual-systems approach; Applied & methodological implications of dual-systems approach
+    - *Subtopics:* managing negatives + cultivating positives; Empirical evidence and boundary conditions of dual-systems approach
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Dual-systems approach: managing negatives + cultivating positives* (verified via 10-item post-reading MCQ).
+  - **Part 04: Pure vs mature happiness (inner peace amid external turmoil)**
+    - *Topics:* Conceptual definition and assumptions of Pure; Conceptual definition and assumptions of mature happiness (inner peace amid external turmoil); Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Pure; Core mechanisms of mature happiness (inner peace amid external turmoil); Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Pure vs mature happiness (inner peace amid external turmoil)* (verified via 10-item post-reading MCQ).
+  - **Part 05: Acceptance of negative emotions as a predictor of long-term well-being**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Acceptance of negative emotions as a predictor of long-term well-being; Empirical evidence, operationalization, and real-world application of Acceptance of negative emotions as a predictor of long-term well-being
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Acceptance of negative emotions as a predictor of long-term well-being* (verified via 10-item post-reading MCQ).
+  - **Part 06: Lomas et al. Third Wave Positive Psychology: complexity and systems**
+    - *Topics:* Lomas et al. Third Wave Positive Psychology; Applied & methodological implications of lomas et al. third wave positive psychology
+    - *Subtopics:* complexity; systems
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Lomas et al. Third Wave Positive Psychology: complexity and systems* (verified via 10-item post-reading MCQ).
+  - **Part 07: Shifting unit of analysis from isolated individual to socio-ecological web**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Shifting unit of analysis from isolated individual to socio-ecological web; Empirical evidence, operationalization, and real-world application of Shifting unit of analysis from isolated individual to socio-ecological web
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Shifting unit of analysis from isolated individual to socio-ecological web* (verified via 10-item post-reading MCQ).
+  - **Part 08: Systems thinking, feedback loops, and emergence in group flourishing**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Systems thinking, feedback loops, and emergence in group flourishing; Empirical evidence, operationalization, and real-world application of Systems thinking, feedback loops, and emergence in group flourishing
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Systems thinking, feedback loops, and emergence in group flourishing* (verified via 10-item post-reading MCQ).
+  - **Part 09: Interdisciplinary synthesis with sociology, anthropology, and ecology**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Interdisciplinary synthesis with sociology, anthropology, and ecology; Empirical evidence, operationalization, and real-world application of Interdisciplinary synthesis with sociology, anthropology, and ecology
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Interdisciplinary synthesis with sociology, anthropology, and ecology* (verified via 10-item post-reading MCQ).
+  - **Part 10: Post-growth and sustainable well-being economics**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Post-growth and sustainable well-being economics; Empirical evidence, operationalization, and real-world application of Post-growth and sustainable well-being economics
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Post-growth and sustainable well-being economics* (verified via 10-item post-reading MCQ).
+  - **Part 11: Qualitative, phenomenological, and mixed-methods in PP 3.0**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Qualitative, phenomenological, and mixed-methods in PP 3.0; Empirical evidence, operationalization, and real-world application of Qualitative, phenomenological, and mixed-methods in PP 3.0
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Qualitative, phenomenological, and mixed-methods in PP 3.0* (verified via 10-item post-reading MCQ).
+  - **Part 12: Addressing power, privilege, and social justice in flourishing access**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Addressing power, privilege, and social justice in flourishing access; Empirical evidence, operationalization, and real-world application of Addressing power, privilege, and social justice in flourishing access
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Addressing power, privilege, and social justice in flourishing access* (verified via 10-item post-reading MCQ).
+  - **Part 13: Eco-flourishing: human well-being interdependent with planetary health**
+    - *Topics:* Eco-flourishing; Applied & methodological implications of eco-flourishing
+    - *Subtopics:* human well-being interdependent with planetary health; Empirical evidence and boundary conditions of eco-flourishing
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Eco-flourishing: human well-being interdependent with planetary health* (verified via 10-item post-reading MCQ).
+  - **Part 14: Navigating AI-era existential questions of purpose and work**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Navigating AI-era existential questions of purpose and work; Empirical evidence, operationalization, and real-world application of Navigating AI-era existential questions of purpose and work
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Navigating AI-era existential questions of purpose and work* (verified via 10-item post-reading MCQ).
+  - **Part 15: Comparing PP 1.0, PP 2.0, and PP 3.0 epistemologies**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Comparing PP 1.0, PP 2.0, and PP 3.0 epistemologies; Empirical evidence, operationalization, and real-world application of Comparing PP 1.0, PP 2.0, and PP 3.0 epistemologies
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Comparing PP 1.0, PP 2.0, and PP 3.0 epistemologies* (verified via 10-item post-reading MCQ).
+  - **Part 16: Evaluating empirical testability of complex systems models**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Evaluating empirical testability of complex systems models; Empirical evidence, operationalization, and real-world application of Evaluating empirical testability of complex systems models
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evaluating empirical testability of complex systems models* (verified via 10-item post-reading MCQ).
+  - **Part 17: Synthesizing dialectical and systemic perspectives in applied practice**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Synthesizing dialectical and systemic perspectives in applied practice; Empirical evidence, operationalization, and real-world application of Synthesizing dialectical and systemic perspectives in applied practice
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Synthesizing dialectical and systemic perspectives in applied practice* (verified via 10-item post-reading MCQ).
+
+### Unit 23: Neurobiology and Psychophysiology of Flourishing
+- **Stage & Progression:** Stage 5 (Methodological Rigor, Psychometrics, and Second/Third Wave Theory — Advanced / Critical Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Neurobiology and Psychophysiology of Flourishing* within Positive Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 22 and mastery of earlier Stage 4–5 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Neurobiology and Psychophysiology of Flourishing* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world positive psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 22 (where applicable). Feeds directly into Unit 24.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Ventral striatum, nucleus accumbens, and reward circuitry in well-being**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ventral striatum, nucleus accumbens, and reward circuitry in well-being; Empirical evidence, operationalization, and real-world application of Ventral striatum, nucleus accumbens, and reward circuitry in well-being
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ventral striatum, nucleus accumbens, and reward circuitry in well-being* (verified via 10-item post-reading MCQ).
+  - **Part 02: Prefrontal asymmetry debates and left-frontal approach motivation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Prefrontal asymmetry debates and left-frontal approach motivation; Empirical evidence, operationalization, and real-world application of Prefrontal asymmetry debates and left-frontal approach motivation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Prefrontal asymmetry debates and left-frontal approach motivation* (verified via 10-item post-reading MCQ).
+  - **Part 03: Default Mode Network (DMN), Salience Network, and Central Executive Network**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Default Mode Network (DMN), Salience Network, and Central Executive Network; Empirical evidence, operationalization, and real-world application of Default Mode Network (DMN), Salience Network, and Central Executive Network
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Default Mode Network (DMN), Salience Network, and Central Executive Network* (verified via 10-item post-reading MCQ).
+  - **Part 04: Vagal tone, respiratory sinus arrhythmia (RSA), and social engagement**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Vagal tone, respiratory sinus arrhythmia (RSA), and social engagement; Empirical evidence, operationalization, and real-world application of Vagal tone, respiratory sinus arrhythmia (RSA), and social engagement
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Vagal tone, respiratory sinus arrhythmia (RSA), and social engagement* (verified via 10-item post-reading MCQ).
+  - **Part 05: Oxytocin, vasopressin, and endogenous opioids in social bonding**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Oxytocin, vasopressin, and endogenous opioids in social bonding; Empirical evidence, operationalization, and real-world application of Oxytocin, vasopressin, and endogenous opioids in social bonding
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Oxytocin, vasopressin, and endogenous opioids in social bonding* (verified via 10-item post-reading MCQ).
+  - **Part 06: Positive affect buffering HPA-axis cortisol reactivity**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Positive affect buffering HPA-axis cortisol reactivity; Empirical evidence, operationalization, and real-world application of Positive affect buffering HPA-axis cortisol reactivity
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Positive affect buffering HPA-axis cortisol reactivity* (verified via 10-item post-reading MCQ).
+  - **Part 07: Eudaimonic vs hedonic gene-expression profiles (CTRA) debates**
+    - *Topics:* Conceptual definition and assumptions of Eudaimonic; Conceptual definition and assumptions of hedonic gene-expression profiles (CTRA) debates; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Eudaimonic; Core mechanisms of hedonic gene-expression profiles (CTRA) debates; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Eudaimonic vs hedonic gene-expression profiles (CTRA) debates* (verified via 10-item post-reading MCQ).
+  - **Part 08: Neuroplasticity in long-term compassion and mindfulness practitioners**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Neuroplasticity in long-term compassion and mindfulness practitioners; Empirical evidence, operationalization, and real-world application of Neuroplasticity in long-term compassion and mindfulness practitioners
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Neuroplasticity in long-term compassion and mindfulness practitioners* (verified via 10-item post-reading MCQ).
+  - **Part 09: Interoception, insula activity, and emotional awareness**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Interoception, insula activity, and emotional awareness; Empirical evidence, operationalization, and real-world application of Interoception, insula activity, and emotional awareness
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Interoception, insula activity, and emotional awareness* (verified via 10-item post-reading MCQ).
+  - **Part 10: Awe, flow, and ego-dissolution neural correlates**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Awe, flow, and ego-dissolution neural correlates; Empirical evidence, operationalization, and real-world application of Awe, flow, and ego-dissolution neural correlates
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Awe, flow, and ego-dissolution neural correlates* (verified via 10-item post-reading MCQ).
+  - **Part 11: Sleep spindle/slow-wave architecture and next-day positive affect**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Sleep spindle/slow-wave architecture and next-day positive affect; Empirical evidence, operationalization, and real-world application of Sleep spindle/slow-wave architecture and next-day positive affect
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sleep spindle/slow-wave architecture and next-day positive affect* (verified via 10-item post-reading MCQ).
+  - **Part 12: Inflammatory cytokines suppressing mesolimbic dopamine (anhedonia)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Inflammatory cytokines suppressing mesolimbic dopamine (anhedonia); Empirical evidence, operationalization, and real-world application of Inflammatory cytokines suppressing mesolimbic dopamine (anhedonia)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Inflammatory cytokines suppressing mesolimbic dopamine (anhedonia)* (verified via 10-item post-reading MCQ).
+  - **Part 13: Methodological pitfalls in 'happy brain' fMRI reverse inference**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Methodological pitfalls in 'happy brain' fMRI reverse inference; Empirical evidence, operationalization, and real-world application of Methodological pitfalls in 'happy brain' fMRI reverse inference
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Methodological pitfalls in 'happy brain' fMRI reverse inference* (verified via 10-item post-reading MCQ).
+  - **Part 14: Small-N neuroimaging replication challenges in positive neuroscience**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Small-N neuroimaging replication challenges in positive neuroscience; Empirical evidence, operationalization, and real-world application of Small-N neuroimaging replication challenges in positive neuroscience
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Small-N neuroimaging replication challenges in positive neuroscience* (verified via 10-item post-reading MCQ).
+  - **Part 15: Wearable psychophysiology (HRV, EDA) in naturalistic well-being studies**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Wearable psychophysiology (HRV, EDA) in naturalistic well-being studies; Empirical evidence, operationalization, and real-world application of Wearable psychophysiology (HRV, EDA) in naturalistic well-being studies
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Wearable psychophysiology (HRV, EDA) in naturalistic well-being studies* (verified via 10-item post-reading MCQ).
+  - **Part 16: Ethical considerations in neurofeedback and 'happiness biomarkers'**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ethical considerations in neurofeedback and 'happiness biomarkers'; Empirical evidence, operationalization, and real-world application of Ethical considerations in neurofeedback and 'happiness biomarkers'
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ethical considerations in neurofeedback and 'happiness biomarkers'* (verified via 10-item post-reading MCQ).
+  - **Part 17: Integrating biological and phenomenological data responsibly**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Integrating biological and phenomenological data responsibly; Empirical evidence, operationalization, and real-world application of Integrating biological and phenomenological data responsibly
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Integrating biological and phenomenological data responsibly* (verified via 10-item post-reading MCQ).
+
+### Unit 24: Dynamic and Idiographic Modeling of Well-Being
+- **Stage & Progression:** Stage 5 (Methodological Rigor, Psychometrics, and Second/Third Wave Theory — Advanced / Critical Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Dynamic and Idiographic Modeling of Well-Being* within Positive Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 23 and mastery of earlier Stage 4–5 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Dynamic and Idiographic Modeling of Well-Being* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world positive psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 23 (where applicable). Feeds directly into Unit 25.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Why between-person averages fail to describe within-person dynamics**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Why between-person averages fail to describe within-person dynamics; Empirical evidence, operationalization, and real-world application of Why between-person averages fail to describe within-person dynamics
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Why between-person averages fail to describe within-person dynamics* (verified via 10-item post-reading MCQ).
+  - **Part 02: Ergodicity problem in psychological science (Molenaar)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ergodicity problem in psychological science (Molenaar); Empirical evidence, operationalization, and real-world application of Ergodicity problem in psychological science (Molenaar)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ergodicity problem in psychological science (Molenaar)* (verified via 10-item post-reading MCQ).
+  - **Part 03: Intensive longitudinal Experience Sampling (ESM) and daily diaries**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Intensive longitudinal Experience Sampling (ESM) and daily diaries; Empirical evidence, operationalization, and real-world application of Intensive longitudinal Experience Sampling (ESM) and daily diaries
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Intensive longitudinal Experience Sampling (ESM) and daily diaries* (verified via 10-item post-reading MCQ).
+  - **Part 04: Affective dynamics: emotional inertia, instability, and granularity**
+    - *Topics:* Affective dynamics; Applied & methodological implications of affective dynamics
+    - *Subtopics:* emotional inertia; instability; granularity
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Affective dynamics: emotional inertia, instability, and granularity* (verified via 10-item post-reading MCQ).
+  - **Part 05: Network models of well-being: central and bridge flourishing nodes**
+    - *Topics:* Network models of well-being; Applied & methodological implications of network models of well-being
+    - *Subtopics:* central; bridge flourishing nodes
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Network models of well-being: central and bridge flourishing nodes* (verified via 10-item post-reading MCQ).
+  - **Part 06: Dynamic Structural Equation Modeling (DSEM) for daily flourishing**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Dynamic Structural Equation Modeling (DSEM) for daily flourishing; Empirical evidence, operationalization, and real-world application of Dynamic Structural Equation Modeling (DSEM) for daily flourishing
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Dynamic Structural Equation Modeling (DSEM) for daily flourishing* (verified via 10-item post-reading MCQ).
+  - **Part 07: Idiographic (N=1) personalized networks in coaching and therapy**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Idiographic (N=1) personalized networks in coaching and therapy; Empirical evidence, operationalization, and real-world application of Idiographic (N=1) personalized networks in coaching and therapy
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Idiographic (N=1) personalized networks in coaching and therapy* (verified via 10-item post-reading MCQ).
+  - **Part 08: Tipping points and critical slowing down before well-being transitions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Tipping points and critical slowing down before well-being transitions; Empirical evidence, operationalization, and real-world application of Tipping points and critical slowing down before well-being transitions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Tipping points and critical slowing down before well-being transitions* (verified via 10-item post-reading MCQ).
+  - **Part 09: Modeling person-by-situation interactions in daily flow and meaning**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Modeling person-by-situation interactions in daily flow and meaning; Empirical evidence, operationalization, and real-world application of Modeling person-by-situation interactions in daily flow and meaning
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Modeling person-by-situation interactions in daily flow and meaning* (verified via 10-item post-reading MCQ).
+  - **Part 10: Just-in-time ecological momentary interventions (EMI) for flourishing**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Just-in-time ecological momentary interventions (EMI) for flourishing; Empirical evidence, operationalization, and real-world application of Just-in-time ecological momentary interventions (EMI) for flourishing
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Just-in-time ecological momentary interventions (EMI) for flourishing* (verified via 10-item post-reading MCQ).
+  - **Part 11: Handling participant burden and compliance decay in ESM**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Handling participant burden and compliance decay in ESM; Empirical evidence, operationalization, and real-world application of Handling participant burden and compliance decay in ESM
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Handling participant burden and compliance decay in ESM* (verified via 10-item post-reading MCQ).
+  - **Part 12: Multilevel mediation of daily gratitude/savoring on sleep and mood**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Multilevel mediation of daily gratitude/savoring on sleep and mood; Empirical evidence, operationalization, and real-world application of Multilevel mediation of daily gratitude/savoring on sleep and mood
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Multilevel mediation of daily gratitude/savoring on sleep and mood* (verified via 10-item post-reading MCQ).
+  - **Part 13: Mixture modeling for heterogeneous well-being trajectories**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Mixture modeling for heterogeneous well-being trajectories; Empirical evidence, operationalization, and real-world application of Mixture modeling for heterogeneous well-being trajectories
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mixture modeling for heterogeneous well-being trajectories* (verified via 10-item post-reading MCQ).
+  - **Part 14: Visualizing individual emotional landscapes cleanly**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Visualizing individual emotional landscapes cleanly; Empirical evidence, operationalization, and real-world application of Visualizing individual emotional landscapes cleanly
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Visualizing individual emotional landscapes cleanly* (verified via 10-item post-reading MCQ).
+  - **Part 15: Translating idiographic data into personalized client feedback**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Translating idiographic data into personalized client feedback; Empirical evidence, operationalization, and real-world application of Translating idiographic data into personalized client feedback
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Translating idiographic data into personalized client feedback* (verified via 10-item post-reading MCQ).
+  - **Part 16: Ethical privacy of continuous mood and location tracking**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ethical privacy of continuous mood and location tracking; Empirical evidence, operationalization, and real-world application of Ethical privacy of continuous mood and location tracking
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ethical privacy of continuous mood and location tracking* (verified via 10-item post-reading MCQ).
+  - **Part 17: Designing an intensive longitudinal well-being study**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Designing an intensive longitudinal well-being study; Empirical evidence, operationalization, and real-world application of Designing an intensive longitudinal well-being study
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Designing an intensive longitudinal well-being study* (verified via 10-item post-reading MCQ).
+
+### Unit 25: Ethical, Philosophical, and Societal Critiques of Happiness Science
+- **Stage & Progression:** Stage 5 (Methodological Rigor, Psychometrics, and Second/Third Wave Theory — Advanced / Critical Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Ethical, Philosophical, and Societal Critiques of Happiness Science* within Positive Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 24 and mastery of earlier Stage 4–5 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Ethical, Philosophical, and Societal Critiques of Happiness Science* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world positive psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 24 (where applicable). Feeds directly into Unit 26.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Philosophical debates: hedonism vs desire-fulfillment vs objective list theories**
+    - *Topics:* Philosophical debates; Applied & methodological implications of philosophical debates
+    - *Subtopics:* hedonism; desire-fulfillment; objective list theories
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Philosophical debates: hedonism vs desire-fulfillment vs objective list theories* (verified via 10-item post-reading MCQ).
+  - **Part 02: Nozick's Experience Machine thought experiment on authentic flourishing**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Nozick's Experience Machine thought experiment on authentic flourishing; Empirical evidence, operationalization, and real-world application of Nozick's Experience Machine thought experiment on authentic flourishing
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Nozick's Experience Machine thought experiment on authentic flourishing* (verified via 10-item post-reading MCQ).
+  - **Part 03: Cabanas and Illouz critique of 'happycracy' and neoliberal self-blame**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cabanas and Illouz critique of 'happycracy' and neoliberal self-blame; Empirical evidence, operationalization, and real-world application of Cabanas and Illouz critique of 'happycracy' and neoliberal self-blame
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cabanas and Illouz critique of 'happycracy' and neoliberal self-blame* (verified via 10-item post-reading MCQ).
+  - **Part 04: Depoliticizing structural poverty/burnout via individual mindfulness**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Depoliticizing structural poverty/burnout via individual mindfulness; Empirical evidence, operationalization, and real-world application of Depoliticizing structural poverty/burnout via individual mindfulness
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Depoliticizing structural poverty/burnout via individual mindfulness* (verified via 10-item post-reading MCQ).
+  - **Part 05: Cultural imperialism in exporting Western self-actualization norms**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cultural imperialism in exporting Western self-actualization norms; Empirical evidence, operationalization, and real-world application of Cultural imperialism in exporting Western self-actualization norms
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cultural imperialism in exporting Western self-actualization norms* (verified via 10-item post-reading MCQ).
+  - **Part 06: Compulsory positivity in customer service and corporate culture**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Compulsory positivity in customer service and corporate culture; Empirical evidence, operationalization, and real-world application of Compulsory positivity in customer service and corporate culture
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Compulsory positivity in customer service and corporate culture* (verified via 10-item post-reading MCQ).
+  - **Part 07: Righteous anger and moral outrage as catalysts for justice**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Righteous anger and moral outrage as catalysts for justice; Empirical evidence, operationalization, and real-world application of Righteous anger and moral outrage as catalysts for justice
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Righteous anger and moral outrage as catalysts for justice* (verified via 10-item post-reading MCQ).
+  - **Part 08: When lowering expectations inflates 'subjective' satisfaction unfairly**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of When lowering expectations inflates 'subjective' satisfaction unfairly; Empirical evidence, operationalization, and real-world application of When lowering expectations inflates 'subjective' satisfaction unfairly
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *When lowering expectations inflates 'subjective' satisfaction unfairly* (verified via 10-item post-reading MCQ).
+  - **Part 09: Capability Approach (Amartya Sen & Martha Nussbaum) vs pure SWB**
+    - *Topics:* Conceptual definition and assumptions of Capability Approach (Amartya Sen & Martha Nussbaum); Conceptual definition and assumptions of pure SWB; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Capability Approach (Amartya Sen & Martha Nussbaum); Core mechanisms of pure SWB; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Capability Approach (Amartya Sen & Martha Nussbaum) vs pure SWB* (verified via 10-item post-reading MCQ).
+  - **Part 10: Ethical commercialization of positive psychology tools and credentials**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ethical commercialization of positive psychology tools and credentials; Empirical evidence, operationalization, and real-world application of Ethical commercialization of positive psychology tools and credentials
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ethical commercialization of positive psychology tools and credentials* (verified via 10-item post-reading MCQ).
+  - **Part 11: Data privacy in employer-mandated well-being tracking**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Data privacy in employer-mandated well-being tracking; Empirical evidence, operationalization, and real-world application of Data privacy in employer-mandated well-being tracking
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Data privacy in employer-mandated well-being tracking* (verified via 10-item post-reading MCQ).
+  - **Part 12: Navigating conflicting values: freedom, equity, stability, joy**
+    - *Topics:* Navigating conflicting values; Applied & methodological implications of navigating conflicting values
+    - *Subtopics:* freedom; equity; stability; joy
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Navigating conflicting values: freedom, equity, stability, joy* (verified via 10-item post-reading MCQ).
+  - **Part 13: Responsibility of scientists in media hype and pop-science books**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Responsibility of scientists in media hype and pop-science books; Empirical evidence, operationalization, and real-world application of Responsibility of scientists in media hype and pop-science books
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Responsibility of scientists in media hype and pop-science books* (verified via 10-item post-reading MCQ).
+  - **Part 14: Reconciling empirical psychology with humanities and wisdom traditions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Reconciling empirical psychology with humanities and wisdom traditions; Empirical evidence, operationalization, and real-world application of Reconciling empirical psychology with humanities and wisdom traditions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Reconciling empirical psychology with humanities and wisdom traditions* (verified via 10-item post-reading MCQ).
+  - **Part 15: Inclusivity for neurodivergent and disabled definitions of flourishing**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Inclusivity for neurodivergent and disabled definitions of flourishing; Empirical evidence, operationalization, and real-world application of Inclusivity for neurodivergent and disabled definitions of flourishing
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Inclusivity for neurodivergent and disabled definitions of flourishing* (verified via 10-item post-reading MCQ).
+  - **Part 16: Building an ethically grounded, justice-aware positive psychology**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Building an ethically grounded, justice-aware positive psychology; Empirical evidence, operationalization, and real-world application of Building an ethically grounded, justice-aware positive psychology
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Building an ethically grounded, justice-aware positive psychology* (verified via 10-item post-reading MCQ).
+  - **Part 17: Critical reflection essay on limits of measurement in the good life**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Critical reflection essay on limits of measurement in the good life; Empirical evidence, operationalization, and real-world application of Critical reflection essay on limits of measurement in the good life
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Critical reflection essay on limits of measurement in the good life* (verified via 10-item post-reading MCQ).
+
+### Unit 26: Designing Rigorous Multi-Component Well-Being Programs
+- **Stage & Progression:** Stage 6 (Mastery Synthesis, Systemic Design, and Applied Flourishing Leadership — Expert development / Independent Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Designing Rigorous Multi-Component Well-Being Programs* within Positive Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 25 and mastery of earlier Stage 5–6 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Designing Rigorous Multi-Component Well-Being Programs* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world positive psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 25 (where applicable). Feeds directly into Unit 27.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Needs assessment and baseline dual-factor profiling of target populations**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Needs assessment and baseline dual-factor profiling of target populations; Empirical evidence, operationalization, and real-world application of Needs assessment and baseline dual-factor profiling of target populations
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Needs assessment and baseline dual-factor profiling of target populations* (verified via 10-item post-reading MCQ).
+  - **Part 02: Selecting evidence-based components across PERMA, SDT, and PP 2.0**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Selecting evidence-based components across PERMA, SDT, and PP 2.0; Empirical evidence, operationalization, and real-world application of Selecting evidence-based components across PERMA, SDT, and PP 2.0
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Selecting evidence-based components across PERMA, SDT, and PP 2.0* (verified via 10-item post-reading MCQ).
+  - **Part 03: Tailoring dosage, sequencing, and person-activity fit mechanisms**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Tailoring dosage, sequencing, and person-activity fit mechanisms; Empirical evidence, operationalization, and real-world application of Tailoring dosage, sequencing, and person-activity fit mechanisms
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Tailoring dosage, sequencing, and person-activity fit mechanisms* (verified via 10-item post-reading MCQ).
+  - **Part 04: Embedding structural/environmental supports alongside individual skills**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Embedding structural/environmental supports alongside individual skills; Empirical evidence, operationalization, and real-world application of Embedding structural/environmental supports alongside individual skills
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Embedding structural/environmental supports alongside individual skills* (verified via 10-item post-reading MCQ).
+  - **Part 05: Developing facilitator manuals, fidelity rubrics, and cultural adaptations**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Developing facilitator manuals, fidelity rubrics, and cultural adaptations; Empirical evidence, operationalization, and real-world application of Developing facilitator manuals, fidelity rubrics, and cultural adaptations
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Developing facilitator manuals, fidelity rubrics, and cultural adaptations* (verified via 10-item post-reading MCQ).
+  - **Part 06: Designing active control arms and longitudinal follow-ups (6-12 months)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Designing active control arms and longitudinal follow-ups (6-12 months); Empirical evidence, operationalization, and real-world application of Designing active control arms and longitudinal follow-ups (6-12 months)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Designing active control arms and longitudinal follow-ups (6-12 months)* (verified via 10-item post-reading MCQ).
+  - **Part 07: Integrating ESM, informant, and behavioral/physiological outcomes**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Integrating ESM, informant, and behavioral/physiological outcomes; Empirical evidence, operationalization, and real-world application of Integrating ESM, informant, and behavioral/physiological outcomes
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Integrating ESM, informant, and behavioral/physiological outcomes* (verified via 10-item post-reading MCQ).
+  - **Part 08: Addressing attrition, motivation dips, and non-responder pathways**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Addressing attrition, motivation dips, and non-responder pathways; Empirical evidence, operationalization, and real-world application of Addressing attrition, motivation dips, and non-responder pathways
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Addressing attrition, motivation dips, and non-responder pathways* (verified via 10-item post-reading MCQ).
+  - **Part 09: Training facilitators in expert companionship and trauma-informed care**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Training facilitators in expert companionship and trauma-informed care; Empirical evidence, operationalization, and real-world application of Training facilitators in expert companionship and trauma-informed care
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Training facilitators in expert companionship and trauma-informed care* (verified via 10-item post-reading MCQ).
+  - **Part 10: Conducting pilot feasibility, acceptability, and harm monitoring**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Conducting pilot feasibility, acceptability, and harm monitoring; Empirical evidence, operationalization, and real-world application of Conducting pilot feasibility, acceptability, and harm monitoring
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Conducting pilot feasibility, acceptability, and harm monitoring* (verified via 10-item post-reading MCQ).
+  - **Part 11: Cost-effectiveness and WELLBY utility analysis for stakeholders**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cost-effectiveness and WELLBY utility analysis for stakeholders; Empirical evidence, operationalization, and real-world application of Cost-effectiveness and WELLBY utility analysis for stakeholders
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cost-effectiveness and WELLBY utility analysis for stakeholders* (verified via 10-item post-reading MCQ).
+  - **Part 12: Pre-registering evaluation protocols and sharing open materials**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Pre-registering evaluation protocols and sharing open materials; Empirical evidence, operationalization, and real-world application of Pre-registering evaluation protocols and sharing open materials
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Pre-registering evaluation protocols and sharing open materials* (verified via 10-item post-reading MCQ).
+  - **Part 13: Communicating realistic, non-hyped outcomes to sponsors**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Communicating realistic, non-hyped outcomes to sponsors; Empirical evidence, operationalization, and real-world application of Communicating realistic, non-hyped outcomes to sponsors
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Communicating realistic, non-hyped outcomes to sponsors* (verified via 10-item post-reading MCQ).
+  - **Part 14: Scaling sustainably via train-the-trainer and digital hybrids**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Scaling sustainably via train-the-trainer and digital hybrids; Empirical evidence, operationalization, and real-world application of Scaling sustainably via train-the-trainer and digital hybrids
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Scaling sustainably via train-the-trainer and digital hybrids* (verified via 10-item post-reading MCQ).
+  - **Part 15: Protecting against 'well-being washing' in corporate deployments**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Protecting against 'well-being washing' in corporate deployments; Empirical evidence, operationalization, and real-world application of Protecting against 'well-being washing' in corporate deployments
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Protecting against 'well-being washing' in corporate deployments* (verified via 10-item post-reading MCQ).
+  - **Part 16: Iterative refinement using implementation science feedback**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Iterative refinement using implementation science feedback; Empirical evidence, operationalization, and real-world application of Iterative refinement using implementation science feedback
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Iterative refinement using implementation science feedback* (verified via 10-item post-reading MCQ).
+  - **Part 17: Capstone program blueprint and evaluation plan**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Capstone program blueprint and evaluation plan; Empirical evidence, operationalization, and real-world application of Capstone program blueprint and evaluation plan
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Capstone program blueprint and evaluation plan* (verified via 10-item post-reading MCQ).
+
+### Unit 27: Positive Psychology in Clinical, Educational, and Organizational Systems
+- **Stage & Progression:** Stage 6 (Mastery Synthesis, Systemic Design, and Applied Flourishing Leadership — Expert development / Independent Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Positive Psychology in Clinical, Educational, and Organizational Systems* within Positive Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 26 and mastery of earlier Stage 5–6 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Positive Psychology in Clinical, Educational, and Organizational Systems* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world positive psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 26 (where applicable). Feeds directly into Unit 28.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Architecting whole-school Positive Education ecosystems**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Architecting whole-school Positive Education ecosystems; Empirical evidence, operationalization, and real-world application of Architecting whole-school Positive Education ecosystems
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Architecting whole-school Positive Education ecosystems* (verified via 10-item post-reading MCQ).
+  - **Part 02: Architecting hospital and clinic clinician-flourishing systems**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Architecting hospital and clinic clinician-flourishing systems; Empirical evidence, operationalization, and real-world application of Architecting hospital and clinic clinician-flourishing systems
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Architecting hospital and clinic clinician-flourishing systems* (verified via 10-item post-reading MCQ).
+  - **Part 03: Integrating Positive Clinical Psychology into stepped mental health care**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Integrating Positive Clinical Psychology into stepped mental health care; Empirical evidence, operationalization, and real-world application of Integrating Positive Clinical Psychology into stepped mental health care
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Integrating Positive Clinical Psychology into stepped mental health care* (verified via 10-item post-reading MCQ).
+  - **Part 04: Designing corporate POS cultures combining psychological safety and PsyCap**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Designing corporate POS cultures combining psychological safety and PsyCap; Empirical evidence, operationalization, and real-world application of Designing corporate POS cultures combining psychological safety and PsyCap
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Designing corporate POS cultures combining psychological safety and PsyCap* (verified via 10-item post-reading MCQ).
+  - **Part 05: Aligning HR incentives, job design, and leadership coaching with SDT**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Aligning HR incentives, job design, and leadership coaching with SDT; Empirical evidence, operationalization, and real-world application of Aligning HR incentives, job design, and leadership coaching with SDT
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Aligning HR incentives, job design, and leadership coaching with SDT* (verified via 10-item post-reading MCQ).
+  - **Part 06: Building university-wide student flourishing and belonging initiatives**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Building university-wide student flourishing and belonging initiatives; Empirical evidence, operationalization, and real-world application of Building university-wide student flourishing and belonging initiatives
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Building university-wide student flourishing and belonging initiatives* (verified via 10-item post-reading MCQ).
+  - **Part 07: Supporting marginalized and trauma-affected communities without paternalism**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Supporting marginalized and trauma-affected communities without paternalism; Empirical evidence, operationalization, and real-world application of Supporting marginalized and trauma-affected communities without paternalism
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Supporting marginalized and trauma-affected communities without paternalism* (verified via 10-item post-reading MCQ).
+  - **Part 08: Integrating arts, nature, and civic third-places into municipal health**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Integrating arts, nature, and civic third-places into municipal health; Empirical evidence, operationalization, and real-world application of Integrating arts, nature, and civic third-places into municipal health
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Integrating arts, nature, and civic third-places into municipal health* (verified via 10-item post-reading MCQ).
+  - **Part 09: Evaluating cross-system spillovers (work-family-community)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Evaluating cross-system spillovers (work-family-community); Empirical evidence, operationalization, and real-world application of Evaluating cross-system spillovers (work-family-community)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evaluating cross-system spillovers (work-family-community)* (verified via 10-item post-reading MCQ).
+  - **Part 10: Leading multidisciplinary teams of educators, clinicians, and designers**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Leading multidisciplinary teams of educators, clinicians, and designers; Empirical evidence, operationalization, and real-world application of Leading multidisciplinary teams of educators, clinicians, and designers
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Leading multidisciplinary teams of educators, clinicians, and designers* (verified via 10-item post-reading MCQ).
+  - **Part 11: Negotiating systemic policy changes with boards and ministries**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Negotiating systemic policy changes with boards and ministries; Empirical evidence, operationalization, and real-world application of Negotiating systemic policy changes with boards and ministries
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Negotiating systemic policy changes with boards and ministries* (verified via 10-item post-reading MCQ).
+  - **Part 12: Establishing ethical guardrails against coercive positivity metrics**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Establishing ethical guardrails against coercive positivity metrics; Empirical evidence, operationalization, and real-world application of Establishing ethical guardrails against coercive positivity metrics
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Establishing ethical guardrails against coercive positivity metrics* (verified via 10-item post-reading MCQ).
+  - **Part 13: Measuring long-term cultural and structural shifts**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Measuring long-term cultural and structural shifts; Empirical evidence, operationalization, and real-world application of Measuring long-term cultural and structural shifts
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Measuring long-term cultural and structural shifts* (verified via 10-item post-reading MCQ).
+  - **Part 14: Documenting case studies of durable institutional transformation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Documenting case studies of durable institutional transformation; Empirical evidence, operationalization, and real-world application of Documenting case studies of durable institutional transformation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Documenting case studies of durable institutional transformation* (verified via 10-item post-reading MCQ).
+  - **Part 15: Mentoring internal champions to sustain systems post-launch**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Mentoring internal champions to sustain systems post-launch; Empirical evidence, operationalization, and real-world application of Mentoring internal champions to sustain systems post-launch
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mentoring internal champions to sustain systems post-launch* (verified via 10-item post-reading MCQ).
+  - **Part 16: Troubleshooting institutional resistance and initiative fatigue**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Troubleshooting institutional resistance and initiative fatigue; Empirical evidence, operationalization, and real-world application of Troubleshooting institutional resistance and initiative fatigue
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Troubleshooting institutional resistance and initiative fatigue* (verified via 10-item post-reading MCQ).
+  - **Part 17: Capstone systemic flourishing architecture**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Capstone systemic flourishing architecture; Empirical evidence, operationalization, and real-world application of Capstone systemic flourishing architecture
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Capstone systemic flourishing architecture* (verified via 10-item post-reading MCQ).
+
+### Unit 28: Advanced Research Leadership in Flourishing Science
+- **Stage & Progression:** Stage 6 (Mastery Synthesis, Systemic Design, and Applied Flourishing Leadership — Expert development / Independent Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Advanced Research Leadership in Flourishing Science* within Positive Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 27 and mastery of earlier Stage 5–6 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Advanced Research Leadership in Flourishing Science* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world positive psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 27 (where applicable). Feeds directly into Unit 29.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Formulating high-impact, falsifiable theoretical syntheses**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Formulating high-impact, falsifiable theoretical syntheses; Empirical evidence, operationalization, and real-world application of Formulating high-impact, falsifiable theoretical syntheses
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Formulating high-impact, falsifiable theoretical syntheses* (verified via 10-item post-reading MCQ).
+  - **Part 02: Leading multi-site, cross-cultural flourishing consortia**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Leading multi-site, cross-cultural flourishing consortia; Empirical evidence, operationalization, and real-world application of Leading multi-site, cross-cultural flourishing consortia
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Leading multi-site, cross-cultural flourishing consortia* (verified via 10-item post-reading MCQ).
+  - **Part 03: Applying Bayesian, SEM, and DSEM modeling to longitudinal well-being**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Applying Bayesian, SEM, and DSEM modeling to longitudinal well-being; Empirical evidence, operationalization, and real-world application of Applying Bayesian, SEM, and DSEM modeling to longitudinal well-being
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Applying Bayesian, SEM, and DSEM modeling to longitudinal well-being* (verified via 10-item post-reading MCQ).
+  - **Part 04: Conducting systematic reviews and bias-adjusted meta-analyses**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Conducting systematic reviews and bias-adjusted meta-analyses; Empirical evidence, operationalization, and real-world application of Conducting systematic reviews and bias-adjusted meta-analyses
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Conducting systematic reviews and bias-adjusted meta-analyses* (verified via 10-item post-reading MCQ).
+  - **Part 05: Resolving construct proliferation via rigorous psychometric audits**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Resolving construct proliferation via rigorous psychometric audits; Empirical evidence, operationalization, and real-world application of Resolving construct proliferation via rigorous psychometric audits
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Resolving construct proliferation via rigorous psychometric audits* (verified via 10-item post-reading MCQ).
+  - **Part 06: Integrating biological, digital, and qualitative phenomenological data**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Integrating biological, digital, and qualitative phenomenological data; Empirical evidence, operationalization, and real-world application of Integrating biological, digital, and qualitative phenomenological data
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Integrating biological, digital, and qualitative phenomenological data* (verified via 10-item post-reading MCQ).
+  - **Part 07: Securing major philanthropic and government research funding**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Securing major philanthropic and government research funding; Empirical evidence, operationalization, and real-world application of Securing major philanthropic and government research funding
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Securing major philanthropic and government research funding* (verified via 10-item post-reading MCQ).
+  - **Part 08: Publishing Registered Reports in top psychology and interdisciplinary journals**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Publishing Registered Reports in top psychology and interdisciplinary journals; Empirical evidence, operationalization, and real-world application of Publishing Registered Reports in top psychology and interdisciplinary journals
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Publishing Registered Reports in top psychology and interdisciplinary journals* (verified via 10-item post-reading MCQ).
+  - **Part 09: Mentoring graduate students in open-science and ethical rigor**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Mentoring graduate students in open-science and ethical rigor; Empirical evidence, operationalization, and real-world application of Mentoring graduate students in open-science and ethical rigor
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mentoring graduate students in open-science and ethical rigor* (verified via 10-item post-reading MCQ).
+  - **Part 10: Engaging philosophers, economists, and theologians in dialogue**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Engaging philosophers, economists, and theologians in dialogue; Empirical evidence, operationalization, and real-world application of Engaging philosophers, economists, and theologians in dialogue
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Engaging philosophers, economists, and theologians in dialogue* (verified via 10-item post-reading MCQ).
+  - **Part 11: Critiquing emerging AI companions and synthetic well-being tech**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Critiquing emerging AI companions and synthetic well-being tech; Empirical evidence, operationalization, and real-world application of Critiquing emerging AI companions and synthetic well-being tech
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Critiquing emerging AI companions and synthetic well-being tech* (verified via 10-item post-reading MCQ).
+  - **Part 12: Advising global well-being indices and statistical agencies**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Advising global well-being indices and statistical agencies; Empirical evidence, operationalization, and real-world application of Advising global well-being indices and statistical agencies
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Advising global well-being indices and statistical agencies* (verified via 10-item post-reading MCQ).
+  - **Part 13: Communicating nuanced science to media without oversimplification**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Communicating nuanced science to media without oversimplification; Empirical evidence, operationalization, and real-world application of Communicating nuanced science to media without oversimplification
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Communicating nuanced science to media without oversimplification* (verified via 10-item post-reading MCQ).
+  - **Part 14: Conducting adversarial collaborations to settle theoretical disputes**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Conducting adversarial collaborations to settle theoretical disputes; Empirical evidence, operationalization, and real-world application of Conducting adversarial collaborations to settle theoretical disputes
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Conducting adversarial collaborations to settle theoretical disputes* (verified via 10-item post-reading MCQ).
+  - **Part 15: Building open-source benchmark datasets for well-being dynamics**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Building open-source benchmark datasets for well-being dynamics; Empirical evidence, operationalization, and real-world application of Building open-source benchmark datasets for well-being dynamics
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Building open-source benchmark datasets for well-being dynamics* (verified via 10-item post-reading MCQ).
+  - **Part 16: Establishing lifelong scholarly standards of intellectual humility**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Establishing lifelong scholarly standards of intellectual humility; Empirical evidence, operationalization, and real-world application of Establishing lifelong scholarly standards of intellectual humility
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Establishing lifelong scholarly standards of intellectual humility* (verified via 10-item post-reading MCQ).
+  - **Part 17: Capstone research program proposal**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Capstone research program proposal; Empirical evidence, operationalization, and real-world application of Capstone research program proposal
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Capstone research program proposal* (verified via 10-item post-reading MCQ).
+
+### Unit 29: Executive & Master Coaching Integration
+- **Stage & Progression:** Stage 6 (Mastery Synthesis, Systemic Design, and Applied Flourishing Leadership — Expert development / Independent Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Executive & Master Coaching Integration* within Positive Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 28 and mastery of earlier Stage 5–6 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Executive & Master Coaching Integration* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world positive psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 28 (where applicable). Feeds directly into Unit 30.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Synthesizing SDT, PsyCap, ACT, and narrative identity in master coaching**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Synthesizing SDT, PsyCap, ACT, and narrative identity in master coaching; Empirical evidence, operationalization, and real-world application of Synthesizing SDT, PsyCap, ACT, and narrative identity in master coaching
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Synthesizing SDT, PsyCap, ACT, and narrative identity in master coaching* (verified via 10-item post-reading MCQ).
+  - **Part 02: Coaching C-suite leaders on meaning, legacy, and virtuous stewardship**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Coaching C-suite leaders on meaning, legacy, and virtuous stewardship; Empirical evidence, operationalization, and real-world application of Coaching C-suite leaders on meaning, legacy, and virtuous stewardship
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Coaching C-suite leaders on meaning, legacy, and virtuous stewardship* (verified via 10-item post-reading MCQ).
+  - **Part 03: Navigating complex ethical dilemmas and mental health referrals**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Navigating complex ethical dilemmas and mental health referrals; Empirical evidence, operationalization, and real-world application of Navigating complex ethical dilemmas and mental health referrals
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Navigating complex ethical dilemmas and mental health referrals* (verified via 10-item post-reading MCQ).
+  - **Part 04: Using idiographic ESM and 360 strengths data in executive feedback**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Using idiographic ESM and 360 strengths data in executive feedback; Empirical evidence, operationalization, and real-world application of Using idiographic ESM and 360 strengths data in executive feedback
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Using idiographic ESM and 360 strengths data in executive feedback* (verified via 10-item post-reading MCQ).
+  - **Part 05: Facilitating team flourishing, capitalization, and collective efficacy**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Facilitating team flourishing, capitalization, and collective efficacy; Empirical evidence, operationalization, and real-world application of Facilitating team flourishing, capitalization, and collective efficacy
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Facilitating team flourishing, capitalization, and collective efficacy* (verified via 10-item post-reading MCQ).
+  - **Part 06: Coaching through burnout, grief, and mid-life existential transitions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Coaching through burnout, grief, and mid-life existential transitions; Empirical evidence, operationalization, and real-world application of Coaching through burnout, grief, and mid-life existential transitions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Coaching through burnout, grief, and mid-life existential transitions* (verified via 10-item post-reading MCQ).
+  - **Part 07: Addressing perfectionism, imposter phenomenon, and toxic ambition**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Addressing perfectionism, imposter phenomenon, and toxic ambition; Empirical evidence, operationalization, and real-world application of Addressing perfectionism, imposter phenomenon, and toxic ambition
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Addressing perfectionism, imposter phenomenon, and toxic ambition* (verified via 10-item post-reading MCQ).
+  - **Part 08: Integrating somatic awareness, breathwork, and cognitive agility**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Integrating somatic awareness, breathwork, and cognitive agility; Empirical evidence, operationalization, and real-world application of Integrating somatic awareness, breathwork, and cognitive agility
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Integrating somatic awareness, breathwork, and cognitive agility* (verified via 10-item post-reading MCQ).
+  - **Part 09: Evaluating coaching impact with rigorous multi-source metrics**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Evaluating coaching impact with rigorous multi-source metrics; Empirical evidence, operationalization, and real-world application of Evaluating coaching impact with rigorous multi-source metrics
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evaluating coaching impact with rigorous multi-source metrics* (verified via 10-item post-reading MCQ).
+  - **Part 10: Developing reflective supervision frameworks for coaching teams**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Developing reflective supervision frameworks for coaching teams; Empirical evidence, operationalization, and real-world application of Developing reflective supervision frameworks for coaching teams
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Developing reflective supervision frameworks for coaching teams* (verified via 10-item post-reading MCQ).
+  - **Part 11: Cultural fluency in coaching multinational executives**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cultural fluency in coaching multinational executives; Empirical evidence, operationalization, and real-world application of Cultural fluency in coaching multinational executives
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cultural fluency in coaching multinational executives* (verified via 10-item post-reading MCQ).
+  - **Part 12: Scaling evidence-based coaching via hybrid digital ecosystems**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Scaling evidence-based coaching via hybrid digital ecosystems; Empirical evidence, operationalization, and real-world application of Scaling evidence-based coaching via hybrid digital ecosystems
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Scaling evidence-based coaching via hybrid digital ecosystems* (verified via 10-item post-reading MCQ).
+  - **Part 13: Building an ethical, evidence-grounded coaching practice**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Building an ethical, evidence-grounded coaching practice; Empirical evidence, operationalization, and real-world application of Building an ethical, evidence-grounded coaching practice
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Building an ethical, evidence-grounded coaching practice* (verified via 10-item post-reading MCQ).
+  - **Part 14: Differentiating transformative coaching from superficial feel-good talk**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Differentiating transformative coaching from superficial feel-good talk; Empirical evidence, operationalization, and real-world application of Differentiating transformative coaching from superficial feel-good talk
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Differentiating transformative coaching from superficial feel-good talk* (verified via 10-item post-reading MCQ).
+  - **Part 15: Integrating PP 2.0 tragic optimism into crisis leadership coaching**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Integrating PP 2.0 tragic optimism into crisis leadership coaching; Empirical evidence, operationalization, and real-world application of Integrating PP 2.0 tragic optimism into crisis leadership coaching
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Integrating PP 2.0 tragic optimism into crisis leadership coaching* (verified via 10-item post-reading MCQ).
+  - **Part 16: Writing publishable coaching case studies**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Writing publishable coaching case studies; Empirical evidence, operationalization, and real-world application of Writing publishable coaching case studies
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Writing publishable coaching case studies* (verified via 10-item post-reading MCQ).
+  - **Part 17: Capstone master coaching case conceptualization**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Capstone master coaching case conceptualization; Empirical evidence, operationalization, and real-world application of Capstone master coaching case conceptualization
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Capstone master coaching case conceptualization* (verified via 10-item post-reading MCQ).
+
+### Unit 30: Personal & Professional Flourishing Synthesis
+- **Stage & Progression:** Stage 6 (Mastery Synthesis, Systemic Design, and Applied Flourishing Leadership — Expert development / Independent Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Personal & Professional Flourishing Synthesis* within Positive Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 29 and mastery of earlier Stage 5–6 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Personal & Professional Flourishing Synthesis* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world positive psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 29 (where applicable). Culminates in the Stage 6 Final Competency Profile and independent capstone.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Auditing personal alignment across hedonic, eudaimonic, and social pillars**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Auditing personal alignment across hedonic, eudaimonic, and social pillars; Empirical evidence, operationalization, and real-world application of Auditing personal alignment across hedonic, eudaimonic, and social pillars
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Auditing personal alignment across hedonic, eudaimonic, and social pillars* (verified via 10-item post-reading MCQ).
+  - **Part 02: Practicing what is taught: authentic self-compassion and epistemic humility**
+    - *Topics:* Practicing what is taught; Applied & methodological implications of practicing what is taught
+    - *Subtopics:* authentic self-compassion; epistemic humility
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Practicing what is taught: authentic self-compassion and epistemic humility* (verified via 10-item post-reading MCQ).
+  - **Part 03: Navigating personal adversity and uncertainty using PP 2.0 principles**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Navigating personal adversity and uncertainty using PP 2.0 principles; Empirical evidence, operationalization, and real-world application of Navigating personal adversity and uncertainty using PP 2.0 principles
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Navigating personal adversity and uncertainty using PP 2.0 principles* (verified via 10-item post-reading MCQ).
+  - **Part 04: Cultivating deep craftsmanship, curiosity, and lifelong learning**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cultivating deep craftsmanship, curiosity, and lifelong learning; Empirical evidence, operationalization, and real-world application of Cultivating deep craftsmanship, curiosity, and lifelong learning
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cultivating deep craftsmanship, curiosity, and lifelong learning* (verified via 10-item post-reading MCQ).
+  - **Part 05: Designing personal rituals of savoring, gratitude, and social connection**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Designing personal rituals of savoring, gratitude, and social connection; Empirical evidence, operationalization, and real-world application of Designing personal rituals of savoring, gratitude, and social connection
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Designing personal rituals of savoring, gratitude, and social connection* (verified via 10-item post-reading MCQ).
+  - **Part 06: Protecting attention, sleep, and nature immersion in a digital age**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Protecting attention, sleep, and nature immersion in a digital age; Empirical evidence, operationalization, and real-world application of Protecting attention, sleep, and nature immersion in a digital age
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Protecting attention, sleep, and nature immersion in a digital age* (verified via 10-item post-reading MCQ).
+  - **Part 07: Building reciprocal mentoring and scholarly/clinical communities**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Building reciprocal mentoring and scholarly/clinical communities; Empirical evidence, operationalization, and real-world application of Building reciprocal mentoring and scholarly/clinical communities
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Building reciprocal mentoring and scholarly/clinical communities* (verified via 10-item post-reading MCQ).
+  - **Part 08: Synthesizing wisdom traditions with cutting-edge empirical science**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Synthesizing wisdom traditions with cutting-edge empirical science; Empirical evidence, operationalization, and real-world application of Synthesizing wisdom traditions with cutting-edge empirical science
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Synthesizing wisdom traditions with cutting-edge empirical science* (verified via 10-item post-reading MCQ).
+  - **Part 09: Evaluating AI-era threats and opportunities for human meaning**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Evaluating AI-era threats and opportunities for human meaning; Empirical evidence, operationalization, and real-world application of Evaluating AI-era threats and opportunities for human meaning
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evaluating AI-era threats and opportunities for human meaning* (verified via 10-item post-reading MCQ).
+  - **Part 10: Contributing prosocial service beyond career metrics**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Contributing prosocial service beyond career metrics; Empirical evidence, operationalization, and real-world application of Contributing prosocial service beyond career metrics
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Contributing prosocial service beyond career metrics* (verified via 10-item post-reading MCQ).
+  - **Part 11: Articulating a clear, falsifiable philosophy of human flourishing**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Articulating a clear, falsifiable philosophy of human flourishing; Empirical evidence, operationalization, and real-world application of Articulating a clear, falsifiable philosophy of human flourishing
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Articulating a clear, falsifiable philosophy of human flourishing* (verified via 10-item post-reading MCQ).
+  - **Part 12: Rejecting toxic positivity in favor of full-spectrum emotional maturity**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Rejecting toxic positivity in favor of full-spectrum emotional maturity; Empirical evidence, operationalization, and real-world application of Rejecting toxic positivity in favor of full-spectrum emotional maturity
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Rejecting toxic positivity in favor of full-spectrum emotional maturity* (verified via 10-item post-reading MCQ).
+  - **Part 13: Integrating environmental stewardship into flourishing ethics**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Integrating environmental stewardship into flourishing ethics; Empirical evidence, operationalization, and real-world application of Integrating environmental stewardship into flourishing ethics
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Integrating environmental stewardship into flourishing ethics* (verified via 10-item post-reading MCQ).
+  - **Part 14: Preparing a public-facing lecture or workshop on flourishing**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Preparing a public-facing lecture or workshop on flourishing; Empirical evidence, operationalization, and real-world application of Preparing a public-facing lecture or workshop on flourishing
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Preparing a public-facing lecture or workshop on flourishing* (verified via 10-item post-reading MCQ).
+  - **Part 15: Peer-reviewing and refining personal applied toolkits**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Peer-reviewing and refining personal applied toolkits; Empirical evidence, operationalization, and real-world application of Peer-reviewing and refining personal applied toolkits
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Peer-reviewing and refining personal applied toolkits* (verified via 10-item post-reading MCQ).
+  - **Part 16: Charting a 5-year impact roadmap in research, practice, or policy**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Charting a 5-year impact roadmap in research, practice, or policy; Empirical evidence, operationalization, and real-world application of Charting a 5-year impact roadmap in research, practice, or policy
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Charting a 5-year impact roadmap in research, practice, or policy* (verified via 10-item post-reading MCQ).
+  - **Part 17: Final comprehensive Positive Psychology portfolio defense**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Final comprehensive Positive Psychology portfolio defense; Empirical evidence, operationalization, and real-world application of Final comprehensive Positive Psychology portfolio defense
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Final comprehensive Positive Psychology portfolio defense* (verified via 10-item post-reading MCQ).
+
+## D. Progression Map
+1. **Stage 1 (Beginner — Foundations):** Establishes core definitions, historical evolution, scope, and foundational principles.
+2. **Stage 2 (Beginner to Intermediate — Conceptual Understanding):** Develops fluency in core theories, classifications, and explanatory models.
+3. **Stage 3 (Intermediate — Technical Competence):** Builds procedural mastery in assessment, experimental/analytical methods, and applied tools.
+4. **Stage 4 (Intermediate to Advanced — Advanced Knowledge):** Introduces specialized frameworks, complex interactions, and contemporary developments.
+5. **Stage 5 (Advanced — Critical Understanding):** Trains learners to interrogate assumptions, replication debates, ethical tensions, and competing paradigms.
+6. **Stage 6 (Expert Development — Independent Competence):** Integrates all prior stages into original research design, complex case/system architecture, and scholarly leadership.
+
+## E. Assessment Framework
+- **Per-Part Micro-Assessment:** Every part concludes with a 10-question diagnostic MCQ (recall, conceptual differentiation, scenario application, and critical thinking) with immediate feedback and spaced-revision flagging.
+- **Unit-Level Formative Checks:** Short-answer syntheses, methodological error-spotting drills, and applied case formulations.
+- **Stage-Level Summative Evaluations:** Cumulative mixed-format exams (MCQs + structured essays + data/case critique) gating progression across Beginner, Intermediate, and Advanced tiers.
+- **Capstone Independent Project (Stage 6):** Original research proposal, psychometric/statistical pipeline, or applied intervention blueprint defended against peer/expert critique.
+
+## F. Final Competency Profile
+Upon completing all 6 stages (30 units, 510 parts) of **Positive Psychology**, the learner can:
+- Articulate the historical, philosophical, and empirical foundations of Positive Psychology using precise academic terminology.
+- Compare and synthesize competing theoretical models without conflating levels of analysis.
+- Select, execute, and interpret appropriate research, quantitative, or applied methods while controlling bias and confounds.
+- Critically audit published literature for methodological rigor, generalizability, cultural fairness, and ethical compliance.
+- Design and defend independent scholarly, clinical, or applied projects from problem formulation through dissemination.
+
+## G. Quality Audit
+- **Foundational & Advanced Coverage:** Verified across 6 progressive stages (30 units, 510 distinct parts) with explicit Stage 1→6 scaffolding.
+- **Duplication & Sequencing Check:** All unit and part titles within the category are distinct and sequenced from foundational definitions to expert capstone synthesis.
+- **Theory-Practice Balance:** Stages 1–2 anchor theory/concepts; Stages 3–4 anchor methods/applications; Stages 5–6 anchor critique/independent execution.
+- **Limitations & Specialist Prerequisites:** Stage 5–6 quantitative, neurobiological, or clinical units assume mastery of Stage 3–4 methods and may benefit from parallel practice in Research Methodology and Psychological Statistics.

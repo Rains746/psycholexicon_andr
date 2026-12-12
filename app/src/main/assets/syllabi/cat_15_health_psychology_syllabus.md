@@ -1,0 +1,2548 @@
+# Health Psychology — Master Academic Syllabus
+
+## A. Curriculum Overview
+- **Subject Name:** Health Psychology
+- **Academic Scope:** Biopsychosocial model, stress/PNI, health behavior change, chronic illness/pain, psycho-oncology, integrated primary care, and implementation.
+- **Intended Learner Level:** Undergraduate to Clinical Health Psychologist (progressive 6-stage mastery)
+- **Overall Purpose:** Build progressive mastery in Health Psychology from foundational definitions and historical roots through theoretical frameworks, technical/methodological competence, advanced specialization, critical evaluation, and independent research or professional application.
+- **Prerequisites:** Stage 1 requires no prior specialist background beyond general academic literacy; Stages 2–6 sequentially require mastery of preceding stages.
+- **Learning Philosophy:** Spiral, mastery-oriented progression pairing conceptual depth, technical operationalization, critical debate analysis, and 10-question active-recall verification after every part.
+- **Total Stages and Units:** 6 Stages | 30 Units | 510 Parts
+
+## B. Curriculum Roadmap
+### Stage 1: Biopsychosocial Foundations, Stress Physiology, and Health Behaviors (Beginner | Foundations)
+*Definitions, historical evolution, core terminology, scope, and foundational principles.*
+- **Unit 1:** Evolution and Foundations of Health Psychology (17 parts)
+- **Unit 2:** Anatomy and Physiology of Bodily Systems in Health (17 parts)
+- **Unit 3:** Stress Theories, Appraisal, and Psychoneuroimmunology (17 parts)
+- **Unit 4:** Coping, Social Support, and Resilience Factors (17 parts)
+- **Unit 5:** Health-Enhancing and Health-Compromising Behaviors (17 parts)
+
+### Stage 2: Health Behavior Theories, Adherence, and Healthcare Communication (Beginner to intermediate | Conceptual Understanding)
+*Core theories, classifications, mechanisms, and foundational analytical frameworks.*
+- **Unit 6:** Social-Cognitive Models of Health Behavior Change (17 parts)
+- **Unit 7:** Patient-Provider Communication and Medical Decision Making (17 parts)
+- **Unit 8:** Treatment Adherence and Symptom Perception (17 parts)
+- **Unit 9:** Clinical Health Interventions: Motivational Interviewing and CBT (17 parts)
+- **Unit 10:** Public Health Promotion, Policy, and Community Campaigns (17 parts)
+
+### Stage 3: Pain, Chronic Illness Management, and Psycho-Oncology (Intermediate | Technical Competence)
+*Research/clinical/applied methods, measurement tools, procedures, and structured applications.*
+- **Unit 11:** Chronic Pain Mechanisms and Multidisciplinary Management (17 parts)
+- **Unit 12:** Cardiovascular Disease, Hypertension, and Metabolic Disorders (17 parts)
+- **Unit 13:** Psycho-Oncology: Cancer Prevention, Diagnosis, and Survivorship (17 parts)
+- **Unit 14:** Neurological, Autoimmune, and Infectious Chronic Conditions (17 parts)
+- **Unit 15:** Palliative Care, End-of-Life Psychology, and Bereavement (17 parts)
+
+### Stage 4: Behavioral Medicine Practice, Digital Health, and Implementation (Intermediate to advanced | Advanced Knowledge)
+*Specialized models, complex interactions, contemporary empirical developments, and advanced methods.*
+- **Unit 16:** Integrated Primary Care (IPC) and Consultation-Liaison Models (17 parts)
+- **Unit 17:** Digital Health, mHealth, and Just-in-Time Adaptive Interventions (17 parts)
+- **Unit 18:** Sleep Medicine, Circadian Health, and Psychophysiology (17 parts)
+- **Unit 19:** Psychosocial Factors in Reproductive, Women's, and Men's Health (17 parts)
+- **Unit 20:** Health Equity, Cultural Adaptation, and Global Behavioral Medicine (17 parts)
+
+### Stage 5: Advanced Research Synthesis, PNI Mechanisms, and Implementation Science (Advanced | Critical Understanding)
+*Theoretical debates, methodological limitations, replication/validity controversies, and competing paradigms.*
+- **Unit 21:** Translational Psychoneuroimmunology and Biological Aging (17 parts)
+- **Unit 22:** Implementation Science and Dissemination in Healthcare (17 parts)
+- **Unit 23:** Advanced Trial Designs and Behavioral Intervention Optimization (17 parts)
+- **Unit 24:** Behavioral Epidemiology and Lifespan Health Trajectories (17 parts)
+- **Unit 25:** Ethics, Policy, and Leadership in Health Psychology (17 parts)
+
+### Stage 6: Clinical Health Mastery, Grant Architecture, and Systems Leadership (Expert development | Independent Competence)
+*Original research design, professional/clinical execution, synthesis, and capstone problem-solving.*
+- **Unit 26:** Complex Comorbidities and Precision Behavioral Medicine (17 parts)
+- **Unit 27:** Designing & Funding Multi-Site Behavioral Medicine Trials (17 parts)
+- **Unit 28:** Hospital & Health System Behavioral Architecture (17 parts)
+- **Unit 29:** Population Policy, Commercial Determinants, and Global Health (17 parts)
+- **Unit 30:** Mastery Synthesis and Future of Biopsychosocial Science (17 parts)
+
+## C. Detailed Syllabus
+### Unit 1: Evolution and Foundations of Health Psychology
+- **Stage & Progression:** Stage 1 (Biopsychosocial Foundations, Stress Physiology, and Health Behaviors — Beginner / Foundations)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Evolution and Foundations of Health Psychology* within Health Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** None (entry-level foundational unit).
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Evolution and Foundations of Health Psychology* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world health psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 1 (where applicable). Feeds directly into Unit 2.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Biomedical model limitations and dualism in early medicine**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Biomedical model limitations and dualism in early medicine; Empirical evidence, operationalization, and real-world application of Biomedical model limitations and dualism in early medicine
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Biomedical model limitations and dualism in early medicine* (verified via 10-item post-reading MCQ).
+  - **Part 02: George Engel's Biopsychosocial Model (1977) integration**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of George Engel's Biopsychosocial Model (1977) integration; Empirical evidence, operationalization, and real-world application of George Engel's Biopsychosocial Model (1977) integration
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *George Engel's Biopsychosocial Model (1977) integration* (verified via 10-item post-reading MCQ).
+  - **Part 03: Historical shift from infectious to chronic lifestyle diseases**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Historical shift from infectious to chronic lifestyle diseases; Empirical evidence, operationalization, and real-world application of Historical shift from infectious to chronic lifestyle diseases
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Historical shift from infectious to chronic lifestyle diseases* (verified via 10-item post-reading MCQ).
+  - **Part 04: Joseph Matarazzo's definition and four core goals of health psychology**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Joseph Matarazzo's definition and four core goals of health psychology; Empirical evidence, operationalization, and real-world application of Joseph Matarazzo's definition and four core goals of health psychology
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Joseph Matarazzo's definition and four core goals of health psychology* (verified via 10-item post-reading MCQ).
+  - **Part 05: Distinguishing health psychology, behavioral medicine, and public health**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Distinguishing health psychology, behavioral medicine, and public health; Empirical evidence, operationalization, and real-world application of Distinguishing health psychology, behavioral medicine, and public health
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Distinguishing health psychology, behavioral medicine, and public health* (verified via 10-item post-reading MCQ).
+  - **Part 06: Epidemiological terms: incidence, prevalence, morbidity, mortality**
+    - *Topics:* Epidemiological terms; Applied & methodological implications of epidemiological terms
+    - *Subtopics:* incidence; prevalence; morbidity; mortality
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Epidemiological terms: incidence, prevalence, morbidity, mortality* (verified via 10-item post-reading MCQ).
+  - **Part 07: Leading preventable behavioral risk factors globally**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Leading preventable behavioral risk factors globally; Empirical evidence, operationalization, and real-world application of Leading preventable behavioral risk factors globally
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Leading preventable behavioral risk factors globally* (verified via 10-item post-reading MCQ).
+  - **Part 08: Social determinants of health (SDOH) and socioeconomic gradients**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Social determinants of health (SDOH) and socioeconomic gradients; Empirical evidence, operationalization, and real-world application of Social determinants of health (SDOH) and socioeconomic gradients
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Social determinants of health (SDOH) and socioeconomic gradients* (verified via 10-item post-reading MCQ).
+  - **Part 09: Health disparities across race, gender, and rural/urban divides**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Health disparities across race, gender, and rural/urban divides; Empirical evidence, operationalization, and real-world application of Health disparities across race, gender, and rural/urban divides
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Health disparities across race, gender, and rural/urban divides* (verified via 10-item post-reading MCQ).
+  - **Part 10: Research designs in health psychology: cohort, case-control, RCTs**
+    - *Topics:* Research designs in health psychology; Applied & methodological implications of research designs in health psychology
+    - *Subtopics:* cohort; case-control; RCTs
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Research designs in health psychology: cohort, case-control, RCTs* (verified via 10-item post-reading MCQ).
+  - **Part 11: Relative risk, odds ratios, and number needed to treat (NNT)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Relative risk, odds ratios, and number needed to treat (NNT); Empirical evidence, operationalization, and real-world application of Relative risk, odds ratios, and number needed to treat (NNT)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Relative risk, odds ratios, and number needed to treat (NNT)* (verified via 10-item post-reading MCQ).
+  - **Part 12: Measuring subjective health, quality of life (QOL), and DALYs**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Measuring subjective health, quality of life (QOL), and DALYs; Empirical evidence, operationalization, and real-world application of Measuring subjective health, quality of life (QOL), and DALYs
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Measuring subjective health, quality of life (QOL), and DALYs* (verified via 10-item post-reading MCQ).
+  - **Part 13: Biomarkers in health research: blood pressure, cortisol, HbA1c, CRP**
+    - *Topics:* Biomarkers in health research; Applied & methodological implications of biomarkers in health research
+    - *Subtopics:* blood pressure; cortisol; HbA1c; CRP
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Biomarkers in health research: blood pressure, cortisol, HbA1c, CRP* (verified via 10-item post-reading MCQ).
+  - **Part 14: Ecological Momentary Assessment (EMA) of daily health behaviors**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ecological Momentary Assessment (EMA) of daily health behaviors; Empirical evidence, operationalization, and real-world application of Ecological Momentary Assessment (EMA) of daily health behaviors
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ecological Momentary Assessment (EMA) of daily health behaviors* (verified via 10-item post-reading MCQ).
+  - **Part 15: Ethical issues in health trials and placebo control arms**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ethical issues in health trials and placebo control arms; Empirical evidence, operationalization, and real-world application of Ethical issues in health trials and placebo control arms
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ethical issues in health trials and placebo control arms* (verified via 10-item post-reading MCQ).
+  - **Part 16: Role of health psychologists in primary care and hospitals**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Role of health psychologists in primary care and hospitals; Empirical evidence, operationalization, and real-world application of Role of health psychologists in primary care and hospitals
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Role of health psychologists in primary care and hospitals* (verified via 10-item post-reading MCQ).
+  - **Part 17: Lifespan perspective on health habits and cumulative risk**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Lifespan perspective on health habits and cumulative risk; Empirical evidence, operationalization, and real-world application of Lifespan perspective on health habits and cumulative risk
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Lifespan perspective on health habits and cumulative risk* (verified via 10-item post-reading MCQ).
+
+### Unit 2: Anatomy and Physiology of Bodily Systems in Health
+- **Stage & Progression:** Stage 1 (Biopsychosocial Foundations, Stress Physiology, and Health Behaviors — Beginner / Foundations)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Anatomy and Physiology of Bodily Systems in Health* within Health Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 1 and mastery of earlier Stage 1–1 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Anatomy and Physiology of Bodily Systems in Health* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world health psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 1 (where applicable). Feeds directly into Unit 3.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Nervous system divisions: somatic, sympathetic, parasympathetic**
+    - *Topics:* Nervous system divisions; Applied & methodological implications of nervous system divisions
+    - *Subtopics:* somatic; sympathetic; parasympathetic
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Nervous system divisions: somatic, sympathetic, parasympathetic* (verified via 10-item post-reading MCQ).
+  - **Part 02: Vagus nerve, heart rate variability (HRV), and vagal tone**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Vagus nerve, heart rate variability (HRV), and vagal tone; Empirical evidence, operationalization, and real-world application of Vagus nerve, heart rate variability (HRV), and vagal tone
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Vagus nerve, heart rate variability (HRV), and vagal tone* (verified via 10-item post-reading MCQ).
+  - **Part 03: Endocrine system: pituitary, thyroid, adrenal cortex and medulla**
+    - *Topics:* Endocrine system; Applied & methodological implications of endocrine system
+    - *Subtopics:* pituitary; thyroid; adrenal cortex; medulla
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Endocrine system: pituitary, thyroid, adrenal cortex and medulla* (verified via 10-item post-reading MCQ).
+  - **Part 04: Cardiovascular system: systolic/diastolic pressure and atherosclerosis**
+    - *Topics:* Cardiovascular system; Applied & methodological implications of cardiovascular system
+    - *Subtopics:* systolic/diastolic pressure; atherosclerosis
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cardiovascular system: systolic/diastolic pressure and atherosclerosis* (verified via 10-item post-reading MCQ).
+  - **Part 05: Respiratory system: asthma triggers and psychogenic dyspnea**
+    - *Topics:* Respiratory system; Applied & methodological implications of respiratory system
+    - *Subtopics:* asthma triggers; psychogenic dyspnea
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Respiratory system: asthma triggers and psychogenic dyspnea* (verified via 10-item post-reading MCQ).
+  - **Part 06: Digestive system and bidirectional gut-brain axis (enteric nervous system)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Digestive system and bidirectional gut-brain axis (enteric nervous system); Empirical evidence, operationalization, and real-world application of Digestive system and bidirectional gut-brain axis (enteric nervous system)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Digestive system and bidirectional gut-brain axis (enteric nervous system)* (verified via 10-item post-reading MCQ).
+  - **Part 07: Microbiome diversity and stress-induced gut permeability**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Microbiome diversity and stress-induced gut permeability; Empirical evidence, operationalization, and real-world application of Microbiome diversity and stress-induced gut permeability
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Microbiome diversity and stress-induced gut permeability* (verified via 10-item post-reading MCQ).
+  - **Part 08: Immune system: innate (macrophages, NK cells) vs adaptive (T and B cells)**
+    - *Topics:* Immune system; Applied & methodological implications of immune system
+    - *Subtopics:* innate (macrophages; NK cells); adaptive (T; B cells)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Immune system: innate (macrophages, NK cells) vs adaptive (T and B cells)* (verified via 10-item post-reading MCQ).
+  - **Part 09: Inflammation: pro-inflammatory cytokines (IL-6, TNF-alpha) and CRP**
+    - *Topics:* Inflammation; Applied & methodological implications of inflammation
+    - *Subtopics:* pro-inflammatory cytokines (IL-6; TNF-alpha); CRP
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Inflammation: pro-inflammatory cytokines (IL-6, TNF-alpha) and CRP* (verified via 10-item post-reading MCQ).
+  - **Part 10: Sleep architecture: NREM stages N1-N3, REM sleep, and circadian rhythm**
+    - *Topics:* Sleep architecture; Applied & methodological implications of sleep architecture
+    - *Subtopics:* NREM stages N1-N3; REM sleep; circadian rhythm
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sleep architecture: NREM stages N1-N3, REM sleep, and circadian rhythm* (verified via 10-item post-reading MCQ).
+  - **Part 11: Suprachiasmatic nucleus (SCN), melatonin, and adenosine sleep pressure**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Suprachiasmatic nucleus (SCN), melatonin, and adenosine sleep pressure; Empirical evidence, operationalization, and real-world application of Suprachiasmatic nucleus (SCN), melatonin, and adenosine sleep pressure
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Suprachiasmatic nucleus (SCN), melatonin, and adenosine sleep pressure* (verified via 10-item post-reading MCQ).
+  - **Part 12: Renal and metabolic regulation: insulin sensitivity and visceral fat**
+    - *Topics:* Renal and metabolic regulation; Applied & methodological implications of renal and metabolic regulation
+    - *Subtopics:* insulin sensitivity; visceral fat
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Renal and metabolic regulation: insulin sensitivity and visceral fat* (verified via 10-item post-reading MCQ).
+  - **Part 13: Gate Control Theory of Pain (Melzack & Wall) dorsal horn modulation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Gate Control Theory of Pain (Melzack & Wall) dorsal horn modulation; Empirical evidence, operationalization, and real-world application of Gate Control Theory of Pain (Melzack & Wall) dorsal horn modulation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Gate Control Theory of Pain (Melzack & Wall) dorsal horn modulation* (verified via 10-item post-reading MCQ).
+  - **Part 14: Neuromatrix theory of pain: sensory, affective, and cognitive inputs**
+    - *Topics:* Neuromatrix theory of pain; Applied & methodological implications of neuromatrix theory of pain
+    - *Subtopics:* sensory; affective; cognitive inputs
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Neuromatrix theory of pain: sensory, affective, and cognitive inputs* (verified via 10-item post-reading MCQ).
+  - **Part 15: Endogenous opioids, descending pain inhibition, and central sensitization**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Endogenous opioids, descending pain inhibition, and central sensitization; Empirical evidence, operationalization, and real-world application of Endogenous opioids, descending pain inhibition, and central sensitization
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Endogenous opioids, descending pain inhibition, and central sensitization* (verified via 10-item post-reading MCQ).
+  - **Part 16: How chronic physiological arousal accelerates cellular aging (telomeres)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of How chronic physiological arousal accelerates cellular aging (telomeres); Empirical evidence, operationalization, and real-world application of How chronic physiological arousal accelerates cellular aging (telomeres)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *How chronic physiological arousal accelerates cellular aging (telomeres)* (verified via 10-item post-reading MCQ).
+  - **Part 17: Integrating physiological literacy into psychological assessment**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Integrating physiological literacy into psychological assessment; Empirical evidence, operationalization, and real-world application of Integrating physiological literacy into psychological assessment
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Integrating physiological literacy into psychological assessment* (verified via 10-item post-reading MCQ).
+
+### Unit 3: Stress Theories, Appraisal, and Psychoneuroimmunology
+- **Stage & Progression:** Stage 1 (Biopsychosocial Foundations, Stress Physiology, and Health Behaviors — Beginner / Foundations)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Stress Theories, Appraisal, and Psychoneuroimmunology* within Health Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 2 and mastery of earlier Stage 1–1 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Stress Theories, Appraisal, and Psychoneuroimmunology* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world health psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 2 (where applicable). Feeds directly into Unit 4.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Walter Cannon's fight-or-flight response and homeostasis**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Walter Cannon's fight-or-flight response and homeostasis; Empirical evidence, operationalization, and real-world application of Walter Cannon's fight-or-flight response and homeostasis
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Walter Cannon's fight-or-flight response and homeostasis* (verified via 10-item post-reading MCQ).
+  - **Part 02: Hans Selye's General Adaptation Syndrome: alarm, resistance, exhaustion**
+    - *Topics:* Hans Selye's General Adaptation Syndrome; Applied & methodological implications of hans selye's general adaptation syndrome
+    - *Subtopics:* alarm; resistance; exhaustion
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Hans Selye's General Adaptation Syndrome: alarm, resistance, exhaustion* (verified via 10-item post-reading MCQ).
+  - **Part 03: Critiques of Selye's non-specificity assumption**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Critiques of Selye's non-specificity assumption; Empirical evidence, operationalization, and real-world application of Critiques of Selye's non-specificity assumption
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Critiques of Selye's non-specificity assumption* (verified via 10-item post-reading MCQ).
+  - **Part 04: Taylor's tend-and-befriend stress response and oxytocin pathways**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Taylor's tend-and-befriend stress response and oxytocin pathways; Empirical evidence, operationalization, and real-world application of Taylor's tend-and-befriend stress response and oxytocin pathways
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Taylor's tend-and-befriend stress response and oxytocin pathways* (verified via 10-item post-reading MCQ).
+  - **Part 05: Sympathetic-Adrenomedullary (SAM) axis and catecholamine release**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Sympathetic-Adrenomedullary (SAM) axis and catecholamine release; Empirical evidence, operationalization, and real-world application of Sympathetic-Adrenomedullary (SAM) axis and catecholamine release
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sympathetic-Adrenomedullary (SAM) axis and catecholamine release* (verified via 10-item post-reading MCQ).
+  - **Part 06: Hypothalamic-Pituitary-Adrenal (HPA) axis and cortisol diurnal rhythm**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Hypothalamic-Pituitary-Adrenal (HPA) axis and cortisol diurnal rhythm; Empirical evidence, operationalization, and real-world application of Hypothalamic-Pituitary-Adrenal (HPA) axis and cortisol diurnal rhythm
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Hypothalamic-Pituitary-Adrenal (HPA) axis and cortisol diurnal rhythm* (verified via 10-item post-reading MCQ).
+  - **Part 07: Cortisol Awakening Response (CAR) and flat diurnal slopes**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cortisol Awakening Response (CAR) and flat diurnal slopes; Empirical evidence, operationalization, and real-world application of Cortisol Awakening Response (CAR) and flat diurnal slopes
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cortisol Awakening Response (CAR) and flat diurnal slopes* (verified via 10-item post-reading MCQ).
+  - **Part 08: McEwen's allostasis and allostatic load (wear and tear)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of McEwen's allostasis and allostatic load (wear and tear); Empirical evidence, operationalization, and real-world application of McEwen's allostasis and allostatic load (wear and tear)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *McEwen's allostasis and allostatic load (wear and tear)* (verified via 10-item post-reading MCQ).
+  - **Part 09: Lazarus and Folkman's Transactional Model: primary and secondary appraisal**
+    - *Topics:* Lazarus and Folkman's Transactional Model; Applied & methodological implications of lazarus and folkman's transactional model
+    - *Subtopics:* primary; secondary appraisal
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Lazarus and Folkman's Transactional Model: primary and secondary appraisal* (verified via 10-item post-reading MCQ).
+  - **Part 10: Challenge versus threat cardiovascular profiles (Blascovich)**
+    - *Topics:* Conceptual definition and assumptions of Challenge; Conceptual definition and assumptions of threat cardiovascular profiles (Blascovich); Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Challenge; Core mechanisms of threat cardiovascular profiles (Blascovich); Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Challenge versus threat cardiovascular profiles (Blascovich)* (verified via 10-item post-reading MCQ).
+  - **Part 11: Major life events (Holmes-Rahe SRRS) vs daily hassles (Kanner)**
+    - *Topics:* Conceptual definition and assumptions of Major life events (Holmes-Rahe SRRS); Conceptual definition and assumptions of daily hassles (Kanner); Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Major life events (Holmes-Rahe SRRS); Core mechanisms of daily hassles (Kanner); Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Major life events (Holmes-Rahe SRRS) vs daily hassles (Kanner)* (verified via 10-item post-reading MCQ).
+  - **Part 12: Chronic stressors: caregiving, poverty, discrimination, job strain**
+    - *Topics:* Chronic stressors; Applied & methodological implications of chronic stressors
+    - *Subtopics:* caregiving; poverty; discrimination; job strain
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Chronic stressors: caregiving, poverty, discrimination, job strain* (verified via 10-item post-reading MCQ).
+  - **Part 13: Psychoneuroimmunology (PNI): Ader & Cohen conditioned immunosuppression**
+    - *Topics:* Psychoneuroimmunology (PNI); Applied & methodological implications of psychoneuroimmunology (pni)
+    - *Subtopics:* Ader & Cohen conditioned immunosuppression; Empirical evidence and boundary conditions of psychoneuroimmunology (pni)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Psychoneuroimmunology (PNI): Ader & Cohen conditioned immunosuppression* (verified via 10-item post-reading MCQ).
+  - **Part 14: Acute stress immunoenhancement vs chronic stress immunosuppression**
+    - *Topics:* Conceptual definition and assumptions of Acute stress immunoenhancement; Conceptual definition and assumptions of chronic stress immunosuppression; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Acute stress immunoenhancement; Core mechanisms of chronic stress immunosuppression; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Acute stress immunoenhancement vs chronic stress immunosuppression* (verified via 10-item post-reading MCQ).
+  - **Part 15: Kiecolt-Glaser studies on wound healing, vaccine response, and caregiving**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Kiecolt-Glaser studies on wound healing, vaccine response, and caregiving; Empirical evidence, operationalization, and real-world application of Kiecolt-Glaser studies on wound healing, vaccine response, and caregiving
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Kiecolt-Glaser studies on wound healing, vaccine response, and caregiving* (verified via 10-item post-reading MCQ).
+  - **Part 16: Sickness behavior: cytokine-induced fatigue, anhedonia, social withdrawal**
+    - *Topics:* Sickness behavior; Applied & methodological implications of sickness behavior
+    - *Subtopics:* cytokine-induced fatigue; anhedonia; social withdrawal
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sickness behavior: cytokine-induced fatigue, anhedonia, social withdrawal* (verified via 10-item post-reading MCQ).
+  - **Part 17: Measuring stress via self-report (PSS), hair cortisol, and HRV**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Measuring stress via self-report (PSS), hair cortisol, and HRV; Empirical evidence, operationalization, and real-world application of Measuring stress via self-report (PSS), hair cortisol, and HRV
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Measuring stress via self-report (PSS), hair cortisol, and HRV* (verified via 10-item post-reading MCQ).
+
+### Unit 4: Coping, Social Support, and Resilience Factors
+- **Stage & Progression:** Stage 1 (Biopsychosocial Foundations, Stress Physiology, and Health Behaviors — Beginner / Foundations)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Coping, Social Support, and Resilience Factors* within Health Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 3 and mastery of earlier Stage 1–1 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Coping, Social Support, and Resilience Factors* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world health psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 3 (where applicable). Feeds directly into Unit 5.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Problem-focused versus emotion-focused coping strategies**
+    - *Topics:* Conceptual definition and assumptions of Problem-focused; Conceptual definition and assumptions of emotion-focused coping strategies; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Problem-focused; Core mechanisms of emotion-focused coping strategies; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Problem-focused versus emotion-focused coping strategies* (verified via 10-item post-reading MCQ).
+  - **Part 02: Approach (engagement) versus avoidance (disengagement) coping**
+    - *Topics:* Conceptual definition and assumptions of Approach (engagement); Conceptual definition and assumptions of avoidance (disengagement) coping; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Approach (engagement); Core mechanisms of avoidance (disengagement) coping; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Approach (engagement) versus avoidance (disengagement) coping* (verified via 10-item post-reading MCQ).
+  - **Part 03: Meaning-focused coping and benefit finding in adversity**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Meaning-focused coping and benefit finding in adversity; Empirical evidence, operationalization, and real-world application of Meaning-focused coping and benefit finding in adversity
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Meaning-focused coping and benefit finding in adversity* (verified via 10-item post-reading MCQ).
+  - **Part 04: Proactive coping and anticipatory resource building**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Proactive coping and anticipatory resource building; Empirical evidence, operationalization, and real-world application of Proactive coping and anticipatory resource building
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Proactive coping and anticipatory resource building* (verified via 10-item post-reading MCQ).
+  - **Part 05: Goodness-of-fit hypothesis between controllability and coping style**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Goodness-of-fit hypothesis between controllability and coping style; Empirical evidence, operationalization, and real-world application of Goodness-of-fit hypothesis between controllability and coping style
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Goodness-of-fit hypothesis between controllability and coping style* (verified via 10-item post-reading MCQ).
+  - **Part 06: Structural social support (network size) vs functional social support**
+    - *Topics:* Conceptual definition and assumptions of Structural social support (network size); Conceptual definition and assumptions of functional social support; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Structural social support (network size); Core mechanisms of functional social support; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Structural social support (network size) vs functional social support* (verified via 10-item post-reading MCQ).
+  - **Part 07: Types of support: emotional, instrumental, informational, appraisal**
+    - *Topics:* Types of support; Applied & methodological implications of types of support
+    - *Subtopics:* emotional; instrumental; informational; appraisal
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Types of support: emotional, instrumental, informational, appraisal* (verified via 10-item post-reading MCQ).
+  - **Part 08: Buffering hypothesis versus direct-effect hypothesis of social support**
+    - *Topics:* Conceptual definition and assumptions of Buffering hypothesis; Conceptual definition and assumptions of direct-effect hypothesis of social support; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Buffering hypothesis; Core mechanisms of direct-effect hypothesis of social support; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Buffering hypothesis versus direct-effect hypothesis of social support* (verified via 10-item post-reading MCQ).
+  - **Part 09: Invisible support versus miscarried helping in chronic illness**
+    - *Topics:* Conceptual definition and assumptions of Invisible support; Conceptual definition and assumptions of miscarried helping in chronic illness; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Invisible support; Core mechanisms of miscarried helping in chronic illness; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Invisible support versus miscarried helping in chronic illness* (verified via 10-item post-reading MCQ).
+  - **Part 10: Loneliness, social isolation, and mortality risk (Holt-Lunstad)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Loneliness, social isolation, and mortality risk (Holt-Lunstad); Empirical evidence, operationalization, and real-world application of Loneliness, social isolation, and mortality risk (Holt-Lunstad)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Loneliness, social isolation, and mortality risk (Holt-Lunstad)* (verified via 10-item post-reading MCQ).
+  - **Part 11: Dispositional optimism (Scheier & Carver) and health outcomes**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Dispositional optimism (Scheier & Carver) and health outcomes; Empirical evidence, operationalization, and real-world application of Dispositional optimism (Scheier & Carver) and health outcomes
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Dispositional optimism (Scheier & Carver) and health outcomes* (verified via 10-item post-reading MCQ).
+  - **Part 12: Health locus of control (internal, powerful others, chance)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Health locus of control (internal, powerful others, chance); Empirical evidence, operationalization, and real-world application of Health locus of control (internal, powerful others, chance)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Health locus of control (internal, powerful others, chance)* (verified via 10-item post-reading MCQ).
+  - **Part 13: Hardiness (commitment, control, challenge) and sense of coherence**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Hardiness (commitment, control, challenge) and sense of coherence; Empirical evidence, operationalization, and real-world application of Hardiness (commitment, control, challenge) and sense of coherence
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Hardiness (commitment, control, challenge) and sense of coherence* (verified via 10-item post-reading MCQ).
+  - **Part 14: Emotional disclosure and Pennebaker expressive writing paradigm**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Emotional disclosure and Pennebaker expressive writing paradigm; Empirical evidence, operationalization, and real-world application of Emotional disclosure and Pennebaker expressive writing paradigm
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Emotional disclosure and Pennebaker expressive writing paradigm* (verified via 10-item post-reading MCQ).
+  - **Part 15: Emotion regulation (reappraisal vs suppression) and cardiovascular strain**
+    - *Topics:* Conceptual definition and assumptions of Emotion regulation (reappraisal; Conceptual definition and assumptions of suppression) and cardiovascular strain; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Emotion regulation (reappraisal; Core mechanisms of suppression) and cardiovascular strain; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Emotion regulation (reappraisal vs suppression) and cardiovascular strain* (verified via 10-item post-reading MCQ).
+  - **Part 16: Spirituality, religious coping, and community belonging in health**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Spirituality, religious coping, and community belonging in health; Empirical evidence, operationalization, and real-world application of Spirituality, religious coping, and community belonging in health
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Spirituality, religious coping, and community belonging in health* (verified via 10-item post-reading MCQ).
+  - **Part 17: Tailoring coping skills training to specific medical populations**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Tailoring coping skills training to specific medical populations; Empirical evidence, operationalization, and real-world application of Tailoring coping skills training to specific medical populations
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Tailoring coping skills training to specific medical populations* (verified via 10-item post-reading MCQ).
+
+### Unit 5: Health-Enhancing and Health-Compromising Behaviors
+- **Stage & Progression:** Stage 1 (Biopsychosocial Foundations, Stress Physiology, and Health Behaviors — Beginner / Foundations)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Health-Enhancing and Health-Compromising Behaviors* within Health Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 4 and mastery of earlier Stage 1–1 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Health-Enhancing and Health-Compromising Behaviors* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world health psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 4 (where applicable). Feeds directly into Unit 6.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Belloc and Breslow's Alameda County Seven healthy habits study**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Belloc and Breslow's Alameda County Seven healthy habits study; Empirical evidence, operationalization, and real-world application of Belloc and Breslow's Alameda County Seven healthy habits study
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Belloc and Breslow's Alameda County Seven healthy habits study* (verified via 10-item post-reading MCQ).
+  - **Part 02: Physical activity: aerobic, resistance, and sedentary time risks**
+    - *Topics:* Physical activity; Applied & methodological implications of physical activity
+    - *Subtopics:* aerobic; resistance; sedentary time risks
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Physical activity: aerobic, resistance, and sedentary time risks* (verified via 10-item post-reading MCQ).
+  - **Part 03: Exercise mechanisms: BDNF, endorphins, insulin sensitivity, inflammation**
+    - *Topics:* Exercise mechanisms; Applied & methodological implications of exercise mechanisms
+    - *Subtopics:* BDNF; endorphins; insulin sensitivity; inflammation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Exercise mechanisms: BDNF, endorphins, insulin sensitivity, inflammation* (verified via 10-item post-reading MCQ).
+  - **Part 04: Nutrition psychology: ultra-processed foods, portion norms, satiety**
+    - *Topics:* Nutrition psychology; Applied & methodological implications of nutrition psychology
+    - *Subtopics:* ultra-processed foods; portion norms; satiety
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Nutrition psychology: ultra-processed foods, portion norms, satiety* (verified via 10-item post-reading MCQ).
+  - **Part 05: Sleep hygiene, sleep restriction, and metabolic/immune consequences**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Sleep hygiene, sleep restriction, and metabolic/immune consequences; Empirical evidence, operationalization, and real-world application of Sleep hygiene, sleep restriction, and metabolic/immune consequences
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sleep hygiene, sleep restriction, and metabolic/immune consequences* (verified via 10-item post-reading MCQ).
+  - **Part 06: Preventive screening behaviors: mammography, colonoscopy, vaccines**
+    - *Topics:* Preventive screening behaviors; Applied & methodological implications of preventive screening behaviors
+    - *Subtopics:* mammography; colonoscopy; vaccines
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Preventive screening behaviors: mammography, colonoscopy, vaccines* (verified via 10-item post-reading MCQ).
+  - **Part 07: Vaccine hesitancy: risk perception, trust, and misinformation**
+    - *Topics:* Vaccine hesitancy; Applied & methodological implications of vaccine hesitancy
+    - *Subtopics:* risk perception; trust; misinformation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Vaccine hesitancy: risk perception, trust, and misinformation* (verified via 10-item post-reading MCQ).
+  - **Part 08: Sun protection, skin cancer prevention, and appearance motives**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Sun protection, skin cancer prevention, and appearance motives; Empirical evidence, operationalization, and real-world application of Sun protection, skin cancer prevention, and appearance motives
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sun protection, skin cancer prevention, and appearance motives* (verified via 10-item post-reading MCQ).
+  - **Part 09: Tobacco and vaping: nicotine pharmacology and cue-triggered smoking**
+    - *Topics:* Tobacco and vaping; Applied & methodological implications of tobacco and vaping
+    - *Subtopics:* nicotine pharmacology; cue-triggered smoking
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Tobacco and vaping: nicotine pharmacology and cue-triggered smoking* (verified via 10-item post-reading MCQ).
+  - **Part 10: Alcohol consumption: J-curve debates, binge drinking, AUD pathways**
+    - *Topics:* Alcohol consumption; Applied & methodological implications of alcohol consumption
+    - *Subtopics:* J-curve debates; binge drinking; AUD pathways
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Alcohol consumption: J-curve debates, binge drinking, AUD pathways* (verified via 10-item post-reading MCQ).
+  - **Part 11: Obesity as a complex biopsychosocial and environmental condition**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Obesity as a complex biopsychosocial and environmental condition; Empirical evidence, operationalization, and real-world application of Obesity as a complex biopsychosocial and environmental condition
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Obesity as a complex biopsychosocial and environmental condition* (verified via 10-item post-reading MCQ).
+  - **Part 12: Weight stigma and its paradoxical effects on cortisol and eating**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Weight stigma and its paradoxical effects on cortisol and eating; Empirical evidence, operationalization, and real-world application of Weight stigma and its paradoxical effects on cortisol and eating
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Weight stigma and its paradoxical effects on cortisol and eating* (verified via 10-item post-reading MCQ).
+  - **Part 13: Disordered eating and body dissatisfaction in health contexts**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Disordered eating and body dissatisfaction in health contexts; Empirical evidence, operationalization, and real-world application of Disordered eating and body dissatisfaction in health contexts
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Disordered eating and body dissatisfaction in health contexts* (verified via 10-item post-reading MCQ).
+  - **Part 14: Injury prevention: seatbelt use, helmet laws, distracted driving**
+    - *Topics:* Injury prevention; Applied & methodological implications of injury prevention
+    - *Subtopics:* seatbelt use; helmet laws; distracted driving
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Injury prevention: seatbelt use, helmet laws, distracted driving* (verified via 10-item post-reading MCQ).
+  - **Part 15: Sexual health: condom use, PrEP adherence, STI screening**
+    - *Topics:* Sexual health; Applied & methodological implications of sexual health
+    - *Subtopics:* condom use; PrEP adherence; STI screening
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sexual health: condom use, PrEP adherence, STI screening* (verified via 10-item post-reading MCQ).
+  - **Part 16: Adolescent risk-taking and dual-systems brain maturation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Adolescent risk-taking and dual-systems brain maturation; Empirical evidence, operationalization, and real-world application of Adolescent risk-taking and dual-systems brain maturation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Adolescent risk-taking and dual-systems brain maturation* (verified via 10-item post-reading MCQ).
+  - **Part 17: Clustering of multiple health risk behaviors**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Clustering of multiple health risk behaviors; Empirical evidence, operationalization, and real-world application of Clustering of multiple health risk behaviors
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Clustering of multiple health risk behaviors* (verified via 10-item post-reading MCQ).
+
+### Unit 6: Social-Cognitive Models of Health Behavior Change
+- **Stage & Progression:** Stage 2 (Health Behavior Theories, Adherence, and Healthcare Communication — Beginner to intermediate / Conceptual Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Social-Cognitive Models of Health Behavior Change* within Health Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 5 and mastery of earlier Stage 1–2 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Social-Cognitive Models of Health Behavior Change* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world health psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 5 (where applicable). Feeds directly into Unit 7.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Health Belief Model (HBM): susceptibility, severity, benefits, barriers**
+    - *Topics:* Health Belief Model (HBM); Applied & methodological implications of health belief model (hbm)
+    - *Subtopics:* susceptibility; severity; benefits; barriers
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Health Belief Model (HBM): susceptibility, severity, benefits, barriers* (verified via 10-item post-reading MCQ).
+  - **Part 02: Cues to action and self-efficacy additions to HBM**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cues to action and self-efficacy additions to HBM; Empirical evidence, operationalization, and real-world application of Cues to action and self-efficacy additions to HBM
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cues to action and self-efficacy additions to HBM* (verified via 10-item post-reading MCQ).
+  - **Part 03: Theory of Reasoned Action (TRA) and Theory of Planned Behavior (TPB)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Theory of Reasoned Action (TRA) and Theory of Planned Behavior (TPB); Empirical evidence, operationalization, and real-world application of Theory of Reasoned Action (TRA) and Theory of Planned Behavior (TPB)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Theory of Reasoned Action (TRA) and Theory of Planned Behavior (TPB)* (verified via 10-item post-reading MCQ).
+  - **Part 04: Attitudes, subjective norms, and perceived behavioral control**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Attitudes, subjective norms, and perceived behavioral control; Empirical evidence, operationalization, and real-world application of Attitudes, subjective norms, and perceived behavioral control
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Attitudes, subjective norms, and perceived behavioral control* (verified via 10-item post-reading MCQ).
+  - **Part 05: Intention-behavior gap in health psychology meta-analyses**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Intention-behavior gap in health psychology meta-analyses; Empirical evidence, operationalization, and real-world application of Intention-behavior gap in health psychology meta-analyses
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Intention-behavior gap in health psychology meta-analyses* (verified via 10-item post-reading MCQ).
+  - **Part 06: Implementation intentions (Gollwitzer): if-then action planning**
+    - *Topics:* Implementation intentions (Gollwitzer); Applied & methodological implications of implementation intentions (gollwitzer)
+    - *Subtopics:* if-then action planning; Empirical evidence and boundary conditions of implementation intentions (gollwitzer)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Implementation intentions (Gollwitzer): if-then action planning* (verified via 10-item post-reading MCQ).
+  - **Part 07: Protection Motivation Theory (PMT): threat vs coping appraisal**
+    - *Topics:* Protection Motivation Theory (PMT); Applied & methodological implications of protection motivation theory (pmt)
+    - *Subtopics:* threat; coping appraisal
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Protection Motivation Theory (PMT): threat vs coping appraisal* (verified via 10-item post-reading MCQ).
+  - **Part 08: Fear appeals: when high fear backfires via defensive avoidance**
+    - *Topics:* Fear appeals; Applied & methodological implications of fear appeals
+    - *Subtopics:* when high fear backfires via defensive avoidance; Empirical evidence and boundary conditions of fear appeals
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Fear appeals: when high fear backfires via defensive avoidance* (verified via 10-item post-reading MCQ).
+  - **Part 09: Health Action Process Approach (HAPA): motivational vs volitional phases**
+    - *Topics:* Health Action Process Approach (HAPA); Applied & methodological implications of health action process approach (hapa)
+    - *Subtopics:* motivational; volitional phases
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Health Action Process Approach (HAPA): motivational vs volitional phases* (verified via 10-item post-reading MCQ).
+  - **Part 10: Action planning, coping planning, and maintenance self-efficacy**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Action planning, coping planning, and maintenance self-efficacy; Empirical evidence, operationalization, and real-world application of Action planning, coping planning, and maintenance self-efficacy
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Action planning, coping planning, and maintenance self-efficacy* (verified via 10-item post-reading MCQ).
+  - **Part 11: Transtheoretical Model (Stages of Change): precontemplation to maintenance**
+    - *Topics:* Transtheoretical Model (Stages of Change); Applied & methodological implications of transtheoretical model (stages of change)
+    - *Subtopics:* precontemplation to maintenance; Empirical evidence and boundary conditions of transtheoretical model (stages of change)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Transtheoretical Model (Stages of Change): precontemplation to maintenance* (verified via 10-item post-reading MCQ).
+  - **Part 12: Decisional balance and ten processes of change in TTM**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Decisional balance and ten processes of change in TTM; Empirical evidence, operationalization, and real-world application of Decisional balance and ten processes of change in TTM
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Decisional balance and ten processes of change in TTM* (verified via 10-item post-reading MCQ).
+  - **Part 13: Empirical critiques of stage-matched vs continuous interventions**
+    - *Topics:* Conceptual definition and assumptions of Empirical critiques of stage-matched; Conceptual definition and assumptions of continuous interventions; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Empirical critiques of stage-matched; Core mechanisms of continuous interventions; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Empirical critiques of stage-matched vs continuous interventions* (verified via 10-item post-reading MCQ).
+  - **Part 14: Precaution Adoption Process Model (PAPM) for unawareness stages**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Precaution Adoption Process Model (PAPM) for unawareness stages; Empirical evidence, operationalization, and real-world application of Precaution Adoption Process Model (PAPM) for unawareness stages
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Precaution Adoption Process Model (PAPM) for unawareness stages* (verified via 10-item post-reading MCQ).
+  - **Part 15: COM-B model (Capability, Opportunity, Motivation -> Behavior)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of COM-B model (Capability, Opportunity, Motivation -> Behavior); Empirical evidence, operationalization, and real-world application of COM-B model (Capability, Opportunity, Motivation -> Behavior)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *COM-B model (Capability, Opportunity, Motivation -> Behavior)* (verified via 10-item post-reading MCQ).
+  - **Part 16: Dual-process models: reflective intentions vs automatic habits/impulses**
+    - *Topics:* Dual-process models; Applied & methodological implications of dual-process models
+    - *Subtopics:* reflective intentions; automatic habits/impulses
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Dual-process models: reflective intentions vs automatic habits/impulses* (verified via 10-item post-reading MCQ).
+  - **Part 17: Habit formation curves (Lally) and context-dependent cueing**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Habit formation curves (Lally) and context-dependent cueing; Empirical evidence, operationalization, and real-world application of Habit formation curves (Lally) and context-dependent cueing
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Habit formation curves (Lally) and context-dependent cueing* (verified via 10-item post-reading MCQ).
+
+### Unit 7: Patient-Provider Communication and Medical Decision Making
+- **Stage & Progression:** Stage 2 (Health Behavior Theories, Adherence, and Healthcare Communication — Beginner to intermediate / Conceptual Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Patient-Provider Communication and Medical Decision Making* within Health Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 6 and mastery of earlier Stage 1–2 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Patient-Provider Communication and Medical Decision Making* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world health psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 6 (where applicable). Feeds directly into Unit 8.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Biomedical versus patient-centered communication styles**
+    - *Topics:* Conceptual definition and assumptions of Biomedical; Conceptual definition and assumptions of patient-centered communication styles; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Biomedical; Core mechanisms of patient-centered communication styles; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Biomedical versus patient-centered communication styles* (verified via 10-item post-reading MCQ).
+  - **Part 02: Impact of clinician empathy and active listening on patient outcomes**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Impact of clinician empathy and active listening on patient outcomes; Empirical evidence, operationalization, and real-world application of Impact of clinician empathy and active listening on patient outcomes
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Impact of clinician empathy and active listening on patient outcomes* (verified via 10-item post-reading MCQ).
+  - **Part 03: Diagnostic interviewing errors: premature interruption and jargon**
+    - *Topics:* Diagnostic interviewing errors; Applied & methodological implications of diagnostic interviewing errors
+    - *Subtopics:* premature interruption; jargon
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Diagnostic interviewing errors: premature interruption and jargon* (verified via 10-item post-reading MCQ).
+  - **Part 04: Health literacy and numeracy barriers in understanding prescriptions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Health literacy and numeracy barriers in understanding prescriptions; Empirical evidence, operationalization, and real-world application of Health literacy and numeracy barriers in understanding prescriptions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Health literacy and numeracy barriers in understanding prescriptions* (verified via 10-item post-reading MCQ).
+  - **Part 05: Teach-back method to verify patient comprehension**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Teach-back method to verify patient comprehension; Empirical evidence, operationalization, and real-world application of Teach-back method to verify patient comprehension
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Teach-back method to verify patient comprehension* (verified via 10-item post-reading MCQ).
+  - **Part 06: Shared Decision Making (SDM) and patient decision aids**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Shared Decision Making (SDM) and patient decision aids; Empirical evidence, operationalization, and real-world application of Shared Decision Making (SDM) and patient decision aids
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Shared Decision Making (SDM) and patient decision aids* (verified via 10-item post-reading MCQ).
+  - **Part 07: Communicating absolute vs relative risk reduction to patients**
+    - *Topics:* Conceptual definition and assumptions of Communicating absolute; Conceptual definition and assumptions of relative risk reduction to patients; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Communicating absolute; Core mechanisms of relative risk reduction to patients; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Communicating absolute vs relative risk reduction to patients* (verified via 10-item post-reading MCQ).
+  - **Part 08: Visual risk arrays (icon arrays) for medical probability literacy**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Visual risk arrays (icon arrays) for medical probability literacy; Empirical evidence, operationalization, and real-world application of Visual risk arrays (icon arrays) for medical probability literacy
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Visual risk arrays (icon arrays) for medical probability literacy* (verified via 10-item post-reading MCQ).
+  - **Part 09: Breaking bad news protocols (SPIKES framework)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Breaking bad news protocols (SPIKES framework); Empirical evidence, operationalization, and real-world application of Breaking bad news protocols (SPIKES framework)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Breaking bad news protocols (SPIKES framework)* (verified via 10-item post-reading MCQ).
+  - **Part 10: Cultural competence and medical mistrust from historical abuses**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cultural competence and medical mistrust from historical abuses; Empirical evidence, operationalization, and real-world application of Cultural competence and medical mistrust from historical abuses
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cultural competence and medical mistrust from historical abuses* (verified via 10-item post-reading MCQ).
+  - **Part 11: Telehealth communication dynamics and digital divide barriers**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Telehealth communication dynamics and digital divide barriers; Empirical evidence, operationalization, and real-world application of Telehealth communication dynamics and digital divide barriers
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Telehealth communication dynamics and digital divide barriers* (verified via 10-item post-reading MCQ).
+  - **Part 12: Diagnostic overshadowing in mental health and marginalized patients**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Diagnostic overshadowing in mental health and marginalized patients; Empirical evidence, operationalization, and real-world application of Diagnostic overshadowing in mental health and marginalized patients
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Diagnostic overshadowing in mental health and marginalized patients* (verified via 10-item post-reading MCQ).
+  - **Part 13: Clinician burnout, compassion fatigue, and medical errors**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Clinician burnout, compassion fatigue, and medical errors; Empirical evidence, operationalization, and real-world application of Clinician burnout, compassion fatigue, and medical errors
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Clinician burnout, compassion fatigue, and medical errors* (verified via 10-item post-reading MCQ).
+  - **Part 14: Hospitalization stress, loss of control, and ICU delirium**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Hospitalization stress, loss of control, and ICU delirium; Empirical evidence, operationalization, and real-world application of Hospitalization stress, loss of control, and ICU delirium
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Hospitalization stress, loss of control, and ICU delirium* (verified via 10-item post-reading MCQ).
+  - **Part 15: Preparing pediatric and adult patients for invasive procedures**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Preparing pediatric and adult patients for invasive procedures; Empirical evidence, operationalization, and real-world application of Preparing pediatric and adult patients for invasive procedures
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Preparing pediatric and adult patients for invasive procedures* (verified via 10-item post-reading MCQ).
+  - **Part 16: Informed consent comprehension vs legalistic boilerplate**
+    - *Topics:* Conceptual definition and assumptions of Informed consent comprehension; Conceptual definition and assumptions of legalistic boilerplate; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Informed consent comprehension; Core mechanisms of legalistic boilerplate; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Informed consent comprehension vs legalistic boilerplate* (verified via 10-item post-reading MCQ).
+  - **Part 17: Designing clear, actionable after-visit summaries**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Designing clear, actionable after-visit summaries; Empirical evidence, operationalization, and real-world application of Designing clear, actionable after-visit summaries
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Designing clear, actionable after-visit summaries* (verified via 10-item post-reading MCQ).
+
+### Unit 8: Treatment Adherence and Symptom Perception
+- **Stage & Progression:** Stage 2 (Health Behavior Theories, Adherence, and Healthcare Communication — Beginner to intermediate / Conceptual Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Treatment Adherence and Symptom Perception* within Health Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 7 and mastery of earlier Stage 1–2 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Treatment Adherence and Symptom Perception* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world health psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 7 (where applicable). Feeds directly into Unit 9.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Distinguishing compliance, adherence, and concordance**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Distinguishing compliance, adherence, and concordance; Empirical evidence, operationalization, and real-world application of Distinguishing compliance, adherence, and concordance
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Distinguishing compliance, adherence, and concordance* (verified via 10-item post-reading MCQ).
+  - **Part 02: Epidemiology of medication non-adherence (~50% in chronic illness)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Epidemiology of medication non-adherence (~50% in chronic illness); Empirical evidence, operationalization, and real-world application of Epidemiology of medication non-adherence (~50% in chronic illness)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Epidemiology of medication non-adherence (~50% in chronic illness)* (verified via 10-item post-reading MCQ).
+  - **Part 03: Intentional non-adherence (side effects, cost, beliefs) vs unintentional (forgetting)**
+    - *Topics:* Conceptual definition and assumptions of Intentional non-adherence (side effects, cost, beliefs); Conceptual definition and assumptions of unintentional (forgetting); Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Intentional non-adherence (side effects, cost, beliefs); Core mechanisms of unintentional (forgetting); Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Intentional non-adherence (side effects, cost, beliefs) vs unintentional (forgetting)* (verified via 10-item post-reading MCQ).
+  - **Part 04: Horne's Necessity-Concerns Framework for medication beliefs**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Horne's Necessity-Concerns Framework for medication beliefs; Empirical evidence, operationalization, and real-world application of Horne's Necessity-Concerns Framework for medication beliefs
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Horne's Necessity-Concerns Framework for medication beliefs* (verified via 10-item post-reading MCQ).
+  - **Part 05: Measuring adherence: pill counts, MEMS caps, pharmacy refills, self-report**
+    - *Topics:* Measuring adherence; Applied & methodological implications of measuring adherence
+    - *Subtopics:* pill counts; MEMS caps; pharmacy refills; self-report
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Measuring adherence: pill counts, MEMS caps, pharmacy refills, self-report* (verified via 10-item post-reading MCQ).
+  - **Part 06: White-coat adherence just before clinic appointments**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of White-coat adherence just before clinic appointments; Empirical evidence, operationalization, and real-world application of White-coat adherence just before clinic appointments
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *White-coat adherence just before clinic appointments* (verified via 10-item post-reading MCQ).
+  - **Part 07: Simplifying regimens, blister packs, and habit-stacking prompts**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Simplifying regimens, blister packs, and habit-stacking prompts; Empirical evidence, operationalization, and real-world application of Simplifying regimens, blister packs, and habit-stacking prompts
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Simplifying regimens, blister packs, and habit-stacking prompts* (verified via 10-item post-reading MCQ).
+  - **Part 08: Behavioral economics incentives and SMS reminders for adherence**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Behavioral economics incentives and SMS reminders for adherence; Empirical evidence, operationalization, and real-world application of Behavioral economics incentives and SMS reminders for adherence
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Behavioral economics incentives and SMS reminders for adherence* (verified via 10-item post-reading MCQ).
+  - **Part 09: Symptom perception: somatic attention, expectations, and negative affect**
+    - *Topics:* Symptom perception; Applied & methodological implications of symptom perception
+    - *Subtopics:* somatic attention; expectations; negative affect
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Symptom perception: somatic attention, expectations, and negative affect* (verified via 10-item post-reading MCQ).
+  - **Part 10: Pennebaker's internal vs external cue competition hypothesis**
+    - *Topics:* Conceptual definition and assumptions of Pennebaker's internal; Conceptual definition and assumptions of external cue competition hypothesis; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Pennebaker's internal; Core mechanisms of external cue competition hypothesis; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Pennebaker's internal vs external cue competition hypothesis* (verified via 10-item post-reading MCQ).
+  - **Part 11: Medical students' disease and illness anxiety amplification**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Medical students' disease and illness anxiety amplification; Empirical evidence, operationalization, and real-world application of Medical students' disease and illness anxiety amplification
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Medical students' disease and illness anxiety amplification* (verified via 10-item post-reading MCQ).
+  - **Part 12: Delay in seeking care: appraisal, illness, behavioral, scheduling delays**
+    - *Topics:* Delay in seeking care; Applied & methodological implications of delay in seeking care
+    - *Subtopics:* appraisal; illness; behavioral; scheduling delays
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Delay in seeking care: appraisal, illness, behavioral, scheduling delays* (verified via 10-item post-reading MCQ).
+  - **Part 13: Leventhal's Common-Sense Model of Self-Regulation (illness representations)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Leventhal's Common-Sense Model of Self-Regulation (illness representations); Empirical evidence, operationalization, and real-world application of Leventhal's Common-Sense Model of Self-Regulation (illness representations)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Leventhal's Common-Sense Model of Self-Regulation (illness representations)* (verified via 10-item post-reading MCQ).
+  - **Part 14: Five dimensions: identity, timeline, cause, consequences, controllability**
+    - *Topics:* Five dimensions; Applied & methodological implications of five dimensions
+    - *Subtopics:* identity; timeline; cause; consequences; controllability
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Five dimensions: identity, timeline, cause, consequences, controllability* (verified via 10-item post-reading MCQ).
+  - **Part 15: Placebo effects: conditioning, expectancy, and endogenous opioids**
+    - *Topics:* Placebo effects; Applied & methodological implications of placebo effects
+    - *Subtopics:* conditioning; expectancy; endogenous opioids
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Placebo effects: conditioning, expectancy, and endogenous opioids* (verified via 10-item post-reading MCQ).
+  - **Part 16: Nocebo effects: negative expectations triggering real side effects**
+    - *Topics:* Nocebo effects; Applied & methodological implications of nocebo effects
+    - *Subtopics:* negative expectations triggering real side effects; Empirical evidence and boundary conditions of nocebo effects
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Nocebo effects: negative expectations triggering real side effects* (verified via 10-item post-reading MCQ).
+  - **Part 17: Open-label placebo trials and ethical clinical implications**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Open-label placebo trials and ethical clinical implications; Empirical evidence, operationalization, and real-world application of Open-label placebo trials and ethical clinical implications
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Open-label placebo trials and ethical clinical implications* (verified via 10-item post-reading MCQ).
+
+### Unit 9: Clinical Health Interventions: Motivational Interviewing and CBT
+- **Stage & Progression:** Stage 2 (Health Behavior Theories, Adherence, and Healthcare Communication — Beginner to intermediate / Conceptual Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Clinical Health Interventions: Motivational Interviewing and CBT* within Health Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 8 and mastery of earlier Stage 1–2 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Clinical Health Interventions: Motivational Interviewing and CBT* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world health psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 8 (where applicable). Feeds directly into Unit 10.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Motivational Interviewing (MI) spirit: partnership, acceptance, compassion, evocation**
+    - *Topics:* Motivational Interviewing (MI) spirit; Applied & methodological implications of motivational interviewing (mi) spirit
+    - *Subtopics:* partnership; acceptance; compassion; evocation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Motivational Interviewing (MI) spirit: partnership, acceptance, compassion, evocation* (verified via 10-item post-reading MCQ).
+  - **Part 02: MI core skills (OARS): open questions, affirmations, reflections, summaries**
+    - *Topics:* MI core skills (OARS); Applied & methodological implications of mi core skills (oars)
+    - *Subtopics:* open questions; affirmations; reflections; summaries
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *MI core skills (OARS): open questions, affirmations, reflections, summaries* (verified via 10-item post-reading MCQ).
+  - **Part 03: Recognizing and evoking change talk (DARN-CAT) vs sustain talk**
+    - *Topics:* Conceptual definition and assumptions of Recognizing and evoking change talk (DARN-CAT); Conceptual definition and assumptions of sustain talk; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Recognizing and evoking change talk (DARN-CAT); Core mechanisms of sustain talk; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Recognizing and evoking change talk (DARN-CAT) vs sustain talk* (verified via 10-item post-reading MCQ).
+  - **Part 04: Rolling with resistance and avoiding the righting reflex**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Rolling with resistance and avoiding the righting reflex; Empirical evidence, operationalization, and real-world application of Rolling with resistance and avoiding the righting reflex
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Rolling with resistance and avoiding the righting reflex* (verified via 10-item post-reading MCQ).
+  - **Part 05: Efficacy of MI in substance use, diabetes, and medication adherence**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Efficacy of MI in substance use, diabetes, and medication adherence; Empirical evidence, operationalization, and real-world application of Efficacy of MI in substance use, diabetes, and medication adherence
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Efficacy of MI in substance use, diabetes, and medication adherence* (verified via 10-item post-reading MCQ).
+  - **Part 06: Brief Action Planning (BAP) in time-limited primary care**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Brief Action Planning (BAP) in time-limited primary care; Empirical evidence, operationalization, and real-world application of Brief Action Planning (BAP) in time-limited primary care
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Brief Action Planning (BAP) in time-limited primary care* (verified via 10-item post-reading MCQ).
+  - **Part 07: Cognitive Behavioral Therapy (CBT) for medical illness adjustment**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cognitive Behavioral Therapy (CBT) for medical illness adjustment; Empirical evidence, operationalization, and real-world application of Cognitive Behavioral Therapy (CBT) for medical illness adjustment
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cognitive Behavioral Therapy (CBT) for medical illness adjustment* (verified via 10-item post-reading MCQ).
+  - **Part 08: Cognitive restructuring of catastrophic health and pain appraisals**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cognitive restructuring of catastrophic health and pain appraisals; Empirical evidence, operationalization, and real-world application of Cognitive restructuring of catastrophic health and pain appraisals
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cognitive restructuring of catastrophic health and pain appraisals* (verified via 10-item post-reading MCQ).
+  - **Part 09: Behavioral activation for fatigue, chronic illness, and depression**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Behavioral activation for fatigue, chronic illness, and depression; Empirical evidence, operationalization, and real-world application of Behavioral activation for fatigue, chronic illness, and depression
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Behavioral activation for fatigue, chronic illness, and depression* (verified via 10-item post-reading MCQ).
+  - **Part 10: Pacing and activity-rest cycling to prevent boom-and-bust flares**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Pacing and activity-rest cycling to prevent boom-and-bust flares; Empirical evidence, operationalization, and real-world application of Pacing and activity-rest cycling to prevent boom-and-bust flares
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Pacing and activity-rest cycling to prevent boom-and-bust flares* (verified via 10-item post-reading MCQ).
+  - **Part 11: Relaxation training: progressive muscle relaxation (PMR) and diaphragmatic breathing**
+    - *Topics:* Relaxation training; Applied & methodological implications of relaxation training
+    - *Subtopics:* progressive muscle relaxation (PMR); diaphragmatic breathing
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Relaxation training: progressive muscle relaxation (PMR) and diaphragmatic breathing* (verified via 10-item post-reading MCQ).
+  - **Part 12: Heart rate variability (HRV) biofeedback and EMG biofeedback**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Heart rate variability (HRV) biofeedback and EMG biofeedback; Empirical evidence, operationalization, and real-world application of Heart rate variability (HRV) biofeedback and EMG biofeedback
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Heart rate variability (HRV) biofeedback and EMG biofeedback* (verified via 10-item post-reading MCQ).
+  - **Part 13: Acceptance and Commitment Therapy (ACT) for chronic pain and illness**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Acceptance and Commitment Therapy (ACT) for chronic pain and illness; Empirical evidence, operationalization, and real-world application of Acceptance and Commitment Therapy (ACT) for chronic pain and illness
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Acceptance and Commitment Therapy (ACT) for chronic pain and illness* (verified via 10-item post-reading MCQ).
+  - **Part 14: Mindfulness-Based Stress Reduction (MBSR) clinical evidence**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Mindfulness-Based Stress Reduction (MBSR) clinical evidence; Empirical evidence, operationalization, and real-world application of Mindfulness-Based Stress Reduction (MBSR) clinical evidence
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mindfulness-Based Stress Reduction (MBSR) clinical evidence* (verified via 10-item post-reading MCQ).
+  - **Part 15: Cognitive Behavioral Therapy for Insomnia (CBT-I) protocols**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cognitive Behavioral Therapy for Insomnia (CBT-I) protocols; Empirical evidence, operationalization, and real-world application of Cognitive Behavioral Therapy for Insomnia (CBT-I) protocols
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cognitive Behavioral Therapy for Insomnia (CBT-I) protocols* (verified via 10-item post-reading MCQ).
+  - **Part 16: Relapse prevention (Marlatt & Gordon) for abstinence violation effect**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Relapse prevention (Marlatt & Gordon) for abstinence violation effect; Empirical evidence, operationalization, and real-world application of Relapse prevention (Marlatt & Gordon) for abstinence violation effect
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Relapse prevention (Marlatt & Gordon) for abstinence violation effect* (verified via 10-item post-reading MCQ).
+  - **Part 17: Integrating behavioral health into Patient-Centered Medical Homes**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Integrating behavioral health into Patient-Centered Medical Homes; Empirical evidence, operationalization, and real-world application of Integrating behavioral health into Patient-Centered Medical Homes
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Integrating behavioral health into Patient-Centered Medical Homes* (verified via 10-item post-reading MCQ).
+
+### Unit 10: Public Health Promotion, Policy, and Community Campaigns
+- **Stage & Progression:** Stage 2 (Health Behavior Theories, Adherence, and Healthcare Communication — Beginner to intermediate / Conceptual Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Public Health Promotion, Policy, and Community Campaigns* within Health Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 9 and mastery of earlier Stage 1–2 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Public Health Promotion, Policy, and Community Campaigns* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world health psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 9 (where applicable). Feeds directly into Unit 11.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Ottawa Charter and ecological levels of health promotion**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ottawa Charter and ecological levels of health promotion; Empirical evidence, operationalization, and real-world application of Ottawa Charter and ecological levels of health promotion
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ottawa Charter and ecological levels of health promotion* (verified via 10-item post-reading MCQ).
+  - **Part 02: Social marketing principles (4 Ps) in public health campaigns**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Social marketing principles (4 Ps) in public health campaigns; Empirical evidence, operationalization, and real-world application of Social marketing principles (4 Ps) in public health campaigns
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Social marketing principles (4 Ps) in public health campaigns* (verified via 10-item post-reading MCQ).
+  - **Part 03: Gain-framed (prevention) vs loss-framed (detection) health messages**
+    - *Topics:* Conceptual definition and assumptions of Gain-framed (prevention); Conceptual definition and assumptions of loss-framed (detection) health messages; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Gain-framed (prevention); Core mechanisms of loss-framed (detection) health messages; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Gain-framed (prevention) vs loss-framed (detection) health messages* (verified via 10-item post-reading MCQ).
+  - **Part 04: Tailored versus targeted health communications**
+    - *Topics:* Conceptual definition and assumptions of Tailored; Conceptual definition and assumptions of targeted health communications; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Tailored; Core mechanisms of targeted health communications; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Tailored versus targeted health communications* (verified via 10-item post-reading MCQ).
+  - **Part 05: Nudges, defaults, and choice architecture in cafeterias and clinics**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Nudges, defaults, and choice architecture in cafeterias and clinics; Empirical evidence, operationalization, and real-world application of Nudges, defaults, and choice architecture in cafeterias and clinics
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Nudges, defaults, and choice architecture in cafeterias and clinics* (verified via 10-item post-reading MCQ).
+  - **Part 06: Structural interventions: tobacco taxation, smoke-free laws, trans-fat bans**
+    - *Topics:* Structural interventions; Applied & methodological implications of structural interventions
+    - *Subtopics:* tobacco taxation; smoke-free laws; trans-fat bans
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Structural interventions: tobacco taxation, smoke-free laws, trans-fat bans* (verified via 10-item post-reading MCQ).
+  - **Part 07: Built environment: walkability, green spaces, and food deserts**
+    - *Topics:* Built environment; Applied & methodological implications of built environment
+    - *Subtopics:* walkability; green spaces; food deserts
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Built environment: walkability, green spaces, and food deserts* (verified via 10-item post-reading MCQ).
+  - **Part 08: School-based and workplace health promotion programs**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of School-based and workplace health promotion programs; Empirical evidence, operationalization, and real-world application of School-based and workplace health promotion programs
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *School-based and workplace health promotion programs* (verified via 10-item post-reading MCQ).
+  - **Part 09: Peer-led and community health worker (CHW) outreach models**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Peer-led and community health worker (CHW) outreach models; Empirical evidence, operationalization, and real-world application of Peer-led and community health worker (CHW) outreach models
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Peer-led and community health worker (CHW) outreach models* (verified via 10-item post-reading MCQ).
+  - **Part 10: Combating health misinformation and conspiracy narratives online**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Combating health misinformation and conspiracy narratives online; Empirical evidence, operationalization, and real-world application of Combating health misinformation and conspiracy narratives online
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Combating health misinformation and conspiracy narratives online* (verified via 10-item post-reading MCQ).
+  - **Part 11: Inoculation theory (prebunking) for health myths**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Inoculation theory (prebunking) for health myths; Empirical evidence, operationalization, and real-world application of Inoculation theory (prebunking) for health myths
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Inoculation theory (prebunking) for health myths* (verified via 10-item post-reading MCQ).
+  - **Part 12: Digital health apps, wearables, and gamification retention challenges**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Digital health apps, wearables, and gamification retention challenges; Empirical evidence, operationalization, and real-world application of Digital health apps, wearables, and gamification retention challenges
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Digital health apps, wearables, and gamification retention challenges* (verified via 10-item post-reading MCQ).
+  - **Part 13: Evaluating public health campaigns: reach, efficacy, adoption (RE-AIM)**
+    - *Topics:* Evaluating public health campaigns; Applied & methodological implications of evaluating public health campaigns
+    - *Subtopics:* reach; efficacy; adoption (RE-AIM)
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evaluating public health campaigns: reach, efficacy, adoption (RE-AIM)* (verified via 10-item post-reading MCQ).
+  - **Part 14: Unintended consequences and equity gaps in population interventions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Unintended consequences and equity gaps in population interventions; Empirical evidence, operationalization, and real-world application of Unintended consequences and equity gaps in population interventions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Unintended consequences and equity gaps in population interventions* (verified via 10-item post-reading MCQ).
+  - **Part 15: Harm reduction philosophy (needle exchange, naloxone, nicotine replacement)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Harm reduction philosophy (needle exchange, naloxone, nicotine replacement); Empirical evidence, operationalization, and real-world application of Harm reduction philosophy (needle exchange, naloxone, nicotine replacement)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Harm reduction philosophy (needle exchange, naloxone, nicotine replacement)* (verified via 10-item post-reading MCQ).
+  - **Part 16: Global health psychology in low- and middle-income settings**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Global health psychology in low- and middle-income settings; Empirical evidence, operationalization, and real-world application of Global health psychology in low- and middle-income settings
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Global health psychology in low- and middle-income settings* (verified via 10-item post-reading MCQ).
+  - **Part 17: Translating epidemiological data into policy briefs**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Translating epidemiological data into policy briefs; Empirical evidence, operationalization, and real-world application of Translating epidemiological data into policy briefs
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Translating epidemiological data into policy briefs* (verified via 10-item post-reading MCQ).
+
+### Unit 11: Chronic Pain Mechanisms and Multidisciplinary Management
+- **Stage & Progression:** Stage 3 (Pain, Chronic Illness Management, and Psycho-Oncology — Intermediate / Technical Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Chronic Pain Mechanisms and Multidisciplinary Management* within Health Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 10 and mastery of earlier Stage 2–3 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Chronic Pain Mechanisms and Multidisciplinary Management* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world health psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 10 (where applicable). Feeds directly into Unit 12.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Acute adaptive pain versus chronic maladaptive pain (>3 months)**
+    - *Topics:* Conceptual definition and assumptions of Acute adaptive pain; Conceptual definition and assumptions of chronic maladaptive pain (>3 months); Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Acute adaptive pain; Core mechanisms of chronic maladaptive pain (>3 months); Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Acute adaptive pain versus chronic maladaptive pain (>3 months)* (verified via 10-item post-reading MCQ).
+  - **Part 02: Nociceptive, neuropathic, and nociplastic pain classifications**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Nociceptive, neuropathic, and nociplastic pain classifications; Empirical evidence, operationalization, and real-world application of Nociceptive, neuropathic, and nociplastic pain classifications
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Nociceptive, neuropathic, and nociplastic pain classifications* (verified via 10-item post-reading MCQ).
+  - **Part 03: Ascending spinothalamic pathways and cortical pain matrix**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ascending spinothalamic pathways and cortical pain matrix; Empirical evidence, operationalization, and real-world application of Ascending spinothalamic pathways and cortical pain matrix
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ascending spinothalamic pathways and cortical pain matrix* (verified via 10-item post-reading MCQ).
+  - **Part 04: Fear-avoidance model of chronic pain (Vlaeyen & Linton)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Fear-avoidance model of chronic pain (Vlaeyen & Linton); Empirical evidence, operationalization, and real-world application of Fear-avoidance model of chronic pain (Vlaeyen & Linton)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Fear-avoidance model of chronic pain (Vlaeyen & Linton)* (verified via 10-item post-reading MCQ).
+  - **Part 05: Pain catastrophizing: rumination, magnification, helplessness**
+    - *Topics:* Pain catastrophizing; Applied & methodological implications of pain catastrophizing
+    - *Subtopics:* rumination; magnification; helplessness
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Pain catastrophizing: rumination, magnification, helplessness* (verified via 10-item post-reading MCQ).
+  - **Part 06: Operant conditioning of pain behaviors (Fordyce) and solicitous spouses**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Operant conditioning of pain behaviors (Fordyce) and solicitous spouses; Empirical evidence, operationalization, and real-world application of Operant conditioning of pain behaviors (Fordyce) and solicitous spouses
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Operant conditioning of pain behaviors (Fordyce) and solicitous spouses* (verified via 10-item post-reading MCQ).
+  - **Part 07: Pain assessment: VAS, NRS, McGill Pain Questionnaire, BPI**
+    - *Topics:* Pain assessment; Applied & methodological implications of pain assessment
+    - *Subtopics:* VAS; NRS; McGill Pain Questionnaire; BPI
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Pain assessment: VAS, NRS, McGill Pain Questionnaire, BPI* (verified via 10-item post-reading MCQ).
+  - **Part 08: Interdisciplinary pain rehabilitation programs (IPRPs)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Interdisciplinary pain rehabilitation programs (IPRPs); Empirical evidence, operationalization, and real-world application of Interdisciplinary pain rehabilitation programs (IPRPs)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Interdisciplinary pain rehabilitation programs (IPRPs)* (verified via 10-item post-reading MCQ).
+  - **Part 09: CBT for chronic pain: pacing, cognitive reframing, graded exposure**
+    - *Topics:* CBT for chronic pain; Applied & methodological implications of cbt for chronic pain
+    - *Subtopics:* pacing; cognitive reframing; graded exposure
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *CBT for chronic pain: pacing, cognitive reframing, graded exposure* (verified via 10-item post-reading MCQ).
+  - **Part 10: ACT for pain: pain willingness and values-based action**
+    - *Topics:* ACT for pain; Applied & methodological implications of act for pain
+    - *Subtopics:* pain willingness; values-based action
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *ACT for pain: pain willingness and values-based action* (verified via 10-item post-reading MCQ).
+  - **Part 11: Biofeedback and hypnosis analgesia (Rainville anterior cingulate findings)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Biofeedback and hypnosis analgesia (Rainville anterior cingulate findings); Empirical evidence, operationalization, and real-world application of Biofeedback and hypnosis analgesia (Rainville anterior cingulate findings)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Biofeedback and hypnosis analgesia (Rainville anterior cingulate findings)* (verified via 10-item post-reading MCQ).
+  - **Part 12: Phantom limb pain and mirror visual feedback therapy (Ramachandran)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Phantom limb pain and mirror visual feedback therapy (Ramachandran); Empirical evidence, operationalization, and real-world application of Phantom limb pain and mirror visual feedback therapy (Ramachandran)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Phantom limb pain and mirror visual feedback therapy (Ramachandran)* (verified via 10-item post-reading MCQ).
+  - **Part 13: Fibromyalgia, chronic migraine, and central sensitivity syndromes**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Fibromyalgia, chronic migraine, and central sensitivity syndromes; Empirical evidence, operationalization, and real-world application of Fibromyalgia, chronic migraine, and central sensitivity syndromes
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Fibromyalgia, chronic migraine, and central sensitivity syndromes* (verified via 10-item post-reading MCQ).
+  - **Part 14: Opioid crisis psychology: hyperalgesia, dependence, and tapering support**
+    - *Topics:* Opioid crisis psychology; Applied & methodological implications of opioid crisis psychology
+    - *Subtopics:* hyperalgesia; dependence; tapering support
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Opioid crisis psychology: hyperalgesia, dependence, and tapering support* (verified via 10-item post-reading MCQ).
+  - **Part 15: Placebo analgesia and expectation-modulated descending pathways**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Placebo analgesia and expectation-modulated descending pathways; Empirical evidence, operationalization, and real-world application of Placebo analgesia and expectation-modulated descending pathways
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Placebo analgesia and expectation-modulated descending pathways* (verified via 10-item post-reading MCQ).
+  - **Part 16: Pediatric chronic pain and parent-focused behavioral coaching**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Pediatric chronic pain and parent-focused behavioral coaching; Empirical evidence, operationalization, and real-world application of Pediatric chronic pain and parent-focused behavioral coaching
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Pediatric chronic pain and parent-focused behavioral coaching* (verified via 10-item post-reading MCQ).
+  - **Part 17: Measuring functional restoration beyond pain intensity scores**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Measuring functional restoration beyond pain intensity scores; Empirical evidence, operationalization, and real-world application of Measuring functional restoration beyond pain intensity scores
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Measuring functional restoration beyond pain intensity scores* (verified via 10-item post-reading MCQ).
+
+### Unit 12: Cardiovascular Disease, Hypertension, and Metabolic Disorders
+- **Stage & Progression:** Stage 3 (Pain, Chronic Illness Management, and Psycho-Oncology — Intermediate / Technical Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Cardiovascular Disease, Hypertension, and Metabolic Disorders* within Health Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 11 and mastery of earlier Stage 2–3 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Cardiovascular Disease, Hypertension, and Metabolic Disorders* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world health psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 11 (where applicable). Feeds directly into Unit 13.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Pathophysiology of coronary heart disease (CHD) and atherosclerosis**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Pathophysiology of coronary heart disease (CHD) and atherosclerosis; Empirical evidence, operationalization, and real-world application of Pathophysiology of coronary heart disease (CHD) and atherosclerosis
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Pathophysiology of coronary heart disease (CHD) and atherosclerosis* (verified via 10-item post-reading MCQ).
+  - **Part 02: From Type A behavior pattern to toxic hostility and anger**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of From Type A behavior pattern to toxic hostility and anger; Empirical evidence, operationalization, and real-world application of From Type A behavior pattern to toxic hostility and anger
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *From Type A behavior pattern to toxic hostility and anger* (verified via 10-item post-reading MCQ).
+  - **Part 03: Type D (distressed) personality: negative affectivity + social inhibition**
+    - *Topics:* Type D (distressed) personality; Applied & methodological implications of type d (distressed) personality
+    - *Subtopics:* negative affectivity + social inhibition; Empirical evidence and boundary conditions of type d (distressed) personality
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Type D (distressed) personality: negative affectivity + social inhibition* (verified via 10-item post-reading MCQ).
+  - **Part 04: Depression as an independent predictor of post-MI mortality**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Depression as an independent predictor of post-MI mortality; Empirical evidence, operationalization, and real-world application of Depression as an independent predictor of post-MI mortality
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Depression as an independent predictor of post-MI mortality* (verified via 10-item post-reading MCQ).
+  - **Part 05: ENRICHD and SADHART trials treating depression in cardiac patients**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of ENRICHD and SADHART trials treating depression in cardiac patients; Empirical evidence, operationalization, and real-world application of ENRICHD and SADHART trials treating depression in cardiac patients
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *ENRICHD and SADHART trials treating depression in cardiac patients* (verified via 10-item post-reading MCQ).
+  - **Part 06: Acute stress-triggered myocardial ischemia and Takotsubo cardiomyopathy**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Acute stress-triggered myocardial ischemia and Takotsubo cardiomyopathy; Empirical evidence, operationalization, and real-world application of Acute stress-triggered myocardial ischemia and Takotsubo cardiomyopathy
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Acute stress-triggered myocardial ischemia and Takotsubo cardiomyopathy* (verified via 10-item post-reading MCQ).
+  - **Part 07: White-coat hypertension vs masked hypertension vs sustained hypertension**
+    - *Topics:* Conceptual definition and assumptions of White-coat hypertension; Conceptual definition and assumptions of masked hypertension; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of White-coat hypertension; Core mechanisms of masked hypertension; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *White-coat hypertension vs masked hypertension vs sustained hypertension* (verified via 10-item post-reading MCQ).
+  - **Part 08: Biobehavioral hypertension management: DASH diet, sodium, exercise, relaxation**
+    - *Topics:* Biobehavioral hypertension management; Applied & methodological implications of biobehavioral hypertension management
+    - *Subtopics:* DASH diet; sodium; exercise; relaxation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Biobehavioral hypertension management: DASH diet, sodium, exercise, relaxation* (verified via 10-item post-reading MCQ).
+  - **Part 09: Cardiac rehabilitation: exercise adherence, anxiety, and return to intimacy**
+    - *Topics:* Cardiac rehabilitation; Applied & methodological implications of cardiac rehabilitation
+    - *Subtopics:* exercise adherence; anxiety; return to intimacy
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cardiac rehabilitation: exercise adherence, anxiety, and return to intimacy* (verified via 10-item post-reading MCQ).
+  - **Part 10: Type 1 vs Type 2 diabetes pathophysiology and self-management burden**
+    - *Topics:* Conceptual definition and assumptions of Type 1; Conceptual definition and assumptions of Type 2 diabetes pathophysiology and self-management burden; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Type 1; Core mechanisms of Type 2 diabetes pathophysiology and self-management burden; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Type 1 vs Type 2 diabetes pathophysiology and self-management burden* (verified via 10-item post-reading MCQ).
+  - **Part 11: Diabetes distress vs clinical depression differential diagnosis**
+    - *Topics:* Conceptual definition and assumptions of Diabetes distress; Conceptual definition and assumptions of clinical depression differential diagnosis; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Diabetes distress; Core mechanisms of clinical depression differential diagnosis; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Diabetes distress vs clinical depression differential diagnosis* (verified via 10-item post-reading MCQ).
+  - **Part 12: Glycemic monitoring, fear of hypoglycemia, and insulin omission**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Glycemic monitoring, fear of hypoglycemia, and insulin omission; Empirical evidence, operationalization, and real-world application of Glycemic monitoring, fear of hypoglycemia, and insulin omission
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Glycemic monitoring, fear of hypoglycemia, and insulin omission* (verified via 10-item post-reading MCQ).
+  - **Part 13: Look AHEAD and Diabetes Prevention Program (DPP) lifestyle trials**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Look AHEAD and Diabetes Prevention Program (DPP) lifestyle trials; Empirical evidence, operationalization, and real-world application of Look AHEAD and Diabetes Prevention Program (DPP) lifestyle trials
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Look AHEAD and Diabetes Prevention Program (DPP) lifestyle trials* (verified via 10-item post-reading MCQ).
+  - **Part 14: Metabolic syndrome, visceral adiposity, and chronic low-grade inflammation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Metabolic syndrome, visceral adiposity, and chronic low-grade inflammation; Empirical evidence, operationalization, and real-world application of Metabolic syndrome, visceral adiposity, and chronic low-grade inflammation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Metabolic syndrome, visceral adiposity, and chronic low-grade inflammation* (verified via 10-item post-reading MCQ).
+  - **Part 15: Motivational and family-based interventions for pediatric obesity**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Motivational and family-based interventions for pediatric obesity; Empirical evidence, operationalization, and real-world application of Motivational and family-based interventions for pediatric obesity
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Motivational and family-based interventions for pediatric obesity* (verified via 10-item post-reading MCQ).
+  - **Part 16: Bariatric surgery psychological evaluation and post-op adjustment**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Bariatric surgery psychological evaluation and post-op adjustment; Empirical evidence, operationalization, and real-world application of Bariatric surgery psychological evaluation and post-op adjustment
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Bariatric surgery psychological evaluation and post-op adjustment* (verified via 10-item post-reading MCQ).
+  - **Part 17: Co-managing cardiometabolic risk in severe mental illness**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Co-managing cardiometabolic risk in severe mental illness; Empirical evidence, operationalization, and real-world application of Co-managing cardiometabolic risk in severe mental illness
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Co-managing cardiometabolic risk in severe mental illness* (verified via 10-item post-reading MCQ).
+
+### Unit 13: Psycho-Oncology: Cancer Prevention, Diagnosis, and Survivorship
+- **Stage & Progression:** Stage 3 (Pain, Chronic Illness Management, and Psycho-Oncology — Intermediate / Technical Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Psycho-Oncology: Cancer Prevention, Diagnosis, and Survivorship* within Health Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 12 and mastery of earlier Stage 2–3 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Psycho-Oncology: Cancer Prevention, Diagnosis, and Survivorship* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world health psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 12 (where applicable). Feeds directly into Unit 14.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Biobehavioral pathways in cancer: behavior, screening, immune surveillance**
+    - *Topics:* Biobehavioral pathways in cancer; Applied & methodological implications of biobehavioral pathways in cancer
+    - *Subtopics:* behavior; screening; immune surveillance
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Biobehavioral pathways in cancer: behavior, screening, immune surveillance* (verified via 10-item post-reading MCQ).
+  - **Part 02: Evaluating claims that stress or personality 'causes' cancer (myth vs nuance)**
+    - *Topics:* Conceptual definition and assumptions of Evaluating claims that stress or personality 'causes' cancer (myth; Conceptual definition and assumptions of nuance); Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Evaluating claims that stress or personality 'causes' cancer (myth; Core mechanisms of nuance); Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evaluating claims that stress or personality 'causes' cancer (myth vs nuance)* (verified via 10-item post-reading MCQ).
+  - **Part 03: Psychological impact of genetic testing (BRCA1/2) and risk communication**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Psychological impact of genetic testing (BRCA1/2) and risk communication; Empirical evidence, operationalization, and real-world application of Psychological impact of genetic testing (BRCA1/2) and risk communication
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Psychological impact of genetic testing (BRCA1/2) and risk communication* (verified via 10-item post-reading MCQ).
+  - **Part 04: Distress as the 'sixth vital sign' in oncology care**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Distress as the 'sixth vital sign' in oncology care; Empirical evidence, operationalization, and real-world application of Distress as the 'sixth vital sign' in oncology care
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Distress as the 'sixth vital sign' in oncology care* (verified via 10-item post-reading MCQ).
+  - **Part 05: Anticipatory nausea and vomiting in chemotherapy (classical conditioning)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Anticipatory nausea and vomiting in chemotherapy (classical conditioning); Empirical evidence, operationalization, and real-world application of Anticipatory nausea and vomiting in chemotherapy (classical conditioning)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Anticipatory nausea and vomiting in chemotherapy (classical conditioning)* (verified via 10-item post-reading MCQ).
+  - **Part 06: Behavioral treatments for chemotherapy nausea: desensitization, hypnosis**
+    - *Topics:* Behavioral treatments for chemotherapy nausea; Applied & methodological implications of behavioral treatments for chemotherapy nausea
+    - *Subtopics:* desensitization; hypnosis
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Behavioral treatments for chemotherapy nausea: desensitization, hypnosis* (verified via 10-item post-reading MCQ).
+  - **Part 07: Pain, cancer-related fatigue, and 'chemo brain' cognitive impairment**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Pain, cancer-related fatigue, and 'chemo brain' cognitive impairment; Empirical evidence, operationalization, and real-world application of Pain, cancer-related fatigue, and 'chemo brain' cognitive impairment
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Pain, cancer-related fatigue, and 'chemo brain' cognitive impairment* (verified via 10-item post-reading MCQ).
+  - **Part 08: Body image, sexuality, and fertility grief after cancer treatment**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Body image, sexuality, and fertility grief after cancer treatment; Empirical evidence, operationalization, and real-world application of Body image, sexuality, and fertility grief after cancer treatment
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Body image, sexuality, and fertility grief after cancer treatment* (verified via 10-item post-reading MCQ).
+  - **Part 09: Fear of cancer recurrence (FCR) and hypervigilance to bodily sensations**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Fear of cancer recurrence (FCR) and hypervigilance to bodily sensations; Empirical evidence, operationalization, and real-world application of Fear of cancer recurrence (FCR) and hypervigilance to bodily sensations
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Fear of cancer recurrence (FCR) and hypervigilance to bodily sensations* (verified via 10-item post-reading MCQ).
+  - **Part 10: Cognitive-existential group therapy and meaning-centered psychotherapy**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cognitive-existential group therapy and meaning-centered psychotherapy; Empirical evidence, operationalization, and real-world application of Cognitive-existential group therapy and meaning-centered psychotherapy
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cognitive-existential group therapy and meaning-centered psychotherapy* (verified via 10-item post-reading MCQ).
+  - **Part 11: Supportive-expressive therapy (Spiegel) and survival debate**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Supportive-expressive therapy (Spiegel) and survival debate; Empirical evidence, operationalization, and real-world application of Supportive-expressive therapy (Spiegel) and survival debate
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Supportive-expressive therapy (Spiegel) and survival debate* (verified via 10-item post-reading MCQ).
+  - **Part 12: Caregiver burden and dyadic coping in oncology couples**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Caregiver burden and dyadic coping in oncology couples; Empirical evidence, operationalization, and real-world application of Caregiver burden and dyadic coping in oncology couples
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Caregiver burden and dyadic coping in oncology couples* (verified via 10-item post-reading MCQ).
+  - **Part 13: Pediatric psycho-oncology: procedural distress and school reintegration**
+    - *Topics:* Pediatric psycho-oncology; Applied & methodological implications of pediatric psycho-oncology
+    - *Subtopics:* procedural distress; school reintegration
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Pediatric psycho-oncology: procedural distress and school reintegration* (verified via 10-item post-reading MCQ).
+  - **Part 14: Post-traumatic growth versus toxic positivity in cancer survivorship**
+    - *Topics:* Conceptual definition and assumptions of Post-traumatic growth; Conceptual definition and assumptions of toxic positivity in cancer survivorship; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Post-traumatic growth; Core mechanisms of toxic positivity in cancer survivorship; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Post-traumatic growth versus toxic positivity in cancer survivorship* (verified via 10-item post-reading MCQ).
+  - **Part 15: Tobacco cessation and lifestyle change after a cancer diagnosis**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Tobacco cessation and lifestyle change after a cancer diagnosis; Empirical evidence, operationalization, and real-world application of Tobacco cessation and lifestyle change after a cancer diagnosis
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Tobacco cessation and lifestyle change after a cancer diagnosis* (verified via 10-item post-reading MCQ).
+  - **Part 16: Financial toxicity and navigating cancer survivorship care plans**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Financial toxicity and navigating cancer survivorship care plans; Empirical evidence, operationalization, and real-world application of Financial toxicity and navigating cancer survivorship care plans
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Financial toxicity and navigating cancer survivorship care plans* (verified via 10-item post-reading MCQ).
+  - **Part 17: Palliative care integration for advanced cancer quality of life**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Palliative care integration for advanced cancer quality of life; Empirical evidence, operationalization, and real-world application of Palliative care integration for advanced cancer quality of life
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Palliative care integration for advanced cancer quality of life* (verified via 10-item post-reading MCQ).
+
+### Unit 14: Neurological, Autoimmune, and Infectious Chronic Conditions
+- **Stage & Progression:** Stage 3 (Pain, Chronic Illness Management, and Psycho-Oncology — Intermediate / Technical Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Neurological, Autoimmune, and Infectious Chronic Conditions* within Health Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 13 and mastery of earlier Stage 2–3 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Neurological, Autoimmune, and Infectious Chronic Conditions* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world health psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 13 (where applicable). Feeds directly into Unit 15.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: HIV/AIDS: stigma, disclosure, and antiretroviral (ART) adherence**
+    - *Topics:* HIV/AIDS; Applied & methodological implications of hiv/aids
+    - *Subtopics:* stigma; disclosure; antiretroviral (ART) adherence
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *HIV/AIDS: stigma, disclosure, and antiretroviral (ART) adherence* (verified via 10-item post-reading MCQ).
+  - **Part 02: Syndemic theory: trauma, substance use, and HIV risk clustering**
+    - *Topics:* Syndemic theory; Applied & methodological implications of syndemic theory
+    - *Subtopics:* trauma; substance use; HIV risk clustering
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Syndemic theory: trauma, substance use, and HIV risk clustering* (verified via 10-item post-reading MCQ).
+  - **Part 03: Cognitive-behavioral stress management (CBSM) in HIV immune outcomes**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cognitive-behavioral stress management (CBSM) in HIV immune outcomes; Empirical evidence, operationalization, and real-world application of Cognitive-behavioral stress management (CBSM) in HIV immune outcomes
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cognitive-behavioral stress management (CBSM) in HIV immune outcomes* (verified via 10-item post-reading MCQ).
+  - **Part 04: Stroke rehabilitation: post-stroke depression, anosognosia, caregiver strain**
+    - *Topics:* Stroke rehabilitation; Applied & methodological implications of stroke rehabilitation
+    - *Subtopics:* post-stroke depression; anosognosia; caregiver strain
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Stroke rehabilitation: post-stroke depression, anosognosia, caregiver strain* (verified via 10-item post-reading MCQ).
+  - **Part 05: Traumatic brain injury (TBI): post-concussion symptoms and expectations**
+    - *Topics:* Traumatic brain injury (TBI); Applied & methodological implications of traumatic brain injury (tbi)
+    - *Subtopics:* post-concussion symptoms; expectations
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Traumatic brain injury (TBI): post-concussion symptoms and expectations* (verified via 10-item post-reading MCQ).
+  - **Part 06: Multiple sclerosis (MS): fatigue, cognitive slowing, unpredictability**
+    - *Topics:* Multiple sclerosis (MS); Applied & methodological implications of multiple sclerosis (ms)
+    - *Subtopics:* fatigue; cognitive slowing; unpredictability
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Multiple sclerosis (MS): fatigue, cognitive slowing, unpredictability* (verified via 10-item post-reading MCQ).
+  - **Part 07: Rheumatoid arthritis and lupus: stress-flare dynamics and pacing**
+    - *Topics:* Rheumatoid arthritis and lupus; Applied & methodological implications of rheumatoid arthritis and lupus
+    - *Subtopics:* stress-flare dynamics; pacing
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Rheumatoid arthritis and lupus: stress-flare dynamics and pacing* (verified via 10-item post-reading MCQ).
+  - **Part 08: Inflammatory bowel disease (IBD) and IBS: gut-directed hypnotherapy**
+    - *Topics:* Inflammatory bowel disease (IBD) and IBS; Applied & methodological implications of inflammatory bowel disease (ibd) and ibs
+    - *Subtopics:* gut-directed hypnotherapy; Empirical evidence and boundary conditions of inflammatory bowel disease (ibd) and ibs
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Inflammatory bowel disease (IBD) and IBS: gut-directed hypnotherapy* (verified via 10-item post-reading MCQ).
+  - **Part 09: Asthma: emotional triggers, panic-dyspnea overlap, inhaler adherence**
+    - *Topics:* Asthma; Applied & methodological implications of asthma
+    - *Subtopics:* emotional triggers; panic-dyspnea overlap; inhaler adherence
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Asthma: emotional triggers, panic-dyspnea overlap, inhaler adherence* (verified via 10-item post-reading MCQ).
+  - **Part 10: COPD: pulmonary rehabilitation, smoking cessation, dyspnea anxiety**
+    - *Topics:* COPD; Applied & methodological implications of copd
+    - *Subtopics:* pulmonary rehabilitation; smoking cessation; dyspnea anxiety
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *COPD: pulmonary rehabilitation, smoking cessation, dyspnea anxiety* (verified via 10-item post-reading MCQ).
+  - **Part 11: Chronic kidney disease and dialysis adherence challenges**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Chronic kidney disease and dialysis adherence challenges; Empirical evidence, operationalization, and real-world application of Chronic kidney disease and dialysis adherence challenges
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Chronic kidney disease and dialysis adherence challenges* (verified via 10-item post-reading MCQ).
+  - **Part 12: Long COVID / post-viral fatigue syndromes and pacing controversies**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Long COVID / post-viral fatigue syndromes and pacing controversies; Empirical evidence, operationalization, and real-world application of Long COVID / post-viral fatigue syndromes and pacing controversies
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Long COVID / post-viral fatigue syndromes and pacing controversies* (verified via 10-item post-reading MCQ).
+  - **Part 13: Epilepsy vs psychogenic non-epileptic seizures (PNES) management**
+    - *Topics:* Conceptual definition and assumptions of Epilepsy; Conceptual definition and assumptions of psychogenic non-epileptic seizures (PNES) management; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Epilepsy; Core mechanisms of psychogenic non-epileptic seizures (PNES) management; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Epilepsy vs psychogenic non-epileptic seizures (PNES) management* (verified via 10-item post-reading MCQ).
+  - **Part 14: Illness uncertainty (Mishel) across fluctuating autoimmune diseases**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Illness uncertainty (Mishel) across fluctuating autoimmune diseases; Empirical evidence, operationalization, and real-world application of Illness uncertainty (Mishel) across fluctuating autoimmune diseases
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Illness uncertainty (Mishel) across fluctuating autoimmune diseases* (verified via 10-item post-reading MCQ).
+  - **Part 15: Peer support groups and self-management programs (Lorig CDSMP)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Peer support groups and self-management programs (Lorig CDSMP); Empirical evidence, operationalization, and real-world application of Peer support groups and self-management programs (Lorig CDSMP)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Peer support groups and self-management programs (Lorig CDSMP)* (verified via 10-item post-reading MCQ).
+  - **Part 16: Disability identity, workplace accommodations, and advocacy**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Disability identity, workplace accommodations, and advocacy; Empirical evidence, operationalization, and real-world application of Disability identity, workplace accommodations, and advocacy
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Disability identity, workplace accommodations, and advocacy* (verified via 10-item post-reading MCQ).
+  - **Part 17: Integrating neuropsychology and health psychology in rehab teams**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Integrating neuropsychology and health psychology in rehab teams; Empirical evidence, operationalization, and real-world application of Integrating neuropsychology and health psychology in rehab teams
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Integrating neuropsychology and health psychology in rehab teams* (verified via 10-item post-reading MCQ).
+
+### Unit 15: Palliative Care, End-of-Life Psychology, and Bereavement
+- **Stage & Progression:** Stage 3 (Pain, Chronic Illness Management, and Psycho-Oncology — Intermediate / Technical Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Palliative Care, End-of-Life Psychology, and Bereavement* within Health Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 14 and mastery of earlier Stage 2–3 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Palliative Care, End-of-Life Psychology, and Bereavement* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world health psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 14 (where applicable). Feeds directly into Unit 16.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Distinguishing palliative care from hospice care**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Distinguishing palliative care from hospice care; Empirical evidence, operationalization, and real-world application of Distinguishing palliative care from hospice care
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Distinguishing palliative care from hospice care* (verified via 10-item post-reading MCQ).
+  - **Part 02: Total pain concept (Cicely Saunders): physical, emotional, social, spiritual**
+    - *Topics:* Total pain concept (Cicely Saunders); Applied & methodological implications of total pain concept (cicely saunders)
+    - *Subtopics:* physical; emotional; social; spiritual
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Total pain concept (Cicely Saunders): physical, emotional, social, spiritual* (verified via 10-item post-reading MCQ).
+  - **Part 03: Kubler-Ross five-stage model critiques vs non-linear dying trajectories**
+    - *Topics:* Conceptual definition and assumptions of Kubler-Ross five-stage model critiques; Conceptual definition and assumptions of non-linear dying trajectories; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Kubler-Ross five-stage model critiques; Core mechanisms of non-linear dying trajectories; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Kubler-Ross five-stage model critiques vs non-linear dying trajectories* (verified via 10-item post-reading MCQ).
+  - **Part 04: Advance care planning, living wills, and surrogate decision burden**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Advance care planning, living wills, and surrogate decision burden; Empirical evidence, operationalization, and real-world application of Advance care planning, living wills, and surrogate decision burden
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Advance care planning, living wills, and surrogate decision burden* (verified via 10-item post-reading MCQ).
+  - **Part 05: Dignity Therapy (Chochinov) and legacy creation at end of life**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Dignity Therapy (Chochinov) and legacy creation at end of life; Empirical evidence, operationalization, and real-world application of Dignity Therapy (Chochinov) and legacy creation at end of life
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Dignity Therapy (Chochinov) and legacy creation at end of life* (verified via 10-item post-reading MCQ).
+  - **Part 06: Meaning-Centered Psychotherapy (Breitbart) for advanced illness**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Meaning-Centered Psychotherapy (Breitbart) for advanced illness; Empirical evidence, operationalization, and real-world application of Meaning-Centered Psychotherapy (Breitbart) for advanced illness
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Meaning-Centered Psychotherapy (Breitbart) for advanced illness* (verified via 10-item post-reading MCQ).
+  - **Part 07: Existential distress, demoralization syndrome, and desire for hastened death**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Existential distress, demoralization syndrome, and desire for hastened death; Empirical evidence, operationalization, and real-world application of Existential distress, demoralization syndrome, and desire for hastened death
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Existential distress, demoralization syndrome, and desire for hastened death* (verified via 10-item post-reading MCQ).
+  - **Part 08: Pediatric palliative care and developmental understanding of death**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Pediatric palliative care and developmental understanding of death; Empirical evidence, operationalization, and real-world application of Pediatric palliative care and developmental understanding of death
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Pediatric palliative care and developmental understanding of death* (verified via 10-item post-reading MCQ).
+  - **Part 09: Family conflict and anticipatory grief in ICU settings**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Family conflict and anticipatory grief in ICU settings; Empirical evidence, operationalization, and real-world application of Family conflict and anticipatory grief in ICU settings
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Family conflict and anticipatory grief in ICU settings* (verified via 10-item post-reading MCQ).
+  - **Part 10: Dual Process Model of coping with bereavement (Stroebe & Schut)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Dual Process Model of coping with bereavement (Stroebe & Schut); Empirical evidence, operationalization, and real-world application of Dual Process Model of coping with bereavement (Stroebe & Schut)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Dual Process Model of coping with bereavement (Stroebe & Schut)* (verified via 10-item post-reading MCQ).
+  - **Part 11: Resilience trajectories in bereavement (Bonanno) vs prolonged grief**
+    - *Topics:* Conceptual definition and assumptions of Resilience trajectories in bereavement (Bonanno); Conceptual definition and assumptions of prolonged grief; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Resilience trajectories in bereavement (Bonanno); Core mechanisms of prolonged grief; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Resilience trajectories in bereavement (Bonanno) vs prolonged grief* (verified via 10-item post-reading MCQ).
+  - **Part 12: Prolonged Grief Disorder (DSM-5-TR / ICD-11) criteria and CBT-Grief**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Prolonged Grief Disorder (DSM-5-TR / ICD-11) criteria and CBT-Grief; Empirical evidence, operationalization, and real-world application of Prolonged Grief Disorder (DSM-5-TR / ICD-11) criteria and CBT-Grief
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Prolonged Grief Disorder (DSM-5-TR / ICD-11) criteria and CBT-Grief* (verified via 10-item post-reading MCQ).
+  - **Part 13: Complicated grief after sudden, violent, or stigmatized loss**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Complicated grief after sudden, violent, or stigmatized loss; Empirical evidence, operationalization, and real-world application of Complicated grief after sudden, violent, or stigmatized loss
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Complicated grief after sudden, violent, or stigmatized loss* (verified via 10-item post-reading MCQ).
+  - **Part 14: Cultural and religious rituals surrounding dying and mourning**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cultural and religious rituals surrounding dying and mourning; Empirical evidence, operationalization, and real-world application of Cultural and religious rituals surrounding dying and mourning
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cultural and religious rituals surrounding dying and mourning* (verified via 10-item post-reading MCQ).
+  - **Part 15: Clinician grief, moral distress, and preventing palliative burnout**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Clinician grief, moral distress, and preventing palliative burnout; Empirical evidence, operationalization, and real-world application of Clinician grief, moral distress, and preventing palliative burnout
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Clinician grief, moral distress, and preventing palliative burnout* (verified via 10-item post-reading MCQ).
+  - **Part 16: Ethical debates around medical aid in dying (MAID) assessments**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ethical debates around medical aid in dying (MAID) assessments; Empirical evidence, operationalization, and real-world application of Ethical debates around medical aid in dying (MAID) assessments
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ethical debates around medical aid in dying (MAID) assessments* (verified via 10-item post-reading MCQ).
+  - **Part 17: Supporting bereaved families across the first anniversary**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Supporting bereaved families across the first anniversary; Empirical evidence, operationalization, and real-world application of Supporting bereaved families across the first anniversary
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Supporting bereaved families across the first anniversary* (verified via 10-item post-reading MCQ).
+
+### Unit 16: Integrated Primary Care (IPC) and Consultation-Liaison Models
+- **Stage & Progression:** Stage 4 (Behavioral Medicine Practice, Digital Health, and Implementation — Intermediate to advanced / Advanced Knowledge)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Integrated Primary Care (IPC) and Consultation-Liaison Models* within Health Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 15 and mastery of earlier Stage 3–4 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Integrated Primary Care (IPC) and Consultation-Liaison Models* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world health psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 15 (where applicable). Feeds directly into Unit 17.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Co-located vs integrated vs collaborative care (CoCM) models**
+    - *Topics:* Conceptual definition and assumptions of Co-located; Conceptual definition and assumptions of integrated; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Co-located; Core mechanisms of integrated; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Co-located vs integrated vs collaborative care (CoCM) models* (verified via 10-item post-reading MCQ).
+  - **Part 02: Primary Care Behavioral Health (PCBH) warm handoffs and 15-30 min visits**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Primary Care Behavioral Health (PCBH) warm handoffs and 15-30 min visits; Empirical evidence, operationalization, and real-world application of Primary Care Behavioral Health (PCBH) warm handoffs and 15-30 min visits
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Primary Care Behavioral Health (PCBH) warm handoffs and 15-30 min visits* (verified via 10-item post-reading MCQ).
+  - **Part 03: Behavioral Health Consultant (BHC) population-health mindset**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Behavioral Health Consultant (BHC) population-health mindset; Empirical evidence, operationalization, and real-world application of Behavioral Health Consultant (BHC) population-health mindset
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Behavioral Health Consultant (BHC) population-health mindset* (verified via 10-item post-reading MCQ).
+  - **Part 04: IMPACT and Collaborative Care Model for depression in primary care**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of IMPACT and Collaborative Care Model for depression in primary care; Empirical evidence, operationalization, and real-world application of IMPACT and Collaborative Care Model for depression in primary care
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *IMPACT and Collaborative Care Model for depression in primary care* (verified via 10-item post-reading MCQ).
+  - **Part 05: Universal screening (PHQ-9, GAD-7, AUDIT-C) and stepped care**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Universal screening (PHQ-9, GAD-7, AUDIT-C) and stepped care; Empirical evidence, operationalization, and real-world application of Universal screening (PHQ-9, GAD-7, AUDIT-C) and stepped care
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Universal screening (PHQ-9, GAD-7, AUDIT-C) and stepped care* (verified via 10-item post-reading MCQ).
+  - **Part 06: Consultation-liaison (C-L) psychology in inpatient medical floors**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Consultation-liaison (C-L) psychology in inpatient medical floors; Empirical evidence, operationalization, and real-world application of Consultation-liaison (C-L) psychology in inpatient medical floors
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Consultation-liaison (C-L) psychology in inpatient medical floors* (verified via 10-item post-reading MCQ).
+  - **Part 07: Assessing medical decision-making capacity in hospitalized patients**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Assessing medical decision-making capacity in hospitalized patients; Empirical evidence, operationalization, and real-world application of Assessing medical decision-making capacity in hospitalized patients
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Assessing medical decision-making capacity in hospitalized patients* (verified via 10-item post-reading MCQ).
+  - **Part 08: Differential diagnosis: delirium, depression, hypoactive medical illness**
+    - *Topics:* Differential diagnosis; Applied & methodological implications of differential diagnosis
+    - *Subtopics:* delirium; depression; hypoactive medical illness
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Differential diagnosis: delirium, depression, hypoactive medical illness* (verified via 10-item post-reading MCQ).
+  - **Part 09: Pre-surgical psychological evaluations (bariatric, transplant, spinal stimulator)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Pre-surgical psychological evaluations (bariatric, transplant, spinal stimulator); Empirical evidence, operationalization, and real-world application of Pre-surgical psychological evaluations (bariatric, transplant, spinal stimulator)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Pre-surgical psychological evaluations (bariatric, transplant, spinal stimulator)* (verified via 10-item post-reading MCQ).
+  - **Part 10: Solid organ transplant psychosocial candidacy (SIPAT, TERS)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Solid organ transplant psychosocial candidacy (SIPAT, TERS); Empirical evidence, operationalization, and real-world application of Solid organ transplant psychosocial candidacy (SIPAT, TERS)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Solid organ transplant psychosocial candidacy (SIPAT, TERS)* (verified via 10-item post-reading MCQ).
+  - **Part 11: Managing 'difficult' or high-utilizing patients with compassion and boundaries**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Managing 'difficult' or high-utilizing patients with compassion and boundaries; Empirical evidence, operationalization, and real-world application of Managing 'difficult' or high-utilizing patients with compassion and boundaries
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Managing 'difficult' or high-utilizing patients with compassion and boundaries* (verified via 10-item post-reading MCQ).
+  - **Part 12: Interprofessional team communication (SBAR) with physicians and nurses**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Interprofessional team communication (SBAR) with physicians and nurses; Empirical evidence, operationalization, and real-world application of Interprofessional team communication (SBAR) with physicians and nurses
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Interprofessional team communication (SBAR) with physicians and nurses* (verified via 10-item post-reading MCQ).
+  - **Part 13: Electronic Health Record (EHR) documentation for medical teams**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Electronic Health Record (EHR) documentation for medical teams; Empirical evidence, operationalization, and real-world application of Electronic Health Record (EHR) documentation for medical teams
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Electronic Health Record (EHR) documentation for medical teams* (verified via 10-item post-reading MCQ).
+  - **Part 14: Billing, coding (HBAI codes), and demonstrating cost-offset**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Billing, coding (HBAI codes), and demonstrating cost-offset; Empirical evidence, operationalization, and real-world application of Billing, coding (HBAI codes), and demonstrating cost-offset
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Billing, coding (HBAI codes), and demonstrating cost-offset* (verified via 10-item post-reading MCQ).
+  - **Part 15: Preventing iatrogenic harm from fragmented medical-mental care**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Preventing iatrogenic harm from fragmented medical-mental care; Empirical evidence, operationalization, and real-world application of Preventing iatrogenic harm from fragmented medical-mental care
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Preventing iatrogenic harm from fragmented medical-mental care* (verified via 10-item post-reading MCQ).
+  - **Part 16: Trauma-informed medical care for survivors of medical/sexual trauma**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Trauma-informed medical care for survivors of medical/sexual trauma; Empirical evidence, operationalization, and real-world application of Trauma-informed medical care for survivors of medical/sexual trauma
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Trauma-informed medical care for survivors of medical/sexual trauma* (verified via 10-item post-reading MCQ).
+  - **Part 17: Evaluating IPC clinic metrics: access, show rates, clinical improvement**
+    - *Topics:* Evaluating IPC clinic metrics; Applied & methodological implications of evaluating ipc clinic metrics
+    - *Subtopics:* access; show rates; clinical improvement
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evaluating IPC clinic metrics: access, show rates, clinical improvement* (verified via 10-item post-reading MCQ).
+
+### Unit 17: Digital Health, mHealth, and Just-in-Time Adaptive Interventions
+- **Stage & Progression:** Stage 4 (Behavioral Medicine Practice, Digital Health, and Implementation — Intermediate to advanced / Advanced Knowledge)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Digital Health, mHealth, and Just-in-Time Adaptive Interventions* within Health Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 16 and mastery of earlier Stage 3–4 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Digital Health, mHealth, and Just-in-Time Adaptive Interventions* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world health psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 16 (where applicable). Feeds directly into Unit 18.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Evolution from static eHealth websites to smartphone mHealth ecosystems**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Evolution from static eHealth websites to smartphone mHealth ecosystems; Empirical evidence, operationalization, and real-world application of Evolution from static eHealth websites to smartphone mHealth ecosystems
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evolution from static eHealth websites to smartphone mHealth ecosystems* (verified via 10-item post-reading MCQ).
+  - **Part 02: Wearable biosensors: PPG heart rate, accelerometry, CGM, sleep trackers**
+    - *Topics:* Wearable biosensors; Applied & methodological implications of wearable biosensors
+    - *Subtopics:* PPG heart rate; accelerometry; CGM; sleep trackers
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Wearable biosensors: PPG heart rate, accelerometry, CGM, sleep trackers* (verified via 10-item post-reading MCQ).
+  - **Part 03: Digital phenotyping of stress, mood, and physical activity patterns**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Digital phenotyping of stress, mood, and physical activity patterns; Empirical evidence, operationalization, and real-world application of Digital phenotyping of stress, mood, and physical activity patterns
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Digital phenotyping of stress, mood, and physical activity patterns* (verified via 10-item post-reading MCQ).
+  - **Part 04: Just-in-Time Adaptive Interventions (JITAIs): tailoring states and decision rules**
+    - *Topics:* Just-in-Time Adaptive Interventions (JITAIs); Applied & methodological implications of just-in-time adaptive interventions (jitais)
+    - *Subtopics:* tailoring states; decision rules
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Just-in-Time Adaptive Interventions (JITAIs): tailoring states and decision rules* (verified via 10-item post-reading MCQ).
+  - **Part 05: Micro-randomized trials (MRTs) for causal optimization of mobile prompts**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Micro-randomized trials (MRTs) for causal optimization of mobile prompts; Empirical evidence, operationalization, and real-world application of Micro-randomized trials (MRTs) for causal optimization of mobile prompts
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Micro-randomized trials (MRTs) for causal optimization of mobile prompts* (verified via 10-item post-reading MCQ).
+  - **Part 06: Multiphase Optimization Strategy (MOST) and SMART trial designs**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Multiphase Optimization Strategy (MOST) and SMART trial designs; Empirical evidence, operationalization, and real-world application of Multiphase Optimization Strategy (MOST) and SMART trial designs
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Multiphase Optimization Strategy (MOST) and SMART trial designs* (verified via 10-item post-reading MCQ).
+  - **Part 07: Conversational AI chatbots for health coaching and adherence**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Conversational AI chatbots for health coaching and adherence; Empirical evidence, operationalization, and real-world application of Conversational AI chatbots for health coaching and adherence
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Conversational AI chatbots for health coaching and adherence* (verified via 10-item post-reading MCQ).
+  - **Part 08: Engagement attrition ('law of attrition') in health apps**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Engagement attrition ('law of attrition') in health apps; Empirical evidence, operationalization, and real-world application of Engagement attrition ('law of attrition') in health apps
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Engagement attrition ('law of attrition') in health apps* (verified via 10-item post-reading MCQ).
+  - **Part 09: Human support ('supportive accountability') boosting digital intervention efficacy**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Human support ('supportive accountability') boosting digital intervention efficacy; Empirical evidence, operationalization, and real-world application of Human support ('supportive accountability') boosting digital intervention efficacy
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Human support ('supportive accountability') boosting digital intervention efficacy* (verified via 10-item post-reading MCQ).
+  - **Part 10: Virtual reality (VR) for acute procedural pain distraction and exposure**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Virtual reality (VR) for acute procedural pain distraction and exposure; Empirical evidence, operationalization, and real-world application of Virtual reality (VR) for acute procedural pain distraction and exposure
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Virtual reality (VR) for acute procedural pain distraction and exposure* (verified via 10-item post-reading MCQ).
+  - **Part 11: Prescription digital therapeutics (PDTs) and FDA regulatory pathways**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Prescription digital therapeutics (PDTs) and FDA regulatory pathways; Empirical evidence, operationalization, and real-world application of Prescription digital therapeutics (PDTs) and FDA regulatory pathways
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Prescription digital therapeutics (PDTs) and FDA regulatory pathways* (verified via 10-item post-reading MCQ).
+  - **Part 12: Digital health equity: smartphone access, data plans, aging usability**
+    - *Topics:* Digital health equity; Applied & methodological implications of digital health equity
+    - *Subtopics:* smartphone access; data plans; aging usability
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Digital health equity: smartphone access, data plans, aging usability* (verified via 10-item post-reading MCQ).
+  - **Part 13: Privacy, HIPAA, and commercial data-brokerage risks in wellness apps**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Privacy, HIPAA, and commercial data-brokerage risks in wellness apps; Empirical evidence, operationalization, and real-world application of Privacy, HIPAA, and commercial data-brokerage risks in wellness apps
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Privacy, HIPAA, and commercial data-brokerage risks in wellness apps* (verified via 10-item post-reading MCQ).
+  - **Part 14: Evaluating clinical evidence vs marketing hype in consumer health tech**
+    - *Topics:* Conceptual definition and assumptions of Evaluating clinical evidence; Conceptual definition and assumptions of marketing hype in consumer health tech; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Evaluating clinical evidence; Core mechanisms of marketing hype in consumer health tech; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evaluating clinical evidence vs marketing hype in consumer health tech* (verified via 10-item post-reading MCQ).
+  - **Part 15: Integrating patient-generated health data (PGHD) into clinician workflows**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Integrating patient-generated health data (PGHD) into clinician workflows; Empirical evidence, operationalization, and real-world application of Integrating patient-generated health data (PGHD) into clinician workflows
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Integrating patient-generated health data (PGHD) into clinician workflows* (verified via 10-item post-reading MCQ).
+  - **Part 16: Behavioral design for sustained long-term habit maintenance**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Behavioral design for sustained long-term habit maintenance; Empirical evidence, operationalization, and real-world application of Behavioral design for sustained long-term habit maintenance
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Behavioral design for sustained long-term habit maintenance* (verified via 10-item post-reading MCQ).
+  - **Part 17: Designing an evidence-based mHealth prototype specification**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Designing an evidence-based mHealth prototype specification; Empirical evidence, operationalization, and real-world application of Designing an evidence-based mHealth prototype specification
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Designing an evidence-based mHealth prototype specification* (verified via 10-item post-reading MCQ).
+
+### Unit 18: Sleep Medicine, Circadian Health, and Psychophysiology
+- **Stage & Progression:** Stage 4 (Behavioral Medicine Practice, Digital Health, and Implementation — Intermediate to advanced / Advanced Knowledge)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Sleep Medicine, Circadian Health, and Psychophysiology* within Health Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 17 and mastery of earlier Stage 3–4 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Sleep Medicine, Circadian Health, and Psychophysiology* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world health psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 17 (where applicable). Feeds directly into Unit 19.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Two-process model of sleep regulation: Process S (homeostatic) + Process C (circadian)**
+    - *Topics:* Two-process model of sleep regulation; Applied & methodological implications of two-process model of sleep regulation
+    - *Subtopics:* Process S (homeostatic) + Process C (circadian); Empirical evidence and boundary conditions of two-process model of sleep regulation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Two-process model of sleep regulation: Process S (homeostatic) + Process C (circadian)* (verified via 10-item post-reading MCQ).
+  - **Part 02: Spielman's 3P model of insomnia: predisposing, precipitating, perpetuating**
+    - *Topics:* Spielman's 3P model of insomnia; Applied & methodological implications of spielman's 3p model of insomnia
+    - *Subtopics:* predisposing; precipitating; perpetuating
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Spielman's 3P model of insomnia: predisposing, precipitating, perpetuating* (verified via 10-item post-reading MCQ).
+  - **Part 03: CBT-I core components: sleep restriction, stimulus control, cognitive therapy**
+    - *Topics:* CBT-I core components; Applied & methodological implications of cbt-i core components
+    - *Subtopics:* sleep restriction; stimulus control; cognitive therapy
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *CBT-I core components: sleep restriction, stimulus control, cognitive therapy* (verified via 10-item post-reading MCQ).
+  - **Part 04: Sleep hygiene education as insufficient monotherapy for chronic insomnia**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Sleep hygiene education as insufficient monotherapy for chronic insomnia; Empirical evidence, operationalization, and real-world application of Sleep hygiene education as insufficient monotherapy for chronic insomnia
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sleep hygiene education as insufficient monotherapy for chronic insomnia* (verified via 10-item post-reading MCQ).
+  - **Part 05: Obstructive sleep apnea (OSA) behavioral adherence to CPAP**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Obstructive sleep apnea (OSA) behavioral adherence to CPAP; Empirical evidence, operationalization, and real-world application of Obstructive sleep apnea (OSA) behavioral adherence to CPAP
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Obstructive sleep apnea (OSA) behavioral adherence to CPAP* (verified via 10-item post-reading MCQ).
+  - **Part 06: Circadian rhythm disorders: delayed sleep phase, shift-work, jet lag**
+    - *Topics:* Circadian rhythm disorders; Applied & methodological implications of circadian rhythm disorders
+    - *Subtopics:* delayed sleep phase; shift-work; jet lag
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Circadian rhythm disorders: delayed sleep phase, shift-work, jet lag* (verified via 10-item post-reading MCQ).
+  - **Part 07: Bright light therapy, timed melatonin, and chronotherapy**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Bright light therapy, timed melatonin, and chronotherapy; Empirical evidence, operationalization, and real-world application of Bright light therapy, timed melatonin, and chronotherapy
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Bright light therapy, timed melatonin, and chronotherapy* (verified via 10-item post-reading MCQ).
+  - **Part 08: Nightmare disorder and Imagery Rehearsal Therapy (IRT)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Nightmare disorder and Imagery Rehearsal Therapy (IRT); Empirical evidence, operationalization, and real-world application of Nightmare disorder and Imagery Rehearsal Therapy (IRT)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Nightmare disorder and Imagery Rehearsal Therapy (IRT)* (verified via 10-item post-reading MCQ).
+  - **Part 09: Parasomnias, restless legs syndrome, and narcolepsy psychosocial burden**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Parasomnias, restless legs syndrome, and narcolepsy psychosocial burden; Empirical evidence, operationalization, and real-world application of Parasomnias, restless legs syndrome, and narcolepsy psychosocial burden
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Parasomnias, restless legs syndrome, and narcolepsy psychosocial burden* (verified via 10-item post-reading MCQ).
+  - **Part 10: Sleep deprivation effects on amygdala reactivity, pain, and glucose**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Sleep deprivation effects on amygdala reactivity, pain, and glucose; Empirical evidence, operationalization, and real-world application of Sleep deprivation effects on amygdala reactivity, pain, and glucose
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sleep deprivation effects on amygdala reactivity, pain, and glucose* (verified via 10-item post-reading MCQ).
+  - **Part 11: Polysomnography (PSG) vs actigraphy vs sleep diaries**
+    - *Topics:* Conceptual definition and assumptions of Polysomnography (PSG); Conceptual definition and assumptions of actigraphy; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Polysomnography (PSG); Core mechanisms of actigraphy; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Polysomnography (PSG) vs actigraphy vs sleep diaries* (verified via 10-item post-reading MCQ).
+  - **Part 12: Tapering hypnotic medications (benzodiazepines, Z-drugs) with CBT-I**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Tapering hypnotic medications (benzodiazepines, Z-drugs) with CBT-I; Empirical evidence, operationalization, and real-world application of Tapering hypnotic medications (benzodiazepines, Z-drugs) with CBT-I
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Tapering hypnotic medications (benzodiazepines, Z-drugs) with CBT-I* (verified via 10-item post-reading MCQ).
+  - **Part 13: Pediatric and adolescent sleep: school start times and screen exposure**
+    - *Topics:* Pediatric and adolescent sleep; Applied & methodological implications of pediatric and adolescent sleep
+    - *Subtopics:* school start times; screen exposure
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Pediatric and adolescent sleep: school start times and screen exposure* (verified via 10-item post-reading MCQ).
+  - **Part 14: Digital CBT-I (dCBT-I) scalability and stepped-care sleep clinics**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Digital CBT-I (dCBT-I) scalability and stepped-care sleep clinics; Empirical evidence, operationalization, and real-world application of Digital CBT-I (dCBT-I) scalability and stepped-care sleep clinics
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Digital CBT-I (dCBT-I) scalability and stepped-care sleep clinics* (verified via 10-item post-reading MCQ).
+  - **Part 15: Psychophysiological assessment: HRV, skin conductance, EMG, EEG**
+    - *Topics:* Psychophysiological assessment; Applied & methodological implications of psychophysiological assessment
+    - *Subtopics:* HRV; skin conductance; EMG; EEG
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Psychophysiological assessment: HRV, skin conductance, EMG, EEG* (verified via 10-item post-reading MCQ).
+  - **Part 16: Autonomic flexibility and polyvagal critiques in health psychology**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Autonomic flexibility and polyvagal critiques in health psychology; Empirical evidence, operationalization, and real-world application of Autonomic flexibility and polyvagal critiques in health psychology
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Autonomic flexibility and polyvagal critiques in health psychology* (verified via 10-item post-reading MCQ).
+  - **Part 17: Designing behavioral sleep interventions for shift workers**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Designing behavioral sleep interventions for shift workers; Empirical evidence, operationalization, and real-world application of Designing behavioral sleep interventions for shift workers
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Designing behavioral sleep interventions for shift workers* (verified via 10-item post-reading MCQ).
+
+### Unit 19: Psychosocial Factors in Reproductive, Women's, and Men's Health
+- **Stage & Progression:** Stage 4 (Behavioral Medicine Practice, Digital Health, and Implementation — Intermediate to advanced / Advanced Knowledge)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Psychosocial Factors in Reproductive, Women's, and Men's Health* within Health Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 18 and mastery of earlier Stage 3–4 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Psychosocial Factors in Reproductive, Women's, and Men's Health* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world health psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 18 (where applicable). Feeds directly into Unit 20.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Biopsychosocial aspects of menstruation, PMDD, and perimenopause**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Biopsychosocial aspects of menstruation, PMDD, and perimenopause; Empirical evidence, operationalization, and real-world application of Biopsychosocial aspects of menstruation, PMDD, and perimenopause
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Biopsychosocial aspects of menstruation, PMDD, and perimenopause* (verified via 10-item post-reading MCQ).
+  - **Part 02: Perinatal mental health: prenatal stress and fetal programming hypotheses**
+    - *Topics:* Perinatal mental health; Applied & methodological implications of perinatal mental health
+    - *Subtopics:* prenatal stress; fetal programming hypotheses
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Perinatal mental health: prenatal stress and fetal programming hypotheses* (verified via 10-item post-reading MCQ).
+  - **Part 03: Postpartum depression, anxiety, and psychosis screening and care**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Postpartum depression, anxiety, and psychosis screening and care; Empirical evidence, operationalization, and real-world application of Postpartum depression, anxiety, and psychosis screening and care
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Postpartum depression, anxiety, and psychosis screening and care* (verified via 10-item post-reading MCQ).
+  - **Part 04: Infertility, assisted reproductive technology (ART), and treatment distress**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Infertility, assisted reproductive technology (ART), and treatment distress; Empirical evidence, operationalization, and real-world application of Infertility, assisted reproductive technology (ART), and treatment distress
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Infertility, assisted reproductive technology (ART), and treatment distress* (verified via 10-item post-reading MCQ).
+  - **Part 05: Pregnancy loss, stillbirth, and trauma-informed obstetric care**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Pregnancy loss, stillbirth, and trauma-informed obstetric care; Empirical evidence, operationalization, and real-world application of Pregnancy loss, stillbirth, and trauma-informed obstetric care
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Pregnancy loss, stillbirth, and trauma-informed obstetric care* (verified via 10-item post-reading MCQ).
+  - **Part 06: Pelvic pain, endometriosis, and biopsychosocial sexual health**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Pelvic pain, endometriosis, and biopsychosocial sexual health; Empirical evidence, operationalization, and real-world application of Pelvic pain, endometriosis, and biopsychosocial sexual health
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Pelvic pain, endometriosis, and biopsychosocial sexual health* (verified via 10-item post-reading MCQ).
+  - **Part 07: Men's health paradox: lower healthcare utilization and higher premature mortality**
+    - *Topics:* Men's health paradox; Applied & methodological implications of men's health paradox
+    - *Subtopics:* lower healthcare utilization; higher premature mortality
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Men's health paradox: lower healthcare utilization and higher premature mortality* (verified via 10-item post-reading MCQ).
+  - **Part 08: Masculinity norms, help-seeking stigma, and cardiac/mental screening**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Masculinity norms, help-seeking stigma, and cardiac/mental screening; Empirical evidence, operationalization, and real-world application of Masculinity norms, help-seeking stigma, and cardiac/mental screening
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Masculinity norms, help-seeking stigma, and cardiac/mental screening* (verified via 10-item post-reading MCQ).
+  - **Part 09: Prostate cancer survivorship: erectile dysfunction, incontinence, identity**
+    - *Topics:* Prostate cancer survivorship; Applied & methodological implications of prostate cancer survivorship
+    - *Subtopics:* erectile dysfunction; incontinence; identity
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Prostate cancer survivorship: erectile dysfunction, incontinence, identity* (verified via 10-item post-reading MCQ).
+  - **Part 10: Gender-affirming healthcare access and minority stress buffering**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Gender-affirming healthcare access and minority stress buffering; Empirical evidence, operationalization, and real-world application of Gender-affirming healthcare access and minority stress buffering
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Gender-affirming healthcare access and minority stress buffering* (verified via 10-item post-reading MCQ).
+  - **Part 11: Intimate partner violence (IPV) screening in medical settings**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Intimate partner violence (IPV) screening in medical settings; Empirical evidence, operationalization, and real-world application of Intimate partner violence (IPV) screening in medical settings
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Intimate partner violence (IPV) screening in medical settings* (verified via 10-item post-reading MCQ).
+  - **Part 12: Breastfeeding psychology: self-efficacy, workplace barriers, mental health**
+    - *Topics:* Breastfeeding psychology; Applied & methodological implications of breastfeeding psychology
+    - *Subtopics:* self-efficacy; workplace barriers; mental health
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Breastfeeding psychology: self-efficacy, workplace barriers, mental health* (verified via 10-item post-reading MCQ).
+  - **Part 13: Contraceptive decision-making and reproductive autonomy**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Contraceptive decision-making and reproductive autonomy; Empirical evidence, operationalization, and real-world application of Contraceptive decision-making and reproductive autonomy
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Contraceptive decision-making and reproductive autonomy* (verified via 10-item post-reading MCQ).
+  - **Part 14: Sex differences in pain sensitivity, immune autoimmunity, and drug metabolism**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Sex differences in pain sensitivity, immune autoimmunity, and drug metabolism; Empirical evidence, operationalization, and real-world application of Sex differences in pain sensitivity, immune autoimmunity, and drug metabolism
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sex differences in pain sensitivity, immune autoimmunity, and drug metabolism* (verified via 10-item post-reading MCQ).
+  - **Part 15: Intersectional health disparities in maternal mortality**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Intersectional health disparities in maternal mortality; Empirical evidence, operationalization, and real-world application of Intersectional health disparities in maternal mortality
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Intersectional health disparities in maternal mortality* (verified via 10-item post-reading MCQ).
+  - **Part 16: Partner-inclusive interventions during pregnancy and chronic illness**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Partner-inclusive interventions during pregnancy and chronic illness; Empirical evidence, operationalization, and real-world application of Partner-inclusive interventions during pregnancy and chronic illness
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Partner-inclusive interventions during pregnancy and chronic illness* (verified via 10-item post-reading MCQ).
+  - **Part 17: Designing gender-responsive health promotion programs**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Designing gender-responsive health promotion programs; Empirical evidence, operationalization, and real-world application of Designing gender-responsive health promotion programs
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Designing gender-responsive health promotion programs* (verified via 10-item post-reading MCQ).
+
+### Unit 20: Health Equity, Cultural Adaptation, and Global Behavioral Medicine
+- **Stage & Progression:** Stage 4 (Behavioral Medicine Practice, Digital Health, and Implementation — Intermediate to advanced / Advanced Knowledge)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Health Equity, Cultural Adaptation, and Global Behavioral Medicine* within Health Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 19 and mastery of earlier Stage 3–4 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Health Equity, Cultural Adaptation, and Global Behavioral Medicine* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world health psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 19 (where applicable). Feeds directly into Unit 21.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Weathering hypothesis (Geronimus) and racialized allostatic load**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Weathering hypothesis (Geronimus) and racialized allostatic load; Empirical evidence, operationalization, and real-world application of Weathering hypothesis (Geronimus) and racialized allostatic load
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Weathering hypothesis (Geronimus) and racialized allostatic load* (verified via 10-item post-reading MCQ).
+  - **Part 02: Implicit clinician bias in pain management and cardiac referrals**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Implicit clinician bias in pain management and cardiac referrals; Empirical evidence, operationalization, and real-world application of Implicit clinician bias in pain management and cardiac referrals
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Implicit clinician bias in pain management and cardiac referrals* (verified via 10-item post-reading MCQ).
+  - **Part 03: Minority Stress Model (Meyer) applied to physical health outcomes**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Minority Stress Model (Meyer) applied to physical health outcomes; Empirical evidence, operationalization, and real-world application of Minority Stress Model (Meyer) applied to physical health outcomes
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Minority Stress Model (Meyer) applied to physical health outcomes* (verified via 10-item post-reading MCQ).
+  - **Part 04: Historical trauma and intergenerational metabolic/stress effects**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Historical trauma and intergenerational metabolic/stress effects; Empirical evidence, operationalization, and real-world application of Historical trauma and intergenerational metabolic/stress effects
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Historical trauma and intergenerational metabolic/stress effects* (verified via 10-item post-reading MCQ).
+  - **Part 05: Cultural beliefs about illness causation, fatalism, and traditional healers**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cultural beliefs about illness causation, fatalism, and traditional healers; Empirical evidence, operationalization, and real-world application of Cultural beliefs about illness causation, fatalism, and traditional healers
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cultural beliefs about illness causation, fatalism, and traditional healers* (verified via 10-item post-reading MCQ).
+  - **Part 06: Surface-structure vs deep-structure cultural adaptation of interventions**
+    - *Topics:* Conceptual definition and assumptions of Surface-structure; Conceptual definition and assumptions of deep-structure cultural adaptation of interventions; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Surface-structure; Core mechanisms of deep-structure cultural adaptation of interventions; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Surface-structure vs deep-structure cultural adaptation of interventions* (verified via 10-item post-reading MCQ).
+  - **Part 07: Community-Based Participatory Research (CBPR) principles and power sharing**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Community-Based Participatory Research (CBPR) principles and power sharing; Empirical evidence, operationalization, and real-world application of Community-Based Participatory Research (CBPR) principles and power sharing
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Community-Based Participatory Research (CBPR) principles and power sharing* (verified via 10-item post-reading MCQ).
+  - **Part 08: Language access, certified medical interpreters, and translated PROMs**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Language access, certified medical interpreters, and translated PROMs; Empirical evidence, operationalization, and real-world application of Language access, certified medical interpreters, and translated PROMs
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Language access, certified medical interpreters, and translated PROMs* (verified via 10-item post-reading MCQ).
+  - **Part 09: Immigrant health paradox and acculturation stress over time**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Immigrant health paradox and acculturation stress over time; Empirical evidence, operationalization, and real-world application of Immigrant health paradox and acculturation stress over time
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Immigrant health paradox and acculturation stress over time* (verified via 10-item post-reading MCQ).
+  - **Part 10: Rural health psychology: provider shortages and telehealth solutions**
+    - *Topics:* Rural health psychology; Applied & methodological implications of rural health psychology
+    - *Subtopics:* provider shortages; telehealth solutions
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Rural health psychology: provider shortages and telehealth solutions* (verified via 10-item post-reading MCQ).
+  - **Part 11: Climate change health psychology: heat stress, eco-anxiety, displacement**
+    - *Topics:* Climate change health psychology; Applied & methodological implications of climate change health psychology
+    - *Subtopics:* heat stress; eco-anxiety; displacement
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Climate change health psychology: heat stress, eco-anxiety, displacement* (verified via 10-item post-reading MCQ).
+  - **Part 12: Global syndemics of undernutrition, infectious disease, and NCDs**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Global syndemics of undernutrition, infectious disease, and NCDs; Empirical evidence, operationalization, and real-world application of Global syndemics of undernutrition, infectious disease, and NCDs
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Global syndemics of undernutrition, infectious disease, and NCDs* (verified via 10-item post-reading MCQ).
+  - **Part 13: Task-shifting behavioral health to lay counselors in LMICs**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Task-shifting behavioral health to lay counselors in LMICs; Empirical evidence, operationalization, and real-world application of Task-shifting behavioral health to lay counselors in LMICs
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Task-shifting behavioral health to lay counselors in LMICs* (verified via 10-item post-reading MCQ).
+  - **Part 14: Cost-effectiveness and scalability in resource-constrained health systems**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cost-effectiveness and scalability in resource-constrained health systems; Empirical evidence, operationalization, and real-world application of Cost-effectiveness and scalability in resource-constrained health systems
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cost-effectiveness and scalability in resource-constrained health systems* (verified via 10-item post-reading MCQ).
+  - **Part 15: Measuring structural racism and neighborhood deprivation indices**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Measuring structural racism and neighborhood deprivation indices; Empirical evidence, operationalization, and real-world application of Measuring structural racism and neighborhood deprivation indices
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Measuring structural racism and neighborhood deprivation indices* (verified via 10-item post-reading MCQ).
+  - **Part 16: Advocacy roles for health psychologists in health policy**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Advocacy roles for health psychologists in health policy; Empirical evidence, operationalization, and real-world application of Advocacy roles for health psychologists in health policy
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Advocacy roles for health psychologists in health policy* (verified via 10-item post-reading MCQ).
+  - **Part 17: Ethical global partnerships avoiding 'parachute research'**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ethical global partnerships avoiding 'parachute research'; Empirical evidence, operationalization, and real-world application of Ethical global partnerships avoiding 'parachute research'
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ethical global partnerships avoiding 'parachute research'* (verified via 10-item post-reading MCQ).
+
+### Unit 21: Translational Psychoneuroimmunology and Biological Aging
+- **Stage & Progression:** Stage 5 (Advanced Research Synthesis, PNI Mechanisms, and Implementation Science — Advanced / Critical Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Translational Psychoneuroimmunology and Biological Aging* within Health Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 20 and mastery of earlier Stage 4–5 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Translational Psychoneuroimmunology and Biological Aging* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world health psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 20 (where applicable). Feeds directly into Unit 22.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Bidirectional neuroimmune signaling: blood-brain barrier and vagal afferents**
+    - *Topics:* Bidirectional neuroimmune signaling; Applied & methodological implications of bidirectional neuroimmune signaling
+    - *Subtopics:* blood-brain barrier; vagal afferents
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Bidirectional neuroimmune signaling: blood-brain barrier and vagal afferents* (verified via 10-item post-reading MCQ).
+  - **Part 02: Social Signal Transduction Theory of Depression (Slavich & Irwin)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Social Signal Transduction Theory of Depression (Slavich & Irwin); Empirical evidence, operationalization, and real-world application of Social Signal Transduction Theory of Depression (Slavich & Irwin)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Social Signal Transduction Theory of Depression (Slavich & Irwin)* (verified via 10-item post-reading MCQ).
+  - **Part 03: Conserved Transcriptional Response to Adversity (CTRA) gene expression**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Conserved Transcriptional Response to Adversity (CTRA) gene expression; Empirical evidence, operationalization, and real-world application of Conserved Transcriptional Response to Adversity (CTRA) gene expression
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Conserved Transcriptional Response to Adversity (CTRA) gene expression* (verified via 10-item post-reading MCQ).
+  - **Part 04: Pro-inflammatory vs antiviral gene programs under chronic threat**
+    - *Topics:* Conceptual definition and assumptions of Pro-inflammatory; Conceptual definition and assumptions of antiviral gene programs under chronic threat; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Pro-inflammatory; Core mechanisms of antiviral gene programs under chronic threat; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Pro-inflammatory vs antiviral gene programs under chronic threat* (verified via 10-item post-reading MCQ).
+  - **Part 05: Epigenetic clocks (Horvath, GrimAge) and accelerated biological aging**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Epigenetic clocks (Horvath, GrimAge) and accelerated biological aging; Empirical evidence, operationalization, and real-world application of Epigenetic clocks (Horvath, GrimAge) and accelerated biological aging
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Epigenetic clocks (Horvath, GrimAge) and accelerated biological aging* (verified via 10-item post-reading MCQ).
+  - **Part 06: Telomere length dynamics, telomerase, and lifestyle buffering**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Telomere length dynamics, telomerase, and lifestyle buffering; Empirical evidence, operationalization, and real-world application of Telomere length dynamics, telomerase, and lifestyle buffering
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Telomere length dynamics, telomerase, and lifestyle buffering* (verified via 10-item post-reading MCQ).
+  - **Part 07: Early-life adversity (ACEs) and life-course inflammatory sensitization**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Early-life adversity (ACEs) and life-course inflammatory sensitization; Empirical evidence, operationalization, and real-world application of Early-life adversity (ACEs) and life-course inflammatory sensitization
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Early-life adversity (ACEs) and life-course inflammatory sensitization* (verified via 10-item post-reading MCQ).
+  - **Part 08: Neuroinflammation, microglial activation, and chronic pain/fatigue**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Neuroinflammation, microglial activation, and chronic pain/fatigue; Empirical evidence, operationalization, and real-world application of Neuroinflammation, microglial activation, and chronic pain/fatigue
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Neuroinflammation, microglial activation, and chronic pain/fatigue* (verified via 10-item post-reading MCQ).
+  - **Part 09: Gut-brain-microbiome trials (psychobiotics) critical evaluation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Gut-brain-microbiome trials (psychobiotics) critical evaluation; Empirical evidence, operationalization, and real-world application of Gut-brain-microbiome trials (psychobiotics) critical evaluation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Gut-brain-microbiome trials (psychobiotics) critical evaluation* (verified via 10-item post-reading MCQ).
+  - **Part 10: Salivary, blood, and hair biomarker collection and assay confounders**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Salivary, blood, and hair biomarker collection and assay confounders; Empirical evidence, operationalization, and real-world application of Salivary, blood, and hair biomarker collection and assay confounders
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Salivary, blood, and hair biomarker collection and assay confounders* (verified via 10-item post-reading MCQ).
+  - **Part 11: Controlling BMI, smoking, time of day, and medications in PNI models**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Controlling BMI, smoking, time of day, and medications in PNI models; Empirical evidence, operationalization, and real-world application of Controlling BMI, smoking, time of day, and medications in PNI models
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Controlling BMI, smoking, time of day, and medications in PNI models* (verified via 10-item post-reading MCQ).
+  - **Part 12: Anti-inflammatory effects of CBT, mindfulness, and aerobic exercise**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Anti-inflammatory effects of CBT, mindfulness, and aerobic exercise; Empirical evidence, operationalization, and real-world application of Anti-inflammatory effects of CBT, mindfulness, and aerobic exercise
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Anti-inflammatory effects of CBT, mindfulness, and aerobic exercise* (verified via 10-item post-reading MCQ).
+  - **Part 13: Vaccine immunogenicity as an in vivo model of stress-immune modulation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Vaccine immunogenicity as an in vivo model of stress-immune modulation; Empirical evidence, operationalization, and real-world application of Vaccine immunogenicity as an in vivo model of stress-immune modulation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Vaccine immunogenicity as an in vivo model of stress-immune modulation* (verified via 10-item post-reading MCQ).
+  - **Part 14: Methodological pitfalls in small-sample biomarker studies**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Methodological pitfalls in small-sample biomarker studies; Empirical evidence, operationalization, and real-world application of Methodological pitfalls in small-sample biomarker studies
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Methodological pitfalls in small-sample biomarker studies* (verified via 10-item post-reading MCQ).
+  - **Part 15: Multiplex cytokine panels and multiple-comparison corrections**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Multiplex cytokine panels and multiple-comparison corrections; Empirical evidence, operationalization, and real-world application of Multiplex cytokine panels and multiple-comparison corrections
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Multiplex cytokine panels and multiple-comparison corrections* (verified via 10-item post-reading MCQ).
+  - **Part 16: Integrative multi-omics in behavioral medicine research**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Integrative multi-omics in behavioral medicine research; Empirical evidence, operationalization, and real-world application of Integrative multi-omics in behavioral medicine research
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Integrative multi-omics in behavioral medicine research* (verified via 10-item post-reading MCQ).
+  - **Part 17: Translating PNI mechanisms into clinical risk stratification**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Translating PNI mechanisms into clinical risk stratification; Empirical evidence, operationalization, and real-world application of Translating PNI mechanisms into clinical risk stratification
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Translating PNI mechanisms into clinical risk stratification* (verified via 10-item post-reading MCQ).
+
+### Unit 22: Implementation Science and Dissemination in Healthcare
+- **Stage & Progression:** Stage 5 (Advanced Research Synthesis, PNI Mechanisms, and Implementation Science — Advanced / Critical Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Implementation Science and Dissemination in Healthcare* within Health Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 21 and mastery of earlier Stage 4–5 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Implementation Science and Dissemination in Healthcare* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world health psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 21 (where applicable). Feeds directly into Unit 23.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Efficacy-effectiveness gap and 17-year research-to-practice lag**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Efficacy-effectiveness gap and 17-year research-to-practice lag; Empirical evidence, operationalization, and real-world application of Efficacy-effectiveness gap and 17-year research-to-practice lag
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Efficacy-effectiveness gap and 17-year research-to-practice lag* (verified via 10-item post-reading MCQ).
+  - **Part 02: Hybrid effectiveness-implementation trial designs (Type 1, 2, 3)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Hybrid effectiveness-implementation trial designs (Type 1, 2, 3); Empirical evidence, operationalization, and real-world application of Hybrid effectiveness-implementation trial designs (Type 1, 2, 3)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Hybrid effectiveness-implementation trial designs (Type 1, 2, 3)* (verified via 10-item post-reading MCQ).
+  - **Part 03: CFIR (Consolidated Framework for Implementation Research) five domains**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of CFIR (Consolidated Framework for Implementation Research) five domains; Empirical evidence, operationalization, and real-world application of CFIR (Consolidated Framework for Implementation Research) five domains
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *CFIR (Consolidated Framework for Implementation Research) five domains* (verified via 10-item post-reading MCQ).
+  - **Part 04: RE-AIM framework: Reach, Effectiveness, Adoption, Implementation, Maintenance**
+    - *Topics:* RE-AIM framework; Applied & methodological implications of re-aim framework
+    - *Subtopics:* Reach; Effectiveness; Adoption; Implementation; Maintenance
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *RE-AIM framework: Reach, Effectiveness, Adoption, Implementation, Maintenance* (verified via 10-item post-reading MCQ).
+  - **Part 05: ERIC compilation of 73 implementation strategies**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of ERIC compilation of 73 implementation strategies; Empirical evidence, operationalization, and real-world application of ERIC compilation of 73 implementation strategies
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *ERIC compilation of 73 implementation strategies* (verified via 10-item post-reading MCQ).
+  - **Part 06: Assessing organizational readiness and clinician attitudes toward EBPs**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Assessing organizational readiness and clinician attitudes toward EBPs; Empirical evidence, operationalization, and real-world application of Assessing organizational readiness and clinician attitudes toward EBPs
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Assessing organizational readiness and clinician attitudes toward EBPs* (verified via 10-item post-reading MCQ).
+  - **Part 07: Fidelity versus local adaptation ('adaptome') tension**
+    - *Topics:* Conceptual definition and assumptions of Fidelity; Conceptual definition and assumptions of local adaptation ('adaptome') tension; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Fidelity; Core mechanisms of local adaptation ('adaptome') tension; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Fidelity versus local adaptation ('adaptome') tension* (verified via 10-item post-reading MCQ).
+  - **Part 08: De-implementation of low-value medical and behavioral practices**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of De-implementation of low-value medical and behavioral practices; Empirical evidence, operationalization, and real-world application of De-implementation of low-value medical and behavioral practices
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *De-implementation of low-value medical and behavioral practices* (verified via 10-item post-reading MCQ).
+  - **Part 09: Sustainability planning beyond initial grant funding**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Sustainability planning beyond initial grant funding; Empirical evidence, operationalization, and real-world application of Sustainability planning beyond initial grant funding
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sustainability planning beyond initial grant funding* (verified via 10-item post-reading MCQ).
+  - **Part 10: Economic evaluation: cost-effectiveness (ICER) and QALYs**
+    - *Topics:* Economic evaluation; Applied & methodological implications of economic evaluation
+    - *Subtopics:* cost-effectiveness (ICER); QALYs
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Economic evaluation: cost-effectiveness (ICER) and QALYs* (verified via 10-item post-reading MCQ).
+  - **Part 11: Budget impact analysis for hospital administrators and payers**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Budget impact analysis for hospital administrators and payers; Empirical evidence, operationalization, and real-world application of Budget impact analysis for hospital administrators and payers
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Budget impact analysis for hospital administrators and payers* (verified via 10-item post-reading MCQ).
+  - **Part 12: Pragmatic clinical trials (PRECIS-2) in real-world health systems**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Pragmatic clinical trials (PRECIS-2) in real-world health systems; Empirical evidence, operationalization, and real-world application of Pragmatic clinical trials (PRECIS-2) in real-world health systems
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Pragmatic clinical trials (PRECIS-2) in real-world health systems* (verified via 10-item post-reading MCQ).
+  - **Part 13: Learning Health Systems (LHS) continuous data-to-care loops**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Learning Health Systems (LHS) continuous data-to-care loops; Empirical evidence, operationalization, and real-world application of Learning Health Systems (LHS) continuous data-to-care loops
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Learning Health Systems (LHS) continuous data-to-care loops* (verified via 10-item post-reading MCQ).
+  - **Part 14: Policy implementation: reimbursement codes and accreditation mandates**
+    - *Topics:* Policy implementation; Applied & methodological implications of policy implementation
+    - *Subtopics:* reimbursement codes; accreditation mandates
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Policy implementation: reimbursement codes and accreditation mandates* (verified via 10-item post-reading MCQ).
+  - **Part 15: Qualitative rapid assessment procedures in implementation studies**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Qualitative rapid assessment procedures in implementation studies; Empirical evidence, operationalization, and real-world application of Qualitative rapid assessment procedures in implementation studies
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Qualitative rapid assessment procedures in implementation studies* (verified via 10-item post-reading MCQ).
+  - **Part 16: Addressing equity in implementation (avoiding widening disparities)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Addressing equity in implementation (avoiding widening disparities); Empirical evidence, operationalization, and real-world application of Addressing equity in implementation (avoiding widening disparities)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Addressing equity in implementation (avoiding widening disparities)* (verified via 10-item post-reading MCQ).
+  - **Part 17: Writing an NIH/NIHR implementation science grant proposal**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Writing an NIH/NIHR implementation science grant proposal; Empirical evidence, operationalization, and real-world application of Writing an NIH/NIHR implementation science grant proposal
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Writing an NIH/NIHR implementation science grant proposal* (verified via 10-item post-reading MCQ).
+
+### Unit 23: Advanced Trial Designs and Behavioral Intervention Optimization
+- **Stage & Progression:** Stage 5 (Advanced Research Synthesis, PNI Mechanisms, and Implementation Science — Advanced / Critical Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Advanced Trial Designs and Behavioral Intervention Optimization* within Health Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 22 and mastery of earlier Stage 4–5 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Advanced Trial Designs and Behavioral Intervention Optimization* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world health psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 22 (where applicable). Feeds directly into Unit 24.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Limitations of classic two-arm 'black box' RCTs**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Limitations of classic two-arm 'black box' RCTs; Empirical evidence, operationalization, and real-world application of Limitations of classic two-arm 'black box' RCTs
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Limitations of classic two-arm 'black box' RCTs* (verified via 10-item post-reading MCQ).
+  - **Part 02: Multiphase Optimization Strategy (MOST): preparation, optimization, evaluation**
+    - *Topics:* Multiphase Optimization Strategy (MOST); Applied & methodological implications of multiphase optimization strategy (most)
+    - *Subtopics:* preparation; optimization; evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Multiphase Optimization Strategy (MOST): preparation, optimization, evaluation* (verified via 10-item post-reading MCQ).
+  - **Part 03: Factorial and fractional factorial screening experiments in health**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Factorial and fractional factorial screening experiments in health; Empirical evidence, operationalization, and real-world application of Factorial and fractional factorial screening experiments in health
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Factorial and fractional factorial screening experiments in health* (verified via 10-item post-reading MCQ).
+  - **Part 04: Sequential Multiple Assignment Randomized Trials (SMART) for adaptive care**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Sequential Multiple Assignment Randomized Trials (SMART) for adaptive care; Empirical evidence, operationalization, and real-world application of Sequential Multiple Assignment Randomized Trials (SMART) for adaptive care
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sequential Multiple Assignment Randomized Trials (SMART) for adaptive care* (verified via 10-item post-reading MCQ).
+  - **Part 05: Dynamic treatment regimens (DTRs) and tailoring variables**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Dynamic treatment regimens (DTRs) and tailoring variables; Empirical evidence, operationalization, and real-world application of Dynamic treatment regimens (DTRs) and tailoring variables
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Dynamic treatment regimens (DTRs) and tailoring variables* (verified via 10-item post-reading MCQ).
+  - **Part 06: Stepped-wedge cluster randomized trials in hospital rollouts**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Stepped-wedge cluster randomized trials in hospital rollouts; Empirical evidence, operationalization, and real-world application of Stepped-wedge cluster randomized trials in hospital rollouts
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Stepped-wedge cluster randomized trials in hospital rollouts* (verified via 10-item post-reading MCQ).
+  - **Part 07: N-of-1 randomized trials for personalized behavioral medicine**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of N-of-1 randomized trials for personalized behavioral medicine; Empirical evidence, operationalization, and real-world application of N-of-1 randomized trials for personalized behavioral medicine
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *N-of-1 randomized trials for personalized behavioral medicine* (verified via 10-item post-reading MCQ).
+  - **Part 08: Attention-control and active-control design challenges in behavioral RCTs**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Attention-control and active-control design challenges in behavioral RCTs; Empirical evidence, operationalization, and real-world application of Attention-control and active-control design challenges in behavioral RCTs
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Attention-control and active-control design challenges in behavioral RCTs* (verified via 10-item post-reading MCQ).
+  - **Part 09: Blinding patients and assessors in behavioral trials**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Blinding patients and assessors in behavioral trials; Empirical evidence, operationalization, and real-world application of Blinding patients and assessors in behavioral trials
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Blinding patients and assessors in behavioral trials* (verified via 10-item post-reading MCQ).
+  - **Part 10: Intention-to-treat (ITT) vs per-protocol vs CACE analyses**
+    - *Topics:* Conceptual definition and assumptions of Intention-to-treat (ITT); Conceptual definition and assumptions of per-protocol; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Intention-to-treat (ITT); Core mechanisms of per-protocol; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Intention-to-treat (ITT) vs per-protocol vs CACE analyses* (verified via 10-item post-reading MCQ).
+  - **Part 11: CONSORT-SPI extensions for social and psychological interventions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of CONSORT-SPI extensions for social and psychological interventions; Empirical evidence, operationalization, and real-world application of CONSORT-SPI extensions for social and psychological interventions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *CONSORT-SPI extensions for social and psychological interventions* (verified via 10-item post-reading MCQ).
+  - **Part 12: Patient-Reported Outcomes Measurement Information System (PROMIS) CATs**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Patient-Reported Outcomes Measurement Information System (PROMIS) CATs; Empirical evidence, operationalization, and real-world application of Patient-Reported Outcomes Measurement Information System (PROMIS) CATs
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Patient-Reported Outcomes Measurement Information System (PROMIS) CATs* (verified via 10-item post-reading MCQ).
+  - **Part 13: Minimally Clinically Important Difference (MCID) vs statistical significance**
+    - *Topics:* Conceptual definition and assumptions of Minimally Clinically Important Difference (MCID); Conceptual definition and assumptions of statistical significance; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Minimally Clinically Important Difference (MCID); Core mechanisms of statistical significance; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Minimally Clinically Important Difference (MCID) vs statistical significance* (verified via 10-item post-reading MCQ).
+  - **Part 14: Harms and adverse event monitoring in behavioral/digital trials**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Harms and adverse event monitoring in behavioral/digital trials; Empirical evidence, operationalization, and real-world application of Harms and adverse event monitoring in behavioral/digital trials
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Harms and adverse event monitoring in behavioral/digital trials* (verified via 10-item post-reading MCQ).
+  - **Part 15: Data Safety Monitoring Boards (DSMBs) and stopping rules**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Data Safety Monitoring Boards (DSMBs) and stopping rules; Empirical evidence, operationalization, and real-world application of Data Safety Monitoring Boards (DSMBs) and stopping rules
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Data Safety Monitoring Boards (DSMBs) and stopping rules* (verified via 10-item post-reading MCQ).
+  - **Part 16: Evaluating mechanisms of change via longitudinal mediation in RCTs**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Evaluating mechanisms of change via longitudinal mediation in RCTs; Empirical evidence, operationalization, and real-world application of Evaluating mechanisms of change via longitudinal mediation in RCTs
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evaluating mechanisms of change via longitudinal mediation in RCTs* (verified via 10-item post-reading MCQ).
+  - **Part 17: Pre-registration on ClinicalTrials.gov and OSF**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Pre-registration on ClinicalTrials.gov and OSF; Empirical evidence, operationalization, and real-world application of Pre-registration on ClinicalTrials.gov and OSF
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Pre-registration on ClinicalTrials.gov and OSF* (verified via 10-item post-reading MCQ).
+
+### Unit 24: Behavioral Epidemiology and Lifespan Health Trajectories
+- **Stage & Progression:** Stage 5 (Advanced Research Synthesis, PNI Mechanisms, and Implementation Science — Advanced / Critical Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Behavioral Epidemiology and Lifespan Health Trajectories* within Health Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 23 and mastery of earlier Stage 4–5 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Behavioral Epidemiology and Lifespan Health Trajectories* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world health psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 23 (where applicable). Feeds directly into Unit 25.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Life-course epidemiology: critical periods, accumulation, chains of risk**
+    - *Topics:* Life-course epidemiology; Applied & methodological implications of life-course epidemiology
+    - *Subtopics:* critical periods; accumulation; chains of risk
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Life-course epidemiology: critical periods, accumulation, chains of risk* (verified via 10-item post-reading MCQ).
+  - **Part 02: Developmental origins of health and disease (DOHaD / Barker hypothesis)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Developmental origins of health and disease (DOHaD / Barker hypothesis); Empirical evidence, operationalization, and real-world application of Developmental origins of health and disease (DOHaD / Barker hypothesis)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Developmental origins of health and disease (DOHaD / Barker hypothesis)* (verified via 10-item post-reading MCQ).
+  - **Part 03: Adverse Childhood Experiences (ACEs) dose-response chronic disease links**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Adverse Childhood Experiences (ACEs) dose-response chronic disease links; Empirical evidence, operationalization, and real-world application of Adverse Childhood Experiences (ACEs) dose-response chronic disease links
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Adverse Childhood Experiences (ACEs) dose-response chronic disease links* (verified via 10-item post-reading MCQ).
+  - **Part 04: Resilience factors interrupting intergenerational health disadvantage**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Resilience factors interrupting intergenerational health disadvantage; Empirical evidence, operationalization, and real-world application of Resilience factors interrupting intergenerational health disadvantage
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Resilience factors interrupting intergenerational health disadvantage* (verified via 10-item post-reading MCQ).
+  - **Part 05: Aging, multimorbidity, polypharmacy, and cognitive-physical comorbidity**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Aging, multimorbidity, polypharmacy, and cognitive-physical comorbidity; Empirical evidence, operationalization, and real-world application of Aging, multimorbidity, polypharmacy, and cognitive-physical comorbidity
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Aging, multimorbidity, polypharmacy, and cognitive-physical comorbidity* (verified via 10-item post-reading MCQ).
+  - **Part 06: Frailty, sarcopenia, and behavioral interventions in older adults**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Frailty, sarcopenia, and behavioral interventions in older adults; Empirical evidence, operationalization, and real-world application of Frailty, sarcopenia, and behavioral interventions in older adults
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Frailty, sarcopenia, and behavioral interventions in older adults* (verified via 10-item post-reading MCQ).
+  - **Part 07: Compression of morbidity vs expansion of morbidity**
+    - *Topics:* Conceptual definition and assumptions of Compression of morbidity; Conceptual definition and assumptions of expansion of morbidity; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Compression of morbidity; Core mechanisms of expansion of morbidity; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Compression of morbidity vs expansion of morbidity* (verified via 10-item post-reading MCQ).
+  - **Part 08: Longitudinal cohorts (Framingham, Whitehall II, MIDUS, UK Biobank)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Longitudinal cohorts (Framingham, Whitehall II, MIDUS, UK Biobank); Empirical evidence, operationalization, and real-world application of Longitudinal cohorts (Framingham, Whitehall II, MIDUS, UK Biobank)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Longitudinal cohorts (Framingham, Whitehall II, MIDUS, UK Biobank)* (verified via 10-item post-reading MCQ).
+  - **Part 09: Survival bias, healthy worker effect, and collider bias in cohorts**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Survival bias, healthy worker effect, and collider bias in cohorts; Empirical evidence, operationalization, and real-world application of Survival bias, healthy worker effect, and collider bias in cohorts
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Survival bias, healthy worker effect, and collider bias in cohorts* (verified via 10-item post-reading MCQ).
+  - **Part 10: Mendelian randomization for inferring causal lifestyle-disease links**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Mendelian randomization for inferring causal lifestyle-disease links; Empirical evidence, operationalization, and real-world application of Mendelian randomization for inferring causal lifestyle-disease links
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mendelian randomization for inferring causal lifestyle-disease links* (verified via 10-item post-reading MCQ).
+  - **Part 11: Polygenic risk scores combined with behavioral risk factors**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Polygenic risk scores combined with behavioral risk factors; Empirical evidence, operationalization, and real-world application of Polygenic risk scores combined with behavioral risk factors
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Polygenic risk scores combined with behavioral risk factors* (verified via 10-item post-reading MCQ).
+  - **Part 12: Geographic Information Systems (GIS) and neighborhood health modeling**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Geographic Information Systems (GIS) and neighborhood health modeling; Empirical evidence, operationalization, and real-world application of Geographic Information Systems (GIS) and neighborhood health modeling
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Geographic Information Systems (GIS) and neighborhood health modeling* (verified via 10-item post-reading MCQ).
+  - **Part 13: Time-varying confounding and marginal structural models**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Time-varying confounding and marginal structural models; Empirical evidence, operationalization, and real-world application of Time-varying confounding and marginal structural models
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Time-varying confounding and marginal structural models* (verified via 10-item post-reading MCQ).
+  - **Part 14: Dyadic longitudinal modeling (APIM) in spousal health concordance**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Dyadic longitudinal modeling (APIM) in spousal health concordance; Empirical evidence, operationalization, and real-world application of Dyadic longitudinal modeling (APIM) in spousal health concordance
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Dyadic longitudinal modeling (APIM) in spousal health concordance* (verified via 10-item post-reading MCQ).
+  - **Part 15: Harmonizing cross-national aging and health datasets**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Harmonizing cross-national aging and health datasets; Empirical evidence, operationalization, and real-world application of Harmonizing cross-national aging and health datasets
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Harmonizing cross-national aging and health datasets* (verified via 10-item post-reading MCQ).
+  - **Part 16: Translating observational epidemiology into target trial emulation**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Translating observational epidemiology into target trial emulation; Empirical evidence, operationalization, and real-world application of Translating observational epidemiology into target trial emulation
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Translating observational epidemiology into target trial emulation* (verified via 10-item post-reading MCQ).
+  - **Part 17: Communicating nuanced epidemiological risk to media and public**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Communicating nuanced epidemiological risk to media and public; Empirical evidence, operationalization, and real-world application of Communicating nuanced epidemiological risk to media and public
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Communicating nuanced epidemiological risk to media and public* (verified via 10-item post-reading MCQ).
+
+### Unit 25: Ethics, Policy, and Leadership in Health Psychology
+- **Stage & Progression:** Stage 5 (Advanced Research Synthesis, PNI Mechanisms, and Implementation Science — Advanced / Critical Understanding)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Ethics, Policy, and Leadership in Health Psychology* within Health Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 24 and mastery of earlier Stage 4–5 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Ethics, Policy, and Leadership in Health Psychology* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world health psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 24 (where applicable). Feeds directly into Unit 26.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Ethical tensions in genetic, biomarker, and predictive risk disclosure**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Ethical tensions in genetic, biomarker, and predictive risk disclosure; Empirical evidence, operationalization, and real-world application of Ethical tensions in genetic, biomarker, and predictive risk disclosure
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Ethical tensions in genetic, biomarker, and predictive risk disclosure* (verified via 10-item post-reading MCQ).
+  - **Part 02: Paternalism vs autonomy in public health nudges and mandates**
+    - *Topics:* Conceptual definition and assumptions of Paternalism; Conceptual definition and assumptions of autonomy in public health nudges and mandates; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Paternalism; Core mechanisms of autonomy in public health nudges and mandates; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Paternalism vs autonomy in public health nudges and mandates* (verified via 10-item post-reading MCQ).
+  - **Part 03: Stigma-free framing of behavioral risk without blaming patients**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Stigma-free framing of behavioral risk without blaming patients; Empirical evidence, operationalization, and real-world application of Stigma-free framing of behavioral risk without blaming patients
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Stigma-free framing of behavioral risk without blaming patients* (verified via 10-item post-reading MCQ).
+  - **Part 04: Conflicts of interest with pharma, food, and digital health industry**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Conflicts of interest with pharma, food, and digital health industry; Empirical evidence, operationalization, and real-world application of Conflicts of interest with pharma, food, and digital health industry
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Conflicts of interest with pharma, food, and digital health industry* (verified via 10-item post-reading MCQ).
+  - **Part 05: Informed consent in emergency, ICU, and cognitively impaired populations**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Informed consent in emergency, ICU, and cognitively impaired populations; Empirical evidence, operationalization, and real-world application of Informed consent in emergency, ICU, and cognitively impaired populations
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Informed consent in emergency, ICU, and cognitively impaired populations* (verified via 10-item post-reading MCQ).
+  - **Part 06: Data sovereignty and Indigenous health research ethics**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Data sovereignty and Indigenous health research ethics; Empirical evidence, operationalization, and real-world application of Data sovereignty and Indigenous health research ethics
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Data sovereignty and Indigenous health research ethics* (verified via 10-item post-reading MCQ).
+  - **Part 07: Algorithmic bias in clinical risk scores and insurance pricing**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Algorithmic bias in clinical risk scores and insurance pricing; Empirical evidence, operationalization, and real-world application of Algorithmic bias in clinical risk scores and insurance pricing
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Algorithmic bias in clinical risk scores and insurance pricing* (verified via 10-item post-reading MCQ).
+  - **Part 08: Advocating for parity in mental-physical healthcare reimbursement**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Advocating for parity in mental-physical healthcare reimbursement; Empirical evidence, operationalization, and real-world application of Advocating for parity in mental-physical healthcare reimbursement
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Advocating for parity in mental-physical healthcare reimbursement* (verified via 10-item post-reading MCQ).
+  - **Part 09: Leading interdisciplinary hospital committees and ethics boards**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Leading interdisciplinary hospital committees and ethics boards; Empirical evidence, operationalization, and real-world application of Leading interdisciplinary hospital committees and ethics boards
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Leading interdisciplinary hospital committees and ethics boards* (verified via 10-item post-reading MCQ).
+  - **Part 10: Expert testimony and health policy consulting for ministries/legislatures**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Expert testimony and health policy consulting for ministries/legislatures; Empirical evidence, operationalization, and real-world application of Expert testimony and health policy consulting for ministries/legislatures
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Expert testimony and health policy consulting for ministries/legislatures* (verified via 10-item post-reading MCQ).
+  - **Part 11: Supervising trainees in medical settings and managing vicarious trauma**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Supervising trainees in medical settings and managing vicarious trauma; Empirical evidence, operationalization, and real-world application of Supervising trainees in medical settings and managing vicarious trauma
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Supervising trainees in medical settings and managing vicarious trauma* (verified via 10-item post-reading MCQ).
+  - **Part 12: Credentialing and board certification (ABPP Clinical Health Psychology)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Credentialing and board certification (ABPP Clinical Health Psychology); Empirical evidence, operationalization, and real-world application of Credentialing and board certification (ABPP Clinical Health Psychology)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Credentialing and board certification (ABPP Clinical Health Psychology)* (verified via 10-item post-reading MCQ).
+  - **Part 13: Crisis communication during pandemics and public health emergencies**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Crisis communication during pandemics and public health emergencies; Empirical evidence, operationalization, and real-world application of Crisis communication during pandemics and public health emergencies
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Crisis communication during pandemics and public health emergencies* (verified via 10-item post-reading MCQ).
+  - **Part 14: Balancing individual clinical care with population health mandates**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Balancing individual clinical care with population health mandates; Empirical evidence, operationalization, and real-world application of Balancing individual clinical care with population health mandates
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Balancing individual clinical care with population health mandates* (verified via 10-item post-reading MCQ).
+  - **Part 15: Addressing commercial determinants of health (tobacco, alcohol, ultra-processed)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Addressing commercial determinants of health (tobacco, alcohol, ultra-processed); Empirical evidence, operationalization, and real-world application of Addressing commercial determinants of health (tobacco, alcohol, ultra-processed)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Addressing commercial determinants of health (tobacco, alcohol, ultra-processed)* (verified via 10-item post-reading MCQ).
+  - **Part 16: Mentoring diverse scholars into behavioral medicine leadership**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Mentoring diverse scholars into behavioral medicine leadership; Empirical evidence, operationalization, and real-world application of Mentoring diverse scholars into behavioral medicine leadership
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mentoring diverse scholars into behavioral medicine leadership* (verified via 10-item post-reading MCQ).
+  - **Part 17: Vision for planetary health and sustainable healthcare systems**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Vision for planetary health and sustainable healthcare systems; Empirical evidence, operationalization, and real-world application of Vision for planetary health and sustainable healthcare systems
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Vision for planetary health and sustainable healthcare systems* (verified via 10-item post-reading MCQ).
+
+### Unit 26: Complex Comorbidities and Precision Behavioral Medicine
+- **Stage & Progression:** Stage 6 (Clinical Health Mastery, Grant Architecture, and Systems Leadership — Expert development / Independent Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Complex Comorbidities and Precision Behavioral Medicine* within Health Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 25 and mastery of earlier Stage 5–6 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Complex Comorbidities and Precision Behavioral Medicine* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world health psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 25 (where applicable). Feeds directly into Unit 27.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Formulating multi-system biopsychosocial case conceptualizations**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Formulating multi-system biopsychosocial case conceptualizations; Empirical evidence, operationalization, and real-world application of Formulating multi-system biopsychosocial case conceptualizations
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Formulating multi-system biopsychosocial case conceptualizations* (verified via 10-item post-reading MCQ).
+  - **Part 02: Managing overlapping chronic pain, insomnia, obesity, and depression**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Managing overlapping chronic pain, insomnia, obesity, and depression; Empirical evidence, operationalization, and real-world application of Managing overlapping chronic pain, insomnia, obesity, and depression
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Managing overlapping chronic pain, insomnia, obesity, and depression* (verified via 10-item post-reading MCQ).
+  - **Part 03: Pharmacotherapy-psychotherapy interactions in medically complex patients**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Pharmacotherapy-psychotherapy interactions in medically complex patients; Empirical evidence, operationalization, and real-world application of Pharmacotherapy-psychotherapy interactions in medically complex patients
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Pharmacotherapy-psychotherapy interactions in medically complex patients* (verified via 10-item post-reading MCQ).
+  - **Part 04: Polypharmacy, anticholinergic burden, and behavioral side effects**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Polypharmacy, anticholinergic burden, and behavioral side effects; Empirical evidence, operationalization, and real-world application of Polypharmacy, anticholinergic burden, and behavioral side effects
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Polypharmacy, anticholinergic burden, and behavioral side effects* (verified via 10-item post-reading MCQ).
+  - **Part 05: Personalizing interventions via N-of-1 trials and baseline phenotyping**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Personalizing interventions via N-of-1 trials and baseline phenotyping; Empirical evidence, operationalization, and real-world application of Personalizing interventions via N-of-1 trials and baseline phenotyping
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Personalizing interventions via N-of-1 trials and baseline phenotyping* (verified via 10-item post-reading MCQ).
+  - **Part 06: Integrating CGM, actigraphy, and EMA data into clinical feedback**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Integrating CGM, actigraphy, and EMA data into clinical feedback; Empirical evidence, operationalization, and real-world application of Integrating CGM, actigraphy, and EMA data into clinical feedback
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Integrating CGM, actigraphy, and EMA data into clinical feedback* (verified via 10-item post-reading MCQ).
+  - **Part 07: Stepped-care algorithms in large health systems**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Stepped-care algorithms in large health systems; Empirical evidence, operationalization, and real-world application of Stepped-care algorithms in large health systems
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Stepped-care algorithms in large health systems* (verified via 10-item post-reading MCQ).
+  - **Part 08: Addressing severe health anxiety vs genuine somatic symptom progression**
+    - *Topics:* Conceptual definition and assumptions of Addressing severe health anxiety; Conceptual definition and assumptions of genuine somatic symptom progression; Empirical comparison, trade-offs, and decision rules
+    - *Subtopics:* Core mechanisms of Addressing severe health anxiety; Core mechanisms of genuine somatic symptom progression; Criteria for selecting or integrating both approaches
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Addressing severe health anxiety vs genuine somatic symptom progression* (verified via 10-item post-reading MCQ).
+  - **Part 09: Coordinating care across oncology, cardiology, psychiatry, and primary care**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Coordinating care across oncology, cardiology, psychiatry, and primary care; Empirical evidence, operationalization, and real-world application of Coordinating care across oncology, cardiology, psychiatry, and primary care
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Coordinating care across oncology, cardiology, psychiatry, and primary care* (verified via 10-item post-reading MCQ).
+  - **Part 10: Managing ethical dilemmas in non-adherent transplant or dialysis patients**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Managing ethical dilemmas in non-adherent transplant or dialysis patients; Empirical evidence, operationalization, and real-world application of Managing ethical dilemmas in non-adherent transplant or dialysis patients
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Managing ethical dilemmas in non-adherent transplant or dialysis patients* (verified via 10-item post-reading MCQ).
+  - **Part 11: Cultural and spiritual tailoring of advanced illness care**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Cultural and spiritual tailoring of advanced illness care; Empirical evidence, operationalization, and real-world application of Cultural and spiritual tailoring of advanced illness care
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Cultural and spiritual tailoring of advanced illness care* (verified via 10-item post-reading MCQ).
+  - **Part 12: High-risk behavioral crisis management in medical outpatient clinics**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of High-risk behavioral crisis management in medical outpatient clinics; Empirical evidence, operationalization, and real-world application of High-risk behavioral crisis management in medical outpatient clinics
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *High-risk behavioral crisis management in medical outpatient clinics* (verified via 10-item post-reading MCQ).
+  - **Part 13: Evaluating treatment non-response and pivoting modalities**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Evaluating treatment non-response and pivoting modalities; Empirical evidence, operationalization, and real-world application of Evaluating treatment non-response and pivoting modalities
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evaluating treatment non-response and pivoting modalities* (verified via 10-item post-reading MCQ).
+  - **Part 14: Measuring long-term functional, biological, and QOL outcomes**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Measuring long-term functional, biological, and QOL outcomes; Empirical evidence, operationalization, and real-world application of Measuring long-term functional, biological, and QOL outcomes
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Measuring long-term functional, biological, and QOL outcomes* (verified via 10-item post-reading MCQ).
+  - **Part 15: Supervising interdisciplinary trainees on complex medical cases**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Supervising interdisciplinary trainees on complex medical cases; Empirical evidence, operationalization, and real-world application of Supervising interdisciplinary trainees on complex medical cases
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Supervising interdisciplinary trainees on complex medical cases* (verified via 10-item post-reading MCQ).
+  - **Part 16: Writing authoritative consultation reports for specialist physicians**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Writing authoritative consultation reports for specialist physicians; Empirical evidence, operationalization, and real-world application of Writing authoritative consultation reports for specialist physicians
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Writing authoritative consultation reports for specialist physicians* (verified via 10-item post-reading MCQ).
+  - **Part 17: Capstone complex medical-behavioral case defense**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Capstone complex medical-behavioral case defense; Empirical evidence, operationalization, and real-world application of Capstone complex medical-behavioral case defense
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Capstone complex medical-behavioral case defense* (verified via 10-item post-reading MCQ).
+
+### Unit 27: Designing & Funding Multi-Site Behavioral Medicine Trials
+- **Stage & Progression:** Stage 6 (Clinical Health Mastery, Grant Architecture, and Systems Leadership — Expert development / Independent Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Designing & Funding Multi-Site Behavioral Medicine Trials* within Health Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 26 and mastery of earlier Stage 5–6 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Designing & Funding Multi-Site Behavioral Medicine Trials* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world health psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 26 (where applicable). Feeds directly into Unit 28.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Structuring compelling NIH R01/R34 or equivalent clinical trial proposals**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Structuring compelling NIH R01/R34 or equivalent clinical trial proposals; Empirical evidence, operationalization, and real-world application of Structuring compelling NIH R01/R34 or equivalent clinical trial proposals
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Structuring compelling NIH R01/R34 or equivalent clinical trial proposals* (verified via 10-item post-reading MCQ).
+  - **Part 02: Crafting Specific Aims linking mechanistic targets to clinical endpoints**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Crafting Specific Aims linking mechanistic targets to clinical endpoints; Empirical evidence, operationalization, and real-world application of Crafting Specific Aims linking mechanistic targets to clinical endpoints
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Crafting Specific Aims linking mechanistic targets to clinical endpoints* (verified via 10-item post-reading MCQ).
+  - **Part 03: Selecting primary, secondary, and mechanistic biomarker outcomes**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Selecting primary, secondary, and mechanistic biomarker outcomes; Empirical evidence, operationalization, and real-world application of Selecting primary, secondary, and mechanistic biomarker outcomes
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Selecting primary, secondary, and mechanistic biomarker outcomes* (verified via 10-item post-reading MCQ).
+  - **Part 04: Powering cluster-randomized, SMART, and hybrid implementation trials**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Powering cluster-randomized, SMART, and hybrid implementation trials; Empirical evidence, operationalization, and real-world application of Powering cluster-randomized, SMART, and hybrid implementation trials
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Powering cluster-randomized, SMART, and hybrid implementation trials* (verified via 10-item post-reading MCQ).
+  - **Part 05: Designing reproducible intervention manuals and fidelity checklists**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Designing reproducible intervention manuals and fidelity checklists; Empirical evidence, operationalization, and real-world application of Designing reproducible intervention manuals and fidelity checklists
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Designing reproducible intervention manuals and fidelity checklists* (verified via 10-item post-reading MCQ).
+  - **Part 06: Training and certifying multi-site interventionists**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Training and certifying multi-site interventionists; Empirical evidence, operationalization, and real-world application of Training and certifying multi-site interventionists
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Training and certifying multi-site interventionists* (verified via 10-item post-reading MCQ).
+  - **Part 07: Budgeting biomarkers, assay labs, community partners, and DSMB**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Budgeting biomarkers, assay labs, community partners, and DSMB; Empirical evidence, operationalization, and real-world application of Budgeting biomarkers, assay labs, community partners, and DSMB
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Budgeting biomarkers, assay labs, community partners, and DSMB* (verified via 10-item post-reading MCQ).
+  - **Part 08: Addressing sex as a biological variable (SABV) and diverse recruitment**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Addressing sex as a biological variable (SABV) and diverse recruitment; Empirical evidence, operationalization, and real-world application of Addressing sex as a biological variable (SABV) and diverse recruitment
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Addressing sex as a biological variable (SABV) and diverse recruitment* (verified via 10-item post-reading MCQ).
+  - **Part 09: Building Community Advisory Boards (CABs) from project inception**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Building Community Advisory Boards (CABs) from project inception; Empirical evidence, operationalization, and real-world application of Building Community Advisory Boards (CABs) from project inception
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Building Community Advisory Boards (CABs) from project inception* (verified via 10-item post-reading MCQ).
+  - **Part 10: Developing data-sharing and biospecimen governance plans**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Developing data-sharing and biospecimen governance plans; Empirical evidence, operationalization, and real-world application of Developing data-sharing and biospecimen governance plans
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Developing data-sharing and biospecimen governance plans* (verified via 10-item post-reading MCQ).
+  - **Part 11: Responding strategically to peer-review critiques (pink sheets)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Responding strategically to peer-review critiques (pink sheets); Empirical evidence, operationalization, and real-world application of Responding strategically to peer-review critiques (pink sheets)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Responding strategically to peer-review critiques (pink sheets)* (verified via 10-item post-reading MCQ).
+  - **Part 12: Managing multi-site regulatory approvals (single IRB, FDA IDE)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Managing multi-site regulatory approvals (single IRB, FDA IDE); Empirical evidence, operationalization, and real-world application of Managing multi-site regulatory approvals (single IRB, FDA IDE)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Managing multi-site regulatory approvals (single IRB, FDA IDE)* (verified via 10-item post-reading MCQ).
+  - **Part 13: Troubleshooting slow enrollment and site-level protocol drift**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Troubleshooting slow enrollment and site-level protocol drift; Empirical evidence, operationalization, and real-world application of Troubleshooting slow enrollment and site-level protocol drift
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Troubleshooting slow enrollment and site-level protocol drift* (verified via 10-item post-reading MCQ).
+  - **Part 14: Pre-specifying statistical analysis plans for missing medical data**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Pre-specifying statistical analysis plans for missing medical data; Empirical evidence, operationalization, and real-world application of Pre-specifying statistical analysis plans for missing medical data
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Pre-specifying statistical analysis plans for missing medical data* (verified via 10-item post-reading MCQ).
+  - **Part 15: Planning open-access dissemination and stakeholder policy briefs**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Planning open-access dissemination and stakeholder policy briefs; Empirical evidence, operationalization, and real-world application of Planning open-access dissemination and stakeholder policy briefs
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Planning open-access dissemination and stakeholder policy briefs* (verified via 10-item post-reading MCQ).
+  - **Part 16: Mentoring early-career investigators on K-awards and pilot grants**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Mentoring early-career investigators on K-awards and pilot grants; Empirical evidence, operationalization, and real-world application of Mentoring early-career investigators on K-awards and pilot grants
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mentoring early-career investigators on K-awards and pilot grants* (verified via 10-item post-reading MCQ).
+  - **Part 17: Capstone grant proposal critique and defense**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Capstone grant proposal critique and defense; Empirical evidence, operationalization, and real-world application of Capstone grant proposal critique and defense
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Capstone grant proposal critique and defense* (verified via 10-item post-reading MCQ).
+
+### Unit 28: Hospital & Health System Behavioral Architecture
+- **Stage & Progression:** Stage 6 (Clinical Health Mastery, Grant Architecture, and Systems Leadership — Expert development / Independent Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Hospital & Health System Behavioral Architecture* within Health Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 27 and mastery of earlier Stage 5–6 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Hospital & Health System Behavioral Architecture* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world health psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 27 (where applicable). Feeds directly into Unit 29.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Designing enterprise-wide Integrated Primary Care (IPC) rollouts**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Designing enterprise-wide Integrated Primary Care (IPC) rollouts; Empirical evidence, operationalization, and real-world application of Designing enterprise-wide Integrated Primary Care (IPC) rollouts
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Designing enterprise-wide Integrated Primary Care (IPC) rollouts* (verified via 10-item post-reading MCQ).
+  - **Part 02: Building EHR-embedded screening, registries, and automated referrals**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Building EHR-embedded screening, registries, and automated referrals; Empirical evidence, operationalization, and real-world application of Building EHR-embedded screening, registries, and automated referrals
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Building EHR-embedded screening, registries, and automated referrals* (verified via 10-item post-reading MCQ).
+  - **Part 03: Calculating medical cost-offset and reduced ED/readmission ROI**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Calculating medical cost-offset and reduced ED/readmission ROI; Empirical evidence, operationalization, and real-world application of Calculating medical cost-offset and reduced ED/readmission ROI
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Calculating medical cost-offset and reduced ED/readmission ROI* (verified via 10-item post-reading MCQ).
+  - **Part 04: Designing clinician well-being systems beyond individual resilience**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Designing clinician well-being systems beyond individual resilience; Empirical evidence, operationalization, and real-world application of Designing clinician well-being systems beyond individual resilience
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Designing clinician well-being systems beyond individual resilience* (verified via 10-item post-reading MCQ).
+  - **Part 05: Preventing moral injury and burnout via staffing and workflow redesign**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Preventing moral injury and burnout via staffing and workflow redesign; Empirical evidence, operationalization, and real-world application of Preventing moral injury and burnout via staffing and workflow redesign
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Preventing moral injury and burnout via staffing and workflow redesign* (verified via 10-item post-reading MCQ).
+  - **Part 06: Implementing hospital-wide trauma-informed care standards**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Implementing hospital-wide trauma-informed care standards; Empirical evidence, operationalization, and real-world application of Implementing hospital-wide trauma-informed care standards
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Implementing hospital-wide trauma-informed care standards* (verified via 10-item post-reading MCQ).
+  - **Part 07: Establishing inpatient C-L psychology and pain stewardship teams**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Establishing inpatient C-L psychology and pain stewardship teams; Empirical evidence, operationalization, and real-world application of Establishing inpatient C-L psychology and pain stewardship teams
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Establishing inpatient C-L psychology and pain stewardship teams* (verified via 10-item post-reading MCQ).
+  - **Part 08: Creating digital front doors and stepped mHealth triage**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Creating digital front doors and stepped mHealth triage; Empirical evidence, operationalization, and real-world application of Creating digital front doors and stepped mHealth triage
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Creating digital front doors and stepped mHealth triage* (verified via 10-item post-reading MCQ).
+  - **Part 09: Negotiating value-based payment models with insurers and payers**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Negotiating value-based payment models with insurers and payers; Empirical evidence, operationalization, and real-world application of Negotiating value-based payment models with insurers and payers
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Negotiating value-based payment models with insurers and payers* (verified via 10-item post-reading MCQ).
+  - **Part 10: Auditing health equity metrics across clinic access and outcomes**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Auditing health equity metrics across clinic access and outcomes; Empirical evidence, operationalization, and real-world application of Auditing health equity metrics across clinic access and outcomes
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Auditing health equity metrics across clinic access and outcomes* (verified via 10-item post-reading MCQ).
+  - **Part 11: Leading quality improvement (PDSA cycles) in medical departments**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Leading quality improvement (PDSA cycles) in medical departments; Empirical evidence, operationalization, and real-world application of Leading quality improvement (PDSA cycles) in medical departments
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Leading quality improvement (PDSA cycles) in medical departments* (verified via 10-item post-reading MCQ).
+  - **Part 12: Managing crisis response for hospital disasters and pandemics**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Managing crisis response for hospital disasters and pandemics; Empirical evidence, operationalization, and real-world application of Managing crisis response for hospital disasters and pandemics
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Managing crisis response for hospital disasters and pandemics* (verified via 10-item post-reading MCQ).
+  - **Part 13: Partnering with public health departments on regional chronic disease**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Partnering with public health departments on regional chronic disease; Empirical evidence, operationalization, and real-world application of Partnering with public health departments on regional chronic disease
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Partnering with public health departments on regional chronic disease* (verified via 10-item post-reading MCQ).
+  - **Part 14: Evaluating vendor PDTs and AI triage tools for safety and bias**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Evaluating vendor PDTs and AI triage tools for safety and bias; Empirical evidence, operationalization, and real-world application of Evaluating vendor PDTs and AI triage tools for safety and bias
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evaluating vendor PDTs and AI triage tools for safety and bias* (verified via 10-item post-reading MCQ).
+  - **Part 15: Presenting population behavioral health ROI to hospital boards**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Presenting population behavioral health ROI to hospital boards; Empirical evidence, operationalization, and real-world application of Presenting population behavioral health ROI to hospital boards
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Presenting population behavioral health ROI to hospital boards* (verified via 10-item post-reading MCQ).
+  - **Part 16: Scaling behavioral medicine into school and employer health clinics**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Scaling behavioral medicine into school and employer health clinics; Empirical evidence, operationalization, and real-world application of Scaling behavioral medicine into school and employer health clinics
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Scaling behavioral medicine into school and employer health clinics* (verified via 10-item post-reading MCQ).
+  - **Part 17: Capstone blueprint for a health system behavioral medicine service**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Capstone blueprint for a health system behavioral medicine service; Empirical evidence, operationalization, and real-world application of Capstone blueprint for a health system behavioral medicine service
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Capstone blueprint for a health system behavioral medicine service* (verified via 10-item post-reading MCQ).
+
+### Unit 29: Population Policy, Commercial Determinants, and Global Health
+- **Stage & Progression:** Stage 6 (Clinical Health Mastery, Grant Architecture, and Systems Leadership — Expert development / Independent Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Population Policy, Commercial Determinants, and Global Health* within Health Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 28 and mastery of earlier Stage 5–6 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Population Policy, Commercial Determinants, and Global Health* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world health psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 28 (where applicable). Feeds directly into Unit 30.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Analyzing commercial determinants of non-communicable diseases**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Analyzing commercial determinants of non-communicable diseases; Empirical evidence, operationalization, and real-world application of Analyzing commercial determinants of non-communicable diseases
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Analyzing commercial determinants of non-communicable diseases* (verified via 10-item post-reading MCQ).
+  - **Part 02: Designing evidence-based regulatory briefs (taxation, labeling, marketing)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Designing evidence-based regulatory briefs (taxation, labeling, marketing); Empirical evidence, operationalization, and real-world application of Designing evidence-based regulatory briefs (taxation, labeling, marketing)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Designing evidence-based regulatory briefs (taxation, labeling, marketing)* (verified via 10-item post-reading MCQ).
+  - **Part 03: Countering industry-funded doubt and misinformation campaigns**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Countering industry-funded doubt and misinformation campaigns; Empirical evidence, operationalization, and real-world application of Countering industry-funded doubt and misinformation campaigns
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Countering industry-funded doubt and misinformation campaigns* (verified via 10-item post-reading MCQ).
+  - **Part 04: Integrating behavioral science into national vaccination and screening drives**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Integrating behavioral science into national vaccination and screening drives; Empirical evidence, operationalization, and real-world application of Integrating behavioral science into national vaccination and screening drives
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Integrating behavioral science into national vaccination and screening drives* (verified via 10-item post-reading MCQ).
+  - **Part 05: Designing climate-resilient community health interventions**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Designing climate-resilient community health interventions; Empirical evidence, operationalization, and real-world application of Designing climate-resilient community health interventions
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Designing climate-resilient community health interventions* (verified via 10-item post-reading MCQ).
+  - **Part 06: Scaling task-shifted behavioral health models (e.g., Friendship Bench) globally**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Scaling task-shifted behavioral health models (e.g., Friendship Bench) globally; Empirical evidence, operationalization, and real-world application of Scaling task-shifted behavioral health models (e.g., Friendship Bench) globally
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Scaling task-shifted behavioral health models (e.g., Friendship Bench) globally* (verified via 10-item post-reading MCQ).
+  - **Part 07: Evaluating national digital health initiatives in LMICs**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Evaluating national digital health initiatives in LMICs; Empirical evidence, operationalization, and real-world application of Evaluating national digital health initiatives in LMICs
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Evaluating national digital health initiatives in LMICs* (verified via 10-item post-reading MCQ).
+  - **Part 08: Collaborating with WHO, CDC, or national ministries of health**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Collaborating with WHO, CDC, or national ministries of health; Empirical evidence, operationalization, and real-world application of Collaborating with WHO, CDC, or national ministries of health
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Collaborating with WHO, CDC, or national ministries of health* (verified via 10-item post-reading MCQ).
+  - **Part 09: Aligning urban planning, active transport, and mental/physical health**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Aligning urban planning, active transport, and mental/physical health; Empirical evidence, operationalization, and real-world application of Aligning urban planning, active transport, and mental/physical health
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Aligning urban planning, active transport, and mental/physical health* (verified via 10-item post-reading MCQ).
+  - **Part 10: Addressing syndemic poverty, food insecurity, and chronic illness**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Addressing syndemic poverty, food insecurity, and chronic illness; Empirical evidence, operationalization, and real-world application of Addressing syndemic poverty, food insecurity, and chronic illness
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Addressing syndemic poverty, food insecurity, and chronic illness* (verified via 10-item post-reading MCQ).
+  - **Part 11: Conducting rapid behavioral evidence syntheses during emerging outbreaks**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Conducting rapid behavioral evidence syntheses during emerging outbreaks; Empirical evidence, operationalization, and real-world application of Conducting rapid behavioral evidence syntheses during emerging outbreaks
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Conducting rapid behavioral evidence syntheses during emerging outbreaks* (verified via 10-item post-reading MCQ).
+  - **Part 12: Balancing civil liberties with public health mandates ethically**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Balancing civil liberties with public health mandates ethically; Empirical evidence, operationalization, and real-world application of Balancing civil liberties with public health mandates ethically
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Balancing civil liberties with public health mandates ethically* (verified via 10-item post-reading MCQ).
+  - **Part 13: Training journalists and policymakers in accurate risk communication**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Training journalists and policymakers in accurate risk communication; Empirical evidence, operationalization, and real-world application of Training journalists and policymakers in accurate risk communication
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Training journalists and policymakers in accurate risk communication* (verified via 10-item post-reading MCQ).
+  - **Part 14: Building cross-national consortia for harmonized behavioral surveillance**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Building cross-national consortia for harmonized behavioral surveillance; Empirical evidence, operationalization, and real-world application of Building cross-national consortia for harmonized behavioral surveillance
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Building cross-national consortia for harmonized behavioral surveillance* (verified via 10-item post-reading MCQ).
+  - **Part 15: Measuring macro-level equity impacts of health policies**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Measuring macro-level equity impacts of health policies; Empirical evidence, operationalization, and real-world application of Measuring macro-level equity impacts of health policies
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Measuring macro-level equity impacts of health policies* (verified via 10-item post-reading MCQ).
+  - **Part 16: Publishing high-impact policy commentaries in medical journals**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Publishing high-impact policy commentaries in medical journals; Empirical evidence, operationalization, and real-world application of Publishing high-impact policy commentaries in medical journals
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Publishing high-impact policy commentaries in medical journals* (verified via 10-item post-reading MCQ).
+  - **Part 17: Capstone population health policy intervention design**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Capstone population health policy intervention design; Empirical evidence, operationalization, and real-world application of Capstone population health policy intervention design
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Capstone population health policy intervention design* (verified via 10-item post-reading MCQ).
+
+### Unit 30: Mastery Synthesis and Future of Biopsychosocial Science
+- **Stage & Progression:** Stage 6 (Clinical Health Mastery, Grant Architecture, and Systems Leadership — Expert development / Independent Competence)
+- **Purpose & Academic Significance:** Establishes rigorous mastery of *Mastery Synthesis and Future of Biopsychosocial Science* within Health Psychology, bridging conceptual theory and empirical/applied execution.
+- **Prerequisite Knowledge:** Completion of Unit 29 and mastery of earlier Stage 5–6 concepts.
+- **Specific Learning Objectives:**
+  1. Define and differentiate all core constructs, models, and terminology across 17 sequential parts.
+  2. Apply theoretical and methodological principles of *Mastery Synthesis and Future of Biopsychosocial Science* to empirical data, clinical/applied cases, or research designs.
+  3. Critically evaluate assumptions, limitations, and competing scholarly perspectives.
+- **Expected Knowledge & Competencies:** Upon completion, learners can explain mechanisms accurately, select appropriate analytical or practical procedures, and pass ≥80% mastery checks across all 17 parts.
+- **Practical Applications & Examples:** Case/data analysis, study design critiques, and real-world health psychology problem-solving scenarios grounded in each part.
+- **Common Misconceptions & Methodological Errors:** Conflating correlation with causation, ignoring boundary conditions or cultural/contextual moderators, and misapplying constructs outside their validated scope.
+- **Connections to Other Units:** Builds on Unit 29 (where applicable). Culminates in the Stage 6 Final Competency Profile and independent capstone.
+- **Parts, Topics & Subtopics (Teaching Sequence):**
+  - **Part 01: Synthesizing molecular PNI, clinical care, digital tech, and policy**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Synthesizing molecular PNI, clinical care, digital tech, and policy; Empirical evidence, operationalization, and real-world application of Synthesizing molecular PNI, clinical care, digital tech, and policy
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Synthesizing molecular PNI, clinical care, digital tech, and policy* (verified via 10-item post-reading MCQ).
+  - **Part 02: Reconciling reductionist biomarkers with holistic lived experience**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Reconciling reductionist biomarkers with holistic lived experience; Empirical evidence, operationalization, and real-world application of Reconciling reductionist biomarkers with holistic lived experience
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Reconciling reductionist biomarkers with holistic lived experience* (verified via 10-item post-reading MCQ).
+  - **Part 03: Critically evaluating emerging longevity and biohacking claims**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Critically evaluating emerging longevity and biohacking claims; Empirical evidence, operationalization, and real-world application of Critically evaluating emerging longevity and biohacking claims
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Critically evaluating emerging longevity and biohacking claims* (verified via 10-item post-reading MCQ).
+  - **Part 04: Integrating precision genomics with modifiable behavioral pathways**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Integrating precision genomics with modifiable behavioral pathways; Empirical evidence, operationalization, and real-world application of Integrating precision genomics with modifiable behavioral pathways
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Integrating precision genomics with modifiable behavioral pathways* (verified via 10-item post-reading MCQ).
+  - **Part 05: Leading transdisciplinary teams across medicine, engineering, and data science**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Leading transdisciplinary teams across medicine, engineering, and data science; Empirical evidence, operationalization, and real-world application of Leading transdisciplinary teams across medicine, engineering, and data science
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Leading transdisciplinary teams across medicine, engineering, and data science* (verified via 10-item post-reading MCQ).
+  - **Part 06: Establishing open-science replication standards in behavioral medicine**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Establishing open-science replication standards in behavioral medicine; Empirical evidence, operationalization, and real-world application of Establishing open-science replication standards in behavioral medicine
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Establishing open-science replication standards in behavioral medicine* (verified via 10-item post-reading MCQ).
+  - **Part 07: Navigating AI-augmented diagnostics without eroding human empathy**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Navigating AI-augmented diagnostics without eroding human empathy; Empirical evidence, operationalization, and real-world application of Navigating AI-augmented diagnostics without eroding human empathy
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Navigating AI-augmented diagnostics without eroding human empathy* (verified via 10-item post-reading MCQ).
+  - **Part 08: Advancing non-pharmacological pain and sleep care as first-line standards**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Advancing non-pharmacological pain and sleep care as first-line standards; Empirical evidence, operationalization, and real-world application of Advancing non-pharmacological pain and sleep care as first-line standards
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Advancing non-pharmacological pain and sleep care as first-line standards* (verified via 10-item post-reading MCQ).
+  - **Part 09: Sustaining career vitality and intellectual curiosity in medical settings**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Sustaining career vitality and intellectual curiosity in medical settings; Empirical evidence, operationalization, and real-world application of Sustaining career vitality and intellectual curiosity in medical settings
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Sustaining career vitality and intellectual curiosity in medical settings* (verified via 10-item post-reading MCQ).
+  - **Part 10: Contributing to clinical practice guidelines (APA, USPSTF, NICE)**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Contributing to clinical practice guidelines (APA, USPSTF, NICE); Empirical evidence, operationalization, and real-world application of Contributing to clinical practice guidelines (APA, USPSTF, NICE)
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Contributing to clinical practice guidelines (APA, USPSTF, NICE)* (verified via 10-item post-reading MCQ).
+  - **Part 11: Serving as peer reviewer and editorial leader in Health Psychology**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Serving as peer reviewer and editorial leader in Health Psychology; Empirical evidence, operationalization, and real-world application of Serving as peer reviewer and editorial leader in Health Psychology
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Serving as peer reviewer and editorial leader in Health Psychology* (verified via 10-item post-reading MCQ).
+  - **Part 12: Translating complex trials into accessible public health education**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Translating complex trials into accessible public health education; Empirical evidence, operationalization, and real-world application of Translating complex trials into accessible public health education
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Translating complex trials into accessible public health education* (verified via 10-item post-reading MCQ).
+  - **Part 13: Auditing personal biases and cultural humility as a senior leader**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Auditing personal biases and cultural humility as a senior leader; Empirical evidence, operationalization, and real-world application of Auditing personal biases and cultural humility as a senior leader
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Auditing personal biases and cultural humility as a senior leader* (verified via 10-item post-reading MCQ).
+  - **Part 14: Mentoring the next generation of scientist-practitioners**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Mentoring the next generation of scientist-practitioners; Empirical evidence, operationalization, and real-world application of Mentoring the next generation of scientist-practitioners
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Mentoring the next generation of scientist-practitioners* (verified via 10-item post-reading MCQ).
+  - **Part 15: Synthesizing lessons learned from failed behavioral trials**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Synthesizing lessons learned from failed behavioral trials; Empirical evidence, operationalization, and real-world application of Synthesizing lessons learned from failed behavioral trials
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Synthesizing lessons learned from failed behavioral trials* (verified via 10-item post-reading MCQ).
+  - **Part 16: Charting a 5-year research, clinical, or policy leadership agenda**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Charting a 5-year research, clinical, or policy leadership agenda; Empirical evidence, operationalization, and real-world application of Charting a 5-year research, clinical, or policy leadership agenda
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Charting a 5-year research, clinical, or policy leadership agenda* (verified via 10-item post-reading MCQ).
+  - **Part 17: Final comprehensive Health Psychology portfolio defense**
+    - *Topics:* Core definitions, theoretical basis, and mechanisms of Final comprehensive Health Psychology portfolio defense; Empirical evidence, operationalization, and real-world application of Final comprehensive Health Psychology portfolio defense
+    - *Subtopics:* Key constructs, variables, and scholarly foundations; Methodological operationalization, limitations, and critical evaluation
+    - *Lesson Outcome:* Define, contextualize, critique, and apply *Final comprehensive Health Psychology portfolio defense* (verified via 10-item post-reading MCQ).
+
+## D. Progression Map
+1. **Stage 1 (Beginner — Foundations):** Establishes core definitions, historical evolution, scope, and foundational principles.
+2. **Stage 2 (Beginner to Intermediate — Conceptual Understanding):** Develops fluency in core theories, classifications, and explanatory models.
+3. **Stage 3 (Intermediate — Technical Competence):** Builds procedural mastery in assessment, experimental/analytical methods, and applied tools.
+4. **Stage 4 (Intermediate to Advanced — Advanced Knowledge):** Introduces specialized frameworks, complex interactions, and contemporary developments.
+5. **Stage 5 (Advanced — Critical Understanding):** Trains learners to interrogate assumptions, replication debates, ethical tensions, and competing paradigms.
+6. **Stage 6 (Expert Development — Independent Competence):** Integrates all prior stages into original research design, complex case/system architecture, and scholarly leadership.
+
+## E. Assessment Framework
+- **Per-Part Micro-Assessment:** Every part concludes with a 10-question diagnostic MCQ (recall, conceptual differentiation, scenario application, and critical thinking) with immediate feedback and spaced-revision flagging.
+- **Unit-Level Formative Checks:** Short-answer syntheses, methodological error-spotting drills, and applied case formulations.
+- **Stage-Level Summative Evaluations:** Cumulative mixed-format exams (MCQs + structured essays + data/case critique) gating progression across Beginner, Intermediate, and Advanced tiers.
+- **Capstone Independent Project (Stage 6):** Original research proposal, psychometric/statistical pipeline, or applied intervention blueprint defended against peer/expert critique.
+
+## F. Final Competency Profile
+Upon completing all 6 stages (30 units, 510 parts) of **Health Psychology**, the learner can:
+- Articulate the historical, philosophical, and empirical foundations of Health Psychology using precise academic terminology.
+- Compare and synthesize competing theoretical models without conflating levels of analysis.
+- Select, execute, and interpret appropriate research, quantitative, or applied methods while controlling bias and confounds.
+- Critically audit published literature for methodological rigor, generalizability, cultural fairness, and ethical compliance.
+- Design and defend independent scholarly, clinical, or applied projects from problem formulation through dissemination.
+
+## G. Quality Audit
+- **Foundational & Advanced Coverage:** Verified across 6 progressive stages (30 units, 510 distinct parts) with explicit Stage 1→6 scaffolding.
+- **Duplication & Sequencing Check:** All unit and part titles within the category are distinct and sequenced from foundational definitions to expert capstone synthesis.
+- **Theory-Practice Balance:** Stages 1–2 anchor theory/concepts; Stages 3–4 anchor methods/applications; Stages 5–6 anchor critique/independent execution.
+- **Limitations & Specialist Prerequisites:** Stage 5–6 quantitative, neurobiological, or clinical units assume mastery of Stage 3–4 methods and may benefit from parallel practice in Research Methodology and Psychological Statistics.
