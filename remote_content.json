@@ -1,5 +1,5 @@
 {
-  "version": "2026.12.12.12.15",
+  "version": "2026.12.12.12.32",
   "announcement": "",
   "pricing": {},
   "articles": {
@@ -8,7 +8,7 @@
       "unitTitle": "Introduction to Scientific Research",
       "tier": "Beginner",
       "source": "PL Studio OTA",
-      "savedAt": "2026-12-12T12:15:34.444Z",
+      "savedAt": "2026-12-12T12:32:00.154Z",
       "sections": [
         {
           "title": "Core Definition",
@@ -58,5 +58,5 @@
     }
   },
   "terms": [],
-  "updatedAt": "2026-12-12T12:15:34.445Z"
+  "updatedAt": "2026-12-12T12:32:00.155Z"
 }
