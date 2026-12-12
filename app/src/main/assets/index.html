@@ -4474,6 +4474,11 @@
       AI_PARTS_CACHE: 'pl_v2_ai_parts_cache',
       GROQ_API_KEY: 'pl_v2_groq_api_key',
       GROQ_PROXY_URL: 'pl_v2_groq_proxy_url',
+      REMOTE_SYNC_URL: 'pl_v2_remote_sync_url',
+      REMOTE_VERSION: 'pl_v2_remote_version',
+      REMOTE_TERMS: 'pl_v2_remote_terms',
+      REMOTE_ANNOUNCEMENT: 'pl_v2_remote_announcement',
+      SEEN_Q_IDS: 'pl_v2_seen_q_ids',
       READER_CHATS: 'pl_v2_reader_chats',
       DAILY_LIMIT: 'pl_v2_daily_read_limit',
     };
@@ -4812,7 +4817,7 @@
     }
 
     function isUnitAccessible(unitIdx) {
-      if (appState.adminAuthed) return true;
+      
       const lvl = getUnitLevel(unitIdx);
       if (lvl === 'Beginner') return true;
       const ent = getEntitlements();
@@ -4825,7 +4830,7 @@
     const FREE_DAILY_LIMIT_SEC = 600; // 10 minutes per day for free Beginner users
 
     function hasPaidSubscription() {
-      if (appState.adminAuthed) return true;
+      
       const ent = getEntitlements();
       return !!(ent.intermediate || ent.advanced || ent.complimentary);
     }
@@ -4883,63 +4888,7 @@
       try { localStorage.setItem(K.ADMIN_KEY, hash); } catch (_) {}
     }
 
-    function openAdminKeyGate() {
-      if (appState.adminAuthed) {
-        appState.tab = 'profile';
-        appState.subView = 'admin';
-        render();
-        return;
-      }
-      const hasLocalHash = !!getAdminKeyHash();
-      openModal(hasLocalHash ? 'Admin Control Key Required' : 'Owner Setup — Claim Admin Key', `
-        <p style="font-size:0.82rem;color:var(--pm-muted)">
-          ${hasLocalHash
-            ? 'Zero admin keys are embedded in this app file. Enter your private Admin Control Key (verified against your device-local SHA-256 hash).'
-            : 'Zero admin keys are shipped inside this app. Set your private Admin Control Key on this device now (stored only as a one-way SHA-256 hash on your device, never in the app file).'}
-        </p>
-        <label class="pm-label">${hasLocalHash ? 'Admin Control Key' : 'Create Your Private Admin Control Key (min 8 chars)'}</label>
-        <input id="pm-adm-key-in" type="password" class="pm-input" placeholder="${hasLocalHash ? 'Enter your private Admin Control Key...' : 'e.g., PSY-ADMIN-8X4K-9M2Q-2026'}" autocomplete="off" />
-        <div style="display:flex;align-items:center;justify-content:space-between;gap:0.5rem">
-          <button id="pm-adm-key-show" type="button" class="pm-btn pm-btn-secondary pm-btn-sm">${ico("eye")} Show</button>
-          <button id="pm-adm-key-go" type="button" class="pm-btn pm-btn-primary" style="flex:1">${hasLocalHash ? 'Verify &amp; Unlock Admin →' : 'Save Key Hash &amp; Unlock →'}</button>
-        </div>
-        <p style="font-size:0.72rem;color:var(--pm-muted)">
-          For public/student APKs, verify admin status on your backend server (Firebase Auth custom claim / Cloud Function) and disable local claim in student builds.
-        </p>
-      `, () => {
-        const inp = document.getElementById('pm-adm-key-in');
-        document.getElementById('pm-adm-key-show').addEventListener('click', () => {
-          inp.type = inp.type === 'password' ? 'text' : 'password';
-        });
-        document.getElementById('pm-adm-key-go').addEventListener('click', async () => {
-          const entered = inp.value.trim();
-          if (entered.length < 8) { showToast('Key must be at least 8 characters'); return; }
-          const enteredHash = await sha256Hex(entered);
-          const storedHash = getAdminKeyHash();
-          if (!storedHash) {
-            await setAdminControlKey(entered);
-            appState.adminAuthed = true;
-            addAuditLog('Owner Key Claimed', 'SHA-256 hash saved locally on owner device');
-            closeModal();
-            appState.tab = 'profile';
-            appState.subView = 'admin';
-            showToast('Private Admin Key claimed on this device');
-            render();
-          } else if (enteredHash === storedHash) {
-            appState.adminAuthed = true;
-            addAuditLog('Admin Unlocked', 'Verified via SHA-256 key hash');
-            closeModal();
-            appState.tab = 'profile';
-            appState.subView = 'admin';
-            showToast('Admin Control Center unlocked');
-            render();
-          } else {
-            showToast('Invalid Admin Control Key');
-          }
-        });
-      });
-    }
-
+    function openAdminKeyGate() {}
     function addAuditLog(action, detail) {
       const log = readJson(K.AUDIT_LOG, []);
       log.unshift({ id: 'aud_' + Date.now(), action, detail, timestamp: new Date().toLocaleString() });
@@ -4949,11 +4898,90 @@
     /* ======================================================================
        5. Q-BANK & RESOURCE BUILDER
        ====================================================================== */
+    
+const DEFAULT_REMOTE_SYNC_URL = 'https://raw.githubusercontent.com/Rains746/psycholexicon_andr/main/remote_content.json';
+
+    function getRemoteSyncUrl() {
+      return (localStorage.getItem(K.REMOTE_SYNC_URL) || DEFAULT_REMOTE_SYNC_URL).trim();
+    }
+
+    async function syncRemoteContent(force = false) {
+      if (readJson(K.OFFLINE_SIM, false)) {
+        if (force) showToast('Disable Offline Mode to check for updates.');
+        return false;
+      }
+      const url = getRemoteSyncUrl();
+      if (!url) return false;
+      try {
+        const ctrl = typeof AbortController !== 'undefined' ? new AbortController() : null;
+        const tId = ctrl ? setTimeout(() => ctrl.abort(), 4500) : null;
+        const resp = await fetch(`${url}${url.includes('?') ? '&' : '?'}t=${Date.now()}`, ctrl ? { signal: ctrl.signal } : undefined);
+        if (tId) clearTimeout(tId);
+        if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
+        const data = await resp.json();
+        const curVer = localStorage.getItem(K.REMOTE_VERSION) || '';
+        const newVer = String(data.version || '').trim();
+        if (!force && newVer && newVer === curVer) return false;
+
+        let changed = false;
+        if (data.articles && typeof data.articles === 'object') {
+          const cache = getAiPartsCache();
+          for (const [pid, art] of Object.entries(data.articles)) {
+            if (art && Array.isArray(art.sections) && art.sections.length) {
+              cache[pid] = {
+                partId: pid,
+                sections: art.sections,
+                source: art.source || 'Remote OTA Sync',
+                savedAt: art.savedAt || new Date().toISOString(),
+              };
+              changed = true;
+            }
+          }
+          writeJson(K.AI_PARTS_CACHE, cache);
+        }
+        if (Array.isArray(data.terms) && data.terms.length) {
+          writeJson(K.REMOTE_TERMS, data.terms);
+          window.__PL_QBANK = null;
+          changed = true;
+        }
+        if (data.pricing && typeof data.pricing === 'object' && Object.keys(data.pricing).length) {
+          const curP = getPricingConfig();
+          writeJson(K.PRICING, { ...curP, ...data.pricing });
+          changed = true;
+        }
+        if (typeof data.announcement === 'string') {
+          localStorage.setItem(K.REMOTE_ANNOUNCEMENT, data.announcement.trim());
+        }
+        if (newVer) localStorage.setItem(K.REMOTE_VERSION, newVer);
+        if (force) showToast(newVer ? `Content synced (v${newVer})` : 'Content is up to date!');
+        if (changed || force) render();
+        return true;
+      } catch (err) {
+        if (force) showToast(`Update check failed: ${err && err.message ? err.message : 'Offline'}`);
+        return false;
+      }
+    }
+
     function getQbank() {
       if (window.__PL_QBANK) return window.__PL_QBANK;
       try {
         const el = document.getElementById('qbank-data');
-        window.__PL_QBANK = el ? JSON.parse(el.textContent || '{}') : { cats: [], items: [] };
+        const base = el ? JSON.parse(el.textContent || '{}') : { cats: [], items: [] };
+        const extraTerms = readJson(K.REMOTE_TERMS, []);
+        if (Array.isArray(extraTerms) && extraTerms.length) {
+          const cats = Array.isArray(base.cats) ? [...base.cats] : [];
+          const items = Array.isArray(base.items) ? [...base.items] : [];
+          for (const t of extraTerms) {
+            if (Array.isArray(t) && t.length >= 5) {
+              let cIdx = typeof t[1] === 'number' ? t[1] : cats.indexOf(String(t[1]));
+              if (cIdx < 0) cIdx = 0;
+              items.push([t[0] || ('ota_' + items.length), cIdx, t[2] || 1, t[3], t[4], t[5] || '']);
+            }
+          }
+          window.__PL_QBANK = { cats, items };
+        } else {
+          window.__PL_QBANK = base;
+        }
       } catch (_) {
         window.__PL_QBANK = { cats: [], items: [] };
       }
@@ -5324,8 +5352,22 @@
         res.terms.forEach((t) => pool.push({ item: t, entry }));
       });
 
+      if (pool.length && pool.length < count && entries.length) {
+        const seenIds = new Set(pool.map((p) => p.item[0]));
+        const catMatches = new Set(entries.map((e) => e.cat?.qbankMatch).filter(Boolean));
+        const extraCat = allItems.filter((it) => {
+          const cName = (qb.cats || [])[it[1]];
+          return catMatches.has(cName) && !seenIds.has(it[0]);
+        }).sort(() => Math.random() - 0.5);
+        for (const t of extraCat) {
+          if (pool.length >= count) break;
+          pool.push({ item: t, entry: entries[0] });
+          seenIds.add(t[0]);
+        }
+      }
+
       if (!pool.length && allowUnrestricted) {
-        allItems.slice(0, 20).forEach((t) => {
+        allItems.forEach((t) => {
           pool.push({
             item: t,
             entry: {
@@ -5341,7 +5383,15 @@
 
       if (!pool.length) return [];
 
-      const shuffledPool = pool.slice().sort(() => Math.random() - 0.5);
+      const prevSeen = new Set(readJson(K.SEEN_Q_IDS, []));
+      let freshPool = pool.filter((p) => !prevSeen.has(p.item[0]));
+      if (freshPool.length < count) {
+        writeJson(K.SEEN_Q_IDS, []);
+        freshPool = pool.slice();
+      }
+      const shuffledPool = freshPool.sort(() => Math.random() - 0.5);
+      const nextSeen = [...prevSeen, ...shuffledPool.slice(0, count).map((p) => p.item[0])].slice(-600);
+      writeJson(K.SEEN_Q_IDS, nextSeen);
       const picked = [];
       while (picked.length < count) {
         for (let i = 0; i < shuffledPool.length && picked.length < count; i++) {
@@ -5466,10 +5516,27 @@
       if (bd) bd.remove();
     }
 
+    function releaseNativeStudyLock() {
+      appState.studyLocked = false;
+      try {
+        if (window.AndroidFocusBridge) {
+          if (typeof window.AndroidFocusBridge.setSprintLocked === 'function') {
+            window.AndroidFocusBridge.setSprintLocked(false);
+          }
+          if (typeof window.AndroidFocusBridge.unpinApp === 'function') {
+            window.AndroidFocusBridge.unpinApp();
+          }
+        }
+      } catch (_) {}
+    }
+
     function stopFocusTimer(restoreDnd) {
       if (appState.focusTimerId) {
         clearInterval(appState.focusTimerId);
         appState.focusTimerId = null;
+      }
+      if (restoreDnd) {
+        releaseNativeStudyLock();
       }
       if (restoreDnd) {
         const sl = readJson(K.STUDY_LOCK, { pin: '1234', dndConsent: false, dndPermGranted: false, pinEnabled: false });
@@ -5494,7 +5561,7 @@
             </div>
             <div class="pm-topbar-actions">
               <button id="pm-offline-pill" type="button" class="pm-icon-btn pm-hide-mobile" title="Toggle Offline Simulation"><i data-lucide="wifi" class="pm-ico"></i></button>
-              <button id="pm-admin-pill" type="button" class="pm-icon-btn pm-hide-mobile" title="Admin Dashboard"><i data-lucide="shield-check" class="pm-ico"></i></button>
+              
               <span id="pm-top-xp" class="pm-xp-pill"><i data-lucide="zap" class="pm-ico"></i> 0 XP</span>
               <button id="pm-theme-btn" type="button" class="pm-icon-btn" title="Cycle Theme"><i data-lucide="monitor" class="pm-ico"></i></button>
             </div>
@@ -5531,10 +5598,7 @@
           render();
         });
 
-        document.getElementById('pm-admin-pill').addEventListener('click', () => {
-          if (appState.studyLocked) { promptUnlockStudyLock(); return; }
-          openAdminKeyGate();
-        });
+        
 
         document.getElementById('pm-offline-pill').addEventListener('click', () => {
           const cur = !!readJson(K.OFFLINE_SIM, false);
@@ -5585,10 +5649,7 @@
       if (!keepScroll) body.scrollTop = 0;
 
       try {
-        if (appState.subView === 'admin') {
-          if (!appState.adminAuthed) { appState.subView = 'main'; openAdminKeyGate(); return; }
-          renderAdminDashboard(body);
-        } else if (appState.subView === 'paywall') renderPaywallScreen(body);
+        if (appState.subView === 'paywall') renderPaywallScreen(body);
         else if (appState.subView === 'payment') renderPaymentScreen(body);
         else if (appState.subView === 'history') renderLearningHistory(body);
         else if (appState.subView === 'notebook') renderNotebook(body);
@@ -5632,6 +5693,15 @@
 
       body.innerHTML = `
         <div class="pm-screen">
+          ${(localStorage.getItem(K.REMOTE_ANNOUNCEMENT) || '').trim() ? `
+            <div class="pm-card" style="border-color:rgba(167,139,250,0.45);background:var(--pm-surface-3)">
+              <div class="pm-card-row">
+                <strong style="font-size:0.84rem;color:var(--pm-accent)">Update Notice</strong>
+                <span class="pm-badge">v${esc(localStorage.getItem(K.REMOTE_VERSION) || 'OTA')}</span>
+              </div>
+              <p style="font-size:0.8rem;margin-top:0.25rem">${esc(localStorage.getItem(K.REMOTE_ANNOUNCEMENT) || '')}</p>
+            </div>
+          ` : ''}
           <div class="pm-hero">
             <div class="pm-hero-tag">Permanent Free Beginner Tier • Strict Reading-to-Game Boundary</div>
             <h2>Learn Psychology Deeply.<br>Play Strictly What You've Studied.</h2>
@@ -6185,13 +6255,8 @@
         }
         if (appState.focusSecondsLeft <= 0) {
           stopFocusTimer(true);
-          appState.studyLocked = false;
-          try {
-            if (window.AndroidFocusBridge && typeof window.AndroidFocusBridge.setSprintLocked === 'function') {
-              window.AndroidFocusBridge.setSprintLocked(false);
-            }
-          } catch (_) {}
-          showToast('Focus time complete! Exit is now unlocked.');
+          releaseNativeStudyLock();
+          showToast('Focus time complete! App pinning & lock turned off.');
           render();
         }
       }, 1000);
@@ -7778,201 +7843,7 @@ Student request: ${qClean}` : qClean;
     /* ======================================================================
        15. ADMIN DASHBOARD
        ====================================================================== */
-    function renderAdminDashboard(body) {
-      const reqs = getPaymentRequests();
-      const cfg = getPricingConfig();
-      const lvlCfg = getLevelConfig();
-      const ent = getEntitlements();
-      const audit = readJson(K.AUDIT_LOG, []);
-      const reps = readJson(K.REPORTS, []);
-
-      body.innerHTML = `
-        <div class="pm-screen">
-          <div class="pm-card-row">
-            <button id="pm-adm-back" type="button" class="pm-btn pm-btn-secondary pm-btn-sm">← Exit Admin</button>
-            <div style="display:flex;gap:0.4rem;align-items:center"><span class="pm-badge is-progress">${ico("shield-check")} Admin Control Center</span><button id="pm-adm-lock" type="button" class="pm-btn pm-btn-danger pm-btn-sm">${ico("lock")} Lock Admin</button></div>
-          </div>
-
-          <div class="pm-card">
-            <span class="pm-section-title">0. Admin Explorer &amp; Groq AI Engine</span>
-            <p style="font-size:0.78rem;color:var(--pm-muted)">
-              <strong>Admin Explorer Active:</strong> While Admin is unlocked, all Beginner, Intermediate, Advanced units, 100 CBT Quest levels, and direct Reader access are unlocked for inspection.
-            </p>
-            <label class="pm-label">Groq API Key (Admin-only, stored locally)</label>
-            <input id="pm-adm-groq-key" type="password" class="pm-input" placeholder="gsk_..." value="${esc(localStorage.getItem(K.GROQ_API_KEY) || '')}" />
-            <label class="pm-label">Optional Proxy URL (backend/groqProxy.js)</label>
-            <input id="pm-adm-groq-proxy" type="url" class="pm-input" placeholder="https://your-region-project.cloudfunctions.net/psycholexiconGroq" value="${esc(localStorage.getItem(K.GROQ_PROXY_URL) || '')}" />
-            <div class="pm-card-row">
-              <button id="pm-adm-groq-save" type="button" class="pm-btn pm-btn-primary pm-btn-sm">Save Groq Config</button>
-              <button id="pm-adm-groq-clearcache" type="button" class="pm-btn pm-btn-secondary pm-btn-sm">Clear Cache (${Object.keys(getAiPartsCache()).length})</button>
-            </div>
-          </div>
-
-          <div class="pm-card">
-            <span class="pm-section-title">1. Payment Verification Queue (${reqs.length})</span>
-            ${!reqs.length ? '<div style="font-size:0.8rem;color:var(--pm-muted)">No payment requests submitted yet. Submit one from a locked Intermediate/Advanced unit to test approval/rejection.</div>' : reqs.map((r) => `
-              <div class="pm-list-item" style="flex-direction:column;align-items:stretch">
-                <div class="pm-card-row">
-                  <div>
-                    <strong>${esc(r.packageName)}</strong> • UTR: <code>${esc(r.utr)}</code>
-                    <div style="font-size:0.74rem;color:var(--pm-muted)">${cfg.currency}${r.amount} • ${esc(r.date)} • Submitted ${esc(r.submittedAt)}</div>
-                  </div>
-                  <span class="pm-badge ${r.status === 'Approved' ? 'is-mastered' : r.status === 'Rejected' ? 'is-danger' : 'is-revision'}">${esc(r.status)}</span>
-                </div>
-                ${r.screenshot ? `<img src="${r.screenshot}" alt="Payment proof" style="max-height:120px;object-fit:contain;border-radius:8px;border:1px solid var(--pm-border)" />` : ''}
-                <input type="text" class="pm-input" placeholder="Internal verification note..." value="${esc(r.adminNote || '')}" data-pm-anote="${r.id}" />
-                <div class="pm-card-row">
-                  <button type="button" class="pm-btn pm-btn-success pm-btn-sm" data-pm-pact="Approved:${r.id}">✓ Approve &amp; Unlock</button>
-                  <button type="button" class="pm-btn pm-btn-danger pm-btn-sm" data-pm-pact="Rejected:${r.id}">✕ Reject</button>
-                  <button type="button" class="pm-btn pm-btn-gold pm-btn-sm" data-pm-pact="Additional Information Required:${r.id}">? Request Info</button>
-                </div>
-              </div>
-            `).join('')}
-          </div>
-
-          <div class="pm-card">
-            <span class="pm-section-title">2. Entitlement Override &amp; Complimentary Access</span>
-            <div class="pm-card-row">
-              <span style="font-size:0.82rem">Intermediate: <strong>${ent.intermediate ? 'Active' : 'Locked'}</strong> • Advanced: <strong>${ent.advanced ? 'Active' : 'Locked'}</strong></span>
-              <div style="display:flex;gap:0.4rem">
-                <button id="pm-adm-grant" type="button" class="pm-btn pm-btn-success pm-btn-sm">Grant Complimentary</button>
-                <button id="pm-adm-revoke" type="button" class="pm-btn pm-btn-danger pm-btn-sm">Revoke All Paid</button>
-              </div>
-            </div>
-          </div>
-
-          <div class="pm-card">
-            <span class="pm-section-title">3. Dynamic Unit-to-Level Assignment &amp; Pricing</span>
-            <div class="pm-grid-2">
-              ${[0, 1, 2, 3].map((uIdx) => `
-                <div>
-                  <label class="pm-label">Unit ${uIdx + 1} Access Level</label>
-                  <select class="pm-select" data-pm-ulvl="${uIdx}">
-                    ${['Beginner', 'Intermediate', 'Advanced'].map((l) => `<option ${lvlCfg[uIdx] === l ? 'selected' : ''}>${l}</option>`).join('')}
-                  </select>
-                </div>
-              `).join('')}
-            </div>
-            <div class="pm-grid-2">
-              <div>
-                <label class="pm-label">Admin UPI ID</label>
-                <input id="pm-adm-upi" type="text" class="pm-input" value="${esc(cfg.upiId)}" />
-              </div>
-              <div>
-                <label class="pm-label">Bundle Promo Price (${cfg.currency})</label>
-                <input id="pm-adm-bprice" type="number" class="pm-input" value="${cfg.packages[2].promoPrice}" />
-              </div>
-            </div>
-            <button id="pm-adm-savecfg" type="button" class="pm-btn pm-btn-primary pm-btn-sm">Save Access &amp; Pricing Config</button>
-          </div>
-
-          <div class="pm-card">
-            <span class="pm-section-title">3B. Private Admin Control Key (Zero-Embed SHA-256)</span>
-            <div style="font-size:0.78rem;color:var(--pm-muted)">Key Status: <strong>Claimed on this device (SHA-256 hash only — plaintext not stored)</strong></div>
-            <div class="pm-card-row">
-              <input id="pm-adm-newkey" type="password" class="pm-input" placeholder="Enter new custom Admin Control Key (min 8 chars)" style="flex:1" />
-              <button id="pm-adm-rotkey" type="button" class="pm-btn pm-btn-secondary pm-btn-sm">Rotate Key</button>
-            </div>
-          </div>
-
-          <div class="pm-card">
-            <span class="pm-section-title">4. Content-Review Queue (${reps.length}) &amp; Audit Log (${audit.length})</span>
-            ${reps.slice(0, 3).map((rp) => `<div style="font-size:0.78rem">${ico("flag")} <strong>${esc(rp.type)}</strong> on ${esc(rp.partTitle)}: ${esc(rp.details)}</div>`).join('') || '<div style="font-size:0.78rem;color:var(--pm-muted)">No content error reports.</div>'}
-            ${audit.slice(0, 4).map((au) => `<div style="font-size:0.74rem;color:var(--pm-muted)">[${esc(au.timestamp)}] <strong>${esc(au.action)}</strong>: ${esc(au.detail)}</div>`).join('')}
-          </div>
-        </div>
-      `;
-
-      document.getElementById('pm-adm-back').addEventListener('click', () => { appState.subView = 'main'; appState.tab = 'profile'; render(); });
-      document.getElementById('pm-adm-lock').addEventListener('click', () => {
-        appState.adminAuthed = false;
-        appState.subView = 'main';
-        appState.tab = 'profile';
-        addAuditLog('Admin Locked', 'Admin session locked manually');
-        showToast('Admin Control Center locked');
-        render();
-      });
-      document.getElementById('pm-adm-rotkey').addEventListener('click', async () => {
-        const nk = document.getElementById('pm-adm-newkey').value.trim();
-        if (nk.length < 8) { showToast('Key must be at least 8 characters'); return; }
-        await setAdminControlKey(nk);
-        addAuditLog('Key Rotated', 'Admin Control Key SHA-256 hash updated');
-        showToast('Admin Control Key updated!');
-        render();
-      });
-
-      body.querySelectorAll('[data-pm-pact]').forEach((b) => {
-        b.addEventListener('click', () => {
-          const [status, id] = b.getAttribute('data-pm-pact').split(':');
-          const noteEl = body.querySelector(`[data-pm-anote="${id}"]`);
-          const note = noteEl ? noteEl.value.trim() : '';
-          const all = getPaymentRequests();
-          const target = all.find((x) => x.id === id);
-          if (!target) return;
-          target.status = status;
-          target.adminNote = note;
-          writeJson(K.PAYMENTS, all);
-
-          if (status === 'Approved') {
-            const e = getEntitlements();
-            target.unlocks.forEach((u) => { e[u] = true; });
-            e.updatedAt = Date.now();
-            writeJson(K.ENTITLEMENTS, e);
-          }
-          addAuditLog(`Payment ${status}`, `UTR ${target.utr} (${target.packageName})`);
-          showToast(`Payment marked ${status}`);
-          render();
-        });
-      });
-
-      document.getElementById('pm-adm-grant').addEventListener('click', () => {
-        writeJson(K.ENTITLEMENTS, { beginner: true, intermediate: true, advanced: true, complimentary: true, updatedAt: Date.now() });
-        addAuditLog('Grant Complimentary', 'Unlocked Intermediate & Advanced');
-        showToast('Complimentary access granted');
-        render();
-      });
-      document.getElementById('pm-adm-revoke').addEventListener('click', () => {
-        writeJson(K.ENTITLEMENTS, { beginner: true, intermediate: false, advanced: false, complimentary: false, updatedAt: Date.now() });
-        addAuditLog('Revoke Access', 'Reverted to Beginner Free tier');
-        showToast('Paid entitlements revoked');
-        render();
-      });
-
-      document.getElementById('pm-adm-savecfg').addEventListener('click', () => {
-        const nextLvl = {};
-        body.querySelectorAll('[data-pm-ulvl]').forEach((sel) => {
-          nextLvl[sel.getAttribute('data-pm-ulvl')] = sel.value;
-        });
-        writeJson(K.LEVEL_CONFIG, nextLvl);
-        cfg.upiId = document.getElementById('pm-adm-upi').value.trim() || cfg.upiId;
-        cfg.packages[2].promoPrice = Number(document.getElementById('pm-adm-bprice').value) || cfg.packages[2].promoPrice;
-        writeJson(K.PRICING, cfg);
-        addAuditLog('Update Config', 'Updated unit levels and pricing');
-        showToast('Access & Pricing updated without code changes!');
-        render();
-      });
-
-      document.getElementById('pm-adm-groq-save')?.addEventListener('click', () => {
-        const k = (document.getElementById('pm-adm-groq-key')?.value || '').trim();
-        const p = (document.getElementById('pm-adm-groq-proxy')?.value || '').trim();
-        if (k) localStorage.setItem(K.GROQ_API_KEY, k); else localStorage.removeItem(K.GROQ_API_KEY);
-        if (p) localStorage.setItem(K.GROQ_PROXY_URL, p); else localStorage.removeItem(K.GROQ_PROXY_URL);
-        addAuditLog('Groq AI Config', k || p ? 'Updated Groq AI credentials' : 'Cleared Groq AI credentials');
-        showToast(k || p ? 'Groq AI Engine saved for all categories!' : 'Groq AI credentials cleared');
-        render();
-      });
-
-      document.getElementById('pm-adm-groq-clearcache')?.addEventListener('click', () => {
-        writeJson(K.AI_PARTS_CACHE, {});
-        addAuditLog('Groq AI Cache', 'Cleared cached AI textbook chapters');
-        showToast('Cached AI chapters cleared');
-        render();
-      });
-    }
-
-    /* ======================================================================
-       16. PROFILE, KNOWLEDGE DASHBOARD, HISTORY, NOTEBOOK & GOALS
-       ====================================================================== */
+    function renderAdminDashboard() {}
     function renderProfile(body) {
       const st = getStats();
       const ent = getEntitlements();
@@ -8038,9 +7909,8 @@ Student request: ${qClean}` : qClean;
             </div>
           </div>
 
-          <div class="pm-grid-2">
-            <button id="pm-prof-adm" type="button" class="pm-btn pm-btn-secondary">${ico("shield-check")} Open Admin Dashboard</button>
-            <button id="pm-prof-pay" type="button" class="pm-btn pm-btn-primary">${ico("gem")} View Paid Tiers / Status</button>
+          <div>
+            <button id="pm-prof-pay" type="button" class="pm-btn pm-btn-primary" style="width:100%">${ico("gem")} View Paid Tiers / Status</button>
           </div>
           <div class="pm-card">
             <span class="pm-section-title">Lifetime Access Backup &amp; Restore</span>
@@ -8060,8 +7930,14 @@ Student request: ${qClean}` : qClean;
           </div>
           <div class="pm-card">
             <div class="pm-card-row">
-              <span class="pm-section-title">Offline Reading &amp; Sync</span>
-              <button id="pm-prof-offline" type="button" class="pm-btn pm-btn-secondary pm-btn-sm">${readJson(K.OFFLINE_SIM, false) ? "Offline Mode (Go Online)" : "Online (Test Offline)"}</button>
+              <div>
+                <span class="pm-section-title">Remote Content &amp; Offline Sync</span>
+                <div style="font-size:0.74rem;color:var(--pm-muted)">Synced Version: ${esc(localStorage.getItem(K.REMOTE_VERSION) || 'Built-in')}</div>
+              </div>
+              <div style="display:flex;gap:0.4rem;flex-wrap:wrap">
+                <button id="pm-prof-sync" type="button" class="pm-btn pm-btn-primary pm-btn-sm">Check Updates</button>
+                <button id="pm-prof-offline" type="button" class="pm-btn pm-btn-secondary pm-btn-sm">${readJson(K.OFFLINE_SIM, false) ? "Offline Mode (Go Online)" : "Online (Test Offline)"}</button>
+              </div>
             </div>
           </div>
         </div>
@@ -8073,7 +7949,7 @@ Student request: ${qClean}` : qClean;
           render();
         });
       });
-      document.getElementById('pm-prof-adm').addEventListener('click', () => { openAdminKeyGate(); });
+      document.getElementById('pm-prof-adm')?.addEventListener('click', () => { openAdminKeyGate(); });
       document.getElementById('pm-prof-pay').addEventListener('click', () => { appState.subView = 'paywall'; render(); });
       document.getElementById('pm-copy-receipt')?.addEventListener('click', () => {
         const txt = document.getElementById('pm-receipt-code')?.textContent || '';
@@ -8089,6 +7965,7 @@ Student request: ${qClean}` : qClean;
           showToast('Invalid receipt code. Check format PL1-...-LIFE-XXXXXX');
         }
       });
+      document.getElementById('pm-prof-sync')?.addEventListener('click', () => { syncRemoteContent(true); });
       document.getElementById('pm-prof-offline').addEventListener('click', () => { document.getElementById('pm-offline-pill').click(); });
     }
 
@@ -8285,6 +8162,7 @@ Student request: ${qClean}` : qClean;
     function bootApp() {
       render();
       showAppIntro();
+      setTimeout(() => { syncRemoteContent(false); }, 600);
     }
 
     if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', bootApp);
