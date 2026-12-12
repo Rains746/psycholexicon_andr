@@ -1,7 +1,62 @@
 {
-  "version": "2026.12.12.1",
+  "version": "2026.12.12.12.15",
   "announcement": "",
   "pricing": {},
-  "articles": {},
-  "terms": []
+  "articles": {
+    "cat_11_u01_p01": {
+      "title": "Meaning and Definition of Research",
+      "unitTitle": "Introduction to Scientific Research",
+      "tier": "Beginner",
+      "source": "PL Studio OTA",
+      "savedAt": "2026-12-12T12:15:34.444Z",
+      "sections": [
+        {
+          "title": "Core Definition",
+          "html": "<p>Research is a systematic, disciplined, evidence-based, and critical process of inquiry designed to investigate well-defined questions, test claims, and generate, refine, or evaluate knowledge.</p>"
+        },
+        {
+          "title": "Learning Objectives",
+          "html": "<ul><li>Define scientific research as a systematic, disciplined, empirical, and critical process of inquiry.</li><li>Distinguish scientific research from everyday observation, authority, and ordinary information gathering.</li><li>Explain the core attributes that qualify an investigation as scientific research.</li><li>Differentiate between research, research methods, and research methodology.</li><li>Identify the primary purposes and functions of research in psychology and behavioral science.</li></ul>"
+        },
+        {
+          "title": "Key Concepts",
+          "html": "<p><strong>Systematic:</strong> Follows an explicit, structured sequence from problem formulation through design, measurement, analysis, and interpretation rather than ad hoc activity.</p><p><strong>Disciplined:</strong> Adheres to methodological, statistical, and ethical standards appropriate to the research question.</p><p><strong>Empirical:</strong> Grounds claims in observable, measurable evidence collected under specified conditions rather than intuition or authority alone.</p><p><strong>Critical:</strong> Actively tests alternative explanations, identifies boundary conditions, and evaluates threats to validity.</p><p><strong>Replicability:</strong> Documents procedures, operational definitions, and analytical steps with sufficient clarity that independent researchers can evaluate or repeat the study.</p><p><strong>Objectivity:</strong> Minimizes researcher bias through transparent protocols, standardized measurement, and separation of personal expectations from observed evidence.</p>"
+        },
+        {
+          "title": "Core Characteristics & Principles",
+          "html": "<ul><li>Empirical: anchored in verifiable observation or measurement.</li><li>Systematic: organized around an explicit design and analytical plan.</li><li>Logical: moves coherently from premises and hypotheses to evidence-based conclusions.</li><li>Controlled: accounts for or isolates confounding variables and rival explanations.</li><li>Transparent and replicable: reports methods clearly enough for scrutiny and repetition.</li><li>Self-correcting and critical: treats conclusions as provisional and open to falsification.</li></ul>"
+        },
+        {
+          "title": "Comparative Contrast",
+          "html": "<p><strong>Ordinary Information Gathering:</strong> Reading articles, searching databases, or summarizing existing sources builds familiarity with a topic but does not constitute original empirical investigation of a defined research question.</p><p><strong>Scientific Research:</strong> Formulates a specific question, operationalizes variables, defines a target population, selects a justified design, collects and analyzes data systematically, and interprets results alongside explicit limitations.</p>"
+        },
+        {
+          "title": "Conceptual Distinctions",
+          "html": "<p><strong>Research:</strong> The overall, end-to-end investigation undertaken to answer a defined question.</p><p><strong>Research Method:</strong> A specific technique, tool, or procedure used to sample participants, collect data, or run statistical analyses (e.g., randomized controlled trial, Likert scale, ANOVA).</p><p><strong>Research Methodology:</strong> The underlying logic, philosophical assumptions, and theoretical justification explaining why particular methods are appropriate for a given question.</p>"
+        },
+        {
+          "title": "Applied Psychology Example",
+          "html": "<p><strong>Research Question:</strong> Does brief mindfulness-based stress reduction reduce perceived test anxiety among undergraduate students?</p><ol><li>Define the target population (undergraduate students) and intervention (4-week structured mindfulness protocol).</li><li>Operationalize the outcome using a validated test-anxiety inventory with established reliability and validity.</li><li>Select an appropriate design (e.g., randomized controlled trial with an active or waitlist control group).</li><li>Establish inclusion/exclusion criteria, recruit participants, and obtain informed consent.</li><li>Collect pre- and post-intervention data systematically and apply appropriate statistical comparisons.</li><li>Interpret findings cautiously while accounting for attrition, expectancy effects, and baseline differences.</li></ol><p><strong>Critical Caution:</strong> A pre-to-post reduction in anxiety within a single group does not prove the intervention caused the change; natural maturation, regression to the mean, academic calendar shifts, and expectancy effects must be ruled out through a proper control design.</p>"
+        },
+        {
+          "title": "Purposes & Applications",
+          "html": "<ul><li>Exploration: clarifying poorly understood phenomena and generating testable hypotheses.</li><li>Description: documenting the prevalence, distribution, or characteristics of variables in a population.</li><li>Explanation: identifying mechanisms, mediators, and causal relationships.</li><li>Prediction: forecasting future outcomes from measured predictors.</li><li>Evaluation: assessing the effectiveness, safety, or implementation of interventions and programs.</li><li>Theory development and refinement: building, testing, and revising conceptual models.</li></ul>"
+        },
+        {
+          "title": "Common Methodological Errors",
+          "html": "<ul><li>Confusing literature searching or secondary reading with conducting empirical research.</li><li>Assuming that administering a questionnaire automatically constitutes a valid scientific study.</li><li>Believing that a large sample size can rescue a flawed research design or biased measurement.</li><li>Collecting data selectively to confirm a pre-existing belief rather than testing rival hypotheses.</li><li>Inferring causation solely from correlation or uncontrolled before-and-after changes.</li></ul>"
+        },
+        {
+          "title": "Application Exercise",
+          "html": "<p>Select a psychological phenomenon of interest and draft: (1) a clear, testable research question, (2) the target population, (3) the specific empirical evidence and measurement needed, and (4) one plausible alternative explanation your design must control.</p>"
+        },
+        {
+          "title": "Lesson Recap",
+          "html": "<p>Scientific research is a disciplined, evidence-based inquiry rather than casual information gathering. Methods are the specific techniques employed, whereas methodology is the reasoning that justifies those choices. Valid conclusions never outrun the strength of the design and evidence.</p>"
+        }
+      ]
+    }
+  },
+  "terms": [],
+  "updatedAt": "2026-12-12T12:15:34.445Z"
 }
