@@ -5,10 +5,13 @@ import android.app.ActivityManager;
 import android.app.NotificationManager;
 import android.content.Context;
 import android.content.Intent;
-import android.content.SharedPreferences;
 import android.content.pm.ActivityInfo;
 import android.graphics.Color;
+import android.os.Build;
 import android.os.Bundle;
+import android.os.VibrationEffect;
+import android.os.Vibrator;
+import android.os.VibratorManager;
 import android.provider.Settings;
 import android.webkit.JavascriptInterface;
 import android.webkit.WebChromeClient;
@@ -17,26 +20,10 @@ import android.webkit.WebView;
 import android.webkit.WebViewClient;
 import androidx.activity.OnBackPressedCallback;
 import androidx.appcompat.app.AppCompatActivity;
-import org.json.JSONObject;
-import java.io.BufferedReader;
-import java.io.File;
-import java.io.FileOutputStream;
-import java.io.InputStream;
-import java.io.InputStreamReader;
-import java.net.HttpURLConnection;
-import java.net.URL;
-import java.nio.charset.StandardCharsets;
 
 public class MainActivity extends AppCompatActivity {
-    private static final String OTA_MANIFEST_URL = "https://raw.githubusercontent.com/Rains746/Psycholexicon-OTA/main/remote_content.json";
-    private static final String DEFAULT_OTA_HTML_URL = "https://raw.githubusercontent.com/Rains746/Psycholexicon-OTA/main/index.html";
-    private static final String PREFS_NAME = "pl_ota_prefs";
-    private static final String KEY_OTA_APP_VER = "ota_app_version";
-    private static final String OTA_FILE_NAME = "ota_index.html";
-
     private WebView webView;
     private volatile boolean sprintLocked = false;
-    private long launchTimeMs = 0L;
 
     public class FocusBridge {
         @JavascriptInterface
@@ -121,24 +108,53 @@ public class MainActivity extends AppCompatActivity {
         public void setSprintLocked(boolean locked) {
             sprintLocked = locked;
         }
+
+        @JavascriptInterface
+        public void vibrate(long ms) {
+            try {
+                long duration = Math.max(5L, Math.min(ms, 1000L));
+                Vibrator vibrator = null;
+                if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) {
+                    VibratorManager vm = (VibratorManager) getSystemService(Context.VIBRATOR_MANAGER_SERVICE);
+                    if (vm != null) vibrator = vm.getDefaultVibrator();
+                } else {
+                    vibrator = (Vibrator) getSystemService(Context.VIBRATOR_SERVICE);
+                }
+                if (vibrator != null && vibrator.hasVibrator()) {
+                    if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
+                        vibrator.vibrate(VibrationEffect.createOneShot(duration, VibrationEffect.DEFAULT_AMPLITUDE));
+                    } else {
+                        vibrator.vibrate(duration);
+                    }
+                }
+            } catch (Exception ignored) {}
+        }
     }
 
     @SuppressLint("SetJavaScriptEnabled")
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-        launchTimeMs = System.currentTimeMillis();
 
         webView = new WebView(this);
         webView.setBackgroundColor(Color.parseColor("#F5F3EE"));
         webView.setLayerType(android.view.View.LAYER_TYPE_HARDWARE, null);
+        webView.setFitsSystemWindows(true);
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.KITKAT_WATCH) {
+            webView.setOnApplyWindowInsetsListener((v, insets) -> {
+                int top = insets.getSystemWindowInsetTop();
+                int bottom = insets.getSystemWindowInsetBottom();
+                int left = insets.getSystemWindowInsetLeft();
+                int right = insets.getSystemWindowInsetRight();
+                v.setPadding(left, top, right, bottom);
+                return insets.consumeSystemWindowInsets();
+            });
+        }
 
         WebSettings settings = webView.getSettings();
         settings.setJavaScriptEnabled(true);
         settings.setDomStorageEnabled(true);
         settings.setAllowFileAccess(true);
-        settings.setAllowFileAccessFromFileURLs(true);
-        settings.setAllowUniversalAccessFromFileURLs(true);
         settings.setDatabaseEnabled(true);
         settings.setMediaPlaybackRequiresUserGesture(false);
         settings.setUseWideViewPort(true);
@@ -149,15 +165,7 @@ public class MainActivity extends AppCompatActivity {
         webView.setWebChromeClient(new WebChromeClient());
 
         setContentView(webView);
-
-        File otaFile = new File(getFilesDir(), OTA_FILE_NAME);
-        if (otaFile.exists() && otaFile.length() > 50000) {
-            webView.loadUrl("file://" + otaFile.getAbsolutePath());
-        } else {
-            webView.loadUrl("file:///android_asset/index.html");
-        }
-
-        checkForAppOtaUpdate();
+        webView.loadUrl("file:///android_asset/index.html");
 
         getOnBackPressedDispatcher().addCallback(this, new OnBackPressedCallback(true) {
             @Override
@@ -181,73 +189,6 @@ public class MainActivity extends AppCompatActivity {
                 );
             }
         });
-    }
-
-    private void checkForAppOtaUpdate() {
-        new Thread(() -> {
-            try {
-                String manifestStr = fetchUrlText(OTA_MANIFEST_URL + "?t=" + System.currentTimeMillis());
-                if (manifestStr == null || manifestStr.isEmpty()) return;
-                JSONObject json = new JSONObject(manifestStr);
-                String remoteAppVer = json.optString("appVersion", "").trim();
-                if (remoteAppVer.isEmpty()) remoteAppVer = json.optString("version", "").trim();
-                if (remoteAppVer.isEmpty()) return;
-
-                SharedPreferences prefs = getSharedPreferences(PREFS_NAME, MODE_PRIVATE);
-                String currentVer = prefs.getString(KEY_OTA_APP_VER, "");
-                File otaFile = new File(getFilesDir(), OTA_FILE_NAME);
-                if (remoteAppVer.equals(currentVer) && otaFile.exists() && otaFile.length() > 50000) {
-                    return;
-                }
-
-                String htmlUrl = json.optString("appHtmlUrl", "").trim();
-                if (htmlUrl.isEmpty()) htmlUrl = DEFAULT_OTA_HTML_URL;
-                String htmlBody = fetchUrlText(htmlUrl + "?t=" + System.currentTimeMillis());
-                if (htmlBody == null || !htmlBody.contains("<!DOCTYPE html>") || !htmlBody.contains("</html>")) {
-                    return;
-                }
-
-                File tmpFile = new File(getFilesDir(), OTA_FILE_NAME + ".tmp");
-                try (FileOutputStream fos = new FileOutputStream(tmpFile)) {
-                    fos.write(htmlBody.getBytes(StandardCharsets.UTF_8));
-                }
-                if (tmpFile.renameTo(otaFile)) {
-                    prefs.edit().putString(KEY_OTA_APP_VER, remoteAppVer).apply();
-                    if (System.currentTimeMillis() - launchTimeMs < 8000L) {
-                        runOnUiThread(() -> {
-                            if (webView != null && !isFinishing()) {
-                                webView.loadUrl("file://" + otaFile.getAbsolutePath());
-                            }
-                        });
-                    }
-                }
-            } catch (Exception ignored) {}
-        }).start();
-    }
-
-    private String fetchUrlText(String urlStr) {
-        HttpURLConnection conn = null;
-        try {
-            URL url = new URL(urlStr);
-            conn = (HttpURLConnection) url.openConnection();
-            conn.setConnectTimeout(6000);
-            conn.setReadTimeout(12000);
-            conn.setUseCaches(false);
-            if (conn.getResponseCode() != 200) return null;
-            try (InputStream is = conn.getInputStream();
-                 BufferedReader br = new BufferedReader(new InputStreamReader(is, StandardCharsets.UTF_8))) {
-                StringBuilder sb = new StringBuilder();
-                String line;
-                while ((line = br.readLine()) != null) {
-                    sb.append(line).append('\n');
-                }
-                return sb.toString();
-            }
-        } catch (Exception e) {
-            return null;
-        } finally {
-            if (conn != null) conn.disconnect();
-        }
     }
 
     @Override
